@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2026/11/23 10:29:51 adam Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/11/28 22:07:06 wiz Exp $
 ${PLIST.kms}include/EGL/egl.h
 ${PLIST.kms}include/EGL/eglext.h
 ${PLIST.kms}include/EGL/eglext_angle.h
@@ -115,6 +115,7 @@ share/drirc.d/00-r600-defaults.conf
 share/drirc.d/00-radeonsi-defaults.conf
 ${PLIST.vulkan}share/drirc.d/00-radv-defaults.conf
 ${PLIST.svga}share/drirc.d/00-vmwgfx-defaults.conf
+share/drirc.d/01-radv-performance.conf
 share/examples/mesa/00-mesa-defaults.conf
 ${PLIST.vulkan}${PLIST.arm}share/vulkan/icd.d/broadcom_icd.${MACHINE_ARCH}.json
 ${PLIST.vulkan}${PLIST.arm}share/vulkan/icd.d/freedreno_icd.${MACHINE_ARCH}.json

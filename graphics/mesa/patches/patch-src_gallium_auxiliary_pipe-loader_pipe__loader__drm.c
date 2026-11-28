@@ -1,4 +1,4 @@
-$NetBSD: patch-src_gallium_auxiliary_pipe-loader_pipe__loader__drm.c,v 1.1 2026/11/23 10:29:52 adam Exp $
+$NetBSD: patch-src_gallium_auxiliary_pipe-loader_pipe__loader__drm.c,v 1.2 2026/11/28 22:07:06 wiz Exp $
 
 * From FreeBSD ports / DragonFly dports graphics/mesa-dri
 
@@ -25,14 +25,14 @@ v2: Clarify the linking topic in the commit message.
 
 * Extended for NetBSD.
 
---- src/gallium/auxiliary/pipe-loader/pipe_loader_drm.c.orig	2025-01-22 18:12:23.000000000 +0000
+--- src/gallium/auxiliary/pipe-loader/pipe_loader_drm.c.orig	2026-11-18 15:56:09.000000000 +0000
 +++ src/gallium/auxiliary/pipe-loader/pipe_loader_drm.c
-@@ -239,6 +239,16 @@ pipe_loader_drm_probe_fd(struct pipe_loa
+@@ -210,7 +210,17 @@ pipe_loader_drm_probe_fd(struct pipe_loader_device **d
     return ret;
  }
  
 +#if defined(__FreeBSD__) || defined(__FreeBSD_kernel__) || defined(__DragonFly__) || defined(__NetBSD__)
-+static int
+ static int
 +open_drm_minor(int minor)
 +{
 +   char path[PATH_MAX];
@@ -41,10 +41,11 @@ v2: Clarify the linking topic in the commit message.
 +}
 +#endif
 +
- static int
++static int
  open_drm_render_node_minor(int minor)
  {
-@@ -251,7 +261,19 @@ open_drm_render_node_minor(int minor)
+    char path[PATH_MAX];
+@@ -222,7 +232,19 @@ pipe_loader_drm_probe_internal(struct pipe_loader_devi
  static int
  pipe_loader_drm_probe_internal(struct pipe_loader_device **devs, int ndev, bool zink)
  {
@@ -64,7 +65,7 @@ v2: Clarify the linking topic in the commit message.
  
     for (i = DRM_RENDER_NODE_MIN_MINOR, j = 0;
          i <= DRM_RENDER_NODE_MAX_MINOR; i++) {
-@@ -266,6 +288,11 @@ pipe_loader_drm_probe_internal(struct pi
+@@ -237,6 +259,11 @@ pipe_loader_drm_probe_internal(struct pipe_loader_devi
           continue;
        }
  
@@ -76,7 +77,7 @@ v2: Clarify the linking topic in the commit message.
        if (j < ndev) {
           devs[j] = dev;
        } else {
-@@ -275,6 +302,48 @@ pipe_loader_drm_probe_internal(struct pi
+@@ -246,6 +273,48 @@ pipe_loader_drm_probe_internal(struct pipe_loader_devi
        j++;
     }
  
