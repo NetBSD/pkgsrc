@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8469 2026/11/28 14:26:46 vins Exp $
+$NetBSD: CHANGES-2026,v 1.8470 2026/11/28 14:32:27 vins Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12537,3 +12537,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/R-httr to 1.4.9 [makoto 2026-11-28]
 	Updated devel/R-rex to 1.2.2 [makoto 2026-11-28]
 	Updated wm/fvwm3 to 1.1.5 [vins 2026-11-28]
+	Updated devel/got to 0.131 [vins 2026-11-28]
