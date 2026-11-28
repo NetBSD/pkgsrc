@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8477 2026/11/28 18:19:30 vins Exp $
+$NetBSD: CHANGES-2026,v 1.8478 2026/11/28 19:47:32 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12545,3 +12545,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/lastpass-cli to 1.6.2 [vins 2026-11-28]
 	Updated audio/midish to 1.5.0 [vins 2026-11-28]
 	Updated comms/syncterm to 1.9 [vins 2026-11-28]
+	Updated textproc/miller to 6.23.1 [drixter 2026-11-28]
