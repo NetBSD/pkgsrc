@@ -1,5 +1,8 @@
-$NetBSD: distinfo,v 1.1 2022/10/02 17:17:19 wiz Exp $
+$NetBSD: distinfo,v 1.2 2026/11/28 22:51:27 wiz Exp $
 
 BLAKE2s (suse155/libopenssl1_0_0-1.0.2p-150000.3.56.1.x86_64.rpm) = a4e5abd4d9ea99f9a23572dfc40b0f2a05a6adf885e8ac29a36fc8e80f8d122a
 SHA512 (suse155/libopenssl1_0_0-1.0.2p-150000.3.56.1.x86_64.rpm) = 71b3f36b811f0d8b10fe723fab5ca5b7e4ebf6eab5680124743b264a451248672ed3bf9fb370bd212dca5bff9e34a36f77cece28f23ee419eba2f5b315de20d8
 Size (suse155/libopenssl1_0_0-1.0.2p-150000.3.56.1.x86_64.rpm) = 1142984 bytes
+BLAKE2s (suse155/libopenssl3-3.0.8-150500.3.1.x86_64.rpm) = ef3f7676727d013753bdadec3122b261552361dfbf61a5cc9cf350a900492935
+SHA512 (suse155/libopenssl3-3.0.8-150500.3.1.x86_64.rpm) = fe552d34c458b4c06532d9ddb9b8ad7662aa4009ad69897cbdc051a48fa421ff676b1a5ab44b1186ab64be5655860132a2d5f3771a617b1ca502bdef0b263975
+Size (suse155/libopenssl3-3.0.8-150500.3.1.x86_64.rpm) = 1769460 bytes
