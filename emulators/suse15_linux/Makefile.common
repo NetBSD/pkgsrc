@@ -1,7 +1,28 @@
-# $NetBSD: Makefile.common,v 1.4 2026/11/28 22:51:46 wiz Exp $
+# $NetBSD: Makefile.common,v 1.5 2026/11/28 22:52:26 wiz Exp $
+# used by emulators/suse15_alsa/Makefile
+# used by emulators/suse15_base/Makefile
+# used by emulators/suse15_binutils/Makefile
+# used by emulators/suse15_expat/Makefile
+# used by emulators/suse15_fontconfig/Makefile
+# used by emulators/suse15_freetype2/Makefile
 # used by emulators/suse15_gcc12/Makefile
+# used by emulators/suse15_glib2/Makefile
+# used by emulators/suse15_glx/Makefile
+# used by emulators/suse15_gtk3/Makefile
 # used by emulators/suse15_gtk4/Makefile
+# used by emulators/suse15_libdbus/Makefile
+# used by emulators/suse15_libdrm/Makefile
+# used by emulators/suse15_libffi/Makefile
+# used by emulators/suse15_libjpeg/Makefile
+# used by emulators/suse15_libpng/Makefile
+# used by emulators/suse15_libsndfile/Makefile
+# used by emulators/suse15_libsystemd/Makefile
+# used by emulators/suse15_libtiff/Makefile
+# used by emulators/suse15_libxml2/Makefile
+# used by emulators/suse15_locale/Makefile
 # used by emulators/suse15_openssl/Makefile
+# used by emulators/suse15_pulseaudio/Makefile
+# used by emulators/suse15_x11/Makefile
 
 SUSE_PKG=		yes
 SUSE_VERSION=		15.5
