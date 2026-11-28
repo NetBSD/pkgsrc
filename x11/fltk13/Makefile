@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.53 2026/11/25 14:42:20 wiz Exp $
+# $NetBSD: Makefile,v 1.54 2026/11/28 16:14:15 nia Exp $
 
 DISTNAME=	fltk-1.3.11-source
 PKGNAME=	${DISTNAME:S/-source//:S/fltk/fltk13/}
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fltk/}
 GITHUB_PROJECT=	fltk
