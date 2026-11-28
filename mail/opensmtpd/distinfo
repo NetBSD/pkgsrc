@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.16 2026/04/19 18:16:47 vins Exp $
+$NetBSD: distinfo,v 1.17 2026/11/28 16:49:06 vins Exp $
 
-BLAKE2s (opensmtpd-7.8.0p1.tar.gz) = 717dce12d8bcd72053b2a79234a8331c7dacf744f61a7e0effe00d04147246f4
-SHA512 (opensmtpd-7.8.0p1.tar.gz) = 5364036cc0503436ed0836ccd8b5a756e1aec3625b142f15fc3a029dba47e05e6c9fe94e40d6d475a1bfb1b0ca1ee39ba21a4c9d8a98eb5d97b335f5e1389a3a
-Size (opensmtpd-7.8.0p1.tar.gz) = 745487 bytes
+BLAKE2s (opensmtpd-7.9.0p0.tar.gz) = d07298faa480d923c17dc14eb54fc0530146b43452dc07f612e299e45285d6eb
+SHA512 (opensmtpd-7.9.0p0.tar.gz) = 8a893adb5c291f19a64b569df27565ddeee8c13f376146b13f33b4515d4ac5f149cad351ab2a4624bc81cf182ccf84307f36283ab0e33de0944e67f8aef3e919
+Size (opensmtpd-7.9.0p0.tar.gz) = 981105 bytes
 SHA1 (patch-configure.ac) = ff6534e28ecba1de479660a00340600feefd5d7e
 SHA1 (patch-contrib_libexec_mail.local_mail.local.c) = bec19540fa52c7c6596ab5923f3a67b334ddf168
 SHA1 (patch-mk_smtpd_Makefile.am) = cc3f82922e3e56bc0205085f7e311f2beeda7fc4

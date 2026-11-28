@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.37 2026/04/19 18:16:47 vins Exp $
+# $NetBSD: Makefile,v 1.38 2026/11/28 16:49:06 vins Exp $
 
-VERSION=	7.8.0p1
+VERSION=	7.9.0p0
 DISTNAME=	opensmtpd-${VERSION}
 CATEGORIES=	mail net
 MASTER_SITES=	https://www.opensmtpd.org/archives/
