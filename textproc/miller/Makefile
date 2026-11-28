@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.65 2026/11/23 18:24:56 drixter Exp $
+# $NetBSD: Makefile,v 1.66 2026/11/28 19:47:11 drixter Exp $
 
-DISTNAME=	miller-6.23.0
+DISTNAME=	miller-6.23.1
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=johnkerl/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

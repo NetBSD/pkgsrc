@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.29 2026/11/23 18:24:56 drixter Exp $
+$NetBSD: distinfo,v 1.30 2026/11/28 19:47:11 drixter Exp $
 
 BLAKE2s (github.com__proton_mail_go-crypto_@v_v1.5.2.mod) = ed29f8b57d5f55f971d0c70e977cb32ecb22a17f6a9582d5e00e979476e00e78
 SHA512 (github.com__proton_mail_go-crypto_@v_v1.5.2.mod) = 2e03de625f47bd7321a03860adc929ba2b9226c4c78dde889655b644e872de37fcc72fe10d5427e50ff372bbbdaef24d60fd771eaf857a9311c25412c9a2cced
@@ -78,12 +78,12 @@ Size (github.com_kballard_go-shellquote_@v_v0.0.0-20180428030007-95032a82bc51.mo
 BLAKE2s (github.com_kballard_go-shellquote_@v_v0.0.0-20180428030007-95032a82bc51.zip) = ba26a7f6436960007a120c2f2eae4a559046d5ddae461f6c37b3d89021629563
 SHA512 (github.com_kballard_go-shellquote_@v_v0.0.0-20180428030007-95032a82bc51.zip) = f9c4eaeeb1380aa5e219a19923cfd51f2612fbf11b7f37c710cdb0dfe20270f8cc7841d50dfd17110b004ec46e4c90329286213e04de481a54094df73efc9fe4
 Size (github.com_kballard_go-shellquote_@v_v0.0.0-20180428030007-95032a82bc51.zip) = 7034 bytes
-BLAKE2s (github.com_klauspost_compress_@v_v1.20.4.mod) = 610e74e9d37aa27ec4b79772fb3e1ceec423fba8930a80954856805a5032ebfd
-SHA512 (github.com_klauspost_compress_@v_v1.20.4.mod) = daa44321f728a625549812bef1437ca66525ebc942fa666260c562cf3bf3d66d989ab1d0075d3eb92770a95b7af810dedf67994b1c4a392523d87f3eb5181bcc
-Size (github.com_klauspost_compress_@v_v1.20.4.mod) = 201 bytes
-BLAKE2s (github.com_klauspost_compress_@v_v1.20.4.zip) = b287957682badf9036da6f49faad04df07e5555ca51e375ef3cec3ff45955382
-SHA512 (github.com_klauspost_compress_@v_v1.20.4.zip) = 7362ba67ca07e6aa18968b542a9366ace9f2118e976711da6b4df90f7269f04f81214a7bad0b2ecc30f5da9e76fe88c171a3940ad79386180d40cab53bb9f76a
-Size (github.com_klauspost_compress_@v_v1.20.4.zip) = 40557599 bytes
+BLAKE2s (github.com_klauspost_compress_@v_v1.20.5.mod) = 610e74e9d37aa27ec4b79772fb3e1ceec423fba8930a80954856805a5032ebfd
+SHA512 (github.com_klauspost_compress_@v_v1.20.5.mod) = daa44321f728a625549812bef1437ca66525ebc942fa666260c562cf3bf3d66d989ab1d0075d3eb92770a95b7af810dedf67994b1c4a392523d87f3eb5181bcc
+Size (github.com_klauspost_compress_@v_v1.20.5.mod) = 201 bytes
+BLAKE2s (github.com_klauspost_compress_@v_v1.20.5.zip) = 695f266b3f6f7b8408b6799f125212c23df48485996b5a4853cceffdda929947
+SHA512 (github.com_klauspost_compress_@v_v1.20.5.zip) = 0e2dcebca8c9ec383ec80aa6d29a99ce6afa7c7d925d040c8e3d70c4e73cdfc971f0f4971d0b20b9177b58d080d7a4cb0fec014318436f87c9bace3e1c0d0505
+Size (github.com_klauspost_compress_@v_v1.20.5.zip) = 40582210 bytes
 BLAKE2s (github.com_kshedden_dstream_@v_v0.0.0-20190512025041-c4c410631beb.mod) = 9ec84d25343e6273803adba0f15ad1009acb1ff803ac809dd6e85b00f4ea88b7
 SHA512 (github.com_kshedden_dstream_@v_v0.0.0-20190512025041-c4c410631beb.mod) = f65865a68ad3ed1486e8fa527f66e2aec9b301072579377cff26fc1fbeeea2b8cd0e95d493a6ed5f8312fa35cb5f74ae33c51ec8b470b73e00916eb4676d8611
 Size (github.com_kshedden_dstream_@v_v0.0.0-20190512025041-c4c410631beb.mod) = 35 bytes
@@ -171,12 +171,12 @@ Size (github.com_yosida95_uritemplate_v3_@v_v3.0.2.mod) = 51 bytes
 BLAKE2s (github.com_yosida95_uritemplate_v3_@v_v3.0.2.zip) = 0bf70cd9bdcd4f250d86ee1e6a23d0e8332b4968bafae796b5501b06edcf1c98
 SHA512 (github.com_yosida95_uritemplate_v3_@v_v3.0.2.zip) = d3bca920db2c369627ebf312680e1e40cd678241d53cd65cae98cea3c7069b96b33c3a796179ab950ff5c2ff420b6cc922988157f7d41e607f34695c0e4dd3fa
 Size (github.com_yosida95_uritemplate_v3_@v_v3.0.2.zip) = 20849 bytes
-BLAKE2s (go.yaml.in_yaml_v3_@v_v3.0.5.mod) = 7864991517881f2d2834d99308dc11db10c00b366ad01b0e1498be2efbf634fe
-SHA512 (go.yaml.in_yaml_v3_@v_v3.0.5.mod) = 40a0e9dd6fe673918064f54b6921e2666a8aca0a0a670754495eb685d9d38a4914d0da678504c48ecaed673ecbce6584f05ea2bda3ad61ad65995b498910fbf4
-Size (go.yaml.in_yaml_v3_@v_v3.0.5.mod) = 275 bytes
-BLAKE2s (go.yaml.in_yaml_v3_@v_v3.0.5.zip) = 482a0fe8c4f47eef1df8fc12a6b674dde1a602288f88b7ddcfeaf014a92c5eed
-SHA512 (go.yaml.in_yaml_v3_@v_v3.0.5.zip) = b5dbbe576e7e511c81bb6c9777ec9110495a23dce719e4861ac358c31e99c42986288e8737958f72a080133f497f03a55b88c260b2ba66d7744f61fe725b9b7e
-Size (go.yaml.in_yaml_v3_@v_v3.0.5.zip) = 107640 bytes
+BLAKE2s (go.yaml.in_yaml_v3_@v_v3.0.6.mod) = 7864991517881f2d2834d99308dc11db10c00b366ad01b0e1498be2efbf634fe
+SHA512 (go.yaml.in_yaml_v3_@v_v3.0.6.mod) = 40a0e9dd6fe673918064f54b6921e2666a8aca0a0a670754495eb685d9d38a4914d0da678504c48ecaed673ecbce6584f05ea2bda3ad61ad65995b498910fbf4
+Size (go.yaml.in_yaml_v3_@v_v3.0.6.mod) = 275 bytes
+BLAKE2s (go.yaml.in_yaml_v3_@v_v3.0.6.zip) = b54bb2505724ef705b54937fc70fe2fac019c83ec4fb014dbcbfb318bfa0a023
+SHA512 (go.yaml.in_yaml_v3_@v_v3.0.6.zip) = 578eea9dae658380c64229e88aba7b8309f14c4b29c37a01f89b533fbf6bf70839c2a32ab047b02ab720d72568c81845f1eb33e00a748323ec00ae5fec0fc63a
+Size (go.yaml.in_yaml_v3_@v_v3.0.6.zip) = 112444 bytes
 BLAKE2s (golang.org_x_crypto_@v_v0.58.0.mod) = 34deec6c8a9316ddc981e1443c49e5aa1205f669c69fdf1e88648ce69ea3fafb
 SHA512 (golang.org_x_crypto_@v_v0.58.0.mod) = 5588f72c4cd9fb91ee3a1403bd104729c3f58ea0d106dff5c3f04d15e09e996ee261d478b5697669d24fb9cfc779731ad6e3da07c255a8992bcc05f11e329bb1
 Size (golang.org_x_crypto_@v_v0.58.0.mod) = 192 bytes
@@ -243,9 +243,9 @@ Size (gopkg.in_yaml.v3_@v_v3.0.0-20200313102051-9f266ea9e77c.mod) = 95 bytes
 BLAKE2s (gopkg.in_yaml.v3_@v_v3.0.1.mod) = 17da54ba1894b4653d4c1ab1ae6e9fe03928a96c69cdc8db6b6ea9e34d673991
 SHA512 (gopkg.in_yaml.v3_@v_v3.0.1.mod) = 307ca9123efc577ca04828996ee9d8edbb51794ccb4b8d9f169ba689e7276aa5f6ae106a04b22b7fab853ffacfebcbf74468b64eaefd57445864c1fbc77fad9d
 Size (gopkg.in_yaml.v3_@v_v3.0.1.mod) = 95 bytes
-BLAKE2s (miller-6.23.0.tar.gz) = eedc3c877d2c436d2015999b76337c435a6a50fc71fc356975be39ff0103fca2
-SHA512 (miller-6.23.0.tar.gz) = b226b403877106ac214910c37bd4643c80df11572f56b563c71473fe7718ad9004b12799a2e1443f123a4cadf8246d4bb908240ab6e08aea7f60beaff7e681b2
-Size (miller-6.23.0.tar.gz) = 12684268 bytes
+BLAKE2s (miller-6.23.1.tar.gz) = c56b0d892895715e10ac1858605313fc7ac7032334894013ca0b5a9d34c00768
+SHA512 (miller-6.23.1.tar.gz) = 8dc0cd2c9a9623c1662d6acdb657d1f300d83479be6a11ba0c0ae0fb55b319369c6d9cd918eda6f4fdd93704c7867e546f5273f0bcd915a4ff959b9b86911d11
+Size (miller-6.23.1.tar.gz) = 12693345 bytes
 BLAKE2s (pault.ag_go_debian_@v_v0.21.4.mod) = c49b05b6e1fffbd5b7d988cb06ae3683fc1d053ef821dfd1d0ee705b5356788e
 SHA512 (pault.ag_go_debian_@v_v0.21.4.mod) = a876610b5d22de7724f6012d96dd0b74c4dd55138f52f80a383bf74a95dcc092ff68696a2cac228a84827fcd01c52dbabc302e8edf75a2c38f2756e6abf460c4
 Size (pault.ag_go_debian_@v_v0.21.4.mod) = 384 bytes

@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.4 2026/11/23 18:24:56 drixter Exp $
+# $NetBSD: go-modules.mk,v 1.5 2026/11/28 19:47:11 drixter Exp $
 
 GO_MODULE_FILES+=	github.com/!proton!mail/go-crypto/@v/v1.5.2.mod
 GO_MODULE_FILES+=	github.com/!proton!mail/go-crypto/@v/v1.5.2.zip
@@ -26,8 +26,8 @@ GO_MODULE_FILES+=	github.com/johnkerl/pgpg/go/@v/v1.0.0.mod
 GO_MODULE_FILES+=	github.com/johnkerl/pgpg/go/@v/v1.0.0.zip
 GO_MODULE_FILES+=	github.com/kballard/go-shellquote/@v/v0.0.0-20180428030007-95032a82bc51.mod
 GO_MODULE_FILES+=	github.com/kballard/go-shellquote/@v/v0.0.0-20180428030007-95032a82bc51.zip
-GO_MODULE_FILES+=	github.com/klauspost/compress/@v/v1.20.4.mod
-GO_MODULE_FILES+=	github.com/klauspost/compress/@v/v1.20.4.zip
+GO_MODULE_FILES+=	github.com/klauspost/compress/@v/v1.20.5.mod
+GO_MODULE_FILES+=	github.com/klauspost/compress/@v/v1.20.5.zip
 GO_MODULE_FILES+=	github.com/kshedden/dstream/@v/v0.0.0-20190512025041-c4c410631beb.mod
 GO_MODULE_FILES+=	github.com/kshedden/dstream/@v/v0.0.0-20190512025041-c4c410631beb.zip
 GO_MODULE_FILES+=	github.com/kshedden/statmodel/@v/v0.0.0-20210519035403-ee97d3e48df1.mod
@@ -57,8 +57,8 @@ GO_MODULE_FILES+=	github.com/stretchr/testify/@v/v1.7.1.mod
 GO_MODULE_FILES+=	github.com/stretchr/testify/@v/v1.8.0.mod
 GO_MODULE_FILES+=	github.com/yosida95/uritemplate/v3/@v/v3.0.2.mod
 GO_MODULE_FILES+=	github.com/yosida95/uritemplate/v3/@v/v3.0.2.zip
-GO_MODULE_FILES+=	go.yaml.in/yaml/v3/@v/v3.0.5.mod
-GO_MODULE_FILES+=	go.yaml.in/yaml/v3/@v/v3.0.5.zip
+GO_MODULE_FILES+=	go.yaml.in/yaml/v3/@v/v3.0.6.mod
+GO_MODULE_FILES+=	go.yaml.in/yaml/v3/@v/v3.0.6.zip
 GO_MODULE_FILES+=	golang.org/x/crypto/@v/v0.58.0.mod
 GO_MODULE_FILES+=	golang.org/x/crypto/@v/v0.58.0.zip
 GO_MODULE_FILES+=	golang.org/x/oauth2/@v/v0.35.0.mod
