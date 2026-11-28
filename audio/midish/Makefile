@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2025/11/30 09:27:00 vins Exp $
+# $NetBSD: Makefile,v 1.4 2026/11/28 18:07:38 vins Exp $
 
-DISTNAME=	midish-1.4.1
+DISTNAME=	midish-1.5.0
 CATEGORIES=	audio
 MASTER_SITES=	https://midish.org/
 
