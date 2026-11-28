@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8482 2026/11/28 21:07:05 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8483 2026/11/28 22:04:45 morr Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12550,3 +12550,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated audio/eflite to 0.0.0.91 [wiz 2026-11-28]
 	Updated audio/yasr to 0.0.0.156 [wiz 2026-11-28]
 	Updated www/elinks to 0.20.0 [wiz 2026-11-28]
+	Updated editors/vim-share to 9.2.1421 [morr 2026-11-28]
