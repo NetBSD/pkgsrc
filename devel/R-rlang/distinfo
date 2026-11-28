@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/05/21 13:29:27 mef Exp $
+$NetBSD: distinfo,v 1.21 2026/11/28 13:24:30 mef Exp $
 
-BLAKE2s (R/rlang_1.2.0.tar.gz) = 26f08b2f579a2f8495186b16bd4e4306b7dca55acdf6a699b8a85aec6804a301
-SHA512 (R/rlang_1.2.0.tar.gz) = 42b9230fb95502496c22709054008284809013f64db200df61984551883576c25bd5b0535480dd5a2a96c86441c77e231c3e8a62162746140b5441b81b1422ba
-Size (R/rlang_1.2.0.tar.gz) = 780860 bytes
+BLAKE2s (R/rlang_1.3.0.tar.gz) = f638d6330d0c97592ed4c775b04e0e4d16cfaa7941c9b84ddc8ad07f71e4116f
+SHA512 (R/rlang_1.3.0.tar.gz) = 04c7a0eb3ce8660b731361202ab9b97d2c29db5143c001fca6876153f7572deb8c707c92aae39db91f2f344324cbdc1bc98c96f8e2c63c33c1fa40a464aefd59
+Size (R/rlang_1.3.0.tar.gz) = 784080 bytes

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.20 2026/05/21 13:29:27 mef Exp $
+# $NetBSD: Makefile,v 1.21 2026/11/28 13:24:30 mef Exp $
 
 R_PKGNAME=	rlang
-R_PKGVER=	1.2.0
+R_PKGVER=	1.3.0
 CATEGORIES=	devel
 
 MAINTAINER=	minskim@NetBSD.org
