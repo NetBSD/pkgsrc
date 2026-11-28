@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.12 2025/01/12 14:12:10 mef Exp $
+# $NetBSD: Makefile,v 1.13 2026/11/28 13:11:58 mef Exp $
 
 R_PKGNAME=	withr
-R_PKGVER=	3.0.2
+R_PKGVER=	3.0.3
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
