@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.1 2024/02/25 22:00:09 wiz Exp $
+# $NetBSD: Makefile,v 1.2 2026/11/28 21:02:02 wiz Exp $
 
-COMMITS=	86
+COMMITS=	91
 DISTNAME=	eflite-0.0.0.${COMMITS}
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mgorse/}
-GITHUB_TAG=	21b950b64c268626351f98625fa1344b37881f1a
+GITHUB_TAG=	9cd004236fdc3cfcd0a7a8c8acb322e84595514c
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/mgorse/eflite
