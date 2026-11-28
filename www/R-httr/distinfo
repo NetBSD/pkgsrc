@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2024/12/31 05:55:06 mef Exp $
+$NetBSD: distinfo,v 1.7 2026/11/28 13:41:07 mef Exp $
 
-BLAKE2s (R/httr_1.4.7.tar.gz) = d0ddcfbfa436107edf203040ee8d2cf94661f0b2bad2614549f2a16dd4b841fc
-SHA512 (R/httr_1.4.7.tar.gz) = 0769b4fff9a0d33cde5de63cbadc9c3f01c68a84848b271724510443b23df5a1c20d8f31a28cc37e25d04bb508e0ac7be4705f930d6ae873383da3f9f87cef63
-Size (R/httr_1.4.7.tar.gz) = 118500 bytes
+BLAKE2s (R/httr_1.4.9.tar.gz) = dec1db3e70fc6b4406e71e40083c797b6e2938d4773a16ae0c9f21499ebdac4d
+SHA512 (R/httr_1.4.9.tar.gz) = 088203536c1b8d4883881609253c4d20d2a031bfe59a666a00d963a6f3eadf12d0121264109790b74bf93b6f7d1615e0f943a7fdf59e204c192122759e9e4e16
+Size (R/httr_1.4.9.tar.gz) = 113805 bytes
