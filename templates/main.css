@@ -1,4 +1,4 @@
-/* $NetBSD: main.css,v 1.13 2021/04/21 10:17:16 nia Exp $ */
+/* $NetBSD: main.css,v 1.14 2026/11/28 14:01:36 nia Exp $ */
 
 body {
 	font-family: sans-serif;
@@ -114,3 +114,28 @@ th {
 	}
 }
 
+/* dark mode overrides */
+@media (prefers-color-scheme: dark) {
+	body {
+		color: #eee;
+		background-color: #04161f;
+	}
+
+	pre {
+		background-color: black;
+	}
+
+	a:link {
+		color: #f26711;
+	}
+
+	a:visited {
+		color: #bc7b7b;
+	}
+
+	.search-box input {
+		color: #fff;
+		background-color: #000;
+	}
+}
+/* end dark mode */
