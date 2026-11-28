@@ -1,9 +1,8 @@
-$NetBSD: distinfo,v 1.38 2025/11/13 23:18:47 leot Exp $
+$NetBSD: distinfo,v 1.39 2026/11/28 21:06:56 wiz Exp $
 
-BLAKE2s (elinks-0.18.0.tar.xz) = 65d0190de47ff7953789b90b861cf45ac50c6a9e858560b4f3c5078aea56a124
-SHA512 (elinks-0.18.0.tar.xz) = e0ff737e06d4b591d362257b9a375b938f9d6222cf6ee4df2065c7b47f883a5eacf76dabae8fc7c0b32cf9b7df56267752217d6999b0ae24c2482763b5b0ccb9
-Size (elinks-0.18.0.tar.xz) = 2078656 bytes
-SHA1 (patch-meson.build) = 11a16613cef254e8e179e844bb302f98ce925e2d
-SHA1 (patch-src_js_quickjs.h) = ea31a77b00bd1740b64e8de1bbc4c8a27830bb89
-SHA1 (patch-src_terminal_sixel.c) = 330bf0c751f1b37944be6afd7b022782411224ec
-SHA1 (patch-src_util_memory.c) = dc390442f65d7cee70d28d6a6cba5ee0981eb83a
+BLAKE2s (elinks-0.20.0.tar.xz) = dd22e871a15d3287aecefdbc2145034a204e1770052821e42b994ee4dc00167f
+SHA512 (elinks-0.20.0.tar.xz) = a1ad2e94c73f20f7bbed6b47634d7c3b2343bd2e7a13a0563f701711724cae08a4906cc3adc24000742287a1653468ab3edd82db7708d3e5a336889a326dda44
+Size (elinks-0.20.0.tar.xz) = 2220344 bytes
+SHA1 (patch-src_js_quickjs_heartbeat.c) = 14572dea0536af6da33a202f8195f5f1857e5955
+SHA1 (patch-src_js_quickjs_heartbeat.h) = 2542f51c60eee7dd96c00b34c1bab78e1fdae6ed
+SHA1 (patch-src_util_memory.c) = 4d0c89ff99ca3a46c496b1a4e196c3f71d10335e

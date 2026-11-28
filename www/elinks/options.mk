@@ -1,13 +1,13 @@
-# $NetBSD: options.mk,v 1.21 2025/02/07 16:18:14 pho Exp $
+# $NetBSD: options.mk,v 1.22 2026/11/28 21:06:56 wiz Exp $
 
 PKG_OPTIONS_VAR=		PKG_OPTIONS.elinks
 PKG_SUPPORTED_OPTIONS=		cgi elinks-exmode gssapi nls samba terminfo x11
 PKG_OPTIONS_OPTIONAL_GROUPS=	js tls
-PKG_OPTIONS_GROUP.js=		mujs quickjs spidermonkey
+PKG_OPTIONS_GROUP.js=		mujs quickjs-ng spidermonkey
 PKG_OPTIONS_GROUP.tls=		gnutls openssl
-# spidermonkey (mozjs) runs faster than quickjs, but it's less portable
+# spidermonkey (mozjs) runs faster than quickjs-ng, but it's less portable
 # because it uses Rust. The default should be a portable interpreter.
-PKG_SUGGESTED_OPTIONS=		nls terminfo quickjs gnutls
+PKG_SUGGESTED_OPTIONS=		nls terminfo quickjs-ng gnutls
 
 .include "../../mk/bsd.options.mk"
 
@@ -83,9 +83,9 @@ MESON_ARGS+=	-Dmujs=true
 .  include "../../lang/mujs/buildlink3.mk"
 .  include "../../databases/sqlite3/buildlink3.mk"
 
-.elif !empty(PKG_OPTIONS:Mquickjs)
+.elif !empty(PKG_OPTIONS:Mquickjs-ng)
 MESON_ARGS+=	-Dquickjs=true
-.  include "../../lang/quickjs/buildlink3.mk"
+.  include "../../lang/quickjs-ng/buildlink3.mk"
 .  include "../../databases/sqlite3/buildlink3.mk"
 
 .elif !empty(PKG_OPTIONS:Mspidermonkey)
