@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.86 2026/11/11 11:56:09 wiz Exp $
+# $NetBSD: Makefile,v 1.87 2026/11/28 14:26:11 vins Exp $
 
-DISTNAME=	fvwm3-1.1.4
-PKGREVISION=	21
+DISTNAME=	fvwm3-1.1.5
 CATEGORIES=	wm x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fvwmorg/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}
@@ -43,7 +42,6 @@ LDFLAGS.SunOS+=		-lsocket
 
 MESON_ARGS+=	--sysconfdir=${PKG_SYSCONFBASEDIR}/fvwm
 MESON_ARGS+=	--localedir=${PKGLOCALEDIR}/locale
-MESON_ARGS+=	-Dreadline=enabled				# required by FvwmConsole
 MESON_ARGS+=	-Dgolang=disabled				# handled locally by options.mk
 MESON_ARGS+=	-Dnls=enabled
 # otherwise we get installed scripts that point to the tools directory
@@ -69,9 +67,5 @@ BUILDLINK_API_DEPENDS.libevent+=	libevent>=2.0
 .include "../../x11/libXpm/buildlink3.mk"
 .include "../../x11/libXt/buildlink3.mk"
 .include "../../mk/readline.buildlink3.mk"
-.if ${READLINE_TYPE} == "editline"
-MESON_ARGS+=    -Dreadline_lib=${BUILDLINK_PREFIX.editline}/lib
-.else
-MESON_ARGS+=    -Dreadline_lib=${BUILDLINK_PREFIX.readline}/lib
-.endif
+
 .include "../../mk/bsd.pkg.mk"

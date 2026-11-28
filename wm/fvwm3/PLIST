@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.11 2025/11/15 08:33:54 vins Exp $
+@comment $NetBSD: PLIST,v 1.12 2026/11/28 14:26:11 vins Exp $
 bin/FvwmCommand
 ${PLIST.go}bin/FvwmPrompt
 bin/fvwm-convert-2.6
@@ -12,9 +12,6 @@ libexec/fvwm3/${PKGVERSION}/FvwmAnimate
 libexec/fvwm3/${PKGVERSION}/FvwmAuto
 libexec/fvwm3/${PKGVERSION}/FvwmBacker
 libexec/fvwm3/${PKGVERSION}/FvwmButtons
-libexec/fvwm3/${PKGVERSION}/FvwmCommandS
-libexec/fvwm3/${PKGVERSION}/FvwmConsole
-libexec/fvwm3/${PKGVERSION}/FvwmConsoleC
 libexec/fvwm3/${PKGVERSION}/FvwmEvent
 libexec/fvwm3/${PKGVERSION}/FvwmForm
 libexec/fvwm3/${PKGVERSION}/FvwmIconMan
@@ -30,7 +27,6 @@ ${PLIST.doc}man/man1/FvwmAuto.1
 ${PLIST.doc}man/man1/FvwmBacker.1
 ${PLIST.doc}man/man1/FvwmButtons.1
 ${PLIST.doc}man/man1/FvwmCommand.1
-${PLIST.doc}man/man1/FvwmConsole.1
 ${PLIST.doc}man/man1/FvwmEvent.1
 ${PLIST.doc}man/man1/FvwmForm.1
 ${PLIST.doc}man/man1/FvwmIconMan.1
@@ -131,6 +127,7 @@ ${PKGLOCALEDIR}/locale/da/LC_MESSAGES/fvwm3.mo
 ${PKGLOCALEDIR}/locale/de/LC_MESSAGES/fvwm3.mo
 ${PKGLOCALEDIR}/locale/es/LC_MESSAGES/fvwm3.mo
 ${PKGLOCALEDIR}/locale/fr/LC_MESSAGES/fvwm3.mo
+${PKGLOCALEDIR}/locale/ka/LC_MESSAGES/fvwm3.mo
 ${PKGLOCALEDIR}/locale/uk/LC_MESSAGES/fvwm3.mo
 ${PKGLOCALEDIR}/locale/ru/LC_MESSAGES/fvwm3.mo
 ${PKGLOCALEDIR}/locale/sv_SE/LC_MESSAGES/fvwm3.mo

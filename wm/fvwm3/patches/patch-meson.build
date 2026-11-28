@@ -1,9 +1,9 @@
-$NetBSD: patch-meson.build,v 1.6 2025/09/08 07:05:27 vins Exp $
+$NetBSD: patch-meson.build,v 1.7 2026/11/28 14:26:11 vins Exp $
 
 * Prevent reference to build directory in perl scripts.
-* Fix detection of readline and asciidoctor.
+* Fix detection of asciidoctor.
 
---- meson.build.orig	2025-06-01 13:59:03.000000000 +0000
+--- meson.build.orig	2026-06-27 21:34:27.000000000 +0000
 +++ meson.build
 @@ -212,7 +212,7 @@ else
  endif
@@ -14,37 +14,7 @@ $NetBSD: patch-meson.build,v 1.6 2025/09/08 07:05:27 vins Exp $
  
  golang = find_program('go', required: get_option('golang'))
  if golang.found()
-@@ -226,19 +226,30 @@ if golang.found()
-     endif
- else
-     # the readline dependency is only required for FvwmConsole so let's only check for it if we're not building FvwmPrompt
--    readline = dependency('readline', required: get_option('readline'))
--    if readline.found()
--        all_found_deps += readline
--        conf.set10('HAVE_READLINE', true)
--        # Check for append_history to determine if we have GNU readline
--        if cc.has_function('append_history', dependencies: readline)
--            conf.set10('HAVE_GNU_READLINE', true)
-+    readline = cc.find_library(
-+		'edit', 
-+		dirs: get_option('readline_lib'), 
-+		has_headers: 'readline/readline.h',
-+		required: false)
-+    if readline.found() == false
-+	readline = cc.find_library(
-+		    'readline', 
-+		    dirs: get_option('readline_lib'),
-+		    has_headers: 'readline/readline.h', 
-+		    required: get_option('readline'))
-+	if readline.found()
-+	    all_found_deps += readline
-+	    conf.set10('HAVE_READLINE', true)
-+	    # Check for append_history to determine if we have GNU readline
-+            if cc.has_function('append_history', dependencies: readline)
-+		conf.set10('HAVE_GNU_READLINE', true)
-+	    endif
-         endif
-     endif
+@@ -227,7 +227,7 @@ if golang.found()
  endif
  
  # Sed is used for substitution in several configure_file calls
@@ -53,7 +23,7 @@ $NetBSD: patch-meson.build,v 1.6 2025/09/08 07:05:27 vins Exp $
  
  # Optional dependencies
  # Tip: 'Feature' types always report 'not found' if disabled
-@@ -403,7 +414,7 @@ endforeach
+@@ -392,7 +392,7 @@ endforeach
  build_docs = false
  if get_option('htmldoc') or get_option('mandoc')
      build_docs = true
