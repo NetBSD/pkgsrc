@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8466 2026/11/28 13:24:44 mef Exp $
+$NetBSD: CHANGES-2026,v 1.8467 2026/11/28 13:41:16 mef Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12534,3 +12534,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated geography/py-gnssutils to 1.3.2 [gdt 2026-11-28]
 	Updated devel/R-withr to 3.0.3 [makoto 2026-11-28]
 	Updated devel/R-rlang to 1.3.0 [makoto 2026-11-28]
+	Updated www/R-httr to 1.4.9 [makoto 2026-11-28]
