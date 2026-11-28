@@ -1,18 +1,18 @@
-$NetBSD: patch-yasr_yasr.h,v 1.1 2024/03/11 07:52:38 wiz Exp $
+$NetBSD: patch-yasr_yasr.h,v 1.2 2026/11/28 21:04:18 wiz Exp $
 
 Remove size of array declarations defined elsewhere
 
---- yasr/yasr.h.orig	2023-04-08 21:22:57.000000000 +0000
+--- yasr/yasr.h.orig	2026-08-05 17:05:38.000000000 +0000
 +++ yasr/yasr.h
-@@ -128,6 +128,7 @@ enum mpunct
+@@ -127,6 +127,7 @@ enum mpunct
+ };
  
  #define OPT_STR_SIZE 256
- 
 +#define TTS_BUF_SIZE 256
+ 
  typedef struct Tts Tts;
  struct Tts
- {
-@@ -140,7 +141,7 @@ struct Tts
+@@ -142,7 +143,7 @@ struct Tts
    int obufhead, obuflen, obuftail;
    int oflag;			/* set to 1 every time tts_send is called */
    int outlen;
@@ -21,7 +21,7 @@ Remove size of array declarations defined elsewhere
    int synth;
    pid_t pid;
    char port[OPT_STR_SIZE];
-@@ -304,11 +305,11 @@ extern int cl_synthport;
+@@ -313,11 +314,11 @@ extern char *conffile;
  extern Opt opt[];
  extern int synthopt;
  extern char *conffile;
@@ -35,5 +35,5 @@ Remove size of array declarations defined elsewhere
 +extern char usershell[];
 +extern char ttsbuf[];
  extern Voices voices;
- extern int special;
+ extern int sw_top, sw_left, sw_bottom, sw_right;
  extern char charmap[];

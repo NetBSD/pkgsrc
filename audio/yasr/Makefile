@@ -1,16 +1,15 @@
-# $NetBSD: Makefile,v 1.5 2026/09/29 06:03:59 wiz Exp $
+# $NetBSD: Makefile,v 1.6 2026/11/28 21:04:18 wiz Exp $
 
-COMMITS=	144
+COMMITS=	156
 DISTNAME=	yasr-0.0.0.${COMMITS}
-PKGREVISION=	4
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mgorse/}
-GITHUB_TAG=	f60db19350542e6f4b7d268a310b9f2b9f3076c0
+GITHUB_TAG=	4b1799010f0453d822e1d246ef06f5ca204c6bdc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/mgorse/yasr
 COMMENT=	Lightweight and portable screen reader
-LICENSE=	gnu-gpl-v2
+LICENSE=	gnu-lgpl-v2.1
 
 USE_LANGUAGES=	c
 USE_TOOLS=	pkg-config msgfmt xgettext

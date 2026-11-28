@@ -1,12 +1,12 @@
-$NetBSD: patch-yasr_tts.c,v 1.1 2024/03/11 07:52:38 wiz Exp $
+$NetBSD: patch-yasr_tts.c,v 1.2 2026/11/28 21:04:18 wiz Exp $
 
 Remove non-portable use of WCHAR_T in iconv code.
 Fix comment's alignment.
 
---- yasr/tts.c.orig	2023-04-08 21:22:57.000000000 +0000
+--- yasr/tts.c.orig	2026-08-05 17:05:38.000000000 +0000
 +++ yasr/tts.c
-@@ -53,7 +53,8 @@ static Tts_synth synth[] = {
-   {NULL, NULL, "CANCEL SELF\r\n", NULL, NULL, FALSE, "", "quit\r\n"},
+@@ -55,7 +55,8 @@ static Tts_synth synth[] = {
+   {NULL, NULL, NULL, NULL, NULL, FALSE, NULL, NULL},
  };
  
 -static char *dict[256];
@@ -15,7 +15,7 @@ Fix comment's alignment.
  static int tts_flushed = 0;
  
  
-@@ -67,9 +68,7 @@ dict_read (char *buf)
+@@ -69,9 +70,7 @@ dict_read (char *buf)
    {
      c = strtol (buf, &p, 0);
      if (c > 255)
@@ -25,7 +25,7 @@ Fix comment's alignment.
      p++;
    }
    else
-@@ -88,20 +87,14 @@ dict_write (FILE * fp)
+@@ -90,20 +89,14 @@ dict_write (FILE * fp)
  {
    int i;
  
@@ -36,18 +36,20 @@ Fix comment's alignment.
      {
        if (i > 31 && i < 127 && i != 35 && i != 91)
 -      {
- 	(void) fprintf (fp, "%c=%s\n", i, dict[i]);
+-	(void) fprintf (fp, "%c=%s\n", i, dict[i]);
 -      }
++        (void) fprintf (fp, "%c=%s\n", i, dict[i]);
        else
 -      {
- 	(void) fprintf (fp, "0x%.2x=%s\n", i, dict[i]);
+-	(void) fprintf (fp, "0x%.2x=%s\n", i, dict[i]);
 -      }
++        (void) fprintf (fp, "0x%.2x=%s\n", i, dict[i]);
      }
 -  }
  }
  
  
-@@ -111,9 +104,7 @@ void
+@@ -113,9 +106,7 @@ tts_flush ()
  tts_flush ()
  {
    if (tts.outlen)
@@ -57,7 +59,7 @@ Fix comment's alignment.
  
    tts.outlen = 0;
  
-@@ -128,9 +119,7 @@ tts_wait (int usecs)
+@@ -130,9 +121,7 @@ tts_wait (int usecs)
    if (usecs != -1 && !readable (tts.fd, usecs))
      return;
    while (readable (tts.fd, 0))
@@ -67,7 +69,7 @@ Fix comment's alignment.
  }
  #endif
  
-@@ -140,9 +129,7 @@ tts_silence ()
+@@ -142,9 +131,7 @@ tts_silence ()
    char tmp[1] = { 0 };
  
    if (tts_flushed)
@@ -77,7 +79,7 @@ Fix comment's alignment.
    tts.obufhead = tts.obuftail = tts.flood = 0;
  #ifdef ENABLE_SPEECHD
    if (tts.synth == TTS_SPEECHD)
-@@ -200,17 +187,13 @@ tts_obufout (int x)
+@@ -209,17 +196,13 @@ tts_obufout (int x)
    int oldoflag;
  
    if (!tts.flood)
@@ -95,7 +97,7 @@ Fix comment's alignment.
      len2 = write (tts.fd, tts.obuf + tts.obufhead, len);
  #ifdef TTSLOG
      (void) write (ofd, tts.obuf + tts.obufhead, len2);
-@@ -225,9 +208,7 @@ tts_obufout (int x)
+@@ -234,9 +217,7 @@ tts_obufout (int x)
        return;
      }
      while (tts.obufhead < tts.obuftail && !tts.obuf[tts.obufhead])
@@ -105,7 +107,7 @@ Fix comment's alignment.
    }
    tts.flood = 0;
    tts.oflag = oldoflag;
-@@ -242,9 +223,7 @@ tts_addbuf (char *buf, int len, int len2
+@@ -251,9 +232,7 @@ tts_addbuf (char *buf, int len, int len2)
  
    tts.flood = 1;
    if (len2 == -1)
@@ -115,7 +117,7 @@ Fix comment's alignment.
    else
    {
      ptr = buf + len2;
-@@ -258,9 +237,7 @@ tts_addbuf (char *buf, int len, int len2
+@@ -267,9 +246,7 @@ tts_addbuf (char *buf, int len, int len2)
        tts.obuf = realloc (tts.obuf, tts.obuflen);
      }
      else
@@ -125,7 +127,7 @@ Fix comment's alignment.
    }
    (void) memcpy (tts.obuf + tts.obuftail, ptr, len);
    tts.obuftail += len;
-@@ -276,13 +253,9 @@ tts_send (char *buf, int len)
+@@ -285,13 +262,9 @@ tts_send (char *buf, int len)
    int len2;
  
    if (!len)
@@ -139,7 +141,7 @@ Fix comment's alignment.
  #ifndef SILENT
    if (!tts.flood)
    {
-@@ -293,9 +266,7 @@ tts_send (char *buf, int len)
+@@ -302,9 +275,7 @@ tts_send (char *buf, int len)
  #endif
  
      if (len2 < len)
@@ -149,7 +151,7 @@ Fix comment's alignment.
    }
    else
      tts_addbuf (buf, len, 0);
-@@ -315,10 +286,8 @@ unspeakable (unsigned char ch)
+@@ -327,10 +298,8 @@ unspeakable (unsigned char ch)
    if (ch < 32)
      return 1;
    while (*p)
@@ -160,25 +162,148 @@ Fix comment's alignment.
    return (0);
  }
  
-@@ -412,7 +381,6 @@ tts_out_w (wchar_t *buf, int len)
-   char *p;
-   int i;
-   int xml = 0;			/* what's this? */
--
-   if (!len)
-     return;
-   if (tts.synth == TTS_SPEECHD)
-@@ -420,9 +388,7 @@ tts_out_w (wchar_t *buf, int len)
+@@ -438,26 +407,24 @@ tts_out_w (wchar_t *buf, int len)
      while (len > 0)
      {
        if (*buf < 0x80)
 -      {
- 	obuf[obo++] = *buf;
+-	obuf[obo++] = *buf;
 -      }
++        obuf[obo++] = *buf;
        else if (*buf < 0x800)
        {
- 	obuf[obo++] = 0xc0 | (*buf >> 6);
-@@ -514,9 +480,7 @@ tts_out_w (wchar_t *buf, int len)
+-	obuf[obo++] = 0xc0 | (*buf >> 6);
+-	obuf[obo++] = 0x80 | (*buf & 0x3f);
++        obuf[obo++] = 0xc0 | (*buf >> 6);
++        obuf[obo++] = 0x80 | (*buf & 0x3f);
+       }
+       else if (*buf < 0x10000)
+       {
+-	obuf[obo++] = 0xe0 | (*buf >> 12);
+-	obuf[obo++] = 0x80 | ((*buf >> 6) & 0x3f);
+-	obuf[obo++] = 0x80 | (*buf & 0x3f);
++        obuf[obo++] = 0xe0 | (*buf >> 12);
++        obuf[obo++] = 0x80 | ((*buf >> 6) & 0x3f);
++        obuf[obo++] = 0x80 | (*buf & 0x3f);
+       }
+       else
+-	obuf[obo++] = ' ';
++        obuf[obo++] = ' ';
+       if (obo >= 1020)
+       {
+-	tts_out ((unsigned char *) obuf, obo);
+-	obo = 0;
++        tts_out ((unsigned char *) obuf, obo);
++        obo = 0;
+       }
+       buf++;
+       len--;
+@@ -478,63 +445,61 @@ tts_out_w (wchar_t *buf, int len)
+       p++;
+       for (i = 0; i < len; i++)
+       {
+-	if (buf[i] > 255 || unspeakable ((unsigned char) buf[i]))
+-	{
+-	  if (obo > 0 && obuf[obo - 1] != ' ')
+-	  {
+-	    obuf[obo++] = ' ';
+-	    tts_send (obuf, obo);
+-	    obo = 0;
+-	  }
+-	  else if (buf[i] < 256 && dict[buf[i]])
+-	  {
+-	    (void) strcpy (obuf + obo, dict[buf[i]]);
+-	    obo = strlen (obuf);
+-	  }
+-	  obuf[obo++] = 32;
+-	}
+-	else if (xml)
+-	{
+-	  switch (buf[i])
+-	  {
+-	    /* For some reason, &lt; does not work for me with Voxeo */
+-	  case '<':
+-	    strcpy (obuf + obo, " less than ");
+-	    obo += 11;
+-	    break;
+-	  case '>':
+-	    strcpy (obuf + obo, "&gt;");
+-	    obo += 4;
+-	    break;
+-	  case '&':
+-	    strcpy (obuf + obo, "&amp;");
+-	    obo += 5;
+-	    break;
+-	  default:
+-	    obuf[obo++] = buf[i];
+-	    break;
+-	  }
+-	}
+-	else
+-	{
+-	  if (ui.split_caps && i > 0 && iswlower (buf[i - 1])
+-	      && iswupper (buf[i]))
+-	  {
+-	    obuf[obo++] = ' ';
+-	  }
+-	  obuf[obo++] = buf[i];
+-	}
+-	if (obo > (sizeof (obuf) / sizeof (obuf[0])) - 6)
+-	{
+-	  tts_send (obuf, obo);
+-	  obo = 0;
+-	}
++        if (buf[i] > 255 || unspeakable ((unsigned char) buf[i]))
++        {
++          if (obo > 0 && obuf[obo - 1] != ' ')
++          {
++            obuf[obo++] = ' ';
++            tts_send (obuf, obo);
++            obo = 0;
++          }
++          else if (buf[i] < 256 && dict[buf[i]])
++          {
++            (void) strcpy (obuf + obo, dict[buf[i]]);
++            obo = strlen (obuf);
++          }
++          obuf[obo++] = 32;
++        }
++        else if (xml)
++        {
++          switch (buf[i])
++          {
++            /* For some reason, &lt; does not work for me with Voxeo */
++          case '<':
++            strcpy (obuf + obo, " less than ");
++            obo += 11;
++            break;
++          case '>':
++            strcpy (obuf + obo, "&gt;");
++            obo += 4;
++            break;
++          case '&':
++            strcpy (obuf + obo, "&amp;");
++            obo += 5;
++            break;
++          default:
++            obuf[obo++] = buf[i];
++            break;
++          }
++        }
++        else
++        {
++          if (ui.split_caps && i > 0 && iswlower (buf[i - 1])
++              && iswupper (buf[i]))
++          {
++            obuf[obo++] = ' ';
++          }
++          obuf[obo++] = buf[i];
++        }
++        if (obo > (sizeof (obuf) / sizeof (obuf[0])) - 6)
++        {
++          tts_send (obuf, obo);
++          obo = 0;
++        }
        }
      }
      else
@@ -188,27 +313,17 @@ Fix comment's alignment.
      p++;
    }
    tts_send (obuf, obo);
-@@ -619,9 +583,7 @@ tts_out (unsigned char *buf, int len)
-       }
-     }
-     else
--    {
-       obuf[obo++] = *p;
--    }
-     p++;
-   }
-   tts_send (obuf, obo);
-@@ -656,9 +618,7 @@ tts_saychar (wchar_t ch)
-   char buf[8];
+@@ -678,9 +643,7 @@ tts_saychar (wchar_t ch)
+ #endif
  
    if (!ch)
 -  {
      ch = 32;
 -  }
-   if (tts.synth == TTS_SPEECHD)
+   if (tts.synth == TTS_SPEECHD || tts.synth == TTS_MAC)
    {
- #ifdef ENABLE_SPEECHD
-@@ -674,21 +634,22 @@ tts_saychar (wchar_t ch)
+ #if defined(ENABLE_SPEECHD) || defined(__APPLE__)
+@@ -700,21 +663,22 @@ tts_saychar (wchar_t ch)
        tts_printf_ll ("CHAR %c\r\n", ch);
  #else
      else if (ch < 0x80)
@@ -224,21 +339,22 @@ Fix comment's alignment.
 -      cd = iconv_open ("UTF-8", "WCHAR_T");
 +      cd = iconv_open ("UTF-8", nl_langinfo (CODESET));
        if (cd == (iconv_t) - 1)
- 	return;
+-	return;
 -      l1 = sizeof (wchar_t);
 -      l2 = 7;
 -      cin = (char *) &ch;
++        return;
 +      l1 = wctomb (tmpbuf, ch);
 +      if (l1 == -1)
-+	return;
++        return;
 +      l2 = sizeof (buf) - 1;
 +      cin = tmpbuf;
        cout = buf;
-+      
++
        iconv (cd, &cin, &l1, &cout, &l2);
        iconv_close (cd);
        *cout = 0;
-@@ -704,7 +665,8 @@ tts_saychar (wchar_t ch)
+@@ -730,7 +694,8 @@ tts_saychar (wchar_t ch)
      return;
    }
    if (!synth[tts.synth].charoff)
@@ -248,7 +364,7 @@ Fix comment's alignment.
      (void) sprintf (ttsbuf, synth[tts.synth].charon, ch);
      tts_send (ttsbuf, strlen (ttsbuf));
      return;
-@@ -725,9 +687,7 @@ tts_saychar (wchar_t ch)
+@@ -751,9 +716,7 @@ tts_saychar (wchar_t ch)
    ttsbuf[0] = ch;
    tts_send (ttsbuf, 1);
    if (synth[tts.synth].saychar_needs_flush)
@@ -258,7 +374,7 @@ Fix comment's alignment.
    while (j)
    {
      j -= 2;
-@@ -887,9 +847,7 @@ tts_init (int first_call)
+@@ -913,9 +876,7 @@ tts_init (int first_call)
  #ifdef TTSLOG
    ofd = open ("tts.log", O_WRONLY | O_CREAT);
    if (ofd == -1)
@@ -268,7 +384,7 @@ Fix comment's alignment.
  #endif
  
  #ifdef ENABLE_SPEECHD
-@@ -920,17 +878,11 @@ tts_init (int first_call)
+@@ -954,17 +915,11 @@ tts_init (int first_call)
    else if (tts.port[0] != '|')
    {
      if (tts.synth == TTS_DECTALK)
@@ -286,29 +402,32 @@ Fix comment's alignment.
      if (tts.fd == -1)
      {
        perror ("tts");
-@@ -958,21 +910,15 @@ tts_init (int first_call)
+@@ -992,21 +947,15 @@ tts_init (int first_call)
      (void) strcpy (buf, tts.port + 1);
      arg[i = 0] = strtok (buf, " ");
      while (i < 7)
 -    {
        if (!(arg[++i] = strtok (NULL, " ")))
 -      {
- 	break;
+-	break;
 -      }
 -    }
++        break;
  
      if (first_call)
 -    {
        if (openpty (&tts.fd, &tts.fd_slave, NULL, NULL, NULL) == -1)
        {
- 	perror ("openpty");
- 	exit (1);
+-	perror ("openpty");
+-	exit (1);
++        perror ("openpty");
++        exit (1);
        }
 -    }
  
      if (!(tts.pid = fork ()))
      {
-@@ -989,9 +935,7 @@ tts_init (int first_call)
+@@ -1023,9 +972,7 @@ tts_init (int first_call)
      }
      (void) usleep (10000);
      if (tts.pid == -1)
@@ -318,7 +437,7 @@ Fix comment's alignment.
    }
    if (tts.synth == TTS_SPEECHD)
    {
-@@ -1043,10 +987,8 @@ void
+@@ -1077,10 +1024,8 @@ tts_addchr (wchar_t ch)
  tts_addchr (wchar_t ch)
  {
    tts.buf[tts.outlen++] = ch;
@@ -330,7 +449,7 @@ Fix comment's alignment.
  }
  
  
-@@ -1065,9 +1007,7 @@ tts_initsynth (int *argp)
+@@ -1099,9 +1044,7 @@ tts_initsynth (int *argp)
      }
    }
    if (!ui.silent)
@@ -340,7 +459,7 @@ Fix comment's alignment.
  }
  
  
-@@ -1078,9 +1018,7 @@ tts_reinit (int *argp)
+@@ -1112,9 +1055,7 @@ tts_reinit (int *argp)
    int pid = tts.pid;
  
    if (pid == 0)
@@ -350,7 +469,7 @@ Fix comment's alignment.
  
    tts.reinit = 1;		/* Start reinit */
  
-@@ -1090,20 +1028,14 @@ tts_reinit (int *argp)
+@@ -1124,20 +1065,14 @@ tts_reinit (int *argp)
    if (kill (pid, SIGTERM) != 0)
    {
      if (errno == ESRCH)
