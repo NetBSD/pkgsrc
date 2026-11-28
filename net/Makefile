@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1681 2026/11/28 11:24:32 drixter Exp $
+# $NetBSD: Makefile,v 1.1682 2026/11/28 11:31:18 drixter Exp $
 #
 
 COMMENT=	Networking tools
@@ -917,6 +917,7 @@ SUBDIR+=	sendfile
 SUBDIR+=	ser
 SUBDIR+=	sharity-light
 SUBDIR+=	shibari
+SUBDIR+=	shuffledns
 SUBDIR+=	sipcalc
 SUBDIR+=	siproxd
 SUBDIR+=	sipsak
