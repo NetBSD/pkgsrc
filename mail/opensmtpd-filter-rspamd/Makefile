@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.38 2026/11/10 18:55:10 bsiegert Exp $
+# $NetBSD: Makefile,v 1.39 2026/11/28 17:07:04 vins Exp $
 
-DISTNAME=	filter-rspamd-0.1.8
+DISTNAME=	filter-rspamd-0.1.9
 PKGNAME=	${DISTNAME:S|^|opensmtpd-|}
-PKGREVISION=	35
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GITHUB:=poolpOrg/}
 GITHUB_PROJECT=	filter-rspamd
