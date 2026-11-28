@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.3 2022/04/30 01:55:53 mef Exp $
+# $NetBSD: Makefile,v 1.4 2026/11/28 13:44:20 mef Exp $
 
 R_PKGNAME=	rex
-R_PKGVER=	1.2.1
+R_PKGVER=	1.2.2
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
