@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.175 2026/11/28 14:08:55 nia Exp $
+# $NetBSD: Makefile,v 1.176 2026/11/28 14:12:07 nia Exp $
 
 META_PACKAGE=	yes
 
@@ -24,6 +24,8 @@ DEPENDS+=	xfce4-wm-themes>=4.10.0:../../wm/xfce4-wm-themes
 DEPENDS+=	elementary-xfce-icon-theme>=0.21:../../graphics/elementary-xfce-icon-theme
 DEPENDS+=	gnome-themes-standard>=3.20.2:../../graphics/gnome-themes-standard
 DEPENDS+=	xdg-utils-[0-9]*:../../misc/xdg-utils
+
+.include "../../mk/bsd.fast.prefs.mk"
 
 # The xfce4 mixer was deprecated and replaced with pavucontrol, which
 # is PulseAudio-specific. On NetBSD, bring in a GTK mixer application
