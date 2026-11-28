@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2023/07/03 10:51:40 vins Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/11/28 17:49:44 vins Exp $
 include/md2.h
 include/md4.h
 include/md5.h
@@ -8,6 +8,7 @@ include/sha.h
 include/sha1.h
 include/sha2.h
 include/sha256.h
+include/sha3.h
 include/sha512.h
 lib/libmd.la
 lib/pkgconfig/libmd.pc
@@ -55,6 +56,15 @@ man/man3/SHA1Init.3
 man/man3/SHA1Pad.3
 man/man3/SHA1Transform.3
 man/man3/SHA1Update.3
+man/man3/SHA224Data.3
+man/man3/SHA224End.3
+man/man3/SHA224File.3
+man/man3/SHA224FileChunk.3
+man/man3/SHA224Final.3
+man/man3/SHA224Init.3
+man/man3/SHA224Pad.3
+man/man3/SHA224Transform.3
+man/man3/SHA224Update.3
 man/man3/SHA256Data.3
 man/man3/SHA256End.3
 man/man3/SHA256File.3
@@ -73,6 +83,19 @@ man/man3/SHA384Init.3
 man/man3/SHA384Pad.3
 man/man3/SHA384Transform.3
 man/man3/SHA384Update.3
+man/man3/SHA3_224_Final.3
+man/man3/SHA3_224_Init.3
+man/man3/SHA3_224_Update.3
+man/man3/SHA3_256_Final.3
+man/man3/SHA3_256_Init.3
+man/man3/SHA3_256_Update.3
+man/man3/SHA3_384_Final.3
+man/man3/SHA3_384_Init.3
+man/man3/SHA3_384_Update.3
+man/man3/SHA3_512_Final.3
+man/man3/SHA3_512_Init.3
+man/man3/SHA3_512_Update.3
+man/man3/SHA3_Selftest.3
 man/man3/SHA512Data.3
 man/man3/SHA512End.3
 man/man3/SHA512File.3
@@ -82,10 +105,27 @@ man/man3/SHA512Init.3
 man/man3/SHA512Pad.3
 man/man3/SHA512Transform.3
 man/man3/SHA512Update.3
+man/man3/SHA512_256Data.3
+man/man3/SHA512_256End.3
+man/man3/SHA512_256File.3
+man/man3/SHA512_256FileChunk.3
+man/man3/SHA512_256Final.3
+man/man3/SHA512_256Init.3
+man/man3/SHA512_256Pad.3
+man/man3/SHA512_256Transform.3
+man/man3/SHA512_256Update.3
+man/man3/SHAKE128_Final.3
+man/man3/SHAKE128_Init.3
+man/man3/SHAKE128_Update.3
+man/man3/SHAKE256_Final.3
+man/man3/SHAKE256_Init.3
+man/man3/SHAKE256_Update.3
 man/man3/md2.3
 man/man3/md4.3
 man/man3/md5.3
 man/man3/rmd160.3
 man/man3/sha1.3
 man/man3/sha2.3
+man/man3/sha3.3
+man/man3/shake.3
 man/man7/libmd.7

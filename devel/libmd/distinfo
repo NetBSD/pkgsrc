@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.2 2023/07/03 10:51:40 vins Exp $
+$NetBSD: distinfo,v 1.3 2026/11/28 17:49:44 vins Exp $
 
-BLAKE2s (libmd-1.1.0.tar.xz) = 57d74b77506f485e86b1dea1e58079080ba5e0d6985f74118eb5757661b677ba
-SHA512 (libmd-1.1.0.tar.xz) = 5d0da3337038e474fae7377bbc646d17214e72dc848a7aadc157f49333ce7b5ac1456e45d13674bd410ea08477c6115fc4282fed6c8e6a0bf63537a418c0df96
-Size (libmd-1.1.0.tar.xz) = 271228 bytes
+BLAKE2s (libmd-1.3.0.tar.xz) = 0dc5cd788c196c343ad13d7afbb64e5fdf4cf1732cedc91c22404872686a8f7c
+SHA512 (libmd-1.3.0.tar.xz) = bc09299855fe21030fd15fcbf3981105b7c2fd1bc84ad9737a54e593236509d2f5cbef97feb7ec59cd520fbb95793f78c627b120b65b48ba4967fce4a1b47d5a
+Size (libmd-1.3.0.tar.xz) = 292952 bytes
+SHA1 (patch-src_sha3.c) = c1627149b65e2ead1a09098cf978288a5ed63622
