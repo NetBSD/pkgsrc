@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.34 2026/04/27 08:26:01 micha Exp $
+$NetBSD: distinfo,v 1.35 2026/11/28 16:18:53 nia Exp $
 
 BLAKE2s (fltk-1.4.5-source.tar.bz2) = 8f41297700e342a5f03019eccd384bbc0db302fdf6f8a2af4e41332b29be40e8
 SHA512 (fltk-1.4.5-source.tar.bz2) = ed0c692c1abe6c1675eb75c8562d9d0449c6db39b53d26423bc6fc6e1b97602e727eadf7d58f8a1f9bfb7d088d7f5aeba01619de626f6728a72469b0feea47aa
@@ -11,4 +11,4 @@ SHA1 (patch-fltk-options_Makefile) = ebfc6c34bb58304dd5ef8e35dbfb48c9e2d1b958
 SHA1 (patch-fluid_Makefile) = 7f12a68012ad77330af914aa6fbb8de61131c5cd
 SHA1 (patch-makeinclude.in) = 5a7213151af33b6f14c735aeebf416064e2c8dc6
 SHA1 (patch-src_Makefile) = b3ba47afcb87d31fc765ffa219bec75f1717f8cf
-SHA1 (patch-test_Makefile) = 18be155add5a8d50e9a64477c0088c190326f0cd
+SHA1 (patch-src_drivers_Xlib_Fl__Xlib__Graphics__Driver__font__xft.cxx) = bdb40281bd2baff5802eaf11a897f9a2c10edab6
