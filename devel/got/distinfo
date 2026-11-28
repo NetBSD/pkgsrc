@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.23 2026/08/31 16:33:27 vins Exp $
+$NetBSD: distinfo,v 1.24 2026/11/28 14:31:58 vins Exp $
 
-BLAKE2s (got-portable-0.127.tar.gz) = 27903838e2b527fff9ef5a46ad7e17e1250325dffdd5113aad6c47d16f4324f4
-SHA512 (got-portable-0.127.tar.gz) = 94fa9602cd38bd1be18529669ac781039252b989db4515a9a05cc3cb25488403b163f178c33595306b84f7931e89183873eb586b4ec9048677fabf5bab37a0b6
-Size (got-portable-0.127.tar.gz) = 1746471 bytes
+BLAKE2s (got-portable-0.131.tar.gz) = 8f9125f779d6f4ea95b52f60de65676395ae243e506d2590129944afcc83b1eb
+SHA512 (got-portable-0.131.tar.gz) = 2993b2ea0b9b483baa426a1489a4166d085ca6e960adc207a8b66417448b1cf63d8e64e7e8fac87cc231aa502295a5722c888ccf7182e27c80a6f417df24c6c5
+Size (got-portable-0.131.tar.gz) = 1746135 bytes
 SHA1 (patch-gotd_log.h) = f978464fe9a16d3b51051aed0611e73308251dfe
 SHA1 (patch-tog_tog.c) = 78d4c26c92f3958e3be02f60407354ae2752eb8c
