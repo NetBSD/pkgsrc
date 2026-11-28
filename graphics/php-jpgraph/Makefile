@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.29 2026/11/28 04:20:49 taca Exp $
+# $NetBSD: Makefile,v 1.30 2026/11/28 14:58:57 taca Exp $
 #
-# when updating this, run 'make upload'
+# when updating this, run 'make upload-distfiles'
 
 DISTNAME=	jpgraph-4.4.4
 PKGNAME=	${PHP_PKG_PREFIX}-${DISTNAME}
