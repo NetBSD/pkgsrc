@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8479 2026/11/28 21:00:36 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8480 2026/11/28 21:02:10 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12547,3 +12547,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated comms/syncterm to 1.9 [vins 2026-11-28]
 	Updated textproc/miller to 6.23.1 [drixter 2026-11-28]
 	Updated www/edbrowse to 3.8.15nb8 [wiz 2026-11-28]
+	Updated audio/eflite to 0.0.0.91 [wiz 2026-11-28]
