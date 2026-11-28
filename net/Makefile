@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1680 2026/11/23 10:32:46 adam Exp $
+# $NetBSD: Makefile,v 1.1681 2026/11/28 11:24:32 drixter Exp $
 #
 
 COMMENT=	Networking tools
@@ -67,6 +67,7 @@ SUBDIR+=	cacti-spine
 SUBDIR+=	castor
 SUBDIR+=	cclive
 SUBDIR+=	ccrtp
+SUBDIR+=	cdncheck
 SUBDIR+=	cdpd
 SUBDIR+=	chksniff
 SUBDIR+=	choparp

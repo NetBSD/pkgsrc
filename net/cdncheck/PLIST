@@ -1,0 +1,2 @@
+@comment $NetBSD: PLIST,v 1.1 2026/11/28 11:24:33 drixter Exp $
+bin/cdncheck
