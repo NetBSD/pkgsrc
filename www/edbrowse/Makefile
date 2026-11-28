@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/11/11 11:56:14 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/11/28 21:00:27 wiz Exp $
 
 DISTNAME=	edbrowse-3.8.15
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=CMB/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -13,8 +13,6 @@ LICENSE=	gnu-gpl-v2 AND mit
 
 USE_TOOLS+=	gmake perl:build
 USE_LANGUAGES=	c c++
-
-CPPFLAGS+=	-DQ_NG=0 	# use standard quickjs
 
 NO_CONFIGURE=	yes
 
@@ -33,9 +31,7 @@ BUILDLINK_TRANSFORM+=	rm:-lpthread rm:-Wall \
 			opt:-ldl:${BUILDLINK_LDADD.dl:Q} \
 			opt:-lopenssl:${BUILDLINK_LDADD.openssl:Q}
 
-MAKE_FLAGS+=		QUICKJS_INCLUDE=${PREFIX}/include/quickjs \
-			QUICKJS_LIB=${PREFIX}/lib \
-			QUICKJS_LIB_NAME=quickjs
+MAKE_FLAGS+=		QUICKJS_PKG=quickjs-ng
 
 EGDIR=			share/examples/${PKGBASE}
 DOCDIR=			share/doc/${PKGBASE}
@@ -56,7 +52,7 @@ post-install:
 
 .include "../../databases/unixodbc/buildlink3.mk"
 .include "../../security/openssl/buildlink3.mk"
-.include "../../lang/quickjs/buildlink3.mk"
+.include "../../lang/quickjs-ng/buildlink3.mk"
 .include "../../devel/pcre2/buildlink3.mk"
 .include "../../www/curl/buildlink3.mk"
 .include "../../mk/readline.buildlink3.mk"
