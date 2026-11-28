@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.8 2025/09/08 08:09:18 vins Exp $
+$NetBSD: distinfo,v 1.9 2026/11/28 18:03:55 vins Exp $
 
-BLAKE2s (lastpass-cli-1.6.1.tar.gz) = b7e5f2846500ac728127d6e8465e5b414b3e29f866100262528cdabb94c09faf
-SHA512 (lastpass-cli-1.6.1.tar.gz) = 7accba731be1df29e40bab478b45a8e879e23ad041cf0df589d580b057eaff76b7929a4a8d65229aa76b8a74b758b368548b8304805252ab34232b8e1dd79d47
-Size (lastpass-cli-1.6.1.tar.gz) = 119766 bytes
+BLAKE2s (lastpass-cli-1.6.2.tar.gz) = 4b00974065627658a50d79dad12a0446f6af60a4a8f5a0c64b3f4bf2cab1eaa0
+SHA512 (lastpass-cli-1.6.2.tar.gz) = 81b4749352393c9c1cb94546907e1fb33bb1c36b18ccfee55816c340de2e0a5625c24a7126ed3570fcb14bccb0c9081bdcb762a357553bf736d2e21ae2581be3
+Size (lastpass-cli-1.6.2.tar.gz) = 118814 bytes
 SHA1 (patch-CMakeLists.txt) = 8d63af2f977ce8271c6a01b96a460581af6b673f
 SHA1 (patch-agent.c) = 2e04b136da6116f80d1a1bfa9b831ccba3e3f215
 SHA1 (patch-clipboard.c) = a184652b0626c340475f0f23825f24466e810e02

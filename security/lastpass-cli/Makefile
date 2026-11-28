@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.45 2026/11/11 11:55:28 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/11/28 18:03:55 vins Exp $
 
-DISTNAME=	lastpass-cli-1.6.1
-PKGREVISION=	8
+DISTNAME=	lastpass-cli-1.6.2
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lastpass/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -17,7 +16,7 @@ USE_LANGUAGES=	c c++
 USE_TOOLS=	bash:test pkg-config
 
 # Do not warn about deprecated declarations when using OpenSSL 3.x
-CFLAGS+=	-Wno-deprecated-declarations
+CFLAGS+=	-DOPENSSL_API_COMPAT=0x10101000L
 
 REPLACE_BASH+=	test/askpass-wrong.sh test/askpass.sh \
 		test/assert.sh test/include.sh test/tests
