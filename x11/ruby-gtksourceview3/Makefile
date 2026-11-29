@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.55 2026/11/11 11:56:51 wiz Exp $
+# $NetBSD: Makefile,v 1.56 2026/11/29 12:15:55 tsutsui Exp $
 #
 
 DISTNAME=		gtksourceview3-${VERSION}
 COMMENT=		Ruby binding of gtksourceview3
-PKGREVISION=		4
 CATEGORIES=		x11
 
 MAINTAINER=		pkgsrc-users@NetBSD.org

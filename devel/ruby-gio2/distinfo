@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.32 2026/08/11 23:14:00 tsutsui Exp $
+$NetBSD: distinfo,v 1.33 2026/11/29 12:15:53 tsutsui Exp $
 
-BLAKE2s (gio2-4.3.7.gem) = c2207f8d42e0659a68b453d428c03ea969161509a8c7daeee252b01be17da2ed
-SHA512 (gio2-4.3.7.gem) = c02df2a64bbf79dfcebbce6fd562c7e1440c01936443f33013da18a239a3f1c04ecf6e838ac48ca8092423a318711b91a469c38d5c4dd55d239ebea851f92c87
-Size (gio2-4.3.7.gem) = 40448 bytes
+BLAKE2s (gio2-4.4.0.gem) = 28ea1477e0fba8ca9033af04bfba1a50d9197dc82222162012d86ad3282a2790
+SHA512 (gio2-4.4.0.gem) = 78bc4462d97a47bf76b8651ecad395654763d7c9accead2e2682abb4561aaedeea83e35e6538cb8e084ac7487017303bc2c077dc7f421003906befb56c6edf1e
+Size (gio2-4.4.0.gem) = 40960 bytes

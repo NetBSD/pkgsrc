@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.14 2026/09/29 06:06:54 wiz Exp $
+# $NetBSD: Makefile,v 1.15 2026/11/29 12:15:55 tsutsui Exp $
 #
 
 DISTNAME=		gstreamer-${VERSION}
 COMMENT=		Ruby binding of GStreamer 1.0.x or later
-PKGREVISION=		3
 CATEGORIES=		multimedia
 
 MAINTAINER=		pkgsrc-users@NetBSD.org

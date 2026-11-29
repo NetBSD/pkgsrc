@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.12 2026/09/29 06:04:42 wiz Exp $
+# $NetBSD: Makefile,v 1.13 2026/11/29 12:15:53 tsutsui Exp $
 #
 
 DISTNAME=		gobject-introspection-${VERSION}
 COMMENT=		Ruby binding of Gobject Introspection
-PKGREVISION=		3
 CATEGORIES=		devel
 
 MAINTAINER=		tsutsui@NetBSD.org

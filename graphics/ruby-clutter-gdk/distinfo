@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.32 2026/08/11 23:14:01 tsutsui Exp $
+$NetBSD: distinfo,v 1.33 2026/11/29 12:15:54 tsutsui Exp $
 
-BLAKE2s (clutter-gdk-4.3.7.gem) = 94c570713026c917f599eaa42e2dea0e97446d967501b60ba5875b12ed4d2ba8
-SHA512 (clutter-gdk-4.3.7.gem) = c5e670e247e6f07d5eb3d05f90780b24131748e59ec15130d4edd33602defb1713ca901624641ccb8301c71333d0cd85095b747401e64df8655b2ace386ab111
-Size (clutter-gdk-4.3.7.gem) = 14848 bytes
+BLAKE2s (clutter-gdk-4.4.0.gem) = c1f02cbad4e3bfedea2f28bd3e6844d7ffe58108ddef7fa6c8f4a8aa05e7a10b
+SHA512 (clutter-gdk-4.4.0.gem) = 8e4841edf530a49df471356956c1109f9bf07cc81b5fcc13f85249e02771df9b6d731ff4f09f7143bd7c3cfdb63aa8dc0b8248211c5c544db6cd39a4ba1ef6e5
+Size (clutter-gdk-4.4.0.gem) = 14848 bytes

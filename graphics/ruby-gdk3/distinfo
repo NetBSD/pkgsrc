@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.32 2026/08/11 23:14:00 tsutsui Exp $
+$NetBSD: distinfo,v 1.33 2026/11/29 12:15:54 tsutsui Exp $
 
-BLAKE2s (gdk3-4.3.7.gem) = 600710584be6d523e7b11ab39f4dbfc3418361df54059c551b264b34113ba1ec
-SHA512 (gdk3-4.3.7.gem) = 0e4c09d89cd5f1c0b693024a6329cc8c4fed5a87fb04af76581a6433ed7fe52623a1b8cc227dac4906a55ec853b8545fc33975ea80fad1c16e368beb58d4ea09
-Size (gdk3-4.3.7.gem) = 36352 bytes
+BLAKE2s (gdk3-4.4.0.gem) = 712ce43ef8e29785faaa95a8caf09478d81418f45c8dafe4b3dfd75dca03bdc3
+SHA512 (gdk3-4.4.0.gem) = 7d4a75fb1a2a1a5c2bfaacc705337597e8656841206beaed04e88212ca087b06043455a890975be4b27cb3234469e3377d304e40522b5c0de1d77df7ebd2ed10
+Size (gdk3-4.4.0.gem) = 36352 bytes

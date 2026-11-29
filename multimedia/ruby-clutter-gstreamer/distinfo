@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.32 2026/08/11 23:14:01 tsutsui Exp $
+$NetBSD: distinfo,v 1.33 2026/11/29 12:15:55 tsutsui Exp $
 
-BLAKE2s (clutter-gstreamer-4.3.7.gem) = 60ab09474a41505cff690cdbbb7d4fb2e018745df04633b71caa5858f1043391
-SHA512 (clutter-gstreamer-4.3.7.gem) = dd915dc209b8f83ac447596a6bd2adf00d87a2f4a7b8a64951397e276366d41333b05a4637f5651befe06fa1c09bc46ffadbff2a6a4692a07468154e062d1ef6
-Size (clutter-gstreamer-4.3.7.gem) = 124928 bytes
+BLAKE2s (clutter-gstreamer-4.4.0.gem) = 84ae930c435d9e6876ceb9842bba563664ae31f06dc0e551a593ab6c7b36c8b0
+SHA512 (clutter-gstreamer-4.4.0.gem) = 4dc1829a2d3ab31d4f428808edbb8cd7a33f439aa5a0463f5191960366b56e67e69d11d41b04e6d33252a68012f1876bee288754ec8b27f86d520d8a911157f1
+Size (clutter-gstreamer-4.4.0.gem) = 124928 bytes
 SHA1 (patch-dependency-check_Rakefile) = 6a72c01748efe6f08f861a1b2a9e5580cac94573

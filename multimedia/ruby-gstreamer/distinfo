@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.32 2026/08/11 23:14:01 tsutsui Exp $
+$NetBSD: distinfo,v 1.33 2026/11/29 12:15:55 tsutsui Exp $
 
-BLAKE2s (gstreamer-4.3.7.gem) = 6d1030117f024105ef7d08807915587bf6db9225e3ec09b3dfff5d3c02edeb58
-SHA512 (gstreamer-4.3.7.gem) = f622b9da72cdbfe9ece3722425666314727d2f93cb7bdc9565e5ac22cd6b66c6feaea1633fdd155ca2678fdf67921f328fc3ae0218f7a49b5682476596b5ecf1
-Size (gstreamer-4.3.7.gem) = 35328 bytes
+BLAKE2s (gstreamer-4.4.0.gem) = 1f4193d8094869b34785d0a7910931b90f9ab0de1e818562fbe6bba77155fb66
+SHA512 (gstreamer-4.4.0.gem) = d645867f12d9b5314b1bc1db5093bf96f15ea4d7b0bad3534178bafc8afd63fdbfda67b2a463f0786a6969bf480fa003f5e117a2b8fd51a9a0d0e9f3706e8b51
+Size (gstreamer-4.4.0.gem) = 35328 bytes
