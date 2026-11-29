@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.25 2026/11/22 20:51:46 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/11/29 16:15:44 wiz Exp $
 #
 # Changelog:
 # https://github.com/zensical/zensical/releases
 
-DISTNAME=	zensical-0.1.3
+DISTNAME=	zensical-0.1.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=z/zensical/}
