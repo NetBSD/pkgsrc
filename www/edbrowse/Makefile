@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/11/28 21:00:27 wiz Exp $
+# $NetBSD: Makefile,v 1.10 2026/11/29 13:47:44 wiz Exp $
 
-DISTNAME=	edbrowse-3.8.15
-PKGREVISION=	8
+DISTNAME=	edbrowse-3.8.19
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=CMB/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -20,7 +19,7 @@ SUBST_CLASSES+=		man
 SUBST_STAGE.man=	post-extract
 SUBST_MESSAGE.man=	Fixing paths in man page
 SUBST_FILES.man=	doc/*.1
-SUBST_SED.man=		-e '/usersguide\.html/ s,/usr,${PREFIX},g'
+SUBST_SED.man=		-E -e '/usersguide\.html/ s,/usr(/local)?/,${PREFIX},g'
 
 MAKE_FILE=		makefile
 
@@ -31,9 +30,10 @@ BUILDLINK_TRANSFORM+=	rm:-lpthread rm:-Wall \
 			opt:-ldl:${BUILDLINK_LDADD.dl:Q} \
 			opt:-lopenssl:${BUILDLINK_LDADD.openssl:Q}
 
-MAKE_FLAGS+=		QUICKJS_PKG=quickjs-ng
+LDFLAGS+=	-lcurl -lodbc -lpcre2-8 -lqjs -lreadline -ltermcap \
+			-lssl -lcrypto
+MAKE_FLAGS+=	QUICKJS_PKG=quickjs-ng
 
-EGDIR=			share/examples/${PKGBASE}
 DOCDIR=			share/doc/${PKGBASE}
 
 AUTO_MKDIRS=		yes
@@ -45,8 +45,6 @@ do-install:
 		${DESTDIR}${PREFIX}/bin
 
 post-install:
-	${INSTALL_DATA} ${WRKSRC}/doc/sample.ebrc	\
-		${DESTDIR}${PREFIX}/${EGDIR}
 	${INSTALL_DATA} ${WRKSRC}/doc/usersguide.html	\
 		${DESTDIR}${PREFIX}/${DOCDIR}
 
