@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8514 2026/11/29 16:08:47 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.8515 2026/11/29 16:10:12 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12598,3 +12598,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated time/py-rfc3339 to 2.1.2 [wiz 2026-11-29]
 	Updated devel/py-rope to 1.16.0 [wiz 2026-11-29]
 	Updated net/libdatachannel to 0.25.0 [ktnb 2026-11-29]
+	Updated devel/py-urwid to 5.2.1 [wiz 2026-11-29]
