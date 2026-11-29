@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.88 2026/11/18 16:37:26 adam Exp $
+# $NetBSD: Makefile,v 1.89 2026/11/29 16:36:37 wiz Exp $
 
-DISTNAME=	pypdf-7.1.1
+DISTNAME=	pypdf-7.2.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py//}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pypdf/}
@@ -30,8 +30,8 @@ PYTHON_VERSIONS_INCOMPATIBLE=	311
 .if make(test)
 ALLOW_NETWORK_ACCESS=	yes
 .endif
-# as of 7.1.0
-# 2546 passed, 33 skipped, 56 deselected, 5 xfailed
+# as of 7.2.0
+# 2 failed, 2790 passed, 34 skipped, 58 deselected, 6 xfailed
 do-test:
 	${RUN} cd ${WRKSRC}/${PYSETUPSUBDIR} && \
 	${SETENV} ${TEST_ENV} pytest-${PYVERSSUFFIX} -m "not samples"
