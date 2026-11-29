@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.25 2026/11/08 11:52:42 wiz Exp $
+@comment $NetBSD: PLIST,v 1.26 2026/11/29 17:24:05 fox Exp $
 bin/glances-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -220,6 +220,11 @@ ${PYSITELIB}/glances/outputs/glances_stdout_json.pyo
 ${PYSITELIB}/glances/outputs/glances_unicode.py
 ${PYSITELIB}/glances/outputs/glances_unicode.pyc
 ${PYSITELIB}/glances/outputs/glances_unicode.pyo
+${PYSITELIB}/glances/outputs/static/public/browser.js
+${PYSITELIB}/glances/outputs/static/public/favicon.ico
+${PYSITELIB}/glances/outputs/static/public/glances.js
+${PYSITELIB}/glances/outputs/static/templates/browser.html
+${PYSITELIB}/glances/outputs/static/templates/index.html
 ${PYSITELIB}/glances/password.py
 ${PYSITELIB}/glances/password.pyc
 ${PYSITELIB}/glances/password.pyo

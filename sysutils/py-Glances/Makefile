@@ -1,9 +1,13 @@
-# $NetBSD: Makefile,v 1.59 2026/11/11 15:51:07 wiz Exp $
+# $NetBSD: Makefile,v 1.60 2026/11/29 17:24:05 fox Exp $
 
 DISTNAME=	glances-4.5.9
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/g/G/}
+PKGREVISION=	1
 CATEGORIES=	sysutils python
-MASTER_SITES=	${MASTER_SITE_PYPI:=g/glances/}
+MASTER_SITES=	${MASTER_SITE_GITHUB:=nicolargo/}
+GITHUB_PROJECT=	glances
+GITHUB_TAG=	v${PKGVERSION_NOREV}
+DIST_SUBDIR=	${GITHUB_PROJECT}
 
 MAINTAINER=	fox@NetBSD.org
 HOMEPAGE=	https://nicolargo.github.io/glances/
@@ -27,7 +31,7 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-uvicorn-[0-9]*:../../www/py-uvicorn
 ALLOW_NETWORK_ACCESS=	yes
 TEST_ENV+=		PYTHONPATH=${WRKSRC}
 # as of 4.5.9
-# 64 failed, 596 passed, 36 skipped, 377 errors
+# 22 failed, 1011 passed, 40 skipped
 
 USE_LANGUAGES=	# none
 
@@ -40,8 +44,12 @@ SUBST_SED.prefix=	-e 's,share/man,${PKGMANDIR},'
 PY_RENAME_BINARIES+=	glances
 
 post-extract:
-	# Removes the nodejs component which is not required.
-	${RM} -fR ${WRKSRC}/glances/outputs/static
+	# Keep the prebuilt WebUI (public, templates), which the web server
+	# needs at startup; remove the nodejs sources it was built from.
+	cd ${WRKSRC}/glances/outputs && \
+	${MV} static static.orig && ${MKDIR} static && \
+	${MV} static.orig/public static.orig/templates static && \
+	${RM} -fr static.orig
 
 post-install:
 	cd ${DESTDIR}${PREFIX} && \
