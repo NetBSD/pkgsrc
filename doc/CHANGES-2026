@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8525 2026/11/29 17:53:34 vins Exp $
+$NetBSD: CHANGES-2026,v 1.8526 2026/11/29 17:53:45 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12609,3 +12609,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/dnscontrol to 5.11.0 [drixter 2026-11-29]
 	Updated converters/p5-Cpanel-JSON-XS to 4.83 [wiz 2026-11-29]
 	Updated misc/multitail to 7.1.6 [vins 2026-11-29]
+	Updated devel/p5-Data-Dump to 1.28 [wiz 2026-11-29]
