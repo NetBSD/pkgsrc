@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.26 2026/11/15 20:06:08 wiz Exp $
+$NetBSD: distinfo,v 1.27 2026/11/29 15:11:19 wiz Exp $
 
 BLAKE2s (charm.land_bubbles_v2_@v_v2.2.1.mod) = 08fb3dc3374fb8e5d09b8e5837b5e2eb05a682ea27d767bc70858f0b17975850
 SHA512 (charm.land_bubbles_v2_@v_v2.2.1.mod) = 0da6db5abf748f21db8eef5558fe09b1916c3a30535c0401cc0ba8038928d291c55b3f888e6463e353f3ffcb52d9c4524a27409e019e60392f64cae69e399f0c
@@ -186,6 +186,6 @@ Size (golang.org_x_tools_@v_v0.52.0.mod) = 301 bytes
 BLAKE2s (golang.org_x_tools_@v_v0.52.0.zip) = 3ac624645b2dff19712bf6af5e8f1731b82ee2ea07c3128b85ed035f8e0cfcdd
 SHA512 (golang.org_x_tools_@v_v0.52.0.zip) = 84445df312ee299f08355019505dd97e599d3d8683d420f9825693c299a2ac21cef658dccc753ffb5dfe5048b02837b69f9206f06cf4275a6788fedfadfa8743
 Size (golang.org_x_tools_@v_v0.52.0.zip) = 2874579 bytes
-BLAKE2s (jjui-0.10.13.tar.gz) = 4850d7cde0222252f0fde012d2de4c9e37d76bd260811548131a487931439899
-SHA512 (jjui-0.10.13.tar.gz) = c68068c33622d8df7eed9537e6ba353b9ff173090ecb3da08cd0b30cb17439b41405058e850562fde1bd36627a5aa679171f892d0176cba39ad70430631a7909
-Size (jjui-0.10.13.tar.gz) = 395273 bytes
+BLAKE2s (jjui-0.10.14.tar.gz) = 1010c52c9cc2f0f09834b1d0e0ecb5001c9ded842774b3f14fecb4a894773775
+SHA512 (jjui-0.10.14.tar.gz) = 101e87c16f0bb2cbf5c4af48d291239075fe65628adb2b8a298dcf2b6ada81a7bb408aba61fa42ae55b2e31a47ff84a7bf552ee647620d4a26829411d1f76b38
+Size (jjui-0.10.14.tar.gz) = 396990 bytes

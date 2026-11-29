@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.45 2026/11/15 20:06:08 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/11/29 15:11:19 wiz Exp $
 
-DISTNAME=	jjui-0.10.13
+DISTNAME=	jjui-0.10.14
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=idursun/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
