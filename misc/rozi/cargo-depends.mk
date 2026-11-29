@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.19 2026/11/21 17:46:21 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.20 2026/11/29 18:41:53 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	ab_glyph_rasterizer-0.1.10
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
@@ -124,7 +124,7 @@ CARGO_CRATE_DEPENDS+=	foldhash-0.2.0
 CARGO_CRATE_DEPENDS+=	font8x8-0.3.1
 CARGO_CRATE_DEPENDS+=	fontconfig-parser-0.5.8
 CARGO_CRATE_DEPENDS+=	fontdb-0.24.0
-CARGO_CRATE_DEPENDS+=	form_urlencoded-1.2.2
+CARGO_CRATE_DEPENDS+=	form_urlencoded-1.2.3
 CARGO_CRATE_DEPENDS+=	fraction-0.17.0
 CARGO_CRATE_DEPENDS+=	fs4-1.1.0
 CARGO_CRATE_DEPENDS+=	funty-2.0.0
@@ -404,10 +404,10 @@ CARGO_CRATE_DEPENDS+=	toml_parser-1.1.5+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	toml_writer-1.1.3+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	tree_magic_mini-3.2.2
 CARGO_CRATE_DEPENDS+=	ttf-parser-0.25.1
-CARGO_CRATE_DEPENDS+=	tui-lipan-0.45.6
-CARGO_CRATE_DEPENDS+=	tui-lipan-ghostty-vt-src-0.2.0+libghostty-vt.1.0.1
-CARGO_CRATE_DEPENDS+=	tui-lipan-ghostty-vt-sys-0.3.1
-CARGO_CRATE_DEPENDS+=	tui-lipan-macro-0.45.6
+CARGO_CRATE_DEPENDS+=	tui-lipan-0.48.1
+CARGO_CRATE_DEPENDS+=	tui-lipan-ghostty-vt-src-0.3.0+libghostty-vt.1.0.2
+CARGO_CRATE_DEPENDS+=	tui-lipan-ghostty-vt-sys-0.3.2
+CARGO_CRATE_DEPENDS+=	tui-lipan-macro-0.48.1
 CARGO_CRATE_DEPENDS+=	typed-path-0.12.4
 CARGO_CRATE_DEPENDS+=	typed-path-0.13.0
 CARGO_CRATE_DEPENDS+=	typenum-1.20.1
@@ -422,7 +422,7 @@ CARGO_CRATE_DEPENDS+=	unicode-width-0.2.3
 CARGO_CRATE_DEPENDS+=	untrusted-0.9.0
 CARGO_CRATE_DEPENDS+=	ureq-3.5.0
 CARGO_CRATE_DEPENDS+=	ureq-proto-0.6.5
-CARGO_CRATE_DEPENDS+=	url-2.5.8
+CARGO_CRATE_DEPENDS+=	url-2.5.9
 CARGO_CRATE_DEPENDS+=	utf8-zero-0.8.1
 CARGO_CRATE_DEPENDS+=	utf8_iter-1.0.4
 CARGO_CRATE_DEPENDS+=	utf8parse-0.2.2
