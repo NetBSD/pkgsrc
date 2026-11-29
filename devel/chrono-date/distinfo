@@ -1,7 +1,6 @@
-$NetBSD: distinfo,v 1.2 2026/07/28 23:38:30 kikadf Exp $
+$NetBSD: distinfo,v 1.3 2026/11/29 15:00:35 wiz Exp $
 
-BLAKE2s (chrono-date-3.0.5.tar.gz) = 4c30d38818e9e0a44c6f64fbbe839f1f3b40b79f8a19449349d230cb4d19d28c
-SHA512 (chrono-date-3.0.5.tar.gz) = 454848525e83881273756438ece9bf67f70c391fc7c25ee50f0208e14795af9bc4b68b504836bc221ff90297d8e483d68e88f0da8296bd684788471dbd13c3cb
-Size (chrono-date-3.0.5.tar.gz) = 830280 bytes
-SHA1 (patch-CMakeLists.txt) = 4cbe1ebe6a2ff4f0af2f9f815211135d5507fac7
-SHA1 (patch-date.pc.in) = 1422d97051bbdf2022ba2aba65e0e2fa63489199
+BLAKE2s (chrono-date-3.0.6.tar.gz) = 79e3aa9f029f1002aa4c85ac75f68b5fcc6d08060918aea319e36603a6e651c9
+SHA512 (chrono-date-3.0.6.tar.gz) = c57728e85ebb39247bad18a5311e5e750ec3a18133ea95627c2cb326d57657e03926fd34c810fe881892d7ceaf5676a314d8302cba4db3e88777af5a71600262
+Size (chrono-date-3.0.6.tar.gz) = 837005 bytes
+SHA1 (patch-include_date_date.h) = 5aabf11e893a9d978ed74ac65273994bc07062ad

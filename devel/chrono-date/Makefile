@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/11/11 11:52:29 wiz Exp $
+# $NetBSD: Makefile,v 1.5 2026/11/29 15:00:35 wiz Exp $
 
-DISTNAME=	chrono-date-3.0.5
-PKGREVISION=	1
+DISTNAME=	chrono-date-3.0.6
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=HowardHinnant/}
 GITHUB_PROJECT=	date
@@ -17,12 +16,6 @@ WRKSRC=			${WRKDIR}/${GITHUB_PROJECT}-${PKGVERSION_NOREV}
 CMAKE_CONFIGURE_ARGS+=	-DCMAKE_BUILD_TYPE=Release
 CMAKE_CONFIGURE_ARGS+=	-DBUILD_SHARED_LIBS=ON
 CMAKE_CONFIGURE_ARGS+=	-DBUILD_TZ_LIB=ON
-
-SUBST_CLASSES+=		pc
-SUBST_STAGE.pc=		pre-configure
-SUBST_MESSAGE.pc=	Set pkg-config file
-SUBST_FILES.pc=		date.pc.in
-SUBST_SED.pc+=		-e 's|@VERSION@|${PKGVERSION_NOREV}|g'
 
 .include "../../devel/cmake/build.mk"
 .include "../../www/curl/buildlink3.mk"
