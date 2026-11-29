@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8523 2026/11/29 17:37:56 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.8524 2026/11/29 17:53:15 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12607,3 +12607,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/rumdl to 0.3.9 [wiz 2026-11-29]
 	Updated www/redlib to 0.40.0 [vins 2026-11-29]
 	Updated net/dnscontrol to 5.11.0 [drixter 2026-11-29]
+	Updated converters/p5-Cpanel-JSON-XS to 4.83 [wiz 2026-11-29]
