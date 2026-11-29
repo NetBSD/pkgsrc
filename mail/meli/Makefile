@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.41 2026/11/11 11:54:24 wiz Exp $
+# $NetBSD: Makefile,v 1.42 2026/11/29 16:43:00 vins Exp $
 
-DISTNAME=	v0.8.13
+DISTNAME=	v0.9.0
 PKGNAME=	${DISTNAME:S|^v|meli-|}
-PKGREVISION=	6
 CATEGORIES=	mail news
 DIST_SUBDIR=	${PKGNAME_NOREV}
 MASTER_SITES=	https://git.meli-email.org/meli/meli/archive/
@@ -33,7 +32,8 @@ DOCDIR=		share/doc/${PKGBASE}
 
 WRKSRC=		${WRKDIR}/meli
 VENDORSRC=	${WRKDIR}/vendor
-VENDORPATCH=	patch-libsqlite3-sys_Cargo.toml
+VENDORPATCH=	patch-libsqlite3-sys_Cargo.toml \
+		patch-mio_kqueue.rs
 
 MAKE_ENV+=	OPENSSL_DIR=${SSLBASE:Q}
 
