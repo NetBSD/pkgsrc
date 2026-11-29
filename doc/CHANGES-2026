@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8500 2026/11/29 15:06:27 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8501 2026/11/29 15:10:18 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12584,3 +12584,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated audio/game-music-emu to 0.6.6 [wiz 2026-11-29]
 	Updated devel/ruby-simpleidn to 0.3.0 [taca 2026-11-29]
 	Updated textproc/git-delta to 0.23.0 [wiz 2026-11-29]
+	Updated www/grafana-prometheus-datasource to 13.3.0 [wiz 2026-11-29]
