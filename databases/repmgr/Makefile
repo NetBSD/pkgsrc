@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.42 2026/11/11 11:52:23 wiz Exp $
+# $NetBSD: Makefile,v 1.43 2026/11/29 21:35:21 wiz Exp $
 
 DISTNAME=	repmgr-5.5.1
 PKGNAME=	postgresql${PGSQL_VERSION}-${DISTNAME}
@@ -18,6 +18,9 @@ DEPENDS+=	postgresql${PGSQL_VERSION}-server>=0:../../databases/postgresql${PGSQL
 USE_TOOLS+=		flex gmake gsed
 GNU_CONFIGURE=		yes
 PKG_SYSCONFSUBDIR=	postgresql
+
+# https://github.com/EnterpriseDB/repmgr/issues/916
+FORCE_C_STD=	gnu11
 
 BUILD_DEFS+=	PGUSER PGGROUP PGHOME
 FILES_SUBST+=	PGUSER=${PGUSER} PGGROUP=${PGGROUP} PGHOME=${PGHOME}
