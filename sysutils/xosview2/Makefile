@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2025/10/12 06:37:38 vins Exp $
+# $NetBSD: Makefile,v 1.9 2026/11/29 16:35:50 vins Exp $
 
-DISTNAME=	xosview2-2.3.4
+DISTNAME=	xosview2-2.3.5
 CATEGORIES=	sysutils x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=xosview/}
 
