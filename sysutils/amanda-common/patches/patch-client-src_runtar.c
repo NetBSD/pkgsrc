@@ -1,9 +1,9 @@
-$NetBSD: patch-client-src_runtar.c,v 1.2 2026/01/13 21:01:59 mlelstv Exp $
+$NetBSD: patch-client-src_runtar.c,v 1.3 2026/11/29 11:57:10 spz Exp $
 
 * Fix CVE-2022-37705,
   Backported runtar.c version from amanda-3.5.4.
 
---- client-src/runtar.c.orig    2025-10-17 07:41:49.922060195 +0000
+--- client-src/runtar.c.orig	2016-02-09 22:52:43.000000000 +0000
 +++ client-src/runtar.c
 @@ -1,7 +1,8 @@
  /*
@@ -15,11 +15,7 @@ $NetBSD: patch-client-src_runtar.c,v 1.2 2026/01/13 21:01:59 mlelstv Exp $
   * All Rights Reserved.
   *
   * Permission to use, copy, modify, distribute, and sell this software and its
-@@ -35,10 +36,12 @@
-  * ...
-  */
- #include "amanda.h"
- #include "util.h"
+@@ -39,6 +40,8 @@
  #include "conffile.h"
  #include "client_util.h"
  
@@ -32,7 +28,7 @@ $NetBSD: patch-client-src_runtar.c,v 1.2 2026/01/13 21:01:59 mlelstv Exp $
  {
  #ifdef GNUTAR
      int i;
-+    char **j;
++    const char **j;
      char *e;
      char *dbf;
      char *cmdline;
