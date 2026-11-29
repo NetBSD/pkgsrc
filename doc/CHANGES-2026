@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8491 2026/11/29 13:47:53 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8492 2026/11/29 14:30:02 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12575,3 +12575,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated x11/ruby-gtksourceview3 to 4.4.0 [tsutsui 2026-11-29]
 	Updated textproc/bat to 0.27.0 [fox 2026-11-29]
 	Updated www/edbrowse to 3.8.19 [wiz 2026-11-29]
+	Updated converters/ruby-Ascii85 to 3.0.0 [taca 2026-11-29]
