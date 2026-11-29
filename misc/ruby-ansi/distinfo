@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2026/04/12 14:48:55 taca Exp $
+$NetBSD: distinfo,v 1.8 2026/11/29 14:40:58 taca Exp $
 
-BLAKE2s (ansi-1.6.0.gem) = aefdf01b6f060ebb643c3c9146005b7024547daca27c99a4f06e9e8c32afb1b6
-SHA512 (ansi-1.6.0.gem) = e00f25ee9384d9f29ee8939248f1534bdd5eb10a910bd701e18caec0fd298a9d743b6290f4c75dda389842325239b8537657432f55a500bb445c8f954565fefc
-Size (ansi-1.6.0.gem) = 35840 bytes
+BLAKE2s (ansi-1.6.1.gem) = 24a2c6162d07382e1d5fe6949beaf54376227a4cd8d6cd050452d2acb6c27070
+SHA512 (ansi-1.6.1.gem) = 1c9bdb19c0a41f83ba7e935633bce75e316d580a057a884347b2a4be807553b24ad77ef4c5be0a53a3bc12a8b39f3c6edc08654d2ecafc1b0324c16af5dcfaac
+Size (ansi-1.6.1.gem) = 35840 bytes
