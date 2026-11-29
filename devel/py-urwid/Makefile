@@ -1,6 +1,8 @@
-# $NetBSD: Makefile,v 1.82 2026/11/25 06:47:33 adam Exp $
+# $NetBSD: Makefile,v 1.83 2026/11/29 16:10:02 wiz Exp $
+#
+# Changes: https://urwid.org/changelog.html
 
-DISTNAME=	urwid-5.2.0
+DISTNAME=	urwid-5.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=u/urwid/}
@@ -29,8 +31,8 @@ USE_LANGUAGES=	# none
 DEPENDS+=	${PYPKGPREFIX}-typing-extensions>=4.5.0:../../devel/py-typing-extensions
 .endif
 
-# as of 5.1.3
-# 197 passed, 1 skipped, 6 warnings
+# as of 5.2.1
+# 242 passed, 1 skipped, 6 warnings
 
 .include "../../lang/python/batteries-included.mk"
 .include "../../lang/python/wheel.mk"

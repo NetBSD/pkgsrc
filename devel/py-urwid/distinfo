@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.70 2026/11/25 06:47:33 adam Exp $
+$NetBSD: distinfo,v 1.71 2026/11/29 16:10:02 wiz Exp $
 
-BLAKE2s (urwid-5.2.0.tar.gz) = bbb678d3bd9cd6446e51bbc71bbb98342b5c1e77d2f58242145e12ead1446e3a
-SHA512 (urwid-5.2.0.tar.gz) = 19c9cca2ab3b2888dc97aa153864b37b3789a1d36eedacd603fa7c8dcd0fd1e280b8ce16c9726d1f568c190362c63b88b9339c2fcb58b7ee4bb322cc4b2418b2
-Size (urwid-5.2.0.tar.gz) = 702159 bytes
+BLAKE2s (urwid-5.2.1.tar.gz) = bfc93d60fe3d7edfccc183889b338ebfba2e1f41d0b58e9ca4f0fe73a8e9dc27
+SHA512 (urwid-5.2.1.tar.gz) = 0311f32342ab62b77111a7e1e92ae945ac4e5de2d00aea914250dcbfb4c5d5ee7d42914c8a8ded3f0d5ae22331e75e1e70c43218e4eacdfe8516dcf61d6c71f0
+Size (urwid-5.2.1.tar.gz) = 705271 bytes
