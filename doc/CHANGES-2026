@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8503 2026/11/29 15:14:11 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8504 2026/11/29 15:22:04 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12587,3 +12587,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/grafana-prometheus-datasource to 13.3.0 [wiz 2026-11-29]
 	Updated devel/jjui to 0.10.14 [wiz 2026-11-29]
 	Updated graphics/libvips to 8.18.8 [wiz 2026-11-29]
+	Updated graphics/openexr to 3.5.5 [wiz 2026-11-29]
