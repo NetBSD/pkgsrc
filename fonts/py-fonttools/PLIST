@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.64 2026/11/01 21:45:57 wiz Exp $
+@comment $NetBSD: PLIST,v 1.65 2026/11/29 15:36:57 wiz Exp $
 bin/fonttools-${PYVERSSUFFIX}
 bin/pyftmerge-${PYVERSSUFFIX}
 bin/pyftsubset-${PYVERSSUFFIX}
@@ -367,6 +367,9 @@ ${PYSITELIB}/fontTools/otlLib/optimize/__main__.pyo
 ${PYSITELIB}/fontTools/otlLib/optimize/gpos.py
 ${PYSITELIB}/fontTools/otlLib/optimize/gpos.pyc
 ${PYSITELIB}/fontTools/otlLib/optimize/gpos.pyo
+${PYSITELIB}/fontTools/otlLib/optimize/gsub.py
+${PYSITELIB}/fontTools/otlLib/optimize/gsub.pyc
+${PYSITELIB}/fontTools/otlLib/optimize/gsub.pyo
 ${PYSITELIB}/fontTools/pens/__init__.py
 ${PYSITELIB}/fontTools/pens/__init__.pyc
 ${PYSITELIB}/fontTools/pens/__init__.pyo
@@ -954,6 +957,17 @@ ${PYSITELIB}/fontTools/varLib/avar/__init__.pyo
 ${PYSITELIB}/fontTools/varLib/avar/__main__.py
 ${PYSITELIB}/fontTools/varLib/avar/__main__.pyc
 ${PYSITELIB}/fontTools/varLib/avar/__main__.pyo
+${PYSITELIB}/fontTools/varLib/avar/_mapping.c
+${PYSITELIB}/fontTools/varLib/avar/_mapping.py
+${PYSITELIB}/fontTools/varLib/avar/_mapping.pyc
+${PYSITELIB}/fontTools/varLib/avar/_mapping.pyo
+${PYSITELIB}/fontTools/varLib/avar/_mapping.so
+${PYSITELIB}/fontTools/varLib/avar/_scorer.py
+${PYSITELIB}/fontTools/varLib/avar/_scorer.pyc
+${PYSITELIB}/fontTools/varLib/avar/_scorer.pyo
+${PYSITELIB}/fontTools/varLib/avar/analyze.py
+${PYSITELIB}/fontTools/varLib/avar/analyze.pyc
+${PYSITELIB}/fontTools/varLib/avar/analyze.pyo
 ${PYSITELIB}/fontTools/varLib/avar/build.py
 ${PYSITELIB}/fontTools/varLib/avar/build.pyc
 ${PYSITELIB}/fontTools/varLib/avar/build.pyo
@@ -963,6 +977,18 @@ ${PYSITELIB}/fontTools/varLib/avar/map.pyo
 ${PYSITELIB}/fontTools/varLib/avar/plan.py
 ${PYSITELIB}/fontTools/varLib/avar/plan.pyc
 ${PYSITELIB}/fontTools/varLib/avar/plan.pyo
+${PYSITELIB}/fontTools/varLib/avar/plot.py
+${PYSITELIB}/fontTools/varLib/avar/plot.pyc
+${PYSITELIB}/fontTools/varLib/avar/plot.pyo
+${PYSITELIB}/fontTools/varLib/avar/reachability.py
+${PYSITELIB}/fontTools/varLib/avar/reachability.pyc
+${PYSITELIB}/fontTools/varLib/avar/reachability.pyo
+${PYSITELIB}/fontTools/varLib/avar/reverse.py
+${PYSITELIB}/fontTools/varLib/avar/reverse.pyc
+${PYSITELIB}/fontTools/varLib/avar/reverse.pyo
+${PYSITELIB}/fontTools/varLib/avar/roundtrip.py
+${PYSITELIB}/fontTools/varLib/avar/roundtrip.pyc
+${PYSITELIB}/fontTools/varLib/avar/roundtrip.pyo
 ${PYSITELIB}/fontTools/varLib/avar/unbuild.py
 ${PYSITELIB}/fontTools/varLib/avar/unbuild.pyc
 ${PYSITELIB}/fontTools/varLib/avar/unbuild.pyo

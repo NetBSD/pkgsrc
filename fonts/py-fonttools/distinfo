@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.111 2026/11/01 21:45:58 wiz Exp $
+$NetBSD: distinfo,v 1.112 2026/11/29 15:36:57 wiz Exp $
 
-BLAKE2s (fonttools-4.68.0.tar.gz) = daf18de3ede3a9a2547bbf56ec31a660625934e95e6c20a0e03426d4a70315ea
-SHA512 (fonttools-4.68.0.tar.gz) = eb5696163940645744f6d87716c55811af999e38441c69c8ac88797827c22047ba5a950f3635b5767b482dd13f2cbb2cec6790fffd48ada17b3b7689c6822c4d
-Size (fonttools-4.68.0.tar.gz) = 3848583 bytes
+BLAKE2s (fonttools-4.69.1.tar.gz) = 028f1c62c4dd7c18b0f89821ecf6b83e68e0f20aa1e3e343f53ecd6cd37a8fa9
+SHA512 (fonttools-4.69.1.tar.gz) = b469cde6279f4f9575fd4f9a3eb4f793143988a51deb2c6568cd504a0aa7ff42539268e20e170e093e93df530cf088ed3f987feb9eb9a49ec2a08e6248c9b478
+Size (fonttools-4.69.1.tar.gz) = 3958958 bytes

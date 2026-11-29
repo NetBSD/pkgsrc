@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.140 2026/11/01 21:45:57 wiz Exp $
+# $NetBSD: Makefile,v 1.141 2026/11/29 15:36:57 wiz Exp $
 
-DISTNAME=	fonttools-4.68.0
+DISTNAME=	fonttools-4.69.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	fonts python
 MASTER_SITES=	${MASTER_SITE_PYPI:=F/FontTools/}
@@ -19,8 +19,8 @@ DEPENDS+=	${PYPKGPREFIX}-zopfli>=0.1.4:../../archivers/py-zopfli
 
 PYTHON_VERSIONS_INCOMPATIBLE=	311
 
-# as of 4.68.0
-# 8 failed, 7037 passed, 73 skipped, 2 xfailed, 307 warnings
+# as of 4.69.1
+# 8 failed, 7605 passed, 107 skipped, 2 xfailed, 307 warnings
 # https://github.com/fonttools/fonttools/issues/3660
 
 SUBST_CLASSES+=		man
