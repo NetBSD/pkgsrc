@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8488 2026/11/29 11:47:02 tsutsui Exp $
+$NetBSD: CHANGES-2026,v 1.8489 2026/11/29 12:18:25 tsutsui Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12556,3 +12556,20 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated emulators/PC6001VX to 4.6.0 [tsutsui 2026-11-29]
 	Updated x11/mlterm to 3.9.6 [tsutsui 2026-11-29]
 	Updated net/ruby-addressable to 2.10.0 [tsutsui 2026-11-29]
+	Updated devel/ruby-atk to 4.4.0 [tsutsui 2026-11-29]
+	Updated devel/ruby-gio2 to 4.4.0 [tsutsui 2026-11-29]
+	Updated devel/ruby-glib2 to 4.4.0 [tsutsui 2026-11-29]
+	Updated devel/ruby-gobject-introspection to 4.4.0 [tsutsui 2026-11-29]
+	Updated devel/ruby-pango to 4.4.0 [tsutsui 2026-11-29]
+	Updated graphics/ruby-cairo-gobject to 4.4.0 [tsutsui 2026-11-29]
+	Updated graphics/ruby-clutter to 4.4.0 [tsutsui 2026-11-29]
+	Updated graphics/ruby-clutter-gdk to 4.4.0 [tsutsui 2026-11-29]
+	Updated graphics/ruby-clutter-gtk to 4.4.0 [tsutsui 2026-11-29]
+	Updated graphics/ruby-gdk3 to 4.4.0 [tsutsui 2026-11-29]
+	Updated graphics/ruby-gdk_pixbuf2 to 4.4.0 [tsutsui 2026-11-29]
+	Updated graphics/ruby-rsvg2 to 4.4.0 [tsutsui 2026-11-29]
+	Updated multimedia/ruby-clutter-gstreamer to 4.4.0 [tsutsui 2026-11-29]
+	Updated multimedia/ruby-gstreamer to 4.4.0 [tsutsui 2026-11-29]
+	Updated print/ruby-poppler to 4.4.0 [tsutsui 2026-11-29]
+	Updated x11/ruby-gtk3 to 4.4.0 [tsutsui 2026-11-29]
+	Updated x11/ruby-gtksourceview3 to 4.4.0 [tsutsui 2026-11-29]
