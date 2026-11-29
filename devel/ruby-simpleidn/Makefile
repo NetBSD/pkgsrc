@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2024/05/26 15:27:54 taca Exp $
+# $NetBSD: Makefile,v 1.11 2026/11/29 15:04:19 taca Exp $
 
-DISTNAME=	simpleidn-0.2.3
+DISTNAME=	simpleidn-0.3.0
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel
 
