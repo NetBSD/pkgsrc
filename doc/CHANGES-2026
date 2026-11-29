@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8492 2026/11/29 14:30:02 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8493 2026/11/29 14:34:15 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12576,3 +12576,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/bat to 0.27.0 [fox 2026-11-29]
 	Updated www/edbrowse to 3.8.19 [wiz 2026-11-29]
 	Updated converters/ruby-Ascii85 to 3.0.0 [taca 2026-11-29]
+	Updated devel/ruby-mcp to 1.12.0 [taca 2026-11-29]
