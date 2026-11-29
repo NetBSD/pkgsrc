@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2026/06/11 13:11:19 wiz Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/11/29 15:25:35 wiz Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -50,6 +50,9 @@ ${PYSITELIB}/deepmerge/tests/strategy/__init__.pyo
 ${PYSITELIB}/deepmerge/tests/strategy/test_core.py
 ${PYSITELIB}/deepmerge/tests/strategy/test_core.pyc
 ${PYSITELIB}/deepmerge/tests/strategy/test_core.pyo
+${PYSITELIB}/deepmerge/tests/strategy/test_dict_equality.py
+${PYSITELIB}/deepmerge/tests/strategy/test_dict_equality.pyc
+${PYSITELIB}/deepmerge/tests/strategy/test_dict_equality.pyo
 ${PYSITELIB}/deepmerge/tests/strategy/test_list.py
 ${PYSITELIB}/deepmerge/tests/strategy/test_list.pyc
 ${PYSITELIB}/deepmerge/tests/strategy/test_list.pyo
@@ -59,6 +62,9 @@ ${PYSITELIB}/deepmerge/tests/strategy/test_set_merge.pyo
 ${PYSITELIB}/deepmerge/tests/strategy/test_type_conflict.py
 ${PYSITELIB}/deepmerge/tests/strategy/test_type_conflict.pyc
 ${PYSITELIB}/deepmerge/tests/strategy/test_type_conflict.pyo
+${PYSITELIB}/deepmerge/tests/test_extended_set.py
+${PYSITELIB}/deepmerge/tests/test_extended_set.pyc
+${PYSITELIB}/deepmerge/tests/test_extended_set.pyo
 ${PYSITELIB}/deepmerge/tests/test_full.py
 ${PYSITELIB}/deepmerge/tests/test_full.pyc
 ${PYSITELIB}/deepmerge/tests/test_full.pyo

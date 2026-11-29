@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/11/01 21:34:22 wiz Exp $
+$NetBSD: distinfo,v 1.6 2026/11/29 15:25:35 wiz Exp $
 
-BLAKE2s (deepmerge-4.0.0.tar.gz) = e54b355904f530a0961496efdff8993da40ae191753be9cdd361dcee3e3bd364
-SHA512 (deepmerge-4.0.0.tar.gz) = b6756737de9acb7104589160eb0aaf89744ed5573bae7505c0215d96f5fc3525ec166a8267cfc584da48e752be24badb0de275f012e8d1464bce6e62ee20bf25
-Size (deepmerge-4.0.0.tar.gz) = 22792 bytes
+BLAKE2s (deepmerge-4.0.1.tar.gz) = 12cedec3d504f37b90bc68a1bc511acf047b7eeb975a88f173d42367e55800a9
+SHA512 (deepmerge-4.0.1.tar.gz) = 520bce6404d0c9c8f740b674ff3abeece75e2734eab7aaf60da9fd34cd0b8f8029875c3f565d41d1091d3e5d864fd569f765bc6ceb39fecf4bcab4c2747dd783
+Size (deepmerge-4.0.1.tar.gz) = 25904 bytes

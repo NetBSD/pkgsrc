@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2026/11/01 21:34:22 wiz Exp $
+# $NetBSD: Makefile,v 1.6 2026/11/29 15:25:35 wiz Exp $
 #
 # Changelogs: https://github.com/toumorokoshi/deepmerge/releases
 
-DISTNAME=	deepmerge-4.0.0
+DISTNAME=	deepmerge-4.0.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/deepmerge/}
