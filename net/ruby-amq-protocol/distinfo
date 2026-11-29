@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.25 2026/09/06 15:08:56 taca Exp $
+$NetBSD: distinfo,v 1.26 2026/11/29 14:42:46 taca Exp $
 
-BLAKE2s (amq-protocol-2.9.0.gem) = cfe4dcec1a29c3187db07bd364f87c9957eb120139fea14cb207c831d951e693
-SHA512 (amq-protocol-2.9.0.gem) = 7a94924d78d3bd8723349a14bb6b4e78bc099095bf98a3e8e9291f73e3f3d62a802c8f15802a8771a67ce81d41a7117ed369834f631cd753ed61c3ac3b372512
-Size (amq-protocol-2.9.0.gem) = 26624 bytes
+BLAKE2s (amq-protocol-2.10.0.gem) = 6ef7c8681182dd6bd474a563b5e936b6acda625c4e2d8e5067856efd222a3f01
+SHA512 (amq-protocol-2.10.0.gem) = a49cc31cc08965f6a48e345153e8a677c4c0be04aff7135ef031cfd20ae49e9367b75b5b5ae6750d6b72d46adad7fbc2a9d29341e3f36ea267f50bbf2c304401
+Size (amq-protocol-2.10.0.gem) = 26624 bytes
