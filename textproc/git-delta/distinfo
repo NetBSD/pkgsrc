@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.22 2026/11/23 11:30:52 wiz Exp $
+$NetBSD: distinfo,v 1.23 2026/11/29 15:06:16 wiz Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -168,12 +168,12 @@ Size (darling_core-0.21.3.crate) = 74471 bytes
 BLAKE2s (darling_macro-0.21.3.crate) = e9a8a39740cb31c26264c3ee2276e4d65367cec4e67fd96e12d51930fc8d3e90
 SHA512 (darling_macro-0.21.3.crate) = 1931eb12cf86c6a66de874fc460ce086f7f970c7b45927057019f2a8c7fec66b3d5f6ed0b49412884c44d9c98515d71f41caa134f494f358923be1d00076553f
 Size (darling_macro-0.21.3.crate) = 2535 bytes
-BLAKE2s (delta-0.22.0.tar.gz) = f54397add48b9a951fd65e053c7ceb13ecb6af11b145ded9279f5c65099b90d3
-SHA512 (delta-0.22.0.tar.gz) = 722b876c5d7bcc087018ed14c1cc77a1dfb08abc93c8790177b87d5fed588c7b7b035bebad97cab1c6cd707075c57eb2114e5c2e49ebfe1560ee1c4888d05544
-Size (delta-0.22.0.tar.gz) = 667715 bytes
-BLAKE2s (delta-gitu-0.1.27.crate) = eb6ed2d9125b486f998680fe207b82d1c698059dbb06263b63e4cc21bbb6bc32
-SHA512 (delta-gitu-0.1.27.crate) = 8620dd250c193e96cff99a319fba7c5ffd247b20aa720b1c054b6020a9458f1dac53c30252756445af09556fd01e36edbe4ef82845bad675edf7619368359753
-Size (delta-gitu-0.1.27.crate) = 628056 bytes
+BLAKE2s (delta-0.23.0.tar.gz) = d567da0ff9f559de355c376c4c6b7edf5f5e9e7deeb6b2334dc6631a0cb77911
+SHA512 (delta-0.23.0.tar.gz) = 34215fca4ee4e3d131ad8e8005442b2e45ea541d04a288fd7b11b25e697b3f5187953957f5e36ee4a48ea8796a667b147bd44f1cf18ac3adc531afd65c7f7b5b
+Size (delta-0.23.0.tar.gz) = 673096 bytes
+BLAKE2s (delta-gitu-0.1.28.crate) = 6b85aea197675562c81fe0404a4ea2402a9ea548ce17d94cb4ca9c67dbc5c587
+SHA512 (delta-gitu-0.1.28.crate) = 35e3cf84468eff509e760b3253d74f180dfd25c3fb034ced1d1a5c23b042535733c1c6780a6a537d4040273d4f32c2a59003f7dd937e78e7bce3bce7ddc908fa
+Size (delta-gitu-0.1.28.crate) = 599403 bytes
 BLAKE2s (deranged-0.3.11.crate) = bfcf1fcac8bda51a4bcfc279f6900ed06df16264aa68c75d3df95db7b83e3e1b
 SHA512 (deranged-0.3.11.crate) = 48485666d3e50eb7976e91bed36bddbaea80fac4ac664723130069bd7d17893b6d1a2b82a4c3dd61677162e4305ba5ea8aec7bc2793d1b8b92dd1666c204fc43
 Size (deranged-0.3.11.crate) = 18043 bytes

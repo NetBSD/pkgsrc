@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.17 2026/11/23 11:30:52 wiz Exp $
+# $NetBSD: cargo-depends.mk,v 1.18 2026/11/29 15:06:16 wiz Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aho-corasick-1.1.2
@@ -56,7 +56,7 @@ CARGO_CRATE_DEPENDS+=	ctrlc-3.4.2
 CARGO_CRATE_DEPENDS+=	darling-0.21.3
 CARGO_CRATE_DEPENDS+=	darling_core-0.21.3
 CARGO_CRATE_DEPENDS+=	darling_macro-0.21.3
-CARGO_CRATE_DEPENDS+=	delta-gitu-0.1.27
+CARGO_CRATE_DEPENDS+=	delta-gitu-0.1.28
 CARGO_CRATE_DEPENDS+=	deranged-0.3.11
 CARGO_CRATE_DEPENDS+=	derive_more-2.1.1
 CARGO_CRATE_DEPENDS+=	derive_more-impl-2.1.1

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.24 2026/11/23 11:30:52 wiz Exp $
+# $NetBSD: Makefile,v 1.25 2026/11/29 15:06:16 wiz Exp $
 
-DISTNAME=	delta-0.22.0
+DISTNAME=	delta-0.23.0
 PKGNAME=	git-${DISTNAME}
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=dandavison/}
