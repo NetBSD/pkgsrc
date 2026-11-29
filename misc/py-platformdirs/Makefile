@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.62 2026/11/22 19:48:06 wiz Exp $
+# $NetBSD: Makefile,v 1.63 2026/11/29 15:51:01 wiz Exp $
 
-DISTNAME=	platformdirs-4.14.8
+DISTNAME=	platformdirs-4.14.9
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	misc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/platformdirs/}
