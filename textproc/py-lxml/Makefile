@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.135 2026/11/11 11:55:59 wiz Exp $
+# $NetBSD: Makefile,v 1.136 2026/11/29 15:49:52 wiz Exp $
 
-DISTNAME=	lxml-6.1.3
+DISTNAME=	lxml-6.2.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=l/lxml/}
 
@@ -21,17 +20,14 @@ USE_CC_FEATURES=	c99
 # 'for' loop initial declarations are only allowed in C99 mode
 FORCE_C_STD=		gnu99
 
-# as of 5.3.0, tests only work if lxml is built in-tree
-# pkgsrc defaults to out-of-src-tree though
-#
-# to manually test:
-# make patch
-# cd ${WRKSRC}
-# python3.13 setup.py build_ext -i
-# python3.13 test.py
+# as of 6.2.0
+# Ran 2028 tests in 4.781s
 
-# as of 6.0.0 this gives:
-# Ran 2003 tests in 5.956s
+pre-test:
+	cd ${WRKSRC} && ${SETENV} ${TEST_ENV} ${PYTHONBIN} setup.py build_ext --inplace
+
+do-test:
+	cd ${WRKSRC} && ${SETENV} ${TEST_ENV} ${PYTHONBIN} test.py
 
 PYTHON_VERSIONS_INCOMPATIBLE=	311
 
