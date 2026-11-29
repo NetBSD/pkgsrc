@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.19 2026/06/23 10:42:43 wiz Exp $
+@comment $NetBSD: PLIST,v 1.20 2026/11/29 15:24:45 wiz Exp $
 ${PYSITELIB}/cyclonedx/__init__.py
 ${PYSITELIB}/cyclonedx/__init__.pyc
 ${PYSITELIB}/cyclonedx/__init__.pyo
@@ -123,6 +123,9 @@ ${PYSITELIB}/cyclonedx/model/license.pyo
 ${PYSITELIB}/cyclonedx/model/lifecycle.py
 ${PYSITELIB}/cyclonedx/model/lifecycle.pyc
 ${PYSITELIB}/cyclonedx/model/lifecycle.pyo
+${PYSITELIB}/cyclonedx/model/model_card.py
+${PYSITELIB}/cyclonedx/model/model_card.pyc
+${PYSITELIB}/cyclonedx/model/model_card.pyo
 ${PYSITELIB}/cyclonedx/model/release_note.py
 ${PYSITELIB}/cyclonedx/model/release_note.pyc
 ${PYSITELIB}/cyclonedx/model/release_note.pyo

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.65 2026/08/16 12:20:26 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/11/29 15:24:45 wiz Exp $
 
-DISTNAME=	cyclonedx_python_lib-11.12.0
+DISTNAME=	cyclonedx_python_lib-11.13.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=c/cyclonedx-python-lib/}
@@ -23,8 +23,8 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-xmldiff>=2.6.3:../../textproc/py-xmldiff
 
 USE_LANGUAGES=	# none
 
-# as of 11.12.0
-# 40 failed, 6944 passed, 1397 warnings
+# as of 11.13.0
+# 40 failed, 7199 passed, 1405 warnings
 
 .include "../../lang/python/pyversion.mk"
 
