@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/11/23 14:05:44 taca Exp $
+# $NetBSD: Makefile,v 1.10 2026/11/29 14:29:48 taca Exp $
 
-DISTNAME=	Ascii85-2.0.2
+DISTNAME=	Ascii85-3.0.0
 CATEGORIES=	converters
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
