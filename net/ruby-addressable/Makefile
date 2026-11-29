@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.30 2026/04/10 13:56:03 tsutsui Exp $
+# $NetBSD: Makefile,v 1.31 2026/11/29 11:46:45 tsutsui Exp $
 
-DISTNAME=	addressable-2.9.0
+DISTNAME=	addressable-2.10.0
 CATEGORIES=	net
 
 MAINTAINER=	tsutsui@NetBSD.org
