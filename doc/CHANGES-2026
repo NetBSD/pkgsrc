@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8487 2026/11/29 11:32:39 tsutsui Exp $
+$NetBSD: CHANGES-2026,v 1.8488 2026/11/29 11:47:02 tsutsui Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12555,3 +12555,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/R-covr to 4.0.0 [makoto 2026-11-29]
 	Updated emulators/PC6001VX to 4.6.0 [tsutsui 2026-11-29]
 	Updated x11/mlterm to 3.9.6 [tsutsui 2026-11-29]
+	Updated net/ruby-addressable to 2.10.0 [tsutsui 2026-11-29]
