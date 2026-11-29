@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/11/11 11:55:16 wiz Exp $
+# $NetBSD: Makefile,v 1.11 2026/11/29 17:27:11 vins Exp $
 
-DISTNAME=	usenet_reborn-0.2.2
-PKGREVISION=	3
+DISTNAME=	usenet_reborn-2.0.0
 CATEGORIES=	news
 MASTER_SITES=	https://static.crates.io/crates/usenet_reborn/
 EXTRACT_SUFX=   .crate
