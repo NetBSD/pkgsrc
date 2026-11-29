@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.31 2026/11/10 18:55:30 bsiegert Exp $
+# $NetBSD: Makefile,v 1.32 2026/11/29 23:14:28 drixter Exp $
 
-DISTNAME=	miniflux-2.3.5
-PKGREVISION=	1
+DISTNAME=	miniflux-2.3.6
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=miniflux/}
 GITHUB_PROJECT=	v2
