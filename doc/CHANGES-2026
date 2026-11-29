@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8510 2026/11/29 15:50:01 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8511 2026/11/29 15:51:09 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12594,3 +12594,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated fonts/py-fonttools to 4.69.1 [wiz 2026-11-29]
 	Updated net/ruby-domain_name to 0.7.20261117 [taca 2026-11-29]
 	Updated textproc/py-lxml to 6.2.0 [wiz 2026-11-29]
+	Updated misc/py-platformdirs to 4.14.9 [wiz 2026-11-29]
