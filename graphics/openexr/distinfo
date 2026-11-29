@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.82 2026/11/15 19:47:08 wiz Exp $
+$NetBSD: distinfo,v 1.83 2026/11/29 15:21:54 wiz Exp $
 
-BLAKE2s (openexr-3.5.4.tar.gz) = 6791d37b841c4eeb636eade47bc4c37ef0c33d66114371f1ee517ccc0eff8f74
-SHA512 (openexr-3.5.4.tar.gz) = 060cad55f05456578ad4ad7f689235bd6a64f27566c0f2b3fa15f2b0ef042c7b4de2d32b3133f049329c07e3b323193589307bf08327d2ee1b8c45c68672a0b7
-Size (openexr-3.5.4.tar.gz) = 26480907 bytes
+BLAKE2s (openexr-3.5.5.tar.gz) = d802db1779c58d864054bb5d2a2046090ea207d3afde5cb761621652d0712e30
+SHA512 (openexr-3.5.5.tar.gz) = df3f2bae270fbedc4fd1d09d06f24129c063d1d67362a64abd8dec8f78ee443fd06316c9c383a2114a312d427a6d9d3e54e05aae9582c6413dffb23d72f4d4ea
+Size (openexr-3.5.5.tar.gz) = 26497629 bytes
