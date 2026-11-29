@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.5 2026/11/29 17:10:42 vins Exp $
+# $NetBSD: Makefile,v 1.6 2026/11/29 17:14:05 vins Exp $
 
 DISTNAME=	redlib-0.40.0
 CATEGORIES=	www
@@ -22,6 +22,7 @@ USE_LANGUAGES=	c c++
 .include "cargo-depends.mk"
 
 DEPENDS+=	daemonize-[0-9]*:../../sysutils/daemonize
+TOOL_DEPENDS+=	cmake-[0-9]*:../../devel/cmake
 
 RCD_SCRIPTS=	redlib
 
