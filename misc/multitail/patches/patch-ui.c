@@ -1,4 +1,4 @@
-$NetBSD: patch-ui.c,v 1.2 2025/05/27 19:15:12 vins Exp $
+$NetBSD: patch-ui.c,v 1.3 2026/11/29 17:52:46 vins Exp $
 
 * stdarg.h required for va_* macros.
 * strncpy() should not depend on the size of the source argument.
@@ -22,12 +22,3 @@ $NetBSD: patch-ui.c,v 1.2 2025/05/27 19:15:12 vins Exp $
  			if (loop == cur_re)
  				ui_inverse_on(mywin);
  			mvwprintw(mywin -> win, 4 + loop, 1, "%c%c %s", 
-@@ -1162,7 +1163,7 @@ int edit_regexp(void)
- 			if (toupper((cur -> pre)[loop].use_regex) == 'X')
- 			{
- 				char dummy[18];
--				strncpy(dummy, (cur -> pre)[loop].cmd, min(17, strlen((cur -> pre)[loop].cmd)));
-+				memcpy(dummy, (cur -> pre)[loop].cmd, min(17, strlen((cur -> pre)[loop].cmd)));
- 				dummy[17]=0x00;
- 				mvwprintw(mywin -> win, 4 + loop, 42, "%s", dummy);
- 				wmove(mywin -> win, 4 + loop, 41);

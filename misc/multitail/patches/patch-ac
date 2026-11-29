@@ -1,4 +1,4 @@
-$NetBSD: patch-ac,v 1.4 2025/09/08 07:43:34 vins Exp $
+$NetBSD: patch-ac,v 1.5 2026/11/29 17:52:46 vins Exp $
 
 * Support NetBSD curses.
 * Do not look for ncursesw.
@@ -6,16 +6,6 @@ $NetBSD: patch-ac,v 1.4 2025/09/08 07:43:34 vins Exp $
 
 --- mt.h.orig	2024-08-13 10:49:48.000000000 +0000
 +++ mt.h
-@@ -1,7 +1,9 @@
- #ifndef __MT_H__
- #define __MT_H__
- 
-+#ifndef _LARGEFILE64_SOURCE
- #define _LARGEFILE64_SOURCE	/* required for GLIBC to enable stat64 and friends */
-+#endif
- #include <regex.h>
- #include <stdint.h>
- #include <stdio.h>
 @@ -60,12 +62,12 @@ typedef enum { SCHEME_TYPE_EDIT = 0, SCH
  #endif
  

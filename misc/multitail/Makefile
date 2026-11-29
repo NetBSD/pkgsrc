@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2025/09/08 07:43:33 vins Exp $
+# $NetBSD: Makefile,v 1.35 2026/11/29 17:52:46 vins Exp $
 #
 
-DISTNAME=	multitail-7.1.5
-PKGREVISION=	1
+DISTNAME=	multitail-7.1.6
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=folkertvanheusden/}
 GITHUB_TAG=	${PKGVERSION_NOREV}
