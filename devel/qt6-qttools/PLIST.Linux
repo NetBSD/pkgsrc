@@ -1,0 +1,2 @@
+@comment $NetBSD: PLIST.Linux,v 1.1 2026/11/29 21:01:52 jakllsch Exp $
+qt6/bin/kmap2qmap
