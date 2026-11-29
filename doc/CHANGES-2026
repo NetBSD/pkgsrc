@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8519 2026/11/29 16:36:54 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8520 2026/11/29 16:43:25 vins Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12603,3 +12603,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated print/py-pikepdf to 10.18.3 [wiz 2026-11-29]
 	Updated sysutils/xosview2 to 2.3.5 [vins 2026-11-29]
 	Updated textproc/py-pdf to 7.2.0 [wiz 2026-11-29]
+	Updated mail/meli to 0.9.0 [vins 2026-11-29]
