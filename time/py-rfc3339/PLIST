@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2025/08/24 16:13:53 wiz Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/11/29 15:51:54 wiz Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -14,6 +14,3 @@ ${PYSITELIB}/pyrfc3339/parser.py
 ${PYSITELIB}/pyrfc3339/parser.pyc
 ${PYSITELIB}/pyrfc3339/parser.pyo
 ${PYSITELIB}/pyrfc3339/py.typed
-${PYSITELIB}/pyrfc3339/utils.py
-${PYSITELIB}/pyrfc3339/utils.pyc
-${PYSITELIB}/pyrfc3339/utils.pyo

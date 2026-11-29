@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2026/10/11 07:17:08 adam Exp $
+$NetBSD: distinfo,v 1.8 2026/11/29 15:51:54 wiz Exp $
 
-BLAKE2s (pyrfc3339-2.1.1.tar.gz) = 6806b3f937d13ad10736f332e351f1cb119c017033c10522a5af51bc1d23a6fd
-SHA512 (pyrfc3339-2.1.1.tar.gz) = be88f81b8a811c5d0be83ec8d9bc847f715eb8bf47e1822cf09544e7ba53d032fc32d9073cb39ead5033d7acbe5a54cceb6d9296de7267a5c84c71b9b0266456
-Size (pyrfc3339-2.1.1.tar.gz) = 12921 bytes
+BLAKE2s (pyrfc3339-2.1.2.tar.gz) = cd6200069002a2ec114c3efda7039cbe6058b2265e36ba293261faeb4c65d45c
+SHA512 (pyrfc3339-2.1.2.tar.gz) = d2c2fcc9155f5bbc9d9e0ce9b4c1ebd2924d104c7bfe43ead28ac14d9806c4f7060a0d4f812bfb1e0096d9e655afa3f8023e3a27772299582f40b257cb33e34b
+Size (pyrfc3339-2.1.2.tar.gz) = 14478 bytes

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/10/11 07:17:08 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/11/29 15:51:54 wiz Exp $
 
-DISTNAME=	pyrfc3339-2.1.1
+DISTNAME=	pyrfc3339-2.1.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py//}
 CATEGORIES=	time python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pyRFC3339/}
