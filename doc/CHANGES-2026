@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8534 2026/11/29 21:35:56 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8535 2026/11/29 23:14:49 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12618,3 +12618,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/rozi to 0.2.1 [pin 2026-11-29]
 	Updated sysutils/mirador to 1.22.4 [pin 2026-11-29]
 	Updated databases/postgresql-wal2json to 2.7 [wiz 2026-11-29]
+	Updated www/miniflux to 2.3.6 [drixter 2026-11-29]
