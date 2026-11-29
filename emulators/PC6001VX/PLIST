@@ -1,3 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2019/09/14 01:45:45 tsutsui Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/11/29 11:17:41 tsutsui Exp $
 bin/PC6001VX
 ${PLIST.manual}share/doc/PC6001VX/README.html
+${PLIST.manual}share/doc/PC6001VX/README_J.html

@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.56 2026/09/22 18:39:33 tsutsui Exp $
+$NetBSD: distinfo,v 1.57 2026/11/29 11:17:41 tsutsui Exp $
 
-BLAKE2s (PC6001VX_4.5.0_src.tar.gz) = bbeb28b2eeef8df4c50ee5823ffd3942c727f3f53314392c0a75fbdbc67b6cc1
-SHA512 (PC6001VX_4.5.0_src.tar.gz) = a44002db87be0a00c9223ce7362c8c9a51c309565414ccb5b9cb93ee02c75b332018c8105cba62949365ff89a19197aaf1fccda460b737804dc6519bb02793f1
-Size (PC6001VX_4.5.0_src.tar.gz) = 6083037 bytes
-SHA1 (patch-CMakeLists.txt) = 603ae22f77bf40449dbeee135ea15435b490b006
+BLAKE2s (PC6001VX_4.6.0_src.tar.gz) = a63c50239467b7e4ae8f45139f4343187f8959558bb9aa6a5fa780a0f7c2157c
+SHA512 (PC6001VX_4.6.0_src.tar.gz) = 5a7b1568e00a0e1a88ebbc2751ace1b6eb3b6bdc0cf14c453bf6448a0202a0d6253b14b092148c763dc09b29e50dcd8cc1716409cc32e67c93467288dae28716
+Size (PC6001VX_4.6.0_src.tar.gz) = 6103993 bytes
+SHA1 (patch-CMakeLists.txt) = 1d01c2b96e5c1c2aee9711b3e2a0b085e507bada

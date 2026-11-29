@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.132 2026/11/11 11:52:59 wiz Exp $
+# $NetBSD: Makefile,v 1.133 2026/11/29 11:17:41 tsutsui Exp $
 
-VERSION=		4.5.0
+VERSION=		4.6.0
 DISTNAME=		PC6001VX_${VERSION}_src
 PKGNAME=		${DISTNAME:S/_src//:S/_/-/}
-PKGREVISION=		4
 CATEGORIES=		emulators
 MASTER_SITES=		https://eighttails.up.seesaa.net/bin/
 
@@ -11,8 +10,6 @@ MAINTAINER=		tsutsui@NetBSD.org
 HOMEPAGE=		https://eighttails.seesaa.net/
 COMMENT=		Cross platform PC-6001 emulator
 LICENSE=		gnu-lgpl-v2.1
-
-TOOL_DEPENDS+=		qt6-qttools-[0-9]*:../../devel/qt6-qttools
 
 USE_TOOLS+=		pkg-config
 USE_LANGUAGES=		c++
@@ -34,6 +31,8 @@ do-install:
 	    ${DESTDIR}${PREFIX}/bin
 
 .include "../../devel/cmake/build.mk"
+BUILDLINK_DEPMETHOD.qt6-qttools=	build
+.include "../../devel/qt6-qttools/buildlink3.mk"
 .include "../../lang/qt6-qtdeclarative/buildlink3.mk"
 .include "../../multimedia/qt6-qtmultimedia/buildlink3.mk"
 .include "../../x11/qt6-qtbase/buildlink3.mk"

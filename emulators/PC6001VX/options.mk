@@ -1,4 +1,4 @@
-# $NetBSD: options.mk,v 1.7 2026/08/14 17:05:32 tsutsui Exp $
+# $NetBSD: options.mk,v 1.8 2026/11/29 11:17:41 tsutsui Exp $
 
 PKG_OPTIONS_VAR=	PKG_OPTIONS.PC6001VX
 PKG_SUPPORTED_OPTIONS=	debug ffmpeg manual sdl2
@@ -44,8 +44,9 @@ INSTALLATION_DIRS+=	share/doc/PC6001VX
 
 post-build:
 	cd ${WRKSRC} && asciidoc -o README.html README.adoc
+	cd ${WRKSRC} && asciidoc -o README_J.html README_J.adoc
 
 post-install:
-	${INSTALL_DATA} ${WRKSRC}/README.html \
+	${INSTALL_DATA} ${WRKSRC}/README.html ${WRKSRC}/README_J.html \
 	    ${DESTDIR}${PREFIX}/share/doc/PC6001VX
 .endif
