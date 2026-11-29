@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.24 2026/11/03 16:00:06 taca Exp $
+# $NetBSD: Makefile,v 1.25 2026/11/29 15:06:17 taca Exp $
 
-DISTNAME=	domain_name-0.7.20261031
+DISTNAME=	domain_name-0.7.20261117
 CATEGORIES=	net
 
 MAINTAINER=	minskim@NetBSD.org

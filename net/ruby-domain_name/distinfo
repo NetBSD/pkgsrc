@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 16:00:06 taca Exp $
+$NetBSD: distinfo,v 1.27 2026/11/29 15:06:17 taca Exp $
 
-BLAKE2s (domain_name-0.7.20261031.gem) = 93da80c474af12cb7df004baa3565b7da3c87ea4fa4e570df2874b555cbdc8d5
-SHA512 (domain_name-0.7.20261031.gem) = a6a3b4b09cad0f2cf5528d03ab06751144be0d20424baac6276bc30159c80d2c8fd344e33ab79dbd00e41db0b8bb3ce471df74b4acdbb730bce473914aca632f
-Size (domain_name-0.7.20261031.gem) = 165888 bytes
+BLAKE2s (domain_name-0.7.20261117.gem) = a6a79a7743dcb4550595b446da72326432cd1b404b63b66f775eca07415f6d10
+SHA512 (domain_name-0.7.20261117.gem) = 66e46422f31fe0694f5f8086ca1847e6d8ddeb27e15f0947dfd098d75e28e33447ce3420925af96b1f3f9849c42ca6da10b87b4e4587b88459c62d3ff7ffb695
+Size (domain_name-0.7.20261117.gem) = 167424 bytes
