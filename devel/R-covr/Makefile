@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.9 2026/06/07 15:14:40 mef Exp $
+# $NetBSD: Makefile,v 1.10 2026/11/29 04:35:11 mef Exp $
 
 R_PKGNAME=	covr
-R_PKGVER=	3.6.5
+R_PKGVER=	4.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -13,7 +13,7 @@ DEPENDS+=	R-withr>=1.0.2:../../devel/R-withr
 DEPENDS+=	R-digest>=0.6.33:../../security/R-digest
 DEPENDS+=	R-jsonlite>=1.6:../../textproc/R-jsonlite
 DEPENDS+=	R-yaml>=2.2.0:../../textproc/R-yaml
-DEPENDS+=	R-httr>=1.4.1:../../www/R-httr
+DEPENDS+=	R-httr2-[0-9]*:../../www/R-httr2
 DEPENDS+=	R-rex>=0:../../devel/R-rex
 
 TEST_DEPENDS+=	R-memoise-[0-9]*:../../devel/R-memoise
