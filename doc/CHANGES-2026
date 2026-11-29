@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8527 2026/11/29 17:54:59 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8528 2026/11/29 17:56:43 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12611,3 +12611,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/multitail to 7.1.6 [vins 2026-11-29]
 	Updated devel/p5-Data-Dump to 1.28 [wiz 2026-11-29]
 	Updated mail/p5-Email-Address-XS to 1.06 [wiz 2026-11-29]
+	Updated converters/p5-Sereal-Decoder to 7.009 [wiz 2026-11-29]
