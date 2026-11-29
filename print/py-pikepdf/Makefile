@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.37 2026/11/16 06:05:27 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/11/29 16:20:07 wiz Exp $
 
-DISTNAME=	pikepdf-10.18.2
+DISTNAME=	pikepdf-10.18.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	print python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pikepdf/}
@@ -27,8 +27,8 @@ USE_CXX_FEATURES=	c++17
 USE_LANGUAGES=		c c++
 USE_TOOLS+=		cmake pkg-config
 
-# as of 10.18.1
-# 4822 passed, 60 skipped, 1 xfailed, 1 xpassed
+# as of 10.18.3, after 'make install'
+# 4824 passed, 60 skipped, 1 xfailed, 1 xpassed
 
 PYTHON_VERSIONS_INCOMPATIBLE=	311
 
