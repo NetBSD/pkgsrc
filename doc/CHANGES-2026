@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8520 2026/11/29 16:43:25 vins Exp $
+$NetBSD: CHANGES-2026,v 1.8521 2026/11/29 16:58:59 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12604,3 +12604,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/xosview2 to 2.3.5 [vins 2026-11-29]
 	Updated textproc/py-pdf to 7.2.0 [wiz 2026-11-29]
 	Updated mail/meli to 0.9.0 [vins 2026-11-29]
+	Updated textproc/rumdl to 0.3.9 [wiz 2026-11-29]
