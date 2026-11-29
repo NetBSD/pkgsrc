@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/11/23 02:26:52 ktnb Exp $
+$NetBSD: distinfo,v 1.4 2026/11/29 16:08:29 ktnb Exp $
 
-BLAKE2s (libdatachannel-0.24.8.tar.gz) = 4a6d0d3f3aa659534dfe1a1c4fda68fc525d8f2243f0759c7169f55e5104c786
-SHA512 (libdatachannel-0.24.8.tar.gz) = 99eaecf794695534bd2220469b9d575bc110eb777131d158ef529acacc2812fd8793b827eb7685e2ea6f48aa224ad87633e379b83e2ccb898fca8bb91917f64c
-Size (libdatachannel-0.24.8.tar.gz) = 52656578 bytes
+BLAKE2s (libdatachannel-0.25.0.tar.gz) = 1ba80a36d21607c01416569b394f20a268fdd60ec8307c727410a2bd407b0ad8
+SHA512 (libdatachannel-0.25.0.tar.gz) = 524f98a2bea897ad96146aa4cb08e5cafcb4404637f548586c6ab32b4677616a0c171eaf258dd6e97d69bfeaf32bf8d8e3255dbc54af69b88860ff8f582090ab
+Size (libdatachannel-0.25.0.tar.gz) = 52700232 bytes
