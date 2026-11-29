@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.9 2026/11/24 14:03:54 gutteridge Exp $
+$NetBSD: distinfo,v 1.10 2026/11/29 21:23:36 gutteridge Exp $
 
 BLAKE2s (firefox-153.8.0esr.source.tar.xz) = ed304d355364d9881ca337a35cfce27aec50f7c2bada0d44746cfbc7d70fd8f8
 SHA512 (firefox-153.8.0esr.source.tar.xz) = b6991b55e4a0bff7320ac5f3db1330ce63e274a9f77c6e7e623713ec05aca8d7433a9acdf3f6e12aa1b2878cd2d2b81e6fe78100a68a5384a2f327e8de5a02ce
@@ -9,6 +9,7 @@ Size (nodejs-output-153.0.tgz) = 247910 bytes
 SHA1 (patch-browser_app_profile_firefox.js) = f111e03a9c70b6ad5ba64bf95d45302b9256687a
 SHA1 (patch-build_gn__processor.py) = 078f773104bf4c1b30584564aefe365db6ba6daf
 SHA1 (patch-build_moz.configure_init.configure) = 65deb3c233df0aab81eb1fca05d708e5a4ed169a
+SHA1 (patch-build_moz.configure_libraries.configure) = dfd3ed224bfae175c1e4bc09cfca0776a3e54395
 SHA1 (patch-build_moz.configure_rust.configure) = 25ddfacd29cebbc6db005dbe61a2a7446d480678
 SHA1 (patch-config_gcc-stl-wrapper.template.h) = f2d19349e2e93c0f82db0a76124103e6ae6bba9d
 SHA1 (patch-config_makefiles_rust.mk) = 25eb2d4c99ace2b215917490f28ceb90ab90145f

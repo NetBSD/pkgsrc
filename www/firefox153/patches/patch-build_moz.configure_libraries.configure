@@ -1,0 +1,54 @@
+$NetBSD: patch-build_moz.configure_libraries.configure,v 1.1 2026/11/29 21:23:37 gutteridge Exp $
+
+Check for shm_open in librt, needed on at least NetBSD.
+
+--- build/moz.configure/libraries.configure.orig	2026-11-17 21:34:37.000000000 +0000
++++ build/moz.configure/libraries.configure
+@@ -4,6 +4,28 @@
+ 
+ 
+ @template
++def check_shm_open(lib=None, when=None):
++    check_msg = "for shm_open"
++    flags = []
++
++    if lib is not None:
++        check_msg += f" in {lib}"
++        flags.append(f"-l{lib}")
++
++    check_when = building_with_gnu_compatible_cc
++    if when is not None:
++        check_when &= when
++
++    return try_link(
++        includes=["sys/types.h", "sys/mman.h", "fcntl.h"],
++        body="shm_open(\"shmtest\", O_RDONLY|O_CREAT, 0444);",
++        check_msg=check_msg,
++        flags=flags,
++        when=check_when,
++    )
++
++
++@template
+ def check_clock_monotonic_support(lib=None, when=None):
+     check_msg = "for clock_gettime(CLOCK_MONOTONIC)"
+     flags = []
+@@ -30,6 +52,9 @@ have_rt_clock_monotonic_support = check_clock_monotoni
+     lib="rt", when=~have_raw_clock_monotonic_support
+ )
+ 
++have_raw_shm_open = check_shm_open()
++have_rt_shm_open = check_shm_open(lib="rt", when=~have_raw_shm_open)
++
+ set_define(
+     "HAVE_CLOCK_MONOTONIC",
+     have_raw_clock_monotonic_support | have_rt_clock_monotonic_support,
+@@ -39,7 +64,7 @@ set_config(
+     have_raw_clock_monotonic_support | have_rt_clock_monotonic_support,
+ )
+ 
+-set_config("REALTIME_LIBS", ["-lrt"], when=have_rt_clock_monotonic_support)
++set_config("REALTIME_LIBS", ["-lrt"], when=have_rt_clock_monotonic_support | have_rt_shm_open)
+ 
+ 
+ have_res_ninit = try_link(
