@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8485 2026/11/29 04:35:19 mef Exp $
+$NetBSD: CHANGES-2026,v 1.8486 2026/11/29 11:17:58 tsutsui Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12553,3 +12553,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated editors/vim-share to 9.2.1421 [morr 2026-11-28]
 	Updated graphics/mesa to 26.3.1 [wiz 2026-11-28]
 	Updated devel/R-covr to 4.0.0 [makoto 2026-11-29]
+	Updated emulators/PC6001VX to 4.6.0 [tsutsui 2026-11-29]
