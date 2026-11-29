@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.6 2026/10/05 10:57:22 tnn Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/11/29 15:10:09 wiz Exp $
 share/grafana/plugins/prometheus/1414.js
 share/grafana/plugins/prometheus/1450.js
 share/grafana/plugins/prometheus/1450.js.map
@@ -200,5 +200,7 @@ share/grafana/plugins/prometheus/module.js.map
 share/grafana/plugins/prometheus/plugin.json
 share/grafana/plugins/prometheus/schema/dsconfig.json
 share/grafana/plugins/prometheus/schema/v0alpha1.json
+share/grafana/plugins/prometheus/schema/v0alpha1/query.examples.json
+share/grafana/plugins/prometheus/schema/v0alpha1/query.types.json
 share/grafana/plugins/prometheus/schema/v0alpha1/settings.examples.json
 share/grafana/plugins/prometheus/schema/v0alpha1/settings.json

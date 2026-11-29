@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2026/11/22 18:53:47 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/11/29 15:10:09 wiz Exp $
 
-DISTNAME=	grafana-prometheus-datasource-13.2.7
+DISTNAME=	grafana-prometheus-datasource-13.3.0
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=grafana/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
