@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8505 2026/11/29 15:24:54 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8506 2026/11/29 15:25:44 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12589,3 +12589,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/libvips to 8.18.8 [wiz 2026-11-29]
 	Updated graphics/openexr to 3.5.5 [wiz 2026-11-29]
 	Updated security/py-cyclonedx-python-lib to 11.13.0 [wiz 2026-11-29]
+	Updated devel/py-deepmerge to 4.0.1 [wiz 2026-11-29]
