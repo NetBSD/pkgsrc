@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.51 2026/11/08 19:14:26 wiz Exp $
+# $NetBSD: Makefile,v 1.52 2026/11/29 16:06:24 wiz Exp $
 
-DISTNAME=	rope-1.15.2
+DISTNAME=	rope-1.16.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=r/rope/}
@@ -19,8 +19,8 @@ USE_LANGUAGES=	# none
 
 PYTHON_VERSIONS_INCOMPATIBLE=	311 # py-toolconfig -> py-sphinx
 
-# as of 1.15.2
-# 2157 passed, 7 skipped, 5 xfailed, 1981 warnings
+# as of 1.16.0
+# 2184 passed, 7 skipped, 5 xfailed, 2005 warnings
 
 .include "../../lang/python/batteries-included.mk"
 .include "../../lang/python/wheel.mk"

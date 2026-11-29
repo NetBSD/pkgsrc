@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.31 2026/11/08 19:14:26 wiz Exp $
+$NetBSD: distinfo,v 1.32 2026/11/29 16:06:24 wiz Exp $
 
-BLAKE2s (rope-1.15.2.tar.gz) = 355ca1affcf4d1af29c2a837007d8ff54cc59a86792cd1a6234038453c428fbb
-SHA512 (rope-1.15.2.tar.gz) = 85a6c6c37d34f14e0509e62a7b34bebea538e57c2b117f051ccd4b4e4f9f6c3c2a308456b0064ecf726247d6846bfc27adb2ca70152da08e39f388287b3e8a5e
-Size (rope-1.15.2.tar.gz) = 303988 bytes
+BLAKE2s (rope-1.16.0.tar.gz) = f41cfecd417e5928c6975a4741b5911a696a3b50b6fd0cc4690d30ad65736ab2
+SHA512 (rope-1.16.0.tar.gz) = aa99a0b3641bf606a795646c8c381aedf49bd9bb0a8cb4ecdd211edefcb25009744b0b0822dcd98e380a5ac233f6202d9782feabea884df6f85f81b839193488
+Size (rope-1.16.0.tar.gz) = 311527 bytes
