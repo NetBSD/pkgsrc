@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.39 2025/12/03 09:18:16 pin Exp $
+# $NetBSD: Makefile,v 1.40 2026/11/29 13:45:32 fox Exp $
 
-DISTNAME=	bat-0.26.1
+DISTNAME=	bat-0.27.0
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=sharkdp/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
