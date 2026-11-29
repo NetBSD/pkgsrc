@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/02/03 09:08:18 wiz Exp $
+# $NetBSD: Makefile,v 1.5 2026/11/29 17:10:42 vins Exp $
 
-DISTNAME=	redlib-0.36.0
+DISTNAME=	redlib-0.40.0
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=redlib-org/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -16,6 +16,8 @@ LICENSE=	gnu-agpl-v3
 CONFLICTS+=	libreddit-[0-9]*
 SUPERSEDES+=	libreddit-[0-9]*
 PREV_PKGPATH=	www/libreddit
+
+USE_LANGUAGES=	c c++
 
 .include "cargo-depends.mk"
 
