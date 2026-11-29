@@ -1,6 +1,7 @@
-$NetBSD: distinfo,v 1.2 2026/11/22 18:21:29 wiz Exp $
+$NetBSD: distinfo,v 1.3 2026/11/29 13:04:45 wiz Exp $
 
 BLAKE2s (libgourou/v0.9.tar.gz) = e5234e18597a6dcfd4082b52650d2992c51eaa8ec0dce1f19588d93f65a79930
 SHA512 (libgourou/v0.9.tar.gz) = 9d1804efcc66689e3dda3060443cdfce16a553770e8e973c3eb990845076879beaf78a8ebf9d1b496defbcaf4c602d8528f0e214242ec02f146e13c187e40c7b
 Size (libgourou/v0.9.tar.gz) = 55613 bytes
-SHA1 (patch-Makefile) = 2a567f495014c9afe4f6d5e85d5a395bc72e995c
+SHA1 (patch-Makefile) = 2a375baa312a2592e433bec326e06fcca5721a6c
+SHA1 (patch-utils_Makefile) = 48f253b3c78675baea637fa7a1cf83aa5e69817b

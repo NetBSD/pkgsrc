@@ -1,0 +1,20 @@
+$NetBSD: patch-utils_Makefile,v 1.1 2026/11/29 13:04:45 wiz Exp $
+
+https://forge.soutade.fr/soutade/libgourou/commit/a3e5936143dd50a4aec0ba3c85d6e68d93b9d141
+
+--- utils/Makefile.orig	2026-11-08 19:27:52.000000000 +0000
++++ utils/Makefile
+@@ -45,11 +45,8 @@ uninstall:
+ 	install -m 644 man/*.1 $(DESTDIR)$(PREFIX)/$(MANDIR)/man1
+ 
+ uninstall:
+-	cd $(DESTDIR)$(PREFIX)/$(BINDIR)
+-	rm -f $(TARGET_BINARIES)
+-	cd -
+-	cd $(DESTDIR)$(PREFIX)/$(MANDIR)/man1
+-	rm -f $(addsuffix .1,$(TARGET_BINARIES)
++	cd $(DESTDIR)$(PREFIX)/$(BINDIR) && rm -f $(TARGET_BINARIES)
++	cd $(DESTDIR)$(PREFIX)/$(MANDIR)/man1 && rm -f $(addsuffix .1,$(TARGET_BINARIES))
+ 
+ clean:
+ 	rm -f $(TARGETS) $(COMMON_LIB)
