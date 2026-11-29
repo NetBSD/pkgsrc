@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8532 2026/11/29 18:42:18 pin Exp $
+$NetBSD: CHANGES-2026,v 1.8533 2026/11/29 18:43:21 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12616,3 +12616,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated converters/p5-Sereal to 7.009 [wiz 2026-11-29]
 	Updated devel/gitpane to 0.20.2 [pin 2026-11-29]
 	Updated misc/rozi to 0.2.1 [pin 2026-11-29]
+	Updated sysutils/mirador to 1.22.4 [pin 2026-11-29]
