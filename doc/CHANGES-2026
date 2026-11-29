@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8496 2026/11/29 15:00:46 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8497 2026/11/29 15:01:08 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12580,3 +12580,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/ruby-RMagick to 7.3.1 [taca 2026-11-29]
 	Updated net/ruby-amq-protocol to 2.10.0 [taca 2026-11-29]
 	Updated devel/chrono-date to 3.0.6 [wiz 2026-11-29]
+	Updated net/ruby-dnsruby to 2.0.0 [taca 2026-11-29]
