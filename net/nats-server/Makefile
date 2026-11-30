@@ -1,17 +1,16 @@
-# $NetBSD: Makefile,v 1.67 2026/11/10 18:55:15 bsiegert Exp $
-#
+# $NetBSD: Makefile,v 1.68 2026/11/30 13:32:45 adam Exp $
 
-DISTNAME=		nats-server-2.1.9
-PKGREVISION=		65
-CATEGORIES=		net
-MASTER_SITES=		${MASTER_SITE_GITHUB:=nats-io/}
-GITHUB_TAG=		v${PKGVERSION_NOREV}
+DISTNAME=	nats-server-2.15.3
+CATEGORIES=	net
+MASTER_SITES=	${MASTER_SITE_GITHUB:=nats-io/}
+GITHUB_TAG=	v${PKGVERSION_NOREV}
 
-HOMEPAGE=		https://nats.io/
-COMMENT=		Simple, secure and high performance messaging system
-LICENSE=		apache-2.0
+MAINTAINER=	pkgsrc-users@NetBSD.org
+HOMEPAGE=	https://nats.io/
+COMMENT=	Simple, secure and high performance messaging system
+LICENSE=	apache-2.0
 
-BUILD_DEFS+=		VARBASE
+BUILD_DEFS+=	VARBASE
 
 GO_BUILD_PATTERN=	.
 
@@ -21,10 +20,10 @@ NATS_HOMEDIR=		${VARBASE}/nats-server
 NATS_LOGDIR=		${VARBASE}/log/nats-server
 NATS_LOGFILE=		${NATS_LOGDIR}/nats-server.log
 
-CHECK_SSP_SKIP=		bin/*
+CHECK_SSP_SKIP=		bin/nats-server
 
-.include "go-modules.mk"
-
+# Must be included before bsd.prefs.mk because of MKPIE_SUPPORTED.
+.include "../../lang/go/go-module.mk"
 .include "../../mk/bsd.prefs.mk"
 
 PKG_GROUPS=	${NATS_GROUP}
@@ -55,16 +54,10 @@ INSTALLATION_DIRS=	bin ${EGDIR}
 OWN_DIRS_PERMS+=	${NATS_HOMEDIR} ${NATS_USER} ${NATS_GROUP} 0700
 MAKE_DIRS_PERMS+=	${NATS_LOGDIR} ${NATS_USER} ${NATS_GROUP} 0700
 
-.include "../../lang/go/go-module.mk"
-
 post-install:
 	${ECHO} "# Example config, see https://docs.nats.io/nats-server/configuration" > \
 		${DESTDIR}/${EGDIR}/nats-server.conf
 
-# FIXME: replace by proper LDFLAGS handling
-_WRAP_EXTRA_ARGS.CC+=	${_RELRO_LDFLAGS}
-_WRAP_EXTRA_ARGS.CXX+=	${_RELRO_LDFLAGS}
-CWRAPPERS_PREPEND.cc+=	${_RELRO_LDFLAGS}
-CWRAPPERS_PREPEND.cxx+=	${_RELRO_LDFLAGS}
+.include "go-modules.mk"
 
 .include "../../mk/bsd.pkg.mk"
