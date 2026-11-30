@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8544 2026/11/30 10:28:32 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8545 2026/11/30 11:14:20 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12632,3 +12632,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/p5-Net-Server to 2.018nb3 [wiz 2026-11-30]
 	Updated mail/py-email_validator to 2.4.0 [adam 2026-11-30]
 	Updated misc/py-icecream to 2.3.0 [adam 2026-11-30]
+	Added devel/p5-File-Util-SecureDir version 0.1.0 [wiz 2026-11-30]
