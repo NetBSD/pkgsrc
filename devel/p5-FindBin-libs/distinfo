@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2024/10/27 19:50:41 schmonz Exp $
+$NetBSD: distinfo,v 1.23 2026/11/30 11:15:26 wiz Exp $
 
-BLAKE2s (FindBin-libs-v4.0.4.tar.gz) = 1db073c06149def0fcdd66844e23854ffb490c8d1b8aaae50dd750260ca91d5e
-SHA512 (FindBin-libs-v4.0.4.tar.gz) = 4844361d15344606159ef9a730bc4802b0e7fda2d1971d61a1a8396b8582673a5c25a64aa1c28fa01467547c685bc5a9c6a3ddac630db5c740a56b7b70cb711f
-Size (FindBin-libs-v4.0.4.tar.gz) = 63593 bytes
+BLAKE2s (FindBin-libs-v5.5.3.tar.gz) = 354242091ce9017d682ab60da1992221f37a3837d42c1abeb502f8ed3f57a394
+SHA512 (FindBin-libs-v5.5.3.tar.gz) = 5179eb067450fd64ac5b6160696a26c201c8b92f27517afb514e203fc934d1726aeda52e2355ff5152492b0f60ae11b2faa402262988a00d925da5778e371d12
+Size (FindBin-libs-v5.5.3.tar.gz) = 115240 bytes
