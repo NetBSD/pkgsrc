@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8540 2026/11/30 09:08:38 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8541 2026/11/30 09:48:51 roy Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12627,3 +12627,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/rtorrent to 0.16.29 [adam 2026-11-30]
 	Updated devel/py-pylint to 4.1.5 [adam 2026-11-30]
 	Updated graphics/mesa to 26.3.1nb1 [wiz 2026-11-30]
+	Updated net/dhcpcd to 10.5.3 [roy 2026-11-30]
