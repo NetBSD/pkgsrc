@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/11/30 20:55:05 ktnb Exp $
+
+BLAKE2s (libfixposix-0.5.1.tar.gz) = dc4862ae508e2285b6c788eb0c36589459011b916d7ccdb12388768f3cc7b1ae
+SHA512 (libfixposix-0.5.1.tar.gz) = 7749f560e779d4dc5712f9871fcca6b6143c482cef90c1785616c2520d75a82b22831ab5e6b76e703dccd1f5344baddf847623ccb91b0552feae6aa7054ac859
+Size (libfixposix-0.5.1.tar.gz) = 41296 bytes

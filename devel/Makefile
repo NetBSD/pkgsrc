@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4745 2026/11/30 14:25:12 leot Exp $
+# $NetBSD: Makefile,v 1.4746 2026/11/30 20:55:04 ktnb Exp $
 #
 
 COMMENT=	Development utilities
@@ -1030,6 +1030,7 @@ SUBDIR+=	libf2c
 SUBDIR+=	libffcall
 SUBDIR+=	libffi
 SUBDIR+=	libfirm
+SUBDIR+=	libfixposix
 SUBDIR+=	libfreefare
 SUBDIR+=	libftdi
 SUBDIR+=	libftdi1

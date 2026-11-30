@@ -1,0 +1,25 @@
+@comment $NetBSD: PLIST,v 1.1 2026/11/30 20:55:05 ktnb Exp $
+include/lfp.h
+include/lfp/aux.h
+include/lfp/buildinfo.h
+include/lfp/dirent.h
+include/lfp/errno.h
+include/lfp/fcntl.h
+include/lfp/ioctl.h
+include/lfp/mman.h
+include/lfp/resource.h
+include/lfp/select.h
+include/lfp/sendfile.h
+include/lfp/signal.h
+include/lfp/socket.h
+include/lfp/spawn.h
+include/lfp/stat.h
+include/lfp/stdlib.h
+include/lfp/strerror.h
+include/lfp/string.h
+include/lfp/syslog.h
+include/lfp/time.h
+include/lfp/unistd.h
+include/lfp/wait.h
+lib/libfixposix.la
+lib/pkgconfig/libfixposix.pc
