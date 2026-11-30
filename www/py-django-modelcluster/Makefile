@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/05/20 09:58:11 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/11/30 11:59:56 adam Exp $
 
-DISTNAME=	django_modelcluster-6.5
+DISTNAME=	django_modelcluster-6.5.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/django-modelcluster/}
