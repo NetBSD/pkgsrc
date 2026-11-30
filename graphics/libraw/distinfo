@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.32 2026/04/11 17:08:22 wiz Exp $
+$NetBSD: distinfo,v 1.33 2026/11/30 11:40:18 wiz Exp $
 
-BLAKE2s (LibRaw-0.22.1.tar.gz) = fff4bbccf74baa17c44b095e7f50423b8c97a7fc2552fdfbfcc6cfe9c831b532
-SHA512 (LibRaw-0.22.1.tar.gz) = 5b54bcc9a158da414806f0b8e890886323a153467aeb115e0bba662adf853560af68eec0a58a1f26438ec85ff4511f5332209c1cfda663dc6c889419f075476b
-Size (LibRaw-0.22.1.tar.gz) = 1682411 bytes
+BLAKE2s (LibRaw-0.22.3.tar.gz) = e8738e64d233412ff624c9c390f48bc203fae23cb3731dcfaa67fbcd9ed07680
+SHA512 (LibRaw-0.22.3.tar.gz) = 69d463ffc896b7226807a9e926308dba1c0579e4e9bc759ceabba39eb5bdfe98091a4a7402b992b754fdc7a232bdfc2d4b1bae863fe7a689da8d019e5ae2e4f0
+Size (LibRaw-0.22.3.tar.gz) = 1689119 bytes
 SHA1 (patch-libraw__r.pc.in) = 6e5057a9cbdfba5782a7f6fd7c9f49333b4fb920

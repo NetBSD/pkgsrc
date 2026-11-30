@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.40 2026/04/11 17:08:22 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/11/30 11:40:18 wiz Exp $
 
-DISTNAME=	LibRaw-0.22.1
+DISTNAME=	LibRaw-0.22.3
 PKGNAME=	${DISTNAME:tl}
 CATEGORIES=	graphics
 MASTER_SITES=	https://www.libraw.org/data/
