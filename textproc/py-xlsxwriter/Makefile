@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.84 2026/11/22 20:04:41 wiz Exp $
+# $NetBSD: Makefile,v 1.85 2026/11/30 12:30:10 adam Exp $
 
-DISTNAME=	xlsxwriter-3.3.4
+DISTNAME=	xlsxwriter-3.3.5
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:tl}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=X/XlsxWriter/}

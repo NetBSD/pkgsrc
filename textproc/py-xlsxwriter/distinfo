@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.79 2026/11/22 20:04:41 wiz Exp $
+$NetBSD: distinfo,v 1.80 2026/11/30 12:30:10 adam Exp $
 
-BLAKE2s (xlsxwriter-3.3.4.tar.gz) = 65ad17e50f7f11ef430b25a2f8b56a23b3ba81ebcf387ea2cb8dac24b5951f56
-SHA512 (xlsxwriter-3.3.4.tar.gz) = 6b27fd139fc79951e5f26635b0194d2484ecd212c70c0a30fa661290cc241def7e910bd33ff117323fea09907b6bcfccaef06debf92375656f8174a6a2188485
-Size (xlsxwriter-3.3.4.tar.gz) = 239201 bytes
+BLAKE2s (xlsxwriter-3.3.5.tar.gz) = ee0a7bd283d039bcec17085d15deabbdd09b33249a58a4126937b492ddad9caf
+SHA512 (xlsxwriter-3.3.5.tar.gz) = f35e2ee3fd6a32c0185e3b1c71e9439e77de3bfcfa61c56a01cd33989b373642ee92f90743353770d579fe1e53c9eded902e71bf9d4a0ae74f97e6d18fcf5c07
+Size (xlsxwriter-3.3.5.tar.gz) = 240090 bytes
