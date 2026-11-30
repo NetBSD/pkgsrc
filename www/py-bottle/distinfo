@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.18 2025/06/30 19:43:07 adam Exp $
+$NetBSD: distinfo,v 1.19 2026/11/30 13:57:55 adam Exp $
 
-BLAKE2s (bottle-0.13.4.tar.gz) = 442af345b639c9f7d25016ecaf81de7ee13a07e9269caf859e0db65bcfd65e77
-SHA512 (bottle-0.13.4.tar.gz) = f26261e6974533a0183f33bd9b7ed5f5c0852d0d6c866c253c954045738a1d98a17a8d33679c7b4c5b5bd12486f6b5b608ff95f5efe2115f2679c1b22ab3d355
-Size (bottle-0.13.4.tar.gz) = 98717 bytes
+BLAKE2s (bottle-0.13.5.tar.gz) = 1df25d9a6d320230c1f58f87e923da959b0adbb2b21c5129d80cd2107757f61c
+SHA512 (bottle-0.13.5.tar.gz) = 3081f51a8fa93ea632ae60ed8be08645cc6f38233f667bd17509e3903ba30292d18deefb09da3dab5d01893c5e9a1d10ad792a1efea353b61816af9ec7cec81b
+Size (bottle-0.13.5.tar.gz) = 99473 bytes
