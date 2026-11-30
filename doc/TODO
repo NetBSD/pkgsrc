@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28498 2026/11/30 09:08:38 wiz Exp $
+$NetBSD: TODO,v 1.28499 2026/11/30 09:52:33 wiz Exp $
 
 Suggested new packages
 ======================
@@ -556,7 +556,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o delegate-9.9.13
 	o diction-1.14
 	o diesel-2.3.0
-	o digikam-9.2.0 [source tarball missing: https://bugs.kde.org/show_bug.cgi?id=529588]
 	o direvent-5.2
 	o discount-3.0.2.0 [wip]
 	o distcc-pump-3.3.5
