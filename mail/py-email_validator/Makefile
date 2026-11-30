@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2025/08/27 09:21:19 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/11/30 10:26:42 adam Exp $
 
-DISTNAME=	email_validator-2.3.0
+DISTNAME=	email_validator-2.4.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	mail python
 MASTER_SITES=	${MASTER_SITE_PYPI:=e/email-validator/}
@@ -16,9 +16,7 @@ DEPENDS+=	${PYPKGPREFIX}-dns>=2.0.0:../../net/py-dns
 
 USE_LANGUAGES=	# none
 
-post-install:
-	cd ${DESTDIR}${PREFIX}/bin && \
-	${MV} email_validator email_validator-${PYVERSSUFFIX} || ${TRUE}
+PY_RENAME_BINARIES=	email_validator
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"

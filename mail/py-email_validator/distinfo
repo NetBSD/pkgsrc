@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2025/08/27 09:21:19 adam Exp $
+$NetBSD: distinfo,v 1.12 2026/11/30 10:26:42 adam Exp $
 
-BLAKE2s (email_validator-2.3.0.tar.gz) = b2e02e038df8d38c8b3f68b6225d2caf608f21f34ce548858da060658ab34590
-SHA512 (email_validator-2.3.0.tar.gz) = eea74a49599145760b2f66a0d4569ed3131e14d783a3177d3748595e04a0ccf39c48f8f255625cba0a537bbbd90cfc2fcf56c876a6b9f24a3528103157439738
-Size (email_validator-2.3.0.tar.gz) = 51238 bytes
+BLAKE2s (email_validator-2.4.0.tar.gz) = 23233825517c097c40889ffb5063e0b19439afa08cc208d3bcfc8e28aa6ab3ca
+SHA512 (email_validator-2.4.0.tar.gz) = fa22ae26eb0a5b065339379a51187f81cda40bcb5f4f6e545935b2c628cba5c0696cb2f60520bd148797ecb9faa1129f4d9ba4de76248803dfdb182bd428281f
+Size (email_validator-2.4.0.tar.gz) = 55168 bytes
