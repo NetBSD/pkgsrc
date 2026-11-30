@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/11/16 10:41:39 adam Exp $
+$NetBSD: distinfo,v 1.15 2026/11/30 14:05:59 adam Exp $
 
-BLAKE2s (bracex-3.2.3.tar.gz) = 37da11d693051945887a8016630fc08ce3b880e720288aebe73f06c439996df9
-SHA512 (bracex-3.2.3.tar.gz) = 23a2996cfbf28534cd995f5a49986e534a066e003b88db6f3c4462a9de2fc9d2f1ae34578fb4a9a2462c70e95d2e069d98c1aef49a74e5113670e9ec270515ca
-Size (bracex-3.2.3.tar.gz) = 35266 bytes
+BLAKE2s (bracex-3.2.4.tar.gz) = 4549f50fa91d8114ec1e56b36c6d0521e099ccf08baceda72c046da447b57280
+SHA512 (bracex-3.2.4.tar.gz) = 0a17c98798e86ebe4819fa0950b954512db233c452af4eebbda5f2db327ce3ab814b9ddb5d1d604ea9c2cf7de863c40eb1611953041d6e878b146bd14c9ab1ae
+Size (bracex-3.2.4.tar.gz) = 35456 bytes
