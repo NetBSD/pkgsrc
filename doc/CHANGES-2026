@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8538 2026/11/30 08:22:19 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8539 2026/11/30 08:58:34 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12623,3 +12623,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated shells/shuck to 0.2.12 [drixter 2026-11-30]
 	Updated net/haproxy to 3.4.9 [adam 2026-11-30]
 	Updated devel/tevent to 0.17.4 [adam 2026-11-30]
+	Updated net/libtorrent to 0.16.29 [adam 2026-11-30]
+	Updated net/rtorrent to 0.16.29 [adam 2026-11-30]
+	Updated devel/py-pylint to 4.1.5 [adam 2026-11-30]
