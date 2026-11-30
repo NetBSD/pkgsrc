@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8558 2026/11/30 13:22:10 leot Exp $
+$NetBSD: CHANGES-2026,v 1.8559 2026/11/30 13:36:00 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12650,3 +12650,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-vobject to 0.9.10 [adam 2026-11-30]
 	Updated devel/py-test-env to 1.8.8 [adam 2026-11-30]
 	Added net/opentofu113 version 1.13.10 [leot 2026-11-30]
+	Updated net/nats-server to 2.15.3 [adam 2026-11-30]
+	Updated www/py-nh3 to 0.3.8 [adam 2026-11-30]
