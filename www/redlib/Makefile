@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.6 2026/11/29 17:14:05 vins Exp $
+# $NetBSD: Makefile,v 1.7 2026/11/30 15:12:47 wiz Exp $
 
 DISTNAME=	redlib-0.40.0
 CATEGORIES=	www
@@ -18,6 +18,7 @@ SUPERSEDES+=	libreddit-[0-9]*
 PREV_PKGPATH=	www/libreddit
 
 USE_LANGUAGES=	c c++
+USE_TOOLS+=	git
 
 .include "cargo-depends.mk"
 
@@ -41,5 +42,6 @@ do-install:
 	${INSTALL_DATA} ${FILESDIR}/redlib.conf ${DESTDIR}${EGDIR}
 
 .include "../../lang/rust/cargo.mk"
+.include "../../lang/clang/buildlink3.mk"
 .include "../../security/openssl/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
