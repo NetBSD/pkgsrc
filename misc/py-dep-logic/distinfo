@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/11/11 11:38:55 wiz Exp $
+$NetBSD: distinfo,v 1.3 2026/11/30 13:55:16 adam Exp $
 
-BLAKE2s (dep_logic-0.8.0.tar.gz) = ef8b6a1b065a6f143eb8577eb1750173f3db4d7e128f641883d5e3431b1c3cd4
-SHA512 (dep_logic-0.8.0.tar.gz) = 2147cb6b3333edccd9a4f8e6e13eb632d87db6c9728e39fde8257041a18684091c7c87210fcd280039813290c37e888272b64cecea30cf9f79a5641cd6da780d
-Size (dep_logic-0.8.0.tar.gz) = 38475 bytes
+BLAKE2s (dep_logic-0.8.1.tar.gz) = a4a56caaf138d6fc52ca39089882081c7367a40961d7b124bf8f9143c2bdc21f
+SHA512 (dep_logic-0.8.1.tar.gz) = 121088748f96920cec0744fe6cae7e97a35ad1ae0770e0b72ae2c7c4a9197d072ca76cf5c54d167e0bc876a87f89ecc3544abf1b6b129a8dd4d4f20a0614139d
+Size (dep_logic-0.8.1.tar.gz) = 39781 bytes

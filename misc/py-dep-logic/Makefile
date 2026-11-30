@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2026/11/11 11:38:55 wiz Exp $
+# $NetBSD: Makefile,v 1.4 2026/11/30 13:55:16 adam Exp $
 
-DISTNAME=	dep_logic-0.8.0
+DISTNAME=	dep_logic-0.8.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	misc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/dep-logic/}
@@ -10,7 +10,7 @@ HOMEPAGE=	https://pypi.org/project/dep-logic
 COMMENT=	Python dependency specifications supporting logical operations
 LICENSE=	apache-2.0
 
-TOOL_DEPENDS+=	${PYPKGPREFIX}-pdm_backend-[0-9]*:../../devel/py-pdm_backend
+TOOL_DEPENDS+=	${PYPKGPREFIX}-pdm_backend>=0:../../devel/py-pdm_backend
 DEPENDS+=	${PYPKGPREFIX}-packaging>=22:../../devel/py-packaging
 
 USE_LANGUAGES=	# none
