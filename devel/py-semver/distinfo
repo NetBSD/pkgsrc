@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/11/18 08:38:15 adam Exp $
+$NetBSD: distinfo,v 1.5 2026/11/30 12:20:44 adam Exp $
 
-BLAKE2s (semver-3.1.2.tar.gz) = c7138fcae27a00f9bb07bd4dbced9f3599d49fbbc412b22c41ed60138f8f9a39
-SHA512 (semver-3.1.2.tar.gz) = b13e3216be7b2e0965074d0b852cab288be81392f30775a7ed859a35f594655a36995952089f15694b7228a88e7811cdb1e6dbfac9c22a921268ea0007ee6d7c
-Size (semver-3.1.2.tar.gz) = 293659 bytes
+BLAKE2s (semver-3.2.0.tar.gz) = 0bb1861135d2ea6843fd406c5b053c81478db82ce9f893ab176e99865a86ddba
+SHA512 (semver-3.2.0.tar.gz) = b0a5909d9340b233106d58395c81f486057c2a5e48fe2aaf820cb78981d551680a43d4e22738c0b7c0168b3d347e349bcaeb3f9273f8d3a1ab8a1cbf555298e9
+Size (semver-3.2.0.tar.gz) = 294641 bytes
