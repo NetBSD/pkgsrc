@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/11/10 09:50:43 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/11/30 13:42:52 adam Exp $
 
-DISTNAME=	svglib-2.4.0
+DISTNAME=	svglib-2.5.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	graphics python
 MASTER_SITES=	${MASTER_SITE_PYPI:=s/svglib/}
