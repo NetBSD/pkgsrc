@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2025/04/13 18:28:00 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/11/30 12:51:26 adam Exp $
 
-DISTNAME=	vobject-0.9.9
+DISTNAME=	vobject-0.9.10
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=v/vobject/}
 
@@ -13,13 +12,10 @@ LICENSE=	apache-2.0
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 DEPENDS+=	${PYPKGPREFIX}-dateutil>=2.7.0:../../time/py-dateutil
-DEPENDS+=	${PYPKGPREFIX}-pytz>0:../../time/py-pytz
-DEPENDS+=	${PYPKGPREFIX}-six>0:../../lang/py-six
+DEPENDS+=	${PYPKGPREFIX}-pytz>=0:../../time/py-pytz
+DEPENDS+=	${PYPKGPREFIX}-six>=0:../../lang/py-six
 
-post-install:
-	cd ${DESTDIR}${PREFIX}/bin && \
-		${MV} change_tz change_tz-${PYVERSSUFFIX} && \
-		${MV} ics_diff ics_diff-${PYVERSSUFFIX} || ${TRUE}
+PY_RENAME_BINARIES=	change_tz ics_diff
 
 do-test:
 	cd ${WRKSRC} && ${PYTHONBIN} tests.py

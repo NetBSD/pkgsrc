@@ -1,11 +1,11 @@
-@comment $NetBSD: PLIST,v 1.8 2025/04/13 18:28:00 wiz Exp $
+@comment $NetBSD: PLIST,v 1.9 2026/11/30 12:51:26 adam Exp $
 bin/change_tz-${PYVERSSUFFIX}
 bin/ics_diff-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
 ${PYSITELIB}/${WHEEL_INFODIR}/entry_points.txt
-${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE-2.0.txt
+${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
 ${PYSITELIB}/${WHEEL_INFODIR}/top_level.txt
 ${PYSITELIB}/${WHEEL_INFODIR}/zip-safe
 ${PYSITELIB}/vobject/__init__.py
@@ -20,6 +20,9 @@ ${PYSITELIB}/vobject/behavior.pyo
 ${PYSITELIB}/vobject/change_tz.py
 ${PYSITELIB}/vobject/change_tz.pyc
 ${PYSITELIB}/vobject/change_tz.pyo
+${PYSITELIB}/vobject/errors.py
+${PYSITELIB}/vobject/errors.pyc
+${PYSITELIB}/vobject/errors.pyo
 ${PYSITELIB}/vobject/hcalendar.py
 ${PYSITELIB}/vobject/hcalendar.pyc
 ${PYSITELIB}/vobject/hcalendar.pyo
