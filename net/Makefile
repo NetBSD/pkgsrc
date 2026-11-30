@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1682 2026/11/28 11:31:18 drixter Exp $
+# $NetBSD: Makefile,v 1.1683 2026/11/30 13:13:53 leot Exp $
 #
 
 COMMENT=	Networking tools
@@ -525,6 +525,7 @@ SUBDIR+=	openslp
 SUBDIR+=	opentofu110
 SUBDIR+=	opentofu111
 SUBDIR+=	opentofu112
+SUBDIR+=	opentofu113
 SUBDIR+=	opentofu16
 SUBDIR+=	opentracker
 SUBDIR+=	openvmps
