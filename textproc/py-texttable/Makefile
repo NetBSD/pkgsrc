@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2026/11/18 09:08:48 adam Exp $
+# $NetBSD: Makefile,v 1.4 2026/11/30 12:31:05 adam Exp $
 
-DISTNAME=	texttable-1.7.3
+DISTNAME=	texttable-1.7.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/texttable/}
