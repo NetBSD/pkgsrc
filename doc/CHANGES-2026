@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8582 2026/11/30 16:09:04 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8583 2026/11/30 16:16:14 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12680,3 +12680,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/ruby-commonmarker to 3.0.0 [taca 2026-11-30]
 	Updated textproc/ruby-diff-lcs to 2.1.0 [taca 2026-11-30]
 	Updated textproc/ruby-rubyXL to 3.4.41 [taca 2026-11-30]
+	Updated textproc/ruby-yard to 0.9.46 [taca 2026-11-30]
