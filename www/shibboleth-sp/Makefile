@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.78 2026/11/25 17:16:37 wiz Exp $
+# $NetBSD: Makefile,v 1.79 2026/11/30 23:13:04 perseant Exp $
 
-DISTNAME=	shibboleth-sp-3.5.2
-PKGREVISION=	5
+DISTNAME=	shibboleth-sp-3.6.1
 CATEGORIES=	www
 MASTER_SITES=	http://shibboleth.net/downloads/service-provider/${PKGVERSION_NOREV}/
 

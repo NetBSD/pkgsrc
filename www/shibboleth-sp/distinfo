@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.13 2026/02/05 01:30:50 perseant Exp $
+$NetBSD: distinfo,v 1.14 2026/11/30 23:13:04 perseant Exp $
 
-BLAKE2s (shibboleth-sp-3.5.2.tar.gz) = 80da52a2f74322945b1674c6fa722e86223ec32016b2ea2939ef9a7332731cd8
-SHA512 (shibboleth-sp-3.5.2.tar.gz) = 83ef5d4b7d99026b9c3c805af9c83d02e17219593c0822780c51b0fd06cb24c842a1cbfc8c2693d3c15e0216e0858225d7b8d1e3734e3ac0edfedb39ee08dfc5
-Size (shibboleth-sp-3.5.2.tar.gz) = 1139863 bytes
+BLAKE2s (shibboleth-sp-3.6.1.tar.gz) = 5c3ce6057a4b56ca7221241db52259982e4eeda1ad0b229e2bebbfb81186a804
+SHA512 (shibboleth-sp-3.6.1.tar.gz) = b351aa8d20afedc47934693cce54aae6ee14a3a87d61e15a0caf2b10622de81ea5bf2e8fdc770e80a89e164cfedbd1499c41cd606ccf5d751af6774f8a0f5654
+Size (shibboleth-sp-3.6.1.tar.gz) = 1155116 bytes
 SHA1 (patch-configs_Makefile.in) = 01e1867150900dde2385a002fe181fa5c0c331fa
 SHA1 (patch-configs_keygen.sh) = 089dfdb7214c5dcc776ff5571cc49d4b7df9671b
 SHA1 (patch-shibsp_attribute_filtering_impl_XMLAttributeFilter.cpp) = ef67d7687e5bde0ee9078b7f2f0047d8c002632c

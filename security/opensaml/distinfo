@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2025/04/21 21:10:48 perseant Exp $
+$NetBSD: distinfo,v 1.11 2026/11/30 23:13:04 perseant Exp $
 
-BLAKE2s (opensaml-3.3.1.tar.gz) = 760be9cf20de6b11ecc200307b967622cf10f5160a4621a92e705be60de51a14
-SHA512 (opensaml-3.3.1.tar.gz) = eedd8216fb0978d5c7ed41273fcce0ea3a6cd7372ca869027204e76bd8b9e570e103996274c9150181c368ff0028f3d0a2e5e3e027f0e75a75ce26bfd44ee5ae
-Size (opensaml-3.3.1.tar.gz) = 782272 bytes
+BLAKE2s (opensaml-3.3.2.tar.gz) = c7a59e9ab27edf8868be100d349fd6246a78d7f6570097707a51b84c00f36b53
+SHA512 (opensaml-3.3.2.tar.gz) = d4f851951a837bfe86c9d89bd964eef70569911e1b86b3c9a7e07ec916f07f37334f4b8b036dc71a2aca47c08e1efb1a0bfc70a4f0215bfc57b4f0048c6a9a73
+Size (opensaml-3.3.2.tar.gz) = 801237 bytes
