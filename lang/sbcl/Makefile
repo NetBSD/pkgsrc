@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.122 2026/10/30 20:13:37 ktnb Exp $
+# $NetBSD: Makefile,v 1.123 2026/11/30 14:58:43 ktnb Exp $
 
 DISTNAME=		${PKGNAME_NOREV}-source
-PKGNAME=		sbcl-2.6.10
+PKGNAME=		sbcl-2.6.11
 CATEGORIES=		lang
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=sbcl/}
 EXTRACT_SUFX=		.tar.bz2
