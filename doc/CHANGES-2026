@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8573 2026/11/30 15:29:09 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8574 2026/11/30 15:30:55 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12671,3 +12671,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/firefox to 160.0.1 [ryoon 2026-11-30]
 	Updated www/firefox-l10n to 160.0.1 [ryoon 2026-11-30]
 	Updated archivers/ruby-zip to 3.7.1 [taca 2026-11-30]
+	Updated mail/ruby-mime-types-data to 3.2026.1129 [taca 2026-11-30]
