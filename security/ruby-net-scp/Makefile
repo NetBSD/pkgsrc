@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.15 2026/11/05 15:04:05 taca Exp $
+# $NetBSD: Makefile,v 1.16 2026/11/30 15:37:15 taca Exp $
 
-DISTNAME=	net-scp-4.2.1
-CATEGORIES=	net security
+DISTNAME=	net-scp-4.2.2
+CATEGORIES=	security net
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/net-ssh/net-scp
@@ -10,7 +10,7 @@ LICENSE=	mit
 
 DEPENDS+=	${RUBY_PKGPREFIX}-net-ssh>=2.6.5<9:../../security/ruby-net-ssh
 
-USE_LANGUAGES=	# defined
+USE_LANGUAGES=	# empty
 
 .include "../../lang/ruby/gem.mk"
 .include "../../mk/bsd.pkg.mk"

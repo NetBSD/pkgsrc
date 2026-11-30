@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.17 2026/11/05 15:04:05 taca Exp $
+$NetBSD: distinfo,v 1.18 2026/11/30 15:37:15 taca Exp $
 
-BLAKE2s (net-scp-4.2.1.gem) = ee9989e87534a04b7afc640211eb4b8046f09b0599ec894f41d42956effacb4f
-SHA512 (net-scp-4.2.1.gem) = 33259e28bbbaf2616257fc0b517ce633f8a92dbf75ccacf6389611fca2aaf97837fc9489bf02fd186fae99f1b42f9dc7a69692933bcca373e2ac438ea957a8ae
-Size (net-scp-4.2.1.gem) = 26112 bytes
+BLAKE2s (net-scp-4.2.2.gem) = adffd450eae8349e8c58e18a2b7461837ad144507ae2b17a14a60d5360735006
+SHA512 (net-scp-4.2.2.gem) = 2c85ebe668f5585b0cec7e6578008873ae2bccdc1e0e5523fd860047b9d11add21ef64f2a858f88c40791ca99be52e0c02874bc84d0c0bfb46498da770e25210
+Size (net-scp-4.2.2.gem) = 26624 bytes
