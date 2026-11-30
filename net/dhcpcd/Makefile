@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.133 2026/08/17 13:09:29 roy Exp $
+# $NetBSD: Makefile,v 1.134 2026/11/30 09:48:33 roy Exp $
 
-DISTNAME=	dhcpcd-10.5.2
+DISTNAME=	dhcpcd-10.5.3
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=NetworkConfiguration/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}
