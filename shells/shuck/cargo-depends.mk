@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.3 2026/11/22 15:32:13 drixter Exp $
+# $NetBSD: cargo-depends.mk,v 1.4 2026/11/30 07:36:37 drixter Exp $
 
 CARGO_CRATE_DEPENDS+=	addr2line-0.25.1
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
@@ -71,7 +71,7 @@ CARGO_CRATE_DEPENDS+=	find-msvc-tools-0.1.9
 CARGO_CRATE_DEPENDS+=	float-cmp-0.10.0
 CARGO_CRATE_DEPENDS+=	fnv-1.0.7
 CARGO_CRATE_DEPENDS+=	foldhash-0.1.5
-CARGO_CRATE_DEPENDS+=	form_urlencoded-1.2.2
+CARGO_CRATE_DEPENDS+=	form_urlencoded-1.2.3
 CARGO_CRATE_DEPENDS+=	fsevent-sys-4.1.0
 CARGO_CRATE_DEPENDS+=	generic-array-0.14.7
 CARGO_CRATE_DEPENDS+=	getrandom-0.4.2
@@ -229,7 +229,7 @@ CARGO_CRATE_DEPENDS+=	unicode-width-0.1.14
 CARGO_CRATE_DEPENDS+=	unicode-xid-0.2.6
 CARGO_CRATE_DEPENDS+=	unsafe-libyaml-0.2.11
 CARGO_CRATE_DEPENDS+=	unty-0.0.4
-CARGO_CRATE_DEPENDS+=	url-2.5.8
+CARGO_CRATE_DEPENDS+=	url-2.5.9
 CARGO_CRATE_DEPENDS+=	utf8_iter-1.0.4
 CARGO_CRATE_DEPENDS+=	utf8parse-0.2.2
 CARGO_CRATE_DEPENDS+=	uuid-1.23.1

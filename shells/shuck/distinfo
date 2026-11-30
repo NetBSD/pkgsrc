@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.8 2026/11/22 15:32:13 drixter Exp $
+$NetBSD: distinfo,v 1.9 2026/11/30 07:36:37 drixter Exp $
 
 BLAKE2s (addr2line-0.25.1.crate) = cc5c422ec48ccef5c2c46379d2f600644609490afafea5020f2020815d1146e6
 SHA512 (addr2line-0.25.1.crate) = c400f3b6ccaff8a1c0d7d82c708a1784b8fd5ba64b6e420e85819d59b1cadb55fa59c852925093b921469f272d1d5140cf12f013ae75d1e1bc85021097df8fc2
@@ -213,9 +213,9 @@ Size (fnv-1.0.7.crate) = 11266 bytes
 BLAKE2s (foldhash-0.1.5.crate) = d2e18d6a9ac10fd481f5d9c3d1d534545c67b1d4318170083b7747eb374caa3b
 SHA512 (foldhash-0.1.5.crate) = 3a634fdec410d87ffced8aa1bf8dacd9316a04c51424563d60b4dd611617041f09085edfd0ec96e6bb0e0db74a0e950b0616d1fb94a31667af35af1637604c22
 Size (foldhash-0.1.5.crate) = 21901 bytes
-BLAKE2s (form_urlencoded-1.2.2.crate) = a2bd40109d330e88635133e0c0fda55eb32549353cef6e88f29f37fe4ef801c6
-SHA512 (form_urlencoded-1.2.2.crate) = 07d27d852504e146d586d007b090e53cbe740da140859dfb7d647c83c1b55265a83ea0a0e514587699b1dc6b6ffea2fc913319bcc83b55ebe191801a3b429c8a
-Size (form_urlencoded-1.2.2.crate) = 9347 bytes
+BLAKE2s (form_urlencoded-1.2.3.crate) = b0eb85aec4f161cb94c5d8275d1a761293f5ca4355cddce8ad89aa3c4390d900
+SHA512 (form_urlencoded-1.2.3.crate) = 324d236c488fb16fe6ff8e3c518258b45277f261144c07db2a9e7c3011759cb9f31809b1e3fd194b48ad0ad13f09555ded39c8cf01320403175617adf005773e
+Size (form_urlencoded-1.2.3.crate) = 9323 bytes
 BLAKE2s (fsevent-sys-4.1.0.crate) = 4e1279298805a19a6406d40192afe20e6dbc6ae9eece212e496ae9eb5724263d
 SHA512 (fsevent-sys-4.1.0.crate) = e702686629557b879efaccd37b03a7ec515eeea29d8f8ba46f82b8b68ad157ef9d6b188be031f806d8fd27d4e9d2689cdd6bfa14e4ff77493a7d0be3ef1238a7
 Size (fsevent-sys-4.1.0.crate) = 4620 bytes
@@ -570,9 +570,9 @@ Size (sharded-slab-0.1.7.crate) = 58227 bytes
 BLAKE2s (shlex-1.3.0.crate) = 00a54f2882a7a2c2170fca55bd1acd51eea79f115f972ce143b5f4c9c974ee43
 SHA512 (shlex-1.3.0.crate) = 5c8cedbe666a14b8a0874defb9208146ce64579cde52ed483e4a794cac5dde6a24bf8d684404edff582f842e1fd4fa3fbeddbe074f191e4ec4aa517aa456fe8a
 Size (shlex-1.3.0.crate) = 18713 bytes
-BLAKE2s (shuck-0.2.11.tar.gz) = 3d726c71310bc71eef26f56136f298406480030abad8761ecd47311a60fc5e64
-SHA512 (shuck-0.2.11.tar.gz) = 3c771704d7e4161a98f30a3d78b7e79efc0e2a8492c3c320f286b4056cfddb661d9388ff5ca4f0433df49e6259ab9feb37da4f1d7b4068aeba9693ac75c70149
-Size (shuck-0.2.11.tar.gz) = 3456162 bytes
+BLAKE2s (shuck-0.2.12.tar.gz) = b17680335e88e82ec4b329b1720688e0fe566fb525a5aa3ea91125d3ffcec217
+SHA512 (shuck-0.2.12.tar.gz) = c9474106cdccf3ed4c7e535c8cecdab469527ae3c5911453f5e3321eb6abcc4d16e4e4bc438a976c15f8cd9449e819f4aaab4e288e8db724b147ba70c41f8007
+Size (shuck-0.2.12.tar.gz) = 3471297 bytes
 BLAKE2s (similar-2.7.0.crate) = cbcc450d798ccb4a8000a81702e71e2c6542770e5933810ac5831548bc696020
 SHA512 (similar-2.7.0.crate) = 4a2559d2e47e7747eb2bde0f02a0e652ff0e116d1d3c3756dd86fd48f114e2b42157b860165e5cc29c2123cf19c64ebd17f023aaa05950de03ab5752562206b3
 Size (similar-2.7.0.crate) = 53928 bytes
@@ -690,9 +690,9 @@ Size (unsafe-libyaml-0.2.11.crate) = 62101 bytes
 BLAKE2s (unty-0.0.4.crate) = bb50a08c6a8608c2ac23868c6aa85ba8d7fa101a8880016aa2922e0af995eb3c
 SHA512 (unty-0.0.4.crate) = d428548e5e0fdf044642762ef6b6e3fefcb27a2295697e65bf3daf02d46ccef236ddd35ab16562879abced278f1f46a16928090a3c554aa746eb97deef55e7df
 Size (unty-0.0.4.crate) = 7200 bytes
-BLAKE2s (url-2.5.8.crate) = e3ca74f997fda512d3fb06b936955ab713c0961d06fda13e6af520654d75368a
-SHA512 (url-2.5.8.crate) = 5848b47d63ae9c195fd5f82bd8333c53cb399f383240e84a606c486d3dbb37db4e268b01a147deb8cdf5bc534a4ebc7b11391e73f81dc3ea3ad7254507ac0c6c
-Size (url-2.5.8.crate) = 86512 bytes
+BLAKE2s (url-2.5.9.crate) = c7b2594c6ff82e6f771ee3003c48d26213d82429454b27a4de39c6f680e81215
+SHA512 (url-2.5.9.crate) = afd81c979771c969b8c75d2f429b046269967ab724b205fd31776826ea6ca206c7eb8b4b4a8d9c18787db1237ed40fcedab25cdecdbd16b7cddef789bd51e93d
+Size (url-2.5.9.crate) = 89968 bytes
 BLAKE2s (utf8_iter-1.0.4.crate) = 7d16264d69ba5aa53edad665e3589efb6594cc14c68e5e832371862aa286787d
 SHA512 (utf8_iter-1.0.4.crate) = a72671995b3eb295581c60dc632e4a25ba257227fb5d58a8bec322428b6d69529bba79a6f02b8e7ee6698b7779d9d6695f5badad73e07c254b00c9d6256c9090
 Size (utf8_iter-1.0.4.crate) = 10437 bytes

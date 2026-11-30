@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/11/22 15:32:13 drixter Exp $
+# $NetBSD: Makefile,v 1.9 2026/11/30 07:36:37 drixter Exp $
 
-DISTNAME=	shuck-0.2.11
+DISTNAME=	shuck-0.2.12
 CATEGORIES=	shells
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ewhauser/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
