@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2026/09/02 17:01:01 taca Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/11/30 16:33:37 taca Exp $
 bin/redmine61_generate_secret_token${RUBY_SUFFIX}.sh
 bin/redmine61_load_default_data${RUBY_SUFFIX}.sh
 bin/redmine61_migrate_db${RUBY_SUFFIX}.sh
@@ -2146,7 +2146,7 @@ ${RM_DIR}/test/unit/lib/redmine/syntax_highlighting/rouge_test.rb
 ${RM_DIR}/test/unit/lib/redmine/themes_test.rb
 ${RM_DIR}/test/unit/lib/redmine/thumbnail_test.rb
 ${RM_DIR}/test/unit/lib/redmine/unified_diff_test.rb
-${RM_DIR}/test/unit/lib/redmine/utils/date_calculation.rb
+${RM_DIR}/test/unit/lib/redmine/utils/date_calculation_test.rb
 ${RM_DIR}/test/unit/lib/redmine/views/builders/json_test.rb
 ${RM_DIR}/test/unit/lib/redmine/views/builders/xml_test.rb
 ${RM_DIR}/test/unit/lib/redmine/views/labelled_form_builder_test.rb
