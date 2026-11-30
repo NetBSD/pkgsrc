@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2026/11/25 10:32:44 adam Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/11/30 13:46:13 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -273,7 +273,6 @@ ${PYSITELIB}/unfold/static/unfold/js/alpine/LICENSE
 ${PYSITELIB}/unfold/static/unfold/js/alpine/alpine.anchor.js
 ${PYSITELIB}/unfold/static/unfold/js/alpine/alpine.focus.js
 ${PYSITELIB}/unfold/static/unfold/js/alpine/alpine.js
-${PYSITELIB}/unfold/static/unfold/js/alpine/alpine.persist.js
 ${PYSITELIB}/unfold/static/unfold/js/alpine/alpine.resize.js
 ${PYSITELIB}/unfold/static/unfold/js/alpine/alpine.sort.js
 ${PYSITELIB}/unfold/static/unfold/js/app.js

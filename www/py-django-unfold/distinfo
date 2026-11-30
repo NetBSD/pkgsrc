@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/11/25 10:32:44 adam Exp $
+$NetBSD: distinfo,v 1.2 2026/11/30 13:46:13 adam Exp $
 
-BLAKE2s (django_unfold-0.110.1.tar.gz) = b0f8a3bc3a6e9b0eaf8cbeedb35cd51ffdeec315675fc82ceed26ad0d72ee556
-SHA512 (django_unfold-0.110.1.tar.gz) = 7fc62d0a68063bb58e6b04e890ef6c6273e483a397497a9cfb331610a905c9a4afa845ebfae9a19e342eaffa374024975e74eb5806fa4f66108d23911ff3f375
-Size (django_unfold-0.110.1.tar.gz) = 1172856 bytes
+BLAKE2s (django_unfold-0.111.0.tar.gz) = 6ecbcf2115fe07450f71ba66959ed25df098f49513a1b664db29c70b17f453bb
+SHA512 (django_unfold-0.111.0.tar.gz) = 9ef34d09793ab40ab7bd761f62813b048b2b06bad7dd5a1421e0fd33be28c574021351e1da2cf95fcfc91e6f0512bc7d53c61cad3180d70830ea61abbc34751e
+Size (django_unfold-0.111.0.tar.gz) = 1173532 bytes

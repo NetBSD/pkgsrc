@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.1 2026/11/25 10:32:44 adam Exp $
+# $NetBSD: Makefile,v 1.2 2026/11/30 13:46:13 adam Exp $
 
-DISTNAME=	django_unfold-0.110.1
+DISTNAME=	django_unfold-0.111.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/django-unfold/}
