@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/11/19 19:56:43 ktnb Exp $
+# $NetBSD: Makefile,v 1.11 2026/11/30 01:29:54 ktnb Exp $
 
-DISTNAME=		slang-2026.22.1
+DISTNAME=		slang-2026.23
 PKGNAME=		shader-${DISTNAME}
 CATEGORIES=		graphics lang
 MASTER_SITES=		${MASTER_SITE_GITHUB:=shader-slang/}
