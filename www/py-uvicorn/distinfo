@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.63 2026/10/07 16:31:05 adam Exp $
+$NetBSD: distinfo,v 1.64 2026/11/30 13:39:50 adam Exp $
 
-BLAKE2s (uvicorn-0.54.0.tar.gz) = f81a647cac3d476c3248643bff8e5964b89dca9d97ff9aebe20ff5b0c60b9c99
-SHA512 (uvicorn-0.54.0.tar.gz) = ed18f0cc4f17583e910c085555dfb2d0eba16ebb557c06eedd0916381f004adbfa30e296dfb1fec1c862a758bdf7250f13f6008eea7846ae72d4d2eeda3a8ddf
-Size (uvicorn-0.54.0.tar.gz) = 112283 bytes
+BLAKE2s (uvicorn-0.55.0.tar.gz) = 24848ec3ddc1830e7898c5ece3791607d90a4cb8487dfe490d65653c0b01a665
+SHA512 (uvicorn-0.55.0.tar.gz) = 1d78229234646986e26abc16ce338cd0782b11d8a42ece10e9b55418360ad4928398aa3bc30a320e864c7f94596e3a42414a06b3da18350b516f889cf08d2e25
+Size (uvicorn-0.55.0.tar.gz) = 114540 bytes

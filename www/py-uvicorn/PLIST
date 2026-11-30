@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.18 2026/10/07 16:31:05 adam Exp $
+@comment $NetBSD: PLIST,v 1.19 2026/11/30 13:39:50 adam Exp $
 bin/uvicorn-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -23,6 +23,9 @@ ${PYSITELIB}/uvicorn/_subprocess.pyo
 ${PYSITELIB}/uvicorn/_types.py
 ${PYSITELIB}/uvicorn/_types.pyc
 ${PYSITELIB}/uvicorn/_types.pyo
+${PYSITELIB}/uvicorn/_version.py
+${PYSITELIB}/uvicorn/_version.pyc
+${PYSITELIB}/uvicorn/_version.pyo
 ${PYSITELIB}/uvicorn/config.py
 ${PYSITELIB}/uvicorn/config.pyc
 ${PYSITELIB}/uvicorn/config.pyo

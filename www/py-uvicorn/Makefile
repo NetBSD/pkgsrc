@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.73 2026/10/16 19:44:30 adam Exp $
+# $NetBSD: Makefile,v 1.74 2026/11/30 13:39:50 adam Exp $
 
-DISTNAME=	uvicorn-0.54.0
+DISTNAME=	uvicorn-0.55.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=u/uvicorn/}
