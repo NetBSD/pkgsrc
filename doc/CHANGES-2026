@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8584 2026/11/30 16:31:05 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8585 2026/11/30 16:33:47 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12682,3 +12682,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/ruby-rubyXL to 3.4.41 [taca 2026-11-30]
 	Updated textproc/ruby-yard to 0.9.46 [taca 2026-11-30]
 	Updated devel/ruby-redmine60 to 6.0.12 [taca 2026-11-30]
+	Updated devel/ruby-redmine61 to 6.1.6 [taca 2026-11-30]
