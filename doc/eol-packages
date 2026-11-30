@@ -1,4 +1,4 @@
-# $NetBSD: eol-packages,v 1.31 2026/11/30 04:01:06 jnemeth Exp $
+# $NetBSD: eol-packages,v 1.32 2026/11/30 12:40:34 leot Exp $
 #
 #FORMAT 1.0.0
 #
@@ -1279,3 +1279,7 @@ eol date: November 18, 2026
 URL: https://docs.asterisk.org/About-the-Project/Asterisk-Versions/
 Description: Update to newer version.
 
+Package: Terraform
+eol date: January 17, 2024
+URL: https://www.hashicorp.com/en/long-term-support
+Description: Migrate to OpenTofu.

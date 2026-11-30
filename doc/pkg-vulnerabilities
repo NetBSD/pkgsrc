@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.816 2026/11/30 04:01:06 jnemeth Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.817 2026/11/30 12:40:34 leot Exp $
 #
 #FORMAT 1.0.0
 #
@@ -30497,3 +30497,15 @@ php56<5.6.40nb7	remote-code-execution	https://www.cve.org/CVERecord?id=CVE-2026-
 php56<5.6.40nb7	remote-code-execution	https://www.cve.org/CVERecord?id=CVE-2026-109619
 brotli>=1.0.3<1.2.1	remote-code-execution	https://www.cve.org/CVERecord?id=CVE-2026-111497
 asterisk-21.*		eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+terraform-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+terraform012-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+terraform013-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+terraform014-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+terraform015-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+terraform11-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+terraform13-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+terraform15-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+opentofu-[0-9]*		eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+opentofu16-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+opentofu110-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+opentofu111-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
