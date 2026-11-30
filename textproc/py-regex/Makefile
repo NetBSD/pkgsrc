@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.84 2026/11/24 06:43:54 adam Exp $
+# $NetBSD: Makefile,v 1.85 2026/11/30 14:14:59 adam Exp $
 
-DISTNAME=	regex-2026.11.23
+DISTNAME=	regex-2026.11.25
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=r/regex/}
