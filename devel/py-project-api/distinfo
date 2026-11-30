@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.18 2026/10/16 18:09:58 adam Exp $
+$NetBSD: distinfo,v 1.19 2026/11/30 12:43:54 adam Exp $
 
-BLAKE2s (pyproject_api-1.11.7.tar.gz) = 072db7ebc9791358ee0004b346ca935273f58f111a9332e2c9833dc21b95800f
-SHA512 (pyproject_api-1.11.7.tar.gz) = 0fbf7cbb9976a459e0b7306114c01d185fea1bc2ca42fb0dae0434674201d28aa4eb673ddedbf2085604ba8d22d59ce4a895612184b6931984ab9e852afe936a
-Size (pyproject_api-1.11.7.tar.gz) = 26054 bytes
+BLAKE2s (pyproject_api-1.12.6.tar.gz) = 176e54be89ee418d7f77c8ec9eb3ebab8f1b27eb153483b0fac62d5196b28802
+SHA512 (pyproject_api-1.12.6.tar.gz) = 2bf71f8f11959acc5e133a9ace648f0424a0637c4bb6041b7b4d1398254177075aec906e516c10cd284a793fee7989ba748454d80822664ae9e9b815eef07555
+Size (pyproject_api-1.12.6.tar.gz) = 73129 bytes
