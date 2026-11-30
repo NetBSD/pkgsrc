@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.90 2026/09/29 06:05:10 wiz Exp $
+# $NetBSD: Makefile,v 1.91 2026/11/30 10:14:51 leot Exp $
 
 DISTNAME=	frozen-bubble-2.2.1-beta1
 PKGNAME=	${DISTNAME:S/-beta/beta/}
@@ -7,7 +7,7 @@ CATEGORIES=	games
 MASTER_SITES=	http://www.frozen-bubble.org/data/
 EXTRACT_SUFX=	.tar.bz2
 
-MAINTAINER=	leot@NetBSD.org
+MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	http://www.frozen-bubble.org/
 COMMENT=	Pop the frozen bubbles
 LICENSE=	gnu-gpl-v2
