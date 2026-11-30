@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.6 2026/10/31 17:12:20 adam Exp $
+$NetBSD: distinfo,v 1.7 2026/11/30 12:28:01 adam Exp $
 
 BLAKE2s (aho-corasick-1.1.3.crate) = 36150b5dacb72fa7cd0d33aee15e14857914224878f0af76eabcb9daa68e3ae0
 SHA512 (aho-corasick-1.1.3.crate) = ba422a54688c4678fcf16e34fdf3ed06c333e6e3fc8b75af9272a215add494d43ebaef319021134b61327fd5d3572aec0dc655b714ffb3bc71ba3c265c9ebb69
@@ -69,9 +69,9 @@ Size (glob-0.3.3.crate) = 22861 bytes
 BLAKE2s (hashbrown-0.17.1.crate) = d885c90268125c6a8c8970572622ac4d53d6560d16da40e73f42bfaf6690fd9b
 SHA512 (hashbrown-0.17.1.crate) = 4b6a5a76ec2f020fe34cfa5f5bf4b518ab7d278ece657804663972b6a5ebd64f775bd75d229b7e202702bed9d5b63ddef4de6e274fafe3129809791c6802526a
 Size (hashbrown-0.17.1.crate) = 155512 bytes
-BLAKE2s (hashcat-8.0.0.tar.gz) = 1c3f4007824c63d2c68ddc657a115afde8be2675640562514b2c18b2b1a82d99
-SHA512 (hashcat-8.0.0.tar.gz) = 8059a20d59852d1bcfcbcd4f36825b71568000c87e3d821e67dd115e17aeecd43d346072a7aee5d6c4de05dccbb395462f6a12c7481691ea60d5ffe3de5e08f3
-Size (hashcat-8.0.0.tar.gz) = 24643148 bytes
+BLAKE2s (hashcat-8.1.0.tar.gz) = 5f67f1a07071898858e92ff9b2e7d83f16302c56c8389ceeb618fcd818cbbfbf
+SHA512 (hashcat-8.1.0.tar.gz) = 0d5a553227f32c9954e7d52e1bcc1c3dc56c84df093c5daef0ef13169fcde99b501abb6d26000998bc5ff53fea285f0c618868d30b0bfc801302947a4bdeaafb
+Size (hashcat-8.1.0.tar.gz) = 27580862 bytes
 BLAKE2s (hex-0.4.3.crate) = 299902a1da9d88101e5b8b06dde30b77e8f7a802285aae519981ada5959383f8
 SHA512 (hex-0.4.3.crate) = fd8ff33b68eea2d6f2c6b02a6d82a2807cbcdc209ca5a76e3e3e5d006917ee151f236b6d18e2646cc9a9674bcdda1d6ce6ee363a89cadd99bef00d0eea9989e6
 Size (hex-0.4.3.crate) = 13299 bytes

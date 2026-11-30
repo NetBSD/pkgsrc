@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/10/31 17:12:20 adam Exp $
+# $NetBSD: Makefile,v 1.10 2026/11/30 12:28:01 adam Exp $
 
-DISTNAME=	hashcat-8.0.0
+DISTNAME=	hashcat-8.1.0
 CATEGORIES=	security
 MASTER_SITES=	https://hashcat.net/files/
 
@@ -21,6 +21,8 @@ MAKE_ENV+=	SHARED=1
 MAKE_ENV+=	USE_SYSTEM_OPENCL=1
 MAKE_ENV+=	USE_SYSTEM_XXHASH=1
 MAKE_ENV+=	USE_SYSTEM_ZLIB=1
+MAKE_ENV+=	MAINTAINER_MODE=1 # don't add march/mcpu flags
+MAKE_ENV+=	MANUAL_FOLDER=${PREFIX}/${PKGMANDIR}/man1
 
 .if ${MACHINE_ARCH} == "aarch64"
 MAKE_ENV+=	IS_ARM=1
@@ -66,12 +68,12 @@ do-install:
 .if ${OPSYS} == "Darwin"
 post-install:
 	${RUN} \
-	install_name_tool -id ${PREFIX}/lib/libhashcat.8.dylib ${DESTDIR}${PREFIX}/lib/libhashcat.8.dylib; \
-	install_name_tool -change @rpath/libhashcat.8.dylib ${PREFIX}/lib/libhashcat.8.dylib ${DESTDIR}${PREFIX}/bin/hashcat; \
+	install_name_tool -id ${PREFIX}/lib/libhashcat.8.1.dylib ${DESTDIR}${PREFIX}/lib/libhashcat.8.1.dylib; \
+	install_name_tool -change @rpath/libhashcat.8.1.dylib ${PREFIX}/lib/libhashcat.8.1.dylib ${DESTDIR}${PREFIX}/bin/hashcat; \
 	cd ${DESTDIR}; \
 	for i in $$(${FIND} .${PREFIX}/share/hashcat -name '*.so' | ${SED} -e 's|^\./||'); do \
 		install_name_tool -id /$$i $$i; \
-		install_name_tool -change @rpath/libhashcat.8.dylib ${PREFIX}/lib/libhashcat.8.dylib $$i; \
+		install_name_tool -change @rpath/libhashcat.8.1.dylib ${PREFIX}/lib/libhashcat.8.1.dylib $$i; \
 	done
 .endif
 
