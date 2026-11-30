@@ -1,4 +1,4 @@
-# $NetBSD: eol-packages,v 1.32 2026/11/30 12:40:34 leot Exp $
+# $NetBSD: eol-packages,v 1.33 2026/11/30 12:46:22 leot Exp $
 #
 #FORMAT 1.0.0
 #
@@ -1283,3 +1283,8 @@ Package: Terraform
 eol date: January 17, 2024
 URL: https://www.hashicorp.com/en/long-term-support
 Description: Migrate to OpenTofu.
+
+Package: OpenTofu < 1.12
+eol date: August 19, 2026
+URL: https://opentofu.org/blog/opentofu-1-13-0/
+Description: Update to newer version.
