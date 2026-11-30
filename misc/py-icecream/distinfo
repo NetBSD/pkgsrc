@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2026/05/24 06:05:59 adam Exp $
+$NetBSD: distinfo,v 1.9 2026/11/30 10:28:08 adam Exp $
 
-BLAKE2s (icecream-2.2.0.tar.gz) = 10d6ff325770260e8b9ebd177ccd66baa7618d93956cd8b8c43df1d90a7b3b5c
-SHA512 (icecream-2.2.0.tar.gz) = 7094614cb044c3df2ad730f80d6e9ed935ca3c0157c94340b3a8c3a003f5b3f122d75c5b56889f32f5234b9cf14eb4654da7a23d71978131efd8f0a28c91a119
-Size (icecream-2.2.0.tar.gz) = 14267 bytes
+BLAKE2s (icecream-2.3.0.tar.gz) = f60c8393f4947402c9a936272f821964af674d9f89ce747e50277f7ea7d71376
+SHA512 (icecream-2.3.0.tar.gz) = e21679ddeba40b98d86493890f9225f8df019d4512b2ec83bd9dc1b8580b7ff0e788fa11d126b2d3fd1d904a0b2399ecd1e0291bcc2d75b47eb27401e57bd012
+Size (icecream-2.3.0.tar.gz) = 23104 bytes

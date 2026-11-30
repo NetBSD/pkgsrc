@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/05/24 06:05:59 adam Exp $
+# $NetBSD: Makefile,v 1.10 2026/11/30 10:28:08 adam Exp $
 
-DISTNAME=	icecream-2.2.0
+DISTNAME=	icecream-2.3.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	misc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=i/icecream/}
