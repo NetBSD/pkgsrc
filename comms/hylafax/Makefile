@@ -1,15 +1,16 @@
-# $NetBSD: Makefile,v 1.86 2025/08/30 22:44:45 wiz Exp $
+# $NetBSD: Makefile,v 1.87 2026/11/30 01:45:48 gdt Exp $
 
 # This package used to have a complicated upstream situation.  One
 # upstream is "hylafax.org"; the last release was 6.0.7 on 2018-09-18.
 # In 2025, that's ancient and no longer relevant.  The other upstream,
 # using the name HylaFAX+
 # is https://sourceforge.net/projects/hylafax/; the last release is
-# 7.0.10 on 2025-01-23.
+# 7.0.12 on 2026-11-23.
 
 # \todo Switch to the sourceforge (Lee Howard <faxguy>) upstream.
+# Most patches do not apply and need assessing/rebasing/dropping.
 DISTNAME=	hylafax-6.0.7
-#DISTNAME=	hylafax-7.0.10
+#DISTNAME=	hylafax-7.0.12
 PKGREVISION=	5
 CATEGORIES=	comms
 MASTER_SITES=	ftp://ftp.hylafax.org/source/
