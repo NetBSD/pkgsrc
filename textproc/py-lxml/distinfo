@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.89 2026/11/29 15:49:52 wiz Exp $
+$NetBSD: distinfo,v 1.90 2026/11/30 12:36:11 adam Exp $
 
-BLAKE2s (lxml-6.2.0.tar.gz) = 88f788c08f5776e503322ab7805c2ad0f748de1284fc418e582008cae807fd53
-SHA512 (lxml-6.2.0.tar.gz) = 09ed73eefc1eadd49320846fd0f43004d7c73a4dda5ee07b89b6743e0313b8c8f1c3168a8e69d5123ee98bb1d4ae72fea8415e23a8423c2dbedeccc907b3b846
-Size (lxml-6.2.0.tar.gz) = 4479771 bytes
+BLAKE2s (lxml-6.2.1.tar.gz) = 10c333cd97e16d0fea5aa509e68eaab25ca5e7701d7a919c0bf1fd87c9ba5291
+SHA512 (lxml-6.2.1.tar.gz) = c924b0991c7938517cd9b01d8471241c6859531990205bcae8bfd600a5ed2c3dff57bfa7f7435801964678955293dc8ae8ab5c4b0c9a67cd999821828f02dd6c
+Size (lxml-6.2.1.tar.gz) = 4483231 bytes
 SHA1 (patch-setupinfo.py) = 43ac54758b37c79329a4dabae1c3240661193885

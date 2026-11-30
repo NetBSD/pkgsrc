@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.136 2026/11/29 15:49:52 wiz Exp $
+# $NetBSD: Makefile,v 1.137 2026/11/30 12:36:11 adam Exp $
 
-DISTNAME=	lxml-6.2.0
+DISTNAME=	lxml-6.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=l/lxml/}
