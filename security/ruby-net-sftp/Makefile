@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/11/05 15:14:09 taca Exp $
+# $NetBSD: Makefile,v 1.10 2026/11/30 15:40:11 taca Exp $
 
-DISTNAME=	net-sftp-4.1.1
+DISTNAME=	net-sftp-4.2.0
 CATEGORIES=	security net
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
