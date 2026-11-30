@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.126 2026/11/16 10:39:06 adam Exp $
+# $NetBSD: Makefile,v 1.127 2026/11/30 13:38:36 adam Exp $
 
-DISTNAME=	ipython-9.18.1
+DISTNAME=	ipython-9.19.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=i/ipython/}

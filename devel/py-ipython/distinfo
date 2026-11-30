@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.92 2026/11/16 10:39:06 adam Exp $
+$NetBSD: distinfo,v 1.93 2026/11/30 13:38:36 adam Exp $
 
-BLAKE2s (ipython-9.18.1.tar.gz) = 535a7e90037f62e527c151dd7321c27b0d096f5e88462dea3f9fbca853c22054
-SHA512 (ipython-9.18.1.tar.gz) = 938acd77b5c625919e1fa6ddbed668d90d6698826258582c2d506b41aefc2015776d66f2883c7760730207100117e3bc998adb3258132bd4c4bf1270daa059c2
-Size (ipython-9.18.1.tar.gz) = 4437314 bytes
+BLAKE2s (ipython-9.19.1.tar.gz) = d30a6c1484098460e0678f4071099dd31026218174887b2abaf5096a213ba3aa
+SHA512 (ipython-9.19.1.tar.gz) = 0ad193cd7fe756a1fe68c5ebfd51f23861f328bf4dd309b95ec3a3de999b3084f2e8a8fcb229d9c06daf8e292ad0b9cc1e9a472479cec8228813cd9ccd2cd012
+Size (ipython-9.19.1.tar.gz) = 4438506 bytes
 SHA1 (patch-setupbase.py) = 1de0975a186c250f03c996f7974750811de9607e
