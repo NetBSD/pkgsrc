@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8542 2026/11/30 09:52:33 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8543 2026/11/30 10:11:05 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12629,3 +12629,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/mesa to 26.3.1nb1 [wiz 2026-11-30]
 	Updated net/dhcpcd to 10.5.3 [roy 2026-11-30]
 	Updated graphics/digikam to 9.2.0 [wiz 2026-11-30]
+	Updated net/p5-Net-Server to 2.018nb3 [wiz 2026-11-30]
