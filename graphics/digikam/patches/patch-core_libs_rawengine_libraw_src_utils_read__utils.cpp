@@ -1,4 +1,4 @@
-$NetBSD: patch-core_libs_rawengine_libraw_src_utils_read__utils.cpp,v 1.1 2026/11/30 09:52:22 wiz Exp $
+$NetBSD: patch-core_libs_rawengine_libraw_src_utils_read__utils.cpp,v 1.2 2026/11/30 09:54:11 wiz Exp $
 
 digikam-9.2.0/core/libs/rawengine/libraw/src/utils/read_utils.cpp: In function 'float libraw_int_to_float(int)':
 digikam-9.2.0/core/libs/rawengine/libraw/src/utils/read_utils.cpp:90:7: error: 'isnan' was not declared in this scope; did you mean 'std::isnan'?
@@ -33,6 +33,8 @@ digikam-9.2.0/core/libs/rawengine/libraw/src/utils/read_utils.cpp:129:23: error:
   129 |     if (isnan(u.d) || isinf(u.d))
       |                       ^~~~~
       |                       std::isinf
+
+https://bugs.kde.org/show_bug.cgi?id=529631
 
 --- core/libs/rawengine/libraw/src/utils/read_utils.cpp.orig	2026-11-30 09:30:49.696911496 +0000
 +++ core/libs/rawengine/libraw/src/utils/read_utils.cpp
