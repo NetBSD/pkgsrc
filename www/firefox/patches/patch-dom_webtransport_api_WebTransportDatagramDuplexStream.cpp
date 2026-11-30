@@ -1,40 +1,22 @@
-$NetBSD: patch-dom_webtransport_api_WebTransportDatagramDuplexStream.cpp,v 1.1 2023/06/04 09:26:35 ryoon Exp $
+$NetBSD: patch-dom_webtransport_api_WebTransportDatagramDuplexStream.cpp,v 1.2 2026/11/30 15:26:04 ryoon Exp $
 
---- dom/webtransport/api/WebTransportDatagramDuplexStream.cpp.orig	2023-04-23 21:17:18.000000000 +0000
+--- dom/webtransport/api/WebTransportDatagramDuplexStream.cpp.orig	2026-11-04 21:25:28.000000000 +0000
 +++ dom/webtransport/api/WebTransportDatagramDuplexStream.cpp
-@@ -62,7 +62,7 @@ void WebTransportDatagramDuplexStream::S
-                                                          ErrorResult& aRv) {
-   // https://w3c.github.io/webtransport/#dom-webtransportdatagramduplexstream-incomingmaxage
-   // Step 1
--  if (isnan(aMaxAge) || aMaxAge < 0.) {
-+  if (std::isnan(aMaxAge) || aMaxAge < 0.) {
-     aRv.ThrowRangeError("Invalid IncomingMaxAge");
-     return;
-   }
-@@ -78,7 +78,7 @@ void WebTransportDatagramDuplexStream::S
-                                                          ErrorResult& aRv) {
-   // https://w3c.github.io/webtransport/#dom-webtransportdatagramduplexstream-outgoingmaxage
-   // Step 1
--  if (isnan(aMaxAge) || aMaxAge < 0.) {
-+  if (std::isnan(aMaxAge) || aMaxAge < 0.) {
-     aRv.ThrowRangeError("Invalid OutgoingMaxAge");
-     return;
-   }
-@@ -94,7 +94,7 @@ void WebTransportDatagramDuplexStream::S
-     double aWaterMark, ErrorResult& aRv) {
-   // https://w3c.github.io/webtransport/#dom-webtransportdatagramduplexstream-incominghighwatermark
-   // Step 1
--  if (isnan(aWaterMark) || aWaterMark < 0.) {
-+  if (std::isnan(aWaterMark) || aWaterMark < 0.) {
-     aRv.ThrowRangeError("Invalid OutgoingMaxAge");
-     return;
-   }
-@@ -110,7 +110,7 @@ void WebTransportDatagramDuplexStream::S
-     double aWaterMark, ErrorResult& aRv) {
-   // https://w3c.github.io/webtransport/#dom-webtransportdatagramduplexstream-outgoinghighwatermark
-   // Step 1
--  if (isnan(aWaterMark) || aWaterMark < 0.) {
-+  if (std::isnan(aWaterMark) || aWaterMark < 0.) {
-     aRv.ThrowRangeError("Invalid OutgoingHighWaterMark");
-     return;
-   }
+@@ -88,7 +88,7 @@ void WebTransportDatagramDuplexStream::SetIncomingMaxA
+   Nullable<double> value = aMaxAge;
+   if (!value.IsNull()) {
+     // Step 1
+-    if (isnan(value.Value()) || value.Value() < 0.) {
++    if (std::isnan(value.Value()) || value.Value() < 0.) {
+       aRv.ThrowRangeError("Invalid IncomingMaxAge");
+       return;
+     }
+@@ -107,7 +107,7 @@ void WebTransportDatagramDuplexStream::SetOutgoingMaxA
+   Nullable<double> value = aMaxAge;
+   if (!value.IsNull()) {
+     // Step 1
+-    if (isnan(value.Value()) || value.Value() < 0.) {
++    if (std::isnan(value.Value()) || value.Value() < 0.) {
+       aRv.ThrowRangeError("Invalid OutgoingMaxAge");
+       return;
+     }

@@ -1,11 +1,13 @@
-$NetBSD: patch-build_moz.configure_rust.configure,v 1.8 2020/12/17 09:53:15 ryoon Exp $
+$NetBSD: patch-build_moz.configure_rust.configure,v 1.9 2026/11/30 15:26:04 ryoon Exp $
 
 * Do not match rumprun toolchain for NetBSD,
   narrowed should be one not two.
 
---- build/moz.configure/rust.configure.orig	2020-12-03 23:12:39.000000000 +0000
+* Enable -Clto=off always to avoid out-of-memory under NetBSD/i386.
+
+--- build/moz.configure/rust.configure.orig	2026-11-04 21:25:27.000000000 +0000
 +++ build/moz.configure/rust.configure
-@@ -371,6 +371,7 @@ def detect_rustc_target(
+@@ -472,6 +472,7 @@ def detect_rustc_target(host_or_target, arm_target, ru
              for c in candidates
              if c.target.raw_os == host_or_target.raw_os
              and c.target.raw_cpu == host_or_target.raw_cpu
@@ -13,3 +15,12 @@ $NetBSD: patch-build_moz.configure_rust.configure,v 1.8 2020/12/17 09:53:15 ryoo
          ]
          if len(narrowed) == 1:
              return narrowed[0].rust_target
+@@ -1055,7 +1056,7 @@ set_config("MOZ_CARGO_BUILD_STD_ARGS", ["-Zbuild-std=s
+ # By default the Rust compiler will perform a limited kind of ThinLTO on each
+ # crate. For local builds this additional optimization is not worth the
+ # increase in compile time so we opt out of it.
+-set_config("MOZ_RUSTFLAGS_AFTER_EXTRA", ["-Clto=off"], when=developer_options)
++set_config("MOZ_RUSTFLAGS_AFTER_EXTRA", ["-Clto=off"])
+ 
+ 
+ # Work around https://github.com/rust-lang/rust/issues/112480

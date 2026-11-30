@@ -1,8 +1,9 @@
-$NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderProgramVersion.h-22c710649c380411.rsp.in,v 1.2 2026/09/23 08:39:50 ryoon Exp $
+$NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderProgramVersion.h-22c710649c380411.rsp.in,v 1.3 2026/11/30 15:26:04 ryoon Exp $
 
---- third_party/angle/angle_program_version_id_gn/ANGLEShaderProgramVersion.h-22c710649c380411.rsp.in.orig	2026-09-11 15:06:30.611350505 +0000
+--- third_party/angle/angle_program_version_id_gn/ANGLEShaderProgramVersion.h-22c710649c380411.rsp.in.orig	2026-11-05 08:59:15.300212469 +0000
 +++ third_party/angle/angle_program_version_id_gn/ANGLEShaderProgramVersion.h-22c710649c380411.rsp.in
-@@ -0,0 +1,855 @@
+@@ -0,0 +1,865 @@
++/third_party/angle/src/common/base/anglebase/trace_event/trace_categories.h
 +/third_party/angle/src/common/BinaryStream.h
 +/third_party/angle/src/common/CircularBuffer.h
 +/third_party/angle/src/common/Color.h
@@ -26,6 +27,7 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/common/angleutils.h
 +/third_party/angle/src/common/apple_platform_utils.h
 +/third_party/angle/src/common/backtrace_utils.h
++/third_party/angle/src/common/com_utils.h
 +/third_party/angle/src/common/base/anglebase/base_export.h
 +/third_party/angle/src/common/base/anglebase/containers/mru_cache.h
 +/third_party/angle/src/common/base/anglebase/logging.h
@@ -55,6 +57,12 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/common/log_utils.h
 +/third_party/angle/src/common/mathutil.h
 +/third_party/angle/src/common/matrix_utils.h
++/third_party/angle/src/common/partition_alloc/noop/raw_ptr.h
++/third_party/angle/src/common/partition_alloc/noop/raw_ptr_exclusion.h
++/third_party/angle/src/common/partition_alloc/noop/raw_ref.h
++/third_party/angle/src/common/partition_alloc/raw_ptr.h
++/third_party/angle/src/common/partition_alloc/raw_ptr_exclusion.h
++/third_party/angle/src/common/partition_alloc/raw_ref.h
 +/third_party/angle/src/common/platform.h
 +/third_party/angle/src/common/platform_helpers.h
 +/third_party/angle/src/common/span.h
@@ -79,6 +87,7 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/common/android_util.cpp
 +/third_party/angle/src/common/angleutils.cpp
 +/third_party/angle/src/common/base/anglebase/sha1.cc
++/third_party/angle/src/common/base/anglebase/trace_event/trace_categories.cc
 +/third_party/angle/src/common/debug.cpp
 +/third_party/angle/src/common/entry_points_enum_autogen.cpp
 +/third_party/angle/src/common/event_tracer.cpp
@@ -132,6 +141,7 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/libANGLE/MemoryObject.h
 +/third_party/angle/src/libANGLE/MemoryProgramCache.h
 +/third_party/angle/src/libANGLE/MemoryShaderCache.h
++/third_party/angle/src/libANGLE/ObjectMap.h
 +/third_party/angle/src/libANGLE/Observer.h
 +/third_party/angle/src/libANGLE/PixelLocalStorage.h
 +/third_party/angle/src/libANGLE/Program.h
@@ -229,7 +239,6 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/libANGLE/validationES3_autogen.h
 +/third_party/angle/src/libANGLE/validationESEXT.h
 +/third_party/angle/src/libANGLE/validationESEXT_autogen.h
-+/third_party/angle/src/common/base/anglebase/trace_event/trace_event.h
 +/third_party/angle/src/libANGLE/CLPlatform.h
 +/third_party/angle/src/libANGLE/renderer/CLPlatformImpl.h
 +/third_party/angle/src/libANGLE/CLObject.h
@@ -331,6 +340,7 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/libANGLE/validationES32.cpp
 +/third_party/angle/src/libANGLE/validationESEXT.cpp
 +/third_party/angle/src/common/frame_capture_binary_data.h
++/third_party/angle/src/common/frame_capture_shared.h
 +/third_party/angle/src/common/frame_capture_utils.h
 +/third_party/angle/src/common/frame_capture_utils_autogen.h
 +/third_party/angle/src/common/gl_enum_utils.h
@@ -507,6 +517,10 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/compiler/translator/tree_ops/EmulateGLFragColorBroadcast.h
 +/third_party/angle/src/compiler/translator/tree_ops/EmulateMultiDrawShaderBuiltins.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/EmulateMultiDrawShaderBuiltins.h
++/third_party/angle/src/compiler/translator/tree_ops/ExpandFragmentOutputsToVec4.cpp
++/third_party/angle/src/compiler/translator/tree_ops/ExpandFragmentOutputsToVec4.h
++/third_party/angle/src/compiler/translator/tree_ops/FoldConstantSwitch.cpp
++/third_party/angle/src/compiler/translator/tree_ops/FoldConstantSwitch.h
 +/third_party/angle/src/compiler/translator/tree_ops/FoldExpressions.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/FoldExpressions.h
 +/third_party/angle/src/compiler/translator/tree_ops/GatherDefaultUniforms.cpp
@@ -555,13 +569,12 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/compiler/translator/tree_ops/ScalarizeVecAndMatConstructorArgs.h
 +/third_party/angle/src/compiler/translator/tree_ops/SeparateDeclarations.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/SeparateDeclarations.h
-+/third_party/angle/src/compiler/translator/tree_ops/SeparateStructFromUniformDeclarations.cpp
-+/third_party/angle/src/compiler/translator/tree_ops/SeparateStructFromUniformDeclarations.h
 +/third_party/angle/src/compiler/translator/tree_ops/SimplifyLoopConditions.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/SimplifyLoopConditions.h
 +/third_party/angle/src/compiler/translator/tree_ops/SplitSequenceOperator.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/SplitSequenceOperator.h
-+/third_party/angle/src/compiler/translator/tree_ops/glsl/ExpandFragmentOutputsToVec4.h
++/third_party/angle/src/compiler/translator/tree_ops/UseGeneratedNamesForAnonymousStructs.cpp
++/third_party/angle/src/compiler/translator/tree_ops/UseGeneratedNamesForAnonymousStructs.h
 +/third_party/angle/src/compiler/translator/tree_ops/glsl/RewriteRepeatedAssignToSwizzled.h
 +/third_party/angle/src/compiler/translator/tree_ops/glsl/UseInterfaceBlockFields.h
 +/third_party/angle/src/compiler/translator/tree_ops/glsl/WrapStructConstructors.h
@@ -619,7 +632,6 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/compiler/translator/glsl/ExtensionGLSL.h
 +/third_party/angle/src/compiler/translator/glsl/TranslatorGLSL.cpp
 +/third_party/angle/src/compiler/translator/glsl/VersionGLSL.cpp
-+/third_party/angle/src/compiler/translator/tree_ops/glsl/ExpandFragmentOutputsToVec4.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/glsl/RewriteRepeatedAssignToSwizzled.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/glsl/UseInterfaceBlockFields.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/glsl/WrapStructConstructors.cpp
@@ -686,8 +698,6 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/compiler/translator/tree_ops/spirv/EmulateFramebufferFetch.h
 +/third_party/angle/src/compiler/translator/tree_ops/spirv/EmulateYUVBuiltIns.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/spirv/EmulateYUVBuiltIns.h
-+/third_party/angle/src/compiler/translator/tree_ops/spirv/FlagSamplersWithTexelFetch.cpp
-+/third_party/angle/src/compiler/translator/tree_ops/spirv/FlagSamplersWithTexelFetch.h
 +/third_party/angle/src/compiler/translator/tree_ops/spirv/ReswizzleYUVOps.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/spirv/ReswizzleYUVOps.h
 +/third_party/angle/src/compiler/translator/tree_ops/spirv/RewriteInterpolateAtOffset.cpp
