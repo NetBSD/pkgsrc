@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.2 2026/10/18 10:20:25 leot Exp $
+$NetBSD: distinfo,v 1.3 2026/11/30 12:04:22 leot Exp $
 
 BLAKE2s (cel.dev_expr_@v_v0.25.1.mod) = c36f332c45cf24a4dd4d1a4c6ff42cd78732769e87b139ce56cd3f7c66ff685e
 SHA512 (cel.dev_expr_@v_v0.25.1.mod) = 67aecc4be51ad90133564333b4619f3195b522bcc4cec478fe37fcb7eef22a7efbfdbae97bfccd9ef1c45828116977a56a53451a037fd1ada3faa906278f4842
@@ -3270,9 +3270,9 @@ Size (k8s.io_utils_@v_v0.0.0-20260210185600-b8788abfbbc2.mod) = 153 bytes
 BLAKE2s (k8s.io_utils_@v_v0.0.0-20260210185600-b8788abfbbc2.zip) = e6100498bd64ac814972c5cbb0c31c8ad805b4b06a4ba22e2a671bc014719867
 SHA512 (k8s.io_utils_@v_v0.0.0-20260210185600-b8788abfbbc2.zip) = 6c1534e76de6e02d57166421074687e68057259a994d06111ee6e555b9eb958e285a20242c6dda1a4606fd6b48c717e1734894ef27672f50297e42cda4077814
 Size (k8s.io_utils_@v_v0.0.0-20260210185600-b8788abfbbc2.zip) = 241159 bytes
-BLAKE2s (opentofu-1.12.8.tar.gz) = a137033011bb30b6c6eb74340462fa8195752eab09a534dc3d04f0881296b898
-SHA512 (opentofu-1.12.8.tar.gz) = 671e9991ee94d9fec234e9253f6b6dde8f767bc4e4dafdac41882ab77e3825349dc86cd8cc9496d27e5c3f5dc0f8d79b0497375bc83ed2a41255ada99a39d39c
-Size (opentofu-1.12.8.tar.gz) = 5094353 bytes
+BLAKE2s (opentofu-1.12.12.tar.gz) = 56f9ce525ce977315be96c560aedb6ca57205e491c0e174b27cdd11f42717ebd
+SHA512 (opentofu-1.12.12.tar.gz) = f007ccb5ac34b2b536edddda1e21837aaa683a6e32a0247b57ece065c8d08eaefc208416348c3e710707110b2a143e3b9d0909d03d67b4c3d220f7f084b306e7
+Size (opentofu-1.12.12.tar.gz) = 5097983 bytes
 BLAKE2s (oras.land_oras-go_v2_@v_v2.6.1.mod) = 7b518d2a277afd775f72d88d5c7a2ba24d92535d0efb70210a5da99e4a45a518
 SHA512 (oras.land_oras-go_v2_@v_v2.6.1.mod) = 3f5792a2376ecb278bd9b61d618de47f4fe85ab34992ac4d327ba6d80028bf9156fbe209885b84649afdd71aca10bd90a29fb7162b89de738ec61ed6c73d378b
 Size (oras.land_oras-go_v2_@v_v2.6.1.mod) = 168 bytes
