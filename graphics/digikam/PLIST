@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.45 2026/03/09 17:51:13 wiz Exp $
+@comment $NetBSD: PLIST,v 1.46 2026/11/30 09:52:22 wiz Exp $
 bin/cleanup_digikamdb
 bin/digikam
 bin/digitaglinktree
@@ -262,6 +262,7 @@ qt6/plugins/digikam/generic/Generic_Google_Plugin.so
 qt6/plugins/digikam/generic/Generic_HtmlGallery_Plugin.so
 qt6/plugins/digikam/generic/Generic_ImageShack_Plugin.so
 qt6/plugins/digikam/generic/Generic_ImgUr_Plugin.so
+qt6/plugins/digikam/generic/Generic_Immich_Plugin.so
 qt6/plugins/digikam/generic/Generic_JAlbum_Plugin.so
 qt6/plugins/digikam/generic/Generic_MediaServer_Plugin.so
 qt6/plugins/digikam/generic/Generic_MediaWiki_Plugin.so
@@ -355,6 +356,7 @@ share/digikam/data/logo-beta.webp
 share/digikam/data/logo-cimg.webp
 share/digikam/data/logo-digikam.webp
 share/digikam/data/logo-gphoto.webp
+share/digikam/data/logo-immich.webp
 share/digikam/data/logo-lcms.webp
 share/digikam/data/logo-piwigo.webp
 share/digikam/data/lut3d/bleach.webp
@@ -1881,6 +1883,7 @@ share/icons/hicolor/16x16/apps/dk-googledrive.png
 share/icons/hicolor/16x16/apps/dk-googlephoto.png
 share/icons/hicolor/16x16/apps/dk-imageshack.png
 share/icons/hicolor/16x16/apps/dk-imgur.png
+share/icons/hicolor/16x16/apps/dk-immich.png
 share/icons/hicolor/16x16/apps/dk-inat.png
 share/icons/hicolor/16x16/apps/dk-mediawiki.png
 share/icons/hicolor/16x16/apps/dk-onedrive.png
@@ -1898,6 +1901,7 @@ share/icons/hicolor/22x22/apps/dk-googledrive.png
 share/icons/hicolor/22x22/apps/dk-googlephoto.png
 share/icons/hicolor/22x22/apps/dk-imageshack.png
 share/icons/hicolor/22x22/apps/dk-imgur.png
+share/icons/hicolor/22x22/apps/dk-immich.png
 share/icons/hicolor/22x22/apps/dk-inat.png
 share/icons/hicolor/22x22/apps/dk-mediawiki.png
 share/icons/hicolor/22x22/apps/dk-onedrive.png
@@ -1933,6 +1937,7 @@ share/icons/hicolor/32x32/apps/dk-googledrive.png
 share/icons/hicolor/32x32/apps/dk-googlephoto.png
 share/icons/hicolor/32x32/apps/dk-imageshack.png
 share/icons/hicolor/32x32/apps/dk-imgur.png
+share/icons/hicolor/32x32/apps/dk-immich.png
 share/icons/hicolor/32x32/apps/dk-inat.png
 share/icons/hicolor/32x32/apps/dk-mediawiki.png
 share/icons/hicolor/32x32/apps/dk-onedrive.png
@@ -1950,6 +1955,7 @@ share/icons/hicolor/48x48/apps/dk-googledrive.png
 share/icons/hicolor/48x48/apps/dk-googlephoto.png
 share/icons/hicolor/48x48/apps/dk-imageshack.png
 share/icons/hicolor/48x48/apps/dk-imgur.png
+share/icons/hicolor/48x48/apps/dk-immich.png
 share/icons/hicolor/48x48/apps/dk-inat.png
 share/icons/hicolor/48x48/apps/dk-mediawiki.png
 share/icons/hicolor/48x48/apps/dk-onedrive.png
@@ -1967,6 +1973,7 @@ share/icons/hicolor/scalable/apps/digikam.svgz
 share/icons/hicolor/scalable/apps/dk-flickr.svgz
 share/icons/hicolor/scalable/apps/dk-googlephoto.svgz
 share/icons/hicolor/scalable/apps/dk-imgur.svgz
+share/icons/hicolor/scalable/apps/dk-immich.svgz
 share/icons/hicolor/scalable/apps/dk-mediawiki.svgz
 share/icons/hicolor/scalable/apps/dk-piwigo.svgz
 share/icons/hicolor/scalable/apps/dk-smugmug.svgz
@@ -2012,6 +2019,7 @@ share/locale/ja/LC_MESSAGES/digikam.mo
 share/locale/ka/LC_MESSAGES/digikam.mo
 share/locale/km/LC_MESSAGES/digikam.mo
 share/locale/ko/LC_MESSAGES/digikam.mo
+share/locale/lo/LC_MESSAGES/digikam.mo
 share/locale/lt/LC_MESSAGES/digikam.mo
 share/locale/lv/LC_MESSAGES/digikam.mo
 share/locale/mai/LC_MESSAGES/digikam.mo

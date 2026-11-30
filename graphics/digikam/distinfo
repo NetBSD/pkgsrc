@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.71 2026/06/18 08:48:10 wiz Exp $
+$NetBSD: distinfo,v 1.72 2026/11/30 09:52:22 wiz Exp $
 
-BLAKE2s (digiKam-9.1.0.tar.xz) = 7c0946c0eb3874a3561f1d24b73cefa55d025b928488e4a2fb62e114e9038557
-SHA512 (digiKam-9.1.0.tar.xz) = ab083cbde1f3e243a8766b8fe5ea256d32877ff7f2e048349fb063e1ca90b0395eee16028466516a9ab74f10582a413bfc9d64392a4b25b33e45b70ca34f5cd6
-Size (digiKam-9.1.0.tar.xz) = 73714208 bytes
+BLAKE2s (digiKam-9.2.0.tar.xz) = 7b2cee9705636bd2281c6bf4d0e3d597bc77e3e8deb999f6665c8bbd4145096e
+SHA512 (digiKam-9.2.0.tar.xz) = f5dd54a37c3ceeaa0412dc46dafd956a423a51b8a5622c0fbcbe61cae2ccd756f59db94d49c447a27b3b9482c46c20e95a4123998fcfc194403d14c0dee05b21
+Size (digiKam-9.2.0.tar.xz) = 71719568 bytes
+SHA1 (patch-core_libs_rawengine_libraw_src_utils_read__utils.cpp) = 8bcdacc0d834a0b075d95c2f20db03ce38b9b8c8

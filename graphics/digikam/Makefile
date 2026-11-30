@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.290 2026/11/11 11:53:41 wiz Exp $
+# $NetBSD: Makefile,v 1.291 2026/11/30 09:52:22 wiz Exp $
 
-DISTNAME=	digiKam-9.1.0
+DISTNAME=	digiKam-9.2.0
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	15
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_KDE:=digikam/${PKGVERSION_NOREV}/}
 
@@ -74,4 +73,6 @@ CHECK_PORTABILITY_SKIP+=	core/data/hotplug/digikam-opencamera.desktop.cmake.in
 .include "../../graphics/libksane/buildlink3.mk"
 .include "../../sysutils/kf6-kfilemetadata/buildlink3.mk"
 .include "../../time/kf6-kcalendarcore/buildlink3.mk"
+# not found
+#.include "../../wip/llama.cpp/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
