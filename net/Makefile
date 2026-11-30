@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1683 2026/11/30 13:13:53 leot Exp $
+# $NetBSD: Makefile,v 1.1684 2026/11/30 14:15:14 leot Exp $
 #
 
 COMMENT=	Networking tools
@@ -984,6 +984,7 @@ SUBDIR+=	termscp
 SUBDIR+=	terraform-provider-archive
 SUBDIR+=	terraform-provider-aws3
 SUBDIR+=	terraform-provider-kubernetes1
+SUBDIR+=	terraform-provider-hcloud
 SUBDIR+=	terraform-provider-local
 SUBDIR+=	terraform-provider-null
 SUBDIR+=	terraform-provider-random2
