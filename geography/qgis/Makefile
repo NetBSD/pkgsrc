@@ -1,11 +1,10 @@
-# $NetBSD: Makefile,v 1.290 2026/11/11 11:53:38 wiz Exp $
+# $NetBSD: Makefile,v 1.291 2026/11/30 22:50:34 gdt Exp $
 
 # This is intentionally 3.44, Long Term Release.  Please do not update
 # to later branches without MAINTAINER consensus.  The transition to
 # 4.4 with qt6, currently expected to be LTR in Spring 2027, is
 # particularly tricky.  See wip/qgis for qgis 4.
-DISTNAME=	qgis-3.44.15
-PKGREVISION=	1
+DISTNAME=	qgis-3.44.16
 CATEGORIES=	geography
 MASTER_SITES=	https://qgis.org/downloads/
 EXTRACT_SUFX=	.tar.bz2

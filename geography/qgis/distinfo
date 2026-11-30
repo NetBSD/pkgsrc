@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.96 2026/10/03 13:52:52 gdt Exp $
+$NetBSD: distinfo,v 1.97 2026/11/30 22:50:34 gdt Exp $
 
-BLAKE2s (qgis-3.44.15.tar.bz2) = 95230ea6b67a4821de41a512efba3bef122cf99a991c2a24f0ea2849d5b6b5bd
-SHA512 (qgis-3.44.15.tar.bz2) = fa7b05669cb45ba1edbd62259132a2b00cefda843afd5224739c3561900c16238519bf290edd7ba2b6e5e17fac9c1de20eeb1651f12cd49e92533a9ea3428fa4
-Size (qgis-3.44.15.tar.bz2) = 191778012 bytes
+BLAKE2s (qgis-3.44.16.tar.bz2) = efccd7ed0eb2cd5613b40e61fc0b8aef5438848000fd73e549973fa0f0bf2a8c
+SHA512 (qgis-3.44.16.tar.bz2) = 42c681744ec0939994cb68539e355cdc81296acfbbb63c614e7cc6c8a0e2b7d77197201bd3ffb7f2869e7d5c615cde59758bb6475306e34d1d8c08a60aa3aaa9
+Size (qgis-3.44.16.tar.bz2) = 194067145 bytes
 SHA1 (patch-cmake_FindQwt.cmake) = 245463bc44fb4f2cb4aa61a8b86931e95e4ac820
 SHA1 (patch-external_nmea_tok.c) = 94b9ce398787170250fc5fbd8835d7d7fa1cd013
 SHA1 (patch-mac_CMakeLists.txt) = 09986d53737b2825bf53e03173e3eab55d6d19c0
