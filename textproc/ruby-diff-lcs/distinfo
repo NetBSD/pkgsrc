@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/02/03 15:43:31 taca Exp $
+$NetBSD: distinfo,v 1.16 2026/11/30 16:01:14 taca Exp $
 
-BLAKE2s (diff-lcs-2.0.0.gem) = f16da0252138ce63f60d1b1cb3b20232b3ea2ffe6493a930ec04a47bf9a3137c
-SHA512 (diff-lcs-2.0.0.gem) = 228fb7558bbdac3ae6d29a0f72989e9889052b6ecc39570b1f287aa9b6b4224ac80e513491886e25a12c6c60fb1aa0aeb8fba36adeeb659d7b1614b02a648ccd
-Size (diff-lcs-2.0.0.gem) = 70144 bytes
+BLAKE2s (diff-lcs-2.1.0.gem) = d185d92944ef6620cc51d8aa33d4674643515e7ab9a5909389dc0683137e8983
+SHA512 (diff-lcs-2.1.0.gem) = fa37e2973fb0868615d4ee9c2cccca0aa1d8dbc0aade18286b000d93682cfd1cc4d5b5975c04cf8c7b31eb8db06c7f134ca54703824005124694b8e0d374ca2e
+Size (diff-lcs-2.1.0.gem) = 79872 bytes

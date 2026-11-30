@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.28 2026/02/03 15:43:31 taca Exp $
+# $NetBSD: Makefile,v 1.29 2026/11/30 16:01:14 taca Exp $
 
-DISTNAME=	diff-lcs-2.0.0
+DISTNAME=	diff-lcs-2.1.0
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
