@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2026/11/07 14:57:19 taca Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/11/30 15:55:51 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_EXTSDIR}/commonmarker/commonmarker.${RUBY_DLEXT}
 ${GEM_EXTSDIR}/gem.build_complete
@@ -6,6 +6,7 @@ ${GEM_LIBDIR}/Cargo.lock
 ${GEM_LIBDIR}/Cargo.toml
 ${GEM_LIBDIR}/LICENSE.txt
 ${GEM_LIBDIR}/README.md
+${GEM_LIBDIR}/UPGRADING.md
 ${GEM_LIBDIR}/ext/commonmarker/Cargo.toml
 ${GEM_LIBDIR}/ext/commonmarker/build.rs
 ${GEM_LIBDIR}/ext/commonmarker/extconf.rb
@@ -19,14 +20,10 @@ ${GEM_LIBDIR}/ext/commonmarker/src/rctree.rs
 ${GEM_LIBDIR}/ext/commonmarker/src/utils.rs
 ${GEM_LIBDIR}/lib/commonmarker.rb
 ${GEM_LIBDIR}/lib/commonmarker/commonmarker.${RUBY_DLEXT}
-${GEM_LIBDIR}/lib/commonmarker/config.rb
-${GEM_LIBDIR}/lib/commonmarker/constants.rb
 ${GEM_LIBDIR}/lib/commonmarker/errors.rb
 ${GEM_LIBDIR}/lib/commonmarker/extension.rb
 ${GEM_LIBDIR}/lib/commonmarker/node.rb
 ${GEM_LIBDIR}/lib/commonmarker/node/ast.rb
 ${GEM_LIBDIR}/lib/commonmarker/node/inspect.rb
-${GEM_LIBDIR}/lib/commonmarker/renderer.rb
-${GEM_LIBDIR}/lib/commonmarker/utils.rb
 ${GEM_LIBDIR}/lib/commonmarker/version.rb
 ${GEM_HOME}/specifications/${GEM_NAME}.gemspec

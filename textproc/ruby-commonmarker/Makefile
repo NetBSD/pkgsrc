@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/11/11 11:56:00 wiz Exp $
+# $NetBSD: Makefile,v 1.20 2026/11/30 15:55:51 taca Exp $
 
-DISTNAME=	commonmarker-2.10.1
-PKGREVISION=	1
+DISTNAME=	commonmarker-3.0.0
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
