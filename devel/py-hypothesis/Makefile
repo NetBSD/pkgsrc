@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.179 2026/11/18 08:53:58 adam Exp $
+# $NetBSD: Makefile,v 1.180 2026/11/30 11:59:05 adam Exp $
 #
 # Changelog: https://hypothesis.readthedocs.io/en/latest/changes.html
 
-DISTNAME=	hypothesis-6.170.15
+DISTNAME=	hypothesis-6.170.26
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=h/hypothesis/}
