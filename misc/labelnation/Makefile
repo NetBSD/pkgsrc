@@ -1,9 +1,10 @@
-# $NetBSD: Makefile,v 1.15 2026/11/03 13:47:46 gdt Exp $
+# $NetBSD: Makefile,v 1.16 2026/11/30 15:00:56 gdt Exp $
 
 DISTNAME=		labelnation-1.233
 CATEGORIES=		misc
 MASTER_SITES=		https://www.red-bean.com/labelnation/
 
+# Maintainer confirmed 2026-11-30.
 MAINTAINER=		solevis@solevis.net
 HOMEPAGE=		https://www.red-bean.com/labelnation/
 COMMENT=		Command-line label, business card printing program
