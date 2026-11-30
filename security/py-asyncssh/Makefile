@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.62 2026/10/16 19:44:11 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/11/30 12:34:57 adam Exp $
 
-DISTNAME=	asyncssh-2.24.1
+DISTNAME=	asyncssh-2.24.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/asyncssh/}
