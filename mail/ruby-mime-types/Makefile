@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.24 2025/05/17 07:48:56 taca Exp $
+# $NetBSD: Makefile,v 1.25 2026/11/30 15:32:48 taca Exp $
 
-DISTNAME=	mime-types-3.7.0
+DISTNAME=	mime-types-3.7.1
 CATEGORIES=	mail
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

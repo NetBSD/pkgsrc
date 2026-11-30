@@ -1,5 +1,6 @@
-@comment $NetBSD: PLIST,v 1.16 2025/04/14 14:28:26 taca Exp $
+@comment $NetBSD: PLIST,v 1.17 2026/11/30 15:32:48 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
+${GEM_LIBDIR}/AI_POLICY.md
 ${GEM_LIBDIR}/CHANGELOG.md
 ${GEM_LIBDIR}/CODE_OF_CONDUCT.md
 ${GEM_LIBDIR}/CONTRIBUTING.md
@@ -23,6 +24,8 @@ ${GEM_LIBDIR}/lib/mime/types/loader.rb
 ${GEM_LIBDIR}/lib/mime/types/logger.rb
 ${GEM_LIBDIR}/lib/mime/types/registry.rb
 ${GEM_LIBDIR}/lib/mime/types/version.rb
+${GEM_LIBDIR}/licences/MIT.txt
+${GEM_LIBDIR}/licences/dco.txt
 ${GEM_LIBDIR}/test/bad-fixtures/malformed
 ${GEM_LIBDIR}/test/fixture/json.json
 ${GEM_LIBDIR}/test/fixture/old-data
