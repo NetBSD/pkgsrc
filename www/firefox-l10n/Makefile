@@ -1,16 +1,16 @@
-# $NetBSD: Makefile,v 1.322 2026/11/03 16:47:43 ryoon Exp $
+# $NetBSD: Makefile,v 1.323 2026/11/30 15:27:34 ryoon Exp $
 
-FIREFOX_VER=	159.0.1
+FIREFOX_VER=	160.0.1
 PKGNAME=	firefox-l10n-${FIREFOX_VER:S/b/beta/:S/esr//}
-#PKGNAME=	firefox-l10n-${FIREFOX_VER}rc2
+#PKGNAME=	firefox-l10n-${FIREFOX_VER}rc1
 DISTNAME=	# empty
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_MOZILLA_ALL:=firefox/releases/${FIREFOX_VER}/linux-x86_64/xpi/}
 MASTER_SITES=	${MASTER_SITE_MOZILLA:=firefox/releases/${FIREFOX_VER}/linux-x86_64/xpi/}
 DIST_SUBDIR=	${PKGNAME_NOREV}
 
-#MASTER_SITES=	${MASTER_SITE_MOZILLA_ALL:=firefox/candidates/158.0-candidates/build2/linux-x86_64/xpi/}
-#DIST_SUBDIR=	firefox-158.0rc2
+#MASTER_SITES=	${MASTER_SITE_MOZILLA_ALL:=firefox/candidates/160.0-candidates/build1/linux-x86_64/xpi/}
+#DIST_SUBDIR=	firefox-160.0rc1
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.mozilla.com/en-US/firefox/
