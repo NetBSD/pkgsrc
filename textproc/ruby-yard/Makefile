@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.25 2026/07/20 05:45:54 taca Exp $
+# $NetBSD: Makefile,v 1.26 2026/11/30 16:16:00 taca Exp $
 
-DISTNAME=	yard-0.9.45
+DISTNAME=	yard-0.9.46
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

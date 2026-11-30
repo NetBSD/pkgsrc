@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.17 2026/05/31 14:11:39 taca Exp $
+@comment $NetBSD: PLIST,v 1.18 2026/11/30 16:16:00 taca Exp $
 bin/yard${RUBY_SUFFIX}
 bin/yardoc${RUBY_SUFFIX}
 bin/yri${RUBY_SUFFIX}
@@ -95,12 +95,14 @@ ${GEM_LIBDIR}/lib/yard/handlers/c/struct_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/c/symbol_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/common/method_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/processor.rb
+${GEM_LIBDIR}/lib/yard/handlers/rbs/alias_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/rbs/attribute_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/rbs/base.rb
 ${GEM_LIBDIR}/lib/yard/handlers/rbs/constant_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/rbs/method_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/rbs/mixin_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/rbs/namespace_handler.rb
+${GEM_LIBDIR}/lib/yard/handlers/rbs/visibility_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/ruby/alias_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/ruby/attribute_handler.rb
 ${GEM_LIBDIR}/lib/yard/handlers/ruby/base.rb
