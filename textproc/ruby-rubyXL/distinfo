@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/09/27 13:44:05 taca Exp $
+$NetBSD: distinfo,v 1.2 2026/11/30 16:08:52 taca Exp $
 
-BLAKE2s (rubyXL-3.4.38.gem) = 4fef82dae78467a4576f1f223d6c7fb9651303d7871676af4abaec4b0b346d20
-SHA512 (rubyXL-3.4.38.gem) = 3c1933c96aac5d15a4c280a7229a0ce519a64d53bdec9f22330b18533fc4aac63f13d9ebb48dbeb7d7c2613fc76bffb4ae2537e40d166a51e53789d60343413a
-Size (rubyXL-3.4.38.gem) = 2627072 bytes
+BLAKE2s (rubyXL-3.4.41.gem) = 6024c8c483edb50b30a17508bce3444a90c311a23abe63e24a9c3ea9b195abf1
+SHA512 (rubyXL-3.4.41.gem) = c5f8ff13676eb7d8ecf0e76c70fe8e9f0730124c3173b3db55bb0aaff6a27b35101a0c75fcae3ad5a683691029f79a008c928931106a37cd65bbffdd35061731
+Size (rubyXL-3.4.41.gem) = 73216 bytes
