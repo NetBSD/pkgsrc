@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.30 2026/09/24 03:57:39 taca Exp $
+# $NetBSD: Makefile,v 1.31 2026/11/30 15:28:56 taca Exp $
 
-DISTNAME=	rubyzip-3.7.0
+DISTNAME=	rubyzip-3.7.1
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/ruby//}
 CATEGORIES=	archivers
 
