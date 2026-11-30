@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/11/30 11:13:51 wiz Exp $
+
+BLAKE2s (File-Util-SecureDir-v0.1.0.tar.gz) = 6582599f140f513df63c947488ba47b071f935fb85fa63265a8fc4e829d97a7b
+SHA512 (File-Util-SecureDir-v0.1.0.tar.gz) = b9ab2a449bf7d10e0c08a449e468ecd4991525adff5bae9ad71ca3c97c8b05e043d6041f1558518ba0cd9e86940a9b670ebfdfdd1944df3e3d026efe8c89896c
+Size (File-Util-SecureDir-v0.1.0.tar.gz) = 18845 bytes

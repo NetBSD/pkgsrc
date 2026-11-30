@@ -1,0 +1,4 @@
+Modules that build search paths from directories they did not choose
+(@INC, PERL5LIB, LD_LIBRARY_PATH) pass the candidates through
+filter_dirs and use only what comes back. The #! code defines the
+security level once; nothing loaded afterwards can relax it.
