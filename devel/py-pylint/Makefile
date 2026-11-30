@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.127 2026/11/15 22:24:55 wiz Exp $
+# $NetBSD: Makefile,v 1.128 2026/11/30 08:58:16 adam Exp $
 #
 # Changes: https://github.com/pylint-dev/pylint/releases
 
-DISTNAME=	pylint-4.1.4
+DISTNAME=	pylint-4.1.5
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pylint/}

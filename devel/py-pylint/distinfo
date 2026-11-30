@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.111 2026/11/15 22:24:55 wiz Exp $
+$NetBSD: distinfo,v 1.112 2026/11/30 08:58:16 adam Exp $
 
-BLAKE2s (pylint-4.1.4.tar.gz) = 702861a501503d02bab2de3fedb6e44b2826eb3e6dd6ac0a08500e6b32f3b93d
-SHA512 (pylint-4.1.4.tar.gz) = b0c30e4c048c0a388c6eb3772aee0a5fcda0ae38daed47528e5b5474de19e2807a986a86b02934115561805b97f41c5101e6e643f512cebfcd293eb937fe2d7f
-Size (pylint-4.1.4.tar.gz) = 1768302 bytes
+BLAKE2s (pylint-4.1.5.tar.gz) = 82b65289e5453d3a2a83731dd4c21eab4ef1ffb2e8ae5a8ead147d1bee3f447d
+SHA512 (pylint-4.1.5.tar.gz) = 589afc21441fcddc3930fcc2f25d3b3fa05f77283303fdd2f9373251d5af4cde74da9ad5054eb54cfd64f5e1fa6b3cdc6772db573a3b28a0c7c9d732549cfc2c
+Size (pylint-4.1.5.tar.gz) = 1768918 bytes
