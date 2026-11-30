@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8579 2026/11/30 15:45:41 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8580 2026/11/30 15:56:09 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12677,3 +12677,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/ruby-net-sftp to 4.2.0 [taca 2026-11-30]
 	Updated security/ruby-net-ssh to 8.2.0 [taca 2026-11-30]
 	Updated security/ruby-net-ssh-gateway to 2.0.1 [taca 2026-11-30]
+	Updated textproc/ruby-commonmarker to 3.0.0 [taca 2026-11-30]
