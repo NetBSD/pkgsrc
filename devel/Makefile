@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4743 2026/11/26 21:05:04 kim Exp $
+# $NetBSD: Makefile,v 1.4744 2026/11/30 11:14:08 wiz Exp $
 #
 
 COMMENT=	Development utilities
@@ -1782,6 +1782,7 @@ SUBDIR+=	p5-File-Touch
 SUBDIR+=	p5-File-TreeCreate
 SUBDIR+=	p5-File-Type
 SUBDIR+=	p5-File-Util
+SUBDIR+=	p5-File-Util-SecureDir
 SUBDIR+=	p5-File-Valet
 SUBDIR+=	p5-File-Which
 SUBDIR+=	p5-File-XDG
