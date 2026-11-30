@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4744 2026/11/30 11:14:08 wiz Exp $
+# $NetBSD: Makefile,v 1.4745 2026/11/30 14:25:12 leot Exp $
 #
 
 COMMENT=	Development utilities
@@ -3763,6 +3763,7 @@ SUBDIR+=	tla
 SUBDIR+=	tllist
 SUBDIR+=	tlsh
 SUBDIR+=	tmake
+SUBDIR+=	tofu-ls
 SUBDIR+=	tokei
 SUBDIR+=	tomlplusplus
 SUBDIR+=	topgit
