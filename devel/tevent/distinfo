@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.25 2026/11/26 12:43:25 adam Exp $
+$NetBSD: distinfo,v 1.26 2026/11/30 07:48:55 adam Exp $
 
-BLAKE2s (tevent-0.17.3.tar.gz) = 0de088eef49ab840ff1fbd2d82a973484a45970d39453d39f0512899f67fe6b9
-SHA512 (tevent-0.17.3.tar.gz) = 127be908394c066121e9b0eee939a68f14a957fd0045056985dddde32a5986d1b20f7a73ceac737f0e44bfb10f0e4abf5d3faeb339006dffb3a83c414f36de1f
-Size (tevent-0.17.3.tar.gz) = 911848 bytes
+BLAKE2s (tevent-0.17.4.tar.gz) = 4f83f4e45404b8abd7c404724d351ac2464d72ea74cec72cedafa480b0be8fdb
+SHA512 (tevent-0.17.4.tar.gz) = 51ed2d29f1966adeaaa12a4e54a218cc908a23780aab1b25b532521b413ffe2e77aec1fec42a8672b3e718d5776e82d0e70c6ce7b1c02568344770f78db09af2
+Size (tevent-0.17.4.tar.gz) = 913976 bytes
 SHA1 (patch-buildtools_wafsamba_samba__conftests.py) = 50ff76f5b085f770751ca8bb93c8544cfdcd40d9
 SHA1 (patch-buildtools_wafsamba_samba__install.py) = d801340617da325e3bb70a90350e45cc8e383c2d
 SHA1 (patch-buildtools_wafsamba_samba__utils.py) = 0a587421870c1974175fadbb02dde215f35938f2
