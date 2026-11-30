@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8569 2026/11/30 14:58:59 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.8570 2026/11/30 15:23:30 ryoon Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12667,3 +12667,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added net/terraform-provider-scaleway version 2.94.1 [leot 2026-11-30]
 	Added devel/tofu-ls version 0.5.3 [leot 2026-11-30]
 	Updated lang/sbcl to 2.6.11 [ktnb 2026-11-30]
+	Updated devel/nss to 3.133 [ryoon 2026-11-30]
