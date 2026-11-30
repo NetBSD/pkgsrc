@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8546 2026/11/30 11:15:35 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8547 2026/11/30 11:40:27 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12634,3 +12634,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/py-icecream to 2.3.0 [adam 2026-11-30]
 	Added devel/p5-File-Util-SecureDir version 0.1.0 [wiz 2026-11-30]
 	Updated devel/p5-FindBin-libs to 5.5.3 [wiz 2026-11-30]
+	Updated graphics/libraw to 0.22.3 [wiz 2026-11-30]
