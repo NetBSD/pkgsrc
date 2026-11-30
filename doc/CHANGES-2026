@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8554 2026/11/30 12:44:13 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8555 2026/11/30 12:53:02 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12647,3 +12647,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-lxml to 6.2.1 [adam 2026-11-30]
 	Updated security/cargo-deny to 0.22.2 [adam 2026-11-30]
 	Updated devel/py-project-api to 1.12.6 [adam 2026-11-30]
+	Updated textproc/py-vobject to 0.9.10 [adam 2026-11-30]
+	Updated devel/py-test-env to 1.8.8 [adam 2026-11-30]
