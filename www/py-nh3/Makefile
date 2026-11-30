@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2026/09/01 14:12:31 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/11/30 13:35:18 adam Exp $
 
-DISTNAME=	nh3-0.3.7
+DISTNAME=	nh3-0.3.8
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=n/nh3/}
