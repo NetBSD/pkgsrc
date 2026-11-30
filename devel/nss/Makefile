@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.310 2026/11/19 21:58:53 wiz Exp $
+# $NetBSD: Makefile,v 1.311 2026/11/30 15:23:16 ryoon Exp $
 #
 # Release Notes
 # https://firefox-source-docs.mozilla.org/security/nss/releases/index.html
 
-DISTNAME=		nss-3.132
-PKGREVISION=		1
+DISTNAME=		nss-3.133
 CATEGORIES=		devel security
 MASTER_SITES=		${MASTER_SITE_MOZILLA_ALL:=security/nss/releases/NSS_${PKGVERSION_NOREV:S/./_/g}_RTM/src/}
 
