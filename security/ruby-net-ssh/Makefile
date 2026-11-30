@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.34 2026/11/08 16:28:57 taca Exp $
+# $NetBSD: Makefile,v 1.35 2026/11/30 15:42:20 taca Exp $
 
-DISTNAME=	net-ssh-8.1.2
+DISTNAME=	net-ssh-8.2.0
 CATEGORIES=	security
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
