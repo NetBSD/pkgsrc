@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8536 2026/11/30 01:30:17 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.8537 2026/11/30 07:37:00 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12620,3 +12620,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated databases/postgresql-wal2json to 2.7 [wiz 2026-11-29]
 	Updated www/miniflux to 2.3.6 [drixter 2026-11-29]
 	Updated graphics/shader-slang to 2026.23 [ktnb 2026-11-30]
+	Updated shells/shuck to 0.2.12 [drixter 2026-11-30]
