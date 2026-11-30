@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.11 2026/09/02 17:00:15 taca Exp $
+$NetBSD: distinfo,v 1.12 2026/11/30 16:30:52 taca Exp $
 
-BLAKE2s (redmine-6.0.11.tar.gz) = 97e400f26c3825fa2071623fe6a3c3f24f39fa007d62e799875b8a2bcac0502a
-SHA512 (redmine-6.0.11.tar.gz) = fdd080eb62ed87c806248bb084e8bddac2aaa416ad3a38965db2cf8d565a5c00238835d7bfe43caeeabc5a3b8e289d0271ce73e9a540c2744ba6b381f889dff3
-Size (redmine-6.0.11.tar.gz) = 4077822 bytes
+BLAKE2s (redmine-6.0.12.tar.gz) = 8852cc2cc1e77a5f9fc354ca964bd74c540fae6279b91c45ae6121e33128567a
+SHA512 (redmine-6.0.12.tar.gz) = b7c46589a8d8874c553479aa243f5489dce7a758f53d20ff9d02e0dfc8cb5ff5c97ed0937ee8ec4a69157f0d26db74167e03b993a68b7d0375566893c700849d
+Size (redmine-6.0.12.tar.gz) = 4078265 bytes
 SHA1 (patch-Gemfile) = ab9478c45251dd4e6f725c5fd483af82b8d48014
 SHA1 (patch-config_additional__environment.rb.example) = 7ad913800c5f31fdd9b71aa92294bdbeea7b77fe
 SHA1 (patch-lib_redmine_scm_adapters_mercurial_redminehelper.py) = 87db1005896b2a962b8b93ec5b5b7d313ae6f691

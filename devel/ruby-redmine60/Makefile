@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.18 2026/09/02 17:00:15 taca Exp $
+# $NetBSD: Makefile,v 1.19 2026/11/30 16:30:52 taca Exp $
 
 DISTNAME=	redmine-${RM_VERSION}
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/redmine/redmine${RM_VER}/}
@@ -10,7 +10,7 @@ HOMEPAGE=	https://www.redmine.org/
 COMMENT=	Flexible project management web application
 LICENSE=	gnu-gpl-v2 # and so on.
 
-RM_VERSION=	6.0.11
+RM_VERSION=	6.0.12
 
 NO_BUILD=	yes
 
