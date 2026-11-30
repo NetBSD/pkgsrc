@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8576 2026/11/30 15:37:26 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8577 2026/11/30 15:40:35 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12674,3 +12674,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/ruby-mime-types-data to 3.2026.1129 [taca 2026-11-30]
 	Updated mail/ruby-mime-types to 3.7.1 [taca 2026-11-30]
 	Updated security/ruby-net-scp to 4.2.2 [taca 2026-11-30]
+	Updated security/ruby-net-sftp to 4.2.0 [taca 2026-11-30]
