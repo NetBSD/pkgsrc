@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8566 2026/11/30 14:15:28 leot Exp $
+$NetBSD: CHANGES-2026,v 1.8567 2026/11/30 14:20:59 leot Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12664,3 +12664,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated geography/py-obspy to 1.5.2 [adam 2026-11-30]
 	Updated textproc/py-regex to 2026.11.25 [adam 2026-11-30]
 	Added net/terraform-provider-hcloud version 1.70.2 [leot 2026-11-30]
+	Added net/terraform-provider-scaleway version 2.94.1 [leot 2026-11-30]
