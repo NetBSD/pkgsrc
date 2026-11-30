@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/09/04 09:22:35 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/11/30 14:13:52 adam Exp $
 
-BLAKE2s (obspy-1.5.1.tar.gz) = 36653ae73d9e12a1143829d714eecdbfc3738fa75cea5927cfe5d12af454a2e3
-SHA512 (obspy-1.5.1.tar.gz) = 2f131c9e0c23da591810e2a00043e958d78db298d2d23f703cdc8dc709b19b7b8e27f13a44bec2a668d0938e633f49e13af8ffba20ca5b5223f5c0dc0b99a318
-Size (obspy-1.5.1.tar.gz) = 17877155 bytes
+BLAKE2s (obspy-1.5.2.tar.gz) = 0c75823a89c222282bb626b3ba20ab697c589b0f8303cca58c07437c42318ab0
+SHA512 (obspy-1.5.2.tar.gz) = 74eee0b00ce2b7e34d5cd3c60f6752e0ac799cd48a17492bfba781fdfede085ca930628faf905565a168920be1a5db0bf1fb9b73d94ac5fdde89081f22b715d7
+Size (obspy-1.5.2.tar.gz) = 17879142 bytes

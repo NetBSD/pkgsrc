@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.37 2026/10/16 19:43:56 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/11/30 14:13:52 adam Exp $
 
-DISTNAME=	obspy-1.5.1
+DISTNAME=	obspy-1.5.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	geography python
 MASTER_SITES=	${MASTER_SITE_PYPI:=o/obspy/}
