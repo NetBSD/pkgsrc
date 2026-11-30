@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/11/18 16:47:37 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/11/30 12:52:45 adam Exp $
 
-DISTNAME=	pytest_env-1.8.6
+DISTNAME=	pytest_env-1.8.8
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py//:S/_/-/}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pytest-env/}
