@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/05/12 07:53:33 adam Exp $
+$NetBSD: distinfo,v 1.10 2026/12/01 16:22:20 adam Exp $
 
-BLAKE2s (arabic_reshaper-3.0.1.tar.gz) = 7b8e9f8ddb7ac139a2bf1ae5cc05ffc9e8212d5b5c4dc945f3fbc7024a9d596d
-SHA512 (arabic_reshaper-3.0.1.tar.gz) = 096c5ad6d78d04eeea4f61ab80bbd0906a399071bcca03b86a14f3bd2856909b745c0f19a9727123fae0369e9861a75b4dfc37eace5a68963c83751572822b46
-Size (arabic_reshaper-3.0.1.tar.gz) = 42829 bytes
+BLAKE2s (arabic_reshaper-3.1.0.tar.gz) = a082fa0ee6ea62d8c937f05e7577d38444f2a2b7953d8ce5a85a0bf513b23543
+SHA512 (arabic_reshaper-3.1.0.tar.gz) = c58ef36defab39de7a945a8d2a70afc8aea5cc3fa1ce8bfa893e26da6bbc5c43d0f656e5e0adcc811dcb54ce135bf03790d4f15617fcaad6bf2a145b03b8ad0b
+Size (arabic_reshaper-3.1.0.tar.gz) = 43849 bytes
