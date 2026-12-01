@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.703 2026/11/25 10:29:43 adam Exp $
+# $NetBSD: Makefile,v 1.704 2026/12/01 13:32:44 wiz Exp $
 #
 
 COMMENT=	Miscellaneous utilities
@@ -208,6 +208,7 @@ SUBDIR+=	libreoffice6-bin
 SUBDIR+=	libutf
 SUBDIR+=	lile
 SUBDIR+=	linux-words
+SUBDIR+=	llama.cpp
 SUBDIR+=	loco
 SUBDIR+=	logsurfer
 SUBDIR+=	lr
