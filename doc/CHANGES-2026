@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8603 2026/12/01 11:59:49 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8604 2026/12/01 12:12:54 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12707,3 +12707,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/mesa to 26.3.1nb2 [wiz 2026-12-01]
 	Updated emulators/qemu to 11.1.4 [adam 2026-12-01]
 	Updated sysutils/qemu-guest-agent to 11.1.4 [adam 2026-12-01]
+	Updated devel/ccache to 4.14.4 [adam 2026-12-01]
+	Updated databases/repmgr to 5.5.2 [adam 2026-12-01]
