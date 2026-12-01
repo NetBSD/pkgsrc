@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.19 2026/11/10 08:58:48 adam Exp $
+$NetBSD: distinfo,v 1.20 2026/12/01 12:12:35 adam Exp $
 
-BLAKE2s (repmgr-5.5.1.tar.gz) = c43e9034daece9eaebd1389b5216c46b0d124f3418935de0a90d08daaea7e268
-SHA512 (repmgr-5.5.1.tar.gz) = 3cac7ad8df5c2a8f6b9cb13587d1edca4fde817abb05cd19538b275cc8304d7a0236ab1f65e7e1a3693dfc9d997639405ec83b81279d659f7a178713c3e785ad
-Size (repmgr-5.5.1.tar.gz) = 464103 bytes
-SHA1 (patch-Makefile.in) = 0d506e0ec234cd19a693aaf710a6a8eec3fe4c67
+BLAKE2s (repmgr-5.5.2.tar.gz) = a678a2d026116c0ea087a5fd63df9eb52bc96b76da6249dc6891b7864055c239
+SHA512 (repmgr-5.5.2.tar.gz) = 9cd74d47d256b91359f0b01bf728c3e3b760252b3e513c88fb1c8bf87112aaa111c0b6014b8ca21df17ac2e6a16080e1d45b1fcbd583957ac55fe2a0b5ff9b0d
+Size (repmgr-5.5.2.tar.gz) = 465900 bytes
+SHA1 (patch-Makefile.in) = cce91c15167387ce2b4e5afddc696c8e57a4e280

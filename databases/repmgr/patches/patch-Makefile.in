@@ -1,19 +1,19 @@
-$NetBSD: patch-Makefile.in,v 1.2 2022/10/19 08:10:13 adam Exp $
+$NetBSD: patch-Makefile.in,v 1.3 2026/12/01 12:12:35 adam Exp $
 
 Link against libintl.
 
---- Makefile.in.orig	2022-10-17 07:11:34.000000000 +0000
+--- Makefile.in.orig	2026-11-30 14:34:10.000000000 +0000
 +++ Makefile.in
-@@ -43,7 +43,7 @@ all: \
- 
- # When in development add -Werror
- PG_CPPFLAGS = -std=gnu89 -I$(includedir_internal) -I$(libpq_srcdir) -Wall -Wmissing-prototypes -Wmissing-declarations $(EXTRA_CFLAGS)
+@@ -54,7 +54,7 @@ ifeq ($(shell test "$(PG_MAJOR_FOR_STD)"
+ STD_CFLAGS = -std=gnu89
+ endif
+ PG_CPPFLAGS = $(STD_CFLAGS) -I$(includedir_internal) -I$(libpq_srcdir) -Wall -Wmissing-prototypes -Wmissing-declarations $(EXTRA_CFLAGS)
 -SHLIB_LINK = $(libpq)
 +SHLIB_LINK = $(libpq) -lintl
  
  
  
-@@ -79,10 +79,10 @@ configfile-scan.c: configfile-scan.l
+@@ -90,10 +90,10 @@ configfile-scan.c: configfile-scan.l
  $(REPMGR_CLIENT_OBJS): repmgr-client.h repmgr_version.h
  
  repmgr: $(REPMGR_CLIENT_OBJS)

@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/11/29 21:35:21 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/01 12:12:35 adam Exp $
 
-DISTNAME=	repmgr-5.5.1
+DISTNAME=	repmgr-5.5.2
 PKGNAME=	postgresql${PGSQL_VERSION}-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	databases
 MASTER_SITES=	${MASTER_SITE_GITHUB:=EnterpriseDB/}
 GITHUB_PROJECT=	repmgr
