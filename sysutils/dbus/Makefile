@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.151 2026/11/21 11:14:33 nros Exp $
+# $NetBSD: Makefile,v 1.152 2026/12/01 17:40:26 joerg Exp $
 
 DISTNAME=	dbus-1.16.4
 CATEGORIES=	sysutils
@@ -9,6 +9,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.freedesktop.org/Software/dbus
 COMMENT=	Message bus system
 LICENSE=	gnu-gpl-v2
+
+EXTRACT_USING=	bsdtar
 
 TOOL_DEPENDS+=	xmlto-[0-9]*:../../textproc/xmlto
 

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.13 2026/01/28 11:24:40 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/01 17:40:27 joerg Exp $
 
 DISTNAME=	django_binary_database_files-1.0.19
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
@@ -9,6 +9,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/kimetrica/django-binary-database-files
 COMMENT=	In-database file storage backend for Django
 LICENSE=	modified-bsd
+
+EXTRACT_USING=	bsdtar
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 DEPENDS+=	${PYPKGPREFIX}-django>=3:../../www/py-django

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.137 2026/11/30 12:36:11 adam Exp $
+# $NetBSD: Makefile,v 1.138 2026/12/01 17:40:26 joerg Exp $
 
 DISTNAME=	lxml-6.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -9,6 +9,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://lxml.de/
 COMMENT=	Python binding for libxml2 and libxslt
 LICENSE=	modified-bsd
+
+EXTRACT_USING=	bsdtar
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-cython>=3.2.9:../../devel/py-cython
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.34 2026/10/16 19:44:31 adam Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/01 17:40:27 joerg Exp $
 
 DISTNAME=	wagtail-7.4.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -9,6 +9,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://wagtail.org/
 COMMENT=	Django-based Content Management System
 LICENSE=	modified-bsd
+
+EXTRACT_USING=	bsdtar
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 DEPENDS+=	${PYPKGPREFIX}-Pillow>=9.1.0:../../graphics/py-Pillow

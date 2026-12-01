@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.30 2026/11/04 12:06:35 adam Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/01 17:40:25 joerg Exp $
 
 DISTNAME=	scikit_build_core-1.1.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
@@ -9,6 +9,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/scikit-build/scikit-build-core
 COMMENT=	Build backend for CMake based projects
 LICENSE=	apache-2.0
+
+EXTRACT_USING=	bsdtar
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-hatch-vcs>=0.4:../../devel/py-hatch-vcs
 TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=1.24:../../devel/py-hatchling

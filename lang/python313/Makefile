@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.34 2026/11/11 11:54:16 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/01 17:40:26 joerg Exp $
 
 PKGREVISION= 1
 .include "dist.mk"
@@ -10,6 +10,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.python.org/
 COMMENT=	Interpreted, interactive, object-oriented programming language
 LICENSE=	python-software-foundation
+
+EXTRACT_USING=	bsdtar
 
 CONFLICTS+=	python-[0-9]*
 CONFLICTS+=	py313-cElementTree-[0-9]*

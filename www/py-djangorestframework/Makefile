@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.49 2026/10/07 10:19:04 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/01 17:40:27 joerg Exp $
 
 DISTNAME=	djangorestframework-3.18.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -9,6 +9,8 @@ MAINTAINER=	adam@NetBSD.org
 HOMEPAGE=	https://www.django-rest-framework.org/
 COMMENT=	Lightweight REST framework for Django
 LICENSE=	modified-bsd
+
+EXTRACT_USING=	bsdtar
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 DEPENDS+=	${PYPKGPREFIX}-django>=5.2:../../www/py-django

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4 2026/08/21 06:50:23 wiz Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/01 17:40:27 joerg Exp $
 
 DISTNAME=	modelsearch-1.3.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -10,6 +10,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/wagtail/django-modelsearch
 COMMENT=	Library for indexing Django models
 LICENSE=	modified-bsd
+
+EXTRACT_USING=	bsdtar
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=80:../../devel/py-setuptools
 DEPENDS+=	${PYPKGPREFIX}-django>=4.2:../../www/py-django

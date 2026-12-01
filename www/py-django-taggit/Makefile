@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.13 2026/11/25 14:59:34 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/01 17:40:27 joerg Exp $
 
 DISTNAME=	django_taggit-7.0.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
@@ -9,6 +9,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/jazzband/django-taggit
 COMMENT=	Generic tagging application for Django
 LICENSE=	modified-bsd
+
+EXTRACT_USING=	bsdtar
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 DEPENDS+=	${PYPKGPREFIX}-django>=5.2:../../www/py-django4
