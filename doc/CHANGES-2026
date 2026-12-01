@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8616 2026/12/01 16:26:18 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8617 2026/12/01 16:39:18 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12722,3 +12722,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/ruby-redmine61 to 6.1.6nb2 [taca 2026-12-01]
 	Updated converters/py-arabic-reshaper to 3.1.0 [adam 2026-12-01]
 	Updated devel/py-setuptools-rust to 1.14.0 [adam 2026-12-01]
+	Updated audio/libmikmod to 3.3.17 [adam 2026-12-01]
+	Updated mail/exim to 4.100.3 [adam 2026-12-01]
+	Updated mail/exim-html to 4.100.3 [adam 2026-12-01]
