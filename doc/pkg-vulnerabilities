@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.818 2026/12/01 11:39:09 wiz Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.819 2026/12/01 19:58:20 wiz Exp $
 #
 #FORMAT 1.0.0
 #
@@ -30509,3 +30509,17 @@ opentofu-[0-9]*		eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packa
 opentofu16-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
 opentofu110-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
 opentofu111-[0-9]*	eol		https://ftp.NetBSD.org/pub/NetBSD/packages/vulns/eol-packages
+llama.cpp-[0-9]*	input-validation		https://www.cve.org/CVERecord?id=CVE-2026-18581
+llama.cpp-[0-9]*	integer-overflow		https://www.cve.org/CVERecord?id=CVE-2026-43627
+llama.cpp-[0-9]*	integer-underflow		https://www.cve.org/CVERecord?id=CVE-2026-43628
+llama.cpp-[0-9]*	heap-overflow		https://www.cve.org/CVERecord?id=CVE-2026-43629
+llama.cpp-[0-9]*	out-of-bounds-read		https://www.cve.org/CVERecord?id=CVE-2026-43630
+llama.cpp-[0-9]*	use-after-free		https://www.cve.org/CVERecord?id=CVE-2026-43631
+llama.cpp-[0-9]*	use-after-free		https://www.cve.org/CVERecord?id=CVE-2026-43632
+# no details available
+#llama.cpp-[0-9]*	input-validation		https://www.cve.org/CVERecord?id=CVE-2026-52131
+llama.cpp-[0-9]*	input-validation		https://www.cve.org/CVERecord?id=CVE-2026-52132
+llama.cpp-[0-9]*	input-validation		https://www.cve.org/CVERecord?id=CVE-2026-78147
+llama.cpp-[0-9]*	input-validation		https://www.cve.org/CVERecord?id=CVE-2026-78148
+llama.cpp-[0-9]*	input-validation		https://www.cve.org/CVERecord?id=CVE-2026-86317
+llama.cpp-[0-9]*	float-overflow		https://www.cve.org/CVERecord?id=CVE-2026-116467
