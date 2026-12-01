@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.12 2026/10/30 16:20:09 sborrill Exp $
+@comment $NetBSD: PLIST,v 1.13 2026/12/01 09:16:40 sborrill Exp $
 sbin/acme.sh
 share/acmesh/acme.sh
 share/acmesh/deploy/ali_cdn.sh
@@ -20,6 +20,7 @@ share/acmesh/deploy/fritzbox.sh
 share/acmesh/deploy/gcore_cdn.sh
 share/acmesh/deploy/gitlab.sh
 share/acmesh/deploy/haproxy.sh
+share/acmesh/deploy/hp_ews.sh
 share/acmesh/deploy/ikuai.sh
 share/acmesh/deploy/jetkvm.sh
 share/acmesh/deploy/kemplm.sh
@@ -36,15 +37,19 @@ share/acmesh/deploy/mydevil.sh
 share/acmesh/deploy/mysqld.sh
 share/acmesh/deploy/netlify.sh
 share/acmesh/deploy/nginx.sh
+share/acmesh/deploy/nginx_proxy_manager.sh
 share/acmesh/deploy/openmediavault.sh
 share/acmesh/deploy/opensshd.sh
 share/acmesh/deploy/openstack.sh
 share/acmesh/deploy/panos.sh
 share/acmesh/deploy/peplink.sh
+share/acmesh/deploy/pfsense.sh
 share/acmesh/deploy/proxmoxbs.sh
+share/acmesh/deploy/proxmoxmg.sh
 share/acmesh/deploy/proxmoxve.sh
 share/acmesh/deploy/pureftpd.sh
 share/acmesh/deploy/qiniu.sh
+share/acmesh/deploy/redfish.sh
 share/acmesh/deploy/routeros.sh
 share/acmesh/deploy/ruckus.sh
 share/acmesh/deploy/shelly.sh
@@ -62,6 +67,7 @@ share/acmesh/deploy/vsftpd.sh
 share/acmesh/deploy/windows_rdp.sh
 share/acmesh/deploy/zyxel_gs1900.sh
 share/acmesh/dnsapi/dns_1984hosting.sh
+share/acmesh/dnsapi/dns_abion.sh
 share/acmesh/dnsapi/dns_acmedns.sh
 share/acmesh/dnsapi/dns_acmeproxy.sh
 share/acmesh/dnsapi/dns_active24.sh
@@ -79,6 +85,7 @@ share/acmesh/dnsapi/dns_azion.sh
 share/acmesh/dnsapi/dns_azure.sh
 share/acmesh/dnsapi/dns_baidu.sh
 share/acmesh/dnsapi/dns_beget.sh
+share/acmesh/dnsapi/dns_bergdns.sh
 share/acmesh/dnsapi/dns_bh.sh
 share/acmesh/dnsapi/dns_bhosted.sh
 share/acmesh/dnsapi/dns_bookmyname.sh
@@ -90,6 +97,7 @@ share/acmesh/dnsapi/dns_clouddns.sh
 share/acmesh/dnsapi/dns_cloudns.sh
 share/acmesh/dnsapi/dns_cn.sh
 share/acmesh/dnsapi/dns_comlaude.sh
+share/acmesh/dnsapi/dns_connbyte.sh
 share/acmesh/dnsapi/dns_conoha.sh
 share/acmesh/dnsapi/dns_constellix.sh
 share/acmesh/dnsapi/dns_cpanel.sh
@@ -109,6 +117,7 @@ share/acmesh/dnsapi/dns_dnsimple.sh
 share/acmesh/dnsapi/dns_dnsmint.sh
 share/acmesh/dnsapi/dns_dnsservices.sh
 share/acmesh/dnsapi/dns_doapi.sh
+share/acmesh/dnsapi/dns_domainchief.sh
 share/acmesh/dnsapi/dns_domeneshop.sh
 share/acmesh/dnsapi/dns_dp.sh
 share/acmesh/dnsapi/dns_dpi.sh
@@ -144,6 +153,7 @@ share/acmesh/dnsapi/dns_hetznercloud.sh
 share/acmesh/dnsapi/dns_hexonet.sh
 share/acmesh/dnsapi/dns_hostingde.sh
 share/acmesh/dnsapi/dns_hostinger.sh
+share/acmesh/dnsapi/dns_hosttech.sh
 share/acmesh/dnsapi/dns_hostup.sh
 share/acmesh/dnsapi/dns_huaweicloud.sh
 share/acmesh/dnsapi/dns_hw.sh
@@ -178,7 +188,9 @@ share/acmesh/dnsapi/dns_mgwm.sh
 share/acmesh/dnsapi/dns_miab.sh
 share/acmesh/dnsapi/dns_mijnhost.sh
 share/acmesh/dnsapi/dns_misaka.sh
+share/acmesh/dnsapi/dns_mizban.sh
 share/acmesh/dnsapi/dns_muumuu.sh
+share/acmesh/dnsapi/dns_mvmnet.sh
 share/acmesh/dnsapi/dns_myapi.sh
 share/acmesh/dnsapi/dns_mydevil.sh
 share/acmesh/dnsapi/dns_mydnsjp.sh
@@ -186,6 +198,7 @@ share/acmesh/dnsapi/dns_myloc.sh
 share/acmesh/dnsapi/dns_mythic_beasts.sh
 share/acmesh/dnsapi/dns_namecheap.sh
 share/acmesh/dnsapi/dns_namecom.sh
+share/acmesh/dnsapi/dns_nameocean.sh
 share/acmesh/dnsapi/dns_namesilo.sh
 share/acmesh/dnsapi/dns_nanelo.sh
 share/acmesh/dnsapi/dns_nederhost.sh
@@ -212,11 +225,13 @@ share/acmesh/dnsapi/dns_opteamax.sh
 share/acmesh/dnsapi/dns_optidata.sh
 share/acmesh/dnsapi/dns_opusdns.sh
 share/acmesh/dnsapi/dns_ovh.sh
+share/acmesh/dnsapi/dns_pblin.sh
 share/acmesh/dnsapi/dns_pdns.sh
 share/acmesh/dnsapi/dns_pleskxml.sh
 share/acmesh/dnsapi/dns_pointhq.sh
 share/acmesh/dnsapi/dns_porkbun.sh
 share/acmesh/dnsapi/dns_poweradmin.sh
+share/acmesh/dnsapi/dns_primedns.sh
 share/acmesh/dnsapi/dns_qc.sh
 share/acmesh/dnsapi/dns_rackcorp.sh
 share/acmesh/dnsapi/dns_rackspace.sh
@@ -238,6 +253,7 @@ share/acmesh/dnsapi/dns_technitium.sh
 share/acmesh/dnsapi/dns_tele3.sh
 share/acmesh/dnsapi/dns_tencent.sh
 share/acmesh/dnsapi/dns_timeweb.sh
+share/acmesh/dnsapi/dns_timeweb_host.sh
 share/acmesh/dnsapi/dns_transip.sh
 share/acmesh/dnsapi/dns_udr.sh
 share/acmesh/dnsapi/dns_ultra.sh
@@ -268,6 +284,7 @@ share/acmesh/notify/dingtalk.sh
 share/acmesh/notify/discord.sh
 share/acmesh/notify/feishu.sh
 share/acmesh/notify/gotify.sh
+share/acmesh/notify/healthchecks.sh
 share/acmesh/notify/ifttt.sh
 share/acmesh/notify/mail.sh
 share/acmesh/notify/mailgun.sh
