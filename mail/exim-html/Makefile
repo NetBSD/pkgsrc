@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.58 2026/11/27 06:19:50 adam Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/01 16:38:51 adam Exp $
 
-DISTNAME=	exim-html-4.100.2
+DISTNAME=	exim-html-4.100.3
 CATEGORIES=	mail net
 MASTER_SITES=	https://downloads.exim.org/exim4/
 EXTRACT_SUFX=	.tar.xz
