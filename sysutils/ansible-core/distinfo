@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.59 2026/11/18 11:49:52 adam Exp $
+$NetBSD: distinfo,v 1.60 2026/12/01 09:58:22 adam Exp $
 
-BLAKE2s (ansible_core-2.22.0.tar.gz) = 33dd01b27dbc01a9d93c0f5dd16d4bfb2bb4344d72237322b8844cc3384f72ae
-SHA512 (ansible_core-2.22.0.tar.gz) = 598c14b922759b35f67787e55653a40c1cf94edd4fae579f0893074c2fe67f779759cb9f3d8f9c17fdbe94c4dfbe68f8514c8d341b7c4cc69f57f5e26d30a2d5
-Size (ansible_core-2.22.0.tar.gz) = 3476434 bytes
+BLAKE2s (ansible_core-2.22.1.tar.gz) = 214fba5aace5976a18970e2e7fe92c58a566466d1333b1b8c0d17a9a1889417e
+SHA512 (ansible_core-2.22.1.tar.gz) = a4a7d89a691844dc95368cbbc4f409254d3d645a4e67481cff711bfa796632357f4d7f9cc4d65f59d48e12cf8fbcd68f2b073ec80c25565e3ca180752a331f17
+Size (ansible_core-2.22.1.tar.gz) = 3484760 bytes
 SHA1 (patch-lib_ansible_module__utils_facts_hardware_netbsd.py) = cdc41b104bffab7badd00446a9d0cdecba32cca2
