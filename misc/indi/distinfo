@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.21 2026/10/02 05:11:42 adam Exp $
+$NetBSD: distinfo,v 1.22 2026/12/01 12:59:33 adam Exp $
 
-BLAKE2s (indi-2.2.5.tar.gz) = fc5d511cbe71e7d9aa3cb1df279ce8647358b8df6b203e3622f03a470045b65d
-SHA512 (indi-2.2.5.tar.gz) = 8cad7e1a957746575ea4ab788f5088ed920bfa180c41314feabdb5412268c5de346505d8b3227e507cfaf7f27e87489c049f0b36a47ace8cec3d291ea94ac1c3
-Size (indi-2.2.5.tar.gz) = 3887393 bytes
+BLAKE2s (indi-2.2.6.tar.gz) = cc9783a6b1e8f11d664799e61fde5d1abc2581decd163fd840a89cfd1d8ed7c1
+SHA512 (indi-2.2.6.tar.gz) = db59208e9515ab7169af8219d28e2c096bb5bcaac6ac6851c7686f3b5dc09f90a7575f3f083a49e5b24c5ab3ccadca9dea0fb09e86619c4b81fa3a22a923da03
+Size (indi-2.2.6.tar.gz) = 4064158 bytes
 SHA1 (patch-drivers_auxiliary_wandererbox__plus__v3.cpp) = 04e8f5d4316fd8ed7bc1d0736cbdf621385a53c3
 SHA1 (patch-drivers_auxiliary_wandererbox__pro__v3.cpp) = 411f51c73f8d1fb860aacb523f7e2b0c0b10e33a
 SHA1 (patch-libs_alignment_CMakeLists.txt) = 46824a50efabdf5bb03943b413a70d8753cfd3fc

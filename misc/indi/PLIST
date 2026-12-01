@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.21 2026/10/02 05:14:58 adam Exp $
+@comment $NetBSD: PLIST,v 1.22 2026/12/01 12:59:33 adam Exp $
 bin/indi_Excalibur
 bin/indi_aaf2_focus
 bin/indi_aagsolo_weather
@@ -210,6 +210,7 @@ bin/indi_wanderer_eta
 bin/indi_wanderer_lite_rotator
 bin/indi_wanderer_rotator_lite_v2
 bin/indi_wanderer_rotator_mini
+bin/indi_wanderer_rotator_pro_v2
 bin/indi_wanderer_snowflake_wheel
 bin/indi_wandererbox_plus_v3
 bin/indi_wandererbox_pro_v3
@@ -337,6 +338,7 @@ include/libindi/stream/encoder/encodermanager.h
 include/libindi/stream/encoder/mjpegencoder.h
 include/libindi/stream/encoder/rawencoder.h
 include/libindi/stream/fpsmeter.h
+include/libindi/stream/frametracker.h
 include/libindi/stream/gammalut16.h
 include/libindi/stream/jpegutils.h
 include/libindi/stream/recorder/recorderinterface.h
@@ -349,18 +351,18 @@ lib/indi/MathPlugins/libindi_SVD_MathPlugin.so
 lib/libindiAlignmentClient.a
 lib/libindiAlignmentDriver.so
 lib/libindiAlignmentDriver.so.2
-lib/libindiAlignmentDriver.so.2.2.5
+lib/libindiAlignmentDriver.so.2.2.6
 lib/libindiclient.a
 lib/libindiclient.so
 lib/libindiclient.so.2
-lib/libindiclient.so.2.2.5
+lib/libindiclient.so.2.2.6
 lib/libindidriver.a
 lib/libindidriver.so
 lib/libindidriver.so.2
-lib/libindidriver.so.2.2.5
+lib/libindidriver.so.2.2.6
 lib/libindilx200.so
 lib/libindilx200.so.2
-lib/libindilx200.so.2.2.5
+lib/libindilx200.so.2.2.6
 lib/pkgconfig/libindi.pc
 share/indi/drivers.xml
 share/indi/indi_tcfs_sk.xml
