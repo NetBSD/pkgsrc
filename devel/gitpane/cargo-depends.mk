@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.25 2026/11/29 18:39:50 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.26 2026/12/01 09:45:44 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	addr2line-0.25.1
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
