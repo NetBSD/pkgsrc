@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.1 2026/11/08 15:21:57 ryoon Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/01 23:46:18 wiz Exp $
 
 DISTNAME=	OpenSubdiv-3_7_0
-PKGNAME=	${DISTNAME:tl:S/_/./}
+PKGNAME=	${DISTNAME:tl:S/_/./g}
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=PixarAnimationStudios/}
 GITHUB_PROJECT=	OpenSubdiv
@@ -17,11 +17,14 @@ USE_CXX_FEATURES=	c++17
 # For std::clamp and alloca
 FORCE_CXX_STD=		gnu++17
 
+WRKSRC=		${WRKDIR}/${DISTNAME}
+
 BUILDLINK_TRANSFORM+=	opt:-ldl:${BUILDLINK_LDADD.dl:Q}
 
 CMAKE_CONFIGURE_ARGS+=	-DNO_DOC=ON
 CMAKE_CONFIGURE_ARGS+=	-DNO_TUTORIALS=ON
 
+.include "../../lang/python/tool.mk"
 .include "../../devel/cmake/build.mk"
 .include "../../graphics/glfw/buildlink3.mk"
 .include "../../graphics/ptex/buildlink3.mk"
