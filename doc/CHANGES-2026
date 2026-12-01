@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8610 2026/12/01 14:16:51 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.8611 2026/12/01 15:21:07 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12715,3 +12715,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added misc/llama.cpp version 1.1.0 [wiz 2026-12-01]
 	Updated graphics/digikam to 9.2.0nb1 [wiz 2026-12-01]
 	Updated www/php-nextcloud to 34.0.6 [gdt 2026-12-01]
+	Added textproc/ruby-commonmarker210 version 2.10.1 [taca 2026-12-01]
