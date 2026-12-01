@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2026/11/16 16:15:05 adam Exp $
+$NetBSD: distinfo,v 1.11 2026/12/01 07:21:12 adam Exp $
 
-BLAKE2s (httpcore2-2.16.2.tar.gz) = 1b7507a87378f66756570a26ebbae9dcdfcf327cd6a9e20776789f6b5ca1a1a9
-SHA512 (httpcore2-2.16.2.tar.gz) = a5da14016e5549c133f3f68d7383936a05bac78b4203168cbe205bfcbdfef458e7387f9122b5010b7d3527c9f93d06f5435d114661ad38984c7206711bbeab35
-Size (httpcore2-2.16.2.tar.gz) = 70064 bytes
+BLAKE2s (httpcore2-2.17.0.tar.gz) = 9907bc0d41416c1942cf97ee06dbb703e722f8f32c0a83d000e09f90db235c9c
+SHA512 (httpcore2-2.17.0.tar.gz) = 60981faf92de2ffc0aab7c65619b9547b472ae37f00b2c2395810410041f660d72e5e8a99d1b5e786d4cc7f49275d92dac10c5f47807f07d8bc09ca308c215d4
+Size (httpcore2-2.17.0.tar.gz) = 71463 bytes
