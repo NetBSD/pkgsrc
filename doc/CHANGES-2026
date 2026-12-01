@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8600 2026/12/01 10:21:50 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8601 2026/12/01 11:32:02 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12702,3 +12702,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/ChiPass to 2026.11.0 [wiz 2026-12-01]
 	Updated sysutils/ansible-core to 2.22.1 [adam 2026-12-01]
 	Updated www/py-flask-admin to 2.2.1 [adam 2026-12-01]
+	Updated devel/py-cbor2 to 6.3.0 [adam 2026-12-01]
+	Updated devel/py-atpublic to 9.0.0 [adam 2026-12-01]
