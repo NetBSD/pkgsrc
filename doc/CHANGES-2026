@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8592 2026/12/01 09:17:25 sborrill Exp $
+$NetBSD: CHANGES-2026,v 1.8593 2026/12/01 09:25:20 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12691,3 +12691,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/rhg to 7.2.5 [wiz 2026-12-01]
 	Updated devel/py-hg-git to 1.2.0 [wiz 2026-12-01]
 	Updated security/acmesh to 3.1.7 [sborrill 2026-12-01]
+	Updated lang/nodejs24 to 24.23.0 [adam 2026-12-01]
+	Updated lang/nodejs to 26.14.0 [adam 2026-12-01]
+	Updated devel/pnpm to 12.25.1 [adam 2026-12-01]
