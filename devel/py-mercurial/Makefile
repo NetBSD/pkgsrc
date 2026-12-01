@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.114 2026/10/09 10:23:35 adam Exp $
+# $NetBSD: Makefile,v 1.115 2026/12/01 07:48:15 wiz Exp $
 #
 # Changelog sometimes at: https://mercurial-scm.org/news
 
@@ -18,6 +18,10 @@ TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools_scm>=8.1.0:../../devel/py-setuptools_sc
 TEST_DEPENDS+=	${PYPKGPREFIX}-pip>=0:../../devel/py-pip
 TEST_DEPENDS+=	${PYPKGPREFIX}-wheel>=0:../../devel/py-wheel
 
+# FIXME: supposed to switch to system zstandard, but even with that, still compiles its own
+#DEPENDS+=	${PYPKGPREFIX}-zstandard>=0.25.0:../../archivers/py-zstandard
+#MAKE_ENV+=	HGZSTDPOLICY=system
+
 USE_TOOLS+=	gmake msgfmt
 
 CPPFLAGS.SunOS+=	-D_XOPEN_SOURCE=600	# msg_control
@@ -31,8 +35,8 @@ PYTHON_SELF_CONFLICT=	yes
 .include "version.mk"
 
 USE_TOOLS+=	bash:test
-# Test status as of 7.2.2 as !root
-# Ran 985 tests, 84 skipped, 9 failed.
+# Test status as of 7.2.5 as !root
+# Ran 994 tests, 84 skipped, 8 failed.
 # Failed test-copies-chain-merge.t#pull: timed out
 # Failed test-copies-chain-merge.t#pull-upgrade: timed out
 # Failed test-copies-chain-merge.t#push: timed out
@@ -41,7 +45,6 @@ USE_TOOLS+=	bash:test
 # Failed test-copies-chain-merge.t#upgraded: timed out
 # Failed test-copies-chain-merge.t#upgraded-parallel: timed out
 # Failed test-revlog-mmapindex.t: output changed
-# Failed test-revset.t: timed out
 
 .if make(test)
 # tries to build/install wheel
