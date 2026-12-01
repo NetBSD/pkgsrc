@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8607 2026/12/01 13:32:50 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.8608 2026/12/01 13:34:33 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12712,4 +12712,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/burp to 3.2.0 [wiz 2026-12-01]
 	Updated net/samba4 to 4.25.2 [adam 2026-12-01]
 	Updated misc/indi to 2.2.6 [adam 2026-12-01]
-	Updated net/gobgp to 4.12.0 [drixter 2026-12-01]
+	Added misc/llama.cpp version 1.1.0 [wiz 2026-12-01]
