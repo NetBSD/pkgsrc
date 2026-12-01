@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.291 2026/11/30 09:52:22 wiz Exp $
+# $NetBSD: Makefile,v 1.292 2026/12/01 13:34:51 wiz Exp $
 
 DISTNAME=	digiKam-9.2.0
 PKGNAME=	${DISTNAME:tl}
+PKGREVISION=	1
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_KDE:=digikam/${PKGVERSION_NOREV}/}
 
@@ -27,6 +28,8 @@ USE_TOOLS+=	flex bison msgmerge perl:run pkg-config
 # not a shell script, '==' is correct
 # see https://techbase.kde.org/Development/Tutorials/Solid/Device_Actions
 CHECK_PORTABILITY_SKIP+=	core/data/hotplug/digikam-opencamera.desktop.cmake.in
+
+.include "options.mk"
 
 .include "../../devel/boost-libs/buildlink3.mk"
 .include "../../devel/libgphoto2/buildlink3.mk"
@@ -73,6 +76,4 @@ CHECK_PORTABILITY_SKIP+=	core/data/hotplug/digikam-opencamera.desktop.cmake.in
 .include "../../graphics/libksane/buildlink3.mk"
 .include "../../sysutils/kf6-kfilemetadata/buildlink3.mk"
 .include "../../time/kf6-kcalendarcore/buildlink3.mk"
-# not found
-#.include "../../wip/llama.cpp/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
