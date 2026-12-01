@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8608 2026/12/01 13:34:33 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8609 2026/12/01 13:35:04 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12713,3 +12713,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/samba4 to 4.25.2 [adam 2026-12-01]
 	Updated misc/indi to 2.2.6 [adam 2026-12-01]
 	Added misc/llama.cpp version 1.1.0 [wiz 2026-12-01]
+	Updated graphics/digikam to 9.2.0nb1 [wiz 2026-12-01]
