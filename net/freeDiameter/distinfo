@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.16 2025/10/18 12:06:54 wiz Exp $
+$NetBSD: distinfo,v 1.17 2026/12/01 19:29:13 wiz Exp $
 
-BLAKE2s (freeDiameter-1.6.0.tar.gz) = 5ad344e994d46fe8a17e1db708df7376149f2d45d26cd9f4fcc449ca97cc8085
-SHA512 (freeDiameter-1.6.0.tar.gz) = b8fedd71e7d9b70393203529f0dba6cba897a5c23b372b53b81557f6ff11d9f50f9a125e4dff05e9eeb831a882cd0c118d79d5aa98565e5d5d9d24b3ef6e2b06
-Size (freeDiameter-1.6.0.tar.gz) = 1033949 bytes
+BLAKE2s (freeDiameter-2.0.0.tar.gz) = ea5c7ad9c865e4f0464caf7cdb0266c77d187b750f879bd1c99e96860087593d
+SHA512 (freeDiameter-2.0.0.tar.gz) = 2b7e197d2c26c33a41f0349d127b4ee5280503b9827a025361a4babb0ffdaaa7a69fd2f2d54e3868226408d237a1e0352aa7a020ad64016e45988cbbdbface48
+Size (freeDiameter-2.0.0.tar.gz) = 1172662 bytes
