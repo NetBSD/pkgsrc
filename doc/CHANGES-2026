@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8615 2026/12/01 16:02:02 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8616 2026/12/01 16:26:18 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12720,3 +12720,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Removed textproc/ruby-commonmarker23 [taca 2026-12-01]
 	Updated textproc/py-Levenshtein to 0.27.6 [wiz 2026-12-01]
 	Updated devel/ruby-redmine61 to 6.1.6nb2 [taca 2026-12-01]
+	Updated converters/py-arabic-reshaper to 3.1.0 [adam 2026-12-01]
+	Updated devel/py-setuptools-rust to 1.14.0 [adam 2026-12-01]
