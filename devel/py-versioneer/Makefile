@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/10/17 13:40:42 wiz Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/01 17:01:43 adam Exp $
 
-DISTNAME=	versioneer-0.29
-PKGREVISION=	1
+DISTNAME=	versioneer-0.30
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=v/versioneer/}
