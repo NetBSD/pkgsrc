@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8590 2026/12/01 07:48:39 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8591 2026/12/01 08:07:35 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12689,3 +12689,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-httpx2 to 2.17.0 [adam 2026-12-01]
 	Updated devel/py-mercurial to 7.2.5 [wiz 2026-12-01]
 	Updated devel/rhg to 7.2.5 [wiz 2026-12-01]
+	Updated devel/py-hg-git to 1.2.0 [wiz 2026-12-01]
