@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.30 2026/11/10 18:55:26 bsiegert Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/01 21:16:45 drixter Exp $
 
-DISTNAME=	superfile-1.1.2
-PKGREVISION=	27
+DISTNAME=	superfile-1.6.1
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=MHNightCat/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -13,9 +12,10 @@ LICENSE=	mit
 
 USE_LANGUAGES=	c
 
-WRKSRC=		${WRKDIR}/${DISTNAME}/src
-
 GO_MODULE_EXTRACT+=	github.com_barasher_go-exiftool_@v_v1.10.0.zip
+
+post-install:
+	${RM} -fv ${DESTDIR}${PREFIX}/bin/scripts
 
 .include "go-modules.mk"
 .include "../../lang/go/go-module.mk"
