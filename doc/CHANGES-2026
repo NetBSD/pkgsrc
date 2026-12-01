@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8596 2026/12/01 09:47:05 pin Exp $
+$NetBSD: CHANGES-2026,v 1.8597 2026/12/01 09:48:47 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12697,3 +12697,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated fonts/woff2 to 1.0.3 [wiz 2026-12-01]
 	Updated devel/gitpane to 0.20.3 [pin 2026-12-01]
 	Updated devel/serie to 0.11.1 [pin 2026-12-01]
+	Updated mail/himalaya to 3.0.0 [pin 2026-12-01]
