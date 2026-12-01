@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/09/30 09:23:19 adam Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/01 11:31:45 adam Exp $
 
-DISTNAME=	atpublic-8.0.1
+DISTNAME=	atpublic-9.0.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/atpublic/}
