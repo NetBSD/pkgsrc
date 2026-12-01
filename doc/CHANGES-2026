@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8601 2026/12/01 11:32:02 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8602 2026/12/01 11:56:02 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12704,3 +12704,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-flask-admin to 2.2.1 [adam 2026-12-01]
 	Updated devel/py-cbor2 to 6.3.0 [adam 2026-12-01]
 	Updated devel/py-atpublic to 9.0.0 [adam 2026-12-01]
+	Updated graphics/mesa to 26.3.1nb2 [wiz 2026-12-01]
