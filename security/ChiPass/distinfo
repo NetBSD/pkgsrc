@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/10/19 08:39:42 wiz Exp $
+$NetBSD: distinfo,v 1.2 2026/12/01 09:58:38 wiz Exp $
 
-BLAKE2s (chipass-2026.09.0/ChiPass.tar.gz) = 587ffc5ccd44f465f250532a36110405f6c19e00385e0beac6b29ed09e4bf014
-SHA512 (chipass-2026.09.0/ChiPass.tar.gz) = 618dc6a8ca4fc4e1ea3f6863213050182661355911776eb5e37bc336023b33a646943632c708cb2c696ced051dd527c8c52026bde9ec37b51d2829acadb8e07a
-Size (chipass-2026.09.0/ChiPass.tar.gz) = 12835830 bytes
-SHA1 (patch-src_CMakeLists.txt) = 831869f10c193ef0bdbf078267e72e0b8e634e01
+BLAKE2s (chipass-2026.11.0/ChiPass.tar.gz) = c02fd1ea4444ba2fb1b0a818d83845628d57251ef6c773811523f5daee858ae2
+SHA512 (chipass-2026.11.0/ChiPass.tar.gz) = 40b7b46b6c43a371248c39661df7b56dcab19dfc3affeae3c71845394fb1a42d4aede41d4bfbc86f903b5f80d0c18a6d31ecf7c9111f82f68980c50e21b1f64e
+Size (chipass-2026.11.0/ChiPass.tar.gz) = 12886809 bytes

@@ -1,6 +1,7 @@
-@comment $NetBSD: PLIST,v 1.1 2026/10/19 08:39:42 wiz Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/01 09:58:38 wiz Exp $
 bin/ChiPass
 bin/ChiPass-cli
+bin/ChiPass-cr-recovery
 bin/ChiPass-proxy
 share/applications/org.chipass.ChiPass.desktop
 share/icons/hicolor/256x256/apps/org.chipass.ChiPass.png
@@ -11,6 +12,6 @@ share/icons/hicolor/scalable/apps/org.chipass.ChiPass-chipass-monochrome-light-l
 share/icons/hicolor/scalable/apps/org.chipass.ChiPass-chipass-monochrome-light.svg
 share/icons/hicolor/scalable/apps/org.chipass.ChiPass-chipass-unlocked.svg
 share/icons/hicolor/scalable/apps/org.chipass.ChiPass-chipass.svg
-share/icons/hicolor/scalable/mimetypes/org.chipass.ChiPass-application-x-chipass.svg
+share/icons/hicolor/scalable/mimetypes/org.chipass.ChiPass-kdbx.svg
 share/metainfo/org.chipass.ChiPass.metainfo.xml
-share/mime/packages/org.chipass.ChiPass-application-x-chipass.xml
+share/mime/packages/org.chipass.ChiPass-types.xml
