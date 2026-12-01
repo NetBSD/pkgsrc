@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8587 2026/11/30 22:50:41 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.8588 2026/12/01 07:22:40 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12685,3 +12685,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/ruby-redmine61 to 6.1.6 [taca 2026-11-30]
 	Added devel/libfixposix version 0.5.1 [ktnb 2026-11-30]
 	Updated geography/qgis to 3.44.16 [gdt 2026-11-30]
+	Updated www/py-httpcore2 to 2.17.0 [adam 2026-12-01]
+	Updated www/py-httpx2 to 2.17.0 [adam 2026-12-01]
