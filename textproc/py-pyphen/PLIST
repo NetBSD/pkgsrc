@@ -1,10 +1,7 @@
-@comment $NetBSD: PLIST,v 1.13 2025/02/23 19:28:09 wiz Exp $
+@comment $NetBSD: PLIST,v 1.14 2026/12/01 17:03:03 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
-${PYSITELIB}/${WHEEL_INFODIR}/licenses/COPYING.GPL
-${PYSITELIB}/${WHEEL_INFODIR}/licenses/COPYING.LGPL
-${PYSITELIB}/${WHEEL_INFODIR}/licenses/COPYING.MPL
 ${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
 ${PYSITELIB}/pyphen/__init__.py
 ${PYSITELIB}/pyphen/__init__.pyc
@@ -28,6 +25,7 @@ ${PYSITELIB}/pyphen/dictionaries/README_hyph_hr_HR.txt
 ${PYSITELIB}/pyphen/dictionaries/README_hyph_hu_HU.txt
 ${PYSITELIB}/pyphen/dictionaries/README_hyph_is.txt
 ${PYSITELIB}/pyphen/dictionaries/README_hyph_it_IT.txt
+${PYSITELIB}/pyphen/dictionaries/README_hyph_lij_IT.txt
 ${PYSITELIB}/pyphen/dictionaries/README_hyph_lt_LT.txt
 ${PYSITELIB}/pyphen/dictionaries/README_hyph_lv_LV.txt
 ${PYSITELIB}/pyphen/dictionaries/README_hyph_pl_PL.txt
@@ -67,6 +65,7 @@ ${PYSITELIB}/pyphen/dictionaries/hyph_id_ID.dic
 ${PYSITELIB}/pyphen/dictionaries/hyph_is.dic
 ${PYSITELIB}/pyphen/dictionaries/hyph_it_IT.dic
 ${PYSITELIB}/pyphen/dictionaries/hyph_kn_IN.dic
+${PYSITELIB}/pyphen/dictionaries/hyph_lij_IT.dic
 ${PYSITELIB}/pyphen/dictionaries/hyph_lt.dic
 ${PYSITELIB}/pyphen/dictionaries/hyph_lv_LV.dic
 ${PYSITELIB}/pyphen/dictionaries/hyph_mn_MN.dic

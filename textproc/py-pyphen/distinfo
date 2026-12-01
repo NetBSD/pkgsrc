@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/08/14 12:18:53 adam Exp $
+$NetBSD: distinfo,v 1.21 2026/12/01 17:03:03 adam Exp $
 
-BLAKE2s (pyphen-0.18.1.tar.gz) = 156eafda3eadfc99e3162323bb7a93b65274ee95c73514ad0049c7abb28c4f1d
-SHA512 (pyphen-0.18.1.tar.gz) = c5e6e56b2314369e83069b9987b233480372434ba6c51b6b98f988caf21e20724fba8bb93ad97f4b1a97f5605d43c72657e8986cd4a4e74463d0dff698e5f4f7
-Size (pyphen-0.18.1.tar.gz) = 2116411 bytes
+BLAKE2s (pyphen-0.19.0.tar.gz) = 4babc7cc93fca2701a2fc93897118194eabc0bd3a6f458bfcd80585eb3eee240
+SHA512 (pyphen-0.19.0.tar.gz) = d5b5aad25348f6447a7a31c81ac4ddbb4adcab4270f636182a949e44b07c0540492fa3d4c6fa05d7968d5dee7e6bb70c340c646a336c496f92f336546661be3c
+Size (pyphen-0.19.0.tar.gz) = 2118571 bytes

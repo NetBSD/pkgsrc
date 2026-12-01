@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.23 2026/08/14 12:18:53 adam Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/01 17:03:03 adam Exp $
 
-DISTNAME=	pyphen-0.18.1
+DISTNAME=	pyphen-0.19.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pyphen/}
