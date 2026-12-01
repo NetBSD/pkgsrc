@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8588 2026/12/01 07:22:40 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8589 2026/12/01 07:47:08 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12687,3 +12687,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated geography/qgis to 3.44.16 [gdt 2026-11-30]
 	Updated www/py-httpcore2 to 2.17.0 [adam 2026-12-01]
 	Updated www/py-httpx2 to 2.17.0 [adam 2026-12-01]
+	Updated devel/py-mercurial to 7.2.5 [wiz 2026-12-01]
