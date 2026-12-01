@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8604 2026/12/01 12:12:54 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8605 2026/12/01 12:18:40 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12709,3 +12709,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/qemu-guest-agent to 11.1.4 [adam 2026-12-01]
 	Updated devel/ccache to 4.14.4 [adam 2026-12-01]
 	Updated databases/repmgr to 5.5.2 [adam 2026-12-01]
+	Updated sysutils/burp to 3.2.0 [wiz 2026-12-01]
