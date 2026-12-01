@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8605 2026/12/01 12:18:40 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8606 2026/12/01 12:59:50 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12710,3 +12710,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/ccache to 4.14.4 [adam 2026-12-01]
 	Updated databases/repmgr to 5.5.2 [adam 2026-12-01]
 	Updated sysutils/burp to 3.2.0 [wiz 2026-12-01]
+	Updated net/samba4 to 4.25.2 [adam 2026-12-01]
+	Updated misc/indi to 2.2.6 [adam 2026-12-01]

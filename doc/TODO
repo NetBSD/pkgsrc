@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28501 2026/12/01 10:23:55 wiz Exp $
+$NetBSD: TODO,v 1.28502 2026/12/01 12:59:50 adam Exp $
 
 Suggested new packages
 ======================
@@ -1187,7 +1187,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o rvm-1.20
 	o sabayon-2.30.1
 	o salt-3008.2
-	o samba-4.25.2
 	o samtools-1.23.1
 	o sarg-2.4.0
 	o sasm-3.12.1
