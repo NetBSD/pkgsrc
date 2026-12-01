@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2026/11/30 16:33:37 taca Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/01 15:23:23 taca Exp $
 
 DISTNAME=	redmine-${RM_VERSION}
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/redmine/redmine${RM_VER}/}
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	https://www.redmine.org/releases/
 
@@ -40,7 +41,7 @@ DEPENDS+=	${RUBY_PKGPREFIX}-propshaft11>=1.1.0<1.2:../../www/ruby-propshaft11
 DEPENDS+=	${RUBY_PKGPREFIX}-rack>=3.1.3:../../www/ruby-rack
 DEPENDS+=	${RUBY_PKGPREFIX}-stimulus-rails>=1.3<2:../../www/ruby-stimulus-rails
 DEPENDS+=	${RUBY_PKGPREFIX}-importmap-rails>=2.0<3:../../www/ruby-importmap-rails
-DEPENDS+=	${RUBY_PKGPREFIX}-commonmarker23>=2.3.0<2.4:../../textproc/ruby-commonmarker23
+DEPENDS+=	${RUBY_PKGPREFIX}-commonmarker210>=2.10.0<2.11:../../textproc/ruby-commonmarker210
 DEPENDS+=	${RUBY_PKGPREFIX}-doorkeeper>=5.8.2<5.9:../../www/ruby-doorkeeper
 DEPENDS+=	${RUBY_PKGPREFIX}-bcrypt>=3.0:../../security/ruby-bcrypt
 DEPENDS+=	${RUBY_PKGPREFIX}-doorkeeper-i18n>=5.2<6:../../www/ruby-doorkeeper-i18n
