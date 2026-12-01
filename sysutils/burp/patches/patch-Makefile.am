@@ -1,0 +1,16 @@
+$NetBSD: patch-Makefile.am,v 1.1 2026/12/01 12:18:30 wiz Exp $
+
+Removes the useless and unsupported '-v' option to mv(1)
+PR opened at https://github.com/grke/burp/pull/953
+
+--- Makefile.am.orig	2026-07-20 14:50:45.132486980 +0000
++++ Makefile.am
+@@ -388,7 +388,7 @@ clean-local-check:
+ $(configs): Makefile
+ 
+ $(PACKAGE_TARNAME): main
+-	$(AM_V_at)mv -fv main $(PACKAGE_TARNAME)
++	$(AM_V_at)mv -f main $(PACKAGE_TARNAME)
+ 
+ $(PACKAGE_TARNAME).conf:
+ 	$(AM_V_at)rm -f $@
