@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.34 2026/05/10 13:01:37 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/01 10:21:02 adam Exp $
 
-DISTNAME=	flask_admin-2.2.0
+DISTNAME=	flask_admin-2.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=f/flask-admin/}
@@ -10,18 +10,18 @@ HOMEPAGE=	https://github.com/flask-admin/flask-admin
 COMMENT=	Simple and extensible administrative interface framework for Flask
 LICENSE=	modified-bsd
 
-TOOL_DEPENDS+=	${PYPKGPREFIX}-flit_core-[0-9]*:../../devel/py-flit_core
-DEPENDS+=	${PYPKGPREFIX}-flask>=0.7:../../www/py-flask
-DEPENDS+=	${PYPKGPREFIX}-wtforms-[0-9]*:../../www/py-wtforms
-TEST_DEPENDS+=	${PYPKGPREFIX}-arrow-[0-9]*:../../time/py-arrow
-TEST_DEPENDS+=	${PYPKGPREFIX}-boto3-[0-9]*:../../net/py-boto3
-# unpackaged
-#TEST_DEPENDS+=	${PYPKGPREFIX}-citext-[0-9]*:../../time/py-citext
-TEST_DEPENDS+=	${PYPKGPREFIX}-flask-sqlalchemy-[0-9]*:../../www/py-flask-sqlalchemy
-TEST_DEPENDS+=	${PYPKGPREFIX}-sqlalchemy-utils-[0-9]*:../../databases/py-sqlalchemy-utils
-TEST_DEPENDS+=	${PYPKGPREFIX}-mongo-[0-9]*:../../databases/py-mongo
-TEST_DEPENDS+=	${PYPKGPREFIX}-peewee-[0-9]*:../../databases/py-peewee
-TEST_DEPENDS+=	${PYPKGPREFIX}-beautifulsoup4-[0-9]*:../../www/py-beautifulsoup4
+TOOL_DEPENDS+=	${PYPKGPREFIX}-flit_core>=0:../../devel/py-flit_core
+DEPENDS+=	${PYPKGPREFIX}-flask>=2.0:../../www/py-flask
+DEPENDS+=	${PYPKGPREFIX}-jinja2>=3.0:../../textproc/py-jinja2
+DEPENDS+=	${PYPKGPREFIX}-markupsafe>=2.0:../../textproc/py-markupsafe
+DEPENDS+=	${PYPKGPREFIX}-werkzeug>=2.0:../../www/py-werkzeug
+DEPENDS+=	${PYPKGPREFIX}-wtforms>=2.3:../../www/py-wtforms
+TEST_DEPENDS+=	${PYPKGPREFIX}-arrow>=0:../../time/py-arrow
+TEST_DEPENDS+=	${PYPKGPREFIX}-beautifulsoup4>=0:../../www/py-beautifulsoup4
+TEST_DEPENDS+=	${PYPKGPREFIX}-botocore>=1.35:../../net/py-botocore
+TEST_DEPENDS+=	${PYPKGPREFIX}-flask-sqlalchemy>=0:../../www/py-flask-sqlalchemy
+TEST_DEPENDS+=	${PYPKGPREFIX}-moto>=0:../../net/py-moto
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-cov>=0:../../devel/py-test-cov
 
 USE_LANGUAGES=	# none
 

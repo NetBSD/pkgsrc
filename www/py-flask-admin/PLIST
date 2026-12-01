@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.21 2026/05/03 14:40:41 wiz Exp $
+@comment $NetBSD: PLIST,v 1.22 2026/12/01 10:21:02 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -118,6 +118,9 @@ ${PYSITELIB}/flask_admin/contrib/peeweemodel/__init__.pyo
 ${PYSITELIB}/flask_admin/contrib/pymongo/__init__.py
 ${PYSITELIB}/flask_admin/contrib/pymongo/__init__.pyc
 ${PYSITELIB}/flask_admin/contrib/pymongo/__init__.pyo
+${PYSITELIB}/flask_admin/contrib/pymongo/_types.py
+${PYSITELIB}/flask_admin/contrib/pymongo/_types.pyc
+${PYSITELIB}/flask_admin/contrib/pymongo/_types.pyo
 ${PYSITELIB}/flask_admin/contrib/pymongo/filters.py
 ${PYSITELIB}/flask_admin/contrib/pymongo/filters.pyc
 ${PYSITELIB}/flask_admin/contrib/pymongo/filters.pyo
@@ -1739,6 +1742,9 @@ ${PYSITELIB}/flask_admin/tests/mongoengine/conftest.pyo
 ${PYSITELIB}/flask_admin/tests/mongoengine/test_basic.py
 ${PYSITELIB}/flask_admin/tests/mongoengine/test_basic.pyc
 ${PYSITELIB}/flask_admin/tests/mongoengine/test_basic.pyo
+${PYSITELIB}/flask_admin/tests/mongoengine/test_helpers.py
+${PYSITELIB}/flask_admin/tests/mongoengine/test_helpers.pyc
+${PYSITELIB}/flask_admin/tests/mongoengine/test_helpers.pyo
 ${PYSITELIB}/flask_admin/tests/peeweemodel/__init__.py
 ${PYSITELIB}/flask_admin/tests/peeweemodel/__init__.pyc
 ${PYSITELIB}/flask_admin/tests/peeweemodel/__init__.pyo
