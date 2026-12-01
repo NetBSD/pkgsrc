@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.28 2026/10/16 19:44:16 adam Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/01 15:59:21 wiz Exp $
 
-DISTNAME=	levenshtein-0.27.5
+DISTNAME=	levenshtein-0.27.6
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/l/L/}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=l/levenshtein/}
@@ -21,7 +21,6 @@ PYTHON_VERSIONS_INCOMPATIBLE=	311
 
 post-install:
 	${RM} ${DESTDIR}${PREFIX}/${PYSITELIB}/Levenshtein/CMakeLists.txt.orig
-	${RM} ${DESTDIR}${PREFIX}/${PYSITELIB}/Levenshtein/levenshtein_cpp.cxx.orig
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"
