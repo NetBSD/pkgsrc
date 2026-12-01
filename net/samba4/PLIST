@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.66 2026/10/07 08:53:53 wiz Exp $
+@comment $NetBSD: PLIST,v 1.67 2026/12/01 12:55:58 adam Exp $
 bin/cifsdd
 bin/dbwrap_tool
 bin/dumpmscat
@@ -135,7 +135,7 @@ lib/libndr-standard.so.0
 lib/libndr-standard.so.0.0.1
 lib/libndr.so
 lib/libndr.so.6
-lib/libndr.so.6.1.0
+lib/libndr.so.6.2.0
 lib/libnetapi.so
 lib/libnetapi.so.1
 lib/libnetapi.so.1.0.0
@@ -484,6 +484,7 @@ ${PYSITELIB}/samba/tests/blackbox/bug13653.py
 ${PYSITELIB}/samba/tests/blackbox/check_output.py
 ${PYSITELIB}/samba/tests/blackbox/claims.py
 ${PYSITELIB}/samba/tests/blackbox/downgradedatabase.py
+${PYSITELIB}/samba/tests/blackbox/durable_file_id.py
 ${PYSITELIB}/samba/tests/blackbox/gmsa.py
 ${PYSITELIB}/samba/tests/blackbox/http_chunk.py
 ${PYSITELIB}/samba/tests/blackbox/http_content.py
@@ -632,6 +633,7 @@ ${PYSITELIB}/samba/tests/ldap_upn_sam_account.py
 ${PYSITELIB}/samba/tests/ldap_whoami.py
 ${PYSITELIB}/samba/tests/libsmb-basic.py
 ${PYSITELIB}/samba/tests/libsmb.py
+${PYSITELIB}/samba/tests/libsmb_lock.py
 ${PYSITELIB}/samba/tests/loadparm.py
 ${PYSITELIB}/samba/tests/logfiles.py
 ${PYSITELIB}/samba/tests/lsa_string.py
