@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.25 2026/06/28 08:04:59 adam Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/01 16:25:59 adam Exp $
 
-DISTNAME=	setuptools_rust-1.13.0
+DISTNAME=	setuptools_rust-1.14.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=s/setuptools-rust/}
@@ -12,7 +12,7 @@ LICENSE=	mit
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools_scm>=6.3.2:../../devel/py-setuptools_scm
 DEPENDS+=	${PYPKGPREFIX}-semantic_version>=2.8.2:../../devel/py-semantic_version
-DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
+DEPENDS+=	${PYPKGPREFIX}-setuptools>=83:../../devel/py-setuptools
 
 USE_LANGUAGES=	# none
 
