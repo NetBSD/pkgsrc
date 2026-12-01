@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.30 2026/11/17 13:05:32 pin Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/01 09:49:32 pin Exp $
 
-DISTNAME=	treemd-0.11.0
+DISTNAME=	treemd-0.12.0
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Epistates/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -12,7 +12,7 @@ LICENSE=	mit
 
 .include "cargo-depends.mk"
 
-RUST_REQ=	1.90.0
+RUST_REQ=	1.90
 USE_TOOLS+=	pkg-config
 
 DEPENDS+=	xdg-utils-[0-9]*:../../misc/xdg-utils
