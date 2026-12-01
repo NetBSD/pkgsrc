@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.94 2026/11/18 22:22:28 ryoon Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/01 14:16:42 gdt Exp $
 #
 
 # The nextcloud update process only works from one version to the
@@ -10,8 +10,7 @@
 # contained 32.0.11, then during July to September it is ok to update to
 # later 32.x.y, to 33.0.0, and to later 33.x.y, but it is not ok to
 # update to 34.
-DISTNAME=	nextcloud-34.0.5
-PKGREVISION=	1
+DISTNAME=	nextcloud-34.0.6
 PKGNAME=	${PHP_PKG_PREFIX}-${DISTNAME}
 CATEGORIES=	www
 MASTER_SITES=	https://download.nextcloud.com/server/releases/
