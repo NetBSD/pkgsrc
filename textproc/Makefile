@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1625 2026/11/15 21:44:48 wiz Exp $
+# $NetBSD: Makefile,v 1.1626 2026/12/01 15:20:50 taca Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -1335,6 +1335,7 @@ SUBDIR+=	ruby-coderay
 SUBDIR+=	ruby-commonmarker
 SUBDIR+=	ruby-commonmarker0
 SUBDIR+=	ruby-commonmarker23
+SUBDIR+=	ruby-commonmarker210
 SUBDIR+=	ruby-csv
 SUBDIR+=	ruby-deckar01-task_list
 SUBDIR+=	ruby-diff-lcs
