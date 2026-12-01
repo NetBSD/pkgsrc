@@ -5,3 +5,5 @@ CommonMark.  It passes all of the C tests, and is therefore spec-complete.
 It also includes extensions to the CommonMark spec as documented in the
 [itHub Flavored Markdown spec, such as support for tables, strikethroughs,
 and autolinking.
+
+This is version 0.23.x.
