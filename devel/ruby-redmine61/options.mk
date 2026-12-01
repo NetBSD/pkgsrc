@@ -1,6 +1,6 @@
-# $NetBSD: options.mk,v 1.2 2026/08/11 15:54:57 taca Exp $
+# $NetBSD: options.mk,v 1.3 2026/12/01 16:01:47 taca Exp $
 
-PKG_OPTIONS_VAR=	PKG_OPTIONS.redmine60
+PKG_OPTIONS_VAR=	PKG_OPTIONS.redmine61
 
 PKG_OPTIONS_REQUIRED_GROUPS=	db
 PKG_OPTIONS_GROUP.db=		mysql pgsql sqlite3 # mssql

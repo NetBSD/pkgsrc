@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.9 2026/12/01 15:23:23 taca Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/01 16:01:47 taca Exp $
 
 DISTNAME=	redmine-${RM_VERSION}
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/redmine/redmine${RM_VER}/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	devel
 MASTER_SITES=	https://www.redmine.org/releases/
 
