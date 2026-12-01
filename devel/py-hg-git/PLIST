@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2026/07/22 08:24:14 adam Exp $
+@comment $NetBSD: PLIST,v 1.10 2026/12/01 08:07:25 wiz Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -13,18 +13,21 @@ ${PYSITELIB}/hggit/__version__.pyo
 ${PYSITELIB}/hggit/_ssh.py
 ${PYSITELIB}/hggit/_ssh.pyc
 ${PYSITELIB}/hggit/_ssh.pyo
+${PYSITELIB}/hggit/bundle.py
+${PYSITELIB}/hggit/bundle.pyc
+${PYSITELIB}/hggit/bundle.pyo
 ${PYSITELIB}/hggit/commands.py
 ${PYSITELIB}/hggit/commands.pyc
 ${PYSITELIB}/hggit/commands.pyo
-${PYSITELIB}/hggit/compat.py
-${PYSITELIB}/hggit/compat.pyc
-${PYSITELIB}/hggit/compat.pyo
 ${PYSITELIB}/hggit/config.py
 ${PYSITELIB}/hggit/config.pyc
 ${PYSITELIB}/hggit/config.pyo
 ${PYSITELIB}/hggit/debugcommands.py
 ${PYSITELIB}/hggit/debugcommands.pyc
 ${PYSITELIB}/hggit/debugcommands.pyo
+${PYSITELIB}/hggit/gc.py
+${PYSITELIB}/hggit/gc.pyc
+${PYSITELIB}/hggit/gc.pyo
 ${PYSITELIB}/hggit/git2hg.py
 ${PYSITELIB}/hggit/git2hg.pyc
 ${PYSITELIB}/hggit/git2hg.pyo

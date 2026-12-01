@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.27 2025/04/12 11:18:38 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/01 08:07:25 wiz Exp $
 
-DISTNAME=	hg-git-1.1.4
+DISTNAME=	hg-git-1.2.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	devel scm
 MASTER_SITES=	https://foss.heptapod.net/mercurial/hg-git/-/archive/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.bz2
