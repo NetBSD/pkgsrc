@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8620 2026/12/01 19:58:42 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.8621 2026/12/01 21:17:10 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12729,3 +12729,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-pyphen to 0.19.0 [adam 2026-12-01]
 	Updated net/freeDiameter to 2.0.0 [wiz 2026-12-01]
 	Updated wm/stumpwm to 26.11 [ktnb 2026-12-01]
+	Updated sysutils/superfile to 1.6.1 [drixter 2026-12-01]
