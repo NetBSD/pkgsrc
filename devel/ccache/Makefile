@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.100 2026/11/09 10:40:21 adam Exp $
+# $NetBSD: Makefile,v 1.101 2026/12/01 12:08:44 adam Exp $
 
-DISTNAME=	ccache-4.14.3
+DISTNAME=	ccache-4.14.4
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ccache/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}
