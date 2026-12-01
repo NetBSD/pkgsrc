@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8611 2026/12/01 15:21:07 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8612 2026/12/01 15:23:32 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12716,3 +12716,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/digikam to 9.2.0nb1 [wiz 2026-12-01]
 	Updated www/php-nextcloud to 34.0.6 [gdt 2026-12-01]
 	Added textproc/ruby-commonmarker210 version 2.10.1 [taca 2026-12-01]
+	Updated devel/ruby-redmine61 to 6.1.6nb1 [taca 2026-12-01]
