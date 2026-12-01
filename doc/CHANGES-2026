@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8594 2026/12/01 09:27:54 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8595 2026/12/01 09:46:04 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12695,3 +12695,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/nodejs to 26.14.0 [adam 2026-12-01]
 	Updated devel/pnpm to 12.25.1 [adam 2026-12-01]
 	Updated fonts/woff2 to 1.0.3 [wiz 2026-12-01]
+	Updated devel/gitpane to 0.20.3 [pin 2026-12-01]
