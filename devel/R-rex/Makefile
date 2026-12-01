@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4 2026/11/28 13:44:20 mef Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/01 22:58:56 wiz Exp $
 
 R_PKGNAME=	rex
 R_PKGVER=	1.2.2
@@ -8,8 +8,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Friendly Regular Expressions
 LICENSE=	mit	# + file LICENSE
 
-DEPENDS+=	R-lazyeval>=0.2.2:../../devel/R-lazyeval
 DEPENDS+=	R-magrittr>=1.5:../../devel/R-magrittr
+DEPENDS+=	R-withr>=0:../../devel/R-withr
 
 TEST_DEPENDS+=	R-covr-[0-9]*:../../devel/R-covr
 TEST_DEPENDS+=	R-dplyr-[0-9]*:../../math/R-dplyr
