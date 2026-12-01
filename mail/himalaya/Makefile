@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2026/09/12 20:07:14 wiz Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/01 09:48:27 pin Exp $
 
-DISTNAME=	himalaya-2.1.0
-PKGREVISION=	1
+DISTNAME=	himalaya-3.0.0
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GITHUB:=pimalaya/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -31,12 +30,10 @@ MAKE_ENV+=		OPENSSL_DIR=${BUILDLINK_PREFIX.openssl}
 BIN_CMD=		${WRKSRC}/target/release/himalaya
 
 pre-install:
-	cd ${WRKSRC} && ${BIN_CMD} man ${DESTDIR}${PREFIX}/${PKGMANDIR}/man1
+	cd ${WRKSRC} && ${BIN_CMD} man --dir ${DESTDIR}${PREFIX}/${PKGMANDIR}/man1
 	cd ${WRKSRC} && ${BIN_CMD} completion bash > himalaya.bash
 	cd ${WRKSRC} && ${BIN_CMD} completion fish > himalaya.fish
 	cd ${WRKSRC} && ${BIN_CMD} completion zsh > himalaya.zsh
-	#cd ${WRKSRC} && ${BIN_CMD} completion elvish > elvish.txt
-	#cd ${WRKSRC} && ${BIN_CMD} completion powershell > powershell.txt
 
 do-install:
 	${INSTALL_PROGRAM} ${BIN_CMD} ${DESTDIR}${PREFIX}/bin
