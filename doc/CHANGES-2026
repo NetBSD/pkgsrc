@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8602 2026/12/01 11:56:02 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8603 2026/12/01 11:59:49 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12705,3 +12705,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-cbor2 to 6.3.0 [adam 2026-12-01]
 	Updated devel/py-atpublic to 9.0.0 [adam 2026-12-01]
 	Updated graphics/mesa to 26.3.1nb2 [wiz 2026-12-01]
+	Updated emulators/qemu to 11.1.4 [adam 2026-12-01]
+	Updated sysutils/qemu-guest-agent to 11.1.4 [adam 2026-12-01]
