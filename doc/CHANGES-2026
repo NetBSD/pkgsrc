@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8612 2026/12/01 15:23:32 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8613 2026/12/01 15:26:54 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12717,3 +12717,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/php-nextcloud to 34.0.6 [gdt 2026-12-01]
 	Added textproc/ruby-commonmarker210 version 2.10.1 [taca 2026-12-01]
 	Updated devel/ruby-redmine61 to 6.1.6nb1 [taca 2026-12-01]
+	Removed textproc/ruby-commonmarker23 [taca 2026-12-01]
