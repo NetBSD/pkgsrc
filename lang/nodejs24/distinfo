@@ -1,12 +1,10 @@
-$NetBSD: distinfo,v 1.24 2026/11/22 14:36:14 kikadf Exp $
+$NetBSD: distinfo,v 1.25 2026/12/01 09:22:02 adam Exp $
 
-BLAKE2s (node-v24.22.3.tar.xz) = 86de283a5aa86764fcf59ed7c6bb8c845c8eabb1aac9d3d89e04225f4fa532c2
-SHA512 (node-v24.22.3.tar.xz) = 562636cdff3d8a02ec6ae28af4653efe91ff409f15eaf823c4d43f1a1ad5d265dbd8f26ff989af19182d9ca1a162c6913f7f36913b64396798bc45863c16665c
-Size (node-v24.22.3.tar.xz) = 56764640 bytes
+BLAKE2s (node-v24.23.0.tar.xz) = 9011ec2db46529df263cca4e052be9282dddda7b0715aadd852252f7f66e36d3
+SHA512 (node-v24.23.0.tar.xz) = 8dc79bd529d8e9ca23f26df531e9bcd14f946255e2caea7a0a952d284b544bfc89fafc969fe07d5ab4c9c02609ae1820c21cb59728550cf24f0f53cf0df37c36
+Size (node-v24.23.0.tar.xz) = 58003852 bytes
 SHA1 (patch-common.gypi) = 4620bcaf4d953bc415319a957fe41e1a70b94357
-SHA1 (patch-configure) = 900c35ba91eda7db4c11e62f12bf1c74f21b98fb
 SHA1 (patch-deps_cares_cares.gyp) = 22b44f2ac59963f694dfe4f4585e08960b3dec32
-SHA1 (patch-deps_histogram_src_hdr__histogram.c) = d246c3feb1617aea7170f6047d977c4296daabea
 SHA1 (patch-deps_uv_common.gypi) = 29f0c382b68f77749a71ce39fa2ca37338ca18ec
 SHA1 (patch-deps_uvwasi_include_wasi__serdes.h) = 32b85ef5824b96b35aba9280bbe7aa7899d9e5cf
 SHA1 (patch-deps_v8_src_api_api.cc) = 966076cc1b5cce8440ed3764c9412a953c4ec060
