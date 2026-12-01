@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.340 2026/11/22 14:33:45 kikadf Exp $
+$NetBSD: distinfo,v 1.341 2026/12/01 09:22:38 adam Exp $
 
-BLAKE2s (node-v26.13.1.tar.xz) = 9facf21ca8cbaad4483ba9a9e43226ab403039f27caf84dcea1eb44a3545097f
-SHA512 (node-v26.13.1.tar.xz) = 149fd201f1b99c67484daacdb2f6b0dbfc742c9f71f120b5b7160b389b04d6e0b1c17b228c5e27dd0194bc42076fb16909756d021ab0eb0054dacba1a589131a
-Size (node-v26.13.1.tar.xz) = 63411840 bytes
+BLAKE2s (node-v26.14.0.tar.xz) = e82a8b4cf539449b055c576974f228607a4efe25e5988bcf0c1a8064ee66a57d
+SHA512 (node-v26.14.0.tar.xz) = 1160b4faff4baaadc204a6055a028c06b84f2f2744b87ef7a27151c6f457c05f7241f3bca4c33cc392f8d59a338c46e7391572e8e64f4baaa40f60b5daaee5da
+Size (node-v26.14.0.tar.xz) = 63487460 bytes
 SHA1 (patch-common.gypi) = 901ec961585bd0726e9f1ea1ee2dbc0c791bb6c7
 SHA1 (patch-deps_cares_cares.gyp) = 22b44f2ac59963f694dfe4f4585e08960b3dec32
 SHA1 (patch-deps_uv_common.gypi) = 29f0c382b68f77749a71ce39fa2ca37338ca18ec
@@ -16,9 +16,6 @@ SHA1 (patch-deps_v8_src_base_platform_semaphore.cc) = 802a95f1b1d131e0d85c1f99c6
 SHA1 (patch-deps_v8_src_base_strings.h) = 4d2b37491f2f74f1a573f8c1942790204e23a8bb
 SHA1 (patch-deps_v8_src_codegen_arm_cpu-arm.cc) = 84c75d61bc99c2ff9adeac3152f5b11ebb0e582b
 SHA1 (patch-deps_v8_src_common_globals.h) = 86637724864389f2b24251904de41669a2f00fbc
-SHA1 (patch-deps_v8_src_regexp_gen-regexp-special-case.cc) = e96996cfc6171cebeabd0a887739df7888fd3e73
-SHA1 (patch-deps_v8_src_regexp_regexp-parser.cc) = b00e8184f51496798b9da8b28b0e31289bfc3693
-SHA1 (patch-deps_v8_src_regexp_special-case.h) = bdea3389166d7f5ef2ad45dffabc067429278e0b
 SHA1 (patch-deps_v8_src_strings_string-hasher.cc) = 655d497ba45c073b79527b3733ecff4e6aab8ddf
 SHA1 (patch-deps_v8_src_trap-handler_handler-inside-posix.cc) = af2818aaf2f5890badf148d4b55f2d685896cf70
 SHA1 (patch-deps_v8_src_trap-handler_handler-inside-posix.h) = 7889eceee6bbd847d11bab2d2b15e45bfc205de6

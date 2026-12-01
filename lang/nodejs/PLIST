@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.105 2026/08/06 13:28:13 adam Exp $
+@comment $NetBSD: PLIST,v 1.106 2026/12/01 09:22:38 adam Exp $
 bin/node
 bin/npm
 bin/npx
@@ -1675,6 +1675,7 @@ lib/node_modules/npm/node_modules/semver/internal/identifiers.js
 lib/node_modules/npm/node_modules/semver/internal/lrucache.js
 lib/node_modules/npm/node_modules/semver/internal/parse-options.js
 lib/node_modules/npm/node_modules/semver/internal/re.js
+lib/node_modules/npm/node_modules/semver/internal/trim-comparator-whitespace.js
 lib/node_modules/npm/node_modules/semver/package.json
 lib/node_modules/npm/node_modules/semver/preload.js
 lib/node_modules/npm/node_modules/semver/range.bnf

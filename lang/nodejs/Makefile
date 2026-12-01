@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.368 2026/11/22 14:33:44 kikadf Exp $
+# $NetBSD: Makefile,v 1.369 2026/12/01 09:22:38 adam Exp $
 
-DISTNAME=	node-v26.13.1
-PKGREVISION=	1
+DISTNAME=	node-v26.14.0
 EXTRACT_SUFX=	.tar.xz
 
 USE_CXX_FEATURES=	c++20 charconv
