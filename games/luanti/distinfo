@@ -1,8 +1,10 @@
-$NetBSD: distinfo,v 1.10 2026/10/30 10:20:53 ktnb Exp $
+$NetBSD: distinfo,v 1.11 2026/12/02 19:48:55 ktnb Exp $
 
-BLAKE2s (luanti-5.18.0.tar.gz) = 60aef8819a91b890b1ea4f18f6eaaa57ab5113b80b9407e20b4fc0f477665bb0
-SHA512 (luanti-5.18.0.tar.gz) = 125d31c2bc218cabb14a56d2fa419457a5868421d422e6faa1b98d1018afdea2cc9dd3025c481060af9ccaf4dd3081be143ce0d8ccc8fb43d31d87760df18c40
-Size (luanti-5.18.0.tar.gz) = 15988199 bytes
+BLAKE2s (luanti-5.18.1.tar.gz) = 2de2d43c17ae6ba79c4f4a41e86266192cbcc91ba88813b0a7f3a523adf9dd63
+SHA512 (luanti-5.18.1.tar.gz) = e531cba87523f7383387b8bb5f6c2c135e25255bdc7fc574a2adf2b3920a770992593e7fc905fa73f8d2a7fef30ae3fd9bc6ed80e203c40020c7649997c2f42a
+Size (luanti-5.18.1.tar.gz) = 15988573 bytes
+SHA1 (patch-irr_src_CIrrDeviceSDL.cpp) = 3b46feb43628a88f7d42ae3ef66b3202166a9a9a
+SHA1 (patch-irr_src_CIrrDeviceSDL.h) = 960309f9a6a36b80bc4b0ea02d3ab98d23339cff
 SHA1 (patch-irr_src_os.cpp) = fe5cf12adf6b4574e97e8cfee46a07401b87ab90
 SHA1 (patch-src_client_game.cpp) = 1348a2bbcab6859629d0a8b1fad93246b71fb01a
 SHA1 (patch-src_util_string.cpp) = c736bb886ec087ac2fcaf36da4d78dbe0d45e616
