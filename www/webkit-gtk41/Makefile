@@ -1,8 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/11/18 11:35:49 wiz Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/02 09:49:31 wiz Exp $
 
 PLIST_SRC=	PLIST
-
-PKGREVISION=	1
 
 .include "Makefile.common"
 
