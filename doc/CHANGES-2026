@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8631 2026/12/02 08:36:32 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8632 2026/12/02 08:43:54 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12745,3 +12745,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/httpx to 1.13.0 [drixter 2026-12-02]
 	Updated net/py-botocore to 1.44.17 [adam 2026-12-02]
 	Updated net/py-boto3 to 1.44.17 [adam 2026-12-02]
+	Updated devel/py-awscrt to 0.38.2 [adam 2026-12-02]
+	Updated www/py-multipart to 2.0.2 [adam 2026-12-02]
