@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.30 2025/10/09 11:45:18 wiz Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/02 06:04:14 adam Exp $
 
-DISTNAME=	bcrypt-5.0.0
+DISTNAME=	bcrypt-5.1.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=b/bcrypt/}
@@ -14,6 +14,7 @@ TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools-rust>=1.7.0:../../devel/py-setuptools-rust
 
 CARGO_WRKSRC=	${WRKSRC}/src/_bcrypt/
+RUST_REQ=	1.85
 
 CHECK_WRKREF_SKIP+=	lib/python*/site-packages/bcrypt/_bcrypt.so
 
