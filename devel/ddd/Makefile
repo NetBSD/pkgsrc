@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.87 2022/06/28 11:31:42 wiz Exp $
+# $NetBSD: Makefile,v 1.88 2026/12/02 19:45:51 hauke Exp $
 #
 
-DISTNAME=	ddd-3.3.12
-PKGREVISION=	3
+DISTNAME=	ddd-3.5.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GNU:=ddd/}
 
@@ -18,14 +17,16 @@ TEST_TARGET=		check
 BUILD_DEFS+=		PAPERSIZE
 USE_TOOLS+=		gmake gzip
 USE_LANGUAGES=		c c++
+
 TOOLS_BROKEN+=		perl
 
-CONFIGURE_ARGS+=	--with-ncurses=no
 CONFIGURE_ENV+=		COMPFACE=${FALSE:Q}
 
 .include "../../mk/bsd.prefs.mk"
 
 CXXFLAGS.SunOS+=	-fpermissive
+
+LDFLAGS.NetBSD+=	-lexecinfo
 
 INSTALLATION_DIRS+=	share/doc/ddd
 
@@ -34,7 +35,7 @@ INSTALLATION_DIRS+=	share/doc/ddd
 SUBST_CLASSES+=			set-papersize
 SUBST_STAGE.set-papersize=	pre-configure
 SUBST_MESSAGE.set-papersize=	Setting papersize for program documentation to ${PAPERSIZE}.
-SUBST_FILES.set-papersize=	ddd/Ddd.in
+SUBST_FILES.set-papersize=	ddd/x11/Ddd.in
 SUBST_SED.set-papersize=	-e 's|@Ddd@\*paperSize: 210mm x 297mm|@Ddd@*paperSize: 8.5" x 11"|'
 .endif
 
@@ -51,6 +52,7 @@ post-install:
 
 .include "../../sysutils/desktop-file-utils/desktopdb.mk"
 .include "../../x11/libXpm/buildlink3.mk"
+.include "../../textproc/tinyxml2/buildlink3.mk"
 .include "../../mk/termcap.buildlink3.mk"
 .include "../../mk/motif.buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
