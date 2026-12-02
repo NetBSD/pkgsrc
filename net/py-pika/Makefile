@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/08/10 11:46:47 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/02 10:15:44 adam Exp $
 
-DISTNAME=	pika-1.4.4
+DISTNAME=	pika-1.5.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	net python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pika/}
