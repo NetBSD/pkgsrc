@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2025/04/29 12:00:22 adam Exp $
+$NetBSD: distinfo,v 1.13 2026/12/02 09:24:21 adam Exp $
 
-BLAKE2s (django_celery_beat-2.8.0.tar.gz) = 3f4a70ff42afefed80d238ff2a47d712e64eedeedd6b3adfa2e3afa4f94ecca0
-SHA512 (django_celery_beat-2.8.0.tar.gz) = 8ace4c95e8c7f3ec749617d84fd6eef590b36ca7cb676c1d1d60baf659b8a8b321f8d3fed4006f807ec8aca464d7a42c05da05f8c899b706e3635cc37156da52
-Size (django_celery_beat-2.8.0.tar.gz) = 172052 bytes
+BLAKE2s (django_celery_beat-2.9.0.tar.gz) = 7e8b0149dc8c2ffb750198e4a5c2b234623229b883b8fa9bdbea7279b73f3625
+SHA512 (django_celery_beat-2.9.0.tar.gz) = 834d3611b09379f1ef1afe6692d226f29344f08d1ea5c71d1b09e3dd9f1b8a92bfc528ec9c6b21606f97167baf6b28454ad8f5314127a2454c4d56150a2a160f
+Size (django_celery_beat-2.9.0.tar.gz) = 177667 bytes
