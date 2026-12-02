@@ -1,12 +1,11 @@
-# $NetBSD: Makefile,v 1.32 2026/11/11 11:53:04 wiz Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/02 18:02:45 rhialto Exp $
 
 DISTNAME=	open-simh-4.1.0
-PKGNAME=	open-simh-4.1.0.20260413
-PKGREVISION=	5
+PKGNAME=	open-simh-4.1.0.20260715
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=open-simh/}
 GITHUB_PROJECT=	simh
-GITHUB_TAG=	7994e0a7ce66321cbb11379e10de9fc1944942d9
+GITHUB_TAG=	87eb7d5e96f9ce0ee6ac183e20160e5c486b0712
 
 MAINTAINER=	rhialto@NetBSD.org
 HOMEPAGE=	http://simh.trailing-edge.com/
