@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8636 2026/12/02 09:49:48 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8637 2026/12/02 09:50:55 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12755,3 +12755,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-django-celery-beat to 2.9.0 [adam 2026-12-02]
 	Updated devel/py-pyvcd to 0.5.2 [adam 2026-12-02]
 	Updated www/webkit-gtk41 to 2.54.4 [wiz 2026-12-02]
+	Updated www/webkit-gtk60 to 2.54.4 [wiz 2026-12-02]
