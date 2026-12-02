@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:28:39 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/02 09:54:07 wiz Exp $
 
 BLAKE2s (unscii-2.1-src.tar.gz) = e7d91861fa36ce4ab7221dc4199159acfbdecc9e0fcd7485b484fe93909e4989
 SHA512 (unscii-2.1-src.tar.gz) = bbcfa17b57a15d5710407507487bc33e76448b0a8b5b65d08f9a598153137933403da9183de05183a4e897a84b409c602bf751e8f6cfe141a6d63c3d310f893a
 Size (unscii-2.1-src.tar.gz) = 1277989 bytes
+SHA1 (patch-Makefile) = f4035dee87b731de6652bdc80da67844804d1773

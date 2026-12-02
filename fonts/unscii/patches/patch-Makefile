@@ -1,0 +1,17 @@
+$NetBSD: patch-Makefile,v 1.1 2026/12/02 09:54:07 wiz Exp $
+
+assemble.pl generates three files, introduce fake dependency
+to avoid problems with parallel jobs.
+
+--- Makefile.orig	2026-12-02 09:51:56.392460283 +0000
++++ Makefile
+@@ -17,6 +17,9 @@ HEX2BDF=./hex2bdf.pl --version=$(VERSION)
+ 
+ ### HEX ###
+ 
++uns2uni.tr: unscii-8.hex
++unscii-8.hex: unscii-16.hex
++
+ unscii-16.hex: $(SRC)
+ 	./assemble.pl
+ 
