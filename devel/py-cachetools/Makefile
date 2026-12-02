@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.45 2026/11/06 13:29:06 adam Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/02 12:17:09 adam Exp $
 
-DISTNAME=	cachetools-7.3.0
+DISTNAME=	cachetools-8.0.5
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=c/cachetools/}

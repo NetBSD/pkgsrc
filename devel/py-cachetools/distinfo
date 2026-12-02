@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.44 2026/11/06 13:29:06 adam Exp $
+$NetBSD: distinfo,v 1.45 2026/12/02 12:17:09 adam Exp $
 
-BLAKE2s (cachetools-7.3.0.tar.gz) = d9b61383befee442755bd7524e414cbdfdfa091f0e26373a0b0bde2032229289
-SHA512 (cachetools-7.3.0.tar.gz) = 30e6d0fbc83a42c9a559b1dc8a098e964765fa04c429b6cd02b3a2546d53fb8cf2089f9d24315290499fccf10b1fe424fc6ac424af641107f78e94075cb76ee6
-Size (cachetools-7.3.0.tar.gz) = 48563 bytes
+BLAKE2s (cachetools-8.0.5.tar.gz) = 24d87a5959157198b449631b4a6faf3fb1a78066fa052e69aa9bfbf334993e88
+SHA512 (cachetools-8.0.5.tar.gz) = 0e52d6c0d6420f17891f422795591fa5a9f4a7bef277c7355556570685b37364b8ac2437f655f13d4d6a53cd3fc48bc0b4076a7cda61d2258f217f7b76c8583b
+Size (cachetools-8.0.5.tar.gz) = 55050 bytes
