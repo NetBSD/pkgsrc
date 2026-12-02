@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.90 2026/11/18 11:50:51 adam Exp $
+$NetBSD: distinfo,v 1.91 2026/12/02 05:47:05 adam Exp $
 
-BLAKE2s (ansible-15.0.0.tar.gz) = 1de2e87f337d0c3fae8d5bac09c0ef84d857e41d7b89b141cec90539c33725aa
-SHA512 (ansible-15.0.0.tar.gz) = 6c8533cd4b9a789f16eb12a0cfc56e47813f409458cd78d3f07680d3ccec10bc197a2c230624c22e07913849c5faf062643bdc05c52a50bb44b17bee15d2b854
-Size (ansible-15.0.0.tar.gz) = 51847942 bytes
+BLAKE2s (ansible-15.1.0.tar.gz) = bb9b75d6872a51885aeab303201ecdcda21d7753477438aaa4c6a3cb9c18d092
+SHA512 (ansible-15.1.0.tar.gz) = becb64e0adde1d88e68237637a6bb36b1fcd76fc917fd254b4ffa4788182533e68b20b39dec43f3e0692e24fee28b2181edb29bda1426d36e47d93b1421a9835
+Size (ansible-15.1.0.tar.gz) = 51800240 bytes
