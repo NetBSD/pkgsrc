@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.65 2026/11/13 05:27:38 adam Exp $
+@comment $NetBSD: PLIST,v 1.66 2026/12/02 08:33:05 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -49,6 +49,10 @@ ${PYSITELIB}/botocore/crt/auth.py
 ${PYSITELIB}/botocore/crt/auth.pyc
 ${PYSITELIB}/botocore/crt/auth.pyo
 ${PYSITELIB}/botocore/data/_retry.json
+${PYSITELIB}/botocore/data/abuse-signal/2026-01-12/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/abuse-signal/2026-01-12/paginators-1.json
+${PYSITELIB}/botocore/data/abuse-signal/2026-01-12/service-2.json
+${PYSITELIB}/botocore/data/abuse-signal/2026-01-12/waiters-2.json
 ${PYSITELIB}/botocore/data/accessanalyzer/2019-11-01/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/accessanalyzer/2019-11-01/examples-1.json
 ${PYSITELIB}/botocore/data/accessanalyzer/2019-11-01/paginators-1.json
@@ -77,6 +81,9 @@ ${PYSITELIB}/botocore/data/acm/2015-12-08/examples-1.json
 ${PYSITELIB}/botocore/data/acm/2015-12-08/paginators-1.json
 ${PYSITELIB}/botocore/data/acm/2015-12-08/service-2.json
 ${PYSITELIB}/botocore/data/acm/2015-12-08/waiters-2.json
+${PYSITELIB}/botocore/data/agent-discovery/2022-07-26/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/agent-discovery/2022-07-26/paginators-1.json
+${PYSITELIB}/botocore/data/agent-discovery/2022-07-26/service-2.json
 ${PYSITELIB}/botocore/data/agent-registry-control/2025-12-01/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/agent-registry-control/2025-12-01/paginators-1.json
 ${PYSITELIB}/botocore/data/agent-registry-control/2025-12-01/service-2.json
@@ -100,6 +107,10 @@ ${PYSITELIB}/botocore/data/amplify/2017-07-25/service-2.json
 ${PYSITELIB}/botocore/data/amplifybackend/2020-08-11/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/amplifybackend/2020-08-11/paginators-1.json
 ${PYSITELIB}/botocore/data/amplifybackend/2020-08-11/service-2.json
+${PYSITELIB}/botocore/data/amplifygen3/2025-09-18/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/amplifygen3/2025-09-18/paginators-1.json
+${PYSITELIB}/botocore/data/amplifygen3/2025-09-18/service-2.json
+${PYSITELIB}/botocore/data/amplifygen3/2025-09-18/waiters-2.json
 ${PYSITELIB}/botocore/data/amplifyuibuilder/2021-08-11/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/amplifyuibuilder/2021-08-11/examples-1.json
 ${PYSITELIB}/botocore/data/amplifyuibuilder/2021-08-11/paginators-1.json
@@ -115,11 +126,17 @@ ${PYSITELIB}/botocore/data/apigatewaymanagementapi/2018-11-29/service-2.json
 ${PYSITELIB}/botocore/data/apigatewayv2/2018-11-29/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/apigatewayv2/2018-11-29/paginators-1.json
 ${PYSITELIB}/botocore/data/apigatewayv2/2018-11-29/service-2.json
+${PYSITELIB}/botocore/data/apiportal/2026-04-30/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/apiportal/2026-04-30/paginators-1.json
+${PYSITELIB}/botocore/data/apiportal/2026-04-30/service-2.json
 ${PYSITELIB}/botocore/data/appconfig/2019-10-09/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/appconfig/2019-10-09/examples-1.json
 ${PYSITELIB}/botocore/data/appconfig/2019-10-09/paginators-1.json
 ${PYSITELIB}/botocore/data/appconfig/2019-10-09/service-2.json
 ${PYSITELIB}/botocore/data/appconfig/2019-10-09/waiters-2.json
+${PYSITELIB}/botocore/data/appconfigcloudextension/2024-10-09/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/appconfigcloudextension/2024-10-09/paginators-1.json
+${PYSITELIB}/botocore/data/appconfigcloudextension/2024-10-09/service-2.json
 ${PYSITELIB}/botocore/data/appconfigdata/2021-11-11/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/appconfigdata/2021-11-11/examples-1.json
 ${PYSITELIB}/botocore/data/appconfigdata/2021-11-11/paginators-1.json
@@ -161,6 +178,9 @@ ${PYSITELIB}/botocore/data/appmesh/2019-01-25/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/appmesh/2019-01-25/examples-1.json
 ${PYSITELIB}/botocore/data/appmesh/2019-01-25/paginators-1.json
 ${PYSITELIB}/botocore/data/appmesh/2019-01-25/service-2.json
+${PYSITELIB}/botocore/data/appmonetization/2022-07-26/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/appmonetization/2022-07-26/paginators-1.json
+${PYSITELIB}/botocore/data/appmonetization/2022-07-26/service-2.json
 ${PYSITELIB}/botocore/data/apprunner/2020-05-15/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/apprunner/2020-05-15/examples-1.json
 ${PYSITELIB}/botocore/data/apprunner/2020-05-15/paginators-1.json
@@ -187,6 +207,9 @@ ${PYSITELIB}/botocore/data/artifact/2018-05-10/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/artifact/2018-05-10/paginators-1.json
 ${PYSITELIB}/botocore/data/artifact/2018-05-10/service-2.json
 ${PYSITELIB}/botocore/data/artifact/2018-05-10/waiters-2.json
+${PYSITELIB}/botocore/data/assurance/2022-07-26/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/assurance/2022-07-26/paginators-1.json
+${PYSITELIB}/botocore/data/assurance/2022-07-26/service-2.json
 ${PYSITELIB}/botocore/data/athena/2017-05-18/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/athena/2017-05-18/examples-1.json
 ${PYSITELIB}/botocore/data/athena/2017-05-18/paginators-1.json
@@ -208,6 +231,9 @@ ${PYSITELIB}/botocore/data/b2bi/2022-06-23/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/b2bi/2022-06-23/paginators-1.json
 ${PYSITELIB}/botocore/data/b2bi/2022-06-23/service-2.json
 ${PYSITELIB}/botocore/data/b2bi/2022-06-23/waiters-2.json
+${PYSITELIB}/botocore/data/backup-external/2026-01-01/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/backup-external/2026-01-01/paginators-1.json
+${PYSITELIB}/botocore/data/backup-external/2026-01-01/service-2.json
 ${PYSITELIB}/botocore/data/backup-gateway/2021-01-01/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/backup-gateway/2021-01-01/examples-1.json
 ${PYSITELIB}/botocore/data/backup-gateway/2021-01-01/paginators-1.json
@@ -346,6 +372,9 @@ ${PYSITELIB}/botocore/data/clouddirectory/2017-01-11/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/clouddirectory/2017-01-11/examples-1.json
 ${PYSITELIB}/botocore/data/clouddirectory/2017-01-11/paginators-1.json
 ${PYSITELIB}/botocore/data/clouddirectory/2017-01-11/service-2.json
+${PYSITELIB}/botocore/data/cloudextensions/2026-11-29/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/cloudextensions/2026-11-29/paginators-1.json
+${PYSITELIB}/botocore/data/cloudextensions/2026-11-29/service-2.json
 ${PYSITELIB}/botocore/data/cloudformation/2010-05-15/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/cloudformation/2010-05-15/examples-1.json
 ${PYSITELIB}/botocore/data/cloudformation/2010-05-15/paginators-1.json
@@ -582,6 +611,12 @@ ${PYSITELIB}/botocore/data/connectparticipant/2018-09-07/endpoint-rule-set-1.jso
 ${PYSITELIB}/botocore/data/connectparticipant/2018-09-07/examples-1.json
 ${PYSITELIB}/botocore/data/connectparticipant/2018-09-07/paginators-1.json
 ${PYSITELIB}/botocore/data/connectparticipant/2018-09-07/service-2.json
+${PYSITELIB}/botocore/data/connectscheduling/2026-07-16/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/connectscheduling/2026-07-16/paginators-1.json
+${PYSITELIB}/botocore/data/connectscheduling/2026-07-16/service-2.json
+${PYSITELIB}/botocore/data/context/2022-07-26/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/context/2022-07-26/paginators-1.json
+${PYSITELIB}/botocore/data/context/2022-07-26/service-2.json
 ${PYSITELIB}/botocore/data/continuum/2022-07-26/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/continuum/2022-07-26/paginators-1.json
 ${PYSITELIB}/botocore/data/continuum/2022-07-26/service-2.json
@@ -599,6 +634,14 @@ ${PYSITELIB}/botocore/data/cost-optimization-hub/2022-07-26/paginators-1.json
 ${PYSITELIB}/botocore/data/cost-optimization-hub/2022-07-26/paginators-1.sdk-extras.json
 ${PYSITELIB}/botocore/data/cost-optimization-hub/2022-07-26/service-2.json
 ${PYSITELIB}/botocore/data/cost-optimization-hub/2022-07-26/waiters-2.json
+${PYSITELIB}/botocore/data/credentialbroker-control/2026-09-30/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/credentialbroker-control/2026-09-30/paginators-1.json
+${PYSITELIB}/botocore/data/credentialbroker-control/2026-09-30/service-2.json
+${PYSITELIB}/botocore/data/credentialbroker-control/2026-09-30/waiters-2.json
+${PYSITELIB}/botocore/data/credentialbroker/2026-07-01/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/credentialbroker/2026-07-01/paginators-1.json
+${PYSITELIB}/botocore/data/credentialbroker/2026-07-01/service-2.json
+${PYSITELIB}/botocore/data/credentialbroker/2026-07-01/waiters-2.json
 ${PYSITELIB}/botocore/data/cur/2017-01-06/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/cur/2017-01-06/examples-1.json
 ${PYSITELIB}/botocore/data/cur/2017-01-06/paginators-1.json
@@ -756,6 +799,7 @@ ${PYSITELIB}/botocore/data/ecr-public/2020-10-30/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/ecr-public/2020-10-30/examples-1.json
 ${PYSITELIB}/botocore/data/ecr-public/2020-10-30/paginators-1.json
 ${PYSITELIB}/botocore/data/ecr-public/2020-10-30/service-2.json
+${PYSITELIB}/botocore/data/ecr-public/2020-10-30/waiters-2.json
 ${PYSITELIB}/botocore/data/ecr/2015-09-21/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/ecr/2015-09-21/examples-1.json
 ${PYSITELIB}/botocore/data/ecr/2015-09-21/paginators-1.json
@@ -794,6 +838,10 @@ ${PYSITELIB}/botocore/data/elasticbeanstalk/2010-12-01/examples-1.json
 ${PYSITELIB}/botocore/data/elasticbeanstalk/2010-12-01/paginators-1.json
 ${PYSITELIB}/botocore/data/elasticbeanstalk/2010-12-01/service-2.json
 ${PYSITELIB}/botocore/data/elasticbeanstalk/2010-12-01/waiters-2.json
+${PYSITELIB}/botocore/data/elb-proxy/2026-11-20/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/elb-proxy/2026-11-20/paginators-1.json
+${PYSITELIB}/botocore/data/elb-proxy/2026-11-20/service-2.json
+${PYSITELIB}/botocore/data/elb-proxy/2026-11-20/waiters-2.json
 ${PYSITELIB}/botocore/data/elb/2012-06-01/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/elb/2012-06-01/examples-1.json
 ${PYSITELIB}/botocore/data/elb/2012-06-01/paginators-1.json
@@ -961,6 +1009,7 @@ ${PYSITELIB}/botocore/data/imagebuilder/2019-12-02/examples-1.json
 ${PYSITELIB}/botocore/data/imagebuilder/2019-12-02/paginators-1.json
 ${PYSITELIB}/botocore/data/imagebuilder/2019-12-02/paginators-1.sdk-extras.json
 ${PYSITELIB}/botocore/data/imagebuilder/2019-12-02/service-2.json
+${PYSITELIB}/botocore/data/imagebuilder/2019-12-02/waiters-2.json
 ${PYSITELIB}/botocore/data/importexport/2010-06-01/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/importexport/2010-06-01/paginators-1.json
 ${PYSITELIB}/botocore/data/importexport/2010-06-01/service-2.json
@@ -1118,6 +1167,7 @@ ${PYSITELIB}/botocore/data/lakeformation/2017-03-31/service-2.json
 ${PYSITELIB}/botocore/data/lambda-core/2026-04-30/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/lambda-core/2026-04-30/paginators-1.json
 ${PYSITELIB}/botocore/data/lambda-core/2026-04-30/service-2.json
+${PYSITELIB}/botocore/data/lambda-core/2026-04-30/waiters-2.json
 ${PYSITELIB}/botocore/data/lambda-microvms/2025-09-09/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/lambda-microvms/2025-09-09/paginators-1.json
 ${PYSITELIB}/botocore/data/lambda-microvms/2025-09-09/service-2.json
@@ -1220,6 +1270,7 @@ ${PYSITELIB}/botocore/data/marketplace-catalog/2018-09-17/service-2.json
 ${PYSITELIB}/botocore/data/marketplace-deployment/2023-01-25/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/marketplace-deployment/2023-01-25/paginators-1.json
 ${PYSITELIB}/botocore/data/marketplace-deployment/2023-01-25/service-2.json
+${PYSITELIB}/botocore/data/marketplace-deployment/2023-01-25/waiters-2.json
 ${PYSITELIB}/botocore/data/marketplace-discovery/2026-02-05/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/marketplace-discovery/2026-02-05/paginators-1.json
 ${PYSITELIB}/botocore/data/marketplace-discovery/2026-02-05/paginators-1.sdk-extras.json
@@ -1395,6 +1446,10 @@ ${PYSITELIB}/botocore/data/opensearch/2021-01-01/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/opensearch/2021-01-01/examples-1.json
 ${PYSITELIB}/botocore/data/opensearch/2021-01-01/paginators-1.json
 ${PYSITELIB}/botocore/data/opensearch/2021-01-01/service-2.json
+${PYSITELIB}/botocore/data/opensearchmemory/2026-08-24/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/opensearchmemory/2026-08-24/paginators-1.json
+${PYSITELIB}/botocore/data/opensearchmemory/2026-08-24/service-2.json
+${PYSITELIB}/botocore/data/opensearchmemory/2026-08-24/waiters-2.json
 ${PYSITELIB}/botocore/data/opensearchserverless/2021-11-01/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/opensearchserverless/2021-11-01/paginators-1.json
 ${PYSITELIB}/botocore/data/opensearchserverless/2021-11-01/service-2.json
@@ -1425,6 +1480,9 @@ ${PYSITELIB}/botocore/data/partnercentral-channel/2024-03-18/endpoint-rule-set-1
 ${PYSITELIB}/botocore/data/partnercentral-channel/2024-03-18/paginators-1.json
 ${PYSITELIB}/botocore/data/partnercentral-channel/2024-03-18/service-2.json
 ${PYSITELIB}/botocore/data/partnercentral-channel/2024-03-18/waiters-2.json
+${PYSITELIB}/botocore/data/partnercentral-marketing/2026-05-31/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/partnercentral-marketing/2026-05-31/paginators-1.json
+${PYSITELIB}/botocore/data/partnercentral-marketing/2026-05-31/service-2.json
 ${PYSITELIB}/botocore/data/partnercentral-revenue-measurement/2022-07-26/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/partnercentral-revenue-measurement/2022-07-26/paginators-1.json
 ${PYSITELIB}/botocore/data/partnercentral-revenue-measurement/2022-07-26/service-2.json
@@ -1441,6 +1499,10 @@ ${PYSITELIB}/botocore/data/payment-cryptography/2021-09-14/endpoint-rule-set-1.j
 ${PYSITELIB}/botocore/data/payment-cryptography/2021-09-14/paginators-1.json
 ${PYSITELIB}/botocore/data/payment-cryptography/2021-09-14/service-2.json
 ${PYSITELIB}/botocore/data/payment-cryptography/2021-09-14/waiters-2.json
+${PYSITELIB}/botocore/data/payments/2026-09-23/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/payments/2026-09-23/paginators-1.json
+${PYSITELIB}/botocore/data/payments/2026-09-23/service-2.json
+${PYSITELIB}/botocore/data/payments/2026-09-23/waiters-2.json
 ${PYSITELIB}/botocore/data/pca-connector-ad/2018-05-10/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/pca-connector-ad/2018-05-10/paginators-1.json
 ${PYSITELIB}/botocore/data/pca-connector-ad/2018-05-10/service-2.json
@@ -1491,6 +1553,7 @@ ${PYSITELIB}/botocore/data/polly/2016-06-10/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/polly/2016-06-10/examples-1.json
 ${PYSITELIB}/botocore/data/polly/2016-06-10/paginators-1.json
 ${PYSITELIB}/botocore/data/polly/2016-06-10/service-2.json
+${PYSITELIB}/botocore/data/polly/2016-06-10/waiters-2.json
 ${PYSITELIB}/botocore/data/pricing-plan-manager/2025-08-05/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/pricing-plan-manager/2025-08-05/paginators-1.json
 ${PYSITELIB}/botocore/data/pricing-plan-manager/2025-08-05/service-2.json
@@ -1553,6 +1616,7 @@ ${PYSITELIB}/botocore/data/redshift-data/2019-12-20/service-2.json
 ${PYSITELIB}/botocore/data/redshift-serverless/2021-04-21/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/redshift-serverless/2021-04-21/paginators-1.json
 ${PYSITELIB}/botocore/data/redshift-serverless/2021-04-21/service-2.json
+${PYSITELIB}/botocore/data/redshift-serverless/2021-04-21/waiters-2.json
 ${PYSITELIB}/botocore/data/redshift/2012-12-01/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/redshift/2012-12-01/examples-1.json
 ${PYSITELIB}/botocore/data/redshift/2012-12-01/paginators-1.json
@@ -1676,9 +1740,15 @@ ${PYSITELIB}/botocore/data/sagemaker-featurestore-runtime/2020-07-01/endpoint-ru
 ${PYSITELIB}/botocore/data/sagemaker-featurestore-runtime/2020-07-01/examples-1.json
 ${PYSITELIB}/botocore/data/sagemaker-featurestore-runtime/2020-07-01/paginators-1.json
 ${PYSITELIB}/botocore/data/sagemaker-featurestore-runtime/2020-07-01/service-2.json
+${PYSITELIB}/botocore/data/sagemaker-gateway-runtime/2026-10-01/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/sagemaker-gateway-runtime/2026-10-01/paginators-1.json
+${PYSITELIB}/botocore/data/sagemaker-gateway-runtime/2026-10-01/service-2.json
 ${PYSITELIB}/botocore/data/sagemaker-geospatial/2020-05-27/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/sagemaker-geospatial/2020-05-27/paginators-1.json
 ${PYSITELIB}/botocore/data/sagemaker-geospatial/2020-05-27/service-2.json
+${PYSITELIB}/botocore/data/sagemaker-inference-router-runtime/2026-01-01/endpoint-rule-set-1.json
+${PYSITELIB}/botocore/data/sagemaker-inference-router-runtime/2026-01-01/paginators-1.json
+${PYSITELIB}/botocore/data/sagemaker-inference-router-runtime/2026-01-01/service-2.json
 ${PYSITELIB}/botocore/data/sagemaker-metrics/2022-09-30/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/sagemaker-metrics/2022-09-30/paginators-1.json
 ${PYSITELIB}/botocore/data/sagemaker-metrics/2022-09-30/service-2.json
@@ -1706,6 +1776,7 @@ ${PYSITELIB}/botocore/data/savingsplans/2019-06-28/service-2.json
 ${PYSITELIB}/botocore/data/scheduler/2021-06-30/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/scheduler/2021-06-30/paginators-1.json
 ${PYSITELIB}/botocore/data/scheduler/2021-06-30/service-2.json
+${PYSITELIB}/botocore/data/scheduler/2021-06-30/waiters-2.json
 ${PYSITELIB}/botocore/data/schemas/2019-12-02/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/schemas/2019-12-02/paginators-1.json
 ${PYSITELIB}/botocore/data/schemas/2019-12-02/service-2.json
@@ -1949,6 +2020,7 @@ ${PYSITELIB}/botocore/data/wellarchitected/2020-03-31/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/wellarchitected/2020-03-31/examples-1.json
 ${PYSITELIB}/botocore/data/wellarchitected/2020-03-31/paginators-1.json
 ${PYSITELIB}/botocore/data/wellarchitected/2020-03-31/service-2.json
+${PYSITELIB}/botocore/data/wellarchitected/2020-03-31/waiters-2.json
 ${PYSITELIB}/botocore/data/wickr/2024-02-01/endpoint-rule-set-1.json
 ${PYSITELIB}/botocore/data/wickr/2024-02-01/paginators-1.json
 ${PYSITELIB}/botocore/data/wickr/2024-02-01/service-2.json

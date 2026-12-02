@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.80 2026/11/13 05:27:38 adam Exp $
+$NetBSD: distinfo,v 1.81 2026/12/02 08:33:05 adam Exp $
 
-BLAKE2s (botocore-1.44.2.tar.gz) = 22ea58fa003c518c4cb3816713da7656974d5b469a6ba2b52e1f64013c63cd6e
-SHA512 (botocore-1.44.2.tar.gz) = f955c7dab25bfaa19c3791ef43ffba23a29deb9610eabecffc36c12aed5e308f5436b91e9eb8c698ad2dcef4f390649ffdae467deff296b253eaccf0dc156211
-Size (botocore-1.44.2.tar.gz) = 16642983 bytes
+BLAKE2s (botocore-1.44.17.tar.gz) = 217fa37a662366580a6ab1306510335c1321b7630997ad33c9e8bd4966017a5d
+SHA512 (botocore-1.44.17.tar.gz) = 00647d63439c294eb036b916356d5d2fc985aff9357089e9c4a5687d43357ee86305f8a4f9adafdcce6cd3a6a15633127728276b94db92dac65296ed8f87c8d5
+Size (botocore-1.44.17.tar.gz) = 17759524 bytes
