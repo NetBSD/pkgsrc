@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.68 2026/11/13 05:28:59 adam Exp $
+$NetBSD: distinfo,v 1.69 2026/12/02 08:35:27 adam Exp $
 
-BLAKE2s (boto3-1.44.2.tar.gz) = 8f2b238a37e85b217d53cb919de8e383a5d451b9df7cc17aace50e06002c33f5
-SHA512 (boto3-1.44.2.tar.gz) = 32abb5f641c0243f8458cabb9a8312bfcb648f947cad445c0ec39914fcaaffef4ff00ab3013b1885ba022ac79425b4c559d4f69cc5ced7f5b5555cc18fa63a9d
-Size (boto3-1.44.2.tar.gz) = 112796 bytes
+BLAKE2s (boto3-1.44.17.tar.gz) = 117edb74f138569dbba28e428c19c2dd0482443c445b178f36d29f062bf71323
+SHA512 (boto3-1.44.17.tar.gz) = a30df785f7c3e6983b589279b686eed6649a27869a300362f61a08641d7b9cd523ee2f5d7d1a59cc91701be7f4e41a3610339349d5fd030cb3aeacf80e8f0b9c
+Size (boto3-1.44.17.tar.gz) = 113616 bytes

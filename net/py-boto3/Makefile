@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.72 2026/11/13 05:28:59 adam Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/02 08:35:27 adam Exp $
 
-DISTNAME=	boto3-1.44.2
+DISTNAME=	boto3-1.44.17
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	net python
 MASTER_SITES=	${MASTER_SITE_PYPI:=b/boto3/}
