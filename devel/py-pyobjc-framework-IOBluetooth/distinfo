@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/11/03 09:24:45 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/02 12:50:46 adam Exp $
 
-BLAKE2s (pyobjc_framework_iobluetooth-13.0.tar.gz) = f1f48a512228ad73b8e74968a3dcaed403623648d79dd651b71f8fdcd6ceb42d
-SHA512 (pyobjc_framework_iobluetooth-13.0.tar.gz) = f15d7c2f2dd055155c70ab774a87da315afaaf63982ba47acb6618b343ff9e0df54727e4f3889a139da68fe958a11e18cfc4ef5386fe8baee55614b1930a38db
-Size (pyobjc_framework_iobluetooth-13.0.tar.gz) = 174423 bytes
+BLAKE2s (pyobjc_framework_iobluetooth-13.1.tar.gz) = 4d696b0b8257e4e49d474ca8e9bfa94bc9769febea718be14ce93aedb9ca3c48
+SHA512 (pyobjc_framework_iobluetooth-13.1.tar.gz) = 589297b644e21fe7c89334f18d72af3666c4ebceda05a5698628f8f900f7140336f0829e15727577622985cd449fb16794d528a597dfbf705928950997cfb292
+Size (pyobjc_framework_iobluetooth-13.1.tar.gz) = 174841 bytes

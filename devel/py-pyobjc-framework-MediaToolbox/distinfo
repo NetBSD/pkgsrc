@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:48 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:48 adam Exp $
 
-BLAKE2s (pyobjc_framework_mediatoolbox-13.0.tar.gz) = 77ea48ce08e0009c0c2b97f179089eff049a36f55a0dc73d4e3ed00ac0d2489c
-SHA512 (pyobjc_framework_mediatoolbox-13.0.tar.gz) = d9005fd71a39e807a1b5d10892cbe774bf4b5400d7411231b018f42eb96707dcb9f716fe495b41d953574c308f286a328c097b57c078afffc4608b5bf6028efe
-Size (pyobjc_framework_mediatoolbox-13.0.tar.gz) = 94585 bytes
+BLAKE2s (pyobjc_framework_mediatoolbox-13.1.tar.gz) = 6e4379bcff5df49b95e02288be009387fe1eb5a5d3abbe6d8debde47a5c76c4a
+SHA512 (pyobjc_framework_mediatoolbox-13.1.tar.gz) = fb0945bbc395b44d05b99bf03e9818e98be86e5ebd8398fafb6c5ab05b379834ec3e05c08f2cadd56b6c1029a02fa72317d82d5cd18666a6f8b126fa0a0c1b07
+Size (pyobjc_framework_mediatoolbox-13.1.tar.gz) = 95002 bytes

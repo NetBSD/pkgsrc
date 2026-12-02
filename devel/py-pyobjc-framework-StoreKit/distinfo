@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:54 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:54 adam Exp $
 
-BLAKE2s (pyobjc_framework_storekit-13.0.tar.gz) = 075f3ea95b2022bc2fc3b46c69eeffd279979c2713100a4b5fdde56ebf1b8027
-SHA512 (pyobjc_framework_storekit-13.0.tar.gz) = b53df7bf78fb719ae00fe0e51cdd736a39446e82414487e0f77f7cc30b2c25a2cd982ea95f7250cedc8ca6a86dd1aad308b195e6e6fca7ba55f79f3aa38b3c5a
-Size (pyobjc_framework_storekit-13.0.tar.gz) = 40823 bytes
+BLAKE2s (pyobjc_framework_storekit-13.1.tar.gz) = 0f285af133f70f7581067291dcbd573c0b73e67920597cec77dfefaf8afd734a
+SHA512 (pyobjc_framework_storekit-13.1.tar.gz) = 60c34935f193e4467f603e7e8fef9be9a142a3bcb56ab41e26f4e1121fb7c570860a09f8c8aeefe3265aa818fb7237aa4a93ecf0ac7e79c64181fc7df1147fa2
+Size (pyobjc_framework_storekit-13.1.tar.gz) = 41230 bytes

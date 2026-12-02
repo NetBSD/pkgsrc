@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/11/03 09:24:52 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/02 12:50:53 adam Exp $
 
-BLAKE2s (pyobjc_framework_sharedwithyou-13.0.tar.gz) = 84be415c8221bec1f3722362187984b93aaf33c2537e7fcefef702c0a1cf338b
-SHA512 (pyobjc_framework_sharedwithyou-13.0.tar.gz) = 56330d6d094b32a6a6c41d90af0458810e1fefcb6488e40c45ca7e15a734d12d6888caf6251912246a569501e14cf08677add0646529e5c547590154867ac299
-Size (pyobjc_framework_sharedwithyou-13.0.tar.gz) = 27918 bytes
+BLAKE2s (pyobjc_framework_sharedwithyou-13.1.tar.gz) = 11d31e5258826660f0734b11e793b5d01ff87d36e51ddb5d7d3b7ddbf4c97942
+SHA512 (pyobjc_framework_sharedwithyou-13.1.tar.gz) = 0cdbc2a0e31c03862ffe6abaacf0d42ee628270304e68ee2965cc1a35bc1c328b8a08f7a3f473d519da424b5c04ec3ae0281339f486b1fb360ea5327c4b50a4b
+Size (pyobjc_framework_sharedwithyou-13.1.tar.gz) = 29036 bytes

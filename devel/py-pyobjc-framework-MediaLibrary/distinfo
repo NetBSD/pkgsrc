@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:47 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:48 adam Exp $
 
-BLAKE2s (pyobjc_framework_medialibrary-13.0.tar.gz) = d30bd79c770c19f1bafe38972dd6f84ae9668f05ad4052027f9e14ba998279f7
-SHA512 (pyobjc_framework_medialibrary-13.0.tar.gz) = 2e724217bb5a4edf4d7ca428dbc916ca745dd3cb892710a58243a7d26a7df513fbf6ac911ecb0afef94373fbebea3ba3c7d9066d100b4af384acaf6068a2769c
-Size (pyobjc_framework_medialibrary-13.0.tar.gz) = 18517 bytes
+BLAKE2s (pyobjc_framework_medialibrary-13.1.tar.gz) = 23dc6026fe5ce28b98638bdd474a38d5f01546e1b8b77a7cf7b119a39e96bd1a
+SHA512 (pyobjc_framework_medialibrary-13.1.tar.gz) = 17e84b45b6fd6e098c097a60beefcf7fda601f8814cf1405d6d8aa26d8fd9c2339470d574b90ef71b42f7bcc8b6fc546b4ae2f6c5a5638c2d4be05a85d563013
+Size (pyobjc_framework_medialibrary-13.1.tar.gz) = 19040 bytes

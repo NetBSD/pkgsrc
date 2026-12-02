@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:43 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:44 adam Exp $
 
-BLAKE2s (pyobjc_framework_fileproviderui-13.0.tar.gz) = c56d5d7ed90330eeb98cc71dab0c8505cad8095bd67a17254327212e02f36326
-SHA512 (pyobjc_framework_fileproviderui-13.0.tar.gz) = 28cf212ed042cf2f4669b65dc80b008f6076e5827e73854ac6d094f0745ecd78701ff8e5ecf95d5a972b10bbe1d47ec5b144864673456b4875afab51307d2fbe
-Size (pyobjc_framework_fileproviderui-13.0.tar.gz) = 12758 bytes
+BLAKE2s (pyobjc_framework_fileproviderui-13.1.tar.gz) = 59b2cd6deb82af9f034b429338d890681171e96ed16dc42808066aaf8fc2f760
+SHA512 (pyobjc_framework_fileproviderui-13.1.tar.gz) = 68c4ed0f4abfbd6ec3b905898156ab826b6a5299146e93937770f573d61218879f780aca9b4201d9bbc79be1e19ffe5e3947405c25835b9c2d77599c7a64766c
+Size (pyobjc_framework_fileproviderui-13.1.tar.gz) = 13207 bytes

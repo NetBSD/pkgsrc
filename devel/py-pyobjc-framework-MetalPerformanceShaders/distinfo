@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:48 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:49 adam Exp $
 
-BLAKE2s (pyobjc_framework_metalperformanceshaders-13.0.tar.gz) = 3558f861a1c59f51bdc5202df58b6284d3d971316882bcb82dccab09aded6cc4
-SHA512 (pyobjc_framework_metalperformanceshaders-13.0.tar.gz) = da1f79b1523bc353c7b091d9555f9f04238e68ea793d891fc3f968b68fec53fb5e273442c271928a0d49f20f7f5e766ec43668c54ac5b84e9690df82ed0b6a82
-Size (pyobjc_framework_metalperformanceshaders-13.0.tar.gz) = 194204 bytes
+BLAKE2s (pyobjc_framework_metalperformanceshaders-13.1.tar.gz) = cb8c62998d7146decf5df1ff1fcfa5cd707c2a397ec6b10247740710f37ec14a
+SHA512 (pyobjc_framework_metalperformanceshaders-13.1.tar.gz) = b4010d918350680b6d722eb57c4eba3e21eb2b53ee9da332ae507617f08f0b4d3c77385db8d8d3e4f02fc4ef884c55882100a14586e7ddb443182ec1ca8bc948
+Size (pyobjc_framework_metalperformanceshaders-13.1.tar.gz) = 194602 bytes

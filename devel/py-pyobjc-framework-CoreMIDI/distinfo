@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:41 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:42 adam Exp $
 
-BLAKE2s (pyobjc_framework_coremidi-13.0.tar.gz) = 95576764904004c35285abc2281929c5aa6eccb882337321388695bc2ce846ca
-SHA512 (pyobjc_framework_coremidi-13.0.tar.gz) = bda4f73aa81370d01d473a5e88ee5453fcfa8f35db969180a0c627e257e398a77f95e121fdd2f0970062d12a2fb0324b8d0d88706ff8314e48745769b5922f26
-Size (pyobjc_framework_coremidi-13.0.tar.gz) = 63235 bytes
+BLAKE2s (pyobjc_framework_coremidi-13.1.tar.gz) = fcd2d6cfea0fa6cedb9037d34ebee43ef6f3265f039fd66498ed816f35ffa434
+SHA512 (pyobjc_framework_coremidi-13.1.tar.gz) = 530b252c914af85e552202d9cbcbd4a9ae17df553d528f8a322f53a0823852c748bd9892aad43eb72832ce552b210be98a873d88bfe610986e32145d17d9d668
+Size (pyobjc_framework_coremidi-13.1.tar.gz) = 63604 bytes

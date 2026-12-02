@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:49 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:50 adam Exp $
 
-BLAKE2s (pyobjc_framework_opendirectory-13.0.tar.gz) = 8ef35d228a2bd1a47bd120ec4bc6f0ac85e3b6ce75e2e77100719e83108a2338
-SHA512 (pyobjc_framework_opendirectory-13.0.tar.gz) = 582a6ba14afdbb33d789932493bf3475a0f5075153fb9460f61fdd37227b4913ff64f66a51f9e17f81ede6d61ea1c46101131cf7d29c5e4ec494f3957f476d69
-Size (pyobjc_framework_opendirectory-13.0.tar.gz) = 68879 bytes
+BLAKE2s (pyobjc_framework_opendirectory-13.1.tar.gz) = 5567ec8a12daf3d38d3e4eb988288cc15636ab1253c5bb769cdf03ab11d47433
+SHA512 (pyobjc_framework_opendirectory-13.1.tar.gz) = a8c1d6d178a60bf95c4631bca1090606d6a22b673033638819675d8a30e45ac1d458577c7542757494861f2e3cb915de0bc58e5986dc15088dccc2f34a2f22f8
+Size (pyobjc_framework_opendirectory-13.1.tar.gz) = 69260 bytes

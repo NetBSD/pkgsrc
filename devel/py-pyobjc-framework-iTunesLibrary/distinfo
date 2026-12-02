@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:46 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:46 adam Exp $
 
-BLAKE2s (pyobjc_framework_ituneslibrary-13.0.tar.gz) = 0405e781214e775310228ecbbc3691b6035bacbbf25337788e7d7d2f8122186e
-SHA512 (pyobjc_framework_ituneslibrary-13.0.tar.gz) = f7f31b8d8fc3187119a53a84dab7b7fc00d9c486f8e1f5bf5ca0df81499c3b41a91a4369da64401620f0ee5631568da3b4ee2353148d826095867d22d1b81025
-Size (pyobjc_framework_ituneslibrary-13.0.tar.gz) = 25000 bytes
+BLAKE2s (pyobjc_framework_ituneslibrary-13.1.tar.gz) = b2286209a14f162b8a081ca4941c2e83ac6c1bd04a594c3d6e18888ae4b558da
+SHA512 (pyobjc_framework_ituneslibrary-13.1.tar.gz) = a82748d4c7e459d23afa13e29cbf735ea816bb1a1b85106eeb729f86aaa67e016523aa0257d8169db351314e8e95b429f0e0a1ffb5f86a73036171e0b9c381bb
+Size (pyobjc_framework_ituneslibrary-13.1.tar.gz) = 25418 bytes

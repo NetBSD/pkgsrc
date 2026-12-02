@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:50 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:50 adam Exp $
 
-BLAKE2s (pyobjc_framework_oslog-13.0.tar.gz) = 0408adb58c100b4734aaa14343eaf9c80528c8740bdf54825b81748310ebe906
-SHA512 (pyobjc_framework_oslog-13.0.tar.gz) = 03fcc6429db2740e32acf5c9c75a0f33258f703f5b9a406abec315f535130efb3fdbc44c251002c7b4fd21220386c693ea15edb937eb03995ea76fd1185e2cb3
-Size (pyobjc_framework_oslog-13.0.tar.gz) = 22316 bytes
+BLAKE2s (pyobjc_framework_oslog-13.1.tar.gz) = 58d470292d888b4735b25bfeabd8d1d9f09886ed2a80082e0870fb583a5f2998
+SHA512 (pyobjc_framework_oslog-13.1.tar.gz) = bf5ec4dec1b187b44687914607e1d4904fb3a18ece7f3b51b4e999a4f5e8a60b333b096ef0fbadc4bb11e94c142602027179d031f27f89593725514eb793dbfc
+Size (pyobjc_framework_oslog-13.1.tar.gz) = 22705 bytes

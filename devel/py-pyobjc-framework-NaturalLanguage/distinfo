@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/11/03 09:24:49 adam Exp $
+$NetBSD: distinfo,v 1.21 2026/12/02 12:50:49 adam Exp $
 
-BLAKE2s (pyobjc_framework_naturallanguage-13.0.tar.gz) = d5ebd9dbd959e12c7cf504d94168bdcafe33e71cec410902c6d80f8ebf258fcf
-SHA512 (pyobjc_framework_naturallanguage-13.0.tar.gz) = f6c84f57679f93c9879bc925c4d726436759481ca01b8fbd643a065c7bf44ad2a276f4cd78ca84ed80f70e6e2306b226e0b837695b892056e9c1e86f18fa4db1
-Size (pyobjc_framework_naturallanguage-13.0.tar.gz) = 26290 bytes
+BLAKE2s (pyobjc_framework_naturallanguage-13.1.tar.gz) = aae7fb29f0c271b54b71408fd7554e77d4b29c1a9e559708ef25ca44b871ac94
+SHA512 (pyobjc_framework_naturallanguage-13.1.tar.gz) = 2aa4c04227fd7cc7011aa794a085a00fabb0367ac6927cfdc4215a923c485941cc6664bb0c8569d018ba474cfe1d51672926fff6b8c1e52bb9122d93d9474d80
+Size (pyobjc_framework_naturallanguage-13.1.tar.gz) = 26733 bytes

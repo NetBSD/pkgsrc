@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:45 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:45 adam Exp $
 
-BLAKE2s (pyobjc_framework_installerplugins-13.0.tar.gz) = 490b6556e3bb5ef479fc6a99c8967faba2f302d28c9881e5a3c00bd329544633
-SHA512 (pyobjc_framework_installerplugins-13.0.tar.gz) = e916d6286115f80ae79589d8ed002257776000f53992e07636d79aee85a24e65232b4833fe630bd3be07c7bd6df49aff174b3ac3a3d511efa631b94a970d4d8d
-Size (pyobjc_framework_installerplugins-13.0.tar.gz) = 25971 bytes
+BLAKE2s (pyobjc_framework_installerplugins-13.1.tar.gz) = 83d9c0a8ed734a6d7bb3cc3133251e4eebacd47fc74eb11769c2d561ddae301a
+SHA512 (pyobjc_framework_installerplugins-13.1.tar.gz) = 4df2938cad32549d8e4ce52f9269ec926aeba8bee0717b9c1cbeeca1101c316f8e4a371d119da688992da285c4a160a614b429967a9aaf9c616c2eb19414207f
+Size (pyobjc_framework_installerplugins-13.1.tar.gz) = 26427 bytes

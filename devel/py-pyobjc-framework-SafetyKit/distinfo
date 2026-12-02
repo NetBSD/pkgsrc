@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/11/03 09:24:51 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/02 12:50:52 adam Exp $
 
-BLAKE2s (pyobjc_framework_safetykit-13.0.tar.gz) = 34da9ba93a5c163b2154ed0fa6cc13d20be9d71025a7e74e2e70a5ae5c12ad2c
-SHA512 (pyobjc_framework_safetykit-13.0.tar.gz) = eb1bdbeecf692240b99d8674b3d1bfffce1d65dddf569017e2364bab95ff0670318e6c3b61ea4b553db0eb29d1e0e2e47d0e3e2c7a4023653638a806337dad74
-Size (pyobjc_framework_safetykit-13.0.tar.gz) = 21050 bytes
+BLAKE2s (pyobjc_framework_safetykit-13.1.tar.gz) = 88dde7542c4c8a576c4766dcf8a68553bcd1022d9255539f4496da5dce8f6fb6
+SHA512 (pyobjc_framework_safetykit-13.1.tar.gz) = afccffe3b03a9eb76a9cb4f910443fb467fb1a60bfc54556c9959d7a5567f2cfd158db724074d3d0eb9da3a9d1c7a3a76aace7655b36b259ef638b1bfd84fd54
+Size (pyobjc_framework_safetykit-13.1.tar.gz) = 21426 bytes

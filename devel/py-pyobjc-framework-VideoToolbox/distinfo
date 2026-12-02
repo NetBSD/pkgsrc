@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:55 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:55 adam Exp $
 
-BLAKE2s (pyobjc_framework_videotoolbox-13.0.tar.gz) = d24d95e68635f3aa22af0ae8c143e6199ee84488838f15e77c23b39850202006
-SHA512 (pyobjc_framework_videotoolbox-13.0.tar.gz) = 3702ecc2a0bc4b19f4ea4bc36a3e52372464992b71d8e689ebf0e190464d837f8dc0951abd7b968e5169e8a26a97184c4cf2e6301ca12cc6a3305b250dba4aa5
-Size (pyobjc_framework_videotoolbox-13.0.tar.gz) = 64958 bytes
+BLAKE2s (pyobjc_framework_videotoolbox-13.1.tar.gz) = a7662039c14ab2a322edb2902e93945b51d6cac9ce9d4c670ed4d62d7ab645e4
+SHA512 (pyobjc_framework_videotoolbox-13.1.tar.gz) = 5996afe18f6208f4f4990dbb702cb0dd6221bdd470a819c18302ddbd27e76ddb5ab3c10359c32ad9aa9c59b4d4e5ef242d66940732f153874d21fc90ba329e7a
+Size (pyobjc_framework_videotoolbox-13.1.tar.gz) = 65489 bytes

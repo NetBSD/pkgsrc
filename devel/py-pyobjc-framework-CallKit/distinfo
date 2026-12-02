@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:39 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:40 adam Exp $
 
-BLAKE2s (pyobjc_framework_callkit-13.0.tar.gz) = ab9491f0490b56b62640f9fb16bda0ed9b67ca8f3e946c5a1b060daaea8c699e
-SHA512 (pyobjc_framework_callkit-13.0.tar.gz) = 375f73893a6bc8b54cc2794adc049df9028d06c31bef60f77ae85e973785fb3db67813e1ccb25955c8b8f7f69c5aa4fc80be4c60f924ee8f6ccd28426665553a
-Size (pyobjc_framework_callkit-13.0.tar.gz) = 32643 bytes
+BLAKE2s (pyobjc_framework_callkit-13.1.tar.gz) = 40c4dcb79ac2a0d9a8e63260848d22ac74f0edfc305fc934167d795ba8f423d6
+SHA512 (pyobjc_framework_callkit-13.1.tar.gz) = 27e35712f46a009ea61d96b95acefcb172c98f8394ce03c1a854f0817eae256899ab499ec3e45428ec5f90f78de8b9c5d0767cf6e609ff72da961d366662fb6a
+Size (pyobjc_framework_callkit-13.1.tar.gz) = 33057 bytes

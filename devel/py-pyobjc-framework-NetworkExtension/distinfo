@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:49 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:50 adam Exp $
 
-BLAKE2s (pyobjc_framework_networkextension-13.0.tar.gz) = fefeb29630358afad02bd9c8907aa2952e28250eed16a798fb4aaffdb4b3e1ae
-SHA512 (pyobjc_framework_networkextension-13.0.tar.gz) = 550c930d2041b7a7517180616bcf7a24f56721b6f92ecd230c9228123536439dab50b60165f029c1c7cb73c1b2f30b05a073359956261b194d7b3563c2478d4c
-Size (pyobjc_framework_networkextension-13.0.tar.gz) = 81107 bytes
+BLAKE2s (pyobjc_framework_networkextension-13.1.tar.gz) = dd845cf008ac1c5f90995ba3e3d6f0444d618c0311e74443ae3e19fc025aa0a7
+SHA512 (pyobjc_framework_networkextension-13.1.tar.gz) = 9952e352af3c3b2e18ae5f7b9f07d6d09bf3b05181e303d10abc12dfdf59ed05390faff816bc4edc32ec861b074d190b9accc678989a541100346ce1961a94ab
+Size (pyobjc_framework_networkextension-13.1.tar.gz) = 81608 bytes

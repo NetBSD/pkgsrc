@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:51 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:52 adam Exp $
 
-BLAKE2s (pyobjc_framework_safariservices-13.0.tar.gz) = fc8216daca09a9e20309601bed958ceee666b4b9a065ff9f68230953d16963c9
-SHA512 (pyobjc_framework_safariservices-13.0.tar.gz) = 10cd43218f681676e9afb5668ea9992c761a44926d0171cea8145ab5e67014e1fbc8a56e9dfc6d4a5bae845bd12314d96ebcea4b825bec8c67470a56a4832d05
-Size (pyobjc_framework_safariservices-13.0.tar.gz) = 27664 bytes
+BLAKE2s (pyobjc_framework_safariservices-13.1.tar.gz) = c780310380d8a9c72f9c5f678d03aca5f12de36a2551cc1d84aeef0616fc81f6
+SHA512 (pyobjc_framework_safariservices-13.1.tar.gz) = 85fc493dab3f5f4684540190b5580b0face3b759f93380770dbad4353bb0c7051329569ed3f0365ac597378323decf0ebc918130ff233cf56f330c620d4a6739
+Size (pyobjc_framework_safariservices-13.1.tar.gz) = 28077 bytes

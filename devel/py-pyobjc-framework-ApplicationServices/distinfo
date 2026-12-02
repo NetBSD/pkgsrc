@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:37 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:38 adam Exp $
 
-BLAKE2s (pyobjc_framework_applicationservices-13.0.tar.gz) = 50e5bad992e2512909f9a06dd497789f90615874e84933601a1d5236229f9324
-SHA512 (pyobjc_framework_applicationservices-13.0.tar.gz) = 6aaa4124c4fa64007124c8615f96ad4d744d8ae4e233d93d531365b79ce3b4632219e66536057ff7fe7b0af1681f64c0223d023958235f396cacc481fb6d38f7
-Size (pyobjc_framework_applicationservices-13.0.tar.gz) = 108163 bytes
+BLAKE2s (pyobjc_framework_applicationservices-13.1.tar.gz) = 6f09fca3f5fae6b5aee8c6e98ec1189daf95d4599cf7e53179b43dd9666ad272
+SHA512 (pyobjc_framework_applicationservices-13.1.tar.gz) = e0d6a3953d3d9370af9c7ff321c32d2b2999ba45e53a1135e0d600b589fae28e8988acdbab17ad8ddffd7d2e678ce5cdc3b6890ce760b46578a3dca54f947097
+Size (pyobjc_framework_applicationservices-13.1.tar.gz) = 108713 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:52 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:52 adam Exp $
 
-BLAKE2s (pyobjc_framework_screentime-13.0.tar.gz) = c4dff1e019195a9e4b69fbb84ac487ce67f2b03985b064d5d9e3bdef1adf3394
-SHA512 (pyobjc_framework_screentime-13.0.tar.gz) = 59c62a85c87d69ead628954687661d296a34794a94c94738ebc1ccb4de3302d8059f8b22e2d56b3525cf843dfbc13a7b1328bac91349807b547b2896cb02bfbf
-Size (pyobjc_framework_screentime-13.0.tar.gz) = 13996 bytes
+BLAKE2s (pyobjc_framework_screentime-13.1.tar.gz) = ac162f4e1e662688536b2ed7dbec22185201ce51bb896fdd48c60cbb2383eeeb
+SHA512 (pyobjc_framework_screentime-13.1.tar.gz) = 51d3f463d3ecaed44c9477228c38e07231439747a90060922cd863c10450b3b19440583b3c63f34133860d9da0f348a30a121bb0e8e3f843fca2a36994ddfae0
+Size (pyobjc_framework_screentime-13.1.tar.gz) = 14427 bytes

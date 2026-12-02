@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/11/03 09:24:51 adam Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/02 12:50:51 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -25,7 +25,6 @@ ${PYSITELIB}/Quartz/CoreVideo/__init__.pyo
 ${PYSITELIB}/Quartz/CoreVideo/_metadata.py
 ${PYSITELIB}/Quartz/CoreVideo/_metadata.pyc
 ${PYSITELIB}/Quartz/CoreVideo/_metadata.pyo
-${PYSITELIB}/Quartz/ImageIO/PyObjCOverrides.bridgesupport
 ${PYSITELIB}/Quartz/ImageIO/__init__.py
 ${PYSITELIB}/Quartz/ImageIO/__init__.pyc
 ${PYSITELIB}/Quartz/ImageIO/__init__.pyo

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:47 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:47 adam Exp $
 
-BLAKE2s (pyobjc_framework_mailkit-13.0.tar.gz) = 539b6b9d14bebcaa8d9b0ee75072a122fe997c8337294ba4039ff98682151655
-SHA512 (pyobjc_framework_mailkit-13.0.tar.gz) = c0316ed4c369d21796ec150604675fd648d64618efda7ce9cd9ffb78a673eb5a2ae86d47ce928ac1ca57f437b84ad06f63700a64d3e86432d7f925a3443334a2
-Size (pyobjc_framework_mailkit-13.0.tar.gz) = 23830 bytes
+BLAKE2s (pyobjc_framework_mailkit-13.1.tar.gz) = 95d80a6d22e697b64af9504a4efb17b0848528e0e1b79bdc3948e30bb62fa789
+SHA512 (pyobjc_framework_mailkit-13.1.tar.gz) = 2d020cc15628621d025bc7dbb56a1b49d7235c03d19c1fa07166e7808966eec2f8058537a11207f28720fe0eac05c396f0ce76459f38e519c976de2402f4d2d9
+Size (pyobjc_framework_mailkit-13.1.tar.gz) = 24242 bytes

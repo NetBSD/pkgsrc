@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:42 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:43 adam Exp $
 
-BLAKE2s (pyobjc_framework_datadetection-13.0.tar.gz) = 95d56a2daf4639c36345a2d98db51db17b3514d20283b0f5516de74b88938efd
-SHA512 (pyobjc_framework_datadetection-13.0.tar.gz) = ce9ce35079d73081f4814d51f65fda6a81367b9c824b57f45d1a66cb239caecbdef1e4aa87791ba2fccf9608e6940963527bc82565b754ea11f907a3595a58ba
-Size (pyobjc_framework_datadetection-13.0.tar.gz) = 12669 bytes
+BLAKE2s (pyobjc_framework_datadetection-13.1.tar.gz) = 1e60c6224f1356fac1c3da58fb85c807350fcba90999beb3990e17f06589e18a
+SHA512 (pyobjc_framework_datadetection-13.1.tar.gz) = 3096ce011a7f47634bed17416828f2bb262ae04f9132a788578a5950e72037b68ecfb31a4b0057c4be7a86d77dbbfdb154231d7fee3cf24a93e8259c2b264ec2
+Size (pyobjc_framework_datadetection-13.1.tar.gz) = 13181 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:50 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:51 adam Exp $
 
-BLAKE2s (pyobjc_framework_preferencepanes-13.0.tar.gz) = 6ab91eaf1a3ece126a01e56ba44051fa0f362d11fce885baf87f1eac931ec535
-SHA512 (pyobjc_framework_preferencepanes-13.0.tar.gz) = 47c107a2d33d8edb8d4af7429ba0a766513b2fb4e47e9d2c2ae4ce57053d8ec5440c4f7fb4e4d200b81d6983c56c508edb94f7057e65a5f4d0603a33653d4255
-Size (pyobjc_framework_preferencepanes-13.0.tar.gz) = 24903 bytes
+BLAKE2s (pyobjc_framework_preferencepanes-13.1.tar.gz) = e4c04db1ea4d7969e2c697f01889b2ea4f29d7dbef2c1f464b5735cf6ca51f04
+SHA512 (pyobjc_framework_preferencepanes-13.1.tar.gz) = 8fcafccfdf0885135575554f2269e57e7a275c4b07946e5e8b1d40359139f7905b4a636726617f8a19996ba950d08f91740a95c26189e28a4d52eb11fb212e4b
+Size (pyobjc_framework_preferencepanes-13.1.tar.gz) = 25342 bytes

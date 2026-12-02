@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:42 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:43 adam Exp $
 
-BLAKE2s (pyobjc_framework_discrecordingui-13.0.tar.gz) = 96f82765f0b2c5e5467ab5214fa3979457e858029d898de1723e9627e5e4a77d
-SHA512 (pyobjc_framework_discrecordingui-13.0.tar.gz) = 83d513573bb50a9ebc38fd54a7f3bab4dcc761ba09e500d30fb679fd435431f7f6ad9519f6f2c1921280b76914736bccbca4d13570832d5f313a7bf84eb515a4
-Size (pyobjc_framework_discrecordingui-13.0.tar.gz) = 19288 bytes
+BLAKE2s (pyobjc_framework_discrecordingui-13.1.tar.gz) = 17fc5abcb41b4323c10c476ff758ec4d258119b2e5c09e552f241c56f496cf3d
+SHA512 (pyobjc_framework_discrecordingui-13.1.tar.gz) = a039eb52ea91d420ddba92b6f96b48c8a9c71f1d2e9fc8a6f4223b534d38bcde9deef9eb99fe56fa6a62cc99fa7c5e3a5f1911bfb26e964187c1d0fd65eb4a52
+Size (pyobjc_framework_discrecordingui-13.1.tar.gz) = 19746 bytes

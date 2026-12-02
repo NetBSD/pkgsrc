@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:38 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:38 adam Exp $
 
-BLAKE2s (pyobjc_framework_audiovideobridging-13.0.tar.gz) = 09d6537848d133b99121456a62e240fb5159e275647d363cba683945a8864aeb
-SHA512 (pyobjc_framework_audiovideobridging-13.0.tar.gz) = f39cf119547584c2c2846f30913d9d2160a4f95f98134a70319746ac27286b8261bcdb4e4b517d6e4783c52f285fb462cc8a75a2ac71f255086e59879df88c11
-Size (pyobjc_framework_audiovideobridging-13.0.tar.gz) = 44121 bytes
+BLAKE2s (pyobjc_framework_audiovideobridging-13.1.tar.gz) = d08157c51e1a4deb41ce74c9ac8ab381dfb51689bc2c5947b17fca46ec28f263
+SHA512 (pyobjc_framework_audiovideobridging-13.1.tar.gz) = 6ee514578af2ddee406dfe0f3d3c0538afb80fa8b6f1f8368da259b87897e4fcce8ee8bd27f434c2e15794e4bb554ff90ce2d8b32a84b902638ba389e09ea42b
+Size (pyobjc_framework_audiovideobridging-13.1.tar.gz) = 44506 bytes

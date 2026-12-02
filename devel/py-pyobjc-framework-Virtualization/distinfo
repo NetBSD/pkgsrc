@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:55 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:55 adam Exp $
 
-BLAKE2s (pyobjc_framework_virtualization-13.0.tar.gz) = b709e1c778c9434f632e8d08f20c3068985f34ab00b05a00ef6f73b956f93e6b
-SHA512 (pyobjc_framework_virtualization-13.0.tar.gz) = d21cfd26d297f243a8addf535b0cb08c06a5c961b993d75de4855e54bbf385f30b45708580af2c4c7c2623ffa6be59ae3fbd84211d062624281109d8c48b6811
-Size (pyobjc_framework_virtualization-13.0.tar.gz) = 58909 bytes
+BLAKE2s (pyobjc_framework_virtualization-13.1.tar.gz) = c98236c9589beaaca0ff8794d52b1203592eacceb3663fc214c4748f28597213
+SHA512 (pyobjc_framework_virtualization-13.1.tar.gz) = 18b86ed824975f5a73a4d79955f3b3fbd0933bb9105ff279a8108c256752c4c5fcc793c4f7fdd3d570449ab7a11026eb6bff7c504b3190c36b607fc6bfa2b022
+Size (pyobjc_framework_virtualization-13.1.tar.gz) = 59674 bytes

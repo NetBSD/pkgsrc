@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:42 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:42 adam Exp $
 
-BLAKE2s (pyobjc_framework_coretext-13.0.tar.gz) = aa668de3b22e54988308d32dc67d6fc60a6fc932d31863f338630a93c94caea2
-SHA512 (pyobjc_framework_coretext-13.0.tar.gz) = 94ce80d538deccf5c23b227e88d44ef78247d824e2692e861b91355dbf01883871f592deceec55388f867e266b9d9c50e591cb39f07b2ba9e871494867f43e95
-Size (pyobjc_framework_coretext-13.0.tar.gz) = 97797 bytes
+BLAKE2s (pyobjc_framework_coretext-13.1.tar.gz) = 8f6aabbbf20c0d0ecdf13a649c3ef6bd5801d281efa583d1858e01978594d756
+SHA512 (pyobjc_framework_coretext-13.1.tar.gz) = 6f2ab0875f378dcbb5a10f800ed09b46b439773e0f63cf9159022c9cc17c25517673a6347523c1f2386589c1a9a4b0fa32d96636b089bc27248c455bbb33ae34
+Size (pyobjc_framework_coretext-13.1.tar.gz) = 98143 bytes

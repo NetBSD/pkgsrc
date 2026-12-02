@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:54 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:55 adam Exp $
 
-BLAKE2s (pyobjc_framework_uniformtypeidentifiers-13.0.tar.gz) = 3f9a506006957a2c3134ef24695a5bc5bfa4a1fe38f3240c84b8af3e812ed746
-SHA512 (pyobjc_framework_uniformtypeidentifiers-13.0.tar.gz) = e837c390bd5b1568eb1dc8584d762fa89de8884ccfab5536d27ca1277aeef5306dc46347a1b65f546f7c077dbecb1d0754248dfc1c2a340ca3724f3aa93a8846
-Size (pyobjc_framework_uniformtypeidentifiers-13.0.tar.gz) = 20694 bytes
+BLAKE2s (pyobjc_framework_uniformtypeidentifiers-13.1.tar.gz) = a1d14b3ca74b46e9b3c5f8b8d1a7a490dca8f332efde71e647dbc73225699b04
+SHA512 (pyobjc_framework_uniformtypeidentifiers-13.1.tar.gz) = fa3c3013eef92672d26be7da472638a505e9b09283cfe47639f8227560952286b70e45c7856eaf3a4d4fae73725619979b6cf525db3080fa28034cab5f80124c
+Size (pyobjc_framework_uniformtypeidentifiers-13.1.tar.gz) = 21123 bytes

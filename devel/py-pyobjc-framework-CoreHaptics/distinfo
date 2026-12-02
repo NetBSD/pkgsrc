@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:40 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:41 adam Exp $
 
-BLAKE2s (pyobjc_framework_corehaptics-13.0.tar.gz) = 3cc06821784ec6f7c62863ce1b5e95263069a9b1a2b8393fbf8f0fe97c6e757c
-SHA512 (pyobjc_framework_corehaptics-13.0.tar.gz) = 0ed4621f4f58fb8175367a49c31c0925b87e6b7012eee4ffa70777ad3e25066ab886b72d8c0f4ccf8a15f14ea9acea35a72290c91069a7760a5946126caa544e
-Size (pyobjc_framework_corehaptics-13.0.tar.gz) = 24719 bytes
+BLAKE2s (pyobjc_framework_corehaptics-13.1.tar.gz) = 92a52a6a86f2e6babbd66434c3965042c38fc40c63031a8ee5838e880886ef35
+SHA512 (pyobjc_framework_corehaptics-13.1.tar.gz) = 3280502c1ae7a55db538a8a217465aaadf66e44c797a2ec5094ca7e61edfeae7ab8ac5ba537432924ff73a5fb638034e497be5852ae05b5b90827627878e7416
+Size (pyobjc_framework_corehaptics-13.1.tar.gz) = 25155 bytes

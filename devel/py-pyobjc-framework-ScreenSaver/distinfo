@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:51 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:52 adam Exp $
 
-BLAKE2s (pyobjc_framework_screensaver-13.0.tar.gz) = 547d3feb1ede3245437eb48cdcd8a96ecbb2243a2bf0426a54cc3a793947d4c9
-SHA512 (pyobjc_framework_screensaver-13.0.tar.gz) = 61dd4caeffe90c0fe8117fb94439c9cbaf9c3f09d85d3d36ac95f9cd4369717d00ec8cc85a255f04a03284bcb1e54893458f06ae8e7eea64a26495d9d81ae4f0
-Size (pyobjc_framework_screensaver-13.0.tar.gz) = 22854 bytes
+BLAKE2s (pyobjc_framework_screensaver-13.1.tar.gz) = f1d0d2910bc036410ee49b64da64ea55f9bdeef36833a950ce96ffe7995277b3
+SHA512 (pyobjc_framework_screensaver-13.1.tar.gz) = 9b6120626527deeb8953c8d02bd614106f8c0203aeef4762934db96aa771b63f553e5aceb33943312e30fdf934361afc58d424bb8349fa17def0eb81dde2d870
+Size (pyobjc_framework_screensaver-13.1.tar.gz) = 23232 bytes

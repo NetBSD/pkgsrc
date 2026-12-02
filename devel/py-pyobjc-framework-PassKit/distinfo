@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:50 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:50 adam Exp $
 
-BLAKE2s (pyobjc_framework_passkit-13.0.tar.gz) = fdee6473e5b4edcf7e076c8098ccde0d1f7c22a9d371422ba03ea2e78e32f497
-SHA512 (pyobjc_framework_passkit-13.0.tar.gz) = 8204ee33a6e4f98853f717d9a7f6d8efd203861d045e1c291570a39a219a1d2bdc1c653efce83981f4a27ccc2305b2e190533632b548d1e994bbd588cc4e45d1
-Size (pyobjc_framework_passkit-13.0.tar.gz) = 69158 bytes
+BLAKE2s (pyobjc_framework_passkit-13.1.tar.gz) = 2ce768256727757f8ea90a38ee53871c094a9e8a7c715520f2270b27947fceb9
+SHA512 (pyobjc_framework_passkit-13.1.tar.gz) = 5b0448369a0cca0f30b811ad22fadd1174728224a0f5ce48a7723146bb3765cc8ab53de8d1f9a0a73e04be04f3b0ff7c26817f49df4503d46610e8619308403c
+Size (pyobjc_framework_passkit-13.1.tar.gz) = 69492 bytes

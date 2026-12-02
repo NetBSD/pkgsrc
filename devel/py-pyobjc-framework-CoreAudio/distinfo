@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/11/03 09:24:40 adam Exp $
+$NetBSD: distinfo,v 1.21 2026/12/02 12:50:41 adam Exp $
 
-BLAKE2s (pyobjc_framework_coreaudio-13.0.tar.gz) = fc4df24dcaf325b6b38c2b51b34779cc07c8e3ca2c38c46db63cd275f67ff632
-SHA512 (pyobjc_framework_coreaudio-13.0.tar.gz) = f551d8ef2702c4e58447360fe0b2e70553cad543d320b0ecf874564155fde9b003cbb59cfdeffccb95275dc720854d510269ac0c9597a07766e58446e85b483c
-Size (pyobjc_framework_coreaudio-13.0.tar.gz) = 80684 bytes
+BLAKE2s (pyobjc_framework_coreaudio-13.1.tar.gz) = 737a08a60d21ae23bf4b8c5d7a4efab2caec5749f77e8816f5cecf6e97980a96
+SHA512 (pyobjc_framework_coreaudio-13.1.tar.gz) = 56791f1a0b4f7d2f6e5631d8388e77fbf3fbbd97936abfef373604df0d8cdbc865f30dfc074bdab8a2f0831c9e1f3672bc2fd350992a689a1e9d17057cdc5605
+Size (pyobjc_framework_coreaudio-13.1.tar.gz) = 81122 bytes

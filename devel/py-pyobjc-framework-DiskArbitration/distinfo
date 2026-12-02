@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:43 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:43 adam Exp $
 
-BLAKE2s (pyobjc_framework_diskarbitration-13.0.tar.gz) = 92f6116827d9b4db4f0bb811f26cb2c4d41922e2b272c44de707bb7886c5f845
-SHA512 (pyobjc_framework_diskarbitration-13.0.tar.gz) = 4ad735e7bd2947682748766eed92b5bedbba94623da5ed00f8d60c98b9e9af95eb490a1e0e65369ff12a3b3dd96cc426aacec3912febbf60f0685ec9467648ec
-Size (pyobjc_framework_diskarbitration-13.0.tar.gz) = 17698 bytes
+BLAKE2s (pyobjc_framework_diskarbitration-13.1.tar.gz) = dd0a8f4dca63e20d27a7b8abcdbf10123d5586b91fc3fa5a601368fb41d3f176
+SHA512 (pyobjc_framework_diskarbitration-13.1.tar.gz) = d686e222611d8ae61c78cfd70cfca972cb17ea1975dfc5bb34c1765c61706dff26e1ac53459ee4f91e0962617b7e9bf27a64c29036900a2633e7c4af90497151
+Size (pyobjc_framework_diskarbitration-13.1.tar.gz) = 18161 bytes

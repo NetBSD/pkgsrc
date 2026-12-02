@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:50 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:50 adam Exp $
 
-BLAKE2s (pyobjc_framework_pencilkit-13.0.tar.gz) = db92ef16e2f7fdb5b2a9e71420feee58dccf3ed4b5e74477134b37ddc3525a7d
-SHA512 (pyobjc_framework_pencilkit-13.0.tar.gz) = 999e8b40e6275d18c9b9e57059e50147ffe5c000a54163856bf85917a2f12c15f24ca289c00dd4ab4f11d6a931a74410e755298d9f829eb0b3e6c392eef3a5fa
-Size (pyobjc_framework_pencilkit-13.0.tar.gz) = 21533 bytes
+BLAKE2s (pyobjc_framework_pencilkit-13.1.tar.gz) = 2295442f7fccb521d72965446d6571a227d472e45a2673bc5119e08088f5d625
+SHA512 (pyobjc_framework_pencilkit-13.1.tar.gz) = dbbb3696935604b3789ce5e4c9d96581676b8770c59fb12afceffa63eaab81806be3410ce596438600de98620a499a77b9b669e7c969237c467a2047841b8bf0
+Size (pyobjc_framework_pencilkit-13.1.tar.gz) = 21901 bytes

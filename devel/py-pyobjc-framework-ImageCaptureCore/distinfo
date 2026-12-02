@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:44 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:45 adam Exp $
 
-BLAKE2s (pyobjc_framework_imagecapturecore-13.0.tar.gz) = 6bf1eee906be38e4588488ce37d99a8fdfa6bfba9b29df3c06472c89ff47b005
-SHA512 (pyobjc_framework_imagecapturecore-13.0.tar.gz) = a821520bdc4b90a9ea5d355551c296076797e94c0fe2df607ca38fdb9eb3630b5571482e2a37d748af8f3ea426c14fd79ab5afbf45a9da72d2601d74d6ffb12c
-Size (pyobjc_framework_imagecapturecore-13.0.tar.gz) = 53054 bytes
+BLAKE2s (pyobjc_framework_imagecapturecore-13.1.tar.gz) = 932c76434b2539713e57824f859c250b035af82b66c7512359be5805a612b016
+SHA512 (pyobjc_framework_imagecapturecore-13.1.tar.gz) = f9eb4c3542d8a507718d8b91d651720bd23e57e33d39ee12b61251465a274771b4108f8e8f0824d0cc503e9263c648c10cd727438b0b2f13d67e782d0b4e398f
+Size (pyobjc_framework_imagecapturecore-13.1.tar.gz) = 53424 bytes

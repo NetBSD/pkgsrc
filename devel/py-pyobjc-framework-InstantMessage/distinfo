@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:45 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:45 adam Exp $
 
-BLAKE2s (pyobjc_framework_instantmessage-13.0.tar.gz) = 32a600ee772989e49a91e38d9c9e99062405468027d07b6e8b496cd0b0fa78ed
-SHA512 (pyobjc_framework_instantmessage-13.0.tar.gz) = 4a0f84d3121acbce7c9fa5421a7750cbac0dc5aaf31c52306d5cffc79930aa3f82bb877f400dce698b7a05a98cd325a7578a1b572c4c3330e66f73141a620257
-Size (pyobjc_framework_instantmessage-13.0.tar.gz) = 33975 bytes
+BLAKE2s (pyobjc_framework_instantmessage-13.1.tar.gz) = cb45bc4847721fd2a69ca18da10a6a203860c9972bb59a3aa7764bb9f69b3456
+SHA512 (pyobjc_framework_instantmessage-13.1.tar.gz) = 3d89d3a3085c902205dac4123919dc6ff332cf493e1bff1f5e85e91f384da1dfe80ad278cb72439ad8a8a610b19f5d18939ab3d4995fadb1c809a8a1770c770f
+Size (pyobjc_framework_instantmessage-13.1.tar.gz) = 34456 bytes

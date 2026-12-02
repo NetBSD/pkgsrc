@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:38 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:39 adam Exp $
 
-BLAKE2s (pyobjc_framework_avkit-13.0.tar.gz) = ef7919bd22ff7953e0f3d237d3060ca8612e6dd4a52d37efc3aeff31ef1cacc9
-SHA512 (pyobjc_framework_avkit-13.0.tar.gz) = ddac97d87b6f2d0f0e344c03dda7666377de1773462beaab68ea25283c4ee2f4aa927851c3cd41993c2afe1467b4b285e4de6e032ee673fe52451ef811fbc48a
-Size (pyobjc_framework_avkit-13.0.tar.gz) = 33403 bytes
+BLAKE2s (pyobjc_framework_avkit-13.1.tar.gz) = 8aa8f5878c3921d985f6b68ab58e0bd31cf86bde4bb3760eef422e28b483a05d
+SHA512 (pyobjc_framework_avkit-13.1.tar.gz) = d0ac00d6cdf541296565dc4d085249d0e8cc8697b8084ce7935a3c08b0943879667d63dd89e83c45cb871e94602ff06ee92cd7b06d48d1a10788c930fe6638e3
+Size (pyobjc_framework_avkit-13.1.tar.gz) = 33767 bytes

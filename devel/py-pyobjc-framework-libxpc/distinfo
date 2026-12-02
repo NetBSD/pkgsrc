@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/11/03 09:24:46 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/02 12:50:47 adam Exp $
 
-BLAKE2s (pyobjc_framework_libxpc-13.0.tar.gz) = b128e09ac9809b8b96d6ad44a6faffcd8ee455be405deef1c64cc59ff5b1851f
-SHA512 (pyobjc_framework_libxpc-13.0.tar.gz) = b174bc3f49a4661120c1bf242d480b7e397d6200af15550d3f5f419d69f1347c0ba2eb76722fd1674ea86b272fd4f766b22857a95696b739608e1348d17839fb
-Size (pyobjc_framework_libxpc-13.0.tar.gz) = 38041 bytes
+BLAKE2s (pyobjc_framework_libxpc-13.1.tar.gz) = a96c1c9f90208aa981eb7659f56ab2d43c875b70a4081a78db57d65463acc3b8
+SHA512 (pyobjc_framework_libxpc-13.1.tar.gz) = bdd80c0e02055748f978f11fcafa4b40f988a3ee3173957a79254dae6b85ead31274fa99ec29e79ec971e960ac2d40b0afed459a14723c46f58cec0828a902ff
+Size (pyobjc_framework_libxpc-13.1.tar.gz) = 38435 bytes

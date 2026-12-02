@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:39 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:39 adam Exp $
 
-BLAKE2s (pyobjc_framework_businesschat-13.0.tar.gz) = 50353f7fe46dc29b48e0b2541afc080221da2271169b14597d5583f613f4ac9f
-SHA512 (pyobjc_framework_businesschat-13.0.tar.gz) = a2b7345e225393d39de87c9fed0505c99054496bb39e60f6147f5aab3a05386e0c9cbba4ece3bc08ae8c8bcb7973ee1177b3457d6256a93b6d949c314b228a6f
-Size (pyobjc_framework_businesschat-13.0.tar.gz) = 12322 bytes
+BLAKE2s (pyobjc_framework_businesschat-13.1.tar.gz) = 94729c7888c5a19a1961547cc12cb83e9605f485d00887ef3d681963b5cd7125
+SHA512 (pyobjc_framework_businesschat-13.1.tar.gz) = 880566832e030796a67964ef5d4e24fbcfe1263b6e058e622ab4868df160811314dba5f8e3f482ac7dc97e9010d725b52c4aea4bfbf8fa0502ae05a4716c5bdc
+Size (pyobjc_framework_businesschat-13.1.tar.gz) = 12734 bytes

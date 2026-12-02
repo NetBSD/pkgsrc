@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:55 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:55 adam Exp $
 
-BLAKE2s (pyobjc_framework_videosubscriberaccount-13.0.tar.gz) = 2b295634b82f7dcabf60e583e02d9de8a419d5d98916b15f7d68450a31b744e4
-SHA512 (pyobjc_framework_videosubscriberaccount-13.0.tar.gz) = 111525d9dd697d1373e18a418c8f2333a5102a3be68d3c4162951eba15cb775204914fd29e7b1c3efd327b854de55fb6b92e3702038bc1cf2113410387eaf8f5
-Size (pyobjc_framework_videosubscriberaccount-13.0.tar.gz) = 21168 bytes
+BLAKE2s (pyobjc_framework_videosubscriberaccount-13.1.tar.gz) = a187c0d9829db63f267046584759341aee585c663b0be2d5b66dc44c4b5a235c
+SHA512 (pyobjc_framework_videosubscriberaccount-13.1.tar.gz) = 7dc64880ece05fc4ca69ddf047f2ad08b6746b9e66a49edd5e35bb359b65ec05f3fcbe15c7c0fe62b54c511441d0b5ec13e8d00d24604e3ef0c4b559bdb2e9b8
+Size (pyobjc_framework_videosubscriberaccount-13.1.tar.gz) = 21583 bytes

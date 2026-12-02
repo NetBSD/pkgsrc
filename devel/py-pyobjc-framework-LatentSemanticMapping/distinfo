@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:46 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:46 adam Exp $
 
-BLAKE2s (pyobjc_framework_latentsemanticmapping-13.0.tar.gz) = 601352608b930edcb62925439062d5c47e7a9f5934ba878ce30e08d972c07148
-SHA512 (pyobjc_framework_latentsemanticmapping-13.0.tar.gz) = da8b867310a55987a07faed39b20ccab33abd3c8e02336a720117066e60381ccface1f215d5727f00531f13bfa1063f3de7b2623187106936e928455db1b43fd
-Size (pyobjc_framework_latentsemanticmapping-13.0.tar.gz) = 15645 bytes
+BLAKE2s (pyobjc_framework_latentsemanticmapping-13.1.tar.gz) = fdec8c5276e2d4e6798b7c0f0593dbc57e176d4da1375dd69752690c6b723a64
+SHA512 (pyobjc_framework_latentsemanticmapping-13.1.tar.gz) = d0ac8a2565a70edc035f0218ee5b73b3814e04273d7322cd323c10668f296223dceac5e6955a5b938e337f6c090cd2fb494de0b3cf3d7e477e6b5546491ac8f6
+Size (pyobjc_framework_latentsemanticmapping-13.1.tar.gz) = 16053 bytes

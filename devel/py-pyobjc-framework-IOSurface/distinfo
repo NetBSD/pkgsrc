@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:45 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:46 adam Exp $
 
-BLAKE2s (pyobjc_framework_iosurface-13.0.tar.gz) = 82faa25368cff3154d300bf4906f4e7bcda728b8ea8a578ae59dc8ab1d53dd7f
-SHA512 (pyobjc_framework_iosurface-13.0.tar.gz) = 38d9e0324c228d0dc5b39ea6034508740cc0abe7433c559e128e621dfd698ff14a3fcd0d0c2d5c7ed0f449a0d15cc2b7ebe1b1ec469130c24d706af81b4777b6
-Size (pyobjc_framework_iosurface-13.0.tar.gz) = 22152 bytes
+BLAKE2s (pyobjc_framework_iosurface-13.1.tar.gz) = 5c91a330432c73e758e703e9d806770eb1ad496f332756ec3a06a9628d026bac
+SHA512 (pyobjc_framework_iosurface-13.1.tar.gz) = e1d7c32f878bcdffa06877c90e7863437e7d143d54eba670589c4fe140b573cff7985117473d7dd2f96bc919c6b912fd01bb82c66a211ad096635026c167375c
+Size (pyobjc_framework_iosurface-13.1.tar.gz) = 22568 bytes

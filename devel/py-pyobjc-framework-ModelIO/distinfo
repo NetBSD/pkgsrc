@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:48 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:49 adam Exp $
 
-BLAKE2s (pyobjc_framework_modelio-13.0.tar.gz) = a2a01fc0dff839f860bdcbb58619c61c0d7aa846972e3de13599f56fbe628c37
-SHA512 (pyobjc_framework_modelio-13.0.tar.gz) = c4109e462fb9ae8d5673b82192c4a2ee611783890ae8bb20dee7c2f674f6e0d13a0b6780004aae448a2f8e93a7d50c6f5354f354bce37453d49d389c1dc8a9a1
-Size (pyobjc_framework_modelio-13.0.tar.gz) = 81922 bytes
+BLAKE2s (pyobjc_framework_modelio-13.1.tar.gz) = cd574b502523d41f76db4e37aed32c405c822e6a6e89dcd19b4c3c01841df421
+SHA512 (pyobjc_framework_modelio-13.1.tar.gz) = 5a839eb2787a63b3f6298f4549add08ae2d839c8e718a7fd04e9ee4abada773cd2ad97f5c06d6a62fc0bb965b64bfce81067ad98a413f1c82ea9687c06664d28
+Size (pyobjc_framework_modelio-13.1.tar.gz) = 82347 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:49 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:50 adam Exp $
 
-BLAKE2s (pyobjc_framework_osakit-13.0.tar.gz) = 67357b1968cc3ea44bc39b648fde627aea3def00daff93498c824188b445cfa7
-SHA512 (pyobjc_framework_osakit-13.0.tar.gz) = 6788229d5adc220516d12e1bb58e7e437b745edd7c4409042c862892027e34280f1e7327b714e955da6a2d358381941c615906808ad668cb7ddb3529e1763656
-Size (pyobjc_framework_osakit-13.0.tar.gz) = 18767 bytes
+BLAKE2s (pyobjc_framework_osakit-13.1.tar.gz) = 3063f6bc0bf919aeb707944c1eb0423870526c2393bb85c86cac52251fd0e305
+SHA512 (pyobjc_framework_osakit-13.1.tar.gz) = 48fde52be318949bcc3b9368132d531a6cd4f4e7a2a33d5a9b613d740314acb2df8b6a6111b2530f645c26a3795e15d911c9ee9b219b9bbf8d3897313957eb2a
+Size (pyobjc_framework_osakit-13.1.tar.gz) = 19192 bytes

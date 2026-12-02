@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.29 2026/11/03 09:24:36 adam Exp $
+$NetBSD: distinfo,v 1.30 2026/12/02 12:50:37 adam Exp $
 
-BLAKE2s (pyobjc_core-13.0.tar.gz) = 2d3d5f094a724be873d58d99df585b792693a8da5d5d14b641ca6630ebaa8e14
-SHA512 (pyobjc_core-13.0.tar.gz) = 61e51c5eb5ae5234e918b489df87792d3bdb230f87896664949f2d35075e70f63525089aa4f2865ce636def07f110f46f305bcaaaccd54912d2366e31caa4b09
-Size (pyobjc_core-13.0.tar.gz) = 1083172 bytes
+BLAKE2s (pyobjc_core-13.1.tar.gz) = a575e3d747793d04bcfc81ceda1d43b2b79b72f345bb039a1cc8bdc77a189454
+SHA512 (pyobjc_core-13.1.tar.gz) = b52c7e0d143bbfcdd004021f5f30f02f279ae1b98230429a50e3d4a281e932430b6171e7bbaeff8366836b6de967bb595c1635ce9efcbb293d0088869bc62067
+Size (pyobjc_core-13.1.tar.gz) = 1084546 bytes
 SHA1 (patch-setup.py) = d17dbd527eb8bfdd80893558251da8336d0d0caf

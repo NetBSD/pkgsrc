@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:47 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:48 adam Exp $
 
-BLAKE2s (pyobjc_framework_mediaaccessibility-13.0.tar.gz) = b6f381d706484be2a4a8a634471bd9f67a64f4c827aa4369f6682c11957ce300
-SHA512 (pyobjc_framework_mediaaccessibility-13.0.tar.gz) = 8443207ba995a8d7d4496089d13988673f4aac9abed1e48df248899e73fc70bf6f65369dfd3bb71d288d20e2eb7e4fe5b06857a0879898f0ab7b9b71db392ce1
-Size (pyobjc_framework_mediaaccessibility-13.0.tar.gz) = 17176 bytes
+BLAKE2s (pyobjc_framework_mediaaccessibility-13.1.tar.gz) = 7071de02afa354e60d2e8e2713ccad29b284d73e8a1dcba15988747e312cd634
+SHA512 (pyobjc_framework_mediaaccessibility-13.1.tar.gz) = 5d66fc6f8d2c32e8a17e56313683bb06e0490245d092da66e4a3f381904ac6938f4c74a916e236102197bf8020b895768ad44b902d0e16ddfc72366e2075b0e9
+Size (pyobjc_framework_mediaaccessibility-13.1.tar.gz) = 17589 bytes

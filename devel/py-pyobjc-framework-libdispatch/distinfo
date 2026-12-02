@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:46 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:47 adam Exp $
 
-BLAKE2s (pyobjc_framework_libdispatch-13.0.tar.gz) = 564484b7a7bdf83ffa5fca536527d2cb7221eec1d1ddc7fcacd97061d6515dfb
-SHA512 (pyobjc_framework_libdispatch-13.0.tar.gz) = 22058f520e2a15caccecb241b171346aefb5c7057fa6d50059d68393ddfba3dc375c7458391cb232de70fd10e12b89bf7a4e16472218f7098e0b69f9eb413529
-Size (pyobjc_framework_libdispatch-13.0.tar.gz) = 39627 bytes
+BLAKE2s (pyobjc_framework_libdispatch-13.1.tar.gz) = 439f7121c6e15458fec7472296fcfab00c4df51235c27275a8e59f9d3e896ff8
+SHA512 (pyobjc_framework_libdispatch-13.1.tar.gz) = ec73f54c3150e06a4d057ca00da79c1f8d76610d0a83e37ebf2464ab76089eaa1c263ca0bae0fbda209443522764fdb89f5f42edc4e71eb633c831728ada4cfc
+Size (pyobjc_framework_libdispatch-13.1.tar.gz) = 39985 bytes

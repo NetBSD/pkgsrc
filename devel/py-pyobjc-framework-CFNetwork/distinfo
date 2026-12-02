@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:39 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:40 adam Exp $
 
-BLAKE2s (pyobjc_framework_cfnetwork-13.0.tar.gz) = fb00abecef9e50086c1af180bad8d17ff25a5686d4b7157a3de7d73126c38222
-SHA512 (pyobjc_framework_cfnetwork-13.0.tar.gz) = 76b8be649ba85a1fb2d9a69c0aed1d118a862842bf7343f6ff26e2ca3e789e8b68ad99426512298760a16dc4311da1fc9d1579f0b714c261342269e8e025fdee
-Size (pyobjc_framework_cfnetwork-13.0.tar.gz) = 47503 bytes
+BLAKE2s (pyobjc_framework_cfnetwork-13.1.tar.gz) = 671fffc6ef17d8fe3dadb37d2b9620f0d0b2c7f32f0675a9fd385d45bac06ee5
+SHA512 (pyobjc_framework_cfnetwork-13.1.tar.gz) = 9311b686d923fa78062ab68c46fba9ed824e2c95c0bb8d743ab2212c8cf5137614c3bb63f203bb31200423a7e821f2bb6e33f56af0280a6f66ad740498d1c28e
+Size (pyobjc_framework_cfnetwork-13.1.tar.gz) = 47905 bytes

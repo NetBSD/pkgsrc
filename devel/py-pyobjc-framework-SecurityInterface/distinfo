@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:52 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:53 adam Exp $
 
-BLAKE2s (pyobjc_framework_securityinterface-13.0.tar.gz) = 87c359fa95502888121c2799065b4910d428fa061dcc4cb688469d55c7a8e121
-SHA512 (pyobjc_framework_securityinterface-13.0.tar.gz) = c1a91ed5de1ffc698e31c837453a9c412b06c7d0778f18a019fe5c1c29976dbbbe1d83509a3f161d933e424d787663562f9574d21745a60a15db393ac627f8da
-Size (pyobjc_framework_securityinterface-13.0.tar.gz) = 28942 bytes
+BLAKE2s (pyobjc_framework_securityinterface-13.1.tar.gz) = 2520260068d95647b928924951dbf8fd0c3e6de843c3fa4dc7f31b145c27ac01
+SHA512 (pyobjc_framework_securityinterface-13.1.tar.gz) = a400ab95e151b4fe87955c9a6e2728215a050901c7de3f7888d93e7c591f73afd5062c3266c022df29c98b4cc8e14f09e37d2755d18d922d1aa63fd4f0b937f8
+Size (pyobjc_framework_securityinterface-13.1.tar.gz) = 29306 bytes

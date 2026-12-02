@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:37 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:37 adam Exp $
 
-BLAKE2s (pyobjc_framework_accounts-13.0.tar.gz) = df7c1f82868a570b214dcedb75c6ded4f6c93e39ddaa9720206c98f0a0c99b58
-SHA512 (pyobjc_framework_accounts-13.0.tar.gz) = b67ff4e261e61ad1190782eaaf9533661f00453618602cfac62d5ece04b7cfa919902cd84ad49fb0051ef4419fc2918d6ad82c5801bfe565facdbf4aaededc4f
-Size (pyobjc_framework_accounts-13.0.tar.gz) = 15984 bytes
+BLAKE2s (pyobjc_framework_accounts-13.1.tar.gz) = 3ed90f12be8f00999362b25ff66918783925fb88d7de5554d6a7b017129d834d
+SHA512 (pyobjc_framework_accounts-13.1.tar.gz) = 18361f4084e5ffc0f01010c44f0644b52254d7e2c367b30c3c751e50d7175eb87ed20dd686f242207141f8d2e2be02ac16a91822ffdbae70d75afdb0b982f357
+Size (pyobjc_framework_accounts-13.1.tar.gz) = 16401 bytes

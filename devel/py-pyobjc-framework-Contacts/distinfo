@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:40 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:40 adam Exp $
 
-BLAKE2s (pyobjc_framework_contacts-13.0.tar.gz) = 6afbea2b3a02af1bc29798953cab4efa304172cbefb971182e1ff7a25471c350
-SHA512 (pyobjc_framework_contacts-13.0.tar.gz) = 26633a9ac71e7b493a0e8c2c6f1de635e3794e2e1bd1f422f64423f8e7c7cd5930257a55c493e6c2f1168b4ba720146915acda03d7d253fb0d1fc43d7d4c0dc7
-Size (pyobjc_framework_contacts-13.0.tar.gz) = 47608 bytes
+BLAKE2s (pyobjc_framework_contacts-13.1.tar.gz) = db7b55b6b89ad2a834080f60a2d8ab2b7923175c65e4f351e797540be5a49c02
+SHA512 (pyobjc_framework_contacts-13.1.tar.gz) = c13fb7037c2bf2b50d7c28d146abc6e31bd322ac722e22992ea0c9b500ffa558ef3b9c80c8d6986e238491114a84a113cfe5683cee74dd1b7175f16355122dbe
+Size (pyobjc_framework_contacts-13.1.tar.gz) = 47963 bytes

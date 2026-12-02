@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/11/03 09:24:44 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/02 12:50:45 adam Exp $
 
-BLAKE2s (pyobjc_framework_healthkit-13.0.tar.gz) = e0b47358a5d8a9e2a3a6fe0c9ab02b4dc07a840d4f2588960f0d8bc35b984e90
-SHA512 (pyobjc_framework_healthkit-13.0.tar.gz) = 22c63f9a2acc30098b29acf1c8cc92534911868991ff7a7385b59c37838668211235add602455494a6b82d6257c82ebbc8a6186c43476d257ce178e4fc2c8155
-Size (pyobjc_framework_healthkit-13.0.tar.gz) = 117148 bytes
+BLAKE2s (pyobjc_framework_healthkit-13.1.tar.gz) = 45c5f0ed49bff346d491c523eb696e0472ccc5a635bb93b5503cebf2fdfabb77
+SHA512 (pyobjc_framework_healthkit-13.1.tar.gz) = caf8a45d31020d8fca49161c8e358200ba4682295b7a874dad0294bdfd0b6f7be56294f59f9714f0430cf61c81f16da11b51d79f9ac961e750fd9557ed01c2c8
+Size (pyobjc_framework_healthkit-13.1.tar.gz) = 117943 bytes

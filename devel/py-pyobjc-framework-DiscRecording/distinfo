@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:42 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:43 adam Exp $
 
-BLAKE2s (pyobjc_framework_discrecording-13.0.tar.gz) = 682f5dc5e7160f22acea5fa33d47813795908898d2462c92d100253caec96fbe
-SHA512 (pyobjc_framework_discrecording-13.0.tar.gz) = 1f032b453e461adb5f4185633a59da2bde215915e2ad1989540d824fd6f23bf14faf313ffb0681335c9a267607bec7196570daec1ef3015b1f5999dafbb71257
-Size (pyobjc_framework_discrecording-13.0.tar.gz) = 61586 bytes
+BLAKE2s (pyobjc_framework_discrecording-13.1.tar.gz) = 0caf9c5f0d7b9e4212bfbc51af1a422b881986a94e439eaaa2217c46ea9e2c67
+SHA512 (pyobjc_framework_discrecording-13.1.tar.gz) = 57371b43ff13714239a1a7f8c84f52f8398aec073255640329ff3c8c4e3cfb18543fd33703fb4dade416d013d43fd0fa38c1ac837c82c39486d1e511a6f9132e
+Size (pyobjc_framework_discrecording-13.1.tar.gz) = 61966 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:37 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:38 adam Exp $
 
-BLAKE2s (pyobjc_framework_adservices-13.0.tar.gz) = a3745d3fcc73979df6c30b939182e2e72f58671f93cbc0dd567bc9ea6910d993
-SHA512 (pyobjc_framework_adservices-13.0.tar.gz) = 8079e31879d0f16243910fe7993d544d475ca0d7edc6e0fb677ef6c60bc2d4afdbe1489733554a3cdf1e91edef132c2dffc08a371aa066107227b711082229af
-Size (pyobjc_framework_adservices-13.0.tar.gz) = 12004 bytes
+BLAKE2s (pyobjc_framework_adservices-13.1.tar.gz) = e010eb71a510c10d47f8d6e7e98d58f5e1c5a9b3081cd73f395cdf92011ba48a
+SHA512 (pyobjc_framework_adservices-13.1.tar.gz) = a367e11f2b3868d7aa4a75c43874c21695a147f620474310c53e81cf4e1612fbdea2d2f3f4ff43bbf301a4764007705e36f7b1b3b645c943936e8a8dc69ab5d1
+Size (pyobjc_framework_adservices-13.1.tar.gz) = 12529 bytes

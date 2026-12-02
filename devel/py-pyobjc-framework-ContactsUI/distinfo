@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:40 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:40 adam Exp $
 
-BLAKE2s (pyobjc_framework_contactsui-13.0.tar.gz) = ead15a3d6fcece7682c76c8f6efd5ccfaae439216e352c6d3e33c33594d4e285
-SHA512 (pyobjc_framework_contactsui-13.0.tar.gz) = 4445f43f484076361882aab50083f431b63e5c58defa1515f17fe796649351480b33e7a88496a25cc35cdaf1f15a75bc45e51eb57136cd0e8220d61c6f9a5eeb
-Size (pyobjc_framework_contactsui-13.0.tar.gz) = 19441 bytes
+BLAKE2s (pyobjc_framework_contactsui-13.1.tar.gz) = 27948ad373bdd6d50a5c22651f5e2c575ed9c172f7cddc00e49a8fc6cb24cf6f
+SHA512 (pyobjc_framework_contactsui-13.1.tar.gz) = f9cbb6de3b447b9a5b85dd2aee9287b9351d2dc82217a4a282315f8dc8437666a469a8a85c1dbae9b223ee6044f6670815b3f44549abfc0e3d2e13910bcd2059
+Size (pyobjc_framework_contactsui-13.1.tar.gz) = 19847 bytes

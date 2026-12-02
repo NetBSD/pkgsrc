@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:38 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:38 adam Exp $
 
-BLAKE2s (pyobjc_framework_authenticationservices-13.0.tar.gz) = c5a98710b1da6df837c1c300d29312a0b4fd70bcf4e20a3901110bcf478426b5
-SHA512 (pyobjc_framework_authenticationservices-13.0.tar.gz) = e5d36f7ea78ed9ad1bba3f8f96208fef3db0f219b70bf6dc90be510604cf7706776c0e5834d7f1631495c8d02b34d2bc8d70e8011244415145e4c3bf969fdb8d
-Size (pyobjc_framework_authenticationservices-13.0.tar.gz) = 76771 bytes
+BLAKE2s (pyobjc_framework_authenticationservices-13.1.tar.gz) = d892e0ee75fe6ed4f5e7912efa751b3527e048052e871d8f1ab8d126b90de6d4
+SHA512 (pyobjc_framework_authenticationservices-13.1.tar.gz) = c1ef4f8654a633764f92f8307cd106839100171eb408e2fffc59a7c053e4256dfb4d4ad1f009b63b2e5286e4d42a3c06dae5a370bec42ae76f3cdd2b783a747b
+Size (pyobjc_framework_authenticationservices-13.1.tar.gz) = 77122 bytes

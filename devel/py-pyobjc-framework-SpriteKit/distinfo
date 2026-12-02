@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:53 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:54 adam Exp $
 
-BLAKE2s (pyobjc_framework_spritekit-13.0.tar.gz) = 035384e82e05e3b066025c336af0b48504c283d2ac76f038fedbcb8d5c0cab9b
-SHA512 (pyobjc_framework_spritekit-13.0.tar.gz) = 1d496beb5462dc3159c5963db6da7ea1f391c8f9a4bfb998e5b3011891b0534dc827dded570e08fa6a36d17ed62ff6a9649a67e79f1a3e24f1694404f3190306
-Size (pyobjc_framework_spritekit-13.0.tar.gz) = 83840 bytes
+BLAKE2s (pyobjc_framework_spritekit-13.1.tar.gz) = 29017ba803cc416492fa9567087cc4b6161bc5e7210aaa56e74bd71e133b8c11
+SHA512 (pyobjc_framework_spritekit-13.1.tar.gz) = 466647fdd6aae05162cf1026fa335533b5686a2ecf2c5890dab9f90435d8838436734d11e5ded799460f1c1d1bf6e0b51ea93feb17b1a20cff8fb9a1f1ba8afa
+Size (pyobjc_framework_spritekit-13.1.tar.gz) = 84190 bytes

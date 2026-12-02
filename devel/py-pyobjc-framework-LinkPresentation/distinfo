@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:46 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:47 adam Exp $
 
-BLAKE2s (pyobjc_framework_linkpresentation-13.0.tar.gz) = 7309fa2f5fac8a5366ce155f05e0181112c494b634b866baaa48c629839192ea
-SHA512 (pyobjc_framework_linkpresentation-13.0.tar.gz) = 0ee28f56f93a3a06e5a2bfd75278c536b232981d4a403b868a8697121e3057e2872ae16c50fe8ae8d7cbf1dbd351143acc670d4a6e71593e55a314fbef1f25bf
-Size (pyobjc_framework_linkpresentation-13.0.tar.gz) = 13911 bytes
+BLAKE2s (pyobjc_framework_linkpresentation-13.1.tar.gz) = 2ca8f18de053c6fc367f7a57a9ef13a26bf831a58fcb65916c78c36103fb2628
+SHA512 (pyobjc_framework_linkpresentation-13.1.tar.gz) = 8e635672e76e79943f14ab4115f51e9bd91e8c32015bffaef45564046eb9989608d998c228f02842e7834fdb2303403a4e867202cfd51f44e92fef7fe17a0601
+Size (pyobjc_framework_linkpresentation-13.1.tar.gz) = 14315 bytes

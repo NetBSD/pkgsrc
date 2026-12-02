@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:51 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:51 adam Exp $
 
-BLAKE2s (pyobjc_framework_pushkit-13.0.tar.gz) = 0371862156223f73d4e6316652b8e3372924fe000407a5ef4e83006617bd6bee
-SHA512 (pyobjc_framework_pushkit-13.0.tar.gz) = 36b6a4a8293736b32b869e581d6993fed1246cd5bed79d2f42d08fcac1123697ec72577e825ebe96ed7f1b4ad46d7f12cf349eec2470c9f1406c07679a17ea89
-Size (pyobjc_framework_pushkit-13.0.tar.gz) = 20584 bytes
+BLAKE2s (pyobjc_framework_pushkit-13.1.tar.gz) = 7c03bdbf548963b50d5263c8f77e0ca8e9d45b085760154dc3c18036eae96dd0
+SHA512 (pyobjc_framework_pushkit-13.1.tar.gz) = 171019c86fe21e41838d21416b98041ca5bd22a670d4c96ebb39990e1932b66e3e61b3148830da2314e2419e18d925a08aaf35bc9eeeffdc36a25927ef1dc878
+Size (pyobjc_framework_pushkit-13.1.tar.gz) = 20997 bytes

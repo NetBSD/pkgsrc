@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:44 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:45 adam Exp $
 
-BLAKE2s (pyobjc_framework_gamekit-13.0.tar.gz) = 4f99f149f84d1abe0ba5d5dfeeeed776782e3fdf368f5c52cc9333b958ee530f
-SHA512 (pyobjc_framework_gamekit-13.0.tar.gz) = 27cc2de462ec22dabcc27c847ac041223b07af8dfaaa31b558ea5865133d3bdd694a88eaa2fc75b691af5aa9d3330b2d65ee7076b5d395433d729467920dad33
-Size (pyobjc_framework_gamekit-13.0.tar.gz) = 82398 bytes
+BLAKE2s (pyobjc_framework_gamekit-13.1.tar.gz) = 7417abe378f743685d2420aefd41aa09a771eaba8e9a96ca646f76aa0ea1a684
+SHA512 (pyobjc_framework_gamekit-13.1.tar.gz) = c67ae635481734fd701b273b89413aaefb42314cb06fece74a4ae13755bcb23f11c27a2a8b175ff69e12937bebfdb175bb2a3465a53c7ccb97ca97026cf9e9ee
+Size (pyobjc_framework_gamekit-13.1.tar.gz) = 82770 bytes

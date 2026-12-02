@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.25 2026/11/03 09:24:50 adam Exp $
+$NetBSD: distinfo,v 1.26 2026/12/02 12:50:51 adam Exp $
 
-BLAKE2s (pyobjc_framework_pubsub-13.0.tar.gz) = d0fa2417a98eafe8f815648a48d6176161d490dfc1154f9015837f7786e45d86
-SHA512 (pyobjc_framework_pubsub-13.0.tar.gz) = 7f616b104a80640e8232589052b21cb9d139c1f7eddaf18bc1e52a77149a70ac1a19e942fe63cd9418354cec3d90eb2b9207f7abf1781bb6b448f022a8d593a3
-Size (pyobjc_framework_pubsub-13.0.tar.gz) = 15783 bytes
+BLAKE2s (pyobjc_framework_pubsub-13.1.tar.gz) = 1993687433c1e57c8690c233761fbdffb7d5acec8e4213fb3ad3c7263464d810
+SHA512 (pyobjc_framework_pubsub-13.1.tar.gz) = 2b449bc582fc03e266861e1ab7faa09105c3fa02efa1b4120b4f1ba1001224de5dd10fe4f6d6a01f3864983fc71665370842ee8617507996212169281279af20
+Size (pyobjc_framework_pubsub-13.1.tar.gz) = 16206 bytes

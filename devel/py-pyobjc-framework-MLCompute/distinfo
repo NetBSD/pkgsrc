@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:48 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:49 adam Exp $
 
-BLAKE2s (pyobjc_framework_mlcompute-13.0.tar.gz) = 983cdf573a4d05da939a8224eca076493b3543834c4f2172fe12f8d0c3a613dd
-SHA512 (pyobjc_framework_mlcompute-13.0.tar.gz) = 1f086c3596757aa547f46b384ab2b2b53fbf29bde170d0bc52ffadd4fd6c98048dc8eda4c212d08596ba020d22982a7e674c557148b41feb21a9e7cf9a05f953
-Size (pyobjc_framework_mlcompute-13.0.tar.gz) = 54683 bytes
+BLAKE2s (pyobjc_framework_mlcompute-13.1.tar.gz) = b115dcb7877a12da79d767cc177d701efc4286f1822bfb2629af058d0d0d3b39
+SHA512 (pyobjc_framework_mlcompute-13.1.tar.gz) = c307320989e49efcbfedee62f4b8035e35e27276e02459f115ed1038a9d283ad234cabf33972f09330ed521e40a4dd5db1107772c03ddbbe814d1b74f870e0c4
+Size (pyobjc_framework_mlcompute-13.1.tar.gz) = 55131 bytes

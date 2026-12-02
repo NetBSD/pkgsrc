@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:45 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:46 adam Exp $
 
-BLAKE2s (pyobjc_framework_intentsui-13.0.tar.gz) = f6572c168bc48a2ad791d3951595a8fabbce0a66478edfe5e4d7e7fa54a3448b
-SHA512 (pyobjc_framework_intentsui-13.0.tar.gz) = 478b91b0d4944b0587e664902c27f708a6da11eafdee92659843c358bd21244da80b9a33872aee4af0563ad402e08b675d469a61c10c77671c196cabb315b710
-Size (pyobjc_framework_intentsui-13.0.tar.gz) = 20881 bytes
+BLAKE2s (pyobjc_framework_intentsui-13.1.tar.gz) = 2b52d86e9c502ada68b4623832f777187b5f20da82fe1ca53c2f933d617049e0
+SHA512 (pyobjc_framework_intentsui-13.1.tar.gz) = 3d9485dcd97df9e583303a22323128d07e8e151418b80c9f483beb3b7dc557b8e2b97ce44577bfa618106b05924077e9d4e452ae5f491e0aa370627832b303dc
+Size (pyobjc_framework_intentsui-13.1.tar.gz) = 21228 bytes

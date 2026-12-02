@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:46 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:46 adam Exp $
 
-BLAKE2s (pyobjc_framework_kernelmanagement-13.0.tar.gz) = 47a66c6e687d18e553c02b06fff1660381734a304253d7d46905865d697439ac
-SHA512 (pyobjc_framework_kernelmanagement-13.0.tar.gz) = b9c810674fe81b8356e0d084b8403bf40cc0d448458dd568337eabd87c249097c61d131f0452ced22589d7d98d42fd69e50f8ca766695b7b9e37580bfc24249a
-Size (pyobjc_framework_kernelmanagement-13.0.tar.gz) = 11870 bytes
+BLAKE2s (pyobjc_framework_kernelmanagement-13.1.tar.gz) = f6d6d0683b2fb2532eff77a77dbd36c6ab328cb637dea4ca9c197d5301c32f46
+SHA512 (pyobjc_framework_kernelmanagement-13.1.tar.gz) = 6478489ef8e9c3e12f5d14e1131a5564f7529089bff2748f42210b4ff2fba682faaef90a77865a2cb61f4893657034cf22c50fbb0a1d2d220a92407096bee5ff
+Size (pyobjc_framework_kernelmanagement-13.1.tar.gz) = 12306 bytes

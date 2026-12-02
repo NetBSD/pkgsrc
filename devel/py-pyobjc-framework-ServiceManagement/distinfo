@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:52 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:53 adam Exp $
 
-BLAKE2s (pyobjc_framework_servicemanagement-13.0.tar.gz) = 8b71cff4cfcc48dce82ed42431d4569573672af6bb35952704671da8cb9e3e98
-SHA512 (pyobjc_framework_servicemanagement-13.0.tar.gz) = 4fbcebc2e80a6ed34065e3b5679a5e48e23a461f7e6fcba4d9d945b86905ea0d3a05d6c56244138c31aac9dfa4527891c9c94466387dd16c8779745ac2aebff7
-Size (pyobjc_framework_servicemanagement-13.0.tar.gz) = 15150 bytes
+BLAKE2s (pyobjc_framework_servicemanagement-13.1.tar.gz) = 60ad2405bb6c25197f2629cc121db7da1cf3def5b4e9bb55b4f1b4b26dfedf4c
+SHA512 (pyobjc_framework_servicemanagement-13.1.tar.gz) = b54640ac739696e89affe9b99bbc463795a03d303dc3642615f9e0a79f9556e6d3feefbadb8c45f1eed8680e7fb9df4877239e0ca13ca3989679a223256a505f
+Size (pyobjc_framework_servicemanagement-13.1.tar.gz) = 15522 bytes

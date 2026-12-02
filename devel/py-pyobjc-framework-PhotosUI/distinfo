@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:50 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:51 adam Exp $
 
-BLAKE2s (pyobjc_framework_photosui-13.0.tar.gz) = 1a606ad8faafcc69b3a5cd9b0baa641c160f3446eeb30b3d66e6cc3f1297e4e4
-SHA512 (pyobjc_framework_photosui-13.0.tar.gz) = 2bcae0f790345a0a247d3c329db89977fb34c6c5434b83361f350b43df10ea792bf1e35687b2563be0ea43b3b161cc7d1678fe30c4221688e6ea1aebcd1758d2
-Size (pyobjc_framework_photosui-13.0.tar.gz) = 36403 bytes
+BLAKE2s (pyobjc_framework_photosui-13.1.tar.gz) = 93570fc9ddb65143ed9e9b2f2e27c1477502dc3859a5e90f8c340f02fe806acd
+SHA512 (pyobjc_framework_photosui-13.1.tar.gz) = db1132c9e8f041c59e4d63f49c8f4a9a26d84693822c5f717b2859f0d76eca7f3f89640430bdeb3b9e8c5138483a2ce91f6978cf864d879bc20d10b521894c47
+Size (pyobjc_framework_photosui-13.1.tar.gz) = 40206 bytes

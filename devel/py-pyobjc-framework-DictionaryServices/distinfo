@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:42 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:43 adam Exp $
 
-BLAKE2s (pyobjc_framework_dictionaryservices-13.0.tar.gz) = 20b9972d605de933dc1ae43507a4a6d8a9af543952f63a92d1a9cad3b3d1f0b8
-SHA512 (pyobjc_framework_dictionaryservices-13.0.tar.gz) = 8a152dfeab8329d6499c71bf0a5cdfd32fc37c3deecde62a573c97d5f2d96d45d403f5a0cf5a6ab711d24a899ee0239eedc1520dee2c0ed43510b80dffdc1210
-Size (pyobjc_framework_dictionaryservices-13.0.tar.gz) = 10680 bytes
+BLAKE2s (pyobjc_framework_dictionaryservices-13.1.tar.gz) = 51ec135f5256b72f73601f2c789b8d7ed199e8ec9a0256dbb5a23dc875c05fd4
+SHA512 (pyobjc_framework_dictionaryservices-13.1.tar.gz) = eb4fa83cc102c47b844248e10edec095ab6c9454493eec3c5207bd168f6bb48a7fb7b7ae3da3e2b38ef4c0f19a5bf76888ed2907bfef5dc369120d46008353d3
+Size (pyobjc_framework_dictionaryservices-13.1.tar.gz) = 11156 bytes

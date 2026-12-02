@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:39 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:39 adam Exp $
 
-BLAKE2s (pyobjc_framework_calendarstore-13.0.tar.gz) = 5e4d46072291f50287c9d832f77799ec8f30ed24a74934591cb50a80f88fe45c
-SHA512 (pyobjc_framework_calendarstore-13.0.tar.gz) = 025b107a38bc982dfca3a1d6c84fca0ed8bd9edf0ca3615025f6331ecb2baec56225f8b5b1af5ed830055870cd4732013d11858171633a7b42fa13f72faef34a
-Size (pyobjc_framework_calendarstore-13.0.tar.gz) = 54214 bytes
+BLAKE2s (pyobjc_framework_calendarstore-13.1.tar.gz) = b53931206797a50e2c2bbd19ffce19d56b0dab003d04d3f7a70bd64df08989e3
+SHA512 (pyobjc_framework_calendarstore-13.1.tar.gz) = 44f99409338160c383f54edbffce7b46cc40a20939a07a7f743d033e0c11648fd3350cd17aca4e893e220d1c6b846921badbb2f8a12d51230ea5edd47a9905d5
+Size (pyobjc_framework_calendarstore-13.1.tar.gz) = 54596 bytes

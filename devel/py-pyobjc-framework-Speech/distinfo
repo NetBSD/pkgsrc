@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:53 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:54 adam Exp $
 
-BLAKE2s (pyobjc_framework_speech-13.0.tar.gz) = a4b492a0aedb0f08bc350eacb69048ef404ef3453f7b0a734e62bd0392303c3a
-SHA512 (pyobjc_framework_speech-13.0.tar.gz) = b1795f8c654d31b2c3d5a974430df87db43e95d7f5d08f10d5d1382852b7a56bce8328dac37b5ae476a5a2f1a93df79c35d3c3fa858bf4b56e51f521b3edaec6
-Size (pyobjc_framework_speech-13.0.tar.gz) = 27802 bytes
+BLAKE2s (pyobjc_framework_speech-13.1.tar.gz) = a1830ffbfa6c3036afd84d3d95130d93cd6f146bec1154d2fd9ebff7b37d1c81
+SHA512 (pyobjc_framework_speech-13.1.tar.gz) = 235094eb54b6a492002b8ae7ecc4db5dac6eb9d992e99b92bb089e4d0c05d68becea65332347b5968e74d88ece5d0975d26f8a308ab7e974ce2f6d5c4aabf08a
+Size (pyobjc_framework_speech-13.1.tar.gz) = 28156 bytes

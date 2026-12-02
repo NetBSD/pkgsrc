@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:43 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:44 adam Exp $
 
-BLAKE2s (pyobjc_framework_exceptionhandling-13.0.tar.gz) = 63e3c8674dc32073705bb1044a6a0057ac80c4017743ab374100eb3aa7e69008
-SHA512 (pyobjc_framework_exceptionhandling-13.0.tar.gz) = 7adc2e1bbbd089b0aa168d04416676531d2649157ca3f907316e79161fca1e78d4013054cf68b608dcf302a0ed0deeb09785f8be8d8cd8f769a3da7359928c35
-Size (pyobjc_framework_exceptionhandling-13.0.tar.gz) = 17078 bytes
+BLAKE2s (pyobjc_framework_exceptionhandling-13.1.tar.gz) = 01572fb04a63a19e8f3432614172c911039f7734a119aa66b02b270d046b13d8
+SHA512 (pyobjc_framework_exceptionhandling-13.1.tar.gz) = db6ed914b27a51cb6e66187ea99a50373c6e7c9e20be72c3e4c9e5c2b4d86312886a1dcb5e6f05dc9c446a1a1d9ecf8aee18ef68b3308d0279b0519335e5c6e9
+Size (pyobjc_framework_exceptionhandling-13.1.tar.gz) = 17425 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:53 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:53 adam Exp $
 
-BLAKE2s (pyobjc_framework_social-13.0.tar.gz) = 565e45f9e0c31e3c73016a5b477988a5684b7b00600be1f3a3ac82d4d6ebdadd
-SHA512 (pyobjc_framework_social-13.0.tar.gz) = 7011d62f511ed30d596c962b27e4a1603e93688be7c0054f4821b06673d39e4091e8de697a8ea8029f7fdcd456aa2b241be259fc6707656f59502b66faa8c21c
-Size (pyobjc_framework_social-13.0.tar.gz) = 13653 bytes
+BLAKE2s (pyobjc_framework_social-13.1.tar.gz) = b7aefe252cae65ed702255f7c3aa79b5f9e6a4cd7f1ae521b0cda17de380223c
+SHA512 (pyobjc_framework_social-13.1.tar.gz) = e3bb0502eac3bac7ee465c17dc1ae9fdcfd562a95d80c69a8d71e499e4e9236bd91c56503bb10106b8708dff65efa9eadf9c8a28f833c20834c1b702b0c6e7db
+Size (pyobjc_framework_social-13.1.tar.gz) = 14101 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:47 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:48 adam Exp $
 
-BLAKE2s (pyobjc_framework_mapkit-13.0.tar.gz) = dd6a2b6a30c26c7f92dc8ddbf53f1a65792c05ae80f27fdc4cb5e3084c227b3b
-SHA512 (pyobjc_framework_mapkit-13.0.tar.gz) = 24d7fed628e2fdb35c9837cdf906477b1946f237ba0894620e3a780d69e95676494c7e2efe6e3f57881b644a70f00d34cefc893161ea776a0710af8b5d6f720d
-Size (pyobjc_framework_mapkit-13.0.tar.gz) = 79501 bytes
+BLAKE2s (pyobjc_framework_mapkit-13.1.tar.gz) = cc17b58d0d38333b367f3cbf4463d2fa6f7fa37e40157a3ff9a046b0b373b3ea
+SHA512 (pyobjc_framework_mapkit-13.1.tar.gz) = 6702156cdf50ca34e15db574a70d5ca327f4ce308181105ba5ddfb191a3b848a398f8402c7c659cd9a1e46b43413da7040e72b9b1a8efda2f762af51f7c23bf7
+Size (pyobjc_framework_mapkit-13.1.tar.gz) = 79876 bytes

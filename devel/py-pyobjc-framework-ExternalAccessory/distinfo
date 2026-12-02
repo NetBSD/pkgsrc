@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:43 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:44 adam Exp $
 
-BLAKE2s (pyobjc_framework_externalaccessory-13.0.tar.gz) = 1ec07e0af76cf18e33c241b735c99a1505f0b6ce1765b66019003d69899f2602
-SHA512 (pyobjc_framework_externalaccessory-13.0.tar.gz) = f31ce03a8774be339b70f8b071bc76ada55f99d7ce246cc2761628ba92624b102d3f46836fe0cc94e9a44af09e4650e97670ddef8992687c025fb62b8cad26e1
-Size (pyobjc_framework_externalaccessory-13.0.tar.gz) = 21948 bytes
+BLAKE2s (pyobjc_framework_externalaccessory-13.1.tar.gz) = b53842f2e29db48b91df2c03b0394c11fa48590f0c05c45b3a543a7445df630d
+SHA512 (pyobjc_framework_externalaccessory-13.1.tar.gz) = a9f9c5f2d91e4f69c453e4f9d254129746088e1974e4698ba80b89b5b23d32ad768d7fbacae78e15ff6f30599884c391d85d9d2f7af8bce12a29946ef344d575
+Size (pyobjc_framework_externalaccessory-13.1.tar.gz) = 22350 bytes

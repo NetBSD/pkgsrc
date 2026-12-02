@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/03 09:24:51 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/02 12:50:51 adam Exp $
 
-BLAKE2s (pyobjc_framework_quartz-13.0.tar.gz) = 38296f569efda3e2c476481a168479cf60e63a14e81777c9cd635351516906f9
-SHA512 (pyobjc_framework_quartz-13.0.tar.gz) = 11860223e4cae3fee70d0b05719ba4cfa1892e4a6d89d674d7414fe3cb6a5f624d1d7af72b275ee93ca36d5bd9a4610495b172deafadfda544fa65655a0e23a5
-Size (pyobjc_framework_quartz-13.0.tar.gz) = 3399243 bytes
+BLAKE2s (pyobjc_framework_quartz-13.1.tar.gz) = febc5b4fe06050d5ad65830ecccd897b2438de3a9ecb90134ab73e8774f670e0
+SHA512 (pyobjc_framework_quartz-13.1.tar.gz) = 7433fc35a5424b15e5245ceab8dd6073dc6198951914aecd3eb9d3995b9c496216fc79ae81d958582320978ff0989af8a9f37525e34db5e0e74776cfa0638287
+Size (pyobjc_framework_quartz-13.1.tar.gz) = 3396157 bytes

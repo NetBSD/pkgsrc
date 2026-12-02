@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/03 09:24:54 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/02 12:50:55 adam Exp $
 
-BLAKE2s (pyobjc_framework_usernotificationsui-13.0.tar.gz) = b9e0d42b943a9b990682f6220dfc9a61db5894248e79f450430d43c5c3c65f21
-SHA512 (pyobjc_framework_usernotificationsui-13.0.tar.gz) = febcc0f9763a149bab0a9aba74076fbc9a3915cc6a4e4f97b1bc673fdc14e17c96fd37020e74068ce23bd49826890123b2fae8e76cce766bfd4b9dcef5e799d3
-Size (pyobjc_framework_usernotificationsui-13.0.tar.gz) = 13377 bytes
+BLAKE2s (pyobjc_framework_usernotificationsui-13.1.tar.gz) = 68c54c4fde9b9537c8c6fda63fe1eb70f3aeeb6f7da24917188749897c63e182
+SHA512 (pyobjc_framework_usernotificationsui-13.1.tar.gz) = 4293137285956766bbb7babe82378d6b6503456902f751564638a6bbd7f1287c2c0773559044d304b879db7a26f8d5060dbd48c6fa54020aecd08fdc8c329cc7
+Size (pyobjc_framework_usernotificationsui-13.1.tar.gz) = 13804 bytes

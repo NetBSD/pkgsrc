@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:44 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:45 adam Exp $
 
-BLAKE2s (pyobjc_framework_gamecontroller-13.0.tar.gz) = 93f4749fe32628b8751b01de3ec3cdde3304b2a280c19ebc632345d793f3d8f9
-SHA512 (pyobjc_framework_gamecontroller-13.0.tar.gz) = bcafb4eb4468f24d8c229654b2c32ca48dcaa4be64fb5e58a59f43dda719b07c96c110271e3922891b42d640b738f5a015994ec099251dad5d5e5990ad988a8c
-Size (pyobjc_framework_gamecontroller-13.0.tar.gz) = 68260 bytes
+BLAKE2s (pyobjc_framework_gamecontroller-13.1.tar.gz) = 31d661427f0961223d8acf343331f8e0cbba61d8880125814738a7eef24124b6
+SHA512 (pyobjc_framework_gamecontroller-13.1.tar.gz) = 74f029039bf0121f86b1401269bba5af906eb0628ba903abea83f7981b69ace5de6460d701b5b55a2eb4dc984159dd89260bebfaf79029fd87b3ad47ba414d83
+Size (pyobjc_framework_gamecontroller-13.1.tar.gz) = 68575 bytes

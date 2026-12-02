@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/11/03 09:24:40 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/02 12:50:40 adam Exp $
 
-BLAKE2s (pyobjc_framework_colorsync-13.0.tar.gz) = 105c67288f6b8e3978a506bed38171ba1d4c5e8b76a1bb1d23c64a0b77ac7aa9
-SHA512 (pyobjc_framework_colorsync-13.0.tar.gz) = b36048d7f8163a8bb0663cd5bf1552d7e097c188fcea74c1a9355f0d4d0e7e0c5b9894906221bec3e2d6142c6259e66c4e583ddee750f1ebde9c4a41960b0ab5
-Size (pyobjc_framework_colorsync-13.0.tar.gz) = 26639 bytes
+BLAKE2s (pyobjc_framework_colorsync-13.1.tar.gz) = 27a22f8171e31b5fe1ecd4f6712f5c444e616dcb298a102584f8b65ac2509647
+SHA512 (pyobjc_framework_colorsync-13.1.tar.gz) = c0d2328ae43a7b474296faee7e847ee3f10e6848d4a1f4bb55a0b5081429766ad54b8468280627d65301da0e66357e14e611865e44e49f93a6dc63c28342023a
+Size (pyobjc_framework_colorsync-13.1.tar.gz) = 27103 bytes
