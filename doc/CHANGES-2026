@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8641 2026/12/02 12:29:23 pin Exp $
+$NetBSD: CHANGES-2026,v 1.8642 2026/12/02 12:52:44 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12763,3 +12763,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/py-awscli2 to 2.43.1 [adam 2026-12-02]
 	Updated devel/py-cachetools to 8.0.5 [adam 2026-12-02]
 	Updated shells/oh-my-posh to 33.4.2 [pin 2026-12-02]
+	Updated devel/py-pyobjc to 13.1 [adam 2026-12-02]
