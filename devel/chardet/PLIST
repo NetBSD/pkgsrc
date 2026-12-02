@@ -1,0 +1,3 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/02 02:18:42 agc Exp $
+bin/chardet
+man/man1/chardet.1

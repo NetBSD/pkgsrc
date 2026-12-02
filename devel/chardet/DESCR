@@ -1,0 +1,14 @@
+This is chardet, a utility for determining character set encoding,
+given samples of text in that encoding.  It is MIT-licensed.
+
+The detection uses various heuristics, hence a confidence level is
+attached to the detection, allowing the caller an idea of how much
+confidence there is in the detection.
+
+Since plain ASCII is a subset of UTF8, any character sets where ASCII
+is used identify as UTF8.
+
+The character set encoding detection works in the presence of
+Beginning of Message markers, and also without. An idea of endian-ness
+of the encoding is also provided by the recognition, as is the size
+of characters in the encoding.

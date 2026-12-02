@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4747 2026/12/02 02:14:17 agc Exp $
+# $NetBSD: Makefile,v 1.4748 2026/12/02 02:18:42 agc Exp $
 #
 
 COMMENT=	Development utilities
@@ -269,6 +269,7 @@ SUBDIR+=	cflow-mode
 SUBDIR+=	cfr
 SUBDIR+=	cgdb
 SUBDIR+=	cgen
+SUBDIR+=	chardet
 SUBDIR+=	check
 SUBDIR+=	chmlib
 SUBDIR+=	chrono-date
