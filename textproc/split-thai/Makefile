@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.75 2026/11/06 16:52:45 scole Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/02 02:37:52 scole Exp $
 
-ST_VERSION=	2.46
+ST_VERSION=	2.47
 PKGNAME=	split-thai-${ST_VERSION}
 CATEGORIES=	textproc
 
