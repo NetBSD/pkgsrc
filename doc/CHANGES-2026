@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8638 2026/12/02 10:01:29 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8639 2026/12/02 10:16:26 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12758,3 +12758,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/webkit-gtk60 to 2.54.4 [wiz 2026-12-02]
 	Updated mail/py-imapclient to 4.3.0 [adam 2026-12-02]
 	Updated devel/py-txaio to 26.11.1 [adam 2026-12-02]
+	Updated textproc/py-wcmatch to 13.0 [adam 2026-12-02]
+	Updated net/py-pika to 1.5.0 [adam 2026-12-02]
