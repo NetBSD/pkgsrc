@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/10/09 03:53:37 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/02 08:43:35 adam Exp $
 
-DISTNAME=	multipart-2.0.1
+DISTNAME=	multipart-2.0.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=m/multipart/}
