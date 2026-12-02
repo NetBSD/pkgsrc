@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.46 2024/12/27 17:21:13 adam Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/02 22:03:38 wiz Exp $
 
-DISTNAME=	gsl-2.8
+DISTNAME=	gsl-2.9
 CATEGORIES=	math devel
 MASTER_SITES=	${MASTER_SITE_GNU:=gsl/}
 

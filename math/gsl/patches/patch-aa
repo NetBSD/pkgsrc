@@ -1,11 +1,11 @@
-$NetBSD: patch-aa,v 1.15 2025/03/30 21:10:45 wiz Exp $
+$NetBSD: patch-aa,v 1.16 2026/12/02 22:03:38 wiz Exp $
 
 Make sure the rpath gets set.
 
---- configure.orig	2021-06-01 14:31:12.000000000 +0000
+--- configure.orig	2026-11-30 20:51:21.000000000 +0000
 +++ configure
-@@ -13368,7 +13368,7 @@ fi
- 
+@@ -13780,7 +13780,7 @@ GSL_CFLAGS="-I$includedir"
+ fi
  
  GSL_CFLAGS="-I$includedir"
 -GSL_LIBS="-L$libdir -lgsl"

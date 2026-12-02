@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.26 2024/12/27 17:21:13 adam Exp $
+@comment $NetBSD: PLIST,v 1.27 2026/12/02 22:03:38 wiz Exp $
 bin/gsl-config
 bin/gsl-histogram
 bin/gsl-randist
@@ -38,6 +38,11 @@ include/gsl/gsl_const_mks.h
 include/gsl/gsl_const_mksa.h
 include/gsl/gsl_const_num.h
 include/gsl/gsl_deriv.h
+include/gsl/gsl_deriv_constants.h
+include/gsl/gsl_deriv_jacobian.h
+include/gsl/gsl_deriv_params.h
+include/gsl/gsl_deriv_stencil.h
+include/gsl/gsl_deriv_step.h
 include/gsl/gsl_dft_complex.h
 include/gsl/gsl_dft_complex_float.h
 include/gsl/gsl_dht.h
@@ -229,6 +234,7 @@ include/gsl/gsl_spmatrix_int.h
 include/gsl/gsl_spmatrix_long.h
 include/gsl/gsl_spmatrix_long_double.h
 include/gsl/gsl_spmatrix_short.h
+include/gsl/gsl_spmatrix_types.h
 include/gsl/gsl_spmatrix_uchar.h
 include/gsl/gsl_spmatrix_uint.h
 include/gsl/gsl_spmatrix_ulong.h
@@ -268,7 +274,7 @@ include/gsl/gsl_vector_ushort.h
 include/gsl/gsl_version.h
 include/gsl/gsl_wavelet.h
 include/gsl/gsl_wavelet2d.h
-include/gsl/test_source.c
+include/gsl/gsl_wrstat.h
 info/gsl-ref.info
 lib/libgsl.la
 lib/libgslcblas.la
