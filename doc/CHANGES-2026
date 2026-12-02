@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8639 2026/12/02 10:16:26 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8640 2026/12/02 12:17:34 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12760,3 +12760,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-txaio to 26.11.1 [adam 2026-12-02]
 	Updated textproc/py-wcmatch to 13.0 [adam 2026-12-02]
 	Updated net/py-pika to 1.5.0 [adam 2026-12-02]
+	Updated net/py-awscli2 to 2.43.1 [adam 2026-12-02]
+	Updated devel/py-cachetools to 8.0.5 [adam 2026-12-02]
