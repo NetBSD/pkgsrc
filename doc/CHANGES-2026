@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8643 2026/12/02 13:10:17 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8644 2026/12/02 15:26:23 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12766,3 +12766,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-pyobjc to 13.1 [adam 2026-12-02]
 	Updated www/katana to 1.9.0 [adam 2026-12-02]
 	Updated devel/lazygit to 0.67.0 [adam 2026-12-02]
+	Updated www/resterm to 1.18.3 [drixter 2026-12-02]
