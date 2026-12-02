@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8646 2026/12/02 18:02:55 rhialto Exp $
+$NetBSD: CHANGES-2026,v 1.8647 2026/12/02 19:46:05 hauke Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12769,3 +12769,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/resterm to 1.18.3 [drixter 2026-12-02]
 	Updated mail/aerc to 0.22.1 [ktnb 2026-12-02]
 	Updated emulators/open-simh to 4.1.0.20260715 [rhialto 2026-12-02]
+	Updated devel/ddd to 3.5.0 [hauke 2026-12-02]

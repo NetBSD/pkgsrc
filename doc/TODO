@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28504 2026/12/02 09:49:49 wiz Exp $
+$NetBSD: TODO,v 1.28505 2026/12/02 19:46:06 hauke Exp $
 
 Suggested new packages
 ======================
@@ -550,7 +550,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o dcc-2.3.167
 	o dd_rescue-1.46
 	o dd_rhelp-0.3.0
-	o ddd-3.5.0
 	o ddrescue-1.30
 	o dega-1.12
 	o delegate-9.9.13
