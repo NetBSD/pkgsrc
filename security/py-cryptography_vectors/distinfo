@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.83 2026/09/30 19:16:45 adam Exp $
+$NetBSD: distinfo,v 1.84 2026/12/02 05:57:06 adam Exp $
 
-BLAKE2s (cryptography_vectors-50.0.2.tar.gz) = 8a054a08ce4120ed1c3adaf0d065a0c568ea4649fb013dff0021b443c6d7eaef
-SHA512 (cryptography_vectors-50.0.2.tar.gz) = ce9733bac3087b37edb7340c57be3aeebbe2e40a173b1ca4e30bd0240860587eabc9f6643e0415d12e385161c60ccd18ce3aebf6ca0779b6183e9b2f4e1da41d
-Size (cryptography_vectors-50.0.2.tar.gz) = 54914935 bytes
+BLAKE2s (cryptography_vectors-51.0.0.tar.gz) = d5c00fe808313c5580c453ec7ee9ddcc42dd33fe8ea20fb39ef3b593980ed7e4
+SHA512 (cryptography_vectors-51.0.0.tar.gz) = 0a110441d340b625d8c80ac8a68b076135fd01ac4a05d22037d703f935d9a456778dab1e05e9267357ab273fbaea5a0029e176d827d4a258236168445b1da47a
+Size (cryptography_vectors-51.0.0.tar.gz) = 55026779 bytes

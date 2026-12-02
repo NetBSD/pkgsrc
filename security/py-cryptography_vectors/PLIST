@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.37 2026/08/03 17:52:55 wiz Exp $
+@comment $NetBSD: PLIST,v 1.38 2026/12/02 05:57:06 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -31,6 +31,7 @@ ${PYSITELIB}/cryptography_vectors/__about__.pyo
 ${PYSITELIB}/cryptography_vectors/__init__.py
 ${PYSITELIB}/cryptography_vectors/__init__.pyc
 ${PYSITELIB}/cryptography_vectors/__init__.pyo
+${PYSITELIB}/cryptography_vectors/asymmetric/DER_Serialization/dsa-oversized-pkcs8.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/DER_Serialization/dsa.1024.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/DER_Serialization/dsa.2048.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/DER_Serialization/dsa.3072.der
@@ -87,7 +88,18 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/DSA/FIPS_186-3/Readme.txt
 ${PYSITELIB}/cryptography_vectors/asymmetric/DSA/FIPS_186-3/SigGen.rsp
 ${PYSITELIB}/cryptography_vectors/asymmetric/DSA/FIPS_186-3/SigGen.txt
 ${PYSITELIB}/cryptography_vectors/asymmetric/DSA/FIPS_186-3/SigVer.rsp
+${PYSITELIB}/cryptography_vectors/asymmetric/DSA/custom/nilpotent-pkcs8.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/DSA/custom/nilpotent.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP224r1-explicit-no-seed.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP224r1-pub-explicit-no-seed.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP256r1-explicit-no-seed.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP256r1-pub-explicit-no-seed.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP320r1-explicit-no-seed.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP320r1-pub-explicit-no-seed.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP384r1-explicit-no-seed.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP384r1-pub-explicit-no-seed.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP512r1-explicit-no-seed.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/EC/brainpoolP512r1-pub-explicit-no-seed.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/EC/compressed_points.txt
 ${PYSITELIB}/cryptography_vectors/asymmetric/EC/ec-missing-curve.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/EC/ec_private_key_non_zero_unused_bits.der
@@ -148,6 +160,7 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/Ed448/ed448-pkcs8.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/Ed448/ed448-pub.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/Ed448/ed448-pub.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/Ed448/rfc8032.txt
+${PYSITELIB}/cryptography_vectors/asymmetric/MLDSA/composite-mldsa44-ed25519-sha512.json
 ${PYSITELIB}/cryptography_vectors/asymmetric/MLDSA/kat_MLDSA_44_det_pure.rsp
 ${PYSITELIB}/cryptography_vectors/asymmetric/MLDSA/kat_MLDSA_65_det_pure.rsp
 ${PYSITELIB}/cryptography_vectors/asymmetric/MLDSA/kat_MLDSA_87_det_pure.rsp
@@ -163,6 +176,7 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/dsa-p256.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-dsa.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-ed25519-non-singular-crit-opt-val.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-ed25519-non-singular-ext-val.pub
+${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-mldsa44-ed25519.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p256-broken-signature-key-type.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p256-duplicate-crit-opts.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p256-duplicate-extension.pub
@@ -170,6 +184,8 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p256-empty-princ
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p256-invalid-cert-type.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p256-non-lexical-crit-opts.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p256-non-lexical-extensions.pub
+${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p256-nul-key-id.pub
+${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p256-nul-principal.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p384.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-p521.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/certs/p256-rsa-sha1.pub
@@ -193,6 +209,10 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/ed25519-nopsw.key.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/ed25519-psw.key
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/ed25519-psw.key.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/gen.sh
+${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/mldsa44-ed25519-nopsw.key
+${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/mldsa44-ed25519-nopsw.key.pub
+${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/mldsa44-ed25519-psw.key
+${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/mldsa44-ed25519-psw.key.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/rsa-nopsw.key
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/rsa-nopsw.key-cert.pub
 ${PYSITELIB}/cryptography_vectors/asymmetric/OpenSSH/rsa-nopsw.key.pub
@@ -221,16 +241,32 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/PEM_Serialization/rsa_public_key.pe
 ${PYSITELIB}/cryptography_vectors/asymmetric/PEM_Serialization/rsa_wrong_delimiter_public_key.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/bad-encryption-oid.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/bad-oid-dsa-key.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/dh-pkcs3-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/dh-pkcs3-v2-with-wrong-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/dh-x942-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/dh-x942-v2-with-wrong-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/dsa-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/dsa-v2-with-wrong-public-key.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-consistent-curve.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-inconsistent-curve.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-inconsistent-curve2.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-invalid-private-scalar.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-invalid-version.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-v1-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-v2-with-compressed-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-v2-with-wrong-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec-v2.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec_oid_not_in_reg_private_2.pkcs8.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec_private_key.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ec_private_key_encrypted.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ecc_private_with_rfc5915_ext.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ed25519-scrypt.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ed25519-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ed25519-v2-with-wrong-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ed25519-v2.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ed448-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/ed448-v2-with-wrong-public-key.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/enc-ec-sha1-128-rc4.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/enc-rsa-3des.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/enc-rsa-pkcs8-pbkdf2-0iter.pem
@@ -240,6 +276,10 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/enc-unknown-kdf.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/enc-unknown-pbkdf2-prf.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/enc2-rsa-pkcs8.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/invalid-version.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/mldsa44-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/mldsa44-v2-with-wrong-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/mlkem768-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/mlkem768-v2-with-wrong-public-key.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/nodompar_private.pkcs8.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/pkcs12_s2k_pem-X_9607.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/pkcs12_s2k_pem-X_9671.pem
@@ -258,6 +298,8 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/rsa-pbe-3des-long-salt.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/rsa-pbewithmd5anddescbc.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/rsa-rc2-cbc-effective-key-length.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/rsa-rc2-cbc.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/rsa-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/rsa-v2-with-wrong-public-key.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/rsa_pkcs8_pbes2_pbkdf2_2048_3des_sha224.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/rsa_pkcs8_pbes2_pbkdf2_2048_3des_sha384.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/rsa_pkcs8_pbes2_pbkdf2_2048_3des_sha512.pem
@@ -274,6 +316,10 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/unenc-rsa-pkcs8.pub.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/unknown-oid.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/withdompar_private.pkcs8.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/wrong-pem-delimiter-rsa.pem
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/x25519-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/x25519-v2-with-wrong-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/x448-v2-with-public-key.der
+${PYSITELIB}/cryptography_vectors/asymmetric/PKCS8/x448-v2-with-wrong-public-key.der
 ${PYSITELIB}/cryptography_vectors/asymmetric/RSA/FIPS_186-2/KeyGenRSA.rsp
 ${PYSITELIB}/cryptography_vectors/asymmetric/RSA/FIPS_186-2/Readme.txt
 ${PYSITELIB}/cryptography_vectors/asymmetric/RSA/FIPS_186-2/SigGen15_186-2.rsp
@@ -321,6 +367,7 @@ ${PYSITELIB}/cryptography_vectors/asymmetric/RSA/pkcs-1v2-1d2-vec/pss-vect.txt
 ${PYSITELIB}/cryptography_vectors/asymmetric/RSA/pkcs-1v2-1d2-vec/readme.txt
 ${PYSITELIB}/cryptography_vectors/asymmetric/RSA/pkcs1v15crypt-vectors.txt
 ${PYSITELIB}/cryptography_vectors/asymmetric/RSA/pkcs1v15sign-vectors.txt
+${PYSITELIB}/cryptography_vectors/asymmetric/Traditional_OpenSSL_Serialization/dsa-inconsistent-public-key.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/Traditional_OpenSSL_Serialization/dsa-wrong-version.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/Traditional_OpenSSL_Serialization/dsa.1024.pem
 ${PYSITELIB}/cryptography_vectors/asymmetric/Traditional_OpenSSL_Serialization/dsa.2048.pem
@@ -2335,6 +2382,8 @@ ${PYSITELIB}/cryptography_vectors/x509/custom/basic_constraints_not_critical.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/bc_path_length_zero.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/ca/ca.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/ca/ca_key.pem
+${PYSITELIB}/cryptography_vectors/x509/custom/ca/rsa_2040_key.pem
+${PYSITELIB}/cryptography_vectors/x509/custom/ca/rsa_2047_key.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/ca/rsa_ca.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/ca/rsa_key.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/ca/rsae_ca.pem
@@ -2369,6 +2418,7 @@ ${PYSITELIB}/cryptography_vectors/x509/custom/crl_inner_outer_mismatch.der
 ${PYSITELIB}/cryptography_vectors/x509/custom/crl_inval_cert_issuer_entry_ext.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/crl_inval_date_fractional_seconds.der
 ${PYSITELIB}/cryptography_vectors/x509/custom/crl_invalid_time.der
+${PYSITELIB}/cryptography_vectors/x509/custom/crl_issuer_invalid_numeric_string.der
 ${PYSITELIB}/cryptography_vectors/x509/custom/crl_issuer_invalid_printable_string.der
 ${PYSITELIB}/cryptography_vectors/x509/custom/crl_md2_unknown_crit_entry_ext.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/crl_no_next_update.pem
@@ -2380,6 +2430,8 @@ ${PYSITELIB}/cryptography_vectors/x509/custom/ec_no_named_curve.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/ecdsa_null_alg.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/ekucrit-testuser-cert.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/empty-eku.pem
+${PYSITELIB}/cryptography_vectors/x509/custom/empty-ian.pem
+${PYSITELIB}/cryptography_vectors/x509/custom/empty-san.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/extended_key_usage.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/freshestcrl.pem
 ${PYSITELIB}/cryptography_vectors/x509/custom/ian_uri.pem
@@ -2483,6 +2535,7 @@ ${PYSITELIB}/cryptography_vectors/x509/ocsp/resp-unauthorized.der
 ${PYSITELIB}/cryptography_vectors/x509/ocsp/resp-unknown-extension.der
 ${PYSITELIB}/cryptography_vectors/x509/ocsp/resp-unknown-hash-alg.der
 ${PYSITELIB}/cryptography_vectors/x509/ocsp/resp-unknown-response-status.der
+${PYSITELIB}/cryptography_vectors/x509/ocsp/resp-unsuccessful-response-bytes.der
 ${PYSITELIB}/cryptography_vectors/x509/rapidssl_sha256_ca_g3.pem
 ${PYSITELIB}/cryptography_vectors/x509/requests/bad-version.pem
 ${PYSITELIB}/cryptography_vectors/x509/requests/basic_constraints.pem
@@ -2506,6 +2559,7 @@ ${PYSITELIB}/cryptography_vectors/x509/requests/rsa_sha256.der
 ${PYSITELIB}/cryptography_vectors/x509/requests/rsa_sha256.pem
 ${PYSITELIB}/cryptography_vectors/x509/requests/san_rsa_sha1.der
 ${PYSITELIB}/cryptography_vectors/x509/requests/san_rsa_sha1.pem
+${PYSITELIB}/cryptography_vectors/x509/requests/two-extension-requests.pem
 ${PYSITELIB}/cryptography_vectors/x509/requests/two_basic_constraints.pem
 ${PYSITELIB}/cryptography_vectors/x509/requests/unsupported_extension.pem
 ${PYSITELIB}/cryptography_vectors/x509/requests/unsupported_extension_critical.pem

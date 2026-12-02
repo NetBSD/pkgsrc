@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.42 2026/10/12 11:17:54 wiz Exp $
+@comment $NetBSD: PLIST,v 1.43 2026/12/02 05:57:06 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -51,6 +51,7 @@ ${PYSITELIB}/cryptography/hazmat/bindings/_rust/asn1.pyi
 ${PYSITELIB}/cryptography/hazmat/bindings/_rust/cobblestone.pyi
 ${PYSITELIB}/cryptography/hazmat/bindings/_rust/declarative_asn1.pyi
 ${PYSITELIB}/cryptography/hazmat/bindings/_rust/exceptions.pyi
+${PYSITELIB}/cryptography/hazmat/bindings/_rust/fernet.pyi
 ${PYSITELIB}/cryptography/hazmat/bindings/_rust/ocsp.pyi
 ${PYSITELIB}/cryptography/hazmat/bindings/_rust/openssl/__init__.pyi
 ${PYSITELIB}/cryptography/hazmat/bindings/_rust/openssl/aead.pyi
