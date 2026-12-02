@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4746 2026/11/30 20:55:04 ktnb Exp $
+# $NetBSD: Makefile,v 1.4747 2026/12/02 02:14:17 agc Exp $
 #
 
 COMMENT=	Development utilities
@@ -995,6 +995,7 @@ SUBDIR+=	libbsd
 SUBDIR+=	libbstring
 SUBDIR+=	libcbor
 SUBDIR+=	libcerf
+SUBDIR+=	libchardet
 SUBDIR+=	libcompizconfig
 SUBDIR+=	libconfig
 SUBDIR+=	libctl
