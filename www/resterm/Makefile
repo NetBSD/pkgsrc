@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.78 2026/11/16 10:27:01 drixter Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/02 15:26:03 drixter Exp $
 
-DISTNAME=	resterm-1.18.2
+DISTNAME=	resterm-1.18.3
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=unkn0wn-root/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
