@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8626 2026/12/02 05:57:32 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8627 2026/12/02 06:05:07 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12737,3 +12737,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/ansible to 15.1.0 [adam 2026-12-02]
 	Updated security/py-cryptography to 51.0.0 [adam 2026-12-02]
 	Updated security/py-cryptography_vectors to 51.0.0 [adam 2026-12-02]
+	Updated security/py-OpenSSL to 26.5.1 [adam 2026-12-02]
+	Updated security/py-bcrypt to 5.1.0 [adam 2026-12-02]
