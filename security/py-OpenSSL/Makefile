@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.83 2026/08/02 07:33:54 adam Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/02 06:00:31 adam Exp $
 
-DISTNAME=	pyopenssl-26.4.0
+DISTNAME=	pyopenssl-26.5.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/pyopenssl/OpenSSL/}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pyopenssl/}
@@ -11,9 +11,9 @@ COMMENT=	Python interface to the OpenSSL library
 LICENSE=	apache-2.0
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
-DEPENDS+=	${PYPKGPREFIX}-cryptography>=49.0:../../security/py-cryptography
-TEST_DEPENDS+=	${PYPKGPREFIX}-flaky-[0-9]*:../../devel/py-flaky
-TEST_DEPENDS+=	${PYPKGPREFIX}-pretend-[0-9]*:../../devel/py-pretend
+DEPENDS+=	${PYPKGPREFIX}-cryptography>=49.0.0:../../security/py-cryptography
+TEST_DEPENDS+=	${PYPKGPREFIX}-pretend>=0:../../devel/py-pretend
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-rerunfailures>=0:../../devel/py-test-rerunfailures
 
 .include "../../lang/python/pyversion.mk"
 .if ${PYTHON_VERSION} < 313
