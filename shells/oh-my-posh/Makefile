@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.386 2026/11/27 08:35:53 pin Exp $
+# $NetBSD: Makefile,v 1.387 2026/12/02 12:29:01 pin Exp $
 
-DISTNAME=		oh-my-posh-33.4.1
+DISTNAME=		oh-my-posh-33.4.2
 CATEGORIES=		shells
 MASTER_SITES=		${MASTER_SITE_GITHUB:=JanDeDobbeleer/}
 GITHUB_TAG=		v${PKGVERSION_NOREV}
