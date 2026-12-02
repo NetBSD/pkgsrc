@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8625 2026/12/02 05:47:29 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8626 2026/12/02 05:57:32 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12735,3 +12735,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/split-thai to 2.47 [scole 2026-12-02]
 	Updated devel/SDL3 to 3.4.22 [adam 2026-12-02]
 	Updated sysutils/ansible to 15.1.0 [adam 2026-12-02]
+	Updated security/py-cryptography to 51.0.0 [adam 2026-12-02]
+	Updated security/py-cryptography_vectors to 51.0.0 [adam 2026-12-02]
