@@ -1,0 +1,2 @@
+bin/imapclient-interact @PREFIX@/bin/imapclient-interact-@PYVERSSUFFIX@
+bin/imapclient-livetest @PREFIX@/bin/imapclient-livetest-@PYVERSSUFFIX@

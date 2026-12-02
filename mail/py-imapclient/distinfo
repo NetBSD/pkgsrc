@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2026/01/20 19:54:06 adam Exp $
+$NetBSD: distinfo,v 1.7 2026/12/02 09:56:46 adam Exp $
 
-BLAKE2s (imapclient-3.1.0.tar.gz) = f776370bde49fba3003aee4d6399c19106384e977755f1d152711e691637754c
-SHA512 (imapclient-3.1.0.tar.gz) = 76cac63f212469e8bff61d2976b500d273a6b16d53e28b4e629abc01e987402f3266ac08840f6ccd47571202351a7cf39ea84bdb47fa381b9ffe84d9bc38916a
-Size (imapclient-3.1.0.tar.gz) = 199675 bytes
+BLAKE2s (imapclient-4.3.0.tar.gz) = a302c8521743697a32a4c3d3621359352dd1ab64a5ed5afaed5b8f0ebe47b0f9
+SHA512 (imapclient-4.3.0.tar.gz) = a74def9b410de37fbb851939fd0428b74aaed9b638deeb3cd03470f313b512b045ec4800a595bd907d6f970b3c16aca546f6406215d7204fa72873d70e2d8937
+Size (imapclient-4.3.0.tar.gz) = 74087 bytes
