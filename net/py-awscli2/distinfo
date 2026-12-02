@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.2 2025/09/14 16:54:42 wiz Exp $
+$NetBSD: distinfo,v 1.3 2026/12/02 12:15:09 adam Exp $
 
-BLAKE2s (awscli2-2.28.25.tar.gz) = 0eabaca08343278c6d5781b2a963abc89120c9a44bc41e33f7620c7b8964af8b
-SHA512 (awscli2-2.28.25.tar.gz) = 1e02507992f0f49e7f174d2aaa81a41c9f4d955a8954e7515527d0cbdd6efca24a141eca79c02d5d73eb5d98c504fc9839529ba1eb715964cda13b127345f14b
-Size (awscli2-2.28.25.tar.gz) = 16887471 bytes
-SHA1 (patch-awscli_botocore_httpsession.py) = 2c16d6bf744d7904afb434745e354ba4de7b2751
+BLAKE2s (aws-cli-2.43.1.tar.gz) = 12ab7c999e154f91116a5a50a6ec13c6cb8be43abb3854c1527141294a9278cc
+SHA512 (aws-cli-2.43.1.tar.gz) = 5d2823a92fc15fa4eee3cac24dbd6bbc3d0f92342cb53aae4f9c5d7f78d37ba6bdc89d094f3df24b8c1a2d5a3a203a4bee575fc8625d75625566dbb2b555037c
+Size (aws-cli-2.43.1.tar.gz) = 23849224 bytes
+SHA1 (patch-backends_pep517.py) = 9b9e26bd779e51a5ac164cd5354fa2e3407354e4
