@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2025/04/15 05:38:03 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/02 09:21:10 adam Exp $
 
-DISTNAME=	flower-2.0.1
+DISTNAME=	flower-2.2.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	net python
 MASTER_SITES=	${MASTER_SITE_PYPI:=f/flower/}
 
@@ -13,10 +12,10 @@ LICENSE=	modified-bsd
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 DEPENDS+=	${PYPKGPREFIX}-celery>=5.0.5:../../net/py-celery
-DEPENDS+=	${PYPKGPREFIX}-tornado>=5.0.0:../../www/py-tornado
+DEPENDS+=	${PYPKGPREFIX}-humanize>=0:../../textproc/py-humanize
 DEPENDS+=	${PYPKGPREFIX}-prometheus_client>=0.8.0:../../net/py-prometheus_client
-DEPENDS+=	${PYPKGPREFIX}-humanize-[0-9]*:../../textproc/py-humanize
-DEPENDS+=	${PYPKGPREFIX}-pytz-[0-9]*:../../time/py-pytz
+DEPENDS+=	${PYPKGPREFIX}-pytz>=0:../../time/py-pytz
+DEPENDS+=	${PYPKGPREFIX}-tornado>=6.5.7:../../www/py-tornado
 
 USE_LANGUAGES=	# none
 

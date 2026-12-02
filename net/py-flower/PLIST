@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2025/04/15 05:38:03 adam Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/02 09:21:10 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -51,11 +51,12 @@ ${PYSITELIB}/flower/static/js/jquery-3.6.4.min.js
 ${PYSITELIB}/flower/static/js/jquery-3.6.4.min.map
 ${PYSITELIB}/flower/static/js/moment-2.29.4.min.js
 ${PYSITELIB}/flower/static/js/moment-timezone-with-data-2.29.4.min.js
-${PYSITELIB}/flower/static/swagger.json
+${PYSITELIB}/flower/static/js/theme.js
 ${PYSITELIB}/flower/templates/404.html
 ${PYSITELIB}/flower/templates/base.html
 ${PYSITELIB}/flower/templates/broker.html
 ${PYSITELIB}/flower/templates/error.html
+${PYSITELIB}/flower/templates/logout.html
 ${PYSITELIB}/flower/templates/navbar.html
 ${PYSITELIB}/flower/templates/task.html
 ${PYSITELIB}/flower/templates/tasks.html
@@ -67,6 +68,12 @@ ${PYSITELIB}/flower/urls.pyo
 ${PYSITELIB}/flower/utils/__init__.py
 ${PYSITELIB}/flower/utils/__init__.pyc
 ${PYSITELIB}/flower/utils/__init__.pyo
+${PYSITELIB}/flower/utils/authentication.py
+${PYSITELIB}/flower/utils/authentication.pyc
+${PYSITELIB}/flower/utils/authentication.pyo
+${PYSITELIB}/flower/utils/blocking.py
+${PYSITELIB}/flower/utils/blocking.pyc
+${PYSITELIB}/flower/utils/blocking.pyo
 ${PYSITELIB}/flower/utils/broker.py
 ${PYSITELIB}/flower/utils/broker.pyc
 ${PYSITELIB}/flower/utils/broker.pyo
