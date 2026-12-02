@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8634 2026/12/02 09:10:47 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8635 2026/12/02 09:27:21 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12751,3 +12751,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/opentofu113 to 1.13.11 [adam 2026-12-02]
 	Updated devel/shfmt to 3.15.0 [adam 2026-12-02]
 	Updated net/helm to 4.3.2 [adam 2026-12-02]
+	Updated net/py-flower to 2.2.0 [adam 2026-12-02]
+	Updated www/py-django-celery-beat to 2.9.0 [adam 2026-12-02]
+	Updated devel/py-pyvcd to 0.5.2 [adam 2026-12-02]
