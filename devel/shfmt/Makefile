@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.50 2026/11/10 18:55:09 bsiegert Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/02 09:05:23 adam Exp $
 
-DISTNAME=	shfmt-3.14.1
-PKGREVISION=	3
+DISTNAME=	shfmt-3.15.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mvdan/}
 GITHUB_PROJECT=	sh
