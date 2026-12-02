@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8621 2026/12/01 21:17:10 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.8622 2026/12/02 02:16:39 agc Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12730,3 +12730,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/freeDiameter to 2.0.0 [wiz 2026-12-01]
 	Updated wm/stumpwm to 26.11 [ktnb 2026-12-01]
 	Updated sysutils/superfile to 1.6.1 [drixter 2026-12-01]
+	Added devel/libchardet version 20260909 [agc 2026-12-01]
