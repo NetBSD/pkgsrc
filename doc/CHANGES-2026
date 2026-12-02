@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8629 2026/12/02 07:41:35 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8630 2026/12/02 08:00:45 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12742,3 +12742,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-uv to 0.13.12 [adam 2026-12-02]
 	Updated devel/py-uv-build to 0.13.12 [adam 2026-12-02]
 	Updated security/ChiPass to 2026.11.1 [wiz 2026-12-02]
+	Updated security/httpx to 1.13.0 [drixter 2026-12-02]
