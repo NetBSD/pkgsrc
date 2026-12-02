@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.23 2026/11/23 12:03:33 adam Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/02 10:10:54 adam Exp $
 
-DISTNAME=	wcmatch-12.0.4
+DISTNAME=	wcmatch-13.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=w/wcmatch/}
