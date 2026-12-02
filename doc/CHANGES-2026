@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8645 2026/12/02 16:39:41 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.8646 2026/12/02 18:02:55 rhialto Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12768,3 +12768,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/lazygit to 0.67.0 [adam 2026-12-02]
 	Updated www/resterm to 1.18.3 [drixter 2026-12-02]
 	Updated mail/aerc to 0.22.1 [ktnb 2026-12-02]
+	Updated emulators/open-simh to 4.1.0.20260715 [rhialto 2026-12-02]
