@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8652 2026/12/03 03:48:50 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8653 2026/12/03 06:17:58 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12775,3 +12775,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/screen to 5.0.3 [ktnb 2026-12-03]
 	Updated lang/guile30 to 3.0.12 [gdt 2026-12-03]
 	Updated net/ruby-net-imap to 0.6.8 [taca 2026-12-03]
+	Updated net/openvpn to 2.7.10 [adam 2026-12-03]
+	Updated devel/libcbor to 0.15.1 [adam 2026-12-03]
