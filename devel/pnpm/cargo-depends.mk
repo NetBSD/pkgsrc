@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.3 2026/12/01 09:23:41 adam Exp $
+# $NetBSD: cargo-depends.mk,v 1.4 2026/12/03 14:37:55 adam Exp $
 
 CARGO_CRATE_DEPENDS+=	addr2line-0.27.1
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
@@ -576,7 +576,7 @@ CARGO_CRATE_DEPENDS+=	sha1-0.10.7
 CARGO_CRATE_DEPENDS+=	sha1-0.11.0
 CARGO_CRATE_DEPENDS+=	sha1-checked-0.10.0
 CARGO_CRATE_DEPENDS+=	sha2-0.10.9
-CARGO_CRATE_DEPENDS+=	sha2-0.11.2
+CARGO_CRATE_DEPENDS+=	sha2-0.11.3
 CARGO_CRATE_DEPENDS+=	sha2-asm-0.6.4
 CARGO_CRATE_DEPENDS+=	sha3-0.10.9
 CARGO_CRATE_DEPENDS+=	sharded-slab-0.1.7
@@ -645,7 +645,7 @@ CARGO_CRATE_DEPENDS+=	sync_wrapper-1.0.2
 CARGO_CRATE_DEPENDS+=	synstructure-0.14.0
 CARGO_CRATE_DEPENDS+=	sys_traits-0.1.29
 CARGO_CRATE_DEPENDS+=	sys_traits_macros-0.1.0
-CARGO_CRATE_DEPENDS+=	sysinfo-0.40.4
+CARGO_CRATE_DEPENDS+=	sysinfo-0.40.5
 CARGO_CRATE_DEPENDS+=	tabled-0.22.0
 CARGO_CRATE_DEPENDS+=	tabled_derive-0.12.0
 CARGO_CRATE_DEPENDS+=	tap-1.0.1
@@ -763,6 +763,7 @@ CARGO_CRATE_DEPENDS+=	windows-future-0.3.2
 CARGO_CRATE_DEPENDS+=	windows-implement-0.60.2
 CARGO_CRATE_DEPENDS+=	windows-interface-0.59.3
 CARGO_CRATE_DEPENDS+=	windows-link-0.2.1
+CARGO_CRATE_DEPENDS+=	windows-link-0.101.0
 CARGO_CRATE_DEPENDS+=	windows-numerics-0.3.1
 CARGO_CRATE_DEPENDS+=	windows-result-0.4.1
 CARGO_CRATE_DEPENDS+=	windows-strings-0.5.1
@@ -770,6 +771,7 @@ CARGO_CRATE_DEPENDS+=	windows-sys-0.52.0
 CARGO_CRATE_DEPENDS+=	windows-sys-0.59.0
 CARGO_CRATE_DEPENDS+=	windows-sys-0.60.2
 CARGO_CRATE_DEPENDS+=	windows-sys-0.61.2
+CARGO_CRATE_DEPENDS+=	windows-sys-0.101.0
 CARGO_CRATE_DEPENDS+=	windows-targets-0.52.6
 CARGO_CRATE_DEPENDS+=	windows-targets-0.53.5
 CARGO_CRATE_DEPENDS+=	windows-threading-0.2.1
