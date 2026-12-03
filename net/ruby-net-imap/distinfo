@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/02/11 08:44:48 taca Exp $
+$NetBSD: distinfo,v 1.14 2026/12/03 03:48:33 taca Exp $
 
-BLAKE2s (net-imap-0.5.13.gem) = bb290c510d90110043aef4436ca5cf03df67eaf9fb3d43878418866150d68c0a
-SHA512 (net-imap-0.5.13.gem) = 0178c82b6d94a80eb986dc985276829abc3b90a21ddec3efcda7d500b32f9c0af2a463c18423e22bbfc4cc0568df1b1c9a63c4e22066ff2f8a8f04ed8f5a1d48
-Size (net-imap-0.5.13.gem) = 181248 bytes
+BLAKE2s (net-imap-0.6.8.gem) = 7b368d4444b5874904010a6c68793f42d7099da4be945868aec1aa7b6a9c1f95
+SHA512 (net-imap-0.6.8.gem) = d997c9e99ab3b107fbe5bbf379f037065fefe79d84bcfa4a3ddfb1472ff31ed8b8704d05485abadfc63242becc67013afa6d138b48464a602389c649dcc0eb45
+Size (net-imap-0.6.8.gem) = 199168 bytes

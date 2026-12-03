@@ -1,5 +1,8 @@
-@comment $NetBSD: PLIST,v 1.10 2026/02/11 08:44:48 taca Exp $
+@comment $NetBSD: PLIST,v 1.11 2026/12/03 03:48:33 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
+${GEM_LIBDIR}/.document
+${GEM_LIBDIR}/.rdoc_options
+${GEM_LIBDIR}/.simplecov
 ${GEM_LIBDIR}/BSDL
 ${GEM_LIBDIR}/COPYING
 ${GEM_LIBDIR}/Gemfile
@@ -17,7 +20,6 @@ ${GEM_LIBDIR}/lib/net/imap/config/attr_type_coercion.rb
 ${GEM_LIBDIR}/lib/net/imap/config/attr_version_defaults.rb
 ${GEM_LIBDIR}/lib/net/imap/connection_state.rb
 ${GEM_LIBDIR}/lib/net/imap/data_encoding.rb
-${GEM_LIBDIR}/lib/net/imap/data_lite.rb
 ${GEM_LIBDIR}/lib/net/imap/deprecated_client_options.rb
 ${GEM_LIBDIR}/lib/net/imap/errors.rb
 ${GEM_LIBDIR}/lib/net/imap/esearch_result.rb
@@ -54,6 +56,7 @@ ${GEM_LIBDIR}/lib/net/imap/stringprep/saslprep_tables.rb
 ${GEM_LIBDIR}/lib/net/imap/stringprep/tables.rb
 ${GEM_LIBDIR}/lib/net/imap/stringprep/trace.rb
 ${GEM_LIBDIR}/lib/net/imap/uidplus_data.rb
+${GEM_LIBDIR}/lib/net/imap/utils.rb
 ${GEM_LIBDIR}/lib/net/imap/vanished_data.rb
 ${GEM_LIBDIR}/net-imap.gemspec
 ${GEM_LIBDIR}/rakelib/benchmarks.rake
