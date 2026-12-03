@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2024/05/02 07:51:56 pho Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/03 10:01:50 drixter Exp $
 bin/shellcheck
 lib/ShellCheck-${PKGVERSION}/${HS_VERSION}/package-description
 lib/ShellCheck-${PKGVERSION}/${HS_VERSION}/package-id
@@ -44,9 +44,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Checks/ShellSupport.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Data.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Data.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Data.p_hi
-${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Debug.dyn_hi
-lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Debug.hi
-${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Debug.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/EditorConfig.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/EditorConfig.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/EditorConfig.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Fixer.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Fixer.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/ShellCheck/Fixer.p_hi
@@ -105,7 +105,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/ShellCheck-${PKGVERSION}/html/ShellCheck-Ch
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ShellCheck-${PKGVERSION}/html/ShellCheck-Checks-Custom.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ShellCheck-${PKGVERSION}/html/ShellCheck-Checks-ShellSupport.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ShellCheck-${PKGVERSION}/html/ShellCheck-Data.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/ShellCheck-${PKGVERSION}/html/ShellCheck-Debug.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ShellCheck-${PKGVERSION}/html/ShellCheck-EditorConfig.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ShellCheck-${PKGVERSION}/html/ShellCheck-Fixer.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ShellCheck-${PKGVERSION}/html/ShellCheck-Formatter-CheckStyle.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ShellCheck-${PKGVERSION}/html/ShellCheck-Formatter-Diff.html

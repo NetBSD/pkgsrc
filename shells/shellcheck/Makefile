@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/11/13 14:39:43 pho Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/03 10:01:50 drixter Exp $
 
-DISTNAME=	ShellCheck-0.11.0
+DISTNAME=	ShellCheck-0.12.0
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	1
 CATEGORIES=	shells devel
 
 MAINTAINER=	drixter@e-utp.net

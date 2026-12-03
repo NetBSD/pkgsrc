@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2026/06/14 08:35:34 drixter Exp $
+$NetBSD: distinfo,v 1.9 2026/12/03 10:01:50 drixter Exp $
 
-BLAKE2s (ShellCheck-0.11.0.tar.gz) = c82b51f85a8d3ed70fc8f372bcc7204223259bc7a0df095785f0b83192f97661
-SHA512 (ShellCheck-0.11.0.tar.gz) = 138cb7ad447a715528d6fe5af0fef43046516fbb9eebf5f30def6358a84416e13e9f89bbe4843039a0a7a19c944f2cf44ed51d64c17502aaf6d04b2581d81d83
-Size (ShellCheck-0.11.0.tar.gz) = 239314 bytes
+BLAKE2s (ShellCheck-0.12.0.tar.gz) = 576539649e9aac14525fa35306c6593f5ce921628124a446107e72c0a4e7268c
+SHA512 (ShellCheck-0.12.0.tar.gz) = 41508fcd9907c6a874f0afff3eca5598dd8b092b500d595898cb06ea617776eacbb737c0916c44a49a7fc8a8efe35349a2d410dca2ff9a8c7941d83f073a0843
+Size (ShellCheck-0.12.0.tar.gz) = 260956 bytes
