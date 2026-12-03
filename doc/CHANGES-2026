@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8665 2026/12/03 12:28:42 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8666 2026/12/03 13:07:54 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12798,3 +12798,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/tor to 0.4.9.18 [adam 2026-12-03]
 	Updated textproc/py-docutils to 0.23.1 [adam 2026-12-03]
 	Updated www/py-publicsuffixlist to 1.1.2.20261203 [adam 2026-12-03]
+	Updated databases/py-fakeredis to 2.41.0 [adam 2026-12-03]
+	Updated security/py-authlib to 1.9.11 [adam 2026-12-03]
