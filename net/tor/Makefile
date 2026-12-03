@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.206 2026/11/16 11:32:07 wiz Exp $
+# $NetBSD: Makefile,v 1.207 2026/12/03 12:09:36 adam Exp $
 
-DISTNAME=	tor-0.4.9.17
+DISTNAME=	tor-0.4.9.18
 CATEGORIES=	net security
 MASTER_SITES=	https://dist.torproject.org/
 
