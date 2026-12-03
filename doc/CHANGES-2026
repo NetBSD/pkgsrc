@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8649 2026/12/02 22:03:47 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8650 2026/12/03 02:26:49 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12772,3 +12772,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/ddd to 3.5.0 [hauke 2026-12-02]
 	Updated games/luanti to 5.18.1 [ktnb 2026-12-02]
 	Updated math/gsl to 2.9 [wiz 2026-12-02]
+	Updated misc/screen to 5.0.3 [ktnb 2026-12-03]
