@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.42 2026/11/23 12:17:39 adam Exp $
+$NetBSD: distinfo,v 1.43 2026/12/03 13:07:38 adam Exp $
 
-BLAKE2s (authlib-1.9.10.tar.gz) = 5025b3d6535ca0919cb059cde4a8231426eaf61cb4f1c0896303a85f3ea756b8
-SHA512 (authlib-1.9.10.tar.gz) = 0e7c9e9bfa8db726efc99772c0a0a15003f1015da877ac958d46bd30416aa6874e272c8275aab8ce28848e0a517937cc9e67782dd68e021d1a25fd8df76cb2a1
-Size (authlib-1.9.10.tar.gz) = 184323 bytes
+BLAKE2s (authlib-1.9.11.tar.gz) = bfab3b7b6dc0ee8f913a5f11acc03cbabba1c4716a72e486824880601d0cccfc
+SHA512 (authlib-1.9.11.tar.gz) = e743cb29819303958611e6cd8406f40bd463f6e08cd6146a19a85fdbc3cc9c494b42f732566b8db867a83feea98d093198cd6c2a3324b66f6b6f3d8123d8119c
+Size (authlib-1.9.11.tar.gz) = 184519 bytes

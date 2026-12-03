@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.45 2026/11/23 12:17:39 adam Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/03 13:07:38 adam Exp $
 
-DISTNAME=	authlib-1.9.10
+DISTNAME=	authlib-1.9.11
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/authlib/}
