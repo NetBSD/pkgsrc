@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/11/30 12:41:03 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/03 10:47:51 adam Exp $
 
-DISTNAME=	cargo-deny-0.22.2
+DISTNAME=	cargo-deny-0.22.3
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=EmbarkStudios/}
 

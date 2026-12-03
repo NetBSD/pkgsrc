@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.7 2026/11/30 12:41:03 adam Exp $
+$NetBSD: distinfo,v 1.8 2026/12/03 10:47:51 adam Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -48,9 +48,9 @@ Size (bytes-1.12.2.crate) = 79024 bytes
 BLAKE2s (camino-1.2.6.crate) = 7f8f31c88faf025ee5f990e394d1c73f26b28764936f7a908cf173e786399588
 SHA512 (camino-1.2.6.crate) = 8e116488fd75c40841b8ec37f5304191e52662de1647c3151322275d51dbfc4b10f01cf0236afeedd7d77473da806dd7538b9a6c38b10dcfa654e254d0171c68
 Size (camino-1.2.6.crate) = 39988 bytes
-BLAKE2s (cargo-deny-0.22.2.tar.gz) = dfd250a85904871b2191e521c2452a4f5e0a890a6416528b812167cebc083818
-SHA512 (cargo-deny-0.22.2.tar.gz) = 2016a71b516e0d4cc3de67382aad261347e9cd50f9a08fe99f779b0fe7108dcf7d2998b00f3551ac1b0a4152c8fec8a88b7b896467106bf57989715da449ddf8
-Size (cargo-deny-0.22.2.tar.gz) = 584766 bytes
+BLAKE2s (cargo-deny-0.22.3.tar.gz) = 591f6b341ebe7b7651cbadb7a603d35ca4bf225fbf7a7cfa69bb7958ff08e8ad
+SHA512 (cargo-deny-0.22.3.tar.gz) = 43c9d2efed1e534776c5069aaf7b7ee0b532de9a327fca94c786e1b2ee0c67b35f929bf8db495847075b0d844d1166359dc1dcbac92c78ddb3d53a9268a79f2c
+Size (cargo-deny-0.22.3.tar.gz) = 584862 bytes
 BLAKE2s (cc-1.12.0.crate) = fc04c90550ca019759c9ad11debccd665c146b3a7d92261fdc8c6a3738a53afd
 SHA512 (cc-1.12.0.crate) = 5a0f0cfc7889ee475ab4fd3c69da0508aa45ad5c046b3d71a9889a7d2702fbd568a121dc20c2772a2089c8053c02d152701c538cc32dd17be2daac1876b139e7
 Size (cc-1.12.0.crate) = 152352 bytes
@@ -372,9 +372,9 @@ Size (serde_derive-1.0.229.crate) = 59864 bytes
 BLAKE2s (serde_json-1.0.154.crate) = 1e5506f513de42a397ce58635ee792a34b596241fc4ae9920d6ad3b2c5314c28
 SHA512 (serde_json-1.0.154.crate) = 64c28e863932fc0a31f5a01876238acd8f245e092e322ce4efc97651abccf285ce4e20805e65d912487d56526e70dca143c96bb66e35d480331ab82cb3b46fbf
 Size (serde_json-1.0.154.crate) = 158079 bytes
-BLAKE2s (sha2-0.11.2.crate) = 2e6a11b08741d0c09f0b0f29605ed2878cce54f19e2d1dcfe38a2e1a0db33b2f
-SHA512 (sha2-0.11.2.crate) = 9c5780be305339476104b1100689da15f9bce5edc0e787b3311c2c3101eea3583a56bde4e3e1e1284d9ac691875ad708581a949a3c33ededb50fd486f8a2e99a
-Size (sha2-0.11.2.crate) = 33863 bytes
+BLAKE2s (sha2-0.11.3.crate) = d3c683404f41cc1ca92a4a9ae5daae81a66237d4e45b26ccc56d186cb6df545d
+SHA512 (sha2-0.11.3.crate) = 31793a45f4d971d0c5b9b944fae72f33b45e60866b888dc21d986011d417be9edc7282d00b1a1b5ec991cc4c8fe953a81b424e4153b47f8c4b5cafff2beb625e
+Size (sha2-0.11.3.crate) = 33999 bytes
 BLAKE2s (shlex-2.0.1.crate) = 5b5a3bb8700bbe3e169d6cf5b7a115324435d22823055086a533c4a8b8778fd7
 SHA512 (shlex-2.0.1.crate) = d1bf35e2c5a93c718d3cc395fc4b06cc0c42d4891c0f37247de7e179492478020f0c57ae74c461d5bb1f833b071fd5c036d8d6d6ab8b61be6140cb64ae525921
 Size (shlex-2.0.1.crate) = 19332 bytes
@@ -408,9 +408,9 @@ Size (syn-3.0.10.crate) = 314214 bytes
 BLAKE2s (synstructure-0.14.0.crate) = cda4993d7d297386b6580f737968a39fca80195467c0b81c33e9344647549ed5
 SHA512 (synstructure-0.14.0.crate) = 3f7ba6010075ddddd968e177dd1be51566abd7e8e23f1a8f206eee0fb23ee3a8ccc5ad8869fa6c637b93d58fc02daea584cf2b238faeb7c160c2aaae2139ded7
 Size (synstructure-0.14.0.crate) = 19010 bytes
-BLAKE2s (tame-index-0.28.0.crate) = a4cd6e99feaeb067cbd3ef0f1ed1be7b5c151cca653ac673e7a8ec98487ca0b5
-SHA512 (tame-index-0.28.0.crate) = d2003f81daa8c107e4e5d52099fe46532440953cdcc0b9208d032677d0f7c06fe2900d048320c84371d8aa673b5cf8fb4a9a739def1d5b75fad09af6e03d976d
-Size (tame-index-0.28.0.crate) = 65879 bytes
+BLAKE2s (tame-index-0.28.1.crate) = 8d5dda0ffcf30457cd79bed42a67734068b8d994510160aa32fbd89199c273f0
+SHA512 (tame-index-0.28.1.crate) = fdd645cdd4ecfed63248bc6d14cbc96d75b9a625fda37c1f74aa69173a0bc0ca5ffb1be20bc0f690e9136dd23a70cddd09b560c7af9ae46cd7d265ca1936b64f
+Size (tame-index-0.28.1.crate) = 66035 bytes
 BLAKE2s (tap-1.0.1.crate) = 53f99ee7163ca9302a9cd35c56302c86e113c8c1c27902da720035740dd6ea34
 SHA512 (tap-1.0.1.crate) = d69ff11a46e2fbc276212511878f48eb93640c0b147df6578ea057b23625f9366a7fc3926693fc3809688537af5ca919c91605beed364decf83c35a032310995
 Size (tap-1.0.1.crate) = 11316 bytes
