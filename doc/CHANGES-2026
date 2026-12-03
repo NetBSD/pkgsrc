@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8667 2026/12/03 14:19:47 ryoon Exp $
+$NetBSD: CHANGES-2026,v 1.8668 2026/12/03 14:34:42 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12801,3 +12801,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated databases/py-fakeredis to 2.41.0 [adam 2026-12-03]
 	Updated security/py-authlib to 1.9.11 [adam 2026-12-03]
 	Updated net/nsd to 4.15.4 [ryoon 2026-12-03]
+	Updated devel/unordered-dense to 5.4.0 [ktnb 2026-12-03]
