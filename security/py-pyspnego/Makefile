@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2026/10/16 19:44:12 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/03 07:49:43 adam Exp $
 
-DISTNAME=	pyspnego-0.12.4
+DISTNAME=	pyspnego-0.13.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pyspnego/}

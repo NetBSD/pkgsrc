@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2026/10/08 16:45:00 adam Exp $
+$NetBSD: distinfo,v 1.12 2026/12/03 07:49:43 adam Exp $
 
-BLAKE2s (pyspnego-0.12.4.tar.gz) = d9cc79be99f5d51dd4e2dcf5d23d1ab89b6149fa7ba93b3de41e126b87a16591
-SHA512 (pyspnego-0.12.4.tar.gz) = ae24f43d0d2936c425158c2c5d807785bbe7dbc2b2c50477ffd413fcb851893ffc62412c684ce267551c1b87c6055929baec3ff74bbda37f7d9e004b4ceb82ba
-Size (pyspnego-0.12.4.tar.gz) = 235376 bytes
+BLAKE2s (pyspnego-0.13.0.tar.gz) = 55757d8841a96e5e8d75499912fc9f5f4e93710964c7e246cbd336050414bbbd
+SHA512 (pyspnego-0.13.0.tar.gz) = a1f6ddfb8797c6128be8a69b69ff1b6bdd5cd99bce76a6fc7e6af79cb137e5375056eb3d393680b5e5fcec037b25f5bcec74ef0ddf54b2e6967fc3203b2153f5
+Size (pyspnego-0.13.0.tar.gz) = 243521 bytes
