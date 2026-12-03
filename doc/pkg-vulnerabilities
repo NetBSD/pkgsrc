@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.819 2026/12/01 19:58:20 wiz Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.820 2026/12/03 18:23:09 spz Exp $
 #
 #FORMAT 1.0.0
 #
@@ -30523,3 +30523,7 @@ llama.cpp-[0-9]*	input-validation		https://www.cve.org/CVERecord?id=CVE-2026-781
 llama.cpp-[0-9]*	input-validation		https://www.cve.org/CVERecord?id=CVE-2026-78148
 llama.cpp-[0-9]*	input-validation		https://www.cve.org/CVERecord?id=CVE-2026-86317
 llama.cpp-[0-9]*	float-overflow		https://www.cve.org/CVERecord?id=CVE-2026-116467
+py{39,310,311,312,313,314,315}-mercurial<7.2.6	remote-code-execution	https://www.mercurial-scm.org/relnotes/7.2#hg-sa-2026-004-config-injection-through-malformed-hgsub
+py{39,310,311,312,313,314,315}-mercurial<7.2.6	arbitrary-code-execution	https://www.mercurial-scm.org/relnotes/7.2#hg-sa-2026-001-arbitrary-code-execution-via-archive-and-others
+py{39,310,311,312,313,314,315}-mercurial>=2.6<7.2.6	local-symlink-race	https://www.mercurial-scm.org/relnotes/7.2#hg-sa-2026-003-writing-through-a-symlink-during-a-parallel-update
+py{39,310,311,312,313,314,315}-mercurial>=7.1<7.2.6	cache-poisoning	https://www.mercurial-scm.org/relnotes/7.2#hg-sa-2026-002-integrity-check-bypass-through-cache-poisoning
