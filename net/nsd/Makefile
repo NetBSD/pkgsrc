@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.141 2026/11/19 14:30:50 taca Exp $
+# $NetBSD: Makefile,v 1.142 2026/12/03 14:19:33 ryoon Exp $
 
-DISTNAME=	nsd-4.15.3
+DISTNAME=	nsd-4.15.4
 CATEGORIES=	net
 MASTER_SITES=	http://www.nlnetlabs.nl/downloads/nsd/
 
