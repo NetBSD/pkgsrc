@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.1 2026/11/23 10:32:46 adam Exp $
+$NetBSD: distinfo,v 1.2 2026/12/03 12:07:24 adam Exp $
 
 BLAKE2s (addr2line-0.27.1.crate) = 282d520d6977799580f2d5e6ce130b5c0be288bcc2084a87429fd455f3b71c88
 SHA512 (addr2line-0.27.1.crate) = 0a5c5495da259972662a70028786af8ecaae2ab1d996757530fe8f6d5e72e609b802fb1961bad933a62b49cbffaa3de4831f28e1dcdefcf82e035d4f8cd59798
@@ -2370,9 +2370,9 @@ Size (rustc-hash-2.1.3.crate) = 14811 bytes
 BLAKE2s (rustc_version-0.4.1.crate) = f0d198d0457135ca7572b41cd2440f1b0ca075013f53b384d07c00db8c5d2e84
 SHA512 (rustc_version-0.4.1.crate) = 7aa8a487ca7411b6d23cae62f7568fa3474a7b1fd1589621071be3428a550ed3b7c4ad68277a8f86849e5900397d7d0e9d678f5d423742a045dc7c660fa6c598
 Size (rustc_version-0.4.1.crate) = 12245 bytes
-BLAKE2s (rustfs-1.0.6.tar.gz) = b70019a2cd34b2ae32db002aa3d65f7213429d077b0b3ddd282c41d5f1c2d84c
-SHA512 (rustfs-1.0.6.tar.gz) = fc0d163f05c2661d9f51669f12c939832bab0b56c016372c835aa38bcd7ca418bd06486a14750b015f0518ad065160652bb595a40e117cd0c8f3d335cf54885c
-Size (rustfs-1.0.6.tar.gz) = 21395392 bytes
+BLAKE2s (rustfs-1.0.7.tar.gz) = d2889246fa80466de289e2e3eb030ee8aff1f3b9bd7eb5c1cf940f16abfbd429
+SHA512 (rustfs-1.0.7.tar.gz) = bbec2fcf2c3382076319300cc4fb6d0ed64f29085ccaaa55b7dcec5f1c976d72b3acdfb1c87afb9cd6e009bbeb3eb29d9c8a94c31fa052b88fe38c6edadad8ff
+Size (rustfs-1.0.7.tar.gz) = 21708495 bytes
 BLAKE2s (rustfs-erasure-codec-9.0.0.crate) = fbd09bade625290a758129ead2d9cb2f2a09f2644efc2a5e610069290dbc0a83
 SHA512 (rustfs-erasure-codec-9.0.0.crate) = 648a0ab68df3fe0bf1a9d072e86b493fccca481fdcfbe8333808baeb878ca5041cd3677faa5cd3a97451b3c69ceaf787170f92adf04a1dbfea7db5a38156215c
 Size (rustfs-erasure-codec-9.0.0.crate) = 209939 bytes
