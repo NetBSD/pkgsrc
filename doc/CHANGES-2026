@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8655 2026/12/03 06:28:00 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8656 2026/12/03 06:49:47 fox Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12781,3 +12781,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-django5 to 5.2.20 [adam 2026-12-03]
 	Updated devel/libdeflate to 1.27 [adam 2026-12-03]
 	Updated security/libgpg-error to 1.62 [adam 2026-12-03]
+	Updated audio/fasttracker2 to 2.30 [fox 2026-12-03]
