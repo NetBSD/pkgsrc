@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.1 2026/10/24 10:00:01 adam Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/03 08:39:37 adam Exp $
 
-DISTNAME=	py_svg_hush-0.3.0
+DISTNAME=	py_svg_hush-0.4.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py_svg_/svg-/}
 CATEGORIES=	graphics python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/py_svg_hush/}
