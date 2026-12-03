@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.1 2026/11/11 22:43:34 wiz Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/03 13:05:34 adam Exp $
 
-DISTNAME=	fakeredis-2.40.0
+DISTNAME=	fakeredis-2.41.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	databases devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=f/fakeredis/}
@@ -11,11 +11,14 @@ COMMENT=	Python implementation of redis API, can be used for testing purposes
 LICENSE=	modified-bsd
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=0:../../devel/py-hatchling
-DEPENDS+=	${PYPKGPREFIX}-sortedcontainers>=0:../../devel/py-sortedcontainers
-DEPENDS+=	${PYPKGPREFIX}-redis>=0:../../databases/py-redis
-TEST_DEPENDS+=	${PYPKGPREFIX}-hypothesis>=0:../../devel/py-hypothesis
-TEST_DEPENDS+=	${PYPKGPREFIX}-valkey>=0:../../databases/py-valkey
-TEST_DEPENDS+=	${PYPKGPREFIX}-test-asyncio>=0:../../devel/py-test-asyncio
+DEPENDS+=	${PYPKGPREFIX}-redis>=4.3:../../databases/py-redis
+DEPENDS+=	${PYPKGPREFIX}-sortedcontainers>=2:../../devel/py-sortedcontainers
+TEST_DEPENDS+=	${PYPKGPREFIX}-hypothesis>=6.138:../../devel/py-hypothesis
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-asyncio>=1.1:../../devel/py-test-asyncio
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-cov>=6.3:../../devel/py-test-cov
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-html>=4.1:../../devel/py-test-html
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-mock>=3.15:../../devel/py-test-mock
+TEST_DEPENDS+=	${PYPKGPREFIX}-valkey>=6:../../databases/py-valkey
 
 USE_LANGUAGES=	# none
 
