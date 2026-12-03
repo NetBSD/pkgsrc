@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.3 2026/12/01 07:48:30 wiz Exp $
+$NetBSD: distinfo,v 1.4 2026/12/03 18:06:11 spz Exp $
 
 BLAKE2s (adler2-2.0.0.crate) = d269f2089344d4a3f4d0908af3257cf2a65755be0349ff42e3854509afd388f3
 SHA512 (adler2-2.0.0.crate) = 12d12579ad617cf1a94cf95ab9d3f5db566c3b2de4bd5735eccd83c668fdad0eff134c996b73c46cbb9f932837682043878b8cc4764191625e9f93ccffcce423
@@ -294,9 +294,9 @@ Size (memmap2-0.9.11.crate) = 35116 bytes
 BLAKE2s (memoffset-0.9.1.crate) = c4113c19eb1531bdfa4760d70eb45284a0c72f042b5b013028b700331804b4f4
 SHA512 (memoffset-0.9.1.crate) = 3a236c0f481e36973b9f805e454c2efe4dd375e6b4ee406b57145136c70d5fbf4e1183d563ebf3b5fbde7363bbf5f08f0d88e507aae5bda4cc75664ecd0e33aa
 Size (memoffset-0.9.1.crate) = 9032 bytes
-BLAKE2s (mercurial-7.2.5.tar.gz) = dac79cf9594c7987716efc8829a0b15576683aca4d903118b885502277f3340b
-SHA512 (mercurial-7.2.5.tar.gz) = 06c391c1940c738421352df3ad2f53f29e082dd413ab9074985998d912b239b4d6d0568d5a46d30372b5abda0f5bf716f5ca7880ae5df535256b51e1d79466a2
-Size (mercurial-7.2.5.tar.gz) = 9414757 bytes
+BLAKE2s (mercurial-7.2.6.tar.gz) = c2c4b808653b78606995ff202cf85b961bb55eb919d7a1ea6759a7373a970fd8
+SHA512 (mercurial-7.2.6.tar.gz) = 1befc79d50d5ae05b969fd26fd1e76d6dd3ff205626ede2adacb65ee9a321f7cc12188ba4bcbf925cc5b5082e67bac975887109ea84d6286bcf24637cd672f7a
+Size (mercurial-7.2.6.tar.gz) = 9456543 bytes
 BLAKE2s (miniz_oxide-0.8.8.crate) = 336ec2059de5a8ff296e56f36745e36ed6979ae83c62475c3b8448fde01bbc7c
 SHA512 (miniz_oxide-0.8.8.crate) = 3537bb17c9d67c71b601e48008d44c51ba087ef4c827c5fc04b08ab09df92e87392c56b03ff52c66323f5923130580a81f4641d549ebb3f5f7e36bfab90bad04
 Size (miniz_oxide-0.8.8.crate) = 67065 bytes

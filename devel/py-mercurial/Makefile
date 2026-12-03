@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.116 2026/12/03 07:12:24 wiz Exp $
+# $NetBSD: Makefile,v 1.117 2026/12/03 18:06:11 spz Exp $
 #
 # Changelog sometimes at: https://mercurial-scm.org/news
 
 DISTNAME=	mercurial-${VERSION}
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	devel scm
 MASTER_SITES=	https://www.mercurial-scm.org/release/
 
