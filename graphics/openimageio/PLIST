@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.22 2026/11/27 13:39:16 adam Exp $
+@comment $NetBSD: PLIST,v 1.23 2026/12/03 06:47:52 adam Exp $
 bin/iconvert
 bin/idiff
 bin/igrep
@@ -73,10 +73,10 @@ lib/cmake/OpenImageIO/OpenImageIOTargets-release.cmake
 lib/cmake/OpenImageIO/OpenImageIOTargets.cmake
 lib/libOpenImageIO.so
 lib/libOpenImageIO.so.3.2
-lib/libOpenImageIO.so.3.2.2
+lib/libOpenImageIO.so.3.2.3
 lib/libOpenImageIO_Util.so
 lib/libOpenImageIO_Util.so.3.2
-lib/libOpenImageIO_Util.so.3.2.2
+lib/libOpenImageIO_Util.so.3.2.3
 lib/pkgconfig/OpenImageIO.pc
 share/doc/OpenImageIO/CHANGES-0.x.md
 share/doc/OpenImageIO/CHANGES-1.x.md

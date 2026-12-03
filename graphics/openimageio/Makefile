@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.141 2026/11/27 13:39:16 adam Exp $
+# $NetBSD: Makefile,v 1.142 2026/12/03 06:47:52 adam Exp $
 
-DISTNAME=	OpenImageIO-3.2.2.0
+DISTNAME=	OpenImageIO-3.2.3.0
 PKGNAME=	${DISTNAME:tl}
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=AcademySoftwareFoundation/}
