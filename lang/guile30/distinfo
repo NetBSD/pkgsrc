@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.10 2025/12/14 21:28:25 gdt Exp $
+$NetBSD: distinfo,v 1.11 2026/12/03 02:51:08 gdt Exp $
 
-BLAKE2s (guile-3.0.11.tar.gz) = 8837d53b5579213579d71ff8a1234be513c94373314ef5bb77f1c525671c6919
-SHA512 (guile-3.0.11.tar.gz) = bf81eca9554d22dcfcff4797739dee18758c257bd2c848fdf508e3fd6e58ffd9754b08a57d8ba31c80a69b0444fff3b045e22ec88fc34ef787cd71f5466fafe8
-Size (guile-3.0.11.tar.gz) = 9962275 bytes
+BLAKE2s (guile-3.0.12.tar.gz) = 57db574f476f19d5e036fa957af96dc3393cbb910821c737b56d3d5e656c83ca
+SHA512 (guile-3.0.12.tar.gz) = fcfa873db9b2360c2bf302fc0f19d3e14a8668a178260e112477899b05a7f8bfed83de0d2129a71a2b15fd591ca28afcca30459d3f2805c623af8568d7d6dab2
+Size (guile-3.0.12.tar.gz) = 10395414 bytes
 SHA1 (patch-libguile_loader.c) = 32b012d095c343995f93d0c8160411c4b0cfbee1

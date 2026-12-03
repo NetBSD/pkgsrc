@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/08/07 09:14:56 adam Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/03 02:51:08 gdt Exp $
 guile/3.0/bin/guild
 guile/3.0/bin/guile
 guile/3.0/bin/guile-config
@@ -62,6 +62,7 @@ guile/3.0/include/guile/3.0/libguile/ioext.h
 guile/3.0/include/guile/3.0/libguile/iselect.h
 guile/3.0/include/guile/3.0/libguile/jit.h
 guile/3.0/include/guile/3.0/libguile/keywords.h
+guile/3.0/include/guile/3.0/libguile/linux.h
 guile/3.0/include/guile/3.0/libguile/list.h
 guile/3.0/include/guile/3.0/libguile/load.h
 guile/3.0/include/guile/3.0/libguile/loader.h
@@ -95,6 +96,7 @@ guile/3.0/include/guile/3.0/libguile/scmconfig.h
 guile/3.0/include/guile/3.0/libguile/scmsigs.h
 guile/3.0/include/guile/3.0/libguile/script.h
 guile/3.0/include/guile/3.0/libguile/setjump-win.h
+guile/3.0/include/guile/3.0/libguile/setjump.h
 guile/3.0/include/guile/3.0/libguile/simpos.h
 guile/3.0/include/guile/3.0/libguile/smob.h
 guile/3.0/include/guile/3.0/libguile/snarf.h
@@ -140,6 +142,7 @@ guile/3.0/lib/guile/3.0/ccache/ice-9/binary-ports.go
 guile/3.0/lib/guile/3.0/ccache/ice-9/boot-9.go
 guile/3.0/lib/guile/3.0/ccache/ice-9/buffered-input.go
 guile/3.0/lib/guile/3.0/ccache/ice-9/calling.go
+guile/3.0/lib/guile/3.0/ccache/ice-9/colors.go
 guile/3.0/lib/guile/3.0/ccache/ice-9/command-line.go
 guile/3.0/lib/guile/3.0/ccache/ice-9/common-list.go
 guile/3.0/lib/guile/3.0/ccache/ice-9/control.go
@@ -387,9 +390,13 @@ guile/3.0/lib/guile/3.0/ccache/srfi/srfi-19.go
 guile/3.0/lib/guile/3.0/ccache/srfi/srfi-197.go
 guile/3.0/lib/guile/3.0/ccache/srfi/srfi-2.go
 guile/3.0/lib/guile/3.0/ccache/srfi/srfi-207.go
+guile/3.0/lib/guile/3.0/ccache/srfi/srfi-207/internal.go
+guile/3.0/lib/guile/3.0/ccache/srfi/srfi-235.go
 guile/3.0/lib/guile/3.0/ccache/srfi/srfi-244.go
+guile/3.0/lib/guile/3.0/ccache/srfi/srfi-253.go
 guile/3.0/lib/guile/3.0/ccache/srfi/srfi-26.go
 guile/3.0/lib/guile/3.0/ccache/srfi/srfi-27.go
+guile/3.0/lib/guile/3.0/ccache/srfi/srfi-273.go
 guile/3.0/lib/guile/3.0/ccache/srfi/srfi-28.go
 guile/3.0/lib/guile/3.0/ccache/srfi/srfi-31.go
 guile/3.0/lib/guile/3.0/ccache/srfi/srfi-34.go
@@ -438,6 +445,7 @@ guile/3.0/lib/guile/3.0/ccache/system/base/types/internal.go
 guile/3.0/lib/guile/3.0/ccache/system/foreign-library.go
 guile/3.0/lib/guile/3.0/ccache/system/foreign-object.go
 guile/3.0/lib/guile/3.0/ccache/system/foreign.go
+guile/3.0/lib/guile/3.0/ccache/system/linux.go
 guile/3.0/lib/guile/3.0/ccache/system/repl/command.go
 guile/3.0/lib/guile/3.0/ccache/system/repl/common.go
 guile/3.0/lib/guile/3.0/ccache/system/repl/coop-server.go
@@ -478,9 +486,13 @@ guile/3.0/lib/guile/3.0/ccache/web/server.go
 guile/3.0/lib/guile/3.0/ccache/web/server/http.go
 guile/3.0/lib/guile/3.0/ccache/web/uri.go
 guile/3.0/lib/guile/3.0/extensions/guile-readline.la
-guile/3.0/lib/libguile-3.0.${GUILE_LIBNAME}-gdb.scm
 guile/3.0/lib/libguile-3.0.la
+guile/3.0/lib/libguile-3.0.so.1.8.0-gdb.scm
 guile/3.0/lib/pkgconfig/guile-3.0.pc
+guile/3.0/man/man1/guild.1
+guile/3.0/man/man1/guile-config.1
+guile/3.0/man/man1/guile-snarf.1
+guile/3.0/man/man1/guile-tools.1
 guile/3.0/man/man1/guile.1
 guile/3.0/share/aclocal/guile.m4
 guile/3.0/share/guile/3.0/guile-procedures.txt
@@ -491,6 +503,7 @@ guile/3.0/share/guile/3.0/ice-9/binary-ports.scm
 guile/3.0/share/guile/3.0/ice-9/boot-9.scm
 guile/3.0/share/guile/3.0/ice-9/buffered-input.scm
 guile/3.0/share/guile/3.0/ice-9/calling.scm
+guile/3.0/share/guile/3.0/ice-9/colors.scm
 guile/3.0/share/guile/3.0/ice-9/command-line.scm
 guile/3.0/share/guile/3.0/ice-9/common-list.scm
 guile/3.0/share/guile/3.0/ice-9/control.scm
@@ -744,11 +757,15 @@ guile/3.0/share/guile/3.0/srfi/srfi-19.scm
 guile/3.0/share/guile/3.0/srfi/srfi-197.scm
 guile/3.0/share/guile/3.0/srfi/srfi-2.scm
 guile/3.0/share/guile/3.0/srfi/srfi-207.scm
+guile/3.0/share/guile/3.0/srfi/srfi-207/internal.scm
 guile/3.0/share/guile/3.0/srfi/srfi-207/upstream/base64.scm
 guile/3.0/share/guile/3.0/srfi/srfi-207/upstream/bytestrings-impl.scm
+guile/3.0/share/guile/3.0/srfi/srfi-235.scm
 guile/3.0/share/guile/3.0/srfi/srfi-244.scm
+guile/3.0/share/guile/3.0/srfi/srfi-253.scm
 guile/3.0/share/guile/3.0/srfi/srfi-26.scm
 guile/3.0/share/guile/3.0/srfi/srfi-27.scm
+guile/3.0/share/guile/3.0/srfi/srfi-273.scm
 guile/3.0/share/guile/3.0/srfi/srfi-28.scm
 guile/3.0/share/guile/3.0/srfi/srfi-31.scm
 guile/3.0/share/guile/3.0/srfi/srfi-34.scm
@@ -806,6 +823,7 @@ guile/3.0/share/guile/3.0/system/base/types/internal.scm
 guile/3.0/share/guile/3.0/system/foreign-library.scm
 guile/3.0/share/guile/3.0/system/foreign-object.scm
 guile/3.0/share/guile/3.0/system/foreign.scm
+guile/3.0/share/guile/3.0/system/linux.scm
 guile/3.0/share/guile/3.0/system/repl/command.scm
 guile/3.0/share/guile/3.0/system/repl/common.scm
 guile/3.0/share/guile/3.0/system/repl/coop-server.scm
