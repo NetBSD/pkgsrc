@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.60 2026/11/06 11:59:39 adam Exp $
+$NetBSD: distinfo,v 1.61 2026/12/03 06:15:11 adam Exp $
 
-BLAKE2s (openvpn-2.7.9.tar.gz) = 1f7ae33a89642b1e7f27bf7173694b62197cb2e3a81d09517aeab760339da3e8
-SHA512 (openvpn-2.7.9.tar.gz) = 6069d24d945f9a1a22129d7bdcb360c5d578671b0293f616231de68959db21a09185078a536b926f062ba6b0f3e69b0a0db4bb7a5f7cbd70274d2fc962aba5fc
-Size (openvpn-2.7.9.tar.gz) = 2128894 bytes
+BLAKE2s (openvpn-2.7.10.tar.gz) = 7d5ddcb0abcf446d8eadbd6d420e5fdfa9de44af340d4322c3041ebc88b04170
+SHA512 (openvpn-2.7.10.tar.gz) = be18e178838456add01bc25b7dc80f88cedbb1abfee83a735d5cc7ceef28e1ca202dd53b353a3a4f89aead30745e65ebf41e8ed3304af763e672a10c53de901f
+Size (openvpn-2.7.10.tar.gz) = 2137076 bytes
 BLAKE2s (openvpn-acct-wtmpx-20130210.tgz) = 2bb02a4e6adb7ce1d189271a6fbb6cbffd6a37d7b5e75cccebfc8dfac6dbaddd
 SHA512 (openvpn-acct-wtmpx-20130210.tgz) = 7b8fd4929e65d8d84158f62e5a17ff3adb3b4a6cff63b29038acfb368750719f2f593786ed9b02402824c19d872b188d2a46740a5c5f853e8873a71481b13aaf
 Size (openvpn-acct-wtmpx-20130210.tgz) = 2778 bytes
