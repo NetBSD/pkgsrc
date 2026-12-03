@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.31 2026/11/12 11:36:01 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/03 12:28:22 adam Exp $
 
-DISTNAME=	publicsuffixlist-1.1.2.20261112
+DISTNAME=	publicsuffixlist-1.1.2.20261203
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/publicsuffixlist/}

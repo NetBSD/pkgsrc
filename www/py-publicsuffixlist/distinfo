@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.30 2026/11/12 11:36:02 adam Exp $
+$NetBSD: distinfo,v 1.31 2026/12/03 12:28:22 adam Exp $
 
-BLAKE2s (publicsuffixlist-1.1.2.20261112.tar.gz) = 8a7a50df120f0cc42e75d7fe28d0ffa4401596f3057c4037fc7893bc86c1e69c
-SHA512 (publicsuffixlist-1.1.2.20261112.tar.gz) = 1637d9aeeed28d703103b8fb3d94e31f9f70e707f63e4f83f2c02446a9e8f07260d8e1753abd6edc65554b3492e920d66578a02a17a97e236740353c4e4171ec
-Size (publicsuffixlist-1.1.2.20261112.tar.gz) = 107016 bytes
+BLAKE2s (publicsuffixlist-1.1.2.20261203.tar.gz) = 6d978658dee1b2a7aa6f33625cd6b23ef309032bce095bf3f723f91001dde921
+SHA512 (publicsuffixlist-1.1.2.20261203.tar.gz) = dc163bf9b9d4cce02fc0c099ddc7796ea7eaa3ed7379ceb67cf060f5509c4ab27103cf5c9dbf319158a77000570d103f05b65e2a8bf5fb86a27b85fc8092af27
+Size (publicsuffixlist-1.1.2.20261203.tar.gz) = 109385 bytes
