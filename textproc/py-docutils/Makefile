@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.72 2026/06/01 13:34:06 wiz Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/03 12:26:35 adam Exp $
 
-DISTNAME=	docutils-0.23
+DISTNAME=	docutils-0.23.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/docutils/}
@@ -15,25 +15,19 @@ DEPENDS+=	${PYPKGPREFIX}-pygments>=0:../../textproc/py-pygments
 
 USE_LANGUAGES=	# none
 
+PY_RENAME_BINARIES+=	docutils rst2html rst2html4 rst2html5 rst2latex
+PY_RENAME_BINARIES+=	rst2man rst2odt rst2pseudoxml rst2s5 rst2xetex rst2xml
+
 REPLACE_PYTHON+=	docutils/__main__.py
 REPLACE_PYTHON+=	docutils/utils/math/math2html.py
 REPLACE_PYTHON+=	docutils/utils/smartquotes.py
 REPLACE_PYTHON+=	docutils/writers/odf_odt/prepstyles.py
 REPLACE_PYTHON+=	docutils/writers/xetex/__init__.py
 
-post-install:
-	cd ${DESTDIR}${PREFIX}/bin && \
-	${MV} docutils docutils-${PYVERSSUFFIX} || ${TRUE}
-.for bin in rst2html rst2html4 rst2html5 rst2latex rst2man rst2odt \
-	rst2pseudoxml rst2s5 rst2xetex rst2xml
-	cd ${DESTDIR}${PREFIX}/bin && \
-	${MV} ${bin} ${bin}-${PYVERSSUFFIX} || ${TRUE}
-.endfor
-
 do-test:
 	cd ${WRKSRC} && ${PYTHONBIN} test/alltests.py
 
-.include "../../lang/python/batteries-included.mk"
 .include "../../lang/python/application.mk"
+.include "../../lang/python/batteries-included.mk"
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"

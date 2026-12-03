@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.38 2026/06/01 13:34:06 wiz Exp $
+$NetBSD: distinfo,v 1.39 2026/12/03 12:26:35 adam Exp $
 
-BLAKE2s (docutils-0.23.tar.gz) = fd0b82f4b41fe9251a0b2268cdc742a41ba2e842cdcb9957740998d217f97472
-SHA512 (docutils-0.23.tar.gz) = 566edfec1a52dc16deae5dd1fd70f682a9f6ba44319a08c66280b2e1199768d52a2558f5031d35fbe2cd46d845443ff45390d1c2008ce0bc7b149cd024dc1c15
-Size (docutils-0.23.tar.gz) = 2303823 bytes
+BLAKE2s (docutils-0.23.1.tar.gz) = a974c12399bc6cd2eb446b219d41328c8fea4f14cef55f2e2802ce95af487aa2
+SHA512 (docutils-0.23.1.tar.gz) = eb536cdccc72a0ee2f837baface0ed6939b1ec24525110fb09c74676493224fbdd55b129139f73cc0d32491a9a6c846ac88c087ecd9d61173cf77026e9cf1e0d
+Size (docutils-0.23.1.tar.gz) = 2304939 bytes
