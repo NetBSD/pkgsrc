@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.159 2026/12/01 07:48:15 wiz Exp $
+$NetBSD: distinfo,v 1.160 2026/12/03 07:12:24 wiz Exp $
 
 BLAKE2s (mercurial-7.2.5.tar.gz) = dac79cf9594c7987716efc8829a0b15576683aca4d903118b885502277f3340b
 SHA512 (mercurial-7.2.5.tar.gz) = 06c391c1940c738421352df3ad2f53f29e082dd413ab9074985998d912b239b4d6d0568d5a46d30372b5abda0f5bf716f5ca7880ae5df535256b51e1d79466a2
 Size (mercurial-7.2.5.tar.gz) = 9414757 bytes
-SHA1 (patch-setup.py) = 112e63c39af177bc3051eff17a826f0ecf02659e
+SHA1 (patch-setup.py) = c98544e5e589c6c81f0aa973505fe4b3fdede0bb

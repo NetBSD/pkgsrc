@@ -1,9 +1,10 @@
-# $NetBSD: Makefile,v 1.115 2026/12/01 07:48:15 wiz Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/03 07:12:24 wiz Exp $
 #
 # Changelog sometimes at: https://mercurial-scm.org/news
 
 DISTNAME=	mercurial-${VERSION}
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
+PKGREVISION=	1
 CATEGORIES=	devel scm
 MASTER_SITES=	https://www.mercurial-scm.org/release/
 
@@ -12,15 +13,12 @@ HOMEPAGE=	https://www.mercurial-scm.org/
 COMMENT=	Fast, lightweight source control management system
 LICENSE=	gnu-gpl-v2 OR gnu-gpl-v3 # OR newer
 
+DEPENDS+=	${PYPKGPREFIX}-zstandard>=0.25.0:../../archivers/py-zstandard
 # FIXME: Fails to build locale files when devel/py-setuptools-gettext is installed.
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools_scm>=8.1.0:../../devel/py-setuptools_scm
 TEST_DEPENDS+=	${PYPKGPREFIX}-pip>=0:../../devel/py-pip
 TEST_DEPENDS+=	${PYPKGPREFIX}-wheel>=0:../../devel/py-wheel
-
-# FIXME: supposed to switch to system zstandard, but even with that, still compiles its own
-#DEPENDS+=	${PYPKGPREFIX}-zstandard>=0.25.0:../../archivers/py-zstandard
-#MAKE_ENV+=	HGZSTDPOLICY=system
 
 USE_TOOLS+=	gmake msgfmt
 

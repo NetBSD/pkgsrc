@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.52 2026/04/03 16:11:18 wiz Exp $
+@comment $NetBSD: PLIST,v 1.53 2026/12/03 07:12:24 wiz Exp $
 bin/chg
 bin/hg
 ${PYSITELIB}/hgdemandimport/__init__.py
@@ -1617,7 +1617,6 @@ ${PYSITELIB}/mercurial/wireprotov1server.pyo
 ${PYSITELIB}/mercurial/worker.py
 ${PYSITELIB}/mercurial/worker.pyc
 ${PYSITELIB}/mercurial/worker.pyo
-${PYSITELIB}/mercurial/zstd.so
 man/man1/chg.1
 man/man1/hg.1
 man/man5/hgignore.5
