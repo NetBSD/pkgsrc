@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.31 2026/11/19 16:43:25 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/03 10:59:57 adam Exp $
 
-AGH_VERSION=	1.0.0
+AGH_VERSION=	1.0.1
 DISTNAME=	adguardhome-${AGH_VERSION}
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=AdguardTeam/}
