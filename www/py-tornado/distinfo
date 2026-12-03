@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.41 2026/11/10 09:08:21 adam Exp $
+$NetBSD: distinfo,v 1.42 2026/12/03 08:37:04 adam Exp $
 
-BLAKE2s (tornado-6.6.1.tar.gz) = 3803384bd63b9d9282d0e47258f184547d6dda6e94d4feb3a89df0a7a05a7fda
-SHA512 (tornado-6.6.1.tar.gz) = f8b13445bb1565a5acb18a52729f92ca3d824d2afed0a69e2ef7d99c7637a05bb226d1b38008741ca911ea6045ce139407020fc1f9f6b164818a10cc038ac8e1
-Size (tornado-6.6.1.tar.gz) = 623388 bytes
+BLAKE2s (tornado-6.6.2.tar.gz) = 72b75ab82f366041ac3c9a0631e4d630061d6e32357f8862021937365289071f
+SHA512 (tornado-6.6.2.tar.gz) = a56c126a0570791a51d8cf3ab77ecc11775af42266ef386bb0ddc473209799fce2f03ba64b6d25107a0ed8912fdd115d8bbf4aa17559251a7d1b0a437be3d594
+Size (tornado-6.6.2.tar.gz) = 633019 bytes

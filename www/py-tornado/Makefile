@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.54 2026/11/10 09:08:21 adam Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/03 08:37:04 adam Exp $
 
-DISTNAME=	tornado-6.6.1
+DISTNAME=	tornado-6.6.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/tornado/}
