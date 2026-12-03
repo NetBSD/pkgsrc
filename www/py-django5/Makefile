@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/11/04 06:24:59 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/03 06:22:32 adam Exp $
 
-DISTNAME=	django-5.2.19
+DISTNAME=	django-5.2.20
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=D/Django/}
