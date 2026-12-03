@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8658 2026/12/03 07:12:35 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8659 2026/12/03 07:50:04 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12785,3 +12785,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/openimageio to 3.2.3.0 [adam 2026-12-03]
 	Updated net/bird to 3.4.1 [adam 2026-12-03]
 	Updated devel/py-mercurial to 7.2.5nb1 [wiz 2026-12-03]
+	Updated www/py-soupsieve to 4.1.4 [adam 2026-12-03]
+	Updated security/py-pyspnego to 0.13.0 [adam 2026-12-03]
