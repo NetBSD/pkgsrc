@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/10/03 09:10:51 adam Exp $
+$NetBSD: distinfo,v 1.10 2026/12/03 14:40:35 adam Exp $
 
-BLAKE2s (mmh3-5.3.1.tar.gz) = d6f869ec930300d37d30ae0944164a16818d73232aa00f2a33c12641414b136e
-SHA512 (mmh3-5.3.1.tar.gz) = 2ff1d2fac52abf917cbc4b20a5d3de3bdcc5ee1ea723ca13f88d80fc900d62deddf726fe487aa8b52d25de95b413c17a5df7f275d9043a764ae511a5b52bc6a8
-Size (mmh3-5.3.1.tar.gz) = 33354 bytes
+BLAKE2s (mmh3-5.3.2.tar.gz) = c784dfafaf3705b438f8337b0e2f8d621abfaf7d210f1a49f9a5e7bd1472ca1e
+SHA512 (mmh3-5.3.2.tar.gz) = f13fb46eeff9c79b01514b2042631eb393528a27c0ab1f7a33a5d43885488b6e12b9d92c76de3d95b5c9cde66e7ac5d781b0cd926ac350aea3f8196e78f8c676
+Size (mmh3-5.3.2.tar.gz) = 34482 bytes
