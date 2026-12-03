@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.33 2026/03/04 09:30:36 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/03 08:48:10 adam Exp $
 
-DISTNAME=	markdown2-2.5.5
+DISTNAME=	markdown2-2.5.6
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=m/markdown2/}
@@ -14,11 +14,9 @@ TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 
 USE_LANGUAGES=	# none
 
-REPLACE_PYTHON=	lib/markdown2.py
+PY_RENAME_BINARIES=	markdown2
 
-post-install:
-	cd ${DESTDIR}${PREFIX}/bin && \
-	${MV} markdown2 markdown2-${PYVERSSUFFIX} || ${TRUE}
+REPLACE_PYTHON=	lib/markdown2.py
 
 .include "../../lang/python/application.mk"
 .include "../../lang/python/wheel.mk"
