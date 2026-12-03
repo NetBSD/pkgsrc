@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8650 2026/12/03 02:26:49 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.8651 2026/12/03 02:51:13 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12773,3 +12773,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated games/luanti to 5.18.1 [ktnb 2026-12-02]
 	Updated math/gsl to 2.9 [wiz 2026-12-02]
 	Updated misc/screen to 5.0.3 [ktnb 2026-12-03]
+	Updated lang/guile30 to 3.0.12 [gdt 2026-12-03]
