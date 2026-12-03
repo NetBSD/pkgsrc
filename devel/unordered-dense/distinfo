@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.5 2026/10/23 14:44:49 ktnb Exp $
+$NetBSD: distinfo,v 1.6 2026/12/03 14:33:40 ktnb Exp $
 
-BLAKE2s (unordered_dense-5.3.3.tar.gz) = 5d6b26b3fa523b893386e0fc0f73f9803556d58600558791f82aa1e90f63f815
-SHA512 (unordered_dense-5.3.3.tar.gz) = f805eda978ef37703dee49214ec39ed24e82df06e7101b6ef52bf9ee1d8db31a311a5abc00d703c2ba0886633eb39096a2b8a1e13cc1d70199785f9ec8f2343f
-Size (unordered_dense-5.3.3.tar.gz) = 2595523 bytes
+BLAKE2s (unordered_dense-5.4.0.tar.gz) = 7a42c1b99e1b26164658fa35c800c9a321bf68829c39b4d444bfbde88c9be1f3
+SHA512 (unordered_dense-5.4.0.tar.gz) = 22f4d44f88d2fb6237c055378bb535c5e8da660ffdbcc2e4a6d11265c1de1f52bd6970e0beb9d189e4d3219701807f8c5806e8cb75606e0127efcf11c023ecc0
+Size (unordered_dense-5.4.0.tar.gz) = 2686811 bytes
 SHA1 (patch-test_app_doctest.h) = c807010af0906b01b07186cb2b96ed6e3978dc25
