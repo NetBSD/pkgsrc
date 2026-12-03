@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.103 2026/05/08 14:22:45 adam Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/03 06:27:41 adam Exp $
 
-DISTNAME=	libgpg-error-1.61
+DISTNAME=	libgpg-error-1.62
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GNUPG:=libgpg-error/}
 EXTRACT_SUFX=	.tar.bz2

@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.76 2026/05/08 14:22:45 adam Exp $
+$NetBSD: distinfo,v 1.77 2026/12/03 06:27:41 adam Exp $
 
-BLAKE2s (libgpg-error-1.61.tar.bz2) = 3445f6ee7a8808bc2daa66552bf3707cf5fb00384e9772fc5c4ce0e566fc9ce9
-SHA512 (libgpg-error-1.61.tar.bz2) = 3e59eb52d061709fd8dfe56a4b36d2d5b49dd5e0c90c283899669d6a355286cb3a3f851631f8456c78c48b652bb31a4c1f8b081ccdf87e5db64b313d141a7670
-Size (libgpg-error-1.61.tar.bz2) = 1124751 bytes
+BLAKE2s (libgpg-error-1.62.tar.bz2) = 8e63b8fd4fe4260c8f96e7d5cb073c9c334fc00d1f6292b6e36528d4b2ee719e
+SHA512 (libgpg-error-1.62.tar.bz2) = 4af42ce0f63883cb3ce235562d9a360ed71528473ff2ae6efddffe61ee4cbb7954c55909b4b770243971b9e3eef8eed363fcd326320a929b6fc447baa61375e4
+Size (libgpg-error-1.62.tar.bz2) = 1144881 bytes
 SHA1 (patch-doc_yat2m.c) = c5c497f6bcd110ca8dbd050cb74f3f537f6404a8
 SHA1 (patch-src_argparse.c) = f33ca8a2ede86d11f1098d71a712c093d478181d
 SHA1 (patch-src_estream.c) = 0502a55403062abeab22c83a6d919c57ff1c5d82
