@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.49 2026/10/16 19:44:19 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/03 08:44:45 adam Exp $
 
-DISTNAME=	rapidfuzz-3.14.6
+DISTNAME=	rapidfuzz-3.14.7
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=r/rapidfuzz/}
