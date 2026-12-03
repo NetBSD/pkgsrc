@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8661 2026/12/03 08:48:28 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8662 2026/12/03 10:02:10 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12791,3 +12791,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/py-svg-hush to 0.4.0 [adam 2026-12-03]
 	Updated textproc/py-rapidfuzz to 3.14.7 [adam 2026-12-03]
 	Updated textproc/py-markdown2 to 2.5.6 [adam 2026-12-03]
+	Updated shells/shellcheck to 0.12.0 [drixter 2026-12-03]
