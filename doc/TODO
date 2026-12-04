@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28508 2026/12/04 08:48:44 wiz Exp $
+$NetBSD: TODO,v 1.28509 2026/12/04 11:22:27 wiz Exp $
 
 Suggested new packages
 ======================
@@ -614,7 +614,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o evolution-exchange-3.5.2
 	o evolution-mapi-0.32.2
 	o ex-20050325
-	o exiftool-13.60
+	o exiftool-13.65
 	o exult-1.10.1
 	o faces-1.7.7
 	o facter-2.4.5
@@ -672,6 +672,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o gens-2.15.5
 	o gforth-1.0
 	o gfract-0.33
+	o ggml-1.2.0
 	o ghc-9.14.1
 	o gif2png-3.0.5
 	o git-cinnabar-0.7.5
@@ -881,6 +882,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o liquidwar-6.0.0.11
 	o lirc-0.9.3
 	o litehtml-0.10 [breaks qt6-qttools]
+	o llama.cpp-1.1.1
 	o llvm-23.1.7 [wip]
 	o lmbench-3
 	o lnav-0.12.4 [wip]
@@ -1115,6 +1117,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o predict-2.2.7
 	o profit-2.5.3
 	o proftpd-1.3.9a
+	o prometheus-3.13.6
 	o prosody-13.0.8
 	o pspp-2.1.4
 	o ptlib-2.16.2
@@ -1341,6 +1344,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o windowlab-1.40
 	o wine-11.5
 	o wine-devel-9.22
+	o wireshark-5.0.0
 	o wkhtmltopdf-0.12.6
 	o wmi-11
 	o wordpress-7.1.5
