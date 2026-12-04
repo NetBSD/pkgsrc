@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28511 2026/12/04 11:27:24 wiz Exp $
+$NetBSD: TODO,v 1.28512 2026/12/04 11:33:55 wiz Exp $
 
 Suggested new packages
 ======================
@@ -614,7 +614,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o evolution-exchange-3.5.2
 	o evolution-mapi-0.32.2
 	o ex-20050325
-	o exiftool-13.65
 	o exult-1.10.1
 	o faces-1.7.7
 	o facter-2.4.5

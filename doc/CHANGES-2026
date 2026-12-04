@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8678 2026/12/04 11:27:24 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8679 2026/12/04 11:33:55 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12816,3 +12816,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated x11/gtksourceview5 to 5.22.0 [adam 2026-12-04]
 	Updated math/ggml to 1.2.0 [wiz 2026-12-04]
 	Updated misc/llama.cpp to 1.1.1 [wiz 2026-12-04]
+	Updated graphics/p5-Image-ExifTool to 13.65 [wiz 2026-12-04]
