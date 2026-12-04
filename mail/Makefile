@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.702 2026/11/08 16:19:39 taca Exp $
+# $NetBSD: Makefile,v 1.703 2026/12/04 14:37:28 wiz Exp $
 #
 
 COMMENT=	Electronic mail utilities
@@ -72,6 +72,7 @@ SUBDIR+=	dkim-rotate
 SUBDIR+=	dkim-rotate-base
 SUBDIR+=	dkim-rotate-doc
 SUBDIR+=	dkimproxy
+SUBDIR+=	dma
 SUBDIR+=	dmarc-report-viewer
 SUBDIR+=	dnsbl-milter
 SUBDIR+=	dot-forward
