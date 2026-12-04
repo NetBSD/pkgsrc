@@ -1,0 +1,11 @@
+$NetBSD: distinfo,v 1.1 2026/12/04 14:37:17 wiz Exp $
+
+BLAKE2s (dma-0.14.tar.gz) = 12d3e184851f64fe856cf79a01789b7d18fa05eeb0b03955b3f3e49be1b990eb
+SHA512 (dma-0.14.tar.gz) = c3ef94bb6f8fca64af673be392b9ae7f151bcfefb2996683dee101f15d777912f8ff5ecc9442c9c70e6d530db53baa4d71ff379018fb62632c85a8a61cc4b407
+Size (dma-0.14.tar.gz) = 37572 bytes
+SHA1 (patch-Makefile) = d9d1f5f16a70e26010bf5d97cd16d397d09c14a4
+SHA1 (patch-dma.c) = 5fe739c9ed3b06f7c9eab6831cbeb070ffbca989
+SHA1 (patch-dma.h) = 1bb7e0b081d7bc4eaeefff86fb09cdafd310de10
+SHA1 (patch-dns.c) = 22c0a8f99108f57334178a539305e9b4d5b5a340
+SHA1 (patch-mail.c) = b5397243763d2283cab33b1aa5d55cfd9ef4792e
+SHA1 (patch-spool.c) = e1a406d48f0f1631484a6d5f9eb48d97dd503f4d

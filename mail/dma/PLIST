@@ -1,0 +1,8 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/04 14:37:17 wiz Exp $
+libexec/dma
+libexec/dma-mbox-create
+man/man8/dma.8
+share/doc/dma/README.pkgsrc
+share/examples/dma/auth.conf
+share/examples/dma/dma.conf
+share/examples/dma/mailer.conf
