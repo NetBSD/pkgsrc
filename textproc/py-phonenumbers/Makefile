@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.47 2026/10/16 19:48:39 adam Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/04 12:01:29 adam Exp $
 
-DISTNAME=	phonenumbers-9.0.41
+DISTNAME=	phonenumbers-9.0.45
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/phonenumbers/}
