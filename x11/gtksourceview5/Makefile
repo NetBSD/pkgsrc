@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/11/11 11:56:30 wiz Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/04 09:18:16 adam Exp $
 
-DISTNAME=	gtksourceview-5.20.0
+DISTNAME=	gtksourceview-5.22.0
 PKGNAME=	${DISTNAME:S/gtksourceview/gtksourceview5/}
-PKGREVISION=	4
 CATEGORIES=	x11 gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gtksourceview/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz
@@ -12,9 +11,9 @@ HOMEPAGE=	https://wiki.gnome.org/Projects/GtkSourceView
 COMMENT=	Text widget that extends GTK4's GtkTextView widget (v5)
 LICENSE=	gnu-lgpl-v2.1
 
-TOOL_DEPENDS+=	glib2-introspection-[0-9]*:../../devel/glib2-introspection
+TOOL_DEPENDS+=	glib2-introspection>=0:../../devel/glib2-introspection
 
-USE_TOOLS+=		msgfmt pkg-config itstool
+USE_TOOLS+=	msgfmt pkg-config itstool
 
 PKGCONFIG_OVERRIDE+=	gtksourceview.pc.in
 

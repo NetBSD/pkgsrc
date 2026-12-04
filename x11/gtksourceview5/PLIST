@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2026/05/14 17:54:10 ryoon Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/04 09:18:16 adam Exp $
 include/gtksourceview-5/gtksourceview/completion-providers/snippets/gtksourcecompletionsnippets.h
 include/gtksourceview-5/gtksourceview/completion-providers/words/gtksourcecompletionwords.h
 include/gtksourceview-5/gtksourceview/gtksource-enumtypes.h
@@ -129,6 +129,7 @@ share/locale/kk/LC_MESSAGES/gtksourceview-5.mo
 share/locale/kn/LC_MESSAGES/gtksourceview-5.mo
 share/locale/ko/LC_MESSAGES/gtksourceview-5.mo
 share/locale/kw/LC_MESSAGES/gtksourceview-5.mo
+share/locale/lo/LC_MESSAGES/gtksourceview-5.mo
 share/locale/lt/LC_MESSAGES/gtksourceview-5.mo
 share/locale/lv/LC_MESSAGES/gtksourceview-5.mo
 share/locale/mai/LC_MESSAGES/gtksourceview-5.mo
@@ -165,6 +166,7 @@ share/locale/th/LC_MESSAGES/gtksourceview-5.mo
 share/locale/tr/LC_MESSAGES/gtksourceview-5.mo
 share/locale/ug/LC_MESSAGES/gtksourceview-5.mo
 share/locale/uk/LC_MESSAGES/gtksourceview-5.mo
+share/locale/uz/LC_MESSAGES/gtksourceview-5.mo
 share/locale/vi/LC_MESSAGES/gtksourceview-5.mo
 share/locale/xh/LC_MESSAGES/gtksourceview-5.mo
 share/locale/zh_CN/LC_MESSAGES/gtksourceview-5.mo

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/05/14 17:54:10 ryoon Exp $
+$NetBSD: distinfo,v 1.3 2026/12/04 09:18:16 adam Exp $
 
-BLAKE2s (gtksourceview-5.20.0.tar.xz) = 4d6c9c90947b335049775e90f8e3e8a286c183f145adf65838d1905a6e0ad037
-SHA512 (gtksourceview-5.20.0.tar.xz) = d0d25ab7098d6626bde49bbd5c29986838f0958cd3e31b5cab74016eb37a4caea3351be9ce4268464a8d1cb42b10b698aa819b215f652c8c97382e0900df7893
-Size (gtksourceview-5.20.0.tar.xz) = 1264672 bytes
+BLAKE2s (gtksourceview-5.22.0.tar.xz) = f7e398985888a79a2208c10249b67252b5fa5bf2a06e9210dba4c56a8ba62297
+SHA512 (gtksourceview-5.22.0.tar.xz) = e5e2401a891f6174eb06b5b2fe9bb2db08afaeb3aea99c2c3f27787ee47f2afdde1ef06350034993a9281bc1f2a38e9a6f18801077c746f652bbd11d8415b24d
+Size (gtksourceview-5.22.0.tar.xz) = 1269420 bytes
