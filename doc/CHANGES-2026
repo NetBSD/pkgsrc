@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8676 2026/12/04 09:23:10 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8677 2026/12/04 11:24:50 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12814,3 +12814,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/ChiPass to 2026.11.2 [wiz 2026-12-04]
 	Updated math/fast_float to 9.0.0 [adam 2026-12-04]
 	Updated x11/gtksourceview5 to 5.22.0 [adam 2026-12-04]
+	Updated math/ggml to 1.2.0 [wiz 2026-12-04]
