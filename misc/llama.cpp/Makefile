@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1 2026/12/01 13:32:32 wiz Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/04 11:27:14 wiz Exp $
 
 .include "../../misc/llama.cpp/Makefile.common"
 
@@ -26,7 +26,7 @@ post-extract:
 	${LN} -s ${WRKDIR}/llama-b${LLAMA_BUILD_NUMBER} ${WRKSRC}/ui/apps/chat/dist
 
 .include "../../www/curl/buildlink3.mk"
-BUILDLINK_API_DEPENDS.ggml+=	ggml>=1.1.1
+BUILDLINK_API_DEPENDS.ggml+=	ggml>=1.2.0
 .include "../../math/ggml/buildlink3.mk"
 .include "../../devel/cmake/build.mk"
 .include "../../mk/bsd.pkg.mk"
