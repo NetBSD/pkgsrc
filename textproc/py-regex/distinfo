@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.81 2026/11/30 14:14:59 adam Exp $
+$NetBSD: distinfo,v 1.82 2026/12/04 12:00:11 adam Exp $
 
-BLAKE2s (regex-2026.11.25.tar.gz) = 31345b411981d669241e119f0d6311dc616efbace84f35d2ba5d7bbba53ea7a0
-SHA512 (regex-2026.11.25.tar.gz) = f16b73ba37590f8834e843036cb8a3722490106c3afe3c1dea57b9360aeb1e54a7ac2a6e0989edc45c0bda581bd64b9c2d73d625a216e3de1f5403beff629b5c
-Size (regex-2026.11.25.tar.gz) = 423456 bytes
+BLAKE2s (regex-2026.12.2.tar.gz) = 51aa9916fe9efa904fbba912e672db2b9067119e11ea69905bf718455e07b33f
+SHA512 (regex-2026.12.2.tar.gz) = 5b144e34f26cf253fec4a79e855fbad1a441efbfdf3c7180b6f3c4b337b12e176e31a87dea36d00c262e895e278f3523cc386e1f7b144a62522b48f794908d96
+Size (regex-2026.12.2.tar.gz) = 425405 bytes
