@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8687 2026/12/04 14:37:38 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8688 2026/12/04 17:10:12 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12829,3 +12829,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/tn5250 to 0.18.0 [drixter 2026-12-04]
 	Updated net/tailscale to 1.106.4 [ktnb 2026-12-04]
 	Added mail/dma version 0.14 [wiz 2026-12-04]
+	Updated devel/libffi to 3.8.3 [adam 2026-12-04]
+	Updated textproc/py-X to 0.18 [adam 2026-12-04]
