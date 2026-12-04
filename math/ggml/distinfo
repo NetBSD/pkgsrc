@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/11/26 14:13:23 wiz Exp $
+$NetBSD: distinfo,v 1.21 2026/12/04 11:24:39 wiz Exp $
 
-BLAKE2s (ggml-1.1.1.tar.gz) = 012312fa257fd71abd0b2899bbfef9f1cf4007dbd85dd203338129df5958f6a0
-SHA512 (ggml-1.1.1.tar.gz) = 11afabda9ff9445a41d6c170df19f56e6edc71d833659aacd3dd9e38107dd41d39aa0bd27059769b87f1da5ed9b10a8c0dd403f383f87790c0942c8413cec84f
-Size (ggml-1.1.1.tar.gz) = 5109469 bytes
+BLAKE2s (ggml-1.2.0.tar.gz) = 26482664cdb61b1cc520e24927a5dbc963a32ef4bfab9d1dd3c4ecec9efd840c
+SHA512 (ggml-1.2.0.tar.gz) = 39a1c100b138ad34c4a7b2b38a3ca5e68877072555b5b663693b53aa10a4abc2889625143d16ada24cb5f8b69ccafa377aa8f7b0b443725c782d46f4a690631b
+Size (ggml-1.2.0.tar.gz) = 5279749 bytes

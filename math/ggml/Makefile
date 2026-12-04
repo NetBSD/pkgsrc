@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.20 2026/11/26 14:13:23 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/04 11:24:39 wiz Exp $
 
-DISTNAME=	ggml-1.1.1
+DISTNAME=	ggml-1.2.0
 CATEGORIES=	math
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ggml-org/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
