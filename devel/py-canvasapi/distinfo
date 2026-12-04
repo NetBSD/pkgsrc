@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/05/12 05:53:52 adam Exp $
+$NetBSD: distinfo,v 1.6 2026/12/04 17:26:56 adam Exp $
 
-BLAKE2s (canvasapi-3.6.0.tar.gz) = 56534f000f66e680f8a44bef7ab88d864de2208abecbe64c8ea9bd9339727b36
-SHA512 (canvasapi-3.6.0.tar.gz) = caf275f4ba63e2b60a66167565be2e00606ea2fa5c53f2821beab559d91aa0b923ce0bcafdc4a7c18a0907a83df57e3074e07b22c55fef691df0d42431a4980b
-Size (canvasapi-3.6.0.tar.gz) = 158116 bytes
+BLAKE2s (canvasapi-3.7.0.tar.gz) = 5082c905189b451abfd87ff9939bd4017be466b5a683b5a46a7ed9f25b2d2603
+SHA512 (canvasapi-3.7.0.tar.gz) = 03b5dabc8e75c21e1f6a5b18d3410c0b1bb0745f8dd5833da84ac5d93bd49cd01e52f075fbbe554105c29aea7876c4714841dd3a3dae48a1b1ddcfb6aaf3fb2a
+Size (canvasapi-3.7.0.tar.gz) = 158356 bytes
