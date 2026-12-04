@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.116 2026/12/04 12:35:32 adam Exp $
+@comment $NetBSD: PLIST,v 1.117 2026/12/04 14:04:46 wiz Exp $
 bin/capinfos
 bin/captype
 bin/dumpcap
@@ -27,9 +27,9 @@ lib/libwsutil.so.18.0.0
 lib/wireshark/plugins/5.0/codecs/amrnb.so
 lib/wireshark/plugins/5.0/codecs/amrwb.so
 lib/wireshark/plugins/5.0/codecs/g711.so
-lib/wireshark/plugins/5.0/codecs/g722.so
-lib/wireshark/plugins/5.0/codecs/g726.so
-lib/wireshark/plugins/5.0/codecs/ilbc.so
+${PLIST.spandsp}lib/wireshark/plugins/5.0/codecs/g722.so
+${PLIST.spandsp}lib/wireshark/plugins/5.0/codecs/g726.so
+${PLIST.ilbc}lib/wireshark/plugins/5.0/codecs/ilbc.so
 lib/wireshark/plugins/5.0/codecs/l16mono.so
 lib/wireshark/plugins/5.0/codecs/l24.so
 lib/wireshark/plugins/5.0/codecs/opus_dec.so
