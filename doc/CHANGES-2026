@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8671 2026/12/04 00:23:31 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.8672 2026/12/04 08:28:50 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12806,3 +12806,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-mmh3 to 5.3.2 [adam 2026-12-03]
 	Updated graphics/shader-slang to 2026.23.1 [ktnb 2026-12-03]
 	Updated geography/py-rtcm to 1.2.2 [gdt 2026-12-04]
+	Updated archivers/xz to 5.8.5 [adam 2026-12-04]
+	Updated devel/jj to 0.48.0 [adam 2026-12-04]
