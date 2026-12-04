@@ -1,14 +1,14 @@
-$NetBSD: patch-CMakeLists.txt,v 1.10 2024/08/31 08:39:32 adam Exp $
+$NetBSD: patch-CMakeLists.txt,v 1.11 2026/12/04 12:35:33 adam Exp $
 
 Do not make application bundle on Darwin.
 
 editcap needs -lm, like tfshark:
 editcap.c:(.text.startup+0x5b8): undefined reference to `modf'
 
---- CMakeLists.txt.orig	2024-08-28 18:51:12.000000000 +0000
+--- CMakeLists.txt.orig	2026-12-02 18:07:49.000000000 +0000
 +++ CMakeLists.txt
-@@ -1605,7 +1605,7 @@ if(WIN32)
- 	set(WIN_WS2_32_LIBRARY   ws2_32.lib)
+@@ -1846,7 +1846,7 @@ elseif(CMAKE_SYSTEM_NAME MATCHES "Haiku"
+ 	set(SOCKET_LIBRARY       network)
  endif()
  
 -if(APPLE)
@@ -16,7 +16,7 @@ editcap.c:(.text.startup+0x5b8): undefined reference to `modf'
  	#
  	# We assume that APPLE means macOS so that we have the macOS
  	# frameworks.
-@@ -1669,7 +1669,7 @@ else()
+@@ -1941,7 +1941,7 @@ else()
  	endif()
  endif()
  
@@ -25,7 +25,7 @@ editcap.c:(.text.startup+0x5b8): undefined reference to `modf'
  	#
  	# As https://developer.apple.com/library/archive/technotes/tn2206/_index.html
  	# says,
-@@ -2846,7 +2846,11 @@ if(BUILD_wireshark AND QT_FOUND)
+@@ -3265,7 +3265,11 @@ if(BUILD_wireshark AND QT_FOUND)
  		${MINIZIPNG_LIBRARIES}
  	)
  
@@ -37,7 +37,7 @@ editcap.c:(.text.startup+0x5b8): undefined reference to `modf'
  	if(MSVC)
  		set_property(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} PROPERTY VS_STARTUP_PROJECT wireshark)
  	endif()
-@@ -3352,6 +3356,7 @@ endif()
+@@ -3813,6 +3817,7 @@ endif()
  
  if(BUILD_editcap)
  	set(editcap_LIBS
