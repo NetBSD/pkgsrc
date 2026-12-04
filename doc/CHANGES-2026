@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8681 2026/12/04 12:06:53 sborrill Exp $
+$NetBSD: CHANGES-2026,v 1.8682 2026/12/04 12:14:26 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12820,3 +12820,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-regex to 2026.12.2 [adam 2026-12-04]
 	Updated textproc/py-phonenumbers to 9.0.45 [adam 2026-12-04]
 	Updated sysutils/gam to 7.53.04 [sborrill 2026-12-04]
+	Updated www/py-httpcore2 to 2.18.0 [adam 2026-12-04]
+	Updated www/py-httpx2 to 2.18.0 [adam 2026-12-04]
