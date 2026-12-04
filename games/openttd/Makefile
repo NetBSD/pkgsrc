@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.146 2026/11/11 11:53:28 wiz Exp $
+# $NetBSD: Makefile,v 1.147 2026/12/04 17:24:46 adam Exp $
 
-DISTNAME=	openttd-15.2-source
+DISTNAME=	openttd-15.3-source
 PKGNAME=	${DISTNAME:S/-source//}
-PKGREVISION=	6
 CATEGORIES=	games
 MASTER_SITES=	https://proxy.binaries.openttd.org/openttd-releases/${PKGVERSION_NOREV}/
 MASTER_SITES+=	https://cdn.openttd.org/openttd-releases/${PKGVERSION_NOREV}/
@@ -14,10 +13,10 @@ COMMENT=	Open source clone of Transport Tycoon Deluxe
 LICENSE=	gnu-gpl-v2
 
 WRKSRC=		${WRKDIR}/${PKGNAME_NOREV}
-USE_LANGUAGES=	c c++
-USE_TOOLS+=	pkg-config
 
-USE_CXX_FEATURES+=	c++20 charconv
+USE_CXX_FEATURES=	c++20 charconv
+USE_LANGUAGES=		c c++
+USE_TOOLS+=		pkg-config
 
 BUILD_DEFS+=	VARBASE
 
