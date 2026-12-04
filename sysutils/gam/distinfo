@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/09/22 17:59:49 sborrill Exp $
+$NetBSD: distinfo,v 1.21 2026/12/04 12:03:16 sborrill Exp $
 
-BLAKE2s (gam-7.48.11.tar.gz) = d7075fc69fe7b1ffa5a54ac15be5104a83e035b28bbc787fd3827cd8e67aebf9
-SHA512 (gam-7.48.11.tar.gz) = 907f92102cdf4cdc2c4d805fead30d3613bdcd138270fa3c138671c32a6b09ccba060e737658b9758afa0830529d7e78a5efbb221f9e8a7a2c1c3d66618a8a9e
-Size (gam-7.48.11.tar.gz) = 2200037 bytes
+BLAKE2s (gam-7.53.04.tar.gz) = 63aef31ccf8a7b86417ae7aee91b349fd6c9b5ddc3be94cb22f01c8b9a02d915
+SHA512 (gam-7.53.04.tar.gz) = 8dcfa2195432f24312382f5da999ab6aeb953c8ff236413facc64c0f6336325775561a814c2e5d735f9c2c32f1e959f6f2c2b5d15c9c4b48c6d622c1000f47b0
+Size (gam-7.53.04.tar.gz) = 2244150 bytes

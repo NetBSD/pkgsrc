@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.28 2026/09/22 17:59:49 sborrill Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/04 12:03:16 sborrill Exp $
 
-DISTNAME=	gam-7.48.11
+DISTNAME=	gam-7.53.04
 CATEGORIES=	sysutils python
 MASTER_SITES=	${MASTER_SITE_GITHUB:=GAM-team/}
 GITHUB_PROJECT=	GAM
