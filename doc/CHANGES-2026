@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8684 2026/12/04 13:01:49 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8685 2026/12/04 14:25:46 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12826,3 +12826,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/buf to 1.76.0 [adam 2026-12-04]
 	Updated editors/neovim to 0.12.7 [adam 2026-12-04]
 	Updated net/py-pika to 1.5.1 [adam 2026-12-04]
+	Updated net/tn5250 to 0.18.0 [drixter 2026-12-04]
