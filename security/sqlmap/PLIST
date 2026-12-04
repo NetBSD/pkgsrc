@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.25 2026/11/16 12:00:23 adam Exp $
+@comment $NetBSD: PLIST,v 1.26 2026/12/04 08:57:04 adam Exp $
 bin/sqlmap
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -1979,6 +1979,9 @@ ${PYSITELIB}/sqlmap/tests/test_option.pyo
 ${PYSITELIB}/sqlmap/tests/test_pagecontent.py
 ${PYSITELIB}/sqlmap/tests/test_pagecontent.pyc
 ${PYSITELIB}/sqlmap/tests/test_pagecontent.pyo
+${PYSITELIB}/sqlmap/tests/test_paraminer.py
+${PYSITELIB}/sqlmap/tests/test_paraminer.pyc
+${PYSITELIB}/sqlmap/tests/test_paraminer.pyo
 ${PYSITELIB}/sqlmap/tests/test_parse_modules.py
 ${PYSITELIB}/sqlmap/tests/test_parse_modules.pyc
 ${PYSITELIB}/sqlmap/tests/test_parse_modules.pyo
@@ -2084,6 +2087,9 @@ ${PYSITELIB}/sqlmap/tests/test_wafbypass.pyo
 ${PYSITELIB}/sqlmap/tests/test_websocket.py
 ${PYSITELIB}/sqlmap/tests/test_websocket.pyc
 ${PYSITELIB}/sqlmap/tests/test_websocket.pyo
+${PYSITELIB}/sqlmap/tests/test_websocket_response.py
+${PYSITELIB}/sqlmap/tests/test_websocket_response.pyc
+${PYSITELIB}/sqlmap/tests/test_websocket_response.pyo
 ${PYSITELIB}/sqlmap/tests/test_wordlist.py
 ${PYSITELIB}/sqlmap/tests/test_wordlist.pyc
 ${PYSITELIB}/sqlmap/tests/test_wordlist.pyo

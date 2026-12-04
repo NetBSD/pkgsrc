@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.35 2026/11/16 12:00:23 adam Exp $
+$NetBSD: distinfo,v 1.36 2026/12/04 08:57:04 adam Exp $
 
-BLAKE2s (sqlmap-1.10.11.tar.gz) = 1a1fc1aa41a6f54410e94d7132bc36326c5d3fbeb7a2a9e162a297d4bf1bae30
-SHA512 (sqlmap-1.10.11.tar.gz) = 31b33dc440f6400d707714dc9f601d0529ea594258547341d4c6e1c762797de684d12b2bea142c0a49ece8ba51545375b6c12397e1e6568fe24ad77ef79c3f31
-Size (sqlmap-1.10.11.tar.gz) = 8407321 bytes
+BLAKE2s (sqlmap-1.10.12.tar.gz) = b24012a33389321458cdc1d5c945717f0e31433e529fbbce39519c28064ffd8c
+SHA512 (sqlmap-1.10.12.tar.gz) = 17aa35df777e5cadf57d706d05f9397a5b5bd6009713db55b7fcbe5c425225bdca59a5cae933477cd19052214df224cfa92846ac5f78fe2be78540cec46b4da7
+Size (sqlmap-1.10.12.tar.gz) = 8426578 bytes

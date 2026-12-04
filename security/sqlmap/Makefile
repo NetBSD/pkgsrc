@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.50 2026/11/16 12:00:23 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/04 08:57:04 adam Exp $
 
-DISTNAME=	sqlmap-1.10.11
+DISTNAME=	sqlmap-1.10.12
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_PYPI:=s/sqlmap/}
 
