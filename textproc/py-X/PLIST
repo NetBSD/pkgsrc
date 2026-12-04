@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.12 2026/01/12 12:31:49 adam Exp $
+@comment $NetBSD: PLIST,v 1.13 2026/12/04 17:09:52 adam Exp $
 ${PLIST.py2x}${PYSITELIB}/${EGG_INFODIR}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -113,6 +113,9 @@ ${PYSITELIB}/pyx/font/font.pyo
 ${PYSITELIB}/pyx/font/metric.py
 ${PYSITELIB}/pyx/font/metric.pyc
 ${PYSITELIB}/pyx/font/metric.pyo
+${PYSITELIB}/pyx/font/otffile.py
+${PYSITELIB}/pyx/font/otffile.pyc
+${PYSITELIB}/pyx/font/otffile.pyo
 ${PYSITELIB}/pyx/font/pfmfile.py
 ${PYSITELIB}/pyx/font/pfmfile.pyc
 ${PYSITELIB}/pyx/font/pfmfile.pyo
@@ -191,6 +194,9 @@ ${PYSITELIB}/pyx/pattern.pyo
 ${PYSITELIB}/pyx/pdfextra.py
 ${PYSITELIB}/pyx/pdfextra.pyc
 ${PYSITELIB}/pyx/pdfextra.pyo
+${PYSITELIB}/pyx/pdffile.py
+${PYSITELIB}/pyx/pdffile.pyc
+${PYSITELIB}/pyx/pdffile.pyo
 ${PYSITELIB}/pyx/pdfwriter.py
 ${PYSITELIB}/pyx/pdfwriter.pyc
 ${PYSITELIB}/pyx/pdfwriter.pyo

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2026/01/12 12:31:49 adam Exp $
+$NetBSD: distinfo,v 1.9 2026/12/04 17:09:52 adam Exp $
 
-BLAKE2s (pyx-0.17.tar.gz) = d7f2bd607990305b3b48667c014f77d4d9336edee4d2e3a35b90f063d42ed827
-SHA512 (pyx-0.17.tar.gz) = 15f2f8564a34377be3bd77e24b3538d1ae9b20ecf0b196374e4193525f5c49677674a26c5544b3b1362fbc97ecd859934913470f9ba0acc5b1e4fd76a357570e
-Size (pyx-0.17.tar.gz) = 628935 bytes
+BLAKE2s (pyx-0.18.tar.gz) = 3c47cccff15bcaa959167f28a8367f049acf7b3cefdcc7b817c2aaa92fa98848
+SHA512 (pyx-0.18.tar.gz) = c5de79aad5a2861ac53f6fc86268d9ff43280bcda721910d94e8b1fe2b26a1620d83595ff1af8e7160533de0cf1fc44550a045f9ffb7eb02d7d977de367cfcc6
+Size (pyx-0.18.tar.gz) = 671450 bytes
