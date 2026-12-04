@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8674 2026/12/04 08:57:19 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8675 2026/12/04 09:10:55 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12811,3 +12811,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated audio/snd to 26.8 [wiz 2026-12-04]
 	Updated comms/spandsp to 3.1.2 [adam 2026-12-04]
 	Updated security/sqlmap to 1.10.12 [adam 2026-12-04]
+	Updated security/ChiPass to 2026.11.2 [wiz 2026-12-04]
