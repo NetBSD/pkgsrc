@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8677 2026/12/04 11:24:50 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8678 2026/12/04 11:27:24 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12815,3 +12815,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/fast_float to 9.0.0 [adam 2026-12-04]
 	Updated x11/gtksourceview5 to 5.22.0 [adam 2026-12-04]
 	Updated math/ggml to 1.2.0 [wiz 2026-12-04]
+	Updated misc/llama.cpp to 1.1.1 [wiz 2026-12-04]
