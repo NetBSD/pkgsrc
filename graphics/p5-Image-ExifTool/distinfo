@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.71 2026/11/06 09:33:52 wiz Exp $
+$NetBSD: distinfo,v 1.72 2026/12/04 11:33:45 wiz Exp $
 
-BLAKE2s (Image-ExifTool-13.61.tar.gz) = b77b11bedc8c2050bd726b55d2637af4c7bd57ea3cae0e0955321b336cddd2a9
-SHA512 (Image-ExifTool-13.61.tar.gz) = 7a15697cadf57a3285db7cf921835b0422961e40a13f6c65e94277f3378b7ba0ba01a854c1932b6ad753c476d63fd9c3e0c3bb6285b84c5dcf99d05579da2d1c
-Size (Image-ExifTool-13.61.tar.gz) = 7950999 bytes
+BLAKE2s (Image-ExifTool-13.65.tar.gz) = 25eb9ae74c3c717613f5b36c9416a6a5d6ecd692c981ceaedd2c47cf9c7a34b9
+SHA512 (Image-ExifTool-13.65.tar.gz) = 3efe5c529d1535f01a7f96740060f2d39f834b82dea99ae49ee9afcb35e9a63f1810146c0ce82c39b5337bfa6b602eb7cdcd70d0633b15f87d48e666cbd27a51
+Size (Image-ExifTool-13.65.tar.gz) = 8032274 bytes

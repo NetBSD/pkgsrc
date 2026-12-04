@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.90 2026/11/06 09:33:52 wiz Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/04 11:33:45 wiz Exp $
 
 # Author requests that we package only "production" versions.  See
 # https://exiftool.org/history.html for NEWS content and which
 # versions are blessed.   Note that repology gets this wrong.
-DISTNAME=	Image-ExifTool-13.61
+DISTNAME=	Image-ExifTool-13.65
 PKGNAME=	p5-${DISTNAME}
 CATEGORIES=	graphics perl5
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=exiftool/}
