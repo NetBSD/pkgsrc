@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.8 2026/11/19 12:39:01 adam Exp $
+$NetBSD: distinfo,v 1.9 2026/12/04 08:54:31 adam Exp $
 
-BLAKE2s (spandsp-3.1.1.tar.gz) = 1c90e64d691da223543004e24f77c2323cd372be2d890b9b78373327d888030d
-SHA512 (spandsp-3.1.1.tar.gz) = 16eba25549ca5f43b8a0a4baa1d0931682edb0269e749886d330f3a878a191c584c7be57e14f5c08a255a7d8bb018f9140f2db603c4907a672f8ce74dc501dcf
-Size (spandsp-3.1.1.tar.gz) = 5088215 bytes
+BLAKE2s (spandsp-3.1.2.tar.gz) = 5418935ee03d12f8cc118e97e0246319799e305c2876de7380dfa8ac2302ad5f
+SHA512 (spandsp-3.1.2.tar.gz) = 7334669106209819154c547f1059712741287ac28cf58c55b1dc14a12e2ae34cc3cffbeadb445a47f667005933cd8d31d38898c90c83deff1e503f0f4d609a86
+Size (spandsp-3.1.2.tar.gz) = 5086947 bytes
 SHA1 (patch-src_gsm0610__rpe.c) = 6c24d6557fc0bbf6872df132e8032bb1b111e0f2
