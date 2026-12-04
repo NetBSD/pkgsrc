@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8680 2026/12/04 12:01:49 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8681 2026/12/04 12:06:53 sborrill Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12819,3 +12819,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/p5-Image-ExifTool to 13.65 [wiz 2026-12-04]
 	Updated textproc/py-regex to 2026.12.2 [adam 2026-12-04]
 	Updated textproc/py-phonenumbers to 9.0.45 [adam 2026-12-04]
+	Updated sysutils/gam to 7.53.04 [sborrill 2026-12-04]
