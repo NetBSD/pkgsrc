@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2026/11/22 18:51:47 wiz Exp $
+$NetBSD: distinfo,v 1.24 2026/12/04 09:04:57 adam Exp $
 
-BLAKE2s (fast_float-8.4.0.tar.gz) = 10d6dca0aeec37bf6ba85a1af08d9b237ee752d3001c9ca674c446893fe37a6f
-SHA512 (fast_float-8.4.0.tar.gz) = 553a72c2eda53011cbba9b52dbd0af4280727a3666f97d41e7f3cc1458da38f220a85a92d418f4ea14f8125efd07d2ff699cf78d21fbf796f735118aae2519b7
-Size (fast_float-8.4.0.tar.gz) = 159371 bytes
+BLAKE2s (fast_float-9.0.0.tar.gz) = 3bb2572b971823b411f6d5a5b14ce5e0eafd205059dd32362a43723c223280be
+SHA512 (fast_float-9.0.0.tar.gz) = ac0167fa1329a07c474ab21a01acd65ff40d820b933efcd425435a29a78e2d208cf177c94f11a52308aecd299b0a7573073084846def4acecba656f46d403dcc
+Size (fast_float-9.0.0.tar.gz) = 182349 bytes
