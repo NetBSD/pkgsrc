@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2026/12/02 10:15:44 adam Exp $
+$NetBSD: distinfo,v 1.12 2026/12/04 13:01:31 adam Exp $
 
-BLAKE2s (pika-1.5.0.tar.gz) = cad9106291c85ff8e7f6acda375c6af7ec2d1964917f7808fa192e7c8f1280ce
-SHA512 (pika-1.5.0.tar.gz) = 25b2e0e1351b3826b105646c5b07d1ce6188a9b3d68ea59c42940df9e1d46d8390ef935c0bc7256a4da36d13d7b49738261222bec0d209d3442fb54537d66c89
-Size (pika-1.5.0.tar.gz) = 199837 bytes
+BLAKE2s (pika-1.5.1.tar.gz) = 46a06fd12ceb4fbabd76b535fefe26e5496432ca7ed554cd457a90aba6aa0370
+SHA512 (pika-1.5.1.tar.gz) = 08eefceb368b643c4f51e49b5cb9ba6ed74e94f9e4b2ab8cdc355b89371f161803167ac7e5aa925c20f0b48dab8ad07bd3c6eea713dca7d9b704ce9aac080d50
+Size (pika-1.5.1.tar.gz) = 207770 bytes
