@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.44 2026/11/14 14:01:04 ktnb Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/04 14:36:52 ktnb Exp $
 
 DISTNAME=	tailscale
-PKGNAME=	tailscale-1.104.7
+PKGNAME=	tailscale-1.106.4
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=NuclearKev/}
 GITHUB_PROJECT=	tailscale
-GITHUB_TAG=	8be39b2724cc3feba98aa78728a8c9f0daca49c0
+GITHUB_TAG=	7b8a9bd964a5ba22c78e82944bcffd85e64ba619
 
 MAINTAINER=	ktnb@NetBSD.org
 HOMEPAGE=	https://tailscale.com/
