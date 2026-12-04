@@ -1,9 +1,5 @@
-$NetBSD: distinfo,v 1.11 2021/10/26 11:07:03 nia Exp $
+$NetBSD: distinfo,v 1.12 2026/12/04 14:25:26 drixter Exp $
 
-BLAKE2s (tn5250-0.12.51.tar.gz) = ff8f70919b2359b3874995ff75c4c7c7b521f625ca1049491a6d94e4cb2fc066
-SHA512 (tn5250-0.12.51.tar.gz) = 132cd7f9de0c88f99566a8466b3df01d89b24445bfe5a8fab3c087c3c04fb6b47c474d119dcdb1d9fa88c575b54a5d4214fedfbcceccb7b739dda0c095e07308
-Size (tn5250-0.12.51.tar.gz) = 101747 bytes
-SHA1 (patch-aa) = eded51dff90cdab29069b281c991e5d53f393c88
-SHA1 (patch-ab) = 32a611ae4ac1ad19a4063bebf17959bcfa5f5776
-SHA1 (patch-ac) = b2d7ac117722cc225b5d960b966b4a6917b96bed
-SHA1 (patch-stream5250.cc) = 122375d21017998f4bcf956bcdffb60df8b93e9a
+BLAKE2s (tn5250-0.18.0.tar.gz) = 8f990f48f96df857ecdf2a84ccbf4f3ff546a79e2ee27d493b281111d4d00d21
+SHA512 (tn5250-0.18.0.tar.gz) = 1faa4cc253ac3e1a72499c5480c20c73b292bd22abbf5064181429405256591778afc7cd26ff0bdb40fe4108d3aaf618bc1d414edb0dc9e930b97e9ecbafca0d
+Size (tn5250-0.18.0.tar.gz) = 645380 bytes
