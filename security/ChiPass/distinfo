@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/12/02 07:31:45 wiz Exp $
+$NetBSD: distinfo,v 1.4 2026/12/04 09:10:46 wiz Exp $
 
-BLAKE2s (chipass-2026.11.1/ChiPass.tar.gz) = 62ec51037160349532aef3a0f855a45ce083689e834137b2f1a9fb3c97e94a6c
-SHA512 (chipass-2026.11.1/ChiPass.tar.gz) = e880b27d3f210b92c792dd29883ce69d308ae796aed9914dd817cbcf9267e36274a9bb6a5e21f838b9c38cd9bbd5f90db0cc39df83678c07ba6388d281c85cb2
-Size (chipass-2026.11.1/ChiPass.tar.gz) = 12885714 bytes
+BLAKE2s (chipass-2026.11.2/ChiPass.tar.gz) = d1f281c46b0b31977b5ef65ce508b3251f1f1fcced61c33cfe90814856b7ae5f
+SHA512 (chipass-2026.11.2/ChiPass.tar.gz) = 5ddad4e053c4adb51fd6a52d661883ec2952c8a7851575e80684b25daf7bc483e5d4c950cdf52416648758aec7fc137c15808a1a578bc41c152f338609daee2a
+Size (chipass-2026.11.2/ChiPass.tar.gz) = 12891652 bytes
