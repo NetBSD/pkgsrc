@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8712 2026/12/05 06:17:12 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8713 2026/12/05 06:23:32 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12856,3 +12856,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated archivers/py-zstandard to 0.26.0 [kim 2026-12-05]
 	Updated www/ruby-aws-sdk-s3 to 1.247.0 [taca 2026-12-05]
 	Updated www/ruby-css-parser to 3.5.0 [taca 2026-12-05]
+	Updated www/ruby-ethon to 0.19.2 [taca 2026-12-05]
