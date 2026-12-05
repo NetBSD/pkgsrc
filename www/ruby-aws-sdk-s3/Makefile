@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.70 2026/11/07 15:40:13 taca Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/05 06:13:41 taca Exp $
 
-DISTNAME=	aws-sdk-s3-1.239.0
+DISTNAME=	aws-sdk-s3-1.247.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -9,7 +9,7 @@ COMMENT=	AWS SDK for Ruby - Amazon S3
 LICENSE=	apache-2.0
 
 DEPENDS+=	${RUBY_PKGPREFIX}-aws-sdk-kms>=1<2:../../www/ruby-aws-sdk-kms
-#DEPENDS+=	${RUBY_PKGPREFIX}-aws-sdk-core>=3.265.0<4:../../www/ruby-aws-sdk-core
+#DEPENDS+=	${RUBY_PKGPREFIX}-aws-sdk-core>=3.274.0<4:../../www/ruby-aws-sdk-core
 #DEPENDS+=	${RUBY_PKGPREFIX}-aws-sigv4>=1.5<2:../../www/ruby-aws-sigv4
 
 USE_LANGUAGES=		# none
