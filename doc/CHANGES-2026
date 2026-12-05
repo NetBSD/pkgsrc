@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8735 2026/12/05 13:31:18 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8736 2026/12/05 13:52:18 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12887,3 +12887,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/colortail to 0.3.5 [drixter 2026-12-05]
 	Updated security/keychain to 3.0.10 [vins 2026-12-05]
 	Added sysutils/cpdup version 1.22 [wiz 2026-12-05]
+	Updated chat/matrix-synapse to 1.166.0 [gdt 2026-12-05]
