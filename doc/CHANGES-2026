@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8720 2026/12/05 07:14:21 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8721 2026/12/05 09:01:11 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12872,3 +12872,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/ruby-typhoeus to 1.8.0 [taca 2026-12-05]
 	Updated devel/sccache to 0.21.0 [adam 2026-12-05]
 	Updated textproc/py-xmltodict to 1.0.6 [adam 2026-12-05]
+	Updated audio/ncspot to 1.5.1 [pin 2026-12-05]
