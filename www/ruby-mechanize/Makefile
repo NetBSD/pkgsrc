@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.33 2026/11/08 14:01:17 taca Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/05 06:27:15 taca Exp $
 
-DISTNAME=	mechanize-2.14.2
+DISTNAME=	mechanize-2.14.3
 CATEGORIES=	www
 
 MAINTAINER=	minskim@NetBSD.org
