@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/11/29 14:34:05 taca Exp $
+$NetBSD: distinfo,v 1.4 2026/12/05 02:44:11 taca Exp $
 
-BLAKE2s (mcp-1.12.0.gem) = 1edb2f2660a5d864182e674cad7bb7b77a34f36fa1ba79bb03f2165b22d45e86
-SHA512 (mcp-1.12.0.gem) = 307c53f25378b352305cff7165f80693e2c0ff9a809ad52dec610a825017c7da2ed2963ebfeaef5160cc2ac9065e60162f6d727a3b4b9fa70d40951d6224edaf
-Size (mcp-1.12.0.gem) = 257024 bytes
+BLAKE2s (mcp-1.13.0.gem) = 866f9d9fed7f73fc3db5567f2d1c3d6ee061a41dc199c103c37c0caad0f2a207
+SHA512 (mcp-1.13.0.gem) = acf6efea5e626f5ecad395614e96451a89802c73ff54087ae7640b208a6ee7161ee739a7e0b75ea791f67af48485f3fa0a63dc8da169918a33779a32fee3da93
+Size (mcp-1.13.0.gem) = 265216 bytes

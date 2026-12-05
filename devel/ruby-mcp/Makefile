@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2026/11/29 14:34:05 taca Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/05 02:44:11 taca Exp $
 
-DISTNAME=	mcp-1.12.0
+DISTNAME=	mcp-1.13.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
