@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.34 2026/02/09 07:12:54 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/05 19:27:49 wiz Exp $
 
 DISTNAME=	js-1.8.0-rc1
 PKGNAME=	spidermonkey-1.8.0rc1
@@ -20,6 +20,7 @@ NO_CONFIGURE=	yes
 USE_TOOLS+=	gmake pkg-config
 MAKE_FILE=	Makefile.ref
 CFLAGS+=	-DJS_USE_FDLIBM_MATH=0
+CFLAGS+=	-Wno-incompatible-pointer-types
 
 MAKE_FLAGS+=	BUILD_OPT=1 LDFLAGS=${LDFLAGS:Q} PREFIX=${PREFIX}
 

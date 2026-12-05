@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.17 2013/07/15 02:02:24 ryoon Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/05 19:27:49 wiz Exp $
 
 BUILDLINK_TREE+=	spidermonkey
 
@@ -20,7 +20,7 @@ BUILDLINK_PKGSRCDIR.spidermonkey?=	../../lang/spidermonkey
 pkgbase := spidermonkey
 .include "../../mk/pkg-build-options.mk"
 
-.if !empty(PKG_BUILD_OPTIONS.spidermonkey:Mthreads)
+.if ${PKG_BUILD_OPTIONS.spidermonkey:Mthreads}
 .  include "../../devel/nspr/buildlink3.mk"
 .  include "../../mk/pthread.buildlink3.mk"
 .endif
