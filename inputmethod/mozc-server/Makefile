@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.110 2026/11/11 11:54:08 wiz Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/05 21:04:14 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/mozc-/mozc-server-/}
 PKGREVISION=	19
@@ -24,6 +24,10 @@ do-build:
 			--sandbox_debug \
 			--verbose_failures \
 			--subcommands \
+			--copt=-Wno-deprecated-builtins \
+			--host_copt=-Wno-deprecated-builtins \
+			--linkopt=-lm \
+			--host_linkopt=-lm \
 			--distdir=${WRKSRC}/dist \
 			--jobs=${MAKE_JOBS:U1} \
 			--config oss_linux --compilation_mode opt

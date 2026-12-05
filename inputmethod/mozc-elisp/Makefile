@@ -1,8 +1,10 @@
-# $NetBSD: Makefile,v 1.101 2026/11/11 11:54:08 wiz Exp $
+# $NetBSD: Makefile,v 1.102 2026/12/05 21:04:14 wiz Exp $
 
 PKGNAME=	${EMACS_PKGNAME_PREFIX}${DISTNAME:S/mozc-/mozc-elisp-/}
 PKGREVISION=	19
-CATEGORIES=	inputmethod editors
+
+#   !! File error (("Cannot open load file" "cl-lib"))
+EMACS_VERSIONS_INCOMPATIBLE=	xemacs214 xemacs215 xemacs214nox xemacs215nox
 
 EMACS_MODULES=	base leim
 
@@ -26,6 +28,8 @@ do-build:
 			--sandbox_debug \
 			--verbose_failures \
 			--subcommands \
+			--copt=-Wno-deprecated-builtins \
+			--host_copt=-Wno-deprecated-builtins \
 			--config oss_linux --compilation_mode opt && \
 		${EMACS_BIN} --no-init-file --no-site-file -batch \
 			-f batch-byte-compile ${WRKSRC}/unix/emacs/mozc.el
@@ -39,4 +43,5 @@ do-install:
 		${DESTDIR}${EMACS_LISPPREFIX}
 
 .include "../../inputmethod/mozc-server/Makefile.common"
+CATEGORIES=	inputmethod editors
 .include "../../mk/bsd.pkg.mk"

@@ -1,11 +1,11 @@
-$NetBSD: patch-WORKSPACE.bazel,v 1.2 2024/12/11 03:07:20 maya Exp $
+$NetBSD: patch-WORKSPACE.bazel,v 1.3 2026/12/05 21:04:14 wiz Exp $
 
 Avoid fetching http_archive files as I dont know how to override
 them being downloaded during the build
 
 --- WORKSPACE.bazel.orig	2023-10-26 12:00:50.000000000 +0000
 +++ WORKSPACE.bazel
-@@ -118,7 +118,7 @@ new_local_repository(
+@@ -118,7 +118,7 @@ pkg_config_repository(
  # Qt for Linux
  pkg_config_repository(
    name = "qt_linux",
@@ -23,18 +23,17 @@ them being downloaded during the build
 -    build_file_content = "exports_files([\"KEN_ALL.CSV\"])",
 -    url = "https://www.post.japanpost.jp/zipcode/dl/kogaki/zip/ken_all.zip",
 -)
--
--http_archive(
--    name = "zip_code_jigyosyo",
--    build_file_content = "exports_files([\"JIGYOSYO.CSV\"])",
--    url = "https://www.post.japanpost.jp/zipcode/dl/jigyosyo/zip/jigyosyo.zip",
--)
 +#http_archive(
 +#    name = "zip_code_ken_all",
 +#    build_file_content = "exports_files([\"KEN_ALL.CSV\"])",
 +#    url = "https://www.post.japanpost.jp/zipcode/dl/kogaki/zip/ken_all.zip",
 +#)
-+
+ 
+-http_archive(
+-    name = "zip_code_jigyosyo",
+-    build_file_content = "exports_files([\"JIGYOSYO.CSV\"])",
+-    url = "https://www.post.japanpost.jp/zipcode/dl/jigyosyo/zip/jigyosyo.zip",
+-)
 +#http_archive(
 +#    name = "zip_code_jigyosyo",
 +#    build_file_content = "exports_files([\"JIGYOSYO.CSV\"])",
