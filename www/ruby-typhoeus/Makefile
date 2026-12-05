@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/11/08 15:01:56 taca Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/05 06:50:40 taca Exp $
 
-DISTNAME=	typhoeus-1.7.1
+DISTNAME=	typhoeus-1.8.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

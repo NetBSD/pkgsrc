@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2026/11/08 15:01:56 taca Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/05 06:50:40 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/CHANGELOG.md
 ${GEM_LIBDIR}/CONTRIBUTING.md
@@ -23,6 +23,7 @@ ${GEM_LIBDIR}/lib/typhoeus/errors/typhoeus_error.rb
 ${GEM_LIBDIR}/lib/typhoeus/expectation.rb
 ${GEM_LIBDIR}/lib/typhoeus/hydra.rb
 ${GEM_LIBDIR}/lib/typhoeus/hydra/queueable.rb
+${GEM_LIBDIR}/lib/typhoeus/multipart.rb
 ${GEM_LIBDIR}/lib/typhoeus/pool.rb
 ${GEM_LIBDIR}/lib/typhoeus/railtie.rb
 ${GEM_LIBDIR}/lib/typhoeus/request.rb
