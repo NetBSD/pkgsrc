@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.57 2026/11/07 15:35:58 taca Exp $
+$NetBSD: distinfo,v 1.58 2026/12/05 06:07:59 taca Exp $
 
-BLAKE2s (aws-sdk-secretsmanager-1.143.0.gem) = 58bab41c3450bf3d551874fc56d92d5aaced1d7b78c33f994fe89950c374f470
-SHA512 (aws-sdk-secretsmanager-1.143.0.gem) = 8a2d407d62e4db558e1b5dd8e8ef9ab6b38874d97455de646b719091870fedfd6519419600bd5458871952cb01d26b226bec3ebd6377a4edb7ee5d2d6b9c2331
-Size (aws-sdk-secretsmanager-1.143.0.gem) = 68608 bytes
+BLAKE2s (aws-sdk-secretsmanager-1.150.0.gem) = ade2d3e784efd788f43e66b4b1c592585dd5b1d6439221b2e12ebac365f3caaa
+SHA512 (aws-sdk-secretsmanager-1.150.0.gem) = c48b3dcf4188dc891121ba0591aca01c3cc73124b92f0a7a3abd90473d36b3ebcd4007d3db74990308c5f30cd511f418ca1291db75a82adfd5f6f5d6e2e1e27c
+Size (aws-sdk-secretsmanager-1.150.0.gem) = 74752 bytes
