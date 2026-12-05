@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.10 2026/11/30 12:28:01 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/05 21:00:25 wiz Exp $
 
 DISTNAME=	hashcat-8.1.0
 CATEGORIES=	security
@@ -81,6 +81,7 @@ post-install:
 .include "../../devel/xxhash/buildlink3.mk"
 .include "../../devel/zlib/buildlink3.mk"
 .include "../../lang/python/application.mk"
+.include "../../lang/clang/buildlink3.mk"
 .include "../../lang/rust/cargo.mk"
 .include "../../parallel/opencl-headers/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
