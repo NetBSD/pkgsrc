@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4749 2026/12/05 14:55:44 taca Exp $
+# $NetBSD: Makefile,v 1.4750 2026/12/05 14:59:53 thorpej Exp $
 #
 
 COMMENT=	Development utilities
@@ -2668,6 +2668,7 @@ SUBDIR+=	py-cpplint
 SUBDIR+=	py-cppy
 SUBDIR+=	py-cram
 SUBDIR+=	py-crc
+SUBDIR+=	py-crcmod
 SUBDIR+=	py-cucumber-expressions
 SUBDIR+=	py-cucumber-tag-expressions
 SUBDIR+=	py-curtsies
