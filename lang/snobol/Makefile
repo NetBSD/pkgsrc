@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/01/04 11:16:28 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/05 19:15:55 wiz Exp $
 
 DISTNAME=	snobol4-1.3
 PKGNAME=	snobol-1.3
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	lang
 MASTER_SITES=	ftp://ftp.snobol4.org/snobol/
 MASTER_SITES+=	ftp://ftp.ultimate.com/snobol/
