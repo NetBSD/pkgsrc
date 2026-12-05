@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8724 2026/12/05 09:04:33 pin Exp $
+$NetBSD: CHANGES-2026,v 1.8725 2026/12/05 09:06:55 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12876,3 +12876,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/gitpane to 0.20.4 [pin 2026-12-05]
 	Updated devel/hexpatch to 1.13.2 [pin 2026-12-05]
 	Updated misc/rozi to 0.2.2 [pin 2026-12-05]
+	Updated net/ttl to 0.27.0 [pin 2026-12-05]
