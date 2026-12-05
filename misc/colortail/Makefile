@@ -1,19 +1,24 @@
-# $NetBSD: Makefile,v 1.22 2022/02/10 12:45:43 fcambus Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/05 10:24:14 drixter Exp $
 
-DISTNAME=	colortail-0.3.0
+DISTNAME=	colortail-0.3.5
 CATEGORIES=	misc
-#MASTER_SITES=	http://joakimandersson.se/files/
+MASTER_SITES=	${MASTER_SITE_GITHUB:=joakim666/}
+GITHUB_TAG=	v${PKGVERSION_NOREV}
 
-MAINTAINER=	pkgsrc-users@NetBSD.org
+MAINTAINER=	drixter@e-utp.net
 HOMEPAGE=	https://github.com/joakim666/colortail
 COMMENT=	Colour-able replacement for tail(1)
+LICENSE=	gnu-gpl-v2
 
 USE_LANGUAGES=	c c++
+USE_TOOLS=	autoconf automake autoreconf
 
 GNU_CONFIGURE=		yes
-CONFIGURE_ARGS+=	--datadir=${PREFIX}/share/examples/colortail
 
 INSTALLATION_DIRS=	${PKGMANDIR}/man1 share/examples/colortail
+
+pre-configure:
+	cd ${WRKSRC} && sh autogen.sh
 
 post-install:
 	${INSTALL_MAN} ${WRKSRC}/colortail.1 ${DESTDIR}${PREFIX}/${PKGMANDIR}/man1
