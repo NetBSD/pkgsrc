@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/11/25 06:28:29 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/05 07:12:31 adam Exp $
 
-DISTNAME=	sccache-0.20.1
+DISTNAME=	sccache-0.21.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mozilla/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
