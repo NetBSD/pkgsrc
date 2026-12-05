@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8700 2026/12/05 03:51:30 khorben Exp $
+$NetBSD: CHANGES-2026,v 1.8701 2026/12/05 04:47:46 gutteridge Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12844,3 +12844,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/ruby-metasploit_payloads-mettle to 1.0.50 [taca 2026-12-05]
 	Updated textproc/ruby-rubyXL to 3.4.43 [taca 2026-12-05]
 	Updated devel/forgejo-runner to 13.3.0 [khorben 2026-12-05]
+	Updated net/tcpreplay to 4.6.4 [gutteridge 2026-12-05]
