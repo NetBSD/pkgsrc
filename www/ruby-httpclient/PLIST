@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.15 2026/11/07 16:43:49 taca Exp $
+@comment $NetBSD: PLIST,v 1.16 2026/12/05 06:25:50 taca Exp $
 bin/httpclient${RUBY_SUFFIX}
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/README.md
@@ -61,6 +61,7 @@ ${GEM_LIBDIR}/test/fixtures/verify.localhost.cert
 ${GEM_LIBDIR}/test/helper.rb
 ${GEM_LIBDIR}/test/htdigest
 ${GEM_LIBDIR}/test/htpasswd
+${GEM_LIBDIR}/test/jruby_ssl_socket/test_mutable_buffers.rb
 ${GEM_LIBDIR}/test/jruby_ssl_socket/test_pemutils.rb
 ${GEM_LIBDIR}/test/jruby_ssl_socket/test_socket_timeout.rb
 ${GEM_LIBDIR}/test/runner.rb
@@ -71,12 +72,15 @@ ${GEM_LIBDIR}/test/subca.cert
 ${GEM_LIBDIR}/test/subca.key
 ${GEM_LIBDIR}/test/subca.srl
 ${GEM_LIBDIR}/test/test_auth.rb
+${GEM_LIBDIR}/test/test_auth_fixture.rb
 ${GEM_LIBDIR}/test/test_cookie.rb
+${GEM_LIBDIR}/test/test_helper_lifecycle.rb
 ${GEM_LIBDIR}/test/test_hexdump.rb
 ${GEM_LIBDIR}/test/test_http-access2.rb
 ${GEM_LIBDIR}/test/test_httpclient.rb
 ${GEM_LIBDIR}/test/test_include_client.rb
 ${GEM_LIBDIR}/test/test_jsonclient.rb
+${GEM_LIBDIR}/test/test_proxy_auth_scope.rb
 ${GEM_LIBDIR}/test/test_ssl.rb
 ${GEM_LIBDIR}/test/test_ssl_config.rb
 ${GEM_LIBDIR}/test/test_webagent-cookie.rb
