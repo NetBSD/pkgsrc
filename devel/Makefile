@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4748 2026/12/02 02:18:42 agc Exp $
+# $NetBSD: Makefile,v 1.4749 2026/12/05 14:55:44 taca Exp $
 #
 
 COMMENT=	Development utilities
@@ -2495,6 +2495,9 @@ SUBDIR+=	php-mode
 SUBDIR+=	php-msgpack
 SUBDIR+=	php-opcache
 SUBDIR+=	php-pcntl
+SUBDIR+=	php-pie
+SUBDIR+=	php-pie-doc
+SUBDIR+=	php-pie-phar
 SUBDIR+=	php-posix
 SUBDIR+=	php-psr
 SUBDIR+=	php-pthreads
