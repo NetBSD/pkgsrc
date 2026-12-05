@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8695 2026/12/05 02:56:51 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8696 2026/12/05 03:08:24 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12839,3 +12839,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/ruby-mime-types-data to 3.2026.1202 [taca 2026-12-05]
 	Updated security/ruby-chef-vault to 4.2.16 [taca 2026-12-05]
 	Updated security/ruby-metasploit-concern to 5.0.8 [taca 2026-12-05]
+	Updated security/ruby-metasploit-model to 5.0.8 [taca 2026-12-05]
