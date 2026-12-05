@@ -1,0 +1,4 @@
+Utility to make an exact mirror copy of the source in the destination, creating
+and deleting files and directories as necessary. utimes, hardlinks, softlinks,
+devices, permissions and flags are mirrored. Remote copying is supported over
+ssh sessions.

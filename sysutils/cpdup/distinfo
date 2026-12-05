@@ -1,0 +1,10 @@
+$NetBSD: distinfo,v 1.1 2026/12/05 13:30:44 wiz Exp $
+
+BLAKE2s (cpdup-1.22.tar.gz) = 391c72d4b3bd37d014d969e4a4227603bb7bb9167aa83490b82893f249ee05eb
+SHA512 (cpdup-1.22.tar.gz) = 221c948e757ca6d16ebf7fc6722a78ce772a23fd89e1de1bedee47e4d0dc0c365a08a9f244d54b268ff62b843ebc4803076d6b91f14cbc2ebf2fbf6b3a0a44cf
+Size (cpdup-1.22.tar.gz) = 44126 bytes
+SHA1 (patch-src_cpdup.c) = 03289b2ab3fe0c5dda311136914a4c75906042b4
+SHA1 (patch-src_cpdup.h) = 46c9a108c80f5a710291e6d3ddb1d6983e78e545
+SHA1 (patch-src_hclink.c) = 2cc02be7ffca2074a52ffe825a7705798d3e79fc
+SHA1 (patch-src_hcproto.c) = 1ccb5e32e6eb86272da9ca395ec32bbda908683c
+SHA1 (patch-src_md5.c) = fe67f223ba163865945e14bdb9d96775304f2831
