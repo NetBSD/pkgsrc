@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.78 2026/11/14 21:56:22 wiz Exp $
+@comment $NetBSD: PLIST,v 1.79 2026/12/05 13:52:12 gdt Exp $
 bin/export_signing_key
 bin/generate_config
 bin/generate_log_config
@@ -283,6 +283,9 @@ ${PYSITELIB}/synapse/config/saml2.pyo
 ${PYSITELIB}/synapse/config/server.py
 ${PYSITELIB}/synapse/config/server.pyc
 ${PYSITELIB}/synapse/config/server.pyo
+${PYSITELIB}/synapse/config/server_announcements.py
+${PYSITELIB}/synapse/config/server_announcements.pyc
+${PYSITELIB}/synapse/config/server_announcements.pyo
 ${PYSITELIB}/synapse/config/server_notices.py
 ${PYSITELIB}/synapse/config/server_notices.pyc
 ${PYSITELIB}/synapse/config/server_notices.pyo
@@ -535,6 +538,9 @@ ${PYSITELIB}/synapse/handlers/search.pyo
 ${PYSITELIB}/synapse/handlers/send_email.py
 ${PYSITELIB}/synapse/handlers/send_email.pyc
 ${PYSITELIB}/synapse/handlers/send_email.pyo
+${PYSITELIB}/synapse/handlers/server_announcements.py
+${PYSITELIB}/synapse/handlers/server_announcements.pyc
+${PYSITELIB}/synapse/handlers/server_announcements.pyo
 ${PYSITELIB}/synapse/handlers/set_password.py
 ${PYSITELIB}/synapse/handlers/set_password.pyc
 ${PYSITELIB}/synapse/handlers/set_password.pyo
@@ -709,6 +715,9 @@ ${PYSITELIB}/synapse/metrics/common_usage_metrics.pyo
 ${PYSITELIB}/synapse/metrics/jemalloc.py
 ${PYSITELIB}/synapse/metrics/jemalloc.pyc
 ${PYSITELIB}/synapse/metrics/jemalloc.pyo
+${PYSITELIB}/synapse/metrics/thread_cpu.py
+${PYSITELIB}/synapse/metrics/thread_cpu.pyc
+${PYSITELIB}/synapse/metrics/thread_cpu.pyo
 ${PYSITELIB}/synapse/module_api/__init__.py
 ${PYSITELIB}/synapse/module_api/__init__.pyc
 ${PYSITELIB}/synapse/module_api/__init__.pyo
@@ -959,6 +968,9 @@ ${PYSITELIB}/synapse/rest/admin/rooms.pyo
 ${PYSITELIB}/synapse/rest/admin/scheduled_tasks.py
 ${PYSITELIB}/synapse/rest/admin/scheduled_tasks.pyc
 ${PYSITELIB}/synapse/rest/admin/scheduled_tasks.pyo
+${PYSITELIB}/synapse/rest/admin/server_announcements.py
+${PYSITELIB}/synapse/rest/admin/server_announcements.pyc
+${PYSITELIB}/synapse/rest/admin/server_announcements.pyo
 ${PYSITELIB}/synapse/rest/admin/server_notice_servlet.py
 ${PYSITELIB}/synapse/rest/admin/server_notice_servlet.pyc
 ${PYSITELIB}/synapse/rest/admin/server_notice_servlet.pyo
@@ -1442,6 +1454,9 @@ ${PYSITELIB}/synapse/storage/databases/main/roommember.pyo
 ${PYSITELIB}/synapse/storage/databases/main/search.py
 ${PYSITELIB}/synapse/storage/databases/main/search.pyc
 ${PYSITELIB}/synapse/storage/databases/main/search.pyo
+${PYSITELIB}/synapse/storage/databases/main/server_announcements.py
+${PYSITELIB}/synapse/storage/databases/main/server_announcements.pyc
+${PYSITELIB}/synapse/storage/databases/main/server_announcements.pyo
 ${PYSITELIB}/synapse/storage/databases/main/session.py
 ${PYSITELIB}/synapse/storage/databases/main/session.pyc
 ${PYSITELIB}/synapse/storage/databases/main/session.pyo
@@ -2048,6 +2063,12 @@ ${PYSITELIB}/synapse/storage/schema/main/delta/94/08_device_lists_changes_in_roo
 ${PYSITELIB}/synapse/storage/schema/main/delta/94/09_e2e_cross_signing_signatures_index.sql
 ${PYSITELIB}/synapse/storage/schema/main/delta/94/10_e2e_cross_signing_signatures_add_key_id_to_index.sql
 ${PYSITELIB}/synapse/storage/schema/main/delta/94/11_destination_room_sticky_events.sql
+${PYSITELIB}/synapse/storage/schema/main/delta/95/01_foreground_event_edges_state_cleanup.py
+${PYSITELIB}/synapse/storage/schema/main/delta/95/01_foreground_event_edges_state_cleanup.pyc
+${PYSITELIB}/synapse/storage/schema/main/delta/95/01_foreground_event_edges_state_cleanup.pyo
+${PYSITELIB}/synapse/storage/schema/main/delta/95/02_server_announcements.sql
+${PYSITELIB}/synapse/storage/schema/main/delta/95/02_users_lower_name_index.sql
+${PYSITELIB}/synapse/storage/schema/main/delta/95/03_device_lists_changes_in_room_stats.sql.postgres
 ${PYSITELIB}/synapse/storage/schema/main/full_schemas/72/full.sql.postgres
 ${PYSITELIB}/synapse/storage/schema/main/full_schemas/72/full.sql.sqlite
 ${PYSITELIB}/synapse/storage/schema/state/delta/23/drop_state_index.sql
@@ -2092,9 +2113,11 @@ ${PYSITELIB}/synapse/streams/config.pyo
 ${PYSITELIB}/synapse/streams/events.py
 ${PYSITELIB}/synapse/streams/events.pyc
 ${PYSITELIB}/synapse/streams/events.pyo
-${PYSITELIB}/synapse/synapse_rust.abi3.so
+${PYSITELIB}/synapse/synapse_rust.${PYSTABLEABI}.so
 ${PYSITELIB}/synapse/synapse_rust/__init__.pyi
 ${PYSITELIB}/synapse/synapse_rust/acl.pyi
+${PYSITELIB}/synapse/synapse_rust/database/__init__.pyi
+${PYSITELIB}/synapse/synapse_rust/database/postgres.pyi
 ${PYSITELIB}/synapse/synapse_rust/events.pyi
 ${PYSITELIB}/synapse/synapse_rust/handlers.pyi
 ${PYSITELIB}/synapse/synapse_rust/http_client.pyi
