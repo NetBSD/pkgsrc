@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2026/12/05 14:52:29 taca Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/05 15:11:35 taca Exp $
 #
 
 DISTNAME=	pie
-PKGNAME=	php-${DISTNAME}-${PHP_PIE_VERSION}
+PKGNAME=	php-${DISTNAME}-doc-${PHP_PIE_VERSION}
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=php/}
 GITHUB_PROJECT=	pie
