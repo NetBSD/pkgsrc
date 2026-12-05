@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/11/11 18:09:22 pin Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/05 09:07:45 pin Exp $
 
-DISTNAME=	xfr-0.14.1
+DISTNAME=	xfr-0.15.0
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lance0/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -17,7 +17,7 @@ TOOL_DEPENDS+=	cmake-[0-9]*:../../devel/cmake
 
 .include "cargo-depends.mk"
 
-RUST_REQ=	1.88.0
+RUST_REQ=	1.88
 
 INSTALLATION_DIRS=	${PKGMANDIR}/man1 share/examples/xfr
 

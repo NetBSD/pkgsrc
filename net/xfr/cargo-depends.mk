@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.22 2026/11/11 18:09:22 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.23 2026/12/05 09:07:45 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aead-0.6.1
@@ -189,7 +189,7 @@ CARGO_CRATE_DEPENDS+=	lru-0.18.4
 CARGO_CRATE_DEPENDS+=	lru-slab-0.1.2
 CARGO_CRATE_DEPENDS+=	mac_address-1.1.8
 CARGO_CRATE_DEPENDS+=	matchers-0.2.0
-CARGO_CRATE_DEPENDS+=	mdns-sd-0.21.6
+CARGO_CRATE_DEPENDS+=	mdns-sd-0.21.7
 CARGO_CRATE_DEPENDS+=	memchr-2.8.3
 CARGO_CRATE_DEPENDS+=	memmem-0.1.1
 CARGO_CRATE_DEPENDS+=	memoffset-0.9.1
@@ -342,10 +342,10 @@ CARGO_CRATE_DEPENDS+=	tinyvec_macros-0.1.1
 CARGO_CRATE_DEPENDS+=	tokio-1.54.1
 CARGO_CRATE_DEPENDS+=	tokio-macros-2.7.2
 CARGO_CRATE_DEPENDS+=	tokio-rustls-0.26.5
-CARGO_CRATE_DEPENDS+=	toml-1.1.8+spec-1.1.0
+CARGO_CRATE_DEPENDS+=	toml-1.2.0+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	toml_datetime-1.1.2+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	toml_parser-1.1.5+spec-1.1.0
-CARGO_CRATE_DEPENDS+=	toml_writer-1.1.3+spec-1.1.0
+CARGO_CRATE_DEPENDS+=	toml_writer-1.2.0+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	tower-0.5.3
 CARGO_CRATE_DEPENDS+=	tower-http-0.6.11
 CARGO_CRATE_DEPENDS+=	tower-layer-0.3.3
