@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/09/24 04:59:43 taca Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/05 03:08:11 taca Exp $
 
-DISTNAME=	metasploit-model-5.0.6
+DISTNAME=	metasploit-model-5.0.8
 CATEGORIES=	security
 
 MAINTAINER=	minskim@NetBSD.org
