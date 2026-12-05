@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8701 2026/12/05 04:47:46 gutteridge Exp $
+$NetBSD: CHANGES-2026,v 1.8702 2026/12/05 05:45:59 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12845,3 +12845,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/ruby-rubyXL to 3.4.43 [taca 2026-12-05]
 	Updated devel/forgejo-runner to 13.3.0 [khorben 2026-12-05]
 	Updated net/tcpreplay to 4.6.4 [gutteridge 2026-12-05]
+	Updated www/ruby-crass to 1.0.9 [taca 2026-12-05]
