@@ -1,19 +1,19 @@
-@comment $NetBSD: PLIST,v 1.2 2026/11/30 16:08:52 taca Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/05 03:38:25 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/LICENSE.txt
 ${GEM_LIBDIR}/README.rdoc
 ${GEM_LIBDIR}/Rakefile
-${GEM_LIBDIR}/VERSION
 ${GEM_LIBDIR}/bin/console
 ${GEM_LIBDIR}/bin/setup
 ${GEM_LIBDIR}/lib/rubyXL.rb
-${GEM_LIBDIR}/lib/rubyXL/cell.rb
 ${GEM_LIBDIR}/lib/rubyXL/convenience_methods.rb
 ${GEM_LIBDIR}/lib/rubyXL/convenience_methods/cell.rb
 ${GEM_LIBDIR}/lib/rubyXL/convenience_methods/color.rb
 ${GEM_LIBDIR}/lib/rubyXL/convenience_methods/font.rb
 ${GEM_LIBDIR}/lib/rubyXL/convenience_methods/workbook.rb
 ${GEM_LIBDIR}/lib/rubyXL/convenience_methods/worksheet.rb
+${GEM_LIBDIR}/lib/rubyXL/legacy_cell.rb
+${GEM_LIBDIR}/lib/rubyXL/legacy_worksheet.rb
 ${GEM_LIBDIR}/lib/rubyXL/objects/border.rb
 ${GEM_LIBDIR}/lib/rubyXL/objects/calculation_chain.rb
 ${GEM_LIBDIR}/lib/rubyXL/objects/cell_style.rb
@@ -49,6 +49,5 @@ ${GEM_LIBDIR}/lib/rubyXL/objects/workbook.rb
 ${GEM_LIBDIR}/lib/rubyXL/objects/worksheet.rb
 ${GEM_LIBDIR}/lib/rubyXL/parser.rb
 ${GEM_LIBDIR}/lib/rubyXL/version.rb
-${GEM_LIBDIR}/lib/rubyXL/worksheet.rb
 ${GEM_LIBDIR}/rubyXL.gemspec
 ${GEM_HOME}/specifications/${GEM_NAME}.gemspec

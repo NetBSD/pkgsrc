@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.2 2026/11/30 16:08:52 taca Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/05 03:38:25 taca Exp $
 
-DISTNAME=	rubyXL-3.4.41
+DISTNAME=	rubyXL-3.4.43
 CATEGORIES=	textproc ruby
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
