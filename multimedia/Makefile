@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.366 2026/09/22 14:54:12 pin Exp $
+# $NetBSD: Makefile,v 1.367 2026/12/05 14:35:41 wiz Exp $
 #
 
 COMMENT=	Multimedia utilities
@@ -171,6 +171,7 @@ SUBDIR+=	php-avideo-encoder
 SUBDIR+=	php-avideo-encoder-network
 SUBDIR+=	php-ming
 SUBDIR+=	pitivi
+SUBDIR+=	playerctl
 SUBDIR+=	py-enzyme
 SUBDIR+=	py-gstreamer1
 SUBDIR+=	py-m3u8
