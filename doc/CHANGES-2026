@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8741 2026/12/05 14:54:49 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8742 2026/12/05 15:08:43 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12893,3 +12893,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added devel/php-pie-phar version 1.6.1 [taca 2026-12-05]
 	Added devel/php-pie version 1.6.1 [taca 2026-12-05]
 	Added devel/php-pie-doc version 1.6.1 [taca 2026-12-05]
+	Added www/ruby-rouge5 version 5.1.0 [taca 2026-12-05]
