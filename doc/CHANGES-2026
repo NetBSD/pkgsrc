@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8710 2026/12/05 06:11:15 kim Exp $
+$NetBSD: CHANGES-2026,v 1.8711 2026/12/05 06:13:52 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12854,3 +12854,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/ruby-aws-sdk-secretsmanager to 1.150.0 [taca 2026-12-05]
 	Updated www/ruby-aws-sdk-kms to 1.146.0 [taca 2026-12-05]
 	Updated archivers/py-zstandard to 0.26.0 [kim 2026-12-05]
+	Updated www/ruby-aws-sdk-s3 to 1.247.0 [taca 2026-12-05]
