@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/11/17 04:12:15 pin Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/05 09:06:35 pin Exp $
 
-DISTNAME=	ttl-0.26.0
+DISTNAME=	ttl-0.27.0
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lance0/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -17,7 +17,7 @@ TOOL_DEPENDS+=	cmake-[0-9]*:../../devel/cmake
 
 .include "cargo-depends.mk"
 
-RUST_REQ=	1.88.0
+RUST_REQ=	1.88
 
 .include "../../lang/rust/cargo.mk"
 .include "../../net/libpcap/buildlink3.mk"
