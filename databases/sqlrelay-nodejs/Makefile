@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.53 2026/11/11 11:52:25 wiz Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/05 15:40:37 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/sqlrelay/sqlrelay-nodejs/}
 PKGREVISION=	16
@@ -19,6 +19,8 @@ CONFIGURE_ARGS+=	--disable-freetds
 CONFIGURE_ARGS+=	--disable-mysql
 
 BUILD_DIRS=		src/api/nodejs
+
+NODE_VERSIONS_ACCEPTED=	22
 
 # Benign reference inside an object file
 CHECK_WRKREF_SKIP+=	lib/node_modules/sqlrelay/sqlrelay.node
