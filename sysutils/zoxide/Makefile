@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.32 2026/07/05 09:12:40 pin Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/05 09:10:41 pin Exp $
 
-DISTNAME=	zoxide-0.10.0
+DISTNAME=	zoxide-0.11.0
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ajeetdsouza/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -14,7 +14,7 @@ DEPENDS+=	fzf>=0.51.0:../../sysutils/fzf
 
 .include "cargo-depends.mk"
 
-RUST_REQ=	1.88.0
+RUST_REQ=	1.95
 USE_TOOLS+=	gmake
 
 INSTALLATION_DIRS=	${PKGMANDIR}/man1
