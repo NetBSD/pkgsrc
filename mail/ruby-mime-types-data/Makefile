@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.60 2026/11/30 15:30:45 taca Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/05 02:46:08 taca Exp $
 
-DISTNAME=	mime-types-data-3.2026.1129
+DISTNAME=	mime-types-data-3.2026.1202
 CATEGORIES=	mail
 
 MAINTAINER=	minskim@NetBSD.org
