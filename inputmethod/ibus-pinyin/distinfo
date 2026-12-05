@@ -1,8 +1,9 @@
-$NetBSD: distinfo,v 1.10 2021/10/26 10:49:34 nia Exp $
+$NetBSD: distinfo,v 1.11 2026/12/05 17:15:15 wiz Exp $
 
 BLAKE2s (ibus-pinyin-1.5.0.tar.gz) = 8f6d17fff0779b45f9cb0577967a8df3ced48529904afacdece08717ac91402a
 SHA512 (ibus-pinyin-1.5.0.tar.gz) = b0cd849ee3154543747dde8994eec9aed01d67e0d9be308a2f0230cf22f0281cd8fcabd9763b24238547a37e54400bcd8e541937767b93f005d04302f0c00241
 Size (ibus-pinyin-1.5.0.tar.gz) = 692516 bytes
+SHA1 (patch-data_db_english_english.awk) = 10b7339f1dedbad03ab67dd7e9cebb23c77bafbc
 SHA1 (patch-lua_lmyoslib.c) = 7934c67df6134085f5a429ad678e1bfa89c65be8
 SHA1 (patch-lua_lua-plugin.h) = 51fbb077a8f0c528101dbdaafcbac9702dde334f
 SHA1 (patch-setup_ibus-setup-pinyin.in) = 422b1875e48bb9e46514bd177f97579f400d605a
