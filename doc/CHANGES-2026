@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8697 2026/12/05 03:10:16 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8698 2026/12/05 03:15:45 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12841,3 +12841,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/ruby-metasploit-concern to 5.0.8 [taca 2026-12-05]
 	Updated security/ruby-metasploit-model to 5.0.8 [taca 2026-12-05]
 	Updated security/ruby-metasploit-payloads to 2.0.259 [taca 2026-12-05]
+	Updated security/ruby-metasploit_payloads-mettle to 1.0.50 [taca 2026-12-05]
