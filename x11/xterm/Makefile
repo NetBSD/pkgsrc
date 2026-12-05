@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.170 2026/10/18 16:34:14 pin Exp $
+# $NetBSD: Makefile,v 1.171 2026/12/05 09:11:43 pin Exp $
 
-DISTNAME=	xterm-412
+DISTNAME=	xterm-413
 CATEGORIES=	x11
 MASTER_SITES=	https://invisible-island.net/archives/xterm/
 EXTRACT_SUFX=	.tgz

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.129 2026/10/18 16:34:14 pin Exp $
+$NetBSD: distinfo,v 1.130 2026/12/05 09:11:43 pin Exp $
 
-BLAKE2s (xterm-412.tgz) = a2613bbd66f540de0d44b80d3e0d5ff7104a7a3d2d31db90bb27803ec65abfb7
-SHA512 (xterm-412.tgz) = 7a6cb30abd8553a7a1d90208f03498319b5bb51aa5f092a70d2705b8e734d045860c783473c3ea82acecf87bb9a15f6225df85844cda6b12a7a1d4541c81da62
-Size (xterm-412.tgz) = 1634293 bytes
+BLAKE2s (xterm-413.tgz) = bca03ad348a1f71c4c65764b23bd2cb1a7b34e1a239e874a14fd51fb57da74af
+SHA512 (xterm-413.tgz) = b02c37ce05d4b293b5ff863ede5342300aabada58f5827d9505fda1ae8f1319796f6db0d5dde41bdd7f357a8f045a13a5e895ecb7eb365a23e5a2cdc17824cfa
+Size (xterm-413.tgz) = 1638250 bytes
