@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.49 2026/11/07 15:38:18 taca Exp $
+$NetBSD: distinfo,v 1.50 2026/12/05 06:10:00 taca Exp $
 
-BLAKE2s (aws-sdk-kms-1.140.0.gem) = a6c4df436e75288f8fc743f9902c9c6a5b8021992bd169bc60506ee0c94452d6
-SHA512 (aws-sdk-kms-1.140.0.gem) = 91dc02bea3283f758c01c85fc1e2dce84c6863ce4e33b1664a65aca762806f0e5a1be393a0ec1ae9245fcc8615c46fb14cde4fcfd32d376fa9a0dec6f2cf7375
-Size (aws-sdk-kms-1.140.0.gem) = 182784 bytes
+BLAKE2s (aws-sdk-kms-1.146.0.gem) = cb60edffe73457d00a940baabff6e64e2506e4c4c31254d13b530f6695e9ddea
+SHA512 (aws-sdk-kms-1.146.0.gem) = 5237d291764b19346e2d89c439436c60c33eddafeec4186f879fd17b8c045830ff18fb8464c6f36cd841697533a35cda6f671a88e7c538d9dca330fe82686499
+Size (aws-sdk-kms-1.146.0.gem) = 186880 bytes
