@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8718 2026/12/05 06:47:46 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8719 2026/12/05 06:50:50 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12869,3 +12869,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/ruby-padrino to 0.18.7 [taca 2026-12-05]
 	Updated www/ruby-sass-embedded to 1.108.2 [taca 2026-12-05]
 	Updated www/ruby-selenium-webdriver to 4.54.0 [taca 2026-12-05]
+	Updated www/ruby-typhoeus to 1.8.0 [taca 2026-12-05]
