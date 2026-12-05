@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.19 2026/11/11 11:52:28 wiz Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/05 19:11:05 wiz Exp $
 
 # Java project does not work as follows:
 # Error: could not find libjava.so
@@ -13,7 +13,7 @@ PKGNAME=	${DISTNAME:S/-dist//}
 PKGREVISION=	10
 MASTER_SITES=	${MASTER_SITE_GITHUB:=bazelbuild/}
 GITHUB_PROJECT=	bazel
-GITHUB_RELEASE= ${PKGVERSION_NOREV}
+GITHUB_RELEASE=	${PKGVERSION_NOREV}
 EXTRACT_SUFX=	.zip
 .else
 DISTNAME=	bazel-6.4.0-dist-netbsd
@@ -28,12 +28,9 @@ COMMENT=	Fast and correct build automation tool
 LICENSE=	apache-2.0
 
 BROKEN_ON_PLATFORM+=	${LP32PLATFORMS}
-# external/com_google_absl/absl/debugging/internal/elf_mem_image.cc:355:43: error: member reference base type 'const Elf64_Versym' (aka 'const unsigned short') is not a structure or union
-# needs equivalent of devel/abseil/patches/patch-absl_debugging_internal_elf__mem__image.cc
-BROKEN_ON_PLATFORM+=	NetBSD-11.99.*-*
 
 WRKSRC=		${WRKDIR}
-USE_TOOLS+=	bash:run pkg-config unzip zip
+USE_TOOLS+=	bash:run patch pkg-config unzip zip
 USE_LANGUAGES=	c c++
 
 CHECK_PIE_SUPPORTED=	no
@@ -61,9 +58,11 @@ MAKE_ENV+=		EXTRA_BAZEL_ARGS=${EXTRA_BAZEL_ARGS:Q}
 INSTALLATION_DIRS+=	bin
 
 do-patch:
-	# TEMPORARY EXTRA PATCH until ryoon@ regenerates this distfile
-	${CP} ${FILESDIR}/upb-bazel-clang.patch ${WRKDIR}/third_party/upb/upb-bazel-clang.patch
 	# Do not perform patching. The tarball includes all patches.
+	# TEMPORARY EXTRA PATCHES until ryoon@ regenerates this distfile
+	${CP} ${FILESDIR}/upb-bazel-clang.patch ${WRKDIR}/third_party/upb/upb-bazel-clang.patch
+	${CP} ${FILESDIR}/abseil-netbsd-sunos.patch ${WRKSRC}/third_party/abseil-cpp/netbsd-sunos.patch
+	cd ${WRKSRC} && ${PATCH} ${PATCH_ARGS} < ${FILESDIR:Q}/bsd_cc_toolchain_config-lgcc_s.patch
 
 pre-configure:
 	${FIND} ${WRKSRC} | ${GREP} '\.orig$$' | xargs ${RM}

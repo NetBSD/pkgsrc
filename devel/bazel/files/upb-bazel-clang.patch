@@ -1,3 +1,5 @@
+$NetBSD: upb-bazel-clang.patch,v 1.2 2026/12/05 19:11:06 wiz Exp $
+
 --- bazel/build_defs.bzl.orig	2023-12-14 07:54:10.464989126 +0000
 +++ bazel/build_defs.bzl
 @@ -36,6 +36,8 @@ _DEFAULT_CPPOPTS.extend([

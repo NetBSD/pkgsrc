@@ -1,0 +1,14 @@
+$NetBSD: bsd_cc_toolchain_config-lgcc_s.patch,v 1.1 2026/12/05 19:11:06 wiz Exp $
+
+_Unwind_Resume is provided by libgcc_s, not by libstdc++
+
+--- tools/cpp/bsd_cc_toolchain_config.bzl.orig	2023-12-05 16:43:07.613565028 +0000
++++ tools/cpp/bsd_cc_toolchain_config.bzl
+@@ -83,6 +83,7 @@
+                     flag_group(
+                         flags = [
+                             "-lstdc++",
++                        ] + (["-lgcc_s"] if cpu == "netbsd" else []) + [
+                             "-Wl,-z,relro,-z,now",
+                             "-no-canonical-prefixes",
+                         ],
