@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.20 2026/11/29 18:41:53 pin Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/05 09:04:10 pin Exp $
 
-DISTNAME=	rozi-0.2.1
+DISTNAME=	rozi-0.2.2
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tui-lipan/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -15,7 +15,7 @@ LICENSE=	mpl-2.0
 
 .include "cargo-depends.mk"
 
-RUST_REQ=	1.96.0
+RUST_REQ=	1.96
 USE_TOOLS+=	pkg-config
 
 .include "../../lang/rust/cargo.mk"
