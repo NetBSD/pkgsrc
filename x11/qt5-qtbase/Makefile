@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.173 2026/11/11 11:56:45 wiz Exp $
+# $NetBSD: Makefile,v 1.174 2026/12/05 21:36:14 wiz Exp $
 
 DISTNAME=	qtbase-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtbase-${QTVERSION}
@@ -64,11 +64,11 @@ QMAKE_CONF=		qmake.conf.mac
 
 # Qt 5.15.16: Check if this is still necessary in later versions
 # qcocoascreen.mm:607:67: error: 'CGDisplayCreateImageForRect' is unavailable:
-# obsoleted in macOS 15.0 - Please use ScreenCaptureKit instead. 
+# obsoleted in macOS 15.0 - Please use ScreenCaptureKit instead.
 # https://github.com/macports/macports-ports/pull/25748
-.if ${OPSYS_VERSION} >= 150000
+.  if ${OPSYS_VERSION} >= 150000
 MAKE_ENV+=	MACOSX_DEPLOYMENT_TARGET=14.0
-.endif
+.  endif
 .endif
 
 PLIST_VARS+=		egl
@@ -108,7 +108,7 @@ CONFIGURE_ARGS+=		-no-framework
 # so give it a direct path to them if they aren't installed
 # in /usr/include
 .  if !exists(/usr/include)
-CONFIGURE_ARGS+=	-I ${OSX_SDK_PATH}/usr/include
+CONFIGURE_ARGS+=		-I ${OSX_SDK_PATH}/usr/include
 .  endif
 .  if exists(/usr/lib/libresolv.dylib)
 LDFLAGS+=			-lresolv
@@ -267,6 +267,8 @@ post-install:
 .include "../../graphics/glu/buildlink3.mk"
 .  if !empty(MESALIB_SUPPORTS_EGL:Myes)
 PLIST.egl=	yes
+CFLAGS+=	-DUSE_X11
+CXXFLAGS+=	-DUSE_X11
 .  endif
 .  if !empty(MESALIB_SUPPORTS_DRI:Myes)
 CONFIGURE_ARGS+=       -kms
