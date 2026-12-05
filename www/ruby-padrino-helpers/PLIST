@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.11 2026/11/08 15:10:56 taca Exp $
+@comment $NetBSD: PLIST,v 1.12 2026/12/05 06:40:09 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/.document
 ${GEM_LIBDIR}/.gitignore
@@ -156,6 +156,7 @@ ${GEM_LIBDIR}/test/test_locale.rb
 ${GEM_LIBDIR}/test/test_mounted_asset_stamp.rb
 ${GEM_LIBDIR}/test/test_number_helpers.rb
 ${GEM_LIBDIR}/test/test_output_helpers.rb
+${GEM_LIBDIR}/test/test_output_safety.rb
 ${GEM_LIBDIR}/test/test_render_helpers.rb
 ${GEM_LIBDIR}/test/test_rendering.rb
 ${GEM_LIBDIR}/test/test_rendering_extensions.rb

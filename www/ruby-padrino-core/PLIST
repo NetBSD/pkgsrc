@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.12 2026/11/08 15:10:56 taca Exp $
+@comment $NetBSD: PLIST,v 1.13 2026/12/05 06:40:09 taca Exp $
 bin/padrino${RUBY_SUFFIX}
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/.document
@@ -55,9 +55,11 @@ ${GEM_LIBDIR}/test/fixtures/app_gem/lib/app_gem.rb
 ${GEM_LIBDIR}/test/fixtures/app_gem/lib/app_gem/version.rb
 ${GEM_LIBDIR}/test/fixtures/apps/complex.rb
 ${GEM_LIBDIR}/test/fixtures/apps/concerned/app.rb
+${GEM_LIBDIR}/test/fixtures/apps/concerned/models/branded_item.rb
 ${GEM_LIBDIR}/test/fixtures/apps/concerned/models/catalog_item.rb
 ${GEM_LIBDIR}/test/fixtures/apps/concerned/models/filtered_item.rb
 ${GEM_LIBDIR}/test/fixtures/apps/concerned/models/mixins/badmodule.rb
+${GEM_LIBDIR}/test/fixtures/apps/concerned/models/mixins/branded.rb
 ${GEM_LIBDIR}/test/fixtures/apps/concerned/models/mixins/filterable.rb
 ${GEM_LIBDIR}/test/fixtures/apps/concerned/models/mixins/sortable.rb
 ${GEM_LIBDIR}/test/fixtures/apps/custom_dependencies/custom_dependencies.rb
@@ -67,6 +69,9 @@ ${GEM_LIBDIR}/test/fixtures/apps/demo_demo.rb
 ${GEM_LIBDIR}/test/fixtures/apps/demo_project/api/app.rb
 ${GEM_LIBDIR}/test/fixtures/apps/demo_project/api/lib/api_lib.rb
 ${GEM_LIBDIR}/test/fixtures/apps/demo_project/app.rb
+${GEM_LIBDIR}/test/fixtures/apps/excluded_constants/app.rb
+${GEM_LIBDIR}/test/fixtures/apps/excluded_constants/helpers/excluded_constants_helpers.rb
+${GEM_LIBDIR}/test/fixtures/apps/excluded_constants/support/excluded_constants_settings.rb
 ${GEM_LIBDIR}/test/fixtures/apps/external_apps/fake_lib.rb
 ${GEM_LIBDIR}/test/fixtures/apps/external_apps/fake_root.rb
 ${GEM_LIBDIR}/test/fixtures/apps/external_constants/app.rb
@@ -77,6 +82,9 @@ ${GEM_LIBDIR}/test/fixtures/apps/helpers/system_helpers.rb
 ${GEM_LIBDIR}/test/fixtures/apps/kiq.rb
 ${GEM_LIBDIR}/test/fixtures/apps/lib/myklass.rb
 ${GEM_LIBDIR}/test/fixtures/apps/lib/myklass/mysubklass.rb
+${GEM_LIBDIR}/test/fixtures/apps/loaded_excluded/app.rb
+${GEM_LIBDIR}/test/fixtures/apps/loaded_excluded/helpers/loaded_excluded_helpers.rb
+${GEM_LIBDIR}/test/fixtures/apps/loaded_excluded/support/loaded_excluded_classes.rb
 ${GEM_LIBDIR}/test/fixtures/apps/models/child.rb
 ${GEM_LIBDIR}/test/fixtures/apps/models/parent.rb
 ${GEM_LIBDIR}/test/fixtures/apps/mountable_apps/rack_apps.rb
@@ -99,6 +107,8 @@ ${GEM_LIBDIR}/test/fixtures/dependencies/circular/e.rb
 ${GEM_LIBDIR}/test/fixtures/dependencies/circular/f.rb
 ${GEM_LIBDIR}/test/fixtures/dependencies/circular/g.rb
 ${GEM_LIBDIR}/test/fixtures/dependencies/d.rb
+${GEM_LIBDIR}/test/fixtures/dependencies/dbadmin/child.rb
+${GEM_LIBDIR}/test/fixtures/dependencies/dbadmin/parent.rb
 ${GEM_LIBDIR}/test/fixtures/dependencies/gc/t.rb
 ${GEM_LIBDIR}/test/fixtures/dependencies/gc/u.rb
 ${GEM_LIBDIR}/test/fixtures/dependencies/gc/v.rb
