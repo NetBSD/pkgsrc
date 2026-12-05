@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8704 2026/12/05 05:49:37 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8705 2026/12/05 05:58:03 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12848,3 +12848,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/ruby-crass to 1.0.9 [taca 2026-12-05]
 	Updated textproc/ruby-sanitize7 to 7.0.3 [taca 2026-12-05]
 	Updated textproc/ruby-tilt to 2.10.0 [taca 2026-12-05]
+	Updated textproc/ruby-yajl to 1.4.4 [taca 2026-12-05]
