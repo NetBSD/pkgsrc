@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8734 2026/12/05 10:38:30 vins Exp $
+$NetBSD: CHANGES-2026,v 1.8735 2026/12/05 13:31:18 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12886,3 +12886,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated archivers/lzma to 26.06 [drixter 2026-12-05]
 	Updated misc/colortail to 0.3.5 [drixter 2026-12-05]
 	Updated security/keychain to 3.0.10 [vins 2026-12-05]
+	Added sysutils/cpdup version 1.22 [wiz 2026-12-05]
