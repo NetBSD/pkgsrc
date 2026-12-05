@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.13 2026/12/05 15:36:02 maya Exp $
+$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.14 2026/12/05 16:28:06 spz Exp $
 
 Changes to packages and infrastructure on the pkgsrc-2026Q3 branch:
 
@@ -344,3 +344,22 @@ www/firefox153-l10n: Security fix
 Pullup ticket #7426 - requested by spz
 devel/py-mercurial: Security fix
 devel/rhg: Security fix
+
+Pullup ticket #7408 - requested by maya
+security/gpgme: security update
+
+Pullup ticket #7409 - requested by maya
+security/gnutls: security update
+
+Pullup ticket #7421 - requested by maya
+textproc/expat: security update
+
+Pullup ticket #7424 - requested by nia
+emulators/dosbox: functionality fix
+
+Pullup ticket #7425 - requested by nia
+emulators/dosbox-x: functionality fix
+
+Pullup ticket #7427 - requested by kim
+archivers/py-brotli: security update
+
