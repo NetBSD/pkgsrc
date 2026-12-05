@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.45 2026/11/04 15:38:15 taca Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/05 02:50:42 taca Exp $
 
-DISTNAME=	recog-3.1.37
+DISTNAME=	recog-3.1.38
 CATEGORIES=	net
 
 MAINTAINER=	minskim@NetBSD.org
