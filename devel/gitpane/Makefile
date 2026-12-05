@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.26 2026/12/01 09:45:44 pin Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/05 09:01:54 pin Exp $
 
-DISTNAME=	gitpane-0.20.3
+DISTNAME=	gitpane-0.20.4
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=affromero/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

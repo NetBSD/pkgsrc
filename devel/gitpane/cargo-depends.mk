@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.26 2026/12/01 09:45:44 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.27 2026/12/05 09:01:54 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	addr2line-0.25.1
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
@@ -198,7 +198,7 @@ CARGO_CRATE_DEPENDS+=	phf_codegen-0.11.3
 CARGO_CRATE_DEPENDS+=	phf_generator-0.11.3
 CARGO_CRATE_DEPENDS+=	phf_macros-0.11.3
 CARGO_CRATE_DEPENDS+=	phf_shared-0.11.3
-CARGO_CRATE_DEPENDS+=	pin-project-lite-0.2.17
+CARGO_CRATE_DEPENDS+=	pin-project-lite-0.2.19
 CARGO_CRATE_DEPENDS+=	pkg-config-0.3.33
 CARGO_CRATE_DEPENDS+=	portable-atomic-1.13.1
 CARGO_CRATE_DEPENDS+=	powerfmt-0.2.0

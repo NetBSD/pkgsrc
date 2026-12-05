@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.26 2026/12/01 09:45:44 pin Exp $
+$NetBSD: distinfo,v 1.27 2026/12/05 09:01:54 pin Exp $
 
 BLAKE2s (addr2line-0.25.1.crate) = cc5c422ec48ccef5c2c46379d2f600644609490afafea5020f2020815d1146e6
 SHA512 (addr2line-0.25.1.crate) = c400f3b6ccaff8a1c0d7d82c708a1784b8fd5ba64b6e420e85819d59b1cadb55fa59c852925093b921469f272d1d5140cf12f013ae75d1e1bc85021097df8fc2
@@ -321,9 +321,9 @@ Size (gimli-0.32.3.crate) = 289789 bytes
 BLAKE2s (git2-0.21.0.crate) = a2e93ada354032544e89b79dd7c631314be96697dcbae037a864decc3be7721b
 SHA512 (git2-0.21.0.crate) = c105b5a05ab3a0a291a30fdc627ac3b72196b93cadb91c62ae5395d2f469517fbcd32954972d62691590d3cad6a8aa5fc514ca966cc0ad2225d04fb5a53dfd26
 Size (git2-0.21.0.crate) = 242222 bytes
-BLAKE2s (gitpane-0.20.3.tar.gz) = b4447e3921fbf70a120f7798a7c312534bc932b4e8485776492386e8459a96c8
-SHA512 (gitpane-0.20.3.tar.gz) = d15c3420c0bf8701811ca6983617b3f3953fc5f2e5639cd3df993e6fffac05d1b02d4071738aabb42cc2c52aaa40cfc9f687c4c3d8b1112960faf8c6a2d538df
-Size (gitpane-0.20.3.tar.gz) = 3796939 bytes
+BLAKE2s (gitpane-0.20.4.tar.gz) = 710f68550147669b130f811bdae922f1cc5e2ae562a8f5bfe4ff9792709f91f0
+SHA512 (gitpane-0.20.4.tar.gz) = de3cc0f36806f61dd7d3b2fb4d3a30b00dacf89043305479e7d306416276e089f6e4ec9f4e853ded625097461a29c0dfc195e79c0be769eb6d2ee662598e4227
+Size (gitpane-0.20.4.tar.gz) = 3800833 bytes
 BLAKE2s (globset-0.4.18.crate) = e11bcd40201278f23b7b3aa74f96441bf85cc94e4c3364847ce6c15c4e5d1115
 SHA512 (globset-0.4.18.crate) = 44afbcdaff506dba351b967ff435752988f7d980e0b908c248c2aa462dcc95c94907a6d9ec7aec28599dc29d3fbd421cdf0bc8082042263b6af69b36fc1a2c54
 Size (globset-0.4.18.crate) = 28970 bytes
@@ -597,9 +597,9 @@ Size (phf_macros-0.11.3.crate) = 18436 bytes
 BLAKE2s (phf_shared-0.11.3.crate) = a9cf5897cf023d61d53296d21db9d309c3829fbac3759f1b9774a7dd8d364386
 SHA512 (phf_shared-0.11.3.crate) = 34bc3c0dff5568f0276777614d92d87882ca6be9e3d405c1e7de90ac16ec52a12acc30ea9ab2033074d0e988fa514247f37de1a21a3727de0ef43f42f477e27e
 Size (phf_shared-0.11.3.crate) = 15199 bytes
-BLAKE2s (pin-project-lite-0.2.17.crate) = eec243c604d00a363522121c01823158a8ed81bbf8f9274b1944784d973c8ee8
-SHA512 (pin-project-lite-0.2.17.crate) = 0cff4338e3c7b71600fb41db013efe0d01b9cb3fdf95192dc16c5bea58a0f157207ef285ceb01b6b30956f9e751577c5d2a3803103f89a8a0cc6ea728d97a4df
-Size (pin-project-lite-0.2.17.crate) = 31034 bytes
+BLAKE2s (pin-project-lite-0.2.19.crate) = 97902ae191ea72289804a652c6b628d69d59f17c2b09b4dd5a97a731f39e6b33
+SHA512 (pin-project-lite-0.2.19.crate) = 35ffee50d07aa35225fb85cfc1e0b268f91388481686dc8eef33c760d57e31e96f47b55aec145ed0f5b1c0eebbff8f3198c97ba3d5fbf7782e86a0951acbb5c9
+Size (pin-project-lite-0.2.19.crate) = 33860 bytes
 BLAKE2s (pkg-config-0.3.33.crate) = 97cb9a57ef3758e0f2e451ce3b7176105726d083163e9e052e026b6106609c4c
 SHA512 (pkg-config-0.3.33.crate) = af931d889e72f51e0ae41c880a1f5aa6215b93148cf7041378664e4ba013d0c83d654e560a73c9d7b301b5a008c221e48ac81b413d1123786e003c97f7fff63a
 Size (pkg-config-0.3.33.crate) = 21590 bytes
