@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.28 2026/09/06 16:08:06 taca Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/05 05:49:27 taca Exp $
 
-DISTNAME=	tilt-2.9.0
+DISTNAME=	tilt-2.10.0
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
