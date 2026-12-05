@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8716 2026/12/05 06:42:02 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8717 2026/12/05 06:45:32 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12867,3 +12867,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/ruby-padrino-gen to 0.18.7 [taca 2026-12-05]
 	Updated www/ruby-padrino-mailer to 0.18.7 [taca 2026-12-05]
 	Updated www/ruby-padrino to 0.18.7 [taca 2026-12-05]
+	Updated www/ruby-sass-embedded to 1.108.2 [taca 2026-12-05]
