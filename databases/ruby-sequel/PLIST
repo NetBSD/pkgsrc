@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.136 2026/10/28 15:09:39 taca Exp $
+@comment $NetBSD: PLIST,v 1.137 2026/12/05 02:37:29 taca Exp $
 bin/sequel${RUBY_SUFFIX}
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/MIT-LICENSE
@@ -190,6 +190,7 @@ ${GEM_LIBDIR}/lib/sequel/extensions/temporarily_release_connection.rb
 ${GEM_LIBDIR}/lib/sequel/extensions/thread_local_timezones.rb
 ${GEM_LIBDIR}/lib/sequel/extensions/to_dot.rb
 ${GEM_LIBDIR}/lib/sequel/extensions/transaction_connection_validator.rb
+${GEM_LIBDIR}/lib/sequel/extensions/virtual_row_core_refinements.rb
 ${GEM_LIBDIR}/lib/sequel/extensions/virtual_row_method_block.rb
 ${GEM_LIBDIR}/lib/sequel/model.rb
 ${GEM_LIBDIR}/lib/sequel/model/associations.rb
