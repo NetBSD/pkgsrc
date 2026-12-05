@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/05 15:09:02 thorpej Exp $
+
+BLAKE2s (greaseweazle-1.23.tar.gz) = 784903a7a4ebb48d2d31ade8ba924387ba7101f49bb459b25a31b9caf727d6fc
+SHA512 (greaseweazle-1.23.tar.gz) = bb4e03525e621a005a05c020116376163a754b05c4823115e22774e914a081ec112f2310b7ab26623e89710db2bb8ac56b9477749f468b9dd16554159e7234f2
+Size (greaseweazle-1.23.tar.gz) = 135181 bytes

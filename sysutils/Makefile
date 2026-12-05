@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1212 2026/12/05 13:31:06 wiz Exp $
+# $NetBSD: Makefile,v 1.1213 2026/12/05 15:09:01 thorpej Exp $
 #
 
 COMMENT=	System utilities
@@ -628,6 +628,7 @@ SUBDIR+=	py-filetype
 SUBDIR+=	py-fritz_exporter
 SUBDIR+=	py-fsspec
 SUBDIR+=	py-google-compute-engine
+SUBDIR+=	py-greaseweazle
 SUBDIR+=	py-hupper
 SUBDIR+=	py-invoke
 SUBDIR+=	py-jeepney
