@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2022/08/30 15:51:38 taca Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/05 05:57:51 taca Exp $
 
-DISTNAME=	yajl-ruby-1.4.3
+DISTNAME=	yajl-ruby-1.4.4
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/ruby-//}
 CATEGORIES=	textproc
 

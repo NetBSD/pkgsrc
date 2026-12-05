@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2022/08/30 15:51:38 taca Exp $
+$NetBSD: distinfo,v 1.11 2026/12/05 05:57:51 taca Exp $
 
-BLAKE2s (yajl-ruby-1.4.3.gem) = c28dd6ca95a01767d8a1ffcf6fdf9755c2d20e3345b2ec9ac879bbac6a0338a5
-SHA512 (yajl-ruby-1.4.3.gem) = 8cfde677f11ad80a468dce7876b97aa87fa35d78fcd727d4542e00c09cc28d1cca3301cf7c4e1f773edf2192262ec8d6ffab93b11d488d2b048d8013f6c7645a
-Size (yajl-ruby-1.4.3.gem) = 558592 bytes
+BLAKE2s (yajl-ruby-1.4.4.gem) = 84835309119684a110bfde4fe6fff22442b370ac9ed3704a7f49b67abb2aea91
+SHA512 (yajl-ruby-1.4.4.gem) = 555ced621346b9c2e27f8d7a63fa5794e41456213ee0ce80745cdb5e3d507ec7be6ef6886c11dd7bc36c7e52f66530ed3e61218acc45705337d7d953e4cacc1f
+Size (yajl-ruby-1.4.4.gem) = 558592 bytes
