@@ -5,22 +5,24 @@
 [ -n "$HOSTNAME" ] || HOSTNAME=$(uname -n)
 
 # Load user settings, if found.
-[ -f "$HOME/.keychainrc" ] && . $HOME/.keychainrc
+[ -f "$HOME/.startkeychainrc" ] && . $HOME/.startkeychainrc
 
 # If SSHKEYS is unset, search for private keys inside the ~/.ssh directory.
-[ -n "$SSHKEYS" ] || SSHKEYS=$(find ${HOME}/.ssh ! -name *pub \
+[ -n "$SSHKEYS" ] || SSHKEYS=$(find ${HOME}/.ssh -type f ! -name *pub \
 				-exec grep -l -e '[DRS]S[AH] PRIVATE KEY' {} \; | tr '\n' ' ')
 # If unset, keep GPGKEYS empty.
 [ -n "$GPGKEYS" ] || GPGKEYS=""
 
 # Allow to pass some keychain options as argument.
 # Silence output by default, to allow this to be sourced in login scripts.
-[ -n "$KCHOPTS" ] || KCHOPTS="--quiet"
+[ -n "$KCHOPTS" ] || KCHOPTS="--immediate --quiet --no-gui"
 case $1 in
     -c) KCHOPTS="$KCHOPTS --clear" ;;
+    -d) KCHOPTS="$KCHOPTS --debug" ;;
     -e) KCHOPTS="$KCHOPTS --eval" ;;
     -f) KCHOPTS="$KCHOPTS --ssh-allow-forwarded" ;;
-    -h) echo "usage: keychain [-fcq]"
+    -q) KCHOPTS="$KCHOPTS --quiet" ;;
+    -h) echo "usage: startkeychain [-cdefq]"
         exit 0 ;;
     -*|--*)
         echo "Unknown option $1"
@@ -41,7 +43,7 @@ if [ -z "$SSHKEYS" ] && [ -z "$GPGKEYS" ]; then
     exit 1
 else
     # Otherwise load both SSHKEYS and GPGKEYS.
-    keychain $KCHOPTS $SSHKEYS $GPGKEYS
+    eval "$(keychain $KCHOPTS $SSHKEYS $GPGKEYS)"
     # Update environment. NOTE: This will only work if startkeychain is -
     # sourced within a shell start-up script.
     for file in "$ssh_env" "$gpg_env"; do

@@ -1,7 +1,6 @@
-Keychain helps you to manage SSH and GPG keys in a convenient and secure
-manner. It acts as a frontend to ssh-agent and ssh-add, but allows you
-to easily have one long running ssh-agent process per system, rather
-than the norm of one ssh-agent per login session. Keychain also makes
-it easy for remote cron jobs to securely "hook in" to a long-running
-ssh-agent process, allowing your scripts to take advantage of key-based
-logins.
+Keychain helps you securely manage your SSH and GPG private keys. As a
+frontend to ssh-agent and gpg-agent, it maintains a single, long-running
+agent per user and host so you only have to enter your passphrases once
+per reboot. By writing the agent's environment to per-host files,
+Keychain makes it effortless for new shells and background cron jobs to
+securely access your cached keys.

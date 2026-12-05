@@ -1,7 +1,5 @@
-$NetBSD: distinfo,v 1.31 2025/11/03 16:37:52 vins Exp $
+$NetBSD: distinfo,v 1.32 2026/12/05 10:38:07 vins Exp $
 
-BLAKE2s (keychain-2.9.8.tar.gz) = 418dd848d7f6c4bedc8649af5ed2900d8ec0b6c24c58006ca25a7b387782f613
-SHA512 (keychain-2.9.8.tar.gz) = f6677f1e365703bada641757bb7d06d8d578c48fb0350c7e3ea032c6c3b4e725f59fd10800ef02aadbf25e8e973135da5d4d3705270340dc75b6756a736a71af
-Size (keychain-2.9.8.tar.gz) = 61665 bytes
-SHA1 (patch-Makefile) = 3d41a10a50c360c1fb63dba4265ba369f6b4a772
-SHA1 (patch-keychain.sh) = 4b008e458567734f6c3251d9339a1b36d24bca47
+BLAKE2s (keychain-3.0.10.tar.gz) = f77f904667da7448f080c95ae2058e7801e5426c5e50c71140b303dfcc38b025
+SHA512 (keychain-3.0.10.tar.gz) = f6ab1755e3c680de2915702068236259247a3df95ed106a5f35a08f217168dae642a67c80824e295d8053bda9c829a2bbcce8d9943fa1ee888d48f524c272899
+Size (keychain-3.0.10.tar.gz) = 267161 bytes

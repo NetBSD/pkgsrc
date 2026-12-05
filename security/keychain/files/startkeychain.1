@@ -8,7 +8,7 @@
 .Nd keychain launcher
 .Sh SYNOPSIS
 .Nm
-.Op Fl cefh
+.Op Fl cdefhq
 .Sh DESCRIPTION
 .Pp
 .Nm
@@ -21,12 +21,16 @@ environment by sourcing the generated files found in the
 .Bl -tag -width Ds
 .It Fl c
 wipes all existing cached keys/passphrases first.
+.It Fl d
+prints debug info.
 .It Fl e
 ensures that only the specified keys are loaded.
 .It Fl f
 allows keychain to use a forwarded ssh-agent connection.
 .It Fl h
 prints usage.
+.It Fl q
+suppresses routine keychain messages and successful ssh-add reports.
 .Sh ENVIRONMENT
 The following environment variables affect the execution of
 .Nm :
@@ -48,8 +52,8 @@ GPGKEYS is unset, startkeychain will not attempt to load any.
 .El
 .Pp
 Defaults may be overridden by either setting these variables on the
-command line, or inside a dedicated ~/.keychainrc configuration file.
-An example ~/.keychainrc may look as follows:
+command line, or inside a dedicated ~/.startkeychainrc configuration file.
+An example ~/.startkeychainrc may look as follows:
 
 .Bd -literal -offset indent
 KCHOPTS="--gpg2 --noask --quiet"

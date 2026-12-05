@@ -1,50 +1,38 @@
-# $NetBSD: Makefile,v 1.50 2026/11/28 16:54:42 vins Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/05 10:38:07 vins Exp $
 
-DISTNAME=	keychain-2.9.8
-PKGREVISION=	4
+DISTNAME=	keychain-3.0.10
 CATEGORIES=	security
-MASTER_SITES=	${MASTER_SITE_GITHUB:=funtoo/}
+MASTER_SITES=	${MASTER_SITE_GITHUB:=danielrobbins/}
+GITHUB_RELEASE=	${PKGVERSION_NOREV}
 
 MAINTAINER=	vins@NetBSD.org
-HOMEPAGE=	https://www.funtoo.org/Keychain
+HOMEPAGE=	https://kernel-seeds.org/projects/keychain/
 COMMENT=	Nice ssh-agent front-end
-LICENSE=	gnu-gpl-v2
+LICENSE=	gnu-gpl-v3
 
-USE_TOOLS+=	groff perl:build pod2man
+TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 
-.include "../../mk/bsd.prefs.mk"
+post-build:
+	@${STEP_MSG} "Building man page for ${PKGNAME}"
+	cd ${WRKSRC} && ${SETENV} ${MAKE_ENV} PYTHONPATH=src \
+		${TOOL_PYTHONBIN} -m keychain man --roff > ./keychain.1
 
-.if !exists(/usr/bin/ssh)
-DEPENDS+=	openssh-[0-9]*:../../security/openssh
-.endif
+INSTALLATION_DIRS+=	${PKGMANDIR}/man1
+INSTALLATION_DIRS+=	share/doc/${PKGBASE}
 
-.if exists(${X11BASE}/bin/ssh-askpass)
-ASKPASS_PROGRAM=	${X11BASE}/bin/ssh-askpass
-.elif exists(/usr/libexec/ssh-askpass)
-ASKPASS_PROGRAM=	/usr/libexec/ssh-askpass
-.else
-DEPENDS+=		ssh-askpass-[0-9]*:../../security/ssh-askpass
-ASKPASS_PROGRAM=	${PREFIX}/bin/ssh-askpass
-.endif
-
-MAKE_ENV+=	ASKPASS=${ASKPASS_PROGRAM:Q}
-
-INSTALLATION_DIRS=	bin ${PKGMANDIR}/man1 share/doc/${PKGBASE} \
-			share/bash-completion/completions
-
-do-install:
-	${INSTALL_SCRIPT} ${WRKSRC}/keychain ${DESTDIR}${PREFIX}/bin
-	${INSTALL_MAN} ${WRKSRC}/keychain.1	\
+.PHONY: install-man
+install-man:
+	${INSTALL_MAN} ${WRKSRC}/keychain.1                     \
 		${DESTDIR}${PREFIX}/${PKGMANDIR}/man1
-	${INSTALL_DATA} ${WRKSRC}/README.md	\
-		${DESTDIR}${PREFIX}/share/doc/${PKGBASE}
 
-post-install:
-	${INSTALL_DATA} ${WRKSRC}/completions/keychain.bash	\
-		${DESTDIR}${PREFIX}/share/bash-completion/completions
+post-install: install-man
+	${INSTALL_DATA} ${WRKSRC}/README.md			\
+		${DESTDIR}${PREFIX}/share/doc/${PKGBASE}
 	${INSTALL_SCRIPT} ${FILESDIR}/startkeychain.sh		\
 		${DESTDIR}${PREFIX}/bin/startkeychain
 	${INSTALL_MAN} ${FILESDIR}/startkeychain.1		\
 		${DESTDIR}${PREFIX}/${PKGMANDIR}/man1
 
+.include "../../lang/python/batteries-included.mk"
+.include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"
