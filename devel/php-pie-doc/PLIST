@@ -1,0 +1,16 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/05 14:52:29 taca Exp $
+share/php-pie/README.md
+share/php-pie/extension-maintainers.md
+share/php-pie/ja/README.md
+share/php-pie/ja/extension-maintainers.md
+share/php-pie/ja/pie-maintainers-handbook.md
+share/php-pie/ja/supported-extensions.md
+share/php-pie/ja/usage.md
+share/php-pie/pie-maintainers-handbook.md
+share/php-pie/supported-extensions.md
+share/php-pie/usage.md
+share/php-pie/zh/README.md
+share/php-pie/zh/extension-maintainers.md
+share/php-pie/zh/pie-maintainers-handbook.md
+share/php-pie/zh/supported-extensions.md
+share/php-pie/zh/usage.md
