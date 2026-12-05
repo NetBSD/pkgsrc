@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.20 2026/11/15 13:14:45 vins Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/05 16:08:40 wiz Exp $
 
 DISTNAME=	xwpe-1.6.9
 CATEGORIES=	editors
@@ -26,6 +26,8 @@ SUBST_VARS.paths=	PREFIX PKGMANDIR PKGINFODIR
 CONFIGURE_ARGS+=	--without-wayland
 CONFIGURE_ARGS+=	--without-gpm
 
+LDFLAGS.NetBSD+=	-lterminfo
+
 .include "options.mk"
 
 INSTALLATION_DIRS+=	share/pixmaps
@@ -36,11 +38,12 @@ post-install:
 	${INSTALL_DATA} ${FILESDIR}/xwpe.xpm		\
 		${DESTDIR}${PREFIX}/share/pixmaps
 
+.include "../../graphics/librsvg/tool.mk"
+
 .include "../../graphics/hicolor-icon-theme/buildlink3.mk"
 .include "../../sysutils/desktop-file-utils/desktopdb.mk"
 .include "../../textproc/json-c/buildlink3.mk"
 .include "../../devel/libvterm03/buildlink3.mk"
 .include "../../devel/zlib/buildlink3.mk"
-
 .include "../../mk/curses.buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
