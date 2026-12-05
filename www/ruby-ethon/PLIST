@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2026/11/07 15:54:34 taca Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/05 06:23:19 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/CHANGELOG.md
 ${GEM_LIBDIR}/LICENSE
@@ -83,5 +83,6 @@ ${GEM_LIBDIR}/lib/ethon/multi.rb
 ${GEM_LIBDIR}/lib/ethon/multi/operations.rb
 ${GEM_LIBDIR}/lib/ethon/multi/options.rb
 ${GEM_LIBDIR}/lib/ethon/multi/stack.rb
+${GEM_LIBDIR}/lib/ethon/multipart.rb
 ${GEM_LIBDIR}/lib/ethon/version.rb
 ${GEM_HOME}/specifications/${GEM_NAME}.gemspec

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/11/07 15:54:34 taca Exp $
+$NetBSD: distinfo,v 1.10 2026/12/05 06:23:19 taca Exp $
 
-BLAKE2s (ethon-0.19.1.gem) = b328450baf5d7da5d936fbd62094d4d3504f706a675ced84ab0dd32f951cb289
-SHA512 (ethon-0.19.1.gem) = a481b0cc1b505116805848d6a34e2a825019184ad85023bc5a41b692089bc681191ad7b93a6e66c7f1535fb68ca09e24d054ecc77baff8d19eed43632739cb5e
-Size (ethon-0.19.1.gem) = 89088 bytes
+BLAKE2s (ethon-0.19.2.gem) = ccf470c8c4e970b5157bb8bfef62de19aac4ac47c1b3ca1bf5da95a242dd9cde
+SHA512 (ethon-0.19.2.gem) = ab5b08722b41c25d4587e2f7ca37ec9e1c14130f3fd473fb04439f8c45888a7dc08e87e3d122a8b8e5c80e62e6d94a76a04883a8d2ea8aa2908d45b1c17f84da
+Size (ethon-0.19.2.gem) = 93696 bytes

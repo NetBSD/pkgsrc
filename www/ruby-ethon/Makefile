@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/11/07 15:54:34 taca Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/05 06:23:19 taca Exp $
 
-DISTNAME=	ethon-0.19.1
+DISTNAME=	ethon-0.19.2
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
