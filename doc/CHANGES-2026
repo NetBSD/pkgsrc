@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8689 2026/12/04 17:27:14 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8690 2026/12/05 02:37:41 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12833,3 +12833,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-X to 0.18 [adam 2026-12-04]
 	Updated games/openttd to 15.3 [adam 2026-12-04]
 	Updated devel/py-canvasapi to 3.7.0 [adam 2026-12-04]
+	Updated databases/ruby-sequel to 5.111.0 [taca 2026-12-05]
