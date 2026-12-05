@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/05 15:07:55 taca Exp $
+
+BLAKE2s (rouge-5.1.0.gem) = d7d606954922ee37bce98d78ddc9f111e29b6d333fb0ecb356154b2c2dc7d5e2
+SHA512 (rouge-5.1.0.gem) = f1360a8c44c917dc84f21f06f2951a3487f3cb2a352de482c454031645fb64108d2f49874a901bcb347849c3241ffee4f6fff99883678bae7f08e0a221e5b371
+Size (rouge-5.1.0.gem) = 543744 bytes
