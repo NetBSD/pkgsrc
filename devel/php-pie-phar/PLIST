@@ -1,0 +1,2 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/05 14:47:32 taca Exp $
+bin/pie.phar

@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/05 14:47:32 taca Exp $
+
+BLAKE2s (pie-1.6.1/pie.phar) = f671870a3fcd2769b56d5b35165d211088823e531c6bf15697f5513aa4526ba5
+SHA512 (pie-1.6.1/pie.phar) = 4e17c6ae7c7fda9a580b485a34c9eedc4f2e899abeabd57f2fd2c2facb1dda9ee208b112c5e06a9777370cc59a9d2fa9b292fbee58fb9c81ac2f2feeb3ead0e0
+Size (pie-1.6.1/pie.phar) = 9301313 bytes
