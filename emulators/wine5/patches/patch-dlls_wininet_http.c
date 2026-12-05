@@ -1,10 +1,10 @@
-$NetBSD: patch-dlls_wininet_http.c,v 1.1 2025/12/21 10:01:55 nia Exp $
+$NetBSD: patch-dlls_wininet_http.c,v 1.2 2026/12/05 16:52:13 wiz Exp $
 
 Fix headers
 
---- dlls/wininet/http.c.orig	2020-06-02 13:09:41.000000000 +0000
+--- dlls/wininet/http.c.orig	2021-04-16 14:34:12.000000000 +0000
 +++ dlls/wininet/http.c
-@@ -29,9 +29,6 @@
+@@ -29,15 +29,15 @@
  
  #include <stdlib.h>
  
@@ -14,13 +14,12 @@ Fix headers
  #include <stdarg.h>
  #include <stdio.h>
  #include <time.h>
-@@ -39,6 +36,9 @@
+ #include <assert.h>
  #include <errno.h>
  #include <limits.h>
- 
++
 +#include "winsock2.h"
 +#include "ws2ipdef.h"
-+
+ 
  #include "windef.h"
  #include "winbase.h"
- #include "wininet.h"
