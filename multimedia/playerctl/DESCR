@@ -1,0 +1,3 @@
+Playerctl is a command-line utility and library for controlling media
+players that implement the MPRIS D-Bus Interface Specification. It also
+provides playerctld, a daemon that tracks the most recently active player.

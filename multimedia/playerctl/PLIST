@@ -1,0 +1,19 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/05 14:35:04 wiz Exp $
+bin/playerctl
+bin/playerctld
+include/playerctl/playerctl-enum-types.h
+include/playerctl/playerctl-player-manager.h
+include/playerctl/playerctl-player-name.h
+include/playerctl/playerctl-player.h
+include/playerctl/playerctl-version.h
+include/playerctl/playerctl.h
+lib/girepository-1.0/Playerctl-2.0.typelib
+lib/libplayerctl.so
+lib/libplayerctl.so.2
+lib/libplayerctl.so.${PKGVERSION}
+lib/pkgconfig/playerctl.pc
+man/man1/playerctl.1
+share/bash-completion/completions/playerctl.bash
+share/dbus-1/services/org.mpris.MediaPlayer2.playerctld.service
+share/gir-1.0/Playerctl-2.0.gir
+share/zsh/site-functions/_playerctl

@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/05 14:35:04 wiz Exp $
+
+BLAKE2s (playerctl-2.4.1.tar.gz) = d84761ff1c88c60582aed444b0b493d5ef0ad56edf470101e6be85b2bd9eff76
+SHA512 (playerctl-2.4.1.tar.gz) = 2d84f657b07c948cd6990d9e79c4eb6e83f97c387ac53c2322fc0adbeb853950fa935332233329e7555db7d157f3ced6498cc102edaffd78849ca1f7d4c49bdc
+Size (playerctl-2.4.1.tar.gz) = 77371 bytes
