@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.126 2026/11/07 15:29:25 taca Exp $
+# $NetBSD: Makefile,v 1.127 2026/12/05 06:03:31 taca Exp $
 
-DISTNAME=	aws-partitions-1.1303.0
+DISTNAME=	aws-partitions-1.1316.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
