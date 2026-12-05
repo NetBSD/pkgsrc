@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.31 2024/04/29 01:18:08 gutteridge Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/05 04:47:38 gutteridge Exp $
 
-DISTNAME=	tcpreplay-4.4.4
+DISTNAME=	tcpreplay-4.6.4
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=appneta/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

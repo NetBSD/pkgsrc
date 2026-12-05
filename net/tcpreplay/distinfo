@@ -1,5 +1,7 @@
-$NetBSD: distinfo,v 1.20 2024/04/29 01:18:08 gutteridge Exp $
+$NetBSD: distinfo,v 1.21 2026/12/05 04:47:38 gutteridge Exp $
 
-BLAKE2s (tcpreplay-4.4.4.tar.xz) = 4ecc0beb42343fec2a9ebc4112c5a7f782555ff7615a9ab3c9ff3c22ca235658
-SHA512 (tcpreplay-4.4.4.tar.xz) = a6907c98779c96b2acf53e2f13e832f2c9a7ee840acc40d23c7290c2ceefb5885d314453dec9463069218011bee86bb7df057966120aacd6cddda942821aea9b
-Size (tcpreplay-4.4.4.tar.xz) = 748344 bytes
+BLAKE2s (tcpreplay-4.6.4.tar.xz) = 97a657f62b02289a65ab1cf5c193afbbf727f07f2ce9176d2e1c58b6e3e21ab3
+SHA512 (tcpreplay-4.6.4.tar.xz) = 587bf37e16c07ef4189b0da5696a6ef23e75768f0c772ef930b36e45b3b2af93677d9a575972bfd7731573ebc9c9057e9a3d46e96b644120833112b420b21439
+Size (tcpreplay-4.6.4.tar.xz) = 926992 bytes
+SHA1 (patch-src_common_list.c) = 678b30438fa95be4ebe4cabde7d1e42aad364910
+SHA1 (patch-src_tcpprep__opts.c) = 2b7de2266edbe55260b43215d66454bdb0810e1d
