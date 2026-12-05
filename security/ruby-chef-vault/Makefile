@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2025/08/12 14:17:59 taca Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/05 02:54:14 taca Exp $
 
-DISTNAME=	chef-vault-4.1.23
+DISTNAME=	chef-vault-4.2.16
 CATEGORIES=	security
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

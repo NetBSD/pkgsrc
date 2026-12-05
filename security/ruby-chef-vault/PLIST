@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2020/05/02 13:34:42 taca Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/05 02:54:14 taca Exp $
 bin/chef-vault${RUBY_SUFFIX}
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/Gemfile
@@ -32,4 +32,13 @@ ${GEM_LIBDIR}/lib/chef/knife/vault_rotate_all_keys.rb
 ${GEM_LIBDIR}/lib/chef/knife/vault_rotate_keys.rb
 ${GEM_LIBDIR}/lib/chef/knife/vault_show.rb
 ${GEM_LIBDIR}/lib/chef/knife/vault_update.rb
+${GEM_LIBDIR}/spec/chef-vault/actor_spec.rb
+${GEM_LIBDIR}/spec/chef-vault/certificate_spec.rb
+${GEM_LIBDIR}/spec/chef-vault/chef_api_spec.rb
+${GEM_LIBDIR}/spec/chef-vault/item_keys_spec.rb
+${GEM_LIBDIR}/spec/chef-vault/item_spec.rb
+${GEM_LIBDIR}/spec/chef-vault/user_spec.rb
+${GEM_LIBDIR}/spec/chef-vault_spec.rb
+${GEM_LIBDIR}/spec/chef/helper_spec.rb
+${GEM_LIBDIR}/spec/spec_helper.rb
 ${GEM_HOME}/specifications/${GEM_NAME}.gemspec

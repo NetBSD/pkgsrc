@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2025/08/12 14:17:59 taca Exp $
+$NetBSD: distinfo,v 1.11 2026/12/05 02:54:14 taca Exp $
 
-BLAKE2s (chef-vault-4.1.23.gem) = af84042f9a176eebbc5f87a6c0b91c51a833e1f1c52225b2fdf206a1631530cb
-SHA512 (chef-vault-4.1.23.gem) = 45c3e19cb83222eb45c5b5d42907e49cfb61f460806a03c83bf0934c1ae5618873753d91fac1314e25ccdba0b22ad29a9a419ecd9488c817ff5c1bbc232e624c
-Size (chef-vault-4.1.23.gem) = 22528 bytes
+BLAKE2s (chef-vault-4.2.16.gem) = e50c1571111844c8f09c627e33cc740592945d489e67e33aee111449910dd2ca
+SHA512 (chef-vault-4.2.16.gem) = 66446f4e6953220c796dbfde71780604ffe3e5658dcfd6cd79fb5351d74da1a4b2f51be75423d8559a75dea7f3f9f4e88f0756a10e4fc6c607527a40c3749295
+Size (chef-vault-4.2.16.gem) = 31744 bytes
