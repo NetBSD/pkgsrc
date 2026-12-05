@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8715 2026/12/05 06:27:26 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8716 2026/12/05 06:42:02 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12859,3 +12859,11 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/ruby-ethon to 0.19.2 [taca 2026-12-05]
 	Updated www/ruby-httpclient to 2.11.0 [taca 2026-12-05]
 	Updated www/ruby-mechanize to 2.14.3 [taca 2026-12-05]
+	Updated www/ruby-padrino-support to 0.18.7 [taca 2026-12-05]
+	Updated www/ruby-padrino-helpers to 0.18.7 [taca 2026-12-05]
+	Updated www/ruby-padrino-core to 0.18.7 [taca 2026-12-05]
+	Updated www/ruby-padrino-admin to 0.18.7 [taca 2026-12-05]
+	Updated www/ruby-padrino-cache to 0.18.7 [taca 2026-12-05]
+	Updated www/ruby-padrino-gen to 0.18.7 [taca 2026-12-05]
+	Updated www/ruby-padrino-mailer to 0.18.7 [taca 2026-12-05]
+	Updated www/ruby-padrino to 0.18.7 [taca 2026-12-05]
