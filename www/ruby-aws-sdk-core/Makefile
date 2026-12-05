@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.84 2026/11/07 15:33:21 taca Exp $
+# $NetBSD: Makefile,v 1.85 2026/12/05 06:06:21 taca Exp $
 
-DISTNAME=	aws-sdk-core-3.265.0
+DISTNAME=	aws-sdk-core-3.274.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
