@@ -1,15 +1,8 @@
-@comment $NetBSD: PLIST,v 1.4 2026/11/07 15:44:33 taca Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/05 05:45:46 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
-${GEM_LIBDIR}/.github/workflows/tests.yml
-${GEM_LIBDIR}/.gitignore
-${GEM_LIBDIR}/.yardopts
-${GEM_LIBDIR}/Gemfile
 ${GEM_LIBDIR}/HISTORY.md
 ${GEM_LIBDIR}/LICENSE
 ${GEM_LIBDIR}/README.md
-${GEM_LIBDIR}/Rakefile
-${GEM_LIBDIR}/SECURITY.md
-${GEM_LIBDIR}/crass.gemspec
 ${GEM_LIBDIR}/lib/crass.rb
 ${GEM_LIBDIR}/lib/crass/parser.rb
 ${GEM_LIBDIR}/lib/crass/scanner.rb

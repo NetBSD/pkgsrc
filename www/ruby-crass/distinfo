@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2026/11/07 15:44:33 taca Exp $
+$NetBSD: distinfo,v 1.8 2026/12/05 05:45:46 taca Exp $
 
-BLAKE2s (crass-1.0.8.gem) = 5dbff7d90736f5ebb46fdbb1f636c6bacc5267ec334c906900aa6a517783c529
-SHA512 (crass-1.0.8.gem) = 61b0a21da1d4621cea6388838be1491273ac8b0d76823a5b34b78f10814f11c009d8a1d545d4dae5905cad2ac2c23197abeda3df0b3423dc440ed0798917d33e
-Size (crass-1.0.8.gem) = 21504 bytes
+BLAKE2s (crass-1.0.9.gem) = 12509fac2536b288f62aa999b1995e5a61e324795d38a6a0c906dd3150bb1ec5
+SHA512 (crass-1.0.9.gem) = ab5829c6edc103ac290d888c3e4f365324aef52b8ee6acede460ccc3aa92151ce5fd32d82b7ee88e3bc2806192802a7ac51c245ef055c86891e57f6050891711
+Size (crass-1.0.9.gem) = 19968 bytes
