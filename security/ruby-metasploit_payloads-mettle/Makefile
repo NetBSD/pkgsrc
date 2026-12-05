@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.40 2026/08/12 05:10:44 taca Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/05 03:15:31 taca Exp $
 
-DISTNAME=	metasploit_payloads-mettle-1.0.48
+DISTNAME=	metasploit_payloads-mettle-1.0.50
 CATEGORIES=	security
 
 MAINTAINER=	minskim@NetBSD.org

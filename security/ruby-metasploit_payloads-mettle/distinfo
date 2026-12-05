@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.39 2026/08/12 05:10:44 taca Exp $
+$NetBSD: distinfo,v 1.40 2026/12/05 03:15:32 taca Exp $
 
-BLAKE2s (metasploit_payloads-mettle-1.0.48.gem) = c3a0226861fd9e28a81ee1d76ef0a088d6235cfe2fe98c1ffa30e79221376949
-SHA512 (metasploit_payloads-mettle-1.0.48.gem) = 9a8e142b987c27ae120d44bb503ffbfe0c387a92436187b0acef53db110dd839377d83c09257c765b4a1e6e9e98430ee67192be7aa6377f2510643cd328fd297
-Size (metasploit_payloads-mettle-1.0.48.gem) = 24729088 bytes
+BLAKE2s (metasploit_payloads-mettle-1.0.50.gem) = f52d95162a85adf32fcb17977361d74263b39bcf1dfda6484da241ea6ebddbcb
+SHA512 (metasploit_payloads-mettle-1.0.50.gem) = c0fade17cdd534520389e54c28b985a36041fb3a5ecb7dde177f1ed40850b6b3ce05c4f4e8ebe9a1a170abaa8103f8270c4e5e62a9b855727298e20124a22efa
+Size (metasploit_payloads-mettle-1.0.50.gem) = 24729088 bytes
