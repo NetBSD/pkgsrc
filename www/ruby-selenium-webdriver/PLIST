@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.27 2026/11/08 14:44:44 taca Exp $
+@comment $NetBSD: PLIST,v 1.28 2026/12/05 06:47:36 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/CHANGES
 ${GEM_LIBDIR}/Gemfile
@@ -22,6 +22,9 @@ ${GEM_LIBDIR}/lib/selenium/webdriver/atoms/mutationListener.js
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/browser.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/browsing_context.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/bidi/dispatcher.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/bidi/dispatcher/listener.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/bidi/dispatcher/ordered_listener.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/error.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/log_handler.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/network.rb
