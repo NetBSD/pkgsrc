@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1211 2026/11/27 11:05:23 adam Exp $
+# $NetBSD: Makefile,v 1.1212 2026/12/05 13:31:06 wiz Exp $
 #
 
 COMMENT=	System utilities
@@ -141,6 +141,7 @@ SUBDIR+=	conky
 SUBDIR+=	consolekit
 SUBDIR+=	consul
 SUBDIR+=	coreutils
+SUBDIR+=	cpdup
 SUBDIR+=	cpmtools
 SUBDIR+=	cpogm
 SUBDIR+=	cpuburn
