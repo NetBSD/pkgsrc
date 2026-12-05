@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.30 2026/11/17 04:11:12 pin Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/05 09:05:41 pin Exp $
 
 DISTNAME=	termscp-1.2.2
+# termscp >= 1.2.3 requires Rust >= 1.100
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=veeso/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
