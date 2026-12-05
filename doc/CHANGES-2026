@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8742 2026/12/05 15:08:43 taca Exp $
+$NetBSD: CHANGES-2026,v 1.8743 2026/12/05 15:12:09 thorpej Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12894,3 +12894,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Added devel/php-pie version 1.6.1 [taca 2026-12-05]
 	Added devel/php-pie-doc version 1.6.1 [taca 2026-12-05]
 	Added www/ruby-rouge5 version 5.1.0 [taca 2026-12-05]
+	Added devel/py-crcmod version 1.7 [thorpej 2026-12-05]
+	Added sysutils/py-greaseweazle version 1.23 [thorpej 2026-12-05]
