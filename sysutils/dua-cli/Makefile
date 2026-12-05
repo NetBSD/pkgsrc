@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.64 2026/12/05 09:08:49 pin Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/05 09:37:02 pin Exp $
 
-DISTNAME=	dua-cli-3.1.0
+DISTNAME=	dua-cli-3.1.1
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Byron/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
