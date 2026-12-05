@@ -1,6 +1,5 @@
-# $NetBSD: version.mk,v 1.70 2026/07/01 22:05:35 wiz Exp $
+# $NetBSD: version.mk,v 1.70.2.1 2026/12/05 15:35:18 maya Exp $
 #
 # please also update devel/rhg when changing the version number
-#
 
-VERSION=	7.2.2
+VERSION=	7.2.6
