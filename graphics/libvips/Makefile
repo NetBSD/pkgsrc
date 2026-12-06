@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.23 2026/11/29 15:14:02 wiz Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/06 14:00:43 wiz Exp $
 
-DISTNAME=		vips-8.18.8
+DISTNAME=		vips-8.19.0
 PKGNAME=		lib${DISTNAME}
 CATEGORIES=		graphics
 MASTER_SITES=		${MASTER_SITE_GITHUB:=libvips/}

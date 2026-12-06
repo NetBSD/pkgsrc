@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/11/29 15:14:02 wiz Exp $
+$NetBSD: distinfo,v 1.5 2026/12/06 14:00:43 wiz Exp $
 
-BLAKE2s (vips-8.18.8.tar.xz) = 2f970e1433733bf1ec3ae27732c0715e1df6a875cee468b303dfe0f42270c0b1
-SHA512 (vips-8.18.8.tar.xz) = 31284355d2ffbdcba8d5358a2a4d498507e0ba88cd0f87ec0d800444ff105910d86067d46c195dfba68b7a673a1e6bdd9c9896f77fd868785de46ce0955c0d05
-Size (vips-8.18.8.tar.xz) = 25432484 bytes
+BLAKE2s (vips-8.19.0.tar.xz) = 6920eb95bd279df0509c57546a1329f32b903ba8b6ae1842227b8f8e0b0041f8
+SHA512 (vips-8.19.0.tar.xz) = 668538ae53a6d8a5557e8ffee8aa3e09ff4eab09c3644fab5538fc99512643ae1abcac12b77f6ee3aa6e84c47391c903c27bd1b3db77e7c0e07020e2902bc946
+Size (vips-8.19.0.tar.xz) = 27287484 bytes
