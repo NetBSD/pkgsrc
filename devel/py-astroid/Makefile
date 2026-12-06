@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.117 2026/10/16 17:37:07 adam Exp $
+# $NetBSD: Makefile,v 1.118 2026/12/06 14:48:20 wiz Exp $
 
-DISTNAME=	astroid-4.3.4
+DISTNAME=	astroid-4.4.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/astroid/}
@@ -15,8 +15,8 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-mypy>=0:../../lang/py-mypy
 
 USE_LANGUAGES=	# none
 
-# as of 4.3.2
-# 1 failed, 2062 passed, 89 skipped, 15 xfailed
+# as of 4.4.1
+# 1 failed, 2754 passed, 131 skipped, 15 xfailed
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"

@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.29 2026/08/09 13:51:54 wiz Exp $
+@comment $NetBSD: PLIST,v 1.30 2026/12/06 14:48:20 wiz Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -113,6 +113,9 @@ ${PYSITELIB}/astroid/brain/brain_numpy_core_numerictypes.pyo
 ${PYSITELIB}/astroid/brain/brain_numpy_core_umath.py
 ${PYSITELIB}/astroid/brain/brain_numpy_core_umath.pyc
 ${PYSITELIB}/astroid/brain/brain_numpy_core_umath.pyo
+${PYSITELIB}/astroid/brain/brain_numpy_dtypes.py
+${PYSITELIB}/astroid/brain/brain_numpy_dtypes.pyc
+${PYSITELIB}/astroid/brain/brain_numpy_dtypes.pyo
 ${PYSITELIB}/astroid/brain/brain_numpy_ma.py
 ${PYSITELIB}/astroid/brain/brain_numpy_ma.pyc
 ${PYSITELIB}/astroid/brain/brain_numpy_ma.pyo
@@ -167,6 +170,9 @@ ${PYSITELIB}/astroid/brain/brain_ssl.pyo
 ${PYSITELIB}/astroid/brain/brain_statistics.py
 ${PYSITELIB}/astroid/brain/brain_statistics.pyc
 ${PYSITELIB}/astroid/brain/brain_statistics.pyo
+${PYSITELIB}/astroid/brain/brain_string.py
+${PYSITELIB}/astroid/brain/brain_string.pyc
+${PYSITELIB}/astroid/brain/brain_string.pyo
 ${PYSITELIB}/astroid/brain/brain_subprocess.py
 ${PYSITELIB}/astroid/brain/brain_subprocess.pyc
 ${PYSITELIB}/astroid/brain/brain_subprocess.pyo
