@@ -1,0 +1,15 @@
+$NetBSD: patch-build_moz.configure_toolchain.configure,v 1.1 2026/12/06 13:15:38 wiz Exp $
+
+llvm 22 support.
+
+--- build/moz.configure/toolchain.configure.orig
++++ build/moz.configure/toolchain.configure
+@@ -879,7 +879,7 @@
+ 
+ @dependable
+ def wasm():
+-    return split_triplet("wasm32-wasi", allow_wasi=True)
++    return split_triplet("wasm32-wasip1", allow_wasi=True)
+ 
+ 
+ @template
