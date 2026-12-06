@@ -1,0 +1,14 @@
+$NetBSD: patch-CMakeLists.txt,v 1.1 2026/12/06 18:50:51 nros Exp $
+
+* don't install pkgsrc patch remains
+
+--- CMakeLists.txt.orig	2022-11-09 12:37:21.000000000 +0000
++++ CMakeLists.txt
+@@ -84,6 +84,7 @@ if(NB_CREATE_INSTALL_RULES AND NOT CMAKE
+     DIRECTORY src/
+     DESTINATION "${NB_INSTALL_SRC_DIR}"
+     PATTERN "*.py" EXCLUDE
++    PATTERN "*.orig" EXCLUDE
+   )
+ 
+   install(
