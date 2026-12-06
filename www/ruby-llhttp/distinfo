@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/07/21 14:09:50 taca Exp $
+$NetBSD: distinfo,v 1.3 2026/12/06 15:16:05 taca Exp $
 
-BLAKE2s (llhttp-0.6.2.gem) = 0470111c7f6a9eb5edbe14a00b16e549f12b3cf68d108731fccaaedf80a8b3e6
-SHA512 (llhttp-0.6.2.gem) = b23f128a1e98ac4f7d650f6f73fba96dbd7e3ba764d89abc60f90f14041ca612620ee116d279473afe3176939937d67977b2d016af7fc7b7ed9fb8458819d49e
-Size (llhttp-0.6.2.gem) = 54784 bytes
+BLAKE2s (llhttp-0.6.3.gem) = 26426ec1f6bdc9ff32fda0630ed60bdcd5855e18f8f489def71e45beaf2965dc
+SHA512 (llhttp-0.6.3.gem) = 47fe07ee6513f9a5f4afd0929ab1361070b1521e59f60ff11bc92c5623ff8bc785dd5fafdb6f74b6a84d2bbc22bd67955ad8c7ba176a3ad09f7bfd123c8fab8e
+Size (llhttp-0.6.3.gem) = 54784 bytes
