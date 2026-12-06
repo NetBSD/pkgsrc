@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2026/03/18 09:15:25 wiz Exp $
+$NetBSD: distinfo,v 1.9 2026/12/06 08:51:18 adam Exp $
 
-BLAKE2s (yt_dlp_ejs-0.8.0-py3-none-any.whl) = ff7b38d762a8de9025d5781469e9fd89fabff70d99d0914ccac30097973d3d33
-SHA512 (yt_dlp_ejs-0.8.0-py3-none-any.whl) = e1fe4799fa9c5f96acdd4f97b0545e671db17b906e3b91add2ad9c1756f020dbb3424dee5addfe64b63c82d7e54fc006c1912630ad021f70c8ef065fedde5d98
-Size (yt_dlp_ejs-0.8.0-py3-none-any.whl) = 53443 bytes
+BLAKE2s (yt_dlp_ejs-0.9.0-py3-none-any.whl) = aa7386f8242cd1cf19c530c23a5a9227dd77f71340b7ef66d8e5f60134002850
+SHA512 (yt_dlp_ejs-0.9.0-py3-none-any.whl) = 991e05336129d0ed823cf5cd16a666c94aec4fc19c6ca9296272f5f9ee475a1f74093b8f7aa29da4c2b8a2b9ccee4a27b0dc6290313794e7efca9aae2f4e9d93
+Size (yt_dlp_ejs-0.9.0-py3-none-any.whl) = 48415 bytes
