@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.50 2026/10/28 15:04:47 taca Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/06 15:07:12 taca Exp $
 
-DISTNAME=	pg-1.7.0
+DISTNAME=	pg-1.7.1
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:C/postgres/&ql/}
 CATEGORIES=	databases
 
