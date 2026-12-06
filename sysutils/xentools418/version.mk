@@ -1,10 +1,10 @@
-# $NetBSD: version.mk,v 1.11.2.1 2026/10/17 18:24:43 maya Exp $
+# $NetBSD: version.mk,v 1.11.2.2 2026/12/06 15:38:40 maya Exp $
 #
 # Version number is used by xenkernel418, xentools418 
 
-VERSION=		20261015
-XEN_COMMIT=		859e9f829e9f5047909df167d41830deac2cef51
-XEN_SHORTCOMMIT=	859e9f8
+VERSION=		20261204
+XEN_COMMIT=		850ca03df8fba5ac03441a5c03fe0cf1cabd8c67
+XEN_SHORTCOMMIT=	850ca03
 
 DIST_SUBDIR=		xen418
 DISTNAME=		xen-${XEN_COMMIT}
