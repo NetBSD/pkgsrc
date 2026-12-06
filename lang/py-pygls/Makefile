@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/03/26 14:41:12 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/06 15:47:52 wiz Exp $
 
-DISTNAME=	pygls-2.1.1
+DISTNAME=	pygls-3.0.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	lang python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pygls/}

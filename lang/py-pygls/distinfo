@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.21 2026/03/26 14:41:12 wiz Exp $
+$NetBSD: distinfo,v 1.22 2026/12/06 15:47:52 wiz Exp $
 
-BLAKE2s (pygls-2.1.1.tar.gz) = d62c1d4707b9ff5b96421d6c789ebc1a7701dc0e391e803d03cfa181af22bb0a
-SHA512 (pygls-2.1.1.tar.gz) = 5bf5f49e388b38bbabafef298cb61c7771d30cf75c8812f234d4ccc4d3fd8a673906e09bb524c666ac7c437be7227612b23c8b9a7d5137f66de0ac60804ca0f2
-Size (pygls-2.1.1.tar.gz) = 55091 bytes
+BLAKE2s (pygls-3.0.0.tar.gz) = feb6850edba773c4c6cbf778fe19eb94af3e1120e0db763c34261474aed1839b
+SHA512 (pygls-3.0.0.tar.gz) = 5e352be0af40f081a7e9b75123edeab947b4fcd4e188020ab5f5666df5b4894e1aa136a649c975bc8052d8801ce3f08f2eed958bc99c4948f066a8cb3ed4dbe9
+Size (pygls-3.0.0.tar.gz) = 50461 bytes
