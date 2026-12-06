@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28527 2026/12/06 14:37:01 wiz Exp $
+$NetBSD: TODO,v 1.28528 2026/12/06 14:48:30 wiz Exp $
 
 Suggested new packages
 ======================
@@ -1123,7 +1123,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o py-Glances-5.0.0.1
 	o py-HappyDoc-3.0
 	o py-MyHDL-0.11
-	o py-astroid-4.4.1
 	o py-cassa-1.11.0
 	o py-chardet-7.0.1 [we need to decide how to handle https://github.com/chardet/chardet/issues/327]
 	o py-configparser-5.0.0 [drops python-2.x support; pkgsrc only needs this package for python 2.x]
@@ -1325,7 +1324,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o units-2.21
 	o urlgrabber-3.10.2
 	o userppp-030706
-	o utf8-cpp-5.1.0
 	o utilisp-1.14
 	o uv-0.7.13
 	o varnish-8.0.0
@@ -1425,7 +1423,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o zls-0.17.0
 	o zookeeper-3.8.5
 	o zopeedit-0.8
-	o zxing-cpp-3.2.1
+	o zxing-cpp-3.2.1 [wait for 3.2.2, see https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.1]
 
 Licenses of packages
 ====================
