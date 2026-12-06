@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8769 2026/12/06 13:58:58 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8770 2026/12/06 14:00:54 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12928,3 +12928,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/gmime3 to 3.2.16 [wiz 2026-12-06]
 	Updated sysutils/hwdata to 0.414 [wiz 2026-12-06]
 	Updated www/grafana-prometheus-datasource to 13.3.2 [wiz 2026-12-06]
+	Updated graphics/libvips to 8.19.0 [wiz 2026-12-06]
