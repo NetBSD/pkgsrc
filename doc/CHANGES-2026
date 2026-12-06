@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8771 2026/12/06 14:12:01 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8772 2026/12/06 14:23:47 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12930,3 +12930,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/grafana-prometheus-datasource to 13.3.2 [wiz 2026-12-06]
 	Updated graphics/libvips to 8.19.0 [wiz 2026-12-06]
 	Updated print/qpdf to 12.4.3 [wiz 2026-12-06]
+	Updated lang/jpm to 1.2.0 [ktnb 2026-12-06]
