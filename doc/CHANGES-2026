@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8802 2026/12/06 16:12:25 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8803 2026/12/06 16:16:16 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12961,3 +12961,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-uv-build to 0.13.13 [wiz 2026-12-06]
 	Updated devel/py-uv to 0.13.13 [wiz 2026-12-06]
 	Updated textproc/py-snowballstemmer to 3.2.1 [wiz 2026-12-06]
+	Updated sysutils/py-Glances to 4.5.10 [wiz 2026-12-06]
