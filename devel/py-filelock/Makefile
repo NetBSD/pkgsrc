@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.75 2026/11/29 15:32:26 wiz Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/06 15:16:36 wiz Exp $
 
-DISTNAME=	filelock-4.3.2
+DISTNAME=	filelock-4.3.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=f/filelock/}
@@ -25,8 +25,9 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-virtualenv>=21.2:../../devel/py-virtualenv
 
 USE_LANGUAGES=	# none
 
-# as of 4.3.2, all tests pass
-# 3227 passed, 491 skipped
+# as of 4.3.3
+# 9 failed, 3230 passed, 493 skipped
+# https://github.com/tox-dev/filelock/issues/1157
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"
