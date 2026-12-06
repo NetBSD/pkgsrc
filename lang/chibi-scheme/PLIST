@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2024/12/11 09:27:17 wiz Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/06 16:21:24 ktnb Exp $
 bin/chibi-doc
 bin/chibi-ffi
 bin/chibi-scheme
@@ -93,6 +93,9 @@ share/chibi/chibi/crypto/sha2-native.scm
 share/chibi/chibi/crypto/sha2-test.sld
 share/chibi/chibi/crypto/sha2.scm
 share/chibi/chibi/crypto/sha2.sld
+share/chibi/chibi/csv-test.sld
+share/chibi/chibi/csv.scm
+share/chibi/chibi/csv.sld
 share/chibi/chibi/diff-test.sld
 share/chibi/chibi/diff.scm
 share/chibi/chibi/diff.sld
@@ -498,6 +501,7 @@ share/chibi/srfi/26.sld
 share/chibi/srfi/27.sld
 share/chibi/srfi/27/constructors.scm
 share/chibi/srfi/33.sld
+share/chibi/srfi/35.sld
 share/chibi/srfi/38.scm
 share/chibi/srfi/38.sld
 share/chibi/srfi/39.sld

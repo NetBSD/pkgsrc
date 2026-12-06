@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.5 2024/12/11 09:27:17 wiz Exp $
+$NetBSD: distinfo,v 1.6 2026/12/06 16:21:24 ktnb Exp $
 
-BLAKE2s (chibi-scheme-0.11.0.tgz) = 924c25044cf408489ad16d76d616e35041127c1d9b9d27299f2e39114597057e
-SHA512 (chibi-scheme-0.11.0.tgz) = 9ba629fa7e7ab27ee4edeb66de323a4d8dc92f18d92fe20e4cb3bf0acfa1a6d6a38bd8e990a05058aee3b5e1078c339cf0db4ace59d9890e5535d917d16b677d
-Size (chibi-scheme-0.11.0.tgz) = 1013125 bytes
+BLAKE2s (chibi-scheme-0.12.0.tgz) = 814a18f927533cde8caed56647932a87602d5f6724ab84625f299ab946d05361
+SHA512 (chibi-scheme-0.12.0.tgz) = 3b86a8ef7eaf858143e6a5e8ecd9ba2d61a3244c7c35e0c2dde33fbe6a8fbeb2740259a88adb1492902f52d15c894dba08dc271f2c7e8483715b9a56919faed3
+Size (chibi-scheme-0.12.0.tgz) = 1033576 bytes
 SHA1 (patch-Makefile) = 1b5ef838218d71484f3d6ea0ff83d55a0dff7282

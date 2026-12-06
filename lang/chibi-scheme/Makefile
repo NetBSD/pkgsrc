@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2024/12/11 09:27:17 wiz Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/06 16:21:24 ktnb Exp $
 
-DISTNAME=	chibi-scheme-0.11.0
+DISTNAME=	chibi-scheme-0.12.0
 CATEGORIES=	lang
 MASTER_SITES=	http://synthcode.com/scheme/chibi/
 EXTRACT_SUFX=	.tgz
