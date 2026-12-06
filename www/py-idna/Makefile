@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.31 2026/09/26 10:15:08 wiz Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/06 15:24:08 wiz Exp $
 
-DISTNAME=	idna-3.20
+DISTNAME=	idna-3.21
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=i/idna/}
