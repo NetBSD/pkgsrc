@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.29 2026/09/28 14:52:56 wiz Exp $
+@comment $NetBSD: PLIST,v 1.30 2026/12/06 14:11:52 wiz Exp $
 bin/fix-qdf
 bin/qpdf
 bin/zlib-flate
@@ -82,7 +82,7 @@ lib/cmake/qpdf/qpdfConfigVersion.cmake
 lib/libqpdf.a
 lib/libqpdf.so
 lib/libqpdf.so.30
-lib/libqpdf.so.30.4.2
+lib/libqpdf.so.30.4.3
 lib/pkgconfig/libqpdf.pc
 man/man1/fix-qdf.1
 man/man1/qpdf.1

@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.73 2026/09/28 14:52:56 wiz Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/06 14:11:52 wiz Exp $
 
-DISTNAME=	qpdf-12.4.2
+DISTNAME=	qpdf-12.4.3
 CATEGORIES=	print
-MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=qpdf/}
+MASTER_SITES=	${MASTER_SITE_GITHUB:=qpdf/}
+GITHUB_TAG=	v${PKGVERSION_NOREV}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://qpdf.sourceforge.io/
@@ -19,6 +20,9 @@ CMAKE_CONFIGURE_ARGS+=		-DUSE_IMPLICIT_CRYPTO=OFF
 CMAKE_CONFIGURE_ARGS+=		-DREQUIRE_CRYPTO_GNUTLS=OFF
 CMAKE_CONFIGURE_ARGS+=		-DREQUIRE_CRYPTO_OPENSSL=ON
 CMAKE_CONFIGURE_ARGS+=		-DDEFAULT_CRYPTO=openssl
+
+# as of 12.4.3, after 'make install'
+# 86% tests passed, 1 tests failed out of 7
 
 .include "../../devel/cmake/build.mk"
 .include "../../mk/jpeg.buildlink3.mk"

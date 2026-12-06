@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.55 2026/09/28 14:52:56 wiz Exp $
+$NetBSD: distinfo,v 1.56 2026/12/06 14:11:52 wiz Exp $
 
-BLAKE2s (qpdf-12.4.2.tar.gz) = 6281d9f38a873d2e1f61563dc228be2285f787ae00fb439b0cd36c1742115fdb
-SHA512 (qpdf-12.4.2.tar.gz) = 97193fd5eb6460dcf2c179c445f756c553af5c3b8a0ab89ed78ea022bdbe147a73bc6e815e18d37b04d3a462fefe32ea3dd238c2a92a10616c3c38e170ce013e
-Size (qpdf-12.4.2.tar.gz) = 19724355 bytes
+BLAKE2s (qpdf-12.4.3.tar.gz) = 6e66ae90bac0e4f598a4873afa5a0870103e859f0550aa663df1678294067952
+SHA512 (qpdf-12.4.3.tar.gz) = e397addb8f992c0ae4acf6e2647ca0c1285ebbc06a7c4b27380d96ad32672ef28968f5fbd0173e213087b9295de3ab4d4bf008aedf4fa4bc67a9dbb072cd7239
+Size (qpdf-12.4.3.tar.gz) = 19393284 bytes
 SHA1 (patch-libqpdf.pc.in) = 99a532531daba9308ab1e025fac044e7333fd0c4
