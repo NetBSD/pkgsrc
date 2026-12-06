@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/06 08:03:41 vins Exp $
+
+BLAKE2s (pulseaudio-module-sndio-13.0.tar.gz) = 0979823ca065e2eb11dff2e5a009353d16da1808ae77295869c930f708edec43
+SHA512 (pulseaudio-module-sndio-13.0.tar.gz) = 56138369085cf5e52939893456b4d99cc7cc24f2d4013eb2b5e0f6eb229c1dc2c07d4dca4d66b2e69ea23f107b1e4827d2060d5949873bb08d1270fd3b1ebe86
+Size (pulseaudio-module-sndio-13.0.tar.gz) = 68910 bytes

@@ -1,0 +1,5 @@
+A module for PulseAudio to support playing to sndio servers, derived
+from the OpenBSD PulseAudio port:
+http://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/audio/pulseaudio/files/
+
+This module supports playback only.
