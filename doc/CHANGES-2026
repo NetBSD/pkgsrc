@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8746 2026/12/05 19:27:06 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.8747 2026/12/06 05:22:01 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12899,3 +12899,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/mesa to 26.3.1nb3 [wiz 2026-12-05]
 	Updated lang/snobol to 1.3nb2 [wiz 2026-12-05]
 	Updated net/ddns-route53 to 3.0.0 [drixter 2026-12-05]
+	Updated textproc/miller to 6.24.0 [drixter 2026-12-06]
