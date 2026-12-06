@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.17 2026/05/05 13:44:56 taca Exp $
+@comment $NetBSD: PLIST,v 1.18 2026/12/06 15:12:18 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/LICENSE.txt
 ${GEM_LIBDIR}/README.md
@@ -41,6 +41,7 @@ ${GEM_LIBDIR}/lib/http/mime_type/adapter.rb
 ${GEM_LIBDIR}/lib/http/mime_type/json.rb
 ${GEM_LIBDIR}/lib/http/options.rb
 ${GEM_LIBDIR}/lib/http/options/definitions.rb
+${GEM_LIBDIR}/lib/http/redirect_cookies.rb
 ${GEM_LIBDIR}/lib/http/redirector.rb
 ${GEM_LIBDIR}/lib/http/request.rb
 ${GEM_LIBDIR}/lib/http/request/body.rb

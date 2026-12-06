@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.21 2026/07/21 14:04:43 taca Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/06 15:12:18 taca Exp $
 #
 
-DISTNAME=	http-6.0.4
+DISTNAME=	http-6.0.5
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
