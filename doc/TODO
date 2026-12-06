@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28523 2026/12/06 13:58:45 wiz Exp $
+$NetBSD: TODO,v 1.28524 2026/12/06 13:58:58 wiz Exp $
 
 Suggested new packages
 ======================
@@ -729,7 +729,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o gps-17.0
 	o gpsd-3.28
 	o grafana-13.3.2 [wip]
-	o grafana-prometheus-datasource-13.3.2
 	o grafx2-2.8.3137
 	o gramps-6.0.6
 	o grantlee-5.0.0
