@@ -1,4 +1,4 @@
-# $NetBSD: options.mk,v 1.2 2026/11/18 22:30:58 ryoon Exp $
+# $NetBSD: options.mk,v 1.3 2026/12/06 07:16:01 vins Exp $
 
 PKG_OPTIONS_VAR=		PKG_OPTIONS.ffmpeg9
 PKG_OPTIONS_OPTIONAL_GROUPS=	ssl
@@ -6,7 +6,7 @@ PKG_OPTIONS_GROUP.ssl=		gnutls mbedtls openssl
 
 PKG_SUPPORTED_OPTIONS=	ass aom bluray doc fdk-aac fontconfig freetype jack \
 			lame libvpx libwebp opencore-amr opus pulseaudio rav1e \
-			rpi rtmp speex svt-av1 tesseract theora vorbis x11 \
+			rpi rtmp sndio speex svt-av1 tesseract theora vorbis x11 \
 			x264 x265 xvid
 PKG_SUGGESTED_OPTIONS=	ass aom bluray freetype fontconfig gnutls lame \
 			libvpx libwebp opus speex theora vorbis x264 x265 xvid
@@ -203,6 +203,14 @@ CONFIGURE_ARGS+=	--enable-libmp3lame
 .if !empty(PKG_OPTIONS:Mopus)
 CONFIGURE_ARGS+=	--enable-libopus
 .include "../../audio/libopus/buildlink3.mk"
+.endif
+
+# sndio support
+.if !empty(PKG_OPTIONS:Msndio)
+CONFIGURE_ARGS+=	--enable-sndio
+.include "../../audio/sndio/buildlink3.mk"
+.else
+CONFIGURE_ARGS+=	--disable-sndio
 .endif
 
 # Speex support
