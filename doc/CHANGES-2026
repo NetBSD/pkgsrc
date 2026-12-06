@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8764 2026/12/06 12:23:25 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.8765 2026/12/06 13:51:37 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12923,3 +12923,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-gcovr to 8.9 [adam 2026-12-06]
 	Updated devel/py-types-setuptools to 84.2.0.20261204 [adam 2026-12-06]
 	Updated geography/py-nmeagps to 1.2.1 [gdt 2026-12-06]
+	Updated converters/aklomp-base64 to 0.6.0 [wiz 2026-12-06]
