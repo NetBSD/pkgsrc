@@ -1,0 +1,7 @@
+$NetBSD: distinfo,v 1.1 2026/12/06 14:37:48 ktnb Exp $
+
+BLAKE2s (ocicl-2.21.0.tar.gz) = e8e9da8112d89e56912ab8a04b94613bed92fdfe2d7852ec26bc137bb6b243f7
+SHA512 (ocicl-2.21.0.tar.gz) = 2c1b570485ebf67b1282bedf68743f3e511e64c394ffb401e26a1a59e485a7db8be39d21ee770fe3459c1670d5af087e9d374dfd26edcec19e2a31de47204001
+Size (ocicl-2.21.0.tar.gz) = 35191835 bytes
+SHA1 (patch-src_ocicl.lisp) = 8494820f9089d2799e5c2287011d778900db2e1b
+SHA1 (patch-systems_pure-tls-20261112-17da78e_src_context.lisp) = 62165aaf9db9e0516d7b2a7f97211f9ecbed1dfe

@@ -1,0 +1,22 @@
+ocicl is a modern tool for Common Lisp development that provides:
+- Package management: A modern alternative to quicklisp for ASDF
+  system distribution and management
+- Code linting: An integrated linter that checks your code for style
+  issues, common errors, and best practices
+- Project scaffolding: Template-based project creation to quickly start
+  new applications
+
+As a package manager, ocicl is modern in the sense that:
+- All software is packaged as OCI-compliant artifacts and
+  distributed from mirrored OCI-compliant registries
+- All software packages are securely distributed over TLS connections
+- All connections respect HTTPS_PROXY environment settings for
+  authenticated proxy support.
+- sigstore is used to ensure the integrity and authenticity of all
+  software packages.
+- Software packages are project-local by default, simplifying the
+  process of tying specific versions to your projects.
+
+ocicl-runtime is a tiny library that is embedded in your lisp
+image.  It is responsible for finding and loading ASDF systems that
+you manage with the ocicl command line tool.

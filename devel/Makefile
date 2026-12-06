@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4750 2026/12/05 14:59:53 thorpej Exp $
+# $NetBSD: Makefile,v 1.4751 2026/12/06 14:37:48 ktnb Exp $
 #
 
 COMMENT=	Development utilities
@@ -1417,6 +1417,7 @@ SUBDIR+=	ocamlbuild
 SUBDIR+=	ocamlgraph
 SUBDIR+=	ocamlify
 SUBDIR+=	ocamlmod
+SUBDIR+=	ocicl
 SUBDIR+=	ode
 SUBDIR+=	okteta
 SUBDIR+=	omake
