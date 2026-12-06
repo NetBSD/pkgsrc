@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8780 2026/12/06 14:56:39 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8781 2026/12/06 15:02:37 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12939,3 +12939,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-astroid to 4.4.1 [wiz 2026-12-06]
 	Updated devel/py-coverage to 7.18.0 [wiz 2026-12-06]
 	Updated security/py-cryptodome to 4.7.0 [wiz 2026-12-06]
+	Updated mail/rspamd to 4.3.2 [wiz 2026-12-06]
