@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8808 2026/12/06 17:16:38 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8809 2026/12/06 20:06:28 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12973,3 +12973,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated multimedia/ffmpeg4 to 4.4.9 [adam 2026-12-06]
 	Updated multimedia/ffplay4 to 4.4.9 [adam 2026-12-06]
 	Updated security/minisign to 2.0.0 [wiz 2026-12-06]
+	Updated www/firefox140 to 140.17.0nb3 [wiz 2026-12-06]
