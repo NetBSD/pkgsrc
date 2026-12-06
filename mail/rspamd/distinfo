@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.86 2026/11/28 04:27:52 taca Exp $
+$NetBSD: distinfo,v 1.87 2026/12/06 15:02:28 wiz Exp $
 
-BLAKE2s (rspamd-4.3.1.tar.gz) = 30b67c81dc25b0943232fa798e08efe2a5a9b81b7cd9aed0e085dfd4649f76e0
-SHA512 (rspamd-4.3.1.tar.gz) = c6b4d1f3395d918b5fed50190111b3a985d8d4e35feecfdc730b1ecf79e72a908b76f149d4cdcd7cf4350968522d7dac5e0acc879b9fbfd1126a10a3b2458ed4
-Size (rspamd-4.3.1.tar.gz) = 8209616 bytes
+BLAKE2s (rspamd-4.3.2.tar.gz) = 9bd7f6b0f0fefa6c3a5489c52c74a523cd466d90d12acedac37fd0c15b3af831
+SHA512 (rspamd-4.3.2.tar.gz) = 7c9e1a3e68c84539c0117159ce53a1eda58230c5cb28a55888a5c7e57bff49b6829c0a3e545f38c7968327e262b7f5e56c547c14be280cebdf817c7f438dc0a6
+Size (rspamd-4.3.2.tar.gz) = 8300002 bytes
 SHA1 (patch-CMakeLists.txt) = 25a1264b573d5a1f7ff9a1ac7b8453c5d9cb0a06
 SHA1 (patch-cmake_Toolset.cmake) = fbc4027fedb4261ce913701ebbb32d8395bc7783
 SHA1 (patch-contrib_fpconv_fpconv.c) = b1ec2b07570674458e69020ccbf25f0374d894f6
