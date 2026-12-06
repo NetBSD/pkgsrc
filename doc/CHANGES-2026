@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8761 2026/12/06 09:39:01 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8762 2026/12/06 10:53:40 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12919,3 +12919,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated print/py-pikepdf to 10.18.4 [adam 2026-12-06]
 	Updated www/py-jwcrypto to 1.6.3 [adam 2026-12-06]
 	Updated misc/py-narwhals to 2.30.0 [adam 2026-12-06]
+	Updated x11/gtk-sharp3 to 2.99.3nb42 [wiz 2026-12-06]
