@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8767 2026/12/06 13:54:21 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8768 2026/12/06 13:58:45 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12926,3 +12926,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated converters/aklomp-base64 to 0.6.0 [wiz 2026-12-06]
 	Updated textproc/glow to 3.1.0 [wiz 2026-12-06]
 	Updated mail/gmime3 to 3.2.16 [wiz 2026-12-06]
+	Updated sysutils/hwdata to 0.414 [wiz 2026-12-06]

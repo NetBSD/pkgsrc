@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28522 2026/12/06 13:54:22 wiz Exp $
+$NetBSD: TODO,v 1.28523 2026/12/06 13:58:45 wiz Exp $
 
 Suggested new packages
 ======================
@@ -765,7 +765,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o horde-5.2.9
 	o hplip-3.26.4
 	o htslib-1.25
-	o hwdata-0.414
 	o hydrogen-1.2.6
 	o icdprog-0.5
 	o icedtea-web-1.6.2
