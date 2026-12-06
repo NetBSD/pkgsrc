@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.53 2026/12/02 06:14:56 adam Exp $
+$NetBSD: distinfo,v 1.54 2026/12/06 16:09:49 wiz Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -618,6 +618,15 @@ Size (tempfile-3.27.0.crate) = 44780 bytes
 BLAKE2s (terminal_size-0.4.4.crate) = 4836acdbcac81e2f7ef53d6ad3b0e9de297851a8784a4d2f4ba72c72fd864808
 SHA512 (terminal_size-0.4.4.crate) = 85061564489b4fcb8c5a958c66f6c26de4ac3ef7c95afc38464c0b294e56420a9a5bf533691db2282e6429de5405fe7b6273063c4e79c7c72ed0d00748e6008e
 Size (terminal_size-0.4.4.crate) = 10022 bytes
+BLAKE2s (test-case-3.4.0.crate) = 56b771e1d9e124d343f8bd528e8c0822ec077d4459449e3fbe6f79ffed1a55cf
+SHA512 (test-case-3.4.0.crate) = abb03e30a5df4309ad213a851ff4326a1f1eadbe4d8686b201f0328867e54060afa86faab2d2bd01353a31666a722388cf4decc3bcb729a30ae42d391ba4707e
+Size (test-case-3.4.0.crate) = 14208 bytes
+BLAKE2s (test-case-core-3.4.0.crate) = e59e5e1d788e255bcac7b56c44b2dd785cb1fdc038ba339cdff3ef834b67a9e9
+SHA512 (test-case-core-3.4.0.crate) = fe8550596a4c1825447a0d1c5efaf81bd7e2224965c57a00930168a60b908779be1e96b6bb90c0b627d9680060c8040556e4a74ba93898db20355f035c345360
+Size (test-case-core-3.4.0.crate) = 15119 bytes
+BLAKE2s (test-case-macros-3.4.0.crate) = f99a193cac229e21b863ef42d85741273fa7ac7e522fd3d4f5f25b97e7207c2e
+SHA512 (test-case-macros-3.4.0.crate) = f090c0da6d2cafd858967f157bd1a63a53102ec6a547407a5a691182633092c7b6a9834469d9a7fb49e7abc8619506a4e1ba4156cb56c459e3cce4351a4ac455
+Size (test-case-macros-3.4.0.crate) = 5683 bytes
 BLAKE2s (textwrap-0.16.4.crate) = c524081d1cc66ebbd35859a9942e3aea25ea48cc5630d3448f1702ab6d5549e1
 SHA512 (textwrap-0.16.4.crate) = 2df49f3ea8526b65e763fc87a824d32bdefc353893cc5c2d3e3b258edf2c481998e54b3dc8302a29bd692bc70fc86a4f65614f2d425baaeda2e904ad4021af06
 Size (textwrap-0.16.4.crate) = 61575 bytes
@@ -711,9 +720,9 @@ Size (utf8parse-0.2.2.crate) = 13499 bytes
 BLAKE2s (uuid-1.29.0.crate) = a63448f3439e125bc935b2db4c1b078eb031ae9d7bef12f42536d8af416606ca
 SHA512 (uuid-1.29.0.crate) = d94be3ce976c494bbc1e4fe6fe559f92213d3c3738b4300c588882c7ea461a8cdcdf943cbf60ed29e2f0c458fc1ac8407b9045c27acaebad41c7485968188192
 Size (uuid-1.29.0.crate) = 67939 bytes
-BLAKE2s (uv_build-0.13.12.tar.gz) = 5b55f3fd54876b7b7b305ecbe6226c7000c5d1daf26df59b5ec07e039c14e355
-SHA512 (uv_build-0.13.12.tar.gz) = 9177221ef0006e55fc7239d1891ad5df304577d15de0e1af41ed53d519baf0fbc296e8330a5091359f6b703efc2a2508d7fda317dc220e3fb1050db446a9937b
-Size (uv_build-0.13.12.tar.gz) = 479216 bytes
+BLAKE2s (uv_build-0.13.13.tar.gz) = 1517ff51633b2fe1c6cdd0fc27231ca80590d0706f695e65c8382c7754152040
+SHA512 (uv_build-0.13.13.tar.gz) = 266401eeb8f27bbb154cfd2a344a462f052fa854c0884f5842662b8719f94e8827e029b15a1be30243116889d374c71a5acb4af30fb948645c23d5bab795bea3
+Size (uv_build-0.13.13.tar.gz) = 481939 bytes
 BLAKE2s (valuable-0.1.1.crate) = df7602da20aa0212438759173532cf82c56ba05307e036b22bfddb318e2f82b7
 SHA512 (valuable-0.1.1.crate) = d8a4bffdc8a166d1ee11b87dd91cd68e5c898916b14db7039ad2faaad34f4bfef76f3fc3d17d6e7bf05e495778f7c9d5223fbf45331bd114f93fb6ec950eadbf
 Size (valuable-0.1.1.crate) = 28679 bytes

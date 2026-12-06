@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.10 2026/12/02 06:14:56 adam Exp $
+# $NetBSD: cargo-depends.mk,v 1.11 2026/12/06 16:09:49 wiz Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aho-corasick-1.1.4
@@ -206,6 +206,9 @@ CARGO_CRATE_DEPENDS+=	tar-framing-0.0.18
 CARGO_CRATE_DEPENDS+=	temp-env-0.3.6
 CARGO_CRATE_DEPENDS+=	tempfile-3.27.0
 CARGO_CRATE_DEPENDS+=	terminal_size-0.4.4
+CARGO_CRATE_DEPENDS+=	test-case-3.4.0
+CARGO_CRATE_DEPENDS+=	test-case-core-3.4.0
+CARGO_CRATE_DEPENDS+=	test-case-macros-3.4.0
 CARGO_CRATE_DEPENDS+=	textwrap-0.16.4
 CARGO_CRATE_DEPENDS+=	thiserror-2.0.21
 CARGO_CRATE_DEPENDS+=	thiserror-impl-2.0.21

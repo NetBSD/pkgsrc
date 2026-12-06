@@ -1,8 +1,8 @@
-# $NetBSD: Makefile.common,v 1.55 2026/12/02 06:14:55 adam Exp $
+# $NetBSD: Makefile.common,v 1.56 2026/12/06 16:09:48 wiz Exp $
 # used by devel/py-uv/Makefile
 # used by devel/py-uv-build/Makefile
 
-UV_VERSION=	0.13.12
+UV_VERSION=	0.13.13
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/astral-sh/uv
