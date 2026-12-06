@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8772 2026/12/06 14:23:47 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.8773 2026/12/06 14:26:54 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12931,3 +12931,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/libvips to 8.19.0 [wiz 2026-12-06]
 	Updated print/qpdf to 12.4.3 [wiz 2026-12-06]
 	Updated lang/jpm to 1.2.0 [ktnb 2026-12-06]
+	Updated security/gnupg2 to 2.5.24nb3 [wiz 2026-12-06]
