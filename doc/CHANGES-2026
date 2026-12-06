@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8760 2026/12/06 09:26:53 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8761 2026/12/06 09:39:01 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12917,3 +12917,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/mozilla-rootcerts-openssl to 2.28 [wiz 2026-12-06]
 	Updated security/py-pem to 26.1.0 [adam 2026-12-06]
 	Updated print/py-pikepdf to 10.18.4 [adam 2026-12-06]
+	Updated www/py-jwcrypto to 1.6.3 [adam 2026-12-06]
+	Updated misc/py-narwhals to 2.30.0 [adam 2026-12-06]
