@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.123 2026/12/02 05:57:06 adam Exp $
+$NetBSD: distinfo,v 1.124 2026/12/06 15:07:16 wiz Exp $
 
 BLAKE2s (asn1-0.25.1.crate) = 0a8ff4cf902a2788018e28cf04f6268de77fc78caed75822c2730777ad279277
 SHA512 (asn1-0.25.1.crate) = a99a9d7ac6c985462659e781de514d01819dea4765cb9894d7e3be2fccf38db0ab30c62e191c0bae7b29454db4e1b4710391d5a93f89e36c38141ecf85bda2ee
@@ -18,9 +18,9 @@ Size (cc-1.12.0.crate) = 152352 bytes
 BLAKE2s (cfg-if-1.0.5.crate) = b88e642ec80ee71b56c9a3f6e357e728005b5b3015a48ceb9a76cfd953a0b74e
 SHA512 (cfg-if-1.0.5.crate) = 5f93906e4703366f5b064f44c5d834cd402240a7b48cd8f72a40bf198430501f5939507c8ec5235affbdb5004ab6fd13a5680f7716544c6ecc6ae9c19512d75d
 Size (cfg-if-1.0.5.crate) = 9578 bytes
-BLAKE2s (cryptography-51.0.0.tar.gz) = d8a79310c3fc4bda1cb21ef61ea9e6e5d0714e4ad5d148bdd6ed2be38260dc78
-SHA512 (cryptography-51.0.0.tar.gz) = bc8795208224d4e7461451c91b0a64e1d69416875a565bb111e7b47eedafd06dcca9de303f3566e84b4666362dbdc70686416db6f0689bd7b67602894c880f78
-Size (cryptography-51.0.0.tar.gz) = 908851 bytes
+BLAKE2s (cryptography-51.0.1.tar.gz) = 88ff972d9d5da058adf0cfe336e7e6bc6cfaac86993f9e4525e53c78d75d4b3d
+SHA512 (cryptography-51.0.1.tar.gz) = 170ddcd3e31995203f71f6cc21adf8dbe251e9dd89d70ea823e90951af689181afbb980a0b4fa43b91c9bf29a7c79c5c87beed0fa691f893b104ca0d9c1d0bfd
+Size (cryptography-51.0.1.tar.gz) = 909613 bytes
 BLAKE2s (find-msvc-tools-0.1.16.crate) = eb96c32b70e50bbbda1b0afb85692dd36159f9e1b971f873b2c88692baea6edb
 SHA512 (find-msvc-tools-0.1.16.crate) = df51ba4b23e387e78c2421d69fff646035129c574d9fc9279a6e35de755c40e91e0a5477d4c6c4a09a29bd1e76b41c9e65b35a7e76e69fbadc3a9a8ae1557a77
 Size (find-msvc-tools-0.1.16.crate) = 32810 bytes
