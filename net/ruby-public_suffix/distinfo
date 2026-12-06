@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2026/03/13 16:57:58 tsutsui Exp $
+$NetBSD: distinfo,v 1.24 2026/12/06 05:34:19 tsutsui Exp $
 
-BLAKE2s (public_suffix-7.0.5.gem) = 96aa7061b4976d1baf358e53446c552bb40adf39a9ae9ba62c47d0300b213fbf
-SHA512 (public_suffix-7.0.5.gem) = 25361f79bfd15b864ce5aef2f505328d959716517d11d589b6cd46ca687ada129c50056bc483ea6866d03b118a29601e81517e2ee37e7705d9495faf59842113
-Size (public_suffix-7.0.5.gem) = 108544 bytes
+BLAKE2s (public_suffix-7.1.0.gem) = f3209903c69e769bd3e969ef0100bde2d0c75bd1c949c6acbdb4265334e19bb3
+SHA512 (public_suffix-7.1.0.gem) = 4a0df6efa16623ae14ea489b1d8a148a30c24c7301850f72a81e0a0755dea1d570bfe3e1f758161e8ca95cb16022b4f1f0f69c229f883df3f7f59ff90e3009c0
+Size (public_suffix-7.1.0.gem) = 113152 bytes

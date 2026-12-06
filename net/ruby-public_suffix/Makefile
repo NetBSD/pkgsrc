@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/03/13 16:57:58 tsutsui Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/06 05:34:19 tsutsui Exp $
 
-DISTNAME=	public_suffix-7.0.5
+DISTNAME=	public_suffix-7.1.0
 CATEGORIES=	net
 
 MAINTAINER=	tsutsui@NetBSD.org
