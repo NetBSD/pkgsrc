@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/11/24 17:27:25 adam Exp $
+$NetBSD: distinfo,v 1.15 2026/12/06 09:36:48 adam Exp $
 
-BLAKE2s (jwcrypto-1.6.2.tar.gz) = 5f03555a6b144731c9df9871e23acd7d65806d0e6d434966ab6552af855f985a
-SHA512 (jwcrypto-1.6.2.tar.gz) = e7847a4f5d901b3a87a30f536c01f9e6450e6ddc372e1d940a72c909c91532c13c290564781c8b5149a605d0b797ae69abbf991db6a5118996dda0f615dee1b0
-Size (jwcrypto-1.6.2.tar.gz) = 120335 bytes
+BLAKE2s (jwcrypto-1.6.3.tar.gz) = 5be117b98d2ba36b497baa722d4ea8f014720bdc4253d51b178d4f5fb7bfe119
+SHA512 (jwcrypto-1.6.3.tar.gz) = 70d7af64a5227b88543347eae56b4cb9acdb5612f669d4096a33583891fad9116863ef03be7e6b23ac361a003bb759b09355b91b1a557546c11c67f421aadcfe
+Size (jwcrypto-1.6.3.tar.gz) = 121372 bytes
