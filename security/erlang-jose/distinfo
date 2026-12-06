@@ -1,5 +1,9 @@
-$NetBSD: distinfo,v 1.10 2026/02/15 18:21:05 gdt Exp $
+$NetBSD: distinfo,v 1.11 2026/12/06 08:21:30 wiz Exp $
 
 BLAKE2s (jose-1.11.12.tar.gz) = 1fbee3da80b294b6a59bc0a2587a5d77b1dd09fead5559adac856b8feb7eb65a
 SHA512 (jose-1.11.12.tar.gz) = a564edd6450939ac5228ce274035683bfffac0f5ee0d84648b8f13004b6993acc8319f61c27f4823757b265c0637142864f857d00acc1ef186afe2862e5eccc8
 Size (jose-1.11.12.tar.gz) = 310892 bytes
+SHA1 (patch-lib-jose-jwe.ex) = 788757b1d75dc774a9f5d43a34dc6ec670a155a3
+SHA1 (patch-lib-jose-jwk.ex) = c926ac75213f84900a10abb0f5601a37dffe97ac
+SHA1 (patch-lib-jose-jws.ex) = 80d97610e9b41d7ff27ec86a1cd23d8a86f14f98
+SHA1 (patch-lib-jose-jwt.ex) = 20f97d046c326300e023de6373f88090c445cd43
