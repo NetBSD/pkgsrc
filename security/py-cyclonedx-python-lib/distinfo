@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.57 2026/11/29 15:24:45 wiz Exp $
+$NetBSD: distinfo,v 1.58 2026/12/06 15:09:13 wiz Exp $
 
-BLAKE2s (cyclonedx_python_lib-11.13.0.tar.gz) = b2dd5aeba36bbf686b6e9489af46b0ad28946ef156a95bb7fb6a9d7a188d4f7a
-SHA512 (cyclonedx_python_lib-11.13.0.tar.gz) = 568cbee00dd17aebb9f7d76372f371765f061c9ba543985d003e2d769854346dbb3c7822162993f3f22967ce14b8c4fd361aba1993a99d0592d12d69c0dd69bd
-Size (cyclonedx_python_lib-11.13.0.tar.gz) = 1468611 bytes
+BLAKE2s (cyclonedx_python_lib-11.14.0.tar.gz) = 50b18b37097374f3f661e9087a505455e986be4833a2ec402be3dd59207b21a6
+SHA512 (cyclonedx_python_lib-11.14.0.tar.gz) = 4218d55fb351875b3ed35ff08b11560bbb3e550633143b73c735f56db960c808910943daf8b3ce8f8b25cb18afe6c6e2dab28ceec6763764f2121ba589431466
+Size (cyclonedx_python_lib-11.14.0.tar.gz) = 1469729 bytes
