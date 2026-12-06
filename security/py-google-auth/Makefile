@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.115 2026/11/22 19:32:21 wiz Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/06 15:23:13 wiz Exp $
 
-DISTNAME=	google_auth-2.63.1
+DISTNAME=	google_auth-2.63.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=g/google_auth/}
@@ -32,8 +32,8 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-urllib3>=0:../../www/py-urllib3
 
 USE_LANGUAGES=	# none
 
-# as of 2.62.2
-# 2070 passed, 2 skipped, 112 warnings
+# as of 2.63.3
+# 2321 passed, 2 skipped, 114 warnings
 .if make(test)
 ALLOW_NETWORK_ACCESS=	yes
 .endif

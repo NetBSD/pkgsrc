@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.107 2026/11/22 19:32:21 wiz Exp $
+$NetBSD: distinfo,v 1.108 2026/12/06 15:23:13 wiz Exp $
 
-BLAKE2s (google_auth-2.63.1.tar.gz) = f6be81da2ebfc188f00b425d6025d040b73055f2ef475a82bb91009f6ddd1c02
-SHA512 (google_auth-2.63.1.tar.gz) = 6e1515834472ccd466f1293a1474b7681a1433a30adb7a4dd82940cd0cdbb46a19d4469056b0ca936fce5575257ae3b758c46e43ba88c8bfe1e1e18ffe963821
-Size (google_auth-2.63.1.tar.gz) = 409098 bytes
+BLAKE2s (google_auth-2.63.3.tar.gz) = 7d89411ba0af774cd17e4bea319e00d15613bf519afe3e1f43a2d898fc9d2034
+SHA512 (google_auth-2.63.3.tar.gz) = cfd31a78383ab69a2e0e87304a2dec2ce972781d38520dc466f8c37e9e18159d59c7329e88b394f955cd9a750ee47c09868589f880674a2b20e537cc761fce40
+Size (google_auth-2.63.3.tar.gz) = 421543 bytes
