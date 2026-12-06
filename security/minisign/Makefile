@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2025/08/20 11:35:10 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/06 17:16:28 wiz Exp $
 
-DISTNAME=	minisign-0.11
+DISTNAME=	minisign-2.0.0
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jedisct1/}
 
@@ -10,8 +10,6 @@ COMMENT=	Dead simple tool to sign files and verify signatures
 LICENSE=	isc
 
 USE_TOOLS+=	pkg-config
-
-CMAKE_CONFIGURE_ARGS+=	-DCMAKE_POLICY_VERSION_MINIMUM=3.5
 
 .include "../../devel/cmake/build.mk"
 .include "../../security/libsodium/buildlink3.mk"

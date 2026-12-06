@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2023/03/03 07:44:02 fcambus Exp $
+$NetBSD: distinfo,v 1.7 2026/12/06 17:16:28 wiz Exp $
 
-BLAKE2s (minisign-0.11.tar.gz) = e6c662cfcd08bb1d6aec2a1546286cb85abeacc15987c7874973378c076258e9
-SHA512 (minisign-0.11.tar.gz) = a7445cb9646ae56fcba718f61f73486d5774d9cafe72ef051a3e60f94baf852b597261778bce50371ea5ee63395b0477bf1a33c7683fde32d003fab66029241f
-Size (minisign-0.11.tar.gz) = 18410 bytes
+BLAKE2s (minisign-2.0.0.tar.gz) = a33e7eeb2e403e068b93ac3ddf435486c3b268dd9b9e7c592574ef67bcbdbc84
+SHA512 (minisign-2.0.0.tar.gz) = deea529ae9e64b0f9982ca14775773b010f05bcc359f3d42cbc0a94d8bec0b092e409ba58a6e45946643c4561954f5d142128f1d11d05245cc4656dbc77476d2
+Size (minisign-2.0.0.tar.gz) = 34191 bytes
