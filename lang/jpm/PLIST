@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2022/12/21 13:13:36 wiz Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/06 14:23:31 ktnb Exp $
 bin/jpm
 lib/janet/.manifests/jpm.jdn
 lib/janet/jpm/cc.janet
@@ -13,5 +13,6 @@ lib/janet/jpm/init.janet
 lib/janet/jpm/make-config.janet
 lib/janet/jpm/pm.janet
 lib/janet/jpm/rules.janet
+lib/janet/jpm/scaffold.janet
 lib/janet/jpm/shutil.janet
 man/man1/jpm.1

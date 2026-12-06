@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2023/01/14 07:41:00 charlotte Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/06 14:23:31 ktnb Exp $
 
-DISTNAME=	jpm-1.1.0
+DISTNAME=	jpm-1.2.0
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GITHUB:=janet-lang/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
