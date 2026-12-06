@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/11/08 21:31:51 wiz Exp $
+$NetBSD: distinfo,v 1.2 2026/12/06 15:41:47 wiz Exp $
 
-BLAKE2s (opentelemetry_api-1.45.2.tar.gz) = 6e02bfd330b151da209af7dee5c98a54eb810f8d085567c3690841310097582e
-SHA512 (opentelemetry_api-1.45.2.tar.gz) = 4bd95ab4ea8b063fd83e68ec9435c77a8c0c6388c33b2a7cb757b1cf231f7855075c790ae4c7f5396f6a8dede569f1c8a321defaabb0ec0b0d0b785555684532
-Size (opentelemetry_api-1.45.2.tar.gz) = 73277 bytes
+BLAKE2s (opentelemetry_api-1.46.1.tar.gz) = 71dff73aa34a714acf3dbd5faaa9acc9e05911a10ecd651f63f57e7ed9e4f256
+SHA512 (opentelemetry_api-1.46.1.tar.gz) = a84b45226a812e84b37977d9f2cd3ca4927b278c720042e54dfc14133a6805807842cb165dfcebe3e4dd6680615f52849d656bf768241260027f051b36dcc794
+Size (opentelemetry_api-1.46.1.tar.gz) = 85301 bytes

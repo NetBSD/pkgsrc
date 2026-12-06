@@ -1,10 +1,7 @@
-@comment $NetBSD: PLIST,v 1.1 2026/11/08 21:31:51 wiz Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/06 15:41:47 wiz Exp $
 ${PYSITELIB}/opentelemetry/_logs/__init__.py
 ${PYSITELIB}/opentelemetry/_logs/__init__.pyc
 ${PYSITELIB}/opentelemetry/_logs/__init__.pyo
-${PYSITELIB}/opentelemetry/_logs/_internal/__init__.py
-${PYSITELIB}/opentelemetry/_logs/_internal/__init__.pyc
-${PYSITELIB}/opentelemetry/_logs/_internal/__init__.pyo
 ${PYSITELIB}/opentelemetry/_logs/py.typed
 ${PYSITELIB}/opentelemetry/_logs/severity/__init__.py
 ${PYSITELIB}/opentelemetry/_logs/severity/__init__.pyc
@@ -34,6 +31,13 @@ ${PYSITELIB}/opentelemetry/environment_variables/__init__.py
 ${PYSITELIB}/opentelemetry/environment_variables/__init__.pyc
 ${PYSITELIB}/opentelemetry/environment_variables/__init__.pyo
 ${PYSITELIB}/opentelemetry/environment_variables/py.typed
+${PYSITELIB}/opentelemetry/logs/__init__.py
+${PYSITELIB}/opentelemetry/logs/__init__.pyc
+${PYSITELIB}/opentelemetry/logs/__init__.pyo
+${PYSITELIB}/opentelemetry/logs/_internal/__init__.py
+${PYSITELIB}/opentelemetry/logs/_internal/__init__.pyc
+${PYSITELIB}/opentelemetry/logs/_internal/__init__.pyo
+${PYSITELIB}/opentelemetry/logs/py.typed
 ${PYSITELIB}/opentelemetry/metrics/__init__.py
 ${PYSITELIB}/opentelemetry/metrics/__init__.pyc
 ${PYSITELIB}/opentelemetry/metrics/__init__.pyo
@@ -78,12 +82,18 @@ ${PYSITELIB}/opentelemetry/trace/span.pyo
 ${PYSITELIB}/opentelemetry/trace/status.py
 ${PYSITELIB}/opentelemetry/trace/status.pyc
 ${PYSITELIB}/opentelemetry/trace/status.pyo
+${PYSITELIB}/opentelemetry/util/_compat.py
+${PYSITELIB}/opentelemetry/util/_compat.pyc
+${PYSITELIB}/opentelemetry/util/_compat.pyo
 ${PYSITELIB}/opentelemetry/util/_decorator.py
 ${PYSITELIB}/opentelemetry/util/_decorator.pyc
 ${PYSITELIB}/opentelemetry/util/_decorator.pyo
 ${PYSITELIB}/opentelemetry/util/_importlib_metadata.py
 ${PYSITELIB}/opentelemetry/util/_importlib_metadata.pyc
 ${PYSITELIB}/opentelemetry/util/_importlib_metadata.pyo
+${PYSITELIB}/opentelemetry/util/_kwargs.py
+${PYSITELIB}/opentelemetry/util/_kwargs.pyc
+${PYSITELIB}/opentelemetry/util/_kwargs.pyo
 ${PYSITELIB}/opentelemetry/util/_once.py
 ${PYSITELIB}/opentelemetry/util/_once.pyc
 ${PYSITELIB}/opentelemetry/util/_once.pyo
