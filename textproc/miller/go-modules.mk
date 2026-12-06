@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.5 2026/11/28 19:47:11 drixter Exp $
+# $NetBSD: go-modules.mk,v 1.6 2026/12/06 05:21:24 drixter Exp $
 
 GO_MODULE_FILES+=	github.com/!proton!mail/go-crypto/@v/v1.5.2.mod
 GO_MODULE_FILES+=	github.com/!proton!mail/go-crypto/@v/v1.5.2.zip
@@ -36,8 +36,8 @@ GO_MODULE_FILES+=	github.com/lestrrat-go/strftime/@v/v1.2.1.mod
 GO_MODULE_FILES+=	github.com/lestrrat-go/strftime/@v/v1.2.1.zip
 GO_MODULE_FILES+=	github.com/mattn/go-isatty/@v/v0.0.24.mod
 GO_MODULE_FILES+=	github.com/mattn/go-isatty/@v/v0.0.24.zip
-GO_MODULE_FILES+=	github.com/modelcontextprotocol/go-sdk/@v/v1.8.0.mod
-GO_MODULE_FILES+=	github.com/modelcontextprotocol/go-sdk/@v/v1.8.0.zip
+GO_MODULE_FILES+=	github.com/modelcontextprotocol/go-sdk/@v/v1.9.0.mod
+GO_MODULE_FILES+=	github.com/modelcontextprotocol/go-sdk/@v/v1.9.0.zip
 GO_MODULE_FILES+=	github.com/nine-lives-later/go-windows-terminal-sequences/@v/v1.0.4.mod
 GO_MODULE_FILES+=	github.com/nine-lives-later/go-windows-terminal-sequences/@v/v1.0.4.zip
 GO_MODULE_FILES+=	github.com/pkg/profile/@v/v1.7.0.mod

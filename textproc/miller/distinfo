@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.30 2026/11/28 19:47:11 drixter Exp $
+$NetBSD: distinfo,v 1.31 2026/12/06 05:21:24 drixter Exp $
 
 BLAKE2s (github.com__proton_mail_go-crypto_@v_v1.5.2.mod) = ed29f8b57d5f55f971d0c70e977cb32ecb22a17f6a9582d5e00e979476e00e78
 SHA512 (github.com__proton_mail_go-crypto_@v_v1.5.2.mod) = 2e03de625f47bd7321a03860adc929ba2b9226c4c78dde889655b644e872de37fcc72fe10d5427e50ff372bbbdaef24d60fd771eaf857a9311c25412c9a2cced
@@ -108,12 +108,12 @@ Size (github.com_mattn_go-isatty_@v_v0.0.24.mod) = 77 bytes
 BLAKE2s (github.com_mattn_go-isatty_@v_v0.0.24.zip) = 7dd161f7ac213b571937b5e10411578d71ea7e24d7aaf29b16cd389721a90d6e
 SHA512 (github.com_mattn_go-isatty_@v_v0.0.24.zip) = 0624471c074a321294b098c6f1f60c01f7da5f6f7b14487c66eb5cbf7462db022ddfb6732ea824da52e30e3868314ccbfe66f9c264c17b40cb25d43a469bf8e4
 Size (github.com_mattn_go-isatty_@v_v0.0.24.zip) = 9195 bytes
-BLAKE2s (github.com_modelcontextprotocol_go-sdk_@v_v1.8.0.mod) = 284ad7eb95d181034c0dd0fe15055e8452311ca10e49b278fff559c1be6d89a5
-SHA512 (github.com_modelcontextprotocol_go-sdk_@v_v1.8.0.mod) = 59a9846b83db5aa77f5a20f9e738622796586ff1c9f3345285dc94f757c36ee6c586865f2092d78e6ad9bd755f4438973117a1ba5f8f384cf102845ff2fdc5e6
-Size (github.com_modelcontextprotocol_go-sdk_@v_v1.8.0.mod) = 480 bytes
-BLAKE2s (github.com_modelcontextprotocol_go-sdk_@v_v1.8.0.zip) = de6f8f8a38b540f190c3d3ad5157a747c3138145744dc0ca0ab1c30ebf631eea
-SHA512 (github.com_modelcontextprotocol_go-sdk_@v_v1.8.0.zip) = 57a8daaf0cc6fdaf1d2be5581bd7acb7a5c0a72e2c405cb21f5bf31df7d5af281c32b2165f90559cf1d0064da9afef7a312440cbb6d6732c84faa82c92afd759
-Size (github.com_modelcontextprotocol_go-sdk_@v_v1.8.0.zip) = 691186 bytes
+BLAKE2s (github.com_modelcontextprotocol_go-sdk_@v_v1.9.0.mod) = 284ad7eb95d181034c0dd0fe15055e8452311ca10e49b278fff559c1be6d89a5
+SHA512 (github.com_modelcontextprotocol_go-sdk_@v_v1.9.0.mod) = 59a9846b83db5aa77f5a20f9e738622796586ff1c9f3345285dc94f757c36ee6c586865f2092d78e6ad9bd755f4438973117a1ba5f8f384cf102845ff2fdc5e6
+Size (github.com_modelcontextprotocol_go-sdk_@v_v1.9.0.mod) = 480 bytes
+BLAKE2s (github.com_modelcontextprotocol_go-sdk_@v_v1.9.0.zip) = 3e951e224900fc7f15e5833b00ad0e6a458d6125eef10126035c9ab6a0b16d90
+SHA512 (github.com_modelcontextprotocol_go-sdk_@v_v1.9.0.zip) = 654f9f8b417aa431cf6993e79084ac9255f7072d1610e0ced7c53d58fe88819e9c0b98edf7143154b8b6e9fad2b51bb3ed023a29ca975882b7b427f4c2d69b07
+Size (github.com_modelcontextprotocol_go-sdk_@v_v1.9.0.zip) = 816901 bytes
 BLAKE2s (github.com_nine-lives-later_go-windows-terminal-sequences_@v_v1.0.4.mod) = ed60cfccb40df1f6f49a9b2e5f0cf8af049893ca3355c5ef4fa607804dbbeacc
 SHA512 (github.com_nine-lives-later_go-windows-terminal-sequences_@v_v1.0.4.mod) = 38668cffed71f990cb4f54a2ea95f6b1ca9f34d36027f59d14ce847fb185d752de49b2cdbe2a22b7e19f77c28055f07238c41d192ec40beda6ea25eb569a050e
 Size (github.com_nine-lives-later_go-windows-terminal-sequences_@v_v1.0.4.mod) = 65 bytes
@@ -243,9 +243,9 @@ Size (gopkg.in_yaml.v3_@v_v3.0.0-20200313102051-9f266ea9e77c.mod) = 95 bytes
 BLAKE2s (gopkg.in_yaml.v3_@v_v3.0.1.mod) = 17da54ba1894b4653d4c1ab1ae6e9fe03928a96c69cdc8db6b6ea9e34d673991
 SHA512 (gopkg.in_yaml.v3_@v_v3.0.1.mod) = 307ca9123efc577ca04828996ee9d8edbb51794ccb4b8d9f169ba689e7276aa5f6ae106a04b22b7fab853ffacfebcbf74468b64eaefd57445864c1fbc77fad9d
 Size (gopkg.in_yaml.v3_@v_v3.0.1.mod) = 95 bytes
-BLAKE2s (miller-6.23.1.tar.gz) = c56b0d892895715e10ac1858605313fc7ac7032334894013ca0b5a9d34c00768
-SHA512 (miller-6.23.1.tar.gz) = 8dc0cd2c9a9623c1662d6acdb657d1f300d83479be6a11ba0c0ae0fb55b319369c6d9cd918eda6f4fdd93704c7867e546f5273f0bcd915a4ff959b9b86911d11
-Size (miller-6.23.1.tar.gz) = 12693345 bytes
+BLAKE2s (miller-6.24.0.tar.gz) = abd6e9367d606c62321000c79d323179d501d216eeff95a6e1db2a2cd1f687e9
+SHA512 (miller-6.24.0.tar.gz) = ddba36f62259ebff1f7081668a61e874cea9f042e48c720ef9745ee444df6ddfdb47e900bc12b5db9da951b30b3d54ad590197c9960458f3390fd3f2260a9daa
+Size (miller-6.24.0.tar.gz) = 12712831 bytes
 BLAKE2s (pault.ag_go_debian_@v_v0.21.4.mod) = c49b05b6e1fffbd5b7d988cb06ae3683fc1d053ef821dfd1d0ee705b5356788e
 SHA512 (pault.ag_go_debian_@v_v0.21.4.mod) = a876610b5d22de7724f6012d96dd0b74c4dd55138f52f80a383bf74a95dcc092ff68696a2cac228a84827fcd01c52dbabc302e8edf75a2c38f2756e6abf460c4
 Size (pault.ag_go_debian_@v_v0.21.4.mod) = 384 bytes
