@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8804 2026/12/06 16:21:45 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.8805 2026/12/06 16:39:07 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12963,3 +12963,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-snowballstemmer to 3.2.1 [wiz 2026-12-06]
 	Updated sysutils/py-Glances to 4.5.10 [wiz 2026-12-06]
 	Updated lang/chibi-scheme to 0.12.0 [ktnb 2026-12-06]
+	Updated net/ttl to 0.27.1 [pin 2026-12-06]
