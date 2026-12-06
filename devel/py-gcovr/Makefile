@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/10/29 16:38:13 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/06 11:22:02 adam Exp $
 
-DISTNAME=	gcovr-8.8
+DISTNAME=	gcovr-8.9
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=g/gcovr/}
