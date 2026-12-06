@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.38 2026/11/29 16:20:07 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/06 09:25:19 adam Exp $
 
-DISTNAME=	pikepdf-10.18.3
+DISTNAME=	pikepdf-10.18.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	print python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pikepdf/}
@@ -35,7 +35,7 @@ PYTHON_VERSIONS_INCOMPATIBLE=	311
 .include "../../lang/python/pyversion.mk"
 
 .if ${PYTHON_VERSION} >= 314
-SONAME=		abi3.so
+SONAME=		abi3t.so
 .else
 SONAME=		so
 .endif
