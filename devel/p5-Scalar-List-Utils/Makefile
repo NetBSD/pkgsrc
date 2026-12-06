@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.65 2026/07/16 19:03:16 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/06 07:14:47 wiz Exp $
 
-DISTNAME=	Scalar-List-Utils-1.70
+DISTNAME=	Scalar-List-Utils-1.71
 PKGNAME=	p5-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	devel misc perl5
-MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=Scalar/}
+MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=../../authors/id/P/PE/PEVANS/}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://metacpan.org/release/Scalar-List-Utils
