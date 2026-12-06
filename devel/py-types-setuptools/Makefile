@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.74 2026/11/25 17:00:47 adam Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/06 11:23:00 adam Exp $
 
-DISTNAME=	types_setuptools-84.2.0.20261122
+DISTNAME=	types_setuptools-84.2.0.20261204
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/types-setuptools/}
