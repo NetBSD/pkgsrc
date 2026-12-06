@@ -1,4 +1,4 @@
-$NetBSD: patch-avidemux_ADM__userInterfaces_ADM__GTK_ADM__toolkit__gtk_jogshuttle.c,v 1.1 2012/07/03 17:38:31 joerg Exp $
+$NetBSD: patch-avidemux_ADM__userInterfaces_ADM__GTK_ADM__toolkit__gtk_jogshuttle.c,v 1.2 2026/12/06 07:58:11 wiz Exp $
 
 --- avidemux/ADM_userInterfaces/ADM_GTK/ADM_toolkit_gtk/jogshuttle.c.orig	2012-07-03 12:04:00.000000000 +0000
 +++ avidemux/ADM_userInterfaces/ADM_GTK/ADM_toolkit_gtk/jogshuttle.c
@@ -11,6 +11,15 @@ $NetBSD: patch-avidemux_ADM__userInterfaces_ADM__GTK_ADM__toolkit__gtk_jogshuttl
  
  	region = gdk_drawable_get_clip_region (widget->window);
  	gdk_window_invalidate_region (widget->window, region, TRUE);
+@@ -121,7 +121,7 @@
+ 	return FALSE;
+ }
+ 
+-static emit_value_changed_signal (JogShuttle *wheel)
++static void emit_value_changed_signal (JogShuttle *wheel)
+ {
+ 	g_signal_emit (wheel, jog_shuttle_signals[VALUE_CHANGED], 0);
+ }
 @@ -144,15 +144,16 @@ jog_shuttle_motion_notify (GtkWidget *wh
  	priv->offset = event->x - priv->start;
  	priv->start = event->x;

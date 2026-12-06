@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.27 2021/10/26 11:00:58 nia Exp $
+$NetBSD: distinfo,v 1.28 2026/12/06 07:58:11 wiz Exp $
 
 BLAKE2s (avidemux_2.5.4.tar.gz) = d2347e775845b22c72a423a93547fbfab57e0c2444902ba26d165f7fe7bf9694
 SHA512 (avidemux_2.5.4.tar.gz) = 9cee138e20269c219d9477c36da4a56097219826d8a1a20d921d6ab5e16bff80dbfac687ab4b68d8b3832252360856b2d05ee83a7d6f073305631cd79a7f1883
@@ -15,7 +15,7 @@ SHA1 (patch-avidemux_ADM__core_include_ADM__mangle.h) = 54d580839fb5c1007379692e
 SHA1 (patch-avidemux_ADM__inputs_ADM__h263_ADM__h263.cpp) = 1740fb04b5aa2a6ffa33827f336442ecdcf91e34
 SHA1 (patch-avidemux_ADM__inputs_ADM__ogm_ADM__ogmAudio.cpp) = 639802f8e4d9031706fdf88f4a545959e967d54e
 SHA1 (patch-avidemux_ADM__outputs_oplug__ogm_op__ogsave.cpp) = 8e3d0d0d824e5afb0450a5edf9c41f20e13c777e
-SHA1 (patch-avidemux_ADM__userInterfaces_ADM__GTK_ADM__toolkit__gtk_jogshuttle.c) = d9fb28f3db0978cff3e90746aa9efcef0084daa3
+SHA1 (patch-avidemux_ADM__userInterfaces_ADM__GTK_ADM__toolkit__gtk_jogshuttle.c) = b2d0d7cdba851296baa05f4272c8d340b86596a9
 SHA1 (patch-avidemux_ADM__userInterfaces_ADM__commonUI_DIA__bitrateHisto.cpp) = adddbcfe6c0e1893afc91e38266b5924b2af83ba
 SHA1 (patch-avidemux_ADM_core_src_ADM_cpuCap.cpp) = c344cf9707c2e8dc9f03b6379f749997bf01b22b
 SHA1 (patch-avidemux_ADM_core_src_ADM_crashdump.cpp) = cdbd0419a100601b0c8f125228b2e3bf1c42fd14
@@ -25,6 +25,8 @@ SHA1 (patch-avidemux_gtk__gui.cpp) = b822944f236ff7e9fedab89ec1523cdcf28f0a3a
 SHA1 (patch-avidemux_gui__navigate.cpp) = f57df69cbf571f22e239af2db499debe8aac1a24
 SHA1 (patch-ax) = 09d676d910dfcccb30b4f73d1a935647492c259a
 SHA1 (patch-cmake_admCheckMiscLibs.cmake) = 2ece918805b2561f2ec47510265aed6352433c42
+SHA1 (patch-cmake_admFFmpegBuild.cmake) = 0d93cde7f47fab8b38cd280ca95d425e95f3b222
+SHA1 (patch-cmake_admFFmpegMake.cmake) = b282282615d47885239a5e234aa216ea779470ec
 SHA1 (patch-cmake_admFFmpegPrepareTar.cmake) = 690039fb2a74f628c905200a5e767da2904f2df3
 SHA1 (patch-db) = f4fd01633de4dc459286158f15d4bc0233b5ca61
 SHA1 (patch-plugins_ADM_audioDevices_Oss_ADM_deviceoss.cpp) = a208e06b9ec8ef11c0a341a9a3bada4ee9380888

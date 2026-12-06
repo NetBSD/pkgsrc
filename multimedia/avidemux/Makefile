@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.168 2026/11/11 11:54:45 wiz Exp $
+# $NetBSD: Makefile,v 1.169 2026/12/06 07:58:11 wiz Exp $
 
 DISTNAME=	avidemux_2.5.4
 PKGNAME=	${DISTNAME:S/_/-/}
@@ -16,7 +16,7 @@ TOOL_DEPENDS+=	yasm-[0-9]*:../../devel/yasm
 USE_LANGUAGES=		c c++
 USE_LIBTOOL=		yes
 USE_PKGLOCALEDIR=	yes
-USE_TOOLS+=		gmake msgfmt pkg-config
+USE_TOOLS+=		gmake msgfmt patch pkg-config
 
 # Fails with C++14 default language.
 FORCE_CXX_STD=		c++03
