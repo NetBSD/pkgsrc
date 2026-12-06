@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8776 2026/12/06 14:39:05 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8777 2026/12/06 14:46:05 kikadf Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12935,3 +12935,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/rumdl to 0.3.11 [wiz 2026-12-06]
 	Added devel/ocicl version 2.21.0 [ktnb 2026-12-06]
 	Updated textproc/utf8-cpp to 5.0.1 [wiz 2026-12-06]
+	Updated www/chromium to 158.0.8127.107 [kikadf 2026-12-06]
