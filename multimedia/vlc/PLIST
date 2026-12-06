@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.80 2026/09/26 08:10:55 ryoon Exp $
+@comment $NetBSD: PLIST,v 1.81 2026/12/06 07:30:54 vins Exp $
 bin/cvlc
 ${PLIST.qt5}bin/qvlc
 bin/rvlc
@@ -215,6 +215,7 @@ lib/vlc/plugins/audio_output/libamem_plugin.la
 ${PLIST.jack}lib/vlc/plugins/audio_output/libjack_plugin.la
 ${PLIST.oss}lib/vlc/plugins/audio_output/liboss_plugin.la
 ${PLIST.pulseaudio}lib/vlc/plugins/audio_output/libpulse_plugin.la
+${PLIST.sndio}lib/vlc/plugins/audio_output/libsndio_plugin.la
 lib/vlc/plugins/codec/libadpcm_plugin.la
 lib/vlc/plugins/codec/libaes3_plugin.la
 lib/vlc/plugins/codec/libaraw_plugin.la

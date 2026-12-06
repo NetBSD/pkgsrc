@@ -1,8 +1,8 @@
-# $NetBSD: options.mk,v 1.43 2026/11/25 14:42:17 wiz Exp $
+# $NetBSD: options.mk,v 1.44 2026/12/06 07:30:54 vins Exp $
 
 PKG_OPTIONS_VAR=		PKG_OPTIONS.vlc
 PKG_SUPPORTED_OPTIONS=		alsa avahi dbus debug dts jack pulseaudio
-PKG_SUPPORTED_OPTIONS+=		vlc-skins qt5 x11
+PKG_SUPPORTED_OPTIONS+=		sndio vlc-skins qt5 x11
 PKG_SUGGESTED_OPTIONS=		dbus qt5
 PKG_SUGGESTED_OPTIONS.Linux+=	alsa
 
@@ -66,6 +66,17 @@ CONFIGURE_ARGS+=	--enable-pulse
 PLIST.pulseaudio=	yes
 .else
 CONFIGURE_ARGS+=	--disable-pulse
+.endif
+
+## SNDIO support
+
+PLIST_VARS+=		sndio
+.if !empty(PKG_OPTIONS:Msndio)
+CONFIGURE_ARGS+=	--enable-sndio
+.include "../../audio/sndio/buildlink3.mk"
+PLIST.sndio=		yes
+.else
+CONFIGURE_ARGS+=	--disable-sndio
 .endif
 
 ## Jack Audio Connection Kit support
