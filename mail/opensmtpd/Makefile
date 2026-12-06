@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.38 2026/11/28 16:49:06 vins Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/06 22:52:18 tm Exp $
 
 VERSION=	7.9.0p0
 DISTNAME=	opensmtpd-${VERSION}
@@ -35,7 +35,7 @@ PKG_GROUPS=		_smtpd _smtpq
 PKG_USERS=		_smtpd:_smtpd _smtpq:_smtpq
 PKG_GECOS._smtpd=	OpenSMTPD Daemon
 PKG_GECOS._smtpq=	OpenSMTPD Queue
-.for id in _smptd _smtpq
+.for id in _smtpd _smtpq
 PKG_HOME.${id}=		${SMTPD_HOME}
 PKG_SHELL.${id}=	${NOLOGIN}
 .endfor
