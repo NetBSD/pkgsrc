@@ -1,8 +1,10 @@
-$NetBSD: patch-build_linux_unbundle_libvpx.gn,v 1.1 2026/11/19 19:45:51 kikadf Exp $
+$NetBSD: patch-build_linux_unbundle_libvpx.gn,v 1.2 2026/12/06 14:42:49 kikadf Exp $
 
-* Fix build with system libvpx
+* Part of patchset to build chromium on NetBSD
+* Based on OpenBSD's chromium patches, and
+  pkgsrc's qt5-qtwebengine patches
 
---- build/linux/unbundle/libvpx.gn.orig	2026-11-19 15:00:18.483831989 +0000
+--- build/linux/unbundle/libvpx.gn.orig	2026-11-30 23:13:45.000000000 +0000
 +++ build/linux/unbundle/libvpx.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be

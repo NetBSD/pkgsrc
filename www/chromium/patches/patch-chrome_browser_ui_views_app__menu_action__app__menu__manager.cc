@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_views_app__menu_action__app__menu__manager.cc,v 1.1 2026/11/19 19:45:55 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_app__menu_action__app__menu__manager.cc,v 1.2 2026/12/06 14:42:52 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/app_menu/action_app_menu_manager.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/ui/views/app_menu/action_app_menu_manager.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/ui/views/app_menu/action_app_menu_manager.cc
 @@ -40,7 +40,7 @@
  #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_ui_views_app__menu_action__app__menu__manager.cc,v
  #include "chrome/browser/global_features.h"
  #include "chrome/browser/lifetime/scheduled_restart_manager.h"
  #endif
-@@ -552,7 +552,7 @@ void ActionAppMenuManager::AddNotificati
+@@ -567,7 +567,7 @@ void ActionAppMenuManager::AddNotificati
                  kActionUpgradeDialog,
                  {.minor_text =
                       AppMenuModel::GetUpgradeDialogSubstringText()})) {

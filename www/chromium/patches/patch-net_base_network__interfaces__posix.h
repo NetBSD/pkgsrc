@@ -1,10 +1,10 @@
-$NetBSD: patch-net_base_network__interfaces__posix.h,v 1.33 2026/11/19 19:46:03 kikadf Exp $
+$NetBSD: patch-net_base_network__interfaces__posix.h,v 1.34 2026/12/06 14:42:59 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- net/base/network_interfaces_posix.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- net/base/network_interfaces_posix.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ net/base/network_interfaces_posix.h
 @@ -8,6 +8,8 @@
  // This file provides some basic functionality shared between

@@ -1,0 +1,25 @@
+$NetBSD: patch-third__party_libaom_libaom__srcs.gni,v 1.1 2026/12/06 14:43:02 kikadf Exp $
+
+* Part of patchset to build chromium on NetBSD
+* Based on OpenBSD's chromium patches, and
+  pkgsrc's qt5-qtwebengine patches
+
+--- third_party/libaom/libaom_srcs.gni.orig	2026-11-30 23:13:45.000000000 +0000
++++ third_party/libaom/libaom_srcs.gni
+@@ -211,6 +211,7 @@ aom_av1_encoder_intrin_sse2 = [
+   "//third_party/libaom/source/libaom/av1/encoder/x86/av1_quantize_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/encodetxb_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/error_intrin_sse2.c",
++  "//third_party/libaom/source/libaom/av1/encoder/x86/intra_mode_search_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/model_rd_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/reconinter_enc_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/wedge_utils_sse2.c",
+@@ -366,8 +367,6 @@ aom_av1_encoder_sources = [
+   "//third_party/libaom/source/libaom/third_party/fastfeat/fast.h",
+   "//third_party/libaom/source/libaom/third_party/fastfeat/fast_9.c",
+   "//third_party/libaom/source/libaom/third_party/fastfeat/nonmax.c",
+-  "//third_party/libaom/source/libaom/third_party/vector/vector.c",
+-  "//third_party/libaom/source/libaom/third_party/vector/vector.h",
+ ]
+ 
+ aom_av1_rc_sources = [

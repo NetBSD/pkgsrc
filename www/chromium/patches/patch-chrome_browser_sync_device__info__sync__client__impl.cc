@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_sync_device__info__sync__client__impl.cc,v 1.33 2026/11/19 19:45:54 kikadf Exp $
+$NetBSD: patch-chrome_browser_sync_device__info__sync__client__impl.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/sync/device_info_sync_client_impl.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/sync/device_info_sync_client_impl.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/sync/device_info_sync_client_impl.cc
 @@ -40,7 +40,7 @@ DeviceInfoSyncClientImpl::~DeviceInfoSyn
  std::string DeviceInfoSyncClientImpl::GetSigninScopedDeviceId() const {

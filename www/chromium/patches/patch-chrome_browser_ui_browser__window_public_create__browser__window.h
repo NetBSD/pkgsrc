@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_browser__window_public_create__browser__window.h,v 1.8 2026/11/19 19:45:55 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_browser__window_public_create__browser__window.h,v 1.9 2026/12/06 14:42:51 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/browser_window/public/create_browser_window.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/ui/browser_window/public/create_browser_window.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/ui/browser_window/public/create_browser_window.h
 @@ -185,7 +185,7 @@ struct BrowserWindowCreateParams {
    std::optional<int64_t> display_id;

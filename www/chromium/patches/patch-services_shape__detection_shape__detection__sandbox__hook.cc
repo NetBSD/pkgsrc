@@ -1,10 +1,10 @@
-$NetBSD: patch-services_shape__detection_shape__detection__sandbox__hook.cc,v 1.29 2026/11/19 19:46:06 kikadf Exp $
+$NetBSD: patch-services_shape__detection_shape__detection__sandbox__hook.cc,v 1.30 2026/12/06 14:43:01 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/shape_detection/shape_detection_sandbox_hook.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- services/shape_detection/shape_detection_sandbox_hook.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ services/shape_detection/shape_detection_sandbox_hook.cc
 @@ -32,8 +32,10 @@ bool ShapeDetectionPreSandboxHook(
      DVLOG(1) << "Successfully opened Chrome Shape Detection shared library.";

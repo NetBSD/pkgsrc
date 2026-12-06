@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_desktop__session.cc,v 1.7 2026/11/19 19:46:05 kikadf Exp $
+$NetBSD: patch-remoting_host_desktop__session.cc,v 1.8 2026/12/06 14:42:59 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/desktop_session.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- remoting/host/desktop_session.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ remoting/host/desktop_session.cc
 @@ -23,7 +23,7 @@ void DesktopSession::SetReceiver(
    if (receiver.is_valid()) {

@@ -1,10 +1,10 @@
-$NetBSD: patch-services_device_usb_usb__device__handle__usbfs.cc,v 1.32 2026/11/19 19:46:05 kikadf Exp $
+$NetBSD: patch-services_device_usb_usb__device__handle__usbfs.cc,v 1.33 2026/12/06 14:43:00 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/usb/usb_device_handle_usbfs.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- services/device/usb/usb_device_handle_usbfs.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ services/device/usb/usb_device_handle_usbfs.cc
 @@ -35,7 +35,7 @@
  #include "chromeos/dbus/permission_broker/permission_broker_client.h"

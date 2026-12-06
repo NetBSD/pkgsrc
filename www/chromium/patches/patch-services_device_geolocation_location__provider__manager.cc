@@ -1,10 +1,10 @@
-$NetBSD: patch-services_device_geolocation_location__provider__manager.cc,v 1.33 2026/11/19 19:46:05 kikadf Exp $
+$NetBSD: patch-services_device_geolocation_location__provider__manager.cc,v 1.34 2026/12/06 14:43:00 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/geolocation/location_provider_manager.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- services/device/geolocation/location_provider_manager.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ services/device/geolocation/location_provider_manager.cc
 @@ -392,7 +392,7 @@ LocationProviderManager::NewSystemLocati
    return device::NewSystemLocationProvider(

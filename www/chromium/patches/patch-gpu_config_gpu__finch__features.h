@@ -1,10 +1,10 @@
-$NetBSD: patch-gpu_config_gpu__finch__features.h,v 1.18 2026/11/19 19:46:02 kikadf Exp $
+$NetBSD: patch-gpu_config_gpu__finch__features.h,v 1.19 2026/12/06 14:42:57 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/config/gpu_finch_features.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- gpu/config/gpu_finch_features.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ gpu/config/gpu_finch_features.h
 @@ -206,7 +206,7 @@ GPU_CONFIG_EXPORT BASE_DECLARE_FEATURE(k
  

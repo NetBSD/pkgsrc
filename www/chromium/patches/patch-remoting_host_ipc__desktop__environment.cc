@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_ipc__desktop__environment.cc,v 1.15 2026/11/19 19:46:05 kikadf Exp $
+$NetBSD: patch-remoting_host_ipc__desktop__environment.cc,v 1.16 2026/12/06 14:43:00 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/ipc_desktop_environment.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- remoting/host/ipc_desktop_environment.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ remoting/host/ipc_desktop_environment.cc
 @@ -187,7 +187,7 @@ class IpcDesktopEnvironmentFactory::Core
                                ErrorCode error_code,

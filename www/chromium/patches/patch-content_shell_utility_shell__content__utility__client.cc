@@ -1,10 +1,10 @@
-$NetBSD: patch-content_shell_utility_shell__content__utility__client.cc,v 1.33 2026/11/19 19:46:01 kikadf Exp $
+$NetBSD: patch-content_shell_utility_shell__content__utility__client.cc,v 1.34 2026/12/06 14:42:57 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/shell/utility/shell_content_utility_client.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- content/shell/utility/shell_content_utility_client.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ content/shell/utility/shell_content_utility_client.cc
 @@ -43,7 +43,7 @@
  #include "sandbox/policy/sandbox.h"

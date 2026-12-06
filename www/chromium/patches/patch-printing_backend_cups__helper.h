@@ -1,10 +1,10 @@
-$NetBSD: patch-printing_backend_cups__helper.h,v 1.29 2026/11/19 19:46:04 kikadf Exp $
+$NetBSD: patch-printing_backend_cups__helper.h,v 1.30 2026/12/06 14:42:59 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- printing/backend/cups_helper.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- printing/backend/cups_helper.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ printing/backend/cups_helper.h
 @@ -32,7 +32,7 @@ constexpr int kCupsTimeoutMs = 3000;
  constexpr cups_ptype_t kDestinationsFilterMask =

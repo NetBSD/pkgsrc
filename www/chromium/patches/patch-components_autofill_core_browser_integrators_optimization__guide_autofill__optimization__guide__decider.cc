@@ -1,10 +1,10 @@
-$NetBSD: patch-components_autofill_core_browser_integrators_optimization__guide_autofill__optimization__guide__decider.cc,v 1.26 2026/11/19 19:45:58 kikadf Exp $
+$NetBSD: patch-components_autofill_core_browser_integrators_optimization__guide_autofill__optimization__guide__decider.cc,v 1.27 2026/12/06 14:42:54 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/autofill/core/browser/integrators/optimization_guide/autofill_optimization_guide_decider.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/autofill/core/browser/integrators/optimization_guide/autofill_optimization_guide_decider.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/autofill/core/browser/integrators/optimization_guide/autofill_optimization_guide_decider.cc
 @@ -232,7 +232,7 @@ void AddOptimizationTypesForBnplIssuers(
      base::flat_set<optimization_guide::proto::OptimizationType>&

@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_extensions_api_web__authentication__proxy_web__authentication__proxy__api.h,v 1.15 2026/11/19 19:45:53 kikadf Exp $
+$NetBSD: patch-chrome_browser_extensions_api_web__authentication__proxy_web__authentication__proxy__api.h,v 1.16 2026/12/06 14:42:50 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/extensions/api/web_authentication_proxy/web_authentication_proxy_api.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/extensions/api/web_authentication_proxy/web_authentication_proxy_api.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/extensions/api/web_authentication_proxy/web_authentication_proxy_api.h
 @@ -15,7 +15,7 @@
  #include "extensions/browser/extension_function_histogram_value.h"

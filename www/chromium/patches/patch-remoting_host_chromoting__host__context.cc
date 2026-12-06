@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_chromoting__host__context.cc,v 1.33 2026/11/19 19:46:04 kikadf Exp $
+$NetBSD: patch-remoting_host_chromoting__host__context.cc,v 1.34 2026/12/06 14:42:59 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/chromoting_host_context.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- remoting/host/chromoting_host_context.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ remoting/host/chromoting_host_context.cc
 @@ -319,7 +319,7 @@ std::unique_ptr<ChromotingHostContext> C
    // on a UI thread.

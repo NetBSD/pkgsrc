@@ -1,10 +1,10 @@
-$NetBSD: patch-components_autofill_core_browser_foundations_browser__autofill__manager.cc,v 1.31 2026/11/19 19:45:58 kikadf Exp $
+$NetBSD: patch-components_autofill_core_browser_foundations_browser__autofill__manager.cc,v 1.32 2026/12/06 14:42:54 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/autofill/core/browser/foundations/browser_autofill_manager.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/autofill/core/browser/foundations/browser_autofill_manager.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/autofill/core/browser/foundations/browser_autofill_manager.cc
 @@ -891,7 +891,7 @@ BrowserAutofillManager::GetAmountExtract
  

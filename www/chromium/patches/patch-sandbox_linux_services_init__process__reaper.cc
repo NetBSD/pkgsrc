@@ -1,10 +1,10 @@
-$NetBSD: patch-sandbox_linux_services_init__process__reaper.cc,v 1.33 2026/11/19 19:46:05 kikadf Exp $
+$NetBSD: patch-sandbox_linux_services_init__process__reaper.cc,v 1.34 2026/12/06 14:43:00 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- sandbox/linux/services/init_process_reaper.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- sandbox/linux/services/init_process_reaper.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ sandbox/linux/services/init_process_reaper.cc
 @@ -2,6 +2,7 @@
  // Use of this source code is governed by a BSD-style license that can be

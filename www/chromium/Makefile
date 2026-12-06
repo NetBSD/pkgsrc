@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.107 2026/11/25 13:50:50 kikadf Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/06 14:42:47 kikadf Exp $
 
 DISTNAME=			chromium-${VERSION}
-VERSION=			158.0.8127.88
+VERSION=			158.0.8127.107
 CATEGORIES=			www
 MASTER_SITES=			https://commondatastorage.googleapis.com/chromium-browser-official/
 #MASTER_SITES=			${MASTER_SITE_GITHUB:=chromium-linux-tarballs/}chromium-tarballs/releases/download/${VERSION}/
@@ -290,6 +290,7 @@ GN_ARGS+=	proprietary_codecs=true \
 
 GN_BOOTSTRAP_FLAGS+=	--no-clean --no-rebuild
 GN_BOOTSTRAP_FLAGS+=	--skip-generate-buildfiles
+GN_BOOTSTRAP_ENV=	# empty
 
 # API key and OAuth credential for Google.
 # This is pkgsrc use only.
@@ -302,6 +303,19 @@ NOT_PAX_MPROTECT_SAFE+=	lib/chromium/chrome
 
 PKG_CC=			clang
 PKG_CXX=		clang++
+
+.if ${OPSYS} == "NetBSD" && ${OPSYS_VERSION} < 110000
+# gn bootstrap uses system stdlib, but on NetBSD-10
+# gcc10 lacks <expected>
+BUILDLINK_DEPMETHOD.gcc12=	build
+.include "../../lang/gcc12/buildlink3.mk"
+GN_LIBSTDCXX=		${BUILDLINK_PREFIX.gcc12}/gcc12
+GN_CXXFLAGS=		-fPIE -nostdinc++ -isystem ${GN_LIBSTDCXX}/include/c++
+GN_CXXFLAGS+=		-isystem ${GN_LIBSTDCXX}/include/c++/${MACHINE_GNU_PLATFORM}
+GN_BOOTSTRAP_ENV+=	CXX=${BUILDLINK_PREFIX.clang}/bin/clang++
+GN_BOOTSTRAP_ENV+=	CXXFLAGS="${GN_CXXFLAGS}"
+GN_BOOTSTRAP_ENV+=	LDFLAGS="-L${GN_LIBSTDCXX}/lib ${COMPILER_RPATH_FLAG}${GN_LIBSTDCXX}/lib"
+.endif
 
 UNLIMIT_RESOURCES=	datasize
 
@@ -370,7 +384,8 @@ do-configure: do-cargo-build
 		--system-libraries ${GN_SYSTEM_LIBS} || ${FALSE}
 
 	cd ${WRKSRC}/tools/gn && \
-		${SETENV} ${MAKE_ENV} ${PYTHONBIN} bootstrap/bootstrap.py ${GN_BOOTSTRAP_FLAGS}
+		${SETENV} ${MAKE_ENV} ${GN_BOOTSTRAP_ENV} \
+		${PYTHONBIN} bootstrap/bootstrap.py ${GN_BOOTSTRAP_FLAGS}
 
 	${LN} -sf ${WRKSRC}/out/${BUILDTYPE}/gn ${WRKSRC}/buildtools/linux64/gn
 	cd ${WRKSRC} && \
@@ -397,7 +412,7 @@ INSTALLATION_DIRS+=	share/applications
 INSTALLATION_DIRS+=	share/doc/${CHROMIUM}
 
 ICON_SIZES=		22_mono 24 48 64 128 256
-.for i in ${ICON_SIZES}
+.for i in ${ICON_SIZES} 32
 ICONS_DIR${i}+=		share/icons/hicolor/${i}x${i}/apps
 INSTALLATION_DIRS+=	${ICONS_DIR${i}}
 .endfor
@@ -427,6 +442,9 @@ do-install:
 	${INSTALL_DATA} ${WRKSRC}/chrome/app/theme/chromium/product_logo_${i}.png \
 		${DESTDIR}${PREFIX}/${ICONS_DIR${i}}/${CHROMIUM}.png
 .endfor
+	${INSTALL_DATA} ${WRKSRC}/chrome/app/theme/chromium/linux/product_logo_32.xpm \
+		${DESTDIR}${PREFIX}/${ICONS_DIR32}/${CHROMIUM}.xpm
+
 .for i in locales resources
 	cd ${WRKSRC}/out/${BUILDTYPE} && \
 		${FIND} ${i} -type f -print | pax -rw -pmp ${DESTDIR}${PREFIX}/lib/${CHROMIUM}

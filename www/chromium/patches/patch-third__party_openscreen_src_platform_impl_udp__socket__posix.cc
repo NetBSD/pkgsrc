@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_openscreen_src_platform_impl_udp__socket__posix.cc,v 1.8 2026/11/19 19:46:08 kikadf Exp $
+$NetBSD: patch-third__party_openscreen_src_platform_impl_udp__socket__posix.cc,v 1.9 2026/12/06 14:43:03 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/openscreen/src/platform/impl/udp_socket_posix.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/openscreen/src/platform/impl/udp_socket_posix.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/openscreen/src/platform/impl/udp_socket_posix.cc
 @@ -405,7 +405,7 @@ ErrorOr<UdpPacket> ReceiveMessageInterna
    // it's not a fatal error, we will just allocate kMaxUdpBufferSize

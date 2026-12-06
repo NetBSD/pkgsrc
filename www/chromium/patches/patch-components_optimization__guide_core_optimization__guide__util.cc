@@ -1,10 +1,10 @@
-$NetBSD: patch-components_optimization__guide_core_optimization__guide__util.cc,v 1.33 2026/11/19 19:45:59 kikadf Exp $
+$NetBSD: patch-components_optimization__guide_core_optimization__guide__util.cc,v 1.34 2026/12/06 14:42:55 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/optimization_guide/core/optimization_guide_util.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/optimization_guide/core/optimization_guide_util.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/optimization_guide/core/optimization_guide_util.cc
 @@ -37,7 +37,7 @@ optimization_guide::proto::Platform GetP
    return optimization_guide::proto::PLATFORM_CHROMEOS;

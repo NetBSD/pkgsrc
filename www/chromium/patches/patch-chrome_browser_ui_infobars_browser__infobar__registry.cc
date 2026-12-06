@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_infobars_browser__infobar__registry.cc,v 1.7 2026/11/19 19:45:55 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_infobars_browser__infobar__registry.cc,v 1.8 2026/12/06 14:42:51 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/infobars/browser_infobar_registry.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/ui/infobars/browser_infobar_registry.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/ui/infobars/browser_infobar_registry.cc
 @@ -56,7 +56,7 @@
  #include "chrome/browser/ui/startup/default_browser_prompt/pin_infobar/pin_infobar_controller.h"

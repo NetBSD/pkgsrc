@@ -1,10 +1,10 @@
-$NetBSD: patch-components_autofill_core_browser_suggestions_payments_credit__card__suggestion__generator.cc,v 1.15 2026/11/19 19:45:58 kikadf Exp $
+$NetBSD: patch-components_autofill_core_browser_suggestions_payments_credit__card__suggestion__generator.cc,v 1.16 2026/12/06 14:42:54 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/autofill/core/browser/suggestions/payments/credit_card_suggestion_generator.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/autofill/core/browser/suggestions/payments/credit_card_suggestion_generator.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/autofill/core/browser/suggestions/payments/credit_card_suggestion_generator.cc
 @@ -176,7 +176,7 @@ using SuggestionDataSource = SuggestionG
  

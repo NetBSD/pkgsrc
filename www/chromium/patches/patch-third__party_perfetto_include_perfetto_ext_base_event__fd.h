@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_perfetto_include_perfetto_ext_base_event__fd.h,v 1.33 2026/11/19 19:46:08 kikadf Exp $
+$NetBSD: patch-third__party_perfetto_include_perfetto_ext_base_event__fd.h,v 1.34 2026/12/06 14:43:03 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/perfetto/include/perfetto/ext/base/event_fd.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/perfetto/include/perfetto/ext/base/event_fd.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/perfetto/include/perfetto/ext/base/event_fd.h
 @@ -58,6 +58,8 @@ class EventFd {
    // On Mac and other non-Linux UNIX platforms a pipe-based fallback is used.

@@ -1,10 +1,10 @@
-$NetBSD: patch-components_metrics_dwa_dwa__service.cc,v 1.33 2026/11/19 19:45:59 kikadf Exp $
+$NetBSD: patch-components_metrics_dwa_dwa__service.cc,v 1.34 2026/12/06 14:42:54 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/metrics/dwa/dwa_service.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/metrics/dwa/dwa_service.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/metrics/dwa/dwa_service.cc
 @@ -267,7 +267,7 @@ void DwaService::RecordCoarseSystemInfor
    coarse_system_info->set_platform(::dwa::CoarseSystemInfo::PLATFORM_WINDOWS);

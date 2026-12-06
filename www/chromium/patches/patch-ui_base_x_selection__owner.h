@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_base_x_selection__owner.h,v 1.15 2026/11/19 19:46:10 kikadf Exp $
+$NetBSD: patch-ui_base_x_selection__owner.h,v 1.16 2026/12/06 14:43:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/base/x/selection_owner.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- ui/base/x/selection_owner.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ ui/base/x/selection_owner.h
 @@ -19,7 +19,7 @@
  #include "ui/gfx/x/connection.h"

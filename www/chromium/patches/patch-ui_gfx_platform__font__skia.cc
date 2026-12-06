@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_gfx_platform__font__skia.cc,v 1.33 2026/11/19 19:46:10 kikadf Exp $
+$NetBSD: patch-ui_gfx_platform__font__skia.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/gfx/platform_font_skia.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- ui/gfx/platform_font_skia.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ ui/gfx/platform_font_skia.cc
 @@ -29,7 +29,7 @@
  #include "ui/gfx/system_fonts_win.h"

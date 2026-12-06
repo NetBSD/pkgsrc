@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_prefs_pref__watcher.h,v 1.20 2026/11/19 19:45:55 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_prefs_pref__watcher.h,v 1.21 2026/12/06 14:42:52 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/prefs/pref_watcher.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/ui/prefs/pref_watcher.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/ui/prefs/pref_watcher.h
 @@ -53,7 +53,7 @@ class PrefWatcher : public KeyedService,
    // blink::RendererPreferences.

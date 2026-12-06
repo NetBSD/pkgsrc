@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_metrics_chrome__metrics__service__client.cc,v 1.33 2026/11/19 19:45:53 kikadf Exp $
+$NetBSD: patch-chrome_browser_metrics_chrome__metrics__service__client.cc,v 1.34 2026/12/06 14:42:50 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/metrics/chrome_metrics_service_client.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/metrics/chrome_metrics_service_client.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/metrics/chrome_metrics_service_client.cc
 @@ -208,7 +208,7 @@
  #include "chrome/browser/metrics/task_info_metrics_provider_mac.h"

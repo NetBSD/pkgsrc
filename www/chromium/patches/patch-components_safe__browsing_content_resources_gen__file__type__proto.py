@@ -1,10 +1,10 @@
-$NetBSD: patch-components_safe__browsing_content_resources_gen__file__type__proto.py,v 1.33 2026/11/19 19:46:00 kikadf Exp $
+$NetBSD: patch-components_safe__browsing_content_resources_gen__file__type__proto.py,v 1.34 2026/12/06 14:42:55 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/safe_browsing/content/resources/gen_file_type_proto.py.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/safe_browsing/content/resources/gen_file_type_proto.py.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/safe_browsing/content/resources/gen_file_type_proto.py
 @@ -38,6 +38,9 @@ def PlatformTypes():
          "android": download_file_types_pb2.DownloadFileType.PLATFORM_TYPE_ANDROID,  # noqa: F821

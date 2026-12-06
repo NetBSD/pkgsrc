@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_abseil-cpp_absl_base_internal_sysinfo.cc,v 1.33 2026/11/19 19:46:06 kikadf Exp $
+$NetBSD: patch-third__party_abseil-cpp_absl_base_internal_sysinfo.cc,v 1.34 2026/12/06 14:43:01 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/abseil-cpp/absl/base/internal/sysinfo.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/abseil-cpp/absl/base/internal/sysinfo.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/abseil-cpp/absl/base/internal/sysinfo.cc
 @@ -49,7 +49,7 @@
  #include <sys/syscall.h>

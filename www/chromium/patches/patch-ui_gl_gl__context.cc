@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_gl_gl__context.cc,v 1.33 2026/11/19 19:46:11 kikadf Exp $
+$NetBSD: patch-ui_gl_gl__context.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/gl/gl_context.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- ui/gl/gl_context.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ ui/gl/gl_context.cc
 @@ -140,7 +140,7 @@ bool GLContext::MakeCurrent(GLSurface* s
      recorded_max_gles_version_if_feasible = true;

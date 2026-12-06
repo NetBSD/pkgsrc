@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_safe__browsing_chrome__password__protection__service.cc,v 1.33 2026/11/19 19:45:54 kikadf Exp $
+$NetBSD: patch-chrome_browser_safe__browsing_chrome__password__protection__service.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/safe_browsing/chrome_password_protection_service.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/safe_browsing/chrome_password_protection_service.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/safe_browsing/chrome_password_protection_service.cc
 @@ -1413,7 +1413,7 @@ std::string ChromePasswordProtectionServ
      ReusedPasswordAccountType password_type) const {

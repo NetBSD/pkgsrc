@@ -1,10 +1,10 @@
-$NetBSD: patch-services_webnn_public_cpp_webnn__sandbox__init.cc,v 1.9 2026/11/19 19:46:06 kikadf Exp $
+$NetBSD: patch-services_webnn_public_cpp_webnn__sandbox__init.cc,v 1.10 2026/12/06 14:43:01 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/webnn/public/cpp/webnn_sandbox_init.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- services/webnn/public/cpp/webnn_sandbox_init.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ services/webnn/public/cpp/webnn_sandbox_init.cc
 @@ -13,7 +13,7 @@
  #include "services/webnn/public/cpp/webnn_buildflags.h"

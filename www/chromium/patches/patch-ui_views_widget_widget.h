@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_views_widget_widget.h,v 1.32 2026/11/19 19:46:11 kikadf Exp $
+$NetBSD: patch-ui_views_widget_widget.h,v 1.33 2026/12/06 14:43:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/views/widget/widget.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- ui/views/widget/widget.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ ui/views/widget/widget.h
 @@ -498,7 +498,7 @@ class VIEWS_EXPORT Widget : public inter
      bool dont_show_in_taskbar = false;

@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_base_security__key__socket__name.cc,v 1.15 2026/11/19 19:46:04 kikadf Exp $
+$NetBSD: patch-remoting_base_security__key__socket__name.cc,v 1.16 2026/12/06 14:42:59 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/base/security_key_socket_name.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- remoting/base/security_key_socket_name.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ remoting/base/security_key_socket_name.cc
 @@ -25,7 +25,7 @@ base::FilePath GetDefaultSecurityKeySock
    if (!GetSocketNameOverride().empty()) {

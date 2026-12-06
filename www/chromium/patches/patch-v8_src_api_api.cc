@@ -1,10 +1,10 @@
-$NetBSD: patch-v8_src_api_api.cc,v 1.33 2026/11/19 19:46:12 kikadf Exp $
+$NetBSD: patch-v8_src_api_api.cc,v 1.34 2026/12/06 14:43:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- v8/src/api/api.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- v8/src/api/api.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ v8/src/api/api.cc
 @@ -176,7 +176,7 @@
  
@@ -15,7 +15,7 @@ $NetBSD: patch-v8_src_api_api.cc,v 1.33 2026/11/19 19:46:12 kikadf Exp $
  #include <signal.h>
  #include <unistd.h>
  
-@@ -6579,7 +6579,7 @@ bool v8::V8::Initialize(const int build_
+@@ -6578,7 +6578,7 @@ bool v8::V8::Initialize(const int build_
    return true;
  }
  

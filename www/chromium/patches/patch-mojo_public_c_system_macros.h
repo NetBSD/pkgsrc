@@ -1,10 +1,10 @@
-$NetBSD: patch-mojo_public_c_system_macros.h,v 1.1 2026/11/19 19:46:03 kikadf Exp $
+$NetBSD: patch-mojo_public_c_system_macros.h,v 1.2 2026/12/06 14:42:58 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- mojo/public/c/system/macros.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- mojo/public/c/system/macros.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ mojo/public/c/system/macros.h
 @@ -10,7 +10,11 @@
  

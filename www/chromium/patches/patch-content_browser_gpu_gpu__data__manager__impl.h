@@ -1,10 +1,10 @@
-$NetBSD: patch-content_browser_gpu_gpu__data__manager__impl.h,v 1.33 2026/11/19 19:46:01 kikadf Exp $
+$NetBSD: patch-content_browser_gpu_gpu__data__manager__impl.h,v 1.34 2026/12/06 14:42:56 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/browser/gpu/gpu_data_manager_impl.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- content/browser/gpu/gpu_data_manager_impl.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ content/browser/gpu/gpu_data_manager_impl.h
 @@ -224,7 +224,7 @@ class CONTENT_EXPORT GpuDataManagerImpl 
    void OnDisplayMetricsChanged(const display::Display& display,

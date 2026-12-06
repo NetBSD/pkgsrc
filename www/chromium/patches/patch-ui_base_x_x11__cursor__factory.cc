@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_base_x_x11__cursor__factory.cc,v 1.33 2026/11/19 19:46:10 kikadf Exp $
+$NetBSD: patch-ui_base_x_x11__cursor__factory.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/base/x/x11_cursor_factory.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- ui/base/x/x11_cursor_factory.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ ui/base/x/x11_cursor_factory.cc
 @@ -13,7 +13,7 @@
  #include "ui/gfx/geometry/point.h"

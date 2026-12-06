@@ -1,10 +1,10 @@
-$NetBSD: patch-base_allocator_partition__allocator_partition__alloc.gni,v 1.33 2026/11/19 19:45:49 kikadf Exp $
+$NetBSD: patch-base_allocator_partition__allocator_partition__alloc.gni,v 1.34 2026/12/06 14:42:47 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/allocator/partition_allocator/partition_alloc.gni.orig	2026-11-11 21:01:38.000000000 +0000
+--- base/allocator/partition_allocator/partition_alloc.gni.orig	2026-11-30 23:13:45.000000000 +0000
 +++ base/allocator/partition_allocator/partition_alloc.gni
 @@ -115,7 +115,7 @@ if (current_cpu == "x64" || current_cpu 
  # TODO(crbug.com/329199197): Clean this up when experiments are complete.

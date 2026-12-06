@@ -1,10 +1,10 @@
-$NetBSD: patch-agents_skills_multi-agent-engineering-workflow_tests_testdata_mock__app.cc,v 1.8 2026/11/19 19:45:49 kikadf Exp $
+$NetBSD: patch-agents_skills_multi-agent-engineering-workflow_tests_testdata_mock__app.cc,v 1.9 2026/12/06 14:42:47 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- agents/skills/multi-agent-engineering-workflow/tests/testdata/mock_app.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- agents/skills/multi-agent-engineering-workflow/tests/testdata/mock_app.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ agents/skills/multi-agent-engineering-workflow/tests/testdata/mock_app.cc
 @@ -14,7 +14,7 @@
  #include "file_manager_win.h"

@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_base_constants.h,v 1.31 2026/11/19 19:46:04 kikadf Exp $
+$NetBSD: patch-remoting_base_constants.h,v 1.32 2026/12/06 14:42:59 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/base/constants.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- remoting/base/constants.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ remoting/base/constants.h
 @@ -30,7 +30,7 @@ const int kDefaultDpi = 96;
  // The video frame rate.

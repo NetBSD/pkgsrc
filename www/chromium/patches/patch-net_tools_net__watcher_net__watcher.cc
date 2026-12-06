@@ -1,10 +1,10 @@
-$NetBSD: patch-net_tools_net__watcher_net__watcher.cc,v 1.34 2026/11/19 19:46:04 kikadf Exp $
+$NetBSD: patch-net_tools_net__watcher_net__watcher.cc,v 1.35 2026/12/06 14:42:59 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- net/tools/net_watcher/net_watcher.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- net/tools/net_watcher/net_watcher.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ net/tools/net_watcher/net_watcher.cc
 @@ -31,7 +31,7 @@
  #include "net/proxy_resolution/proxy_config_service.h"

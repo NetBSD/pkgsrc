@@ -1,10 +1,10 @@
-$NetBSD: patch-components_regional__capabilities_regional__capabilities__service.h,v 1.17 2026/11/19 19:45:59 kikadf Exp $
+$NetBSD: patch-components_regional__capabilities_regional__capabilities__service.h,v 1.18 2026/12/06 14:42:55 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/regional_capabilities/regional_capabilities_service.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/regional_capabilities/regional_capabilities_service.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/regional_capabilities/regional_capabilities_service.h
 @@ -132,7 +132,7 @@ class RegionalCapabilitiesService : publ
    static bool IsInAnySearchEngineChoiceScreenRegion(

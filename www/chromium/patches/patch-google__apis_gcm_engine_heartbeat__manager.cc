@@ -1,10 +1,10 @@
-$NetBSD: patch-google__apis_gcm_engine_heartbeat__manager.cc,v 1.33 2026/11/19 19:46:02 kikadf Exp $
+$NetBSD: patch-google__apis_gcm_engine_heartbeat__manager.cc,v 1.34 2026/12/06 14:42:57 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- google_apis/gcm/engine/heartbeat_manager.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- google_apis/gcm/engine/heartbeat_manager.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ google_apis/gcm/engine/heartbeat_manager.cc
 @@ -31,7 +31,7 @@ const int kMinClientHeartbeatIntervalMs 
  // Minimum time spent sleeping before we force a new heartbeat.

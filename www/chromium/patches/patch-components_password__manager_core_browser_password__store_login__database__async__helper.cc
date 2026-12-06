@@ -1,10 +1,10 @@
-$NetBSD: patch-components_password__manager_core_browser_password__store_login__database__async__helper.cc,v 1.33 2026/11/19 19:45:59 kikadf Exp $
+$NetBSD: patch-components_password__manager_core_browser_password__store_login__database__async__helper.cc,v 1.34 2026/12/06 14:42:55 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/password_manager/core/browser/password_store/login_database_async_helper.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/password_manager/core/browser/password_store/login_database_async_helper.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/password_manager/core/browser/password_store/login_database_async_helper.cc
 @@ -143,7 +143,7 @@ LoginDatabaseAsyncHelper::FillMatchingLo
      std::vector<StoredCredential> matched_credentials;

@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_blink_renderer_controller_blink__initializer.cc,v 1.33 2026/11/19 19:46:06 kikadf Exp $
+$NetBSD: patch-third__party_blink_renderer_controller_blink__initializer.cc,v 1.34 2026/12/06 14:43:01 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/blink/renderer/controller/blink_initializer.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/blink/renderer/controller/blink_initializer.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/blink/renderer/controller/blink_initializer.cc
 @@ -83,12 +83,12 @@
  #include "third_party/blink/renderer/platform/fonts/font_cache.h"

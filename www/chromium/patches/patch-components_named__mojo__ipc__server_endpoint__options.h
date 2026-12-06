@@ -1,10 +1,10 @@
-$NetBSD: patch-components_named__mojo__ipc__server_endpoint__options.h,v 1.18 2026/11/19 19:45:59 kikadf Exp $
+$NetBSD: patch-components_named__mojo__ipc__server_endpoint__options.h,v 1.19 2026/12/06 14:42:54 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/named_mojo_ipc_server/endpoint_options.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/named_mojo_ipc_server/endpoint_options.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/named_mojo_ipc_server/endpoint_options.h
 @@ -77,7 +77,7 @@ struct EndpointOptions {
    std::wstring security_descriptor;

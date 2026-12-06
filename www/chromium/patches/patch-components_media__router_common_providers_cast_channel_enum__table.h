@@ -1,10 +1,10 @@
-$NetBSD: patch-components_media__router_common_providers_cast_channel_enum__table.h,v 1.33 2026/11/19 19:45:59 kikadf Exp $
+$NetBSD: patch-components_media__router_common_providers_cast_channel_enum__table.h,v 1.34 2026/12/06 14:42:54 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/media_router/common/providers/cast/channel/enum_table.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/media_router/common/providers/cast/channel/enum_table.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/media_router/common/providers/cast/channel/enum_table.h
 @@ -364,7 +364,12 @@ class EnumTable {
  

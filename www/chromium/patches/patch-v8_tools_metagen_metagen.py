@@ -1,10 +1,10 @@
-$NetBSD: patch-v8_tools_metagen_metagen.py,v 1.5 2026/11/19 19:46:12 kikadf Exp $
+$NetBSD: patch-v8_tools_metagen_metagen.py,v 1.6 2026/12/06 14:43:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- v8/tools/metagen/metagen.py.orig	2026-11-11 21:01:38.000000000 +0000
+--- v8/tools/metagen/metagen.py.orig	2026-11-30 23:13:45.000000000 +0000
 +++ v8/tools/metagen/metagen.py
 @@ -300,12 +300,6 @@ def main() -> int:
    # LLVM revision and so always matches the parsing library.

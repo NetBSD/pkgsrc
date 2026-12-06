@@ -1,10 +1,10 @@
-$NetBSD: patch-net_base_sockaddr__util__posix.cc,v 1.33 2026/11/19 19:46:03 kikadf Exp $
+$NetBSD: patch-net_base_sockaddr__util__posix.cc,v 1.34 2026/12/06 14:42:59 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- net/base/sockaddr_util_posix.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- net/base/sockaddr_util_posix.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ net/base/sockaddr_util_posix.cc
 @@ -51,7 +51,8 @@ bool FillUnixAddress(std::string_view so
      return true;

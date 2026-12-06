@@ -1,10 +1,10 @@
-$NetBSD: patch-ipc_ipc__channel.cc,v 1.25 2026/11/19 19:46:02 kikadf Exp $
+$NetBSD: patch-ipc_ipc__channel.cc,v 1.26 2026/12/06 14:42:58 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ipc/ipc_channel.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- ipc/ipc_channel.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ ipc/ipc_channel.cc
 @@ -34,7 +34,7 @@ namespace IPC {
  

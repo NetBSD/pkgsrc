@@ -1,10 +1,10 @@
-$NetBSD: patch-mojo_core_embedder_configuration.h,v 1.5 2026/11/19 19:46:03 kikadf Exp $
+$NetBSD: patch-mojo_core_embedder_configuration.h,v 1.6 2026/12/06 14:42:58 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- mojo/core/embedder/configuration.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- mojo/core/embedder/configuration.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ mojo/core/embedder/configuration.h
 @@ -30,7 +30,7 @@ struct Configuration {
    // objects.

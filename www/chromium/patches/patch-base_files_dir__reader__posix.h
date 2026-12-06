@@ -1,10 +1,10 @@
-$NetBSD: patch-base_files_dir__reader__posix.h,v 1.33 2026/11/19 19:45:50 kikadf Exp $
+$NetBSD: patch-base_files_dir__reader__posix.h,v 1.34 2026/12/06 14:42:48 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/files/dir_reader_posix.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- base/files/dir_reader_posix.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ base/files/dir_reader_posix.h
 @@ -17,7 +17,7 @@
  // seems worse than falling back to enumerating all file descriptors so we will

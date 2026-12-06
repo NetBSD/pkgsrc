@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_renderer_chrome__content__renderer__client.cc,v 1.25 2026/11/19 19:45:57 kikadf Exp $
+$NetBSD: patch-chrome_renderer_chrome__content__renderer__client.cc,v 1.26 2026/12/06 14:42:53 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/renderer/chrome_content_renderer_client.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/renderer/chrome_content_renderer_client.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/renderer/chrome_content_renderer_client.cc
 @@ -192,7 +192,7 @@
  #include "v8/include/v8-isolate.h"

@@ -1,10 +1,10 @@
-$NetBSD: patch-apps_ui_views_app__window__frame__view.cc,v 1.33 2026/11/19 19:45:49 kikadf Exp $
+$NetBSD: patch-apps_ui_views_app__window__frame__view.cc,v 1.34 2026/12/06 14:42:47 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- apps/ui/views/app_window_frame_view.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- apps/ui/views/app_window_frame_view.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ apps/ui/views/app_window_frame_view.cc
 @@ -147,7 +147,7 @@ gfx::Rect AppWindowFrameView::GetBoundsF
  gfx::Rect AppWindowFrameView::GetWindowBoundsForClientBounds(

@@ -1,10 +1,10 @@
-$NetBSD: patch-headless_lib_browser_headless__browser__impl.cc,v 1.23 2026/11/19 19:46:02 kikadf Exp $
+$NetBSD: patch-headless_lib_browser_headless__browser__impl.cc,v 1.24 2026/12/06 14:42:58 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- headless/lib/browser/headless_browser_impl.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- headless/lib/browser/headless_browser_impl.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ headless/lib/browser/headless_browser_impl.cc
 @@ -37,7 +37,7 @@
  #include "components/os_crypt/async/browser/keychain_key_provider.h"

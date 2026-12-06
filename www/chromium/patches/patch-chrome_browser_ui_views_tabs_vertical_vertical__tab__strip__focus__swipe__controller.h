@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_views_tabs_vertical_vertical__tab__strip__focus__swipe__controller.h,v 1.7 2026/11/19 19:45:56 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_tabs_vertical_vertical__tab__strip__focus__swipe__controller.h,v 1.8 2026/12/06 14:42:52 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/tabs/vertical/vertical_tab_strip_focus_swipe_controller.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/ui/views/tabs/vertical/vertical_tab_strip_focus_swipe_controller.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/ui/views/tabs/vertical/vertical_tab_strip_focus_swipe_controller.h
 @@ -31,7 +31,7 @@ class VerticalTabStripFocusSwipeControll
    ~VerticalTabStripFocusSwipeController() override;

@@ -1,10 +1,10 @@
-$NetBSD: patch-components_supervised__user_core_browser_child__account__service.cc,v 1.29 2026/11/19 19:46:00 kikadf Exp $
+$NetBSD: patch-components_supervised__user_core_browser_child__account__service.cc,v 1.30 2026/12/06 14:42:55 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/supervised_user/core/browser/child_account_service.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/supervised_user/core/browser/child_account_service.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/supervised_user/core/browser/child_account_service.cc
 @@ -176,7 +176,7 @@ void ChildAccountService::OnPrimaryAccou
  void ChildAccountService::UpdateForceGoogleSafeSearch() {

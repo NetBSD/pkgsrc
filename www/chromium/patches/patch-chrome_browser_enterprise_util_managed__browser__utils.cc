@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_enterprise_util_managed__browser__utils.cc,v 1.32 2026/11/19 19:45:53 kikadf Exp $
+$NetBSD: patch-chrome_browser_enterprise_util_managed__browser__utils.cc,v 1.33 2026/12/06 14:42:50 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/enterprise/util/managed_browser_utils.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/enterprise/util/managed_browser_utils.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/enterprise/util/managed_browser_utils.cc
 @@ -301,7 +301,7 @@ void SetUserAcceptedAccountManagement(Pr
    // The updated consent screen also ask the user for consent to share device

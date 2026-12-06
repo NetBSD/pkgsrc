@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_native__theme_native__theme__base.cc,v 1.33 2026/11/19 19:46:11 kikadf Exp $
+$NetBSD: patch-ui_native__theme_native__theme__base.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/native_theme/native_theme_base.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- ui/native_theme/native_theme_base.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ ui/native_theme/native_theme_base.cc
 @@ -167,7 +167,7 @@ void NativeThemeBase::PaintImpl(cc::Pain
                      std::get<ButtonExtraParams>(extra_params), dark_mode,

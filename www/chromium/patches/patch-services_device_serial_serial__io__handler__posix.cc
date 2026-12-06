@@ -1,10 +1,10 @@
-$NetBSD: patch-services_device_serial_serial__io__handler__posix.cc,v 1.33 2026/11/19 19:46:05 kikadf Exp $
+$NetBSD: patch-services_device_serial_serial__io__handler__posix.cc,v 1.34 2026/12/06 14:43:00 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/serial/serial_io_handler_posix.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- services/device/serial/serial_io_handler_posix.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ services/device/serial/serial_io_handler_posix.cc
 @@ -70,7 +70,7 @@ bool BitrateToSpeedConstant(int bitrate,
      BITRATE_TO_SPEED_CASE(9600)

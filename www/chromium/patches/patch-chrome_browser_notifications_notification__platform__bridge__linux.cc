@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_notifications_notification__platform__bridge__linux.cc,v 1.8 2026/11/19 19:45:54 kikadf Exp $
+$NetBSD: patch-chrome_browser_notifications_notification__platform__bridge__linux.cc,v 1.9 2026/12/06 14:42:50 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/notifications/notification_platform_bridge_linux.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/notifications/notification_platform_bridge_linux.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/notifications/notification_platform_bridge_linux.cc
 @@ -366,6 +366,8 @@ NotificationResources WriteNotificationR
    result.has_logo = WriteImageFile(logo, dir_path.Append("logo.png"));

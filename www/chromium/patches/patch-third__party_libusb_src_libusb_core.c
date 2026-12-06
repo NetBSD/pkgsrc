@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_libusb_src_libusb_core.c,v 1.33 2026/11/19 19:46:08 kikadf Exp $
+$NetBSD: patch-third__party_libusb_src_libusb_core.c,v 1.34 2026/12/06 14:43:02 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/libusb/src/libusb/core.c.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/libusb/src/libusb/core.c.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/libusb/src/libusb/core.c
 @@ -448,7 +448,7 @@ libusb_free_device_list(list, 1);
   * which grows when required. it can be freed once discovery has completed,

@@ -1,10 +1,10 @@
-$NetBSD: patch-printing_mojom_printing__context__mojom__traits__unittest.cc,v 1.32 2026/11/19 19:46:04 kikadf Exp $
+$NetBSD: patch-printing_mojom_printing__context__mojom__traits__unittest.cc,v 1.33 2026/12/06 14:42:59 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- printing/mojom/printing_context_mojom_traits_unittest.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- printing/mojom/printing_context_mojom_traits_unittest.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ printing/mojom/printing_context_mojom_traits_unittest.cc
 @@ -80,7 +80,7 @@ base::DictValue GenerateSampleSystemPrin
               "file:///foo/bar.pdf");

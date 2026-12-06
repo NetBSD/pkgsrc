@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_component__updater_registration.cc,v 1.33 2026/11/19 19:45:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_component__updater_registration.cc,v 1.34 2026/12/06 14:42:49 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/component_updater/registration.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/component_updater/registration.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/component_updater/registration.cc
 @@ -93,7 +93,7 @@
  #endif  // BUILDFLAG(ENABLE_WIDEVINE_CDM_COMPONENT)

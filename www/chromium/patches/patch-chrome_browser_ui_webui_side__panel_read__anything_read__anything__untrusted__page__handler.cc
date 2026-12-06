@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_webui_side__panel_read__anything_read__anything__untrusted__page__handler.cc,v 1.4 2026/11/19 19:45:57 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_webui_side__panel_read__anything_read__anything__untrusted__page__handler.cc,v 1.5 2026/12/06 14:42:53 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/webui/side_panel/read_anything/read_anything_untrusted_page_handler.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/ui/webui/side_panel/read_anything/read_anything_untrusted_page_handler.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/ui/webui/side_panel/read_anything/read_anything_untrusted_page_handler.cc
-@@ -192,7 +192,7 @@ constexpr int PDF_LOAD_DELAY_MS = 1000;
+@@ -196,7 +196,7 @@ constexpr int PDF_LOAD_DELAY_MS = 1000;
  // Prefix definition for logging.
  constexpr char kReadAnythingPrefix[] = "Read Anything";
  
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_ui_webui_side__panel_read__anything_read__anything
  // chrome://whats-new renders its content in a single https://www.google.com
  // child frame (see the frame-src CSP in WhatsNewUI). Reading mode distills that
  // frame directly.
-@@ -331,7 +331,7 @@ bool IsSameOriginSubframe(content::Rende
+@@ -335,7 +335,7 @@ bool IsSameOriginSubframe(content::Rende
  // chrome://whats-new only exists on Windows, Mac and Linux.
  bool IsWhatsNewEmbeddedContentFrame(content::RenderFrameHost* rfh,
                                      content::RenderFrameHost* main_frame) {

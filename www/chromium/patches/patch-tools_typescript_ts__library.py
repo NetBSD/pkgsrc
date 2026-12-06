@@ -1,10 +1,10 @@
-$NetBSD: patch-tools_typescript_ts__library.py,v 1.8 2026/11/19 19:46:09 kikadf Exp $
+$NetBSD: patch-tools_typescript_ts__library.py,v 1.9 2026/12/06 14:43:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- tools/typescript/ts_library.py.orig	2026-11-11 21:01:38.000000000 +0000
+--- tools/typescript/ts_library.py.orig	2026-11-30 23:13:45.000000000 +0000
 +++ tools/typescript/ts_library.py
 @@ -341,8 +341,8 @@ def main(argv):
    list_valid, error_msg = validateDefinitionDeps(

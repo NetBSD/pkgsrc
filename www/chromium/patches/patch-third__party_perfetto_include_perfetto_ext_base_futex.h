@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_perfetto_include_perfetto_ext_base_futex.h,v 1.2 2026/11/19 19:46:08 kikadf Exp $
+$NetBSD: patch-third__party_perfetto_include_perfetto_ext_base_futex.h,v 1.3 2026/12/06 14:43:03 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/perfetto/include/perfetto/ext/base/futex.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/perfetto/include/perfetto/ext/base/futex.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/perfetto/include/perfetto/ext/base/futex.h
 @@ -26,7 +26,8 @@
  // TODO(rsavitski): Add support for other platforms.

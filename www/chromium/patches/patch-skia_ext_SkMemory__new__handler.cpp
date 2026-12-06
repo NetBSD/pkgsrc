@@ -1,10 +1,10 @@
-$NetBSD: patch-skia_ext_SkMemory__new__handler.cpp,v 1.33 2026/11/19 19:46:06 kikadf Exp $
+$NetBSD: patch-skia_ext_SkMemory__new__handler.cpp,v 1.34 2026/12/06 14:43:01 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- skia/ext/SkMemory_new_handler.cpp.orig	2026-11-11 21:01:38.000000000 +0000
+--- skia/ext/SkMemory_new_handler.cpp.orig	2026-11-30 23:13:45.000000000 +0000
 +++ skia/ext/SkMemory_new_handler.cpp
 @@ -30,7 +30,7 @@
  #include <windows.h>

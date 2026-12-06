@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_skia_rust_png_FFI.rs,v 1.25 2026/11/19 19:46:08 kikadf Exp $
+$NetBSD: patch-third__party_skia_rust_png_FFI.rs,v 1.26 2026/12/06 14:43:03 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/skia/rust/png/FFI.rs.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/skia/rust/png/FFI.rs.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/skia/rust/png/FFI.rs
 @@ -244,6 +244,7 @@ mod ffi {
          type StreamWriter;

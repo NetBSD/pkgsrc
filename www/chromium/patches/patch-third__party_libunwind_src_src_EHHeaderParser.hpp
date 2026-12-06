@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_libunwind_src_src_EHHeaderParser.hpp,v 1.19 2026/11/19 19:46:08 kikadf Exp $
+$NetBSD: patch-third__party_libunwind_src_src_EHHeaderParser.hpp,v 1.20 2026/12/06 14:43:02 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/libunwind/src/src/EHHeaderParser.hpp.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/libunwind/src/src/EHHeaderParser.hpp.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/libunwind/src/src/EHHeaderParser.hpp
 @@ -161,6 +161,10 @@ bool EHHeaderParser<A>::findFDE(A &addre
  

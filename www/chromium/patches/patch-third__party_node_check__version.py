@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_node_check__version.py,v 1.31 2026/11/19 19:46:08 kikadf Exp $
+$NetBSD: patch-third__party_node_check__version.py,v 1.32 2026/12/06 14:43:03 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/node/check_version.py.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/node/check_version.py.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/node/check_version.py
 @@ -17,11 +17,6 @@ def main(argv):
    parser.add_argument('--out_file', required=True)

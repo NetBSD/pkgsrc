@@ -1,10 +1,10 @@
-$NetBSD: patch-services_audio_audio__sandbox__hook__linux.h,v 1.33 2026/11/19 19:46:05 kikadf Exp $
+$NetBSD: patch-services_audio_audio__sandbox__hook__linux.h,v 1.34 2026/12/06 14:43:00 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/audio/audio_sandbox_hook_linux.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- services/audio/audio_sandbox_hook_linux.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ services/audio/audio_sandbox_hook_linux.h
 @@ -5,7 +5,13 @@
  #ifndef SERVICES_AUDIO_AUDIO_SANDBOX_HOOK_LINUX_H_

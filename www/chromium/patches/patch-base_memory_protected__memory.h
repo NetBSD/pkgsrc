@@ -1,10 +1,10 @@
-$NetBSD: patch-base_memory_protected__memory.h,v 1.33 2026/11/19 19:45:50 kikadf Exp $
+$NetBSD: patch-base_memory_protected__memory.h,v 1.34 2026/12/06 14:42:48 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/memory/protected_memory.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- base/memory/protected_memory.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ base/memory/protected_memory.h
 @@ -115,12 +115,12 @@ __declspec(selectany) char __stop_protec
  

@@ -1,10 +1,10 @@
-$NetBSD: patch-services_screen__ai_public_cpp_utilities.cc,v 1.33 2026/11/19 19:46:06 kikadf Exp $
+$NetBSD: patch-services_screen__ai_public_cpp_utilities.cc,v 1.34 2026/12/06 14:43:01 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/screen_ai/public/cpp/utilities.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- services/screen_ai/public/cpp/utilities.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ services/screen_ai/public/cpp/utilities.cc
 @@ -26,7 +26,7 @@ namespace {
  // The maximum image dimension which is processed without downsampling by OCR.

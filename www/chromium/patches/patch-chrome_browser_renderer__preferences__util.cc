@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_renderer__preferences__util.cc,v 1.33 2026/11/19 19:45:54 kikadf Exp $
+$NetBSD: patch-chrome_browser_renderer__preferences__util.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/renderer_preferences_util.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/browser/renderer_preferences_util.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/browser/renderer_preferences_util.cc
 @@ -42,12 +42,12 @@
  #include "ui/events/keycodes/keyboard_codes.h"

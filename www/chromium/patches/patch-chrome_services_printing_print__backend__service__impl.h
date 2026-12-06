@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_services_printing_print__backend__service__impl.h,v 1.19 2026/11/19 19:45:57 kikadf Exp $
+$NetBSD: patch-chrome_services_printing_print__backend__service__impl.h,v 1.20 2026/12/06 14:42:53 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/services/printing/print_backend_service_impl.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- chrome/services/printing/print_backend_service_impl.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ chrome/services/printing/print_backend_service_impl.h
 @@ -28,7 +28,7 @@
  #include "printing/printing_context.h"

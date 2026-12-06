@@ -1,10 +1,10 @@
-$NetBSD: patch-components_notebooks_internal_notebooks__network__service__impl.cc,v 1.8 2026/11/19 19:45:59 kikadf Exp $
+$NetBSD: patch-components_notebooks_internal_notebooks__network__service__impl.cc,v 1.9 2026/12/06 14:42:55 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/notebooks/internal/notebooks_network_service_impl.cc.orig	2026-11-11 21:01:38.000000000 +0000
+--- components/notebooks/internal/notebooks_network_service_impl.cc.orig	2026-11-30 23:13:45.000000000 +0000
 +++ components/notebooks/internal/notebooks_network_service_impl.cc
 @@ -69,7 +69,7 @@ Device GetDevice() {
    return Device::kMobileAndroid;

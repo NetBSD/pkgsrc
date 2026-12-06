@@ -1,10 +1,10 @@
-$NetBSD: patch-gpu_vulkan_vulkan__function__pointers.h,v 1.33 2026/11/19 19:46:02 kikadf Exp $
+$NetBSD: patch-gpu_vulkan_vulkan__function__pointers.h,v 1.34 2026/12/06 14:42:58 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/vulkan/vulkan_function_pointers.h.orig	2026-11-11 21:01:38.000000000 +0000
+--- gpu/vulkan/vulkan_function_pointers.h.orig	2026-11-30 23:13:45.000000000 +0000
 +++ gpu/vulkan/vulkan_function_pointers.h
 @@ -393,7 +393,7 @@ struct COMPONENT_EXPORT(VULKAN) VulkanFu
    VulkanFunction<PFN_vkGetSwapchainImagesKHR> vkGetSwapchainImagesKHR;

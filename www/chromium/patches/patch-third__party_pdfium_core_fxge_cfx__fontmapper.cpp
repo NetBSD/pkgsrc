@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_pdfium_core_fxge_cfx__fontmapper.cpp,v 1.33 2026/11/19 19:46:08 kikadf Exp $
+$NetBSD: patch-third__party_pdfium_core_fxge_cfx__fontmapper.cpp,v 1.34 2026/12/06 14:43:03 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/pdfium/core/fxge/cfx_fontmapper.cpp.orig	2026-11-11 21:01:38.000000000 +0000
+--- third_party/pdfium/core/fxge/cfx_fontmapper.cpp.orig	2026-11-30 23:13:45.000000000 +0000
 +++ third_party/pdfium/core/fxge/cfx_fontmapper.cpp
 @@ -42,7 +42,7 @@ constexpr AltFontFamily kAltFontFamilies
      {"ForteMT", "Forte"},
