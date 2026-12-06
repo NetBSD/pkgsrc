@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.23 2026/11/08 15:49:07 wiz Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/06 13:58:35 wiz Exp $
 
-DISTNAME=	hwdata-0.413
+DISTNAME=	hwdata-0.414
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=vcrhonek/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
