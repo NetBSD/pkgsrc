@@ -1,4 +1,4 @@
-# $NetBSD: options.mk,v 1.19 2026/11/25 14:42:18 wiz Exp $
+# $NetBSD: options.mk,v 1.20 2026/12/06 06:27:45 vins Exp $
 
 PKG_OPTIONS_VAR=		PKG_OPTIONS.fastfetch
 PKG_OPTIONS_OPTIONAL_GROUPS=	server
@@ -26,6 +26,18 @@ PKG_SUGGESTED_OPTIONS+= opengl
 .if ${MESALIB_SUPPORTS_DRI:tl} == "yes"
 PKG_SUPPORTED_OPTIONS+=	libdrm
 PKG_SUGGESTED_OPTIONS+=	libdrm
+.endif
+
+.include "../../multimedia/libva/available.mk"
+.if ${VAAPI_AVAILABLE:tl} == "yes"
+PKG_SUPPORTED_OPTIONS+= vaapi
+PKG_SUGGESTED_OPTIONS+= vaapi
+.endif
+
+.include "../../multimedia/libvdpau/available.mk"
+.if ${VDPAU_AVAILABLE:tl} == "yes"
+PKG_SUPPORTED_OPTIONS+= vdpau
+PKG_SUGGESTED_OPTIONS+= vdpau
 .endif
 
 PKG_SUGGESTED_OPTIONS.Linux+=		dbus pulseaudio sqlite3
@@ -114,11 +126,9 @@ CMAKE_CONFIGURE_ARGS+=  -DENABLE_LUA=OFF
 ##
 .if !empty(PKG_OPTIONS:Mimagemagick)
 .  include "../../graphics/ImageMagick/buildlink3.mk"
-.  include "../../devel/zlib/buildlink3.mk"
 .else
 CMAKE_CONFIGURE_ARGS+=  -DENABLE_IMAGEMAGICK6=OFF
 CMAKE_CONFIGURE_ARGS+=  -DENABLE_IMAGEMAGICK7=OFF
-CMAKE_CONFIGURE_ARGS+=  -DENABLE_ZLIB=OFF
 .endif
 
 ##
@@ -201,6 +211,29 @@ PTHREAD_OPTS+=          require
 CMAKE_CONFIGURE_ARGS+=  -DENABLE_THREADS=ON
 .else
 CMAKE_CONFIGURE_ARGS+=  -DENABLE_THREADS=OFF
+.endif
+
+##
+## VA-API
+## Needed to detect hardware-accelerated video \
+## encoding/decoding over X11.
+##
+.if !empty(PKG_OPTIONS:Mvaapi)
+.  include "../../multimedia/libva/buildlink3.mk"
+.else
+CMAKE_CONFIGURE_ARGS+=  -DENABLE_VAX11=OFF
+CMAKE_CONFIGURE_ARGS+=  -DENABLE_VADRM=OFF
+.endif
+
+##
+## VDPAU
+## Hardware video acceleration codec detection via VDPAU-API.
+## Used primarily as a fallback for NVIDIA GPUs on Linux and BSD.
+##
+.if !empty(PKG_OPTIONS:Mvdpau)
+.  include "../../multimedia/libvdpau/buildlink3.mk"
+.else
+CMAKE_CONFIGURE_ARGS+=  -DENABLE_VDPAU=OFF
 .endif
 
 ##

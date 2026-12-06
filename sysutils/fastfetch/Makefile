@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.60 2026/11/28 07:08:20 vins Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/06 06:27:45 vins Exp $
 
 DISTNAME=	fastfetch-2.72.0
+PKGREVISION=	1
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fastfetch-cli/}
 GITHUB_TAG=	${PKGVERSION_NOREV}
@@ -39,7 +40,10 @@ CMAKE_CONFIGURE_ARGS+=	-DCMAKE_BUILD_TYPE=Release \
 			-DCUSTOM_PCI_IDS_PATH=${PREFIX}/share/hwdata/pci.ids \
 			-DCUSTOM_AMDGPU_IDS_PATH=${BUILDLINK_PREFIX.libdrm}/share/libdrm/amdgpu.ids \
 			-DENABLE_SYSTEM_YYJSON=ON \
+			-DENABLE_EMBEDDED_PCIIDS=ON \
+			-DENABLE_EMBEDDED_AMDGPUID=ON \
 			-DBUILD_FLASHFETCH=OFF \
+			-DENABLE_ZLIB=ON \
 			-DBUILD_TESTS=ON \
 			-DINSTALL_LICENSE=OFF
 
@@ -54,6 +58,7 @@ post-install:
 .include "../../lang/python/tool.mk"
 .include "../../lang/python/application.mk"
 .include "../../sysutils/hwdata/buildlink3.mk"
+.include "../../devel/zlib/buildlink3.mk"
 .include "../../devel/yyjson/buildlink3.mk"
 .include "../../devel/cmake/build.mk"
 .include "../../mk/dlopen.buildlink3.mk"
