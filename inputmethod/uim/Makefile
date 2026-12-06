@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.209 2026/11/11 11:54:11 wiz Exp $
+# $NetBSD: Makefile,v 1.210 2026/12/06 06:51:29 wiz Exp $
 
-PKGREVISION= 10
+PKGREVISION= 11
 .include "../../inputmethod/uim/Makefile.common"
 
 COMMENT=	Multilingual input method library
@@ -58,6 +58,10 @@ CONF_FILES+=		${EGDIR}/installed-modules.scm \
 
 PKG_SYSCONFSUBDIR=	uim
 INSTALLATION_DIRS+=	share/doc/uim
+
+# do not hardcode library path, pkg-config file should use '-l'
+post-build:
+	${SED} -i "s,${PREFIX}/lib/libintl.so,-lintl," ${WRKSRC}/uim.pc
 
 post-install:
 	${INSTALL_DATA} ${WRKSRC}/README ${DESTDIR}${PREFIX}/share/doc/uim
