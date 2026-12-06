@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8758 2026/12/06 09:24:24 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8759 2026/12/06 09:25:44 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12914,3 +12914,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-zensical to 0.1.5 [adam 2026-12-06]
 	Updated devel/py-wcwidth to 0.9.6 [adam 2026-12-06]
 	Updated security/mozilla-rootcerts to 1.1.20261116 [wiz 2026-12-06]
+	Updated security/mozilla-rootcerts-openssl to 2.28 [wiz 2026-12-06]
