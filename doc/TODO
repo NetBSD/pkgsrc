@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28537 2026/12/06 15:23:23 wiz Exp $
+$NetBSD: TODO,v 1.28538 2026/12/06 15:24:17 wiz Exp $
 
 Suggested new packages
 ======================
@@ -1133,7 +1133,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o py-grpcio-1.86.0
 	o py-grpcio-status-1.86.0
 	o py-hgview-1.9.0
-	o py-idna-3.21
 	o py-input-pad-1.4.2
 	o py-omniORBpy-3.7
 	o py-opentelemetry-api-1.46.1

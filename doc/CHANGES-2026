@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8792 2026/12/06 15:23:23 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8793 2026/12/06 15:24:17 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12951,3 +12951,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/ruby-llhttp-ffi to 0.5.2 [taca 2026-12-06]
 	Updated www/py-google-api-python-client to 2.203.0 [wiz 2026-12-06]
 	Updated security/py-google-auth to 2.63.3 [wiz 2026-12-06]
+	Updated www/py-idna to 3.21 [wiz 2026-12-06]
