@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/09/29 06:06:21 wiz Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/06 13:54:11 wiz Exp $
 
-DISTNAME=	gmime-3.2.15
+DISTNAME=	gmime-3.2.16
 PKGNAME=	${DISTNAME:S/gmime/gmime3/}
-PKGREVISION=	5
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jstedfast/}
 GITHUB_PROJECT=	gmime
@@ -21,9 +20,7 @@ GNU_CONFIGURE=		yes
 CONFIGURE_ARGS+=	--enable-gtk-doc=no
 PKGCONFIG_OVERRIDE+=	gmime.pc.in
 
-# one test failure as of 3.2.6
-# test-filters:
-# https://github.com/jstedfast/gmime/issues/81
+# all tests pass as of 3.2.16
 TEST_TARGET=		check
 
 .include "../../devel/glib2/buildlink3.mk"
