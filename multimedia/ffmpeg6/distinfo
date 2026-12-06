@@ -1,16 +1,14 @@
-$NetBSD: distinfo,v 1.14 2026/06/22 06:56:52 adam Exp $
+$NetBSD: distinfo,v 1.15 2026/12/06 16:58:58 adam Exp $
 
-BLAKE2s (ffmpeg-6.1.6.tar.xz) = a234b08d4c7700655a47172b3c5b1b67d108a164f11b271542409e0d19cd5a00
-SHA512 (ffmpeg-6.1.6.tar.xz) = 3fdc98fb582d8ffc537848277e603917920d300a91b095a87190f89d8a6ba6f0d3e6a76172393662a38a26a58b42da0bd4843c2bd3d990ebf136b7b7084d5864
-Size (ffmpeg-6.1.6.tar.xz) = 10497884 bytes
+BLAKE2s (ffmpeg-6.1.7.tar.xz) = 13e4ad4f6626ff04cc61f0834a958dbd47730979a805175e231aa1ff16f07eed
+SHA512 (ffmpeg-6.1.7.tar.xz) = 669018f4bbd6470dcef19859af6a2406aa02706d42e88109e47ef3312ae3450ac79068269defb67c97060015999a6841453d352e4f96d52daa2d5423084b9ec1
+Size (ffmpeg-6.1.7.tar.xz) = 10544996 bytes
 SHA1 (patch-Makefile) = 2d27f218ee49179fdea14bb5c86c506dfb64dbd6
-SHA1 (patch-configure) = 965ed15ef809d8a5a9e1a4deae8d7bcfe9bef723
+SHA1 (patch-configure) = 55a82963e6578c89307c7d04d346f361714d435f
 SHA1 (patch-doc_Makefile) = c513af183e374bff4fa5945d374ddae472d51bad
 SHA1 (patch-doc_general__contents.texi) = 13704795d2688dc0377a512dc6e65025ad674724
 SHA1 (patch-doc_indevs.texi) = 8cd421a67f34ebbe6099102bf1de7c6cdb13dcb7
 SHA1 (patch-doc_outdevs.texi) = 0aec04682b516016abe9b81f6efcbbef97b1c3b2
-SHA1 (patch-libavcodec_pcm-bluray.c) = b4b9446622e7c247c3af49840b9fa9855fbeb60d
-SHA1 (patch-libavcodec_pcm-dvd.c) = 28251c6c4c6f597c3f00b4d3a09b83235edfb9a3
 SHA1 (patch-libavdevice_Makefile) = 526efd20021068245d8904c0d55508a540ae4054
 SHA1 (patch-libavdevice_alldevices.c) = a9e2a2027fb2c18d5509b68deb5fd8523305dfc7
 SHA1 (patch-libavdevice_sunau.c) = 554a5fc77c0e94828e9eadc7f1f9d4067a76d4ae
