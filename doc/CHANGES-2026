@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8750 2026/12/06 07:13:09 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8751 2026/12/06 07:13:45 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12903,3 +12903,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/ruby-public_suffix to 7.1.0 [tsutsui 2026-12-06]
 	Updated inputmethod/uim to 1.9.7pre20251027nb11 [wiz 2026-12-06]
 	Updated security/p5-Crypt-OpenPGP to 1.22 [wiz 2026-12-06]
+	Updated security/p5-Mozilla-CA to 20261204 [wiz 2026-12-06]
