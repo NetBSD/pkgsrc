@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8805 2026/12/06 16:39:07 pin Exp $
+$NetBSD: CHANGES-2026,v 1.8806 2026/12/06 16:52:04 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12964,3 +12964,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/py-Glances to 4.5.10 [wiz 2026-12-06]
 	Updated lang/chibi-scheme to 0.12.0 [ktnb 2026-12-06]
 	Updated net/ttl to 0.27.1 [pin 2026-12-06]
+	Updated multimedia/ffmpeg8 to 8.1.4 [adam 2026-12-06]
+	Updated multimedia/ffplay8 to 8.1.4 [adam 2026-12-06]
+	Updated multimedia/ffmpeg7 to 7.1.6 [adam 2026-12-06]
+	Updated multimedia/ffplay7 to 7.1.6 [adam 2026-12-06]
