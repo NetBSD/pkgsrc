@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8753 2026/12/06 07:15:44 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8754 2026/12/06 08:05:21 vins Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12906,3 +12906,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/p5-Mozilla-CA to 20261204 [wiz 2026-12-06]
 	Updated devel/p5-Scalar-List-Utils to 1.71 [wiz 2026-12-06]
 	Updated textproc/p5-XML-Parser to 2.61 [wiz 2026-12-06]
+	Added audio/pulseaudio-module-sndio version 13.0 [vins 2026-12-06]
