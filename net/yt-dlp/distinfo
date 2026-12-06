@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.90 2026/11/24 06:36:31 adam Exp $
+$NetBSD: distinfo,v 1.91 2026/12/06 08:52:38 adam Exp $
 
-BLAKE2s (yt_dlp-2026.11.23.tar.gz) = dd976420e9bf4b975ac40e633a1bcc2d15932e6b232dded5f3f8b3e4933caec2
-SHA512 (yt_dlp-2026.11.23.tar.gz) = 3fcf2acabf0c49d24a24120d0cea882c684841ffae9837e8652248d33c2f69ff0947b74ef0904addd5bdae5e842f529fc67e3a0f72e33eac8714deb3b654dcbc
-Size (yt_dlp-2026.11.23.tar.gz) = 3051332 bytes
+BLAKE2s (yt_dlp-2026.12.6.tar.gz) = 09e3c504634a784b04526be58e26700b0fb50673d4644ee263774bf8e5f15785
+SHA512 (yt_dlp-2026.12.6.tar.gz) = eae501465872f6ef2d479812784ca44f91a641ba3f5a1c76c370a6a470aefeea777851e8c173866f4de99ca6f090473e30d0fd5a5900b093f4c0c416ee230e6a
+Size (yt_dlp-2026.12.6.tar.gz) = 3061476 bytes

@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.63 2026/11/24 06:36:31 adam Exp $
+@comment $NetBSD: PLIST,v 1.64 2026/12/06 08:52:38 adam Exp $
 bin/yt-dlp
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -2303,6 +2303,9 @@ ${PYSITELIB}/yt_dlp/extractor/streetvoice.pyo
 ${PYSITELIB}/yt_dlp/extractor/stripchat.py
 ${PYSITELIB}/yt_dlp/extractor/stripchat.pyc
 ${PYSITELIB}/yt_dlp/extractor/stripchat.pyo
+${PYSITELIB}/yt_dlp/extractor/studyflix.py
+${PYSITELIB}/yt_dlp/extractor/studyflix.pyc
+${PYSITELIB}/yt_dlp/extractor/studyflix.pyo
 ${PYSITELIB}/yt_dlp/extractor/stv.py
 ${PYSITELIB}/yt_dlp/extractor/stv.pyc
 ${PYSITELIB}/yt_dlp/extractor/stv.pyo
