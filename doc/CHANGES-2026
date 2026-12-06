@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8762 2026/12/06 10:53:40 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8763 2026/12/06 11:24:05 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12920,3 +12920,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-jwcrypto to 1.6.3 [adam 2026-12-06]
 	Updated misc/py-narwhals to 2.30.0 [adam 2026-12-06]
 	Updated x11/gtk-sharp3 to 2.99.3nb42 [wiz 2026-12-06]
+	Updated devel/py-gcovr to 8.9 [adam 2026-12-06]
+	Updated devel/py-types-setuptools to 84.2.0.20261204 [adam 2026-12-06]
