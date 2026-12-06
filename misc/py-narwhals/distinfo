@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2026/11/25 14:19:20 adam Exp $
+$NetBSD: distinfo,v 1.8 2026/12/06 09:38:42 adam Exp $
 
-BLAKE2s (narwhals-2.29.0.tar.gz) = ddeb8f6e9543dca39f1e664a87971e78dd8ba5f7e982ca9eb2fb026576c5d319
-SHA512 (narwhals-2.29.0.tar.gz) = 0b34db6afceb7858f219fe6b65a755e61240943566819b32fff89406a550a17bf4ef5354454ed6753053ccc56bee95fd7ae9049aab7d0e025df8d87d4539d6ad
-Size (narwhals-2.29.0.tar.gz) = 773295 bytes
+BLAKE2s (narwhals-2.30.0.tar.gz) = f31c20158e3a2ea871da30957c0c588000f6c0cbcc0f0a5584f699ba2547beeb
+SHA512 (narwhals-2.30.0.tar.gz) = 6b9fb738353b459bda56f782539c2773481a6308de89991ccf8769a95bf07942b4686670452aa6409ee91d376ae3b649b1a6315f815a2f73fb645c21bab726e5
+Size (narwhals-2.30.0.tar.gz) = 796850 bytes

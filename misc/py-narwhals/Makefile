@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/11/25 14:19:20 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/06 09:38:42 adam Exp $
 
-DISTNAME=	narwhals-2.29.0
+DISTNAME=	narwhals-2.30.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	misc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=n/narwhals/}
