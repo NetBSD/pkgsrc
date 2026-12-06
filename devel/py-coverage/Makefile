@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.105 2026/11/24 08:11:09 adam Exp $
+# $NetBSD: Makefile,v 1.106 2026/12/06 14:50:12 wiz Exp $
 
-DISTNAME=	coverage-7.17.5
+DISTNAME=	coverage-7.18.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=c/coverage/}
@@ -38,8 +38,8 @@ pre-test:
 	${CHMOD} 755 ${BUILDLINK_DIR}/bin/${alias}
 .endfor
 
-# as of 7.17.4, after 'make install'
-# 13 failed, 1654 passed, 62 skipped
+# as of 7.18.0, after 'make install'
+# 13 failed, 1688 passed, 66 skipped
 
 # The VirtualenvTest tests create a virtualenv and pip install into it, skip them.
 do-test:
