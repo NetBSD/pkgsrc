@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2026/11/07 12:31:57 gdt Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/06 12:23:20 gdt Exp $
 
-VERSION=	1.1.9
+VERSION=	1.2.1
 DISTTAIL=	nmeagps
 DISTNAME=	py${DISTTAIL}-${VERSION}
 PKGNAME=	${PYPKGPREFIX}-${DISTTAIL}-${VERSION}

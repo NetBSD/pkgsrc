@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2026/11/07 12:31:57 gdt Exp $
+$NetBSD: distinfo,v 1.9 2026/12/06 12:23:20 gdt Exp $
 
-BLAKE2s (pynmeagps-1.1.9.tar.gz) = f05bb244bdcc6652ba6cb1bc322e3a5f8fa1b817ddc538d108cef951c9d4bd37
-SHA512 (pynmeagps-1.1.9.tar.gz) = de8186e387f1acfed60ec1d6751a54a739d4923055c39245e56ef920f8a476ff615a9ea10532926bedd7514cec70463fb68fdc184377fe7853ec15e30475dec9
-Size (pynmeagps-1.1.9.tar.gz) = 143278 bytes
+BLAKE2s (pynmeagps-1.2.1.tar.gz) = d01f92d0b9f6031146a47a8c7c30a85cea51bf2399b1e362bac2d8a81cb937cd
+SHA512 (pynmeagps-1.2.1.tar.gz) = 0cb20cadf3d3e77db2bb42bcc95edb082214fadc2e24f41e43d6e0af9907c60ce99cf9fe9793b11c114d37c18f27a98a497d1527fb2b02797d0704d1113dbece
+Size (pynmeagps-1.2.1.tar.gz) = 145287 bytes
