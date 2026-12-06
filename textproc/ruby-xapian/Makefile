@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.11 2026/02/03 13:25:02 taca Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/06 06:55:43 wiz Exp $
 
 PKGNAME=		${RUBY_PKGPREFIX}-${PKGNAME_MODULE}
 COMMENT=		Ruby bindings for Xapian search engine
@@ -7,6 +7,9 @@ HOMEPAGE=		https://xapian.org/docs/bindings/ruby/
 CONFIGURE_ARGS+=	--with-ruby
 CONFIGURE_ENV+=		RDOC=${RDOC:Q}
 MAKE_ENV+=		RUBY_PKGPREFIX=${RUBY_PKGPREFIX:Q}
+# rdoc 7 encodes its templates to the locale encoding and fails on UTF-8
+# content because pkgsrc sets the 'C' locale; force UTF-8.
+MAKE_ENV+=		RUBYOPT=-EUTF-8
 
 REPLACE_RUBY=		ruby/docs/examples/*.rb
 RUBY_ALLOW_HAS_RDOC=	# empty
