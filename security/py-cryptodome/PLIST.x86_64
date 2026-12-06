@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST.x86_64,v 1.6 2026/11/22 19:22:20 wiz Exp $
+@comment $NetBSD: PLIST.x86_64,v 1.7 2026/12/06 14:56:31 wiz Exp $
 ${PYSITELIB}/Crypto/Cipher/_Salsa20_avx2_bmi2.so
 ${PYSITELIB}/Crypto/Cipher/_chacha20_avx2_bmi2.so
 ${PYSITELIB}/Crypto/Cipher/_raw_aegis_aesni.so
@@ -9,6 +9,7 @@ ${PYSITELIB}/Crypto/Hash/_ghash_clmul.so
 ${PYSITELIB}/Crypto/Hash/_k12_avx2_bmi2.so
 ${PYSITELIB}/Crypto/Hash/_keccak_avx2_bmi2.so
 ${PYSITELIB}/Crypto/Math/_nat_bmi2_adx.so
+${PYSITELIB}/Crypto/Protocol/_argon2_core_avx2_bmi2.so
 ${PYSITELIB}/Crypto/PublicKey/_ec_nat_bmi2_adx.so
 ${PYSITELIB}/Crypto/PublicKey/_mldsa_avx2_bmi2.so
 ${PYSITELIB}/Crypto/PublicKey/_mlkem_avx2_bmi2.so

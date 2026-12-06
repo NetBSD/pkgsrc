@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.68 2026/11/22 19:22:20 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/06 14:56:31 wiz Exp $
 
-DISTNAME=	pycryptodome-4.6.0
+DISTNAME=	pycryptodome-4.7.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/^py//}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pycryptodome/}

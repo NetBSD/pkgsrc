@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.40 2026/11/22 19:22:20 wiz Exp $
+@comment $NetBSD: PLIST,v 1.41 2026/12/06 14:56:31 wiz Exp $
 ${PYSITELIB}/Crypto/Cipher/AEGIS.py
 ${PYSITELIB}/Crypto/Cipher/AEGIS.pyc
 ${PYSITELIB}/Crypto/Cipher/AEGIS.pyo
@@ -277,6 +277,10 @@ ${PYSITELIB}/Crypto/Protocol/SecretSharing.pyo
 ${PYSITELIB}/Crypto/Protocol/__init__.py
 ${PYSITELIB}/Crypto/Protocol/__init__.pyc
 ${PYSITELIB}/Crypto/Protocol/__init__.pyo
+${PYSITELIB}/Crypto/Protocol/_argon2.py
+${PYSITELIB}/Crypto/Protocol/_argon2.pyc
+${PYSITELIB}/Crypto/Protocol/_argon2.pyo
+${PYSITELIB}/Crypto/Protocol/_argon2_core.so
 ${PYSITELIB}/Crypto/Protocol/_scrypt.so
 ${PYSITELIB}/Crypto/PublicKey/DSA.py
 ${PYSITELIB}/Crypto/PublicKey/DSA.pyc
@@ -552,6 +556,9 @@ ${PYSITELIB}/Crypto/SelfTest/Protocol/test_KDF.pyo
 ${PYSITELIB}/Crypto/SelfTest/Protocol/test_SecretSharing.py
 ${PYSITELIB}/Crypto/SelfTest/Protocol/test_SecretSharing.pyc
 ${PYSITELIB}/Crypto/SelfTest/Protocol/test_SecretSharing.pyo
+${PYSITELIB}/Crypto/SelfTest/Protocol/test_argon2.py
+${PYSITELIB}/Crypto/SelfTest/Protocol/test_argon2.pyc
+${PYSITELIB}/Crypto/SelfTest/Protocol/test_argon2.pyo
 ${PYSITELIB}/Crypto/SelfTest/Protocol/test_ecdh.py
 ${PYSITELIB}/Crypto/SelfTest/Protocol/test_ecdh.pyc
 ${PYSITELIB}/Crypto/SelfTest/Protocol/test_ecdh.pyo
@@ -624,6 +631,9 @@ ${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_RSA.pyo
 ${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_SLHDSA.py
 ${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_SLHDSA.pyc
 ${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_SLHDSA.pyo
+${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_openssh_cert.py
+${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_openssh_cert.pyc
+${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_openssh_cert.pyo
 ${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_passphrase.py
 ${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_passphrase.pyc
 ${PYSITELIB}/Crypto/SelfTest/PublicKey/test_import_passphrase.pyo
@@ -675,6 +685,9 @@ ${PYSITELIB}/Crypto/SelfTest/Util/test_number.pyo
 ${PYSITELIB}/Crypto/SelfTest/Util/test_raw_api.py
 ${PYSITELIB}/Crypto/SelfTest/Util/test_raw_api.pyc
 ${PYSITELIB}/Crypto/SelfTest/Util/test_raw_api.pyo
+${PYSITELIB}/Crypto/SelfTest/Util/test_raw_api_ffi.py
+${PYSITELIB}/Crypto/SelfTest/Util/test_raw_api_ffi.pyc
+${PYSITELIB}/Crypto/SelfTest/Util/test_raw_api_ffi.pyo
 ${PYSITELIB}/Crypto/SelfTest/Util/test_rfc1751.py
 ${PYSITELIB}/Crypto/SelfTest/Util/test_rfc1751.pyc
 ${PYSITELIB}/Crypto/SelfTest/Util/test_rfc1751.pyo
@@ -752,6 +765,12 @@ ${PYSITELIB}/Crypto/Util/_file_system.pyo
 ${PYSITELIB}/Crypto/Util/_raw_api.py
 ${PYSITELIB}/Crypto/Util/_raw_api.pyc
 ${PYSITELIB}/Crypto/Util/_raw_api.pyo
+${PYSITELIB}/Crypto/Util/_raw_api_ffi.py
+${PYSITELIB}/Crypto/Util/_raw_api_ffi.pyc
+${PYSITELIB}/Crypto/Util/_raw_api_ffi.pyo
+${PYSITELIB}/Crypto/Util/_raw_api_ffi_build.py
+${PYSITELIB}/Crypto/Util/_raw_api_ffi_build.pyc
+${PYSITELIB}/Crypto/Util/_raw_api_ffi_build.pyo
 ${PYSITELIB}/Crypto/Util/_strxor.so
 ${PYSITELIB}/Crypto/Util/_threads.py
 ${PYSITELIB}/Crypto/Util/_threads.pyc

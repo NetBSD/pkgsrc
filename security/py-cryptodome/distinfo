@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.54 2026/11/22 19:22:20 wiz Exp $
+$NetBSD: distinfo,v 1.55 2026/12/06 14:56:31 wiz Exp $
 
-BLAKE2s (pycryptodome-4.6.0.tar.gz) = 822ed6cf762706c6aa9ed4e73f4dd3acacb3340d8599ece8d13e3d0d4b42fd8c
-SHA512 (pycryptodome-4.6.0.tar.gz) = eef301d4ee2757dbbd7d2dc52b2e62ab4dd4940e7a3552e67212e18e44bd6f804fb21db5320fdfd67eb42b65265839ef008504d991301ec24f567c2532413a65
-Size (pycryptodome-4.6.0.tar.gz) = 1976136 bytes
+BLAKE2s (pycryptodome-4.7.0.tar.gz) = 8f30d78a9d26793acd725b9883d2441fbc3c7dac171377f1ef5366aa86d833c8
+SHA512 (pycryptodome-4.7.0.tar.gz) = f9b7704100ee03b5a506c9494c7ad9143eaeb091390060b386e3a4ea7c3d3d1682318c112dd52b621bc54a5bf352f506150871aaf0646aba1254d77b700a5c26
+Size (pycryptodome-4.7.0.tar.gz) = 2038525 bytes
