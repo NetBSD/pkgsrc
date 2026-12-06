@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.70 2026/04/19 22:48:14 mrg Exp $
+$NetBSD: distinfo,v 1.71 2026/12/06 07:33:34 tsutsui Exp $
 
 BLAKE2s (gxemul-0.7.0.tar.gz) = b379c244d2e56b5fec53f9af66974f3ef91cca7cf3ee586d85e1a7c5ab2adbd9
 SHA512 (gxemul-0.7.0.tar.gz) = d977342843e903aedd9dcdf6fdab81ceb5ee1552bf3b90deb77eb59b42e5fad3a65f216ce33cf33259372ff9a10af5b1365827de949f0c61fb9859b417972c71
@@ -7,9 +7,22 @@ SHA1 (patch-doc_machine__cats.html) = 1c67fbfe42fa86427e3ebdc6720b894123eb4672
 SHA1 (patch-src_cpus_cpu__arm.c) = c34c78a13a65b06d8a0011a8bbb27ecaed3f4db9
 SHA1 (patch-src_cpus_cpu__arm__instr.c) = b91c6b4de6f47de28db259dac6146f46d3f81787
 SHA1 (patch-src_cpus_cpu__arm__instr__dpi.c) = 160d870151cd25e5393f57acbf91525b69fa41f3
+SHA1 (patch-src_cpus_cpu__m88k.c) = 4113e6d68099790e2eb61e3288de7b53def9dba5
+SHA1 (patch-src_cpus_cpu__m88k__instr.c) = 24e42ced5a4e1b323f52ef7dd4028e05cb6dc002
+SHA1 (patch-src_cpus_cpu__m88k__instr__loadstore.c) = 14aea08381afd965c44226364205ffa5063d4020
 SHA1 (patch-src_cpus_cpu__sh.c) = 40c8989dcb2e17989a64b6ea4d19f85439fd6e69
 SHA1 (patch-src_cpus_cpu__sh__instr.c) = da365d33c9dbb29d755042bdef6caef549c68fde
+SHA1 (patch-src_cpus_generate__m88k__bcnd.c) = 23e5f5947d2e5538247524c518e8df1926a3bf12
+SHA1 (patch-src_devices_dev__clmpcc.c) = 5b7289f7fb89189ca755b09cafdf117f476aa927
+SHA1 (patch-src_devices_dev__lunafb.c) = 37535cf6752bccee6c957654328a782862754e68
+SHA1 (patch-src_devices_dev__m8820x.c) = 8b0004c7fb04ee34b22ce18a2f5e03f47573b1b0
+SHA1 (patch-src_devices_dev__mb89352.c) = 4421362aace9053636a250cb61254a5b6e18e9a2
+SHA1 (patch-src_devices_dev__osiop.c) = 839bf53411f6c87a78fd7aca9977d0da63c830af
+SHA1 (patch-src_devices_dev__pcc2.c) = 01f23d9e3c290404cfd58580f725e57320f35bf7
+SHA1 (patch-src_disk_diskimage__scsicmd.c) = 5ccb720b4b39e48f31fe8c820ed55bb0f8669446
+SHA1 (patch-src_include_cpu__m88k.h) = 761c0ef75c4fa4010568dd5194ddc89219a903d9
 SHA1 (patch-src_include_thirdparty_bootblock.h) = fa1c2aadbe93746201484a8140d8e2b917fce2db
 SHA1 (patch-src_include_thirdparty_dp83932reg.h) = b64223191f039ebb6b0ac4ef83f239a93ae170b1
 SHA1 (patch-src_include_thirdparty_pcireg.h) = 304767b2ca861eb6626e09b8d6af9fae56a38164
 SHA1 (patch-src_include_thirdparty_sgi__arcbios.h) = 86658fdbcde260c71d3c29c9acd6b9ac19b48be4
+SHA1 (patch-src_machines_machine__mvme88k.c) = 924c2cb32cf27c97cad294361bd11f969156743c
