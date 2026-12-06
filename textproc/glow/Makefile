@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.59 2026/11/20 11:41:16 wiz Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/06 13:52:48 wiz Exp $
 
-DISTNAME=	glow-3.0.0
+DISTNAME=	glow-3.1.0
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=charmbracelet/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
