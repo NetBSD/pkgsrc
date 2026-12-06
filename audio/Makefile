@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.732 2026/11/14 07:23:37 wiz Exp $
+# $NetBSD: Makefile,v 1.733 2026/12/06 08:04:46 vins Exp $
 #
 
 COMMENT=	Audio tools, players, and libraries
@@ -386,6 +386,7 @@ SUBDIR+=	pragha
 SUBDIR+=	pt2-clone
 SUBDIR+=	puddletag
 SUBDIR+=	pulseaudio
+SUBDIR+=	pulseaudio-module-sndio
 SUBDIR+=	py-acoustid
 SUBDIR+=	py-audio
 SUBDIR+=	py-audioop-lts
