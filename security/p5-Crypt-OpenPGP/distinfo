@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/06/22 05:34:02 wiz Exp $
+$NetBSD: distinfo,v 1.15 2026/12/06 07:12:55 wiz Exp $
 
-BLAKE2s (Crypt-OpenPGP-1.21.tar.gz) = c66e9eea1c4a5aefe836948524ab7225fd5fc5503a2a9e959c20d99e6aede2bd
-SHA512 (Crypt-OpenPGP-1.21.tar.gz) = d1c14ed1eca150655ab348f549fd26e3da4f8e2a717c8583a3af298097fcbf7093a8a738c8e34354980d6125b045ad66f60343d56ad139fe32e61163747d49ea
-Size (Crypt-OpenPGP-1.21.tar.gz) = 132270 bytes
+BLAKE2s (Crypt-OpenPGP-1.22.tar.gz) = f57155b2a79a67a783d8630dda0c2dc5301fd336116dcc330752057dcbded804
+SHA512 (Crypt-OpenPGP-1.22.tar.gz) = 3253adbcc358c7cad98f439b3e0a0e73bc3fc3e3f8f84a747fc5324fc6f1575dea544022bb4c9da40ac128d178e5d41a9ef068923dacacd644f661d7635d4d94
+Size (Crypt-OpenPGP-1.22.tar.gz) = 165333 bytes

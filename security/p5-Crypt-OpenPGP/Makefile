@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.52 2026/07/16 19:04:44 wiz Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/06 07:12:55 wiz Exp $
 
-DISTNAME=		Crypt-OpenPGP-1.21
+DISTNAME=		Crypt-OpenPGP-1.22
 PKGNAME=		p5-${DISTNAME}
-PKGREVISION=		1
 CATEGORIES=		security perl5
 MASTER_SITES=		${MASTER_SITE_PERL_CPAN:=../../authors/id/T/TI/TIMLEGGE/}
 
@@ -38,6 +37,9 @@ DEPENDS+=		p5-libwww>=5.10:../../www/p5-libwww
 #Warning: prerequisite Alt::Crypt::RSA::BigInt 0 not found.
 #Warning: prerequisite Bytes::Random::Secure 0 not found.
 #Warning: prerequisite Crypt::IDEA 0 not found.
+
+# as of 1.22:
+# Failed 1/29 test programs. 1/767 subtests failed.
 
 USE_LANGUAGES=		# empty
 PERL5_PACKLIST=		auto/Crypt/OpenPGP/.packlist
