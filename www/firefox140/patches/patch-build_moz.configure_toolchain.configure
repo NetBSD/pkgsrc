@@ -1,0 +1,22 @@
+$NetBSD: patch-build_moz.configure_toolchain.configure,v 1.1 2026/12/06 13:12:49 wiz Exp $
+
+Use the renamed wasm32-wasip1 LLVM target when building the RLBox
+wasm sandbox with clang >= 22.1, where wasm32-wasi was renamed and
+the wasi-libc sysroot only ships include/wasm32-wasip1.
+
+--- build/moz.configure/toolchain.configure.orig	2026-09-22 19:19:41.000000000 +0000
++++ build/moz.configure/toolchain.configure
+@@ -696,6 +696,13 @@ def check_compiler(configure_cache, compiler, language
+         # This makes clang define __ANDROID_API__ and use versioned library
+         # directories from the NDK.
+         toolchain = "%s%d" % (target.toolchain, android_version)
++    elif (
++        target.kernel == "WASI"
++        and info.type == "clang"
++        and info.version >= Version("22.1")
++    ):
++        # The wasm32-wasi target was renamed to wasm32-wasip1 in LLVM 22.1.
++        toolchain = "wasm32-wasip1"
+     else:
+         toolchain = target.toolchain
+ 
