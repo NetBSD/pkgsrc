@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2024/08/18 15:02:20 leot Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/06 12:08:21 wiz Exp $
 bin/firefox128
 lib/firefox128/application.ini
 lib/firefox128/browser/chrome/icons/default/default128.png
@@ -20,6 +20,7 @@ lib/firefox128/fonts/TwemojiMozilla.ttf
 lib/firefox128/glxtest
 lib/firefox128/gmp-clearkey/0.1/libclearkey.so
 lib/firefox128/gmp-clearkey/0.1/manifest.json
+lib/firefox128/libfreebl3.so
 lib/firefox128/libgkcodecs.so
 lib/firefox128/libipcclientcerts.so
 lib/firefox128/liblgpllibs.so
@@ -28,6 +29,12 @@ ${PLIST.ffvpx}lib/firefox128/libmozavutil.so
 lib/firefox128/libmozgtk.so
 lib/firefox128/libmozsqlite3.so
 ${PLIST.wayland}lib/firefox128/libmozwayland.so
+lib/firefox128/libnss3.so
+lib/firefox128/libnssckbi.so
+lib/firefox128/libnssutil3.so
+lib/firefox128/libsmime3.so
+lib/firefox128/libsoftokn3.so
+lib/firefox128/libssl3.so
 lib/firefox128/libxul.so
 lib/firefox128/omni.ja
 lib/firefox128/pingsender
