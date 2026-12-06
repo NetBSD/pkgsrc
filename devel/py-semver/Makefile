@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/11/30 12:20:44 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/06 08:58:47 adam Exp $
 
-DISTNAME=	semver-3.2.0
+DISTNAME=	semver-3.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=s/semver/}
