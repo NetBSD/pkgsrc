@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8800 2026/12/06 16:10:07 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8801 2026/12/06 16:10:21 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12959,3 +12959,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/py-pygls to 3.0.0 [wiz 2026-12-06]
 	Updated devel/py-toolconfig to 1.4.0 [wiz 2026-12-06]
 	Updated devel/py-uv-build to 0.13.13 [wiz 2026-12-06]
+	Updated devel/py-uv to 0.13.13 [wiz 2026-12-06]
