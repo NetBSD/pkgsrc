@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.14 2026/10/16 17:13:24 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/06 15:51:29 wiz Exp $
 
-DISTNAME=	pytoolconfig-1.3.1
+DISTNAME=	pytoolconfig-1.4.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/^py//}
-PKGREVISION=	1
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pytoolconfig/}
 
