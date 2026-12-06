@@ -1,8 +1,8 @@
-$NetBSD: patch-WORKSPACE.bazel,v 1.1 2024/02/10 02:20:18 ryoon Exp $
+$NetBSD: patch-WORKSPACE.bazel,v 1.2 2026/12/06 06:51:58 wiz Exp $
 
 --- WORKSPACE.bazel.orig	2023-10-26 12:00:50.000000000 +0000
 +++ WORKSPACE.bazel
-@@ -118,7 +128,7 @@ new_local_repository(
+@@ -118,7 +118,7 @@ new_local_repository(
  # Qt for Linux
  pkg_config_repository(
    name = "qt_linux",

@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.4 2024/12/18 02:44:32 maya Exp $
+$NetBSD: distinfo,v 1.5 2026/12/06 06:51:58 wiz Exp $
 
 BLAKE2s (44dcd014f4b126f8941c29ff1b25e1584bd3eb26.zip) = 7ec1b42c9cae4578f10f4b95f86c4e8520818cf5064489291191b72ecda7c4d2
 SHA512 (44dcd014f4b126f8941c29ff1b25e1584bd3eb26.zip) = bb2c9f7e849c2d68b20a7c385768be1f735a0ca813c476d89ec80cfe25814fa7bfa2f6efa997cfaa01827c04c8fe1bcd821f41742038599b7a71a24b1214c4ea
@@ -78,7 +78,7 @@ Size (uim-mozc_mozc.patch-2.29.5268.102) = 2321 bytes
 BLAKE2s (zlib-1.2.13.tar.xz) = a7379d82dbff33a861dd6bbafb45b330a8922a6aff1c4be5b1dd415af4029bd0
 SHA512 (zlib-1.2.13.tar.xz) = 9e7ac71a1824855ae526506883e439456b74ac0b811d54e94f6908249ba8719bec4c8d7672903c5280658b26cb6b5e93ecaaafe5cdc2980c760fa196773f0725
 Size (zlib-1.2.13.tar.xz) = 1296496 bytes
-SHA1 (patch-WORKSPACE.bazel) = 10a4b9321943152c7ed00148630eff5409e13ae1
+SHA1 (patch-WORKSPACE.bazel) = 1f33754b51cade4f155a6063710906af201e446e
 SHA1 (patch-base_cpu__stats.cc) = 7e057385f271f7fa14a761d11b9a9663c5ab39b3
 SHA1 (patch-base_file_recursive.cc) = 9c6f5a2db32a757fa72b6a86d51e50f09fe9b38e
 SHA1 (patch-base_logging.cc) = dbf245a2d3869db3d5c930e9a1ccc581bb7cf216
@@ -91,6 +91,7 @@ SHA1 (patch-bazel_pkg__config__repository.bzl) = 1f0be3d001e14af31e75052aa6e3e1c
 SHA1 (patch-client_client.cc) = 2094c8d9fa9c3806fc343373ac34b7cfd441c1e8
 SHA1 (patch-config.bzl) = 2c35cc8a89ecda745604911b0430df4834548bc3
 SHA1 (patch-config_stats__config__util__test.cc) = a51e1c239c54c406b21375be526facf29d924c53
+SHA1 (patch-dictionary_pos__matcher.h) = f9258a76d0348fff24d4157b807a2c0dba6b3d81
 SHA1 (patch-gui_config__dialog_config__dialog.cc) = b7761985e9150da19deeeda9b751d6e65d488071
 SHA1 (patch-gui_config__dialog_keybinding__editor.cc) = a2e22f214f943c9d91b091432749f24900675f94
 SHA1 (patch-gui_config__dialog_keymap__editor.cc) = 12671f74b38944f908c20a48bae8e83f140732e8
@@ -102,4 +103,5 @@ SHA1 (patch-session_session.cc) = 4f2629d6831c2f1caf00f7bcc2b5a377c3db50d3
 SHA1 (patch-session_session__handler__scenario__test.cc) = 7f879d70aa88c4a512f1342b16cfd7d8c0c1eec7
 SHA1 (patch-session_session__test.cc) = da2d7033d8c3a68c1cf154f4e17a3642f34bcfb3
 SHA1 (patch-third__party_abseil-cpp_absl_base_internal_raw__logging.cc) = 26e9978a2b131c935f57e54d5fdd99bc71aa9c82
+SHA1 (patch-third__party_abseil-cpp_absl_debugging_internal_elf__mem__image.cc) = 5f72c3c18723d5bb7eeb7f8327641a049ba55aa5
 SHA1 (patch-third__party_protobuf_toolchain_cc__toolchain__config.bzl) = 5ffa624bc7ba6a195f7f6206dc1513c090d18719

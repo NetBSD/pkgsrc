@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.92 2026/11/11 11:54:11 wiz Exp $
+# $NetBSD: Makefile,v 1.93 2026/12/06 06:51:58 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/mozc-/uim-mozc-/}
 PKGREVISION=	19
@@ -23,6 +23,8 @@ do-build:
 			--distdir=${WRKSRC}/dist \
 			--jobs=${MAKE_JOBS:U1} \
 			--subcommands \
+			--copt=-Wno-deprecated-builtins \
+			--host_copt=-Wno-deprecated-builtins \
 			--config oss_linux --compilation_mode opt \
 			--experimental_cc_shared_library
 
