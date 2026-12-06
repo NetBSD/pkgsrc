@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8789 2026/12/06 15:18:42 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8790 2026/12/06 15:19:03 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12948,3 +12948,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/ruby-llhttp to 0.6.3 [taca 2026-12-06]
 	Updated devel/py-filelock to 4.3.3 [wiz 2026-12-06]
 	Updated devel/py-google-api-core to 2.45.0 [wiz 2026-12-06]
+	Updated www/ruby-llhttp-ffi to 0.5.2 [taca 2026-12-06]
