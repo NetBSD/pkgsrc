@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.45 2026/10/20 22:59:05 nia Exp $
+$NetBSD: distinfo,v 1.46 2026/12/06 09:24:09 wiz Exp $
 
-BLAKE2s (certdata-20260908.txt) = 7570bb28d4e8a175f25a9aa703a3e419324a4960a291e2c611be2b7001f3d8a1
-SHA512 (certdata-20260908.txt) = 46d681128b3aa0f22b9e3764b7ee0b2fb73dacf29231ae395d316fe956e6afdaeaf799e15632974b7802c642f057fe39a3fae21f4460831b68d9490322bfbb5a
-Size (certdata-20260908.txt) = 1375050 bytes
-SHA1 (patch-certdata.txt) = 04ed1f75d4905cc7fa80be0e6f3eeeefdc1e3f9f
+BLAKE2s (certdata-20261116.txt) = 6a2f48d154b7947e421cb7b96b21626e8ad9faffcc642f53128af92bf04197a3
+SHA512 (certdata-20261116.txt) = 7882e470770ab063dcefe30758fe2d266d9be9fa239fd8f8f4bf501a4d750c78d7a66f058f9c1125f98e2da762a2052e2c17ba7c737d58d34d622bbff1dd38cf
+Size (certdata-20261116.txt) = 1338990 bytes

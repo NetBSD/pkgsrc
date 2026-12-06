@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.68 2026/10/20 22:59:05 nia Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/06 09:24:09 wiz Exp $
 #
 # Please also update the dependency pattern in mozilla-rootcerts-openssl
 # and bump its version when updating this package.
 
 DISTNAME=	mozilla-rootcerts-1.1.${CERTDATA_DATE}
-PKGREVISION=	2
 CATEGORIES=	security
 MASTER_SITES=	-https://hg.mozilla.org/mozilla-central/raw-file/${CERTDATA_COMMIT}/security/nss/lib/ckfw/builtins/certdata.txt
 EXTRACT_SUFX=	# empty
@@ -20,9 +19,9 @@ USE_TOOLS=	awk:run echo:run expr:run ln:run ls:run openssl:run rm:run mkdir:run
 # This must be kept in sync with security/mozilla-rootcerts-openssl
 # https://hg-edge.mozilla.org/mozilla-central/log/tip/security/nss/lib/ckfw/builtins/certdata.txt
 # 'created' date
-CERTDATA_DATE=		20260908
+CERTDATA_DATE=		20261116
 # 'git commit hash'
-CERTDATA_COMMIT=	2cdbc69c6d239e6a406bf607f8d6fc1c0bd9af6c
+CERTDATA_COMMIT=	51de121838451145b3e9c29d40ad8bbea66d32d6
 CERTDATA=		certdata-${CERTDATA_DATE}.txt
 
 WRKSRC=		${WRKDIR}
