@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8748 2026/12/06 05:34:35 tsutsui Exp $
+$NetBSD: CHANGES-2026,v 1.8749 2026/12/06 06:51:39 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12901,3 +12901,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/ddns-route53 to 3.0.0 [drixter 2026-12-05]
 	Updated textproc/miller to 6.24.0 [drixter 2026-12-06]
 	Updated net/ruby-public_suffix to 7.1.0 [tsutsui 2026-12-06]
+	Updated inputmethod/uim to 1.9.7pre20251027nb11 [wiz 2026-12-06]
