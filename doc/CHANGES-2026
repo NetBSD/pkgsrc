@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8793 2026/12/06 15:24:17 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8794 2026/12/06 15:42:08 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12952,3 +12952,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-google-api-python-client to 2.203.0 [wiz 2026-12-06]
 	Updated security/py-google-auth to 2.63.3 [wiz 2026-12-06]
 	Updated www/py-idna to 3.21 [wiz 2026-12-06]
+	Updated devel/py-opentelemetry-api to 1.46.1 [wiz 2026-12-06]
