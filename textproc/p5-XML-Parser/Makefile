@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/07/16 19:05:26 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/06 07:15:32 wiz Exp $
 
-DISTNAME=	XML-Parser-2.59
+DISTNAME=	XML-Parser-2.61
 PKGNAME=	p5-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	textproc perl5
 MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=../../authors/id/T/TO/TODDR/}
 

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.25 2026/05/24 17:57:31 wiz Exp $
+$NetBSD: distinfo,v 1.26 2026/12/06 07:15:32 wiz Exp $
 
-BLAKE2s (XML-Parser-2.59.tar.gz) = e01f4e353b3168bd2f6e70c60ab8ebddbdde7977daec7a2a988afb1e0f2f52e4
-SHA512 (XML-Parser-2.59.tar.gz) = 395ad365ae6209827737448711d5d5f61daf013380d196d26a5c7a88c0aa353baa09c775e6086622b491e515824b957022f4c119264559127fdb97f4cbe22381
-Size (XML-Parser-2.59.tar.gz) = 472643 bytes
+BLAKE2s (XML-Parser-2.61.tar.gz) = ea1de2e21261b6ee7a2c55af7572754ea8a2379d0d09a97ef3192490091f9be2
+SHA512 (XML-Parser-2.61.tar.gz) = 22c707f87b947f71cc2267e1c08e2464d75a9f11d4f869402add24178f4c8eed738aa4dc06745a957bf894e93215ce9afbba9477cd247daca9bb48c5266b5200
+Size (XML-Parser-2.61.tar.gz) = 484123 bytes
