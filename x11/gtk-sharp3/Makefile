@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/11/11 11:56:28 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/06 10:53:30 wiz Exp $
 
 DISTNAME=	gtk-sharp-2.99.3
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gtk-sharp/2.99/}
 EXTRACT_SUFX=	.tar.xz
