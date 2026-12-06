@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/11/11 11:54:47 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/06 16:50:24 adam Exp $
 
 PKGNAME=	${DISTNAME:S/ffmpeg/ffplay7/}
-PKGREVISION=	5
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ffmpeg.org/
 COMMENT=	Simple SDL frontend for FFmpeg
