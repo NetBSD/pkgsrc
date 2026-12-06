@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.61 2026/11/29 18:01:10 fox Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/06 16:16:06 wiz Exp $
 
-DISTNAME=	glances-4.5.9
+DISTNAME=	glances-4.5.10
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/g/G/}
-PKGREVISION=	1
 CATEGORIES=	sysutils python
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nicolargo/}
 GITHUB_PROJECT=	glances
@@ -50,12 +49,12 @@ SKIP_TESTS+=	test_plugin_wifi_nl80211.py::test_no_wireless_hardware_is_empty_not
 .endif
 .if ${OPSYS} == "NetBSD" || ${OPSYS} == "OpenBSD"
 # psutil cannot count physical cores on these platforms and documents
-# cpu_count(logical=False) as always None there; 
+# cpu_count(logical=False) as always None there;
 SKIP_TESTS+=	test_plugin_load.py::TestLoadHelperFunctions::test_phys_core_returns_int
 .endif
 TEST_ENV+=		PYTEST_ADDOPTS=${SKIP_TESTS:S,^,--deselect tests/,:Q}
-# as of 4.5.9
-# 1011 passed, 40 skipped, 22 deselected
+# as of 4.5.10
+# 1025 passed, 40 skipped, 22 deselected
 
 USE_LANGUAGES=	# none
 
