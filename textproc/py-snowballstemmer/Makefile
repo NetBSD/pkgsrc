@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/06/03 05:21:49 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/06 16:12:16 wiz Exp $
 
-DISTNAME=	snowballstemmer-3.1.1
+DISTNAME=	snowballstemmer-3.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=s/snowballstemmer/}

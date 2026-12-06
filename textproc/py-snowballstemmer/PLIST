@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.8 2026/05/25 06:30:05 adam Exp $
+@comment $NetBSD: PLIST,v 1.9 2026/12/06 16:12:16 wiz Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -37,6 +37,9 @@ ${PYSITELIB}/snowballstemmer/dutch_porter_stemmer.pyo
 ${PYSITELIB}/snowballstemmer/dutch_stemmer.py
 ${PYSITELIB}/snowballstemmer/dutch_stemmer.pyc
 ${PYSITELIB}/snowballstemmer/dutch_stemmer.pyo
+${PYSITELIB}/snowballstemmer/earlymodernenglish_stemmer.py
+${PYSITELIB}/snowballstemmer/earlymodernenglish_stemmer.pyc
+${PYSITELIB}/snowballstemmer/earlymodernenglish_stemmer.pyo
 ${PYSITELIB}/snowballstemmer/english_stemmer.py
 ${PYSITELIB}/snowballstemmer/english_stemmer.pyc
 ${PYSITELIB}/snowballstemmer/english_stemmer.pyo
@@ -118,6 +121,9 @@ ${PYSITELIB}/snowballstemmer/tamil_stemmer.pyo
 ${PYSITELIB}/snowballstemmer/turkish_stemmer.py
 ${PYSITELIB}/snowballstemmer/turkish_stemmer.pyc
 ${PYSITELIB}/snowballstemmer/turkish_stemmer.pyo
+${PYSITELIB}/snowballstemmer/ukrainian_stemmer.py
+${PYSITELIB}/snowballstemmer/ukrainian_stemmer.pyc
+${PYSITELIB}/snowballstemmer/ukrainian_stemmer.pyo
 ${PYSITELIB}/snowballstemmer/yiddish_stemmer.py
 ${PYSITELIB}/snowballstemmer/yiddish_stemmer.pyc
 ${PYSITELIB}/snowballstemmer/yiddish_stemmer.pyo
