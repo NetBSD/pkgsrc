@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.6 2026/09/22 11:24:09 adam Exp $
+$NetBSD: distinfo,v 1.7 2026/12/06 16:48:37 adam Exp $
 
-BLAKE2s (ffmpeg-8.1.3.tar.xz) = 9df1024b016be942cd585280887e6ee1850d0328fff3f34bc6774e5c6373d224
-SHA512 (ffmpeg-8.1.3.tar.xz) = acc7dbacde58c91bbc4a86fa589d317515d40bc9bc1ca5f9c020034bb54bf3c8cd61ed70ce437b962bd50332ea8378b3ad52da1942cfdb29e380c33a90d2f0c1
-Size (ffmpeg-8.1.3.tar.xz) = 11732036 bytes
+BLAKE2s (ffmpeg-8.1.4.tar.xz) = 2ec59d9687117ef67a1865868c086aad984305d9d177463e7d74e55cc55086b8
+SHA512 (ffmpeg-8.1.4.tar.xz) = d022bc5c703219fa686f9b9a1cba8679dedf4a17fb6cbe585405a036375531fbf98b94ed6695c7876979b06c4f50c86ac45e5df98eadc6d2d4303483e3c1f3bb
+Size (ffmpeg-8.1.4.tar.xz) = 11782376 bytes
 SHA1 (patch-Makefile) = 2d27f218ee49179fdea14bb5c86c506dfb64dbd6
 SHA1 (patch-configure) = 007a0cfaebb39b9d729c3c888b11e82e33cdb9aa
 SHA1 (patch-doc_Makefile) = 66e884b555dfe6a4023142b46dbc567d102a0336
