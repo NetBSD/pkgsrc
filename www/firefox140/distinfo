@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.24 2026/12/06 13:12:49 wiz Exp $
+$NetBSD: distinfo,v 1.25 2026/12/06 20:06:19 wiz Exp $
 
 BLAKE2s (firefox-140.17.0esr.source.tar.xz) = 8450cae92597fc4860dbfa42e145c587dd5022c8e2d427d1da8f480d3ff50031
 SHA512 (firefox-140.17.0esr.source.tar.xz) = c569f4f1ecbadec4c24ab60af6c8ff03f6c1292e7b2446edca7cc6f5575bd8d98e3ee9efb9877eba98bdb15354a4c4260515f8c6fd9aa9d198b26722f60ae5f4
@@ -49,6 +49,8 @@ SHA1 (patch-third__party_libwebrtc_rtc__base_platform__thread__types.cc) = 8ae75
 SHA1 (patch-third__party_libwebrtc_system__wrappers_source_cpu__features__linux.cc) = b90e22b50879f7adcc1da3a993f52c0701b720f8
 SHA1 (patch-third__party_python_dlmanager_check.py) = 69054522d8ced8cb47e65e5a8b1a87ed5ce6708e
 SHA1 (patch-third__party_python_jsonschema_jsonschema_validators.py) = 24c84c8f8ca2bc39088001dffdcb05be3ac84c76
+SHA1 (patch-third__party_python_typing_extensions_typing_extensions.py) = 39bac2401b7d869fd6a33f7a472883bc644fefb3
+SHA1 (patch-third__party_rust_bindgen_ir_comp.rs) = cfb2e4452c339ee1b39787a9d41b1737618cffe4
 SHA1 (patch-third__party_sqlite3_ext_moz.build) = 026483e9cdc61eda80b699978b1677e1b6d3ff6d
 SHA1 (patch-third__party_sqlite3_src_moz.build) = b26856a4b87aa12211575d9982f62dc899474b52
 SHA1 (patch-third__party_wasm2c_src_c-writer.cc) = 38eb2ee0e00722aa1380540b83648b43723719aa
