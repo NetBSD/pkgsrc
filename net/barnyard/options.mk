@@ -1,4 +1,4 @@
-# $NetBSD: options.mk,v 1.2 2019/11/03 11:45:30 rillig Exp $
+# $NetBSD: options.mk,v 1.3 2026/12/06 18:07:17 wiz Exp $
 
 PKG_OPTIONS_VAR=	PKG_OPTIONS.barnyard
 PKG_SUPPORTED_OPTIONS=	mysql pgsql
@@ -12,9 +12,9 @@ PKG_SUGGESTED_OPTIONS=	mysql
 .if !empty(PKG_OPTIONS:Mpgsql)
 .  include "../../mk/pgsql.buildlink3.mk"
 CONFIGURE_ARGS+=	--enable-postgres
-CONFIGURE_ARGS+=	--with-postgres-includes=${PREFIX}/include/postgresql
-CONFIGURE_ARGS+=	--with-postgres-libraries=${PREFIX}/lib/postgresql
-LIBS+=			${COMPILER_RPATH_FLAG}${PREFIX}/lib/postgresql
+CONFIGURE_ARGS+=	--with-postgres-includes=${PREFIX}/include
+CONFIGURE_ARGS+=	--with-postgres-libraries=${PREFIX}/lib
+LIBS+=			${COMPILER_RPATH_FLAG}${PREFIX}/lib
 .endif
 
 ###
