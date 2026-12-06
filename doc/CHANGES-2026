@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8766 2026/12/06 13:52:59 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8767 2026/12/06 13:54:21 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12925,3 +12925,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated geography/py-nmeagps to 1.2.1 [gdt 2026-12-06]
 	Updated converters/aklomp-base64 to 0.6.0 [wiz 2026-12-06]
 	Updated textproc/glow to 3.1.0 [wiz 2026-12-06]
+	Updated mail/gmime3 to 3.2.16 [wiz 2026-12-06]
