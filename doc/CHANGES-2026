@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8756 2026/12/06 09:00:37 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8757 2026/12/06 09:10:38 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12911,3 +12911,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/yt-dlp to 2026.12.6 [adam 2026-12-06]
 	Updated devel/py-semver to 3.2.1 [adam 2026-12-06]
 	Updated www/py-django-stubs-ext to 6.1.3 [adam 2026-12-06]
+	Updated www/py-zensical to 0.1.5 [adam 2026-12-06]
+	Updated devel/py-wcwidth to 0.9.6 [adam 2026-12-06]
