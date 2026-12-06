@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8806 2026/12/06 16:52:04 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8807 2026/12/06 17:06:26 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12968,3 +12968,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated multimedia/ffplay8 to 8.1.4 [adam 2026-12-06]
 	Updated multimedia/ffmpeg7 to 7.1.6 [adam 2026-12-06]
 	Updated multimedia/ffplay7 to 7.1.6 [adam 2026-12-06]
+	Updated multimedia/ffmpeg6 to 6.1.7 [adam 2026-12-06]
+	Updated multimedia/ffplay6 to 6.1.7 [adam 2026-12-06]
+	Updated multimedia/ffmpeg4 to 4.4.9 [adam 2026-12-06]
+	Updated multimedia/ffplay4 to 4.4.9 [adam 2026-12-06]
