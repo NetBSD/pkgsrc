@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.22 2026/11/15 19:57:32 wiz Exp $
+$NetBSD: distinfo,v 1.23 2026/12/06 14:38:55 wiz Exp $
 
-BLAKE2s (utf8-cpp-5.0.0.tar.gz) = 9aacc95ded64cd425f6862c28967fd6c59e4e747ff9877c54cc6b2a34e2311ea
-SHA512 (utf8-cpp-5.0.0.tar.gz) = 3abff4aef40a418f546e4033c71be6d77071b2603a5e518cae07d8120ecaebee34f6e3aef7b75928846ac5cd0cd103398e84aa38a126df50f8b0abd544173d43
-Size (utf8-cpp-5.0.0.tar.gz) = 43991 bytes
+BLAKE2s (utf8-cpp-5.0.1.tar.gz) = 34e88601bf083a76f6bc85218343aa4ddbb6597e30b45eabcc9d14225ac4288e
+SHA512 (utf8-cpp-5.0.1.tar.gz) = c3e513975ff2623161c7b9ebc7b9a23a2727b55f5b5082b3492a7c96e16931e089df874eafb3f03350a32f066b85bcbdb0d14ed0515b32ce9a1db6e2be1f8600
+Size (utf8-cpp-5.0.1.tar.gz) = 44437 bytes
 SHA1 (patch-CMakeLists.txt) = 29081aecbf01cb63a3eebb80b8c72f2673cc488c
