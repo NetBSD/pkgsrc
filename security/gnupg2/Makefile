@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.185 2026/11/12 18:56:58 gutteridge Exp $
+# $NetBSD: Makefile,v 1.186 2026/12/06 14:26:45 wiz Exp $
 
 DISTNAME=	gnupg-2.5.24
 PKGNAME=	${DISTNAME:S/gnupg-/gnupg2-/}
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GNUPG:=gnupg/}
 EXTRACT_SUFX=	.tar.bz2
@@ -44,6 +44,7 @@ BUILDLINK_API_DEPENDS.sqlite3+=		sqlite3>=3.27.0
 BUILDLINK_API_DEPENDS.npth+=		npth>=1.2
 .include "../../devel/npth/buildlink3.mk"
 .include "../../devel/readline/buildlink3.mk"
+.include "../../security/gnutls/buildlink3.mk"
 BUILDLINK_API_DEPENDS.libgcrypt+=	libgcrypt>=1.12.0
 .include "../../security/libgcrypt/buildlink3.mk"
 # As of 2.5.21, configure script requests libgpg-error>=1.56

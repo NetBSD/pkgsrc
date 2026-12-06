@@ -1,8 +1,8 @@
-# $NetBSD: options.mk,v 1.15 2023/04/03 23:16:00 schmonz Exp $
+# $NetBSD: options.mk,v 1.16 2026/12/06 14:26:45 wiz Exp $
 
 PKG_OPTIONS_VAR=	PKG_OPTIONS.gnupg2
-PKG_SUPPORTED_OPTIONS=	bzip2 gnutls ldap libusb-1 zlib
-PKG_SUGGESTED_OPTIONS=	bzip2 gnutls libusb-1 zlib
+PKG_SUPPORTED_OPTIONS=	bzip2 ldap libusb-1 zlib
+PKG_SUGGESTED_OPTIONS=	bzip2 libusb-1 zlib
 
 .include "../../mk/bsd.options.mk"
 
@@ -11,14 +11,6 @@ CONFIGURE_ARGS+=       --with-bzip2=${BUILDLINK_PREFIX.bzip2}
 .include "../../archivers/bzip2/buildlink3.mk"
 .else
 CONFIGURE_ARGS+=       --disable-bzip2
-.endif
-
-PLIST_VARS+=		gnutls
-.if !empty(PKG_OPTIONS:Mgnutls)
-.include "../../security/gnutls/buildlink3.mk"
-PLIST.gnutls=		yes
-.else
-CONFIGURE_ARGS+=       --disable-gnutls
 .endif
 
 PLIST_VARS+=		ldap

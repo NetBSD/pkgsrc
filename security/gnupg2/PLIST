@@ -1,6 +1,6 @@
-@comment $NetBSD: PLIST,v 1.21 2026/02/04 10:00:26 wiz Exp $
-${PLIST.gnutls}bin/dirmngr
-${PLIST.gnutls}bin/dirmngr-client
+@comment $NetBSD: PLIST,v 1.22 2026/12/06 14:26:45 wiz Exp $
+bin/dirmngr
+bin/dirmngr-client
 bin/g13
 bin/gpg
 bin/gpg-agent
