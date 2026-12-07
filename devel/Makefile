@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4752 2026/12/07 08:40:22 wiz Exp $
+# $NetBSD: Makefile,v 1.4753 2026/12/07 15:04:28 taca Exp $
 #
 
 COMMENT=	Development utilities
@@ -3567,6 +3567,7 @@ SUBDIR+=	ruby-redmine-red-andy-theme
 SUBDIR+=	ruby-redmine-yh-theme
 SUBDIR+=	ruby-redmine60
 SUBDIR+=	ruby-redmine61
+SUBDIR+=	ruby-redmine70
 SUBDIR+=	ruby-redmine_code_review
 SUBDIR+=	ruby-redmine_lightbox2
 SUBDIR+=	ruby-redmine_theme_changer
