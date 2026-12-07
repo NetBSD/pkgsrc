@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.51 2026/12/05 10:38:07 vins Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/07 09:51:57 wiz Exp $
 
 DISTNAME=	keychain-3.0.10
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=danielrobbins/}
-GITHUB_RELEASE=	${PKGVERSION_NOREV}
+GITHUB_TAG=	${PKGVERSION_NOREV}
 
 MAINTAINER=	vins@NetBSD.org
 HOMEPAGE=	https://kernel-seeds.org/projects/keychain/
