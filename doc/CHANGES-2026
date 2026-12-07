@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8812 2026/12/07 08:23:44 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8813 2026/12/07 08:40:36 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12979,3 +12979,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-typeguard to 4.7.0 [adam 2026-12-07]
 	Updated math/py-xarray to 2026.12.0 [adam 2026-12-07]
 	Updated textproc/py-regex to 2026.12.6 [adam 2026-12-07]
+	Added devel/gn version 20261110 [wiz 2026-12-07]
