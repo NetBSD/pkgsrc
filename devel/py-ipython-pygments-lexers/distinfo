@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2025/03/12 15:04:50 adam Exp $
+$NetBSD: distinfo,v 1.2 2026/12/07 12:44:23 adam Exp $
 
-BLAKE2s (ipython_pygments_lexers-1.1.1.tar.gz) = d3c379b34db6a7e01379bff77171e87bf5d2fec3c7dc040c0580b5e15b9d9097
-SHA512 (ipython_pygments_lexers-1.1.1.tar.gz) = 603e3d9d3d22895415d2db7824648f289cea4d87692a5df2264fbbfcce2b50bf8e39a2915d5e11b37077f890d2983d125c5e4a3c97b92f9be9e5945b6a940f73
-Size (ipython_pygments_lexers-1.1.1.tar.gz) = 8393 bytes
+BLAKE2s (ipython_pygments_lexers-1.2.0.tar.gz) = 71a0a752efa99d7f222e6387f2e3b5e5ca7067c6a6aa467815b8a216a86f4fa3
+SHA512 (ipython_pygments_lexers-1.2.0.tar.gz) = 630c4ccd0ed0deba2453084c58dda3c370a58104059f77fe601406c3f909e63a50a480a57e311509d632c3aef6cac1909cb69ecd063280249c011aaf676f26c1
+Size (ipython_pygments_lexers-1.2.0.tar.gz) = 9319 bytes

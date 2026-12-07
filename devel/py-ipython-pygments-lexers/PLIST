@@ -1,9 +1,10 @@
-@comment $NetBSD: PLIST,v 1.1 2025/03/12 15:04:50 adam Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/07 12:44:23 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
 ${PYSITELIB}/${WHEEL_INFODIR}/entry_points.txt
 ${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
-${PYSITELIB}/ipython_pygments_lexers.py
-${PYSITELIB}/ipython_pygments_lexers.pyc
-${PYSITELIB}/ipython_pygments_lexers.pyo
+${PYSITELIB}/ipython_pygments_lexers/__init__.py
+${PYSITELIB}/ipython_pygments_lexers/__init__.pyc
+${PYSITELIB}/ipython_pygments_lexers/__init__.pyo
+${PYSITELIB}/ipython_pygments_lexers/py.typed
