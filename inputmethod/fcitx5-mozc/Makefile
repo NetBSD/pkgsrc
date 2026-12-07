@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.46 2026/11/11 11:54:04 wiz Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/07 14:18:19 wiz Exp $
 
 PKGNAME=	fcitx5-${DISTNAME}
 PKGREVISION=	18
@@ -37,6 +37,8 @@ do-build:
 			--host_action_env=PATH=${PATH} \
 			--action_env=PATH=${PATH} \
 			--sandbox_debug \
+			--copt=-Wno-deprecated-builtins \
+			--host_copt=-Wno-deprecated-builtins \
 			--verbose_failures \
 			--config oss_linux --compilation_mode opt
 
