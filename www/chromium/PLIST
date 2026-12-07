@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2026/11/08 15:38:50 kikadf Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/07 06:58:47 kikadf Exp $
 bin/chromedriver
 bin/chromium
 lib/chromium/chrome
@@ -464,6 +464,7 @@ share/doc/chromium/README
 share/icons/hicolor/128x128/apps/chromium.png
 share/icons/hicolor/22_monox22_mono/apps/chromium.png
 share/icons/hicolor/24x24/apps/chromium.png
+share/icons/hicolor/32x32/apps/chromium.xpm
 share/icons/hicolor/256x256/apps/chromium.png
 share/icons/hicolor/48x48/apps/chromium.png
 share/icons/hicolor/64x64/apps/chromium.png
