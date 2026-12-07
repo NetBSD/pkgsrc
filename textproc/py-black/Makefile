@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.47 2026/10/16 19:44:15 adam Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/07 12:42:25 adam Exp $
 
-DISTNAME=	black-26.10.1
+DISTNAME=	black-26.12.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=b/black/}
@@ -26,7 +26,7 @@ USE_LANGUAGES=	# none
 
 PYTHON_VERSIONS_INCOMPATIBLE=	311
 
-PY_RENAME_BINARIES=	black blackd
+PY_RENAME_BINARIES=	black blackd blackd-format
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"

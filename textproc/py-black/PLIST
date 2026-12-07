@@ -1,6 +1,7 @@
-@comment $NetBSD: PLIST,v 1.11 2025/11/14 13:38:33 adam Exp $
+@comment $NetBSD: PLIST,v 1.12 2026/12/07 12:42:25 adam Exp $
 bin/black-${PYVERSSUFFIX}
 bin/blackd-${PYVERSSUFFIX}
+bin/blackd-format-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -99,6 +100,12 @@ ${PYSITELIB}/blackd/client.pyo
 ${PYSITELIB}/blackd/middlewares.py
 ${PYSITELIB}/blackd/middlewares.pyc
 ${PYSITELIB}/blackd/middlewares.pyo
+${PYSITELIB}/blackd_format/__init__.py
+${PYSITELIB}/blackd_format/__init__.pyc
+${PYSITELIB}/blackd_format/__init__.pyo
+${PYSITELIB}/blackd_format/__main__.py
+${PYSITELIB}/blackd_format/__main__.pyc
+${PYSITELIB}/blackd_format/__main__.pyo
 ${PYSITELIB}/blib2to3/Grammar.txt
 ${PYSITELIB}/blib2to3/LICENSE
 ${PYSITELIB}/blib2to3/PatternGrammar.txt
@@ -109,9 +116,6 @@ ${PYSITELIB}/blib2to3/__init__.pyo
 ${PYSITELIB}/blib2to3/pgen2/__init__.py
 ${PYSITELIB}/blib2to3/pgen2/__init__.pyc
 ${PYSITELIB}/blib2to3/pgen2/__init__.pyo
-${PYSITELIB}/blib2to3/pgen2/conv.py
-${PYSITELIB}/blib2to3/pgen2/conv.pyc
-${PYSITELIB}/blib2to3/pgen2/conv.pyo
 ${PYSITELIB}/blib2to3/pgen2/driver.py
 ${PYSITELIB}/blib2to3/pgen2/driver.pyc
 ${PYSITELIB}/blib2to3/pgen2/driver.pyo
