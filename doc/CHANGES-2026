@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8816 2026/12/07 11:02:21 pin Exp $
+$NetBSD: CHANGES-2026,v 1.8817 2026/12/07 11:04:23 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12984,3 +12984,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/rudiments to 2.2.0 [adam 2026-12-07]
 	Updated databases/sqlrelay to 2.2.0 [adam 2026-12-07]
 	Updated misc/rozi to 0.3.1 [pin 2026-12-07]
+	Updated net/xfr to 0.15.1 [pin 2026-12-07]
