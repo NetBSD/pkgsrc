@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/05/11 05:41:46 adam Exp $
+$NetBSD: distinfo,v 1.15 2026/12/07 13:02:50 adam Exp $
 
-BLAKE2s (textile-4.0.4.tar.gz) = 61bb8bf173ad70ef873f00302a84a212627e39405eea1d328a8cb1838114bf19
-SHA512 (textile-4.0.4.tar.gz) = 7058595cc2497c7106bfd7d9e2fff638faae40656508b49c4e447db46db36077fdfbab6ebe673d8dd1c92af2b237b94c9f2038b5ca64abc3fb8dc9280b9ba39e
-Size (textile-4.0.4.tar.gz) = 57322 bytes
+BLAKE2s (textile-4.0.5.tar.gz) = d5849f33844f470704c026ba4e2e9872f55300c3ed6da40d8ecbc22a406e14ed
+SHA512 (textile-4.0.5.tar.gz) = 470a7a4647b6fa4122b0ba9c2972414e01a8ee71e9895def5d2da65e30defafb96700c51eb8e6f9077edac1da5afe5d6c27868e48b71eabb54adbe0027446824
+Size (textile-4.0.5.tar.gz) = 59093 bytes
