@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.39 2026/09/06 15:01:45 taca Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/07 15:12:15 taca Exp $
 
-DISTNAME=	mini_magick-5.4.0
+DISTNAME=	mini_magick-5.4.1
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	graphics
 
