@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.74 2026/12/06 14:11:52 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/07 14:56:00 wiz Exp $
 
 DISTNAME=	qpdf-12.4.3
 CATEGORIES=	print
@@ -9,6 +9,9 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://qpdf.sourceforge.io/
 COMMENT=	Structural, content-preserving transformations on PDF files
 LICENSE=	apache-2.0
+
+# test shell completion scripts
+TEST_DEPENDS+=	zsh>=0:../../shells/zsh
 
 USE_LANGUAGES=		c c++
 USE_CXX_FEATURES+=	c++20
@@ -21,8 +24,9 @@ CMAKE_CONFIGURE_ARGS+=		-DREQUIRE_CRYPTO_GNUTLS=OFF
 CMAKE_CONFIGURE_ARGS+=		-DREQUIRE_CRYPTO_OPENSSL=ON
 CMAKE_CONFIGURE_ARGS+=		-DDEFAULT_CRYPTO=openssl
 
-# as of 12.4.3, after 'make install'
-# 86% tests passed, 1 tests failed out of 7
+# as of 12.4.3
+# all tests pass
+TEST_ENV+=	LD_LIBRARY_PATH=${WRKSRC}/${CMAKE_BUILD_DIR}/libqpdf
 
 .include "../../devel/cmake/build.mk"
 .include "../../mk/jpeg.buildlink3.mk"
