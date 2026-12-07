@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1 2026/12/07 08:42:35 wiz Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/07 08:45:04 wiz Exp $
 
 DISTNAME=		Aseprite-v1.3.18.6-Source
 PKGNAME=		${DISTNAME:S,-v,-,:S,-Source,,:S,A,a,}
@@ -41,6 +41,12 @@ CMAKE_CONFIGURE_ARGS+=	-DLAF_BACKEND=skia
 
 SKIA_SRC=	${WRKSRC}/third_party/skia
 SKIA_OUT=	${SKIA_SRC}/out/Release-x64
+
+RESTRICTED=		No permission to distribute
+NO_SRC_ON_FTP=		${RESTRICTED}
+NO_BIN_ON_FTP=		${RESTRICTED}
+NO_SRC_ON_CDROM=	${RESTRICTED}
+NO_BIN_ON_CDROM=	${RESTRICTED}
 
 post-extract:
 	${MV} ${WRKSRC}/third_party/skia-m124-08a5439a6b ${WRKSRC}/third_party/skia
