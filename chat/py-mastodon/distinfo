@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2025/04/18 09:06:20 adam Exp $
+$NetBSD: distinfo,v 1.13 2026/12/07 18:45:30 adam Exp $
 
-BLAKE2s (mastodon_py-2.0.1.tar.gz) = 3157b9803daace58ae7d2c1841eae711be5586318efd5c86c2726697f4e69643
-SHA512 (mastodon_py-2.0.1.tar.gz) = 7aff1f6cf6c159d9ab95ff9d44aa1249c8db1536121fc5cd88ff0c46c22b23efb0c4857d6c6a744630b23804504b6d7886848ca194957dd524b4b014dadcd5e3
-Size (mastodon_py-2.0.1.tar.gz) = 10988936 bytes
+BLAKE2s (mastodon_py-2.4.0.tar.gz) = 72db0cea8fa20c04f510e55d5f29636185f52e676600bde89e256214ae9531f8
+SHA512 (mastodon_py-2.4.0.tar.gz) = b9bf8cedceeb1a03c7a85051f4e93503a778845dc1bbddd8e563d73e30aff19aa20b781d69063515a3289993a710c89d9ea3c59dc56f864c28397772de112c0c
+Size (mastodon_py-2.4.0.tar.gz) = 12282197 bytes

@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2025/04/18 09:06:20 adam Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/07 18:45:30 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -10,15 +10,27 @@ ${PYSITELIB}/mastodon/Mastodon.pyo
 ${PYSITELIB}/mastodon/__init__.py
 ${PYSITELIB}/mastodon/__init__.pyc
 ${PYSITELIB}/mastodon/__init__.pyo
+${PYSITELIB}/mastodon/_url_regex.py
+${PYSITELIB}/mastodon/_url_regex.pyc
+${PYSITELIB}/mastodon/_url_regex.pyo
 ${PYSITELIB}/mastodon/accounts.py
 ${PYSITELIB}/mastodon/accounts.pyc
 ${PYSITELIB}/mastodon/accounts.pyo
 ${PYSITELIB}/mastodon/admin.py
 ${PYSITELIB}/mastodon/admin.pyc
 ${PYSITELIB}/mastodon/admin.pyo
+${PYSITELIB}/mastodon/annual_reports.py
+${PYSITELIB}/mastodon/annual_reports.pyc
+${PYSITELIB}/mastodon/annual_reports.pyo
+${PYSITELIB}/mastodon/async_refresh.py
+${PYSITELIB}/mastodon/async_refresh.pyc
+${PYSITELIB}/mastodon/async_refresh.pyo
 ${PYSITELIB}/mastodon/authentication.py
 ${PYSITELIB}/mastodon/authentication.pyc
 ${PYSITELIB}/mastodon/authentication.pyo
+${PYSITELIB}/mastodon/collections.py
+${PYSITELIB}/mastodon/collections.pyc
+${PYSITELIB}/mastodon/collections.pyo
 ${PYSITELIB}/mastodon/compat.py
 ${PYSITELIB}/mastodon/compat.pyc
 ${PYSITELIB}/mastodon/compat.pyo
@@ -31,6 +43,9 @@ ${PYSITELIB}/mastodon/defaults.pyo
 ${PYSITELIB}/mastodon/endorsements.py
 ${PYSITELIB}/mastodon/endorsements.pyc
 ${PYSITELIB}/mastodon/endorsements.pyo
+${PYSITELIB}/mastodon/enums.py
+${PYSITELIB}/mastodon/enums.pyc
+${PYSITELIB}/mastodon/enums.pyo
 ${PYSITELIB}/mastodon/errors.py
 ${PYSITELIB}/mastodon/errors.pyc
 ${PYSITELIB}/mastodon/errors.pyo
@@ -64,6 +79,9 @@ ${PYSITELIB}/mastodon/polls.pyo
 ${PYSITELIB}/mastodon/preferences.py
 ${PYSITELIB}/mastodon/preferences.pyc
 ${PYSITELIB}/mastodon/preferences.pyo
+${PYSITELIB}/mastodon/profile.py
+${PYSITELIB}/mastodon/profile.pyc
+${PYSITELIB}/mastodon/profile.pyo
 ${PYSITELIB}/mastodon/push.py
 ${PYSITELIB}/mastodon/push.pyc
 ${PYSITELIB}/mastodon/push.pyo
@@ -89,6 +107,9 @@ ${PYSITELIB}/mastodon/streaming.pyo
 ${PYSITELIB}/mastodon/streaming_endpoints.py
 ${PYSITELIB}/mastodon/streaming_endpoints.pyc
 ${PYSITELIB}/mastodon/streaming_endpoints.pyo
+${PYSITELIB}/mastodon/streaming_websocket.py
+${PYSITELIB}/mastodon/streaming_websocket.pyc
+${PYSITELIB}/mastodon/streaming_websocket.pyo
 ${PYSITELIB}/mastodon/suggestions.py
 ${PYSITELIB}/mastodon/suggestions.pyc
 ${PYSITELIB}/mastodon/suggestions.pyo
