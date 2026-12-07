@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.13 2026/11/28 04:18:16 taca Exp $
+$NetBSD: distinfo,v 1.14 2026/12/07 15:18:19 taca Exp $
 
-BLAKE2s (php-mongodb/mongodb-1.21.15.tgz) = 60b06583e63222f3bfe03a3437b149dac76e107fec413514bebaade8e8d3a699
-SHA512 (php-mongodb/mongodb-1.21.15.tgz) = 769a9f52672949be322d1f275284a9faf06f975981b9d09779a867ae596796a56b81a8e578fce5a3f89f9c28e7544e1907a1b1e702d87d9b14335a8058920695
-Size (php-mongodb/mongodb-1.21.15.tgz) = 2173523 bytes
+BLAKE2s (php-mongodb/mongodb-1.21.16.tgz) = fb4c2d20da46fd1fed8e4bc03fb2e85e0e38e5a3f02f2b364070cca7155c8ebb
+SHA512 (php-mongodb/mongodb-1.21.16.tgz) = d99f4a785c807a3791cd98bb9e5a6ecaf6df482d184b51acaf18b1a40c57834f1ed0ffc30d5d6a3b11252e394c66e8d76092ff0650ce0a5bda438d788c11bbdf
+Size (php-mongodb/mongodb-1.21.16.tgz) = 2173925 bytes
 SHA1 (patch-.._package.xml) = 14a31314d0a281eb55726fc9d1acb27b0a3cf66d
 SHA1 (patch-src_libmongocrypt_src_os__posix_os__dll.c) = 8348a006bed669ce462e46a86f43c87b66e3d856

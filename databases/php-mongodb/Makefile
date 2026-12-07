@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/11/28 04:18:16 taca Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/07 15:18:19 taca Exp $
 
 MODNAME=	mongodb
-PECL_VERSION=	1.21.15
+PECL_VERSION=	1.21.16
 CATEGORIES+=	databases
 
 MAINTAINER=	bartosz.kuzma@gmail.com
