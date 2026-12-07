@@ -1,0 +1,18 @@
+$NetBSD: patch-src_libOpenImageIO_CMakeLists.txt,v 1.3 2026/12/07 21:04:42 nros Exp $
+
+* test for --exclude-libs since not all linkers support it
+
+--- src/libOpenImageIO/CMakeLists.txt.orig	2026-11-30 13:45:45.000000000 +0000
++++ src/libOpenImageIO/CMakeLists.txt
+@@ -235,9 +235,9 @@ set_target_properties(OpenImageIO
+                      )
+ 
+ set (OpenImageIO_LINK_FLAGS "${VISIBILITY_MAP_COMMAND} ${EXTRA_DSO_LINK_ARGS}")
+-if (UNIX AND NOT APPLE)
++if (HAVE_LD_EXCLUDE_LIBS_ALL)
+     # Hide symbols from any static dependent libraries embedded here.
+-    set (OpenImageIO_LINK_FLAGS "${OpenImageIO_LINK_FLAGS} -Wl,--exclude-libs,ALL")
++    set (OpenImageIO_LINK_FLAGS "${OpenImageIO_LINK_FLAGS} LINKER:--exclude-libs,ALL")
+ endif ()
+ set_target_properties (OpenImageIO PROPERTIES LINK_FLAGS ${OpenImageIO_LINK_FLAGS})
+ 

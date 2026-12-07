@@ -1,0 +1,17 @@
+$NetBSD: patch-CMakeLists.txt,v 1.5 2026/12/07 21:04:42 nros Exp $
+
+* test for --exclude-libs since not all linkers support it
+
+--- CMakeLists.txt.orig	2026-11-30 13:45:45.000000000 +0000
++++ CMakeLists.txt
+@@ -182,6 +182,10 @@ include (add_oiio_plugin)
+ # All the C++ and compiler related options and adjustments
+ include (compiler)
+ 
++# Test linker arguments
++include (CheckLinkerFlag)
++check_linker_flag(CXX "LINKER:--exclude-libs,ALL" HAVE_LD_EXCLUDE_LIBS_ALL)
++
+ # Dependency finding utilities and all dependency-related options
+ include (dependency_utils)
+ 

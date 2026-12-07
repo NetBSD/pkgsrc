@@ -1,0 +1,30 @@
+$NetBSD: patch-src_libutil_CMakeLists.txt,v 1.1 2026/12/07 21:04:42 nros Exp $
+
+* test for --exclude-libs since not all linkers support it
+
+* link with libproc on SunOS, needed for proc_get_psinfo etc used in sysutil.cpp.
+  sent and applied upstream:
+  https://github.com/AcademySoftwareFoundation/OpenImageIO/pull/5726
+
+--- src/libutil/CMakeLists.txt.orig	2026-11-30 13:45:45.000000000 +0000
++++ src/libutil/CMakeLists.txt
+@@ -21,9 +21,9 @@ endif ()
+ 
+ 
+ set (OpenImageIO_Util_LINK_FLAGS "${VISIBILITY_MAP_COMMAND} ${EXTRA_DSO_LINK_ARGS}")
+-if (UNIX AND NOT APPLE)
++if (HAVE_LD_EXCLUDE_LIBS_ALL)
+     # Hide symbols from any static dependent libraries embedded here.
+-    set (OpenImageIO_Util_LINK_FLAGS "${OpenImageIO_Util_LINK_FLAGS} -Wl,--exclude-libs,ALL")
++    set (OpenImageIO_Util_LINK_FLAGS "${OpenImageIO_Util_LINK_FLAGS} LINKER:--exclude-libs,ALL")
+ endif ()
+ 
+ 
+@@ -69,6 +69,7 @@ function (setup_oiio_util_library target
+                 tsl::robin_map
+                 $<TARGET_NAME_IF_EXISTS:TBB::tbb>
+                 ${CMAKE_DL_LIBS}
++                $<$<PLATFORM_ID:SunOS>:proc>
+             )
+ 
+     if (GCC_VERSION VERSION_GREATER_EQUAL 12.0
