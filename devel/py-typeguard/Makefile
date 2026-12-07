@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.27 2026/11/24 07:58:32 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/07 07:44:59 adam Exp $
 
-DISTNAME=	typeguard-4.6.1
+DISTNAME=	typeguard-4.7.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/typeguard/}

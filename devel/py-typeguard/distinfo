@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.21 2026/11/24 07:58:32 adam Exp $
+$NetBSD: distinfo,v 1.22 2026/12/07 07:44:59 adam Exp $
 
-BLAKE2s (typeguard-4.6.1.tar.gz) = 4dbfffdf243289604cc940aa6f0aa04fbcfc035c0a56eafc103fd70655f0a936
-SHA512 (typeguard-4.6.1.tar.gz) = cf6776707afd597c47450e890e9d3f117c2d2db14e0efccc3ab7acd20d4102e21d073e9414dac749003cc61f9d784c71b9699a9100a64bade1708b45804d41a0
-Size (typeguard-4.6.1.tar.gz) = 84528 bytes
+BLAKE2s (typeguard-4.7.0.tar.gz) = 171b1988446123ca39e112ab992db6d5fdb86477bfda106d0abf28f5625af1e0
+SHA512 (typeguard-4.7.0.tar.gz) = 3a69963d114b3656e16e910904128537015a60c0fd2b06eb5cec6db4de4c2b71a5a5153333c53ca4d8289064a76ab527570dcb05ea360f0f6301548418f473bf
+Size (typeguard-4.7.0.tar.gz) = 88483 bytes
