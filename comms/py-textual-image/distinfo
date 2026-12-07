@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/07 18:35:31 adam Exp $
+
+BLAKE2s (textual_image-0.14.4.tar.gz) = af2ed2dea50a5fd2c4bdc3c9f42926ca73f6da59f8976d81ece9c5396ecb1ce2
+SHA512 (textual_image-0.14.4.tar.gz) = eef5d264ac70fc6383667f20df63b66d258569cca946785c6479a669136d479814ec09e37ca5116aca55afbae8c78370597c8ab4be102b084693869cd1af15ba
+Size (textual_image-0.14.4.tar.gz) = 181969 bytes

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.149 2026/11/12 03:35:01 jnemeth Exp $
+# $NetBSD: Makefile,v 1.150 2026/12/07 18:35:30 adam Exp $
 #
 
 COMMENT=	Telephony and serial communication utilities
@@ -85,6 +85,7 @@ SUBDIR+=	py-termstyle
 SUBDIR+=	py-textual
 SUBDIR+=	py-textual-autocomplete
 SUBDIR+=	py-textual-dev
+SUBDIR+=	py-textual-image
 SUBDIR+=	qodem
 SUBDIR+=	qpage
 SUBDIR+=	qt6-qtconnectivity
