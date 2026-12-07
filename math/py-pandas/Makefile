@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.73 2026/10/16 19:44:04 adam Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/07 11:03:02 adam Exp $
 
-DISTNAME=	pandas-3.0.6
+DISTNAME=	pandas-3.1.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	math graphics python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pandas/}
@@ -10,17 +10,13 @@ HOMEPAGE=	https://pandas.pydata.org/
 COMMENT=	Python Data Analysis Library
 LICENSE=	modified-bsd
 
+TOOL_DEPENDS+=	meson>=1.2.3:../../devel/meson
 TOOL_DEPENDS+=	${PYPKGPREFIX}-cython>=3.1.0:../../devel/py-cython
-# Package directly expresses a meson minimum; we need higher to pick up our
-# multi-version build fixes.
-TOOL_DEPENDS+=	meson>=1.2.2nb1:../../devel/meson
-TOOL_DEPENDS+=	${PYPKGPREFIX}-meson_python>=0.17.1:../../devel/py-meson_python
+TOOL_DEPENDS+=	${PYPKGPREFIX}-meson_python>=0.19.0:../../devel/py-meson_python
 TOOL_DEPENDS+=	${PYPKGPREFIX}-versioneer>=0:../../devel/py-versioneer
-DEPENDS+=	${PYPKGPREFIX}-dateutil>=2.8.2:../../time/py-dateutil
-DEPENDS+=	${PYPKGPREFIX}-tzdata>=2022.1:../../time/py-tzdata
+DEPENDS+=	${PYPKGPREFIX}-dateutil>=2.9.0:../../time/py-dateutil
 # timezone
 DEPENDS+=	${PYPKGPREFIX}-pytz>=2020.1:../../time/py-pytz
-TEST_DEPENDS+=	${PYPKGPREFIX}-hypothesis>=6.116.0:../../devel/py-hypothesis
 TEST_DEPENDS+=	${PYPKGPREFIX}-test-xdist>=3.6.1:../../devel/py-test-xdist
 
 USE_CXX_FEATURES=	c++11
@@ -35,7 +31,7 @@ REPLACE_PYTHON+=	generate_version.py
 PYTHON_VERSIONS_INCOMPATIBLE=	311
 
 # This would otherwise be installed, causing PLIST mismatch
-post-patch:
+pre-configure:
 	cd ${WRKSRC} && ${RM} -f pandas/_libs/window/aggregations.pyx.orig
 
 .include "../../lang/python/application.mk"

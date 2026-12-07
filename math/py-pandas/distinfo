@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.51 2026/10/09 03:52:03 adam Exp $
+$NetBSD: distinfo,v 1.52 2026/12/07 11:03:02 adam Exp $
 
-BLAKE2s (pandas-3.0.6.tar.gz) = 44de9b32eea0f85f7bfc9a9b85812f8d7a681a10bcd14737bda4e91fe42c6aa4
-SHA512 (pandas-3.0.6.tar.gz) = c32db3156140e18fdb341a8e52acca4582e00affc9bfe0adce8804327b32b7107be0ad1905d4cf4184b02fec9eae5f6fee4d2082e0b032e42686b4bae388823a
-Size (pandas-3.0.6.tar.gz) = 4667686 bytes
-SHA1 (patch-pandas___libs_src_parser_tokenizer.c) = 3f74c1ca3c54d72cd976e9915339e20b356ad77b
-SHA1 (patch-pandas___libs_window_aggregations.pyx) = c38a287038a13af52164d44301a31a4a810b3860
+BLAKE2s (pandas-3.1.2.tar.gz) = a34ad47ee8247ad2961de3f40676d8446221a62044dea18ae444ef4bf788ed22
+SHA512 (pandas-3.1.2.tar.gz) = 67f781b77393a3e953d2d4c7036a610aacec4b9082417c423bea2134d3e047e8050a8f94d3ac33cfd8ac4a54d8a55405129cf6c16aa750df81f1d6d2008d788f
+Size (pandas-3.1.2.tar.gz) = 5939817 bytes
+SHA1 (patch-pandas___libs_src_parser_tokenizer.cpp) = 2ca193a7fb2aebf4de45671f335503251d6935d4
+SHA1 (patch-pandas___libs_window_aggregations.pyx) = 1d51c43151b89a444395a6b7e68e6d54b7e06a1b

@@ -1,10 +1,10 @@
-$NetBSD: patch-pandas___libs_src_parser_tokenizer.c,v 1.2 2026/06/05 10:41:53 adam Exp $
+$NetBSD: patch-pandas___libs_src_parser_tokenizer.cpp,v 1.1 2026/12/07 11:03:02 adam Exp $
 
 Fix segfault in some read_csv() cases under NetBSD.
 
---- pandas/_libs/src/parser/tokenizer.c.orig	2026-05-11 16:18:35.000000000 +0000
-+++ pandas/_libs/src/parser/tokenizer.c
-@@ -634,7 +634,7 @@ static int parser_buffer_bytes(parser_t
+--- pandas/_libs/src/parser/tokenizer.cpp.orig	2026-11-30 16:43:57.000000000 +0000
++++ pandas/_libs/src/parser/tokenizer.cpp
+@@ -682,7 +682,7 @@ static int parser_buffer_bytes(parser_t
  
  // applied when in a field
  #define IS_DELIMITER(c)                                                        \
@@ -13,7 +13,7 @@ Fix segfault in some read_csv() cases under NetBSD.
  
  #define _TOKEN_CLEANUP()                                                       \
    self->stream_len = slen;                                                     \
-@@ -776,7 +776,7 @@ static int tokenize_bytes(parser_t *self
+@@ -1400,7 +1400,7 @@ static int tokenize_bytes(parser_t *self
          self->state = EAT_CRNL_NOP;
          break;
        } else if (!self->delim_whitespace) {
@@ -22,7 +22,7 @@ Fix segfault in some read_csv() cases under NetBSD.
          } else { // backtrack
            // use i + 1 because buf has been incremented but not i
            do {
-@@ -806,7 +806,7 @@ static int tokenize_bytes(parser_t *self
+@@ -1431,7 +1431,7 @@ static int tokenize_bytes(parser_t *self
        } else if (IS_COMMENT_CHAR(c)) {
          self->state = EAT_COMMENT;
          break;
@@ -31,7 +31,7 @@ Fix segfault in some read_csv() cases under NetBSD.
          self->state = START_FIELD;
          PD_FALLTHROUGH; // fall through to subsequent state
        } else {
-@@ -850,7 +850,7 @@ static int tokenize_bytes(parser_t *self
+@@ -1476,7 +1476,7 @@ static int tokenize_bytes(parser_t *self
        } else if (IS_COMMENT_CHAR(c)) {
          self->state = EAT_LINE_COMMENT;
          break;
