@@ -1,4 +1,4 @@
-# $NetBSD: redmine.mk,v 1.18 2026/04/08 14:02:52 taca Exp $
+# $NetBSD: redmine.mk,v 1.19 2026/12/07 16:14:47 taca Exp $
 
 .if !defined(_RUBY_REDMINE_MK)
 _RUBY_REDMINE_MK=	# defined
@@ -55,7 +55,7 @@ RM_VERSION_REQD?=	${PKGNAME_REQD:C/${RUBY_PKGPREFIX}-redmine([0-9]+)-.*/\1/}
 .endif
 
 RM_VERSION_DEFAULT?=	61
-RM_VERSIONS_SUPPORTED?=	61 60
+RM_VERSIONS_SUPPORTED?=	61 60 70
 
 RM_VERSION?=	# empty
 RM_VER?=	# empty
