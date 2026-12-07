@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.153 2026/12/05 02:37:29 taca Exp $
+# $NetBSD: Makefile,v 1.154 2026/12/07 15:06:52 taca Exp $
 
-DISTNAME=	sequel-5.111.0
+DISTNAME=	sequel-5.111.1
 CATEGORIES=	databases
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

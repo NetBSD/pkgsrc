@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.152 2026/12/05 02:37:29 taca Exp $
+$NetBSD: distinfo,v 1.153 2026/12/07 15:06:52 taca Exp $
 
-BLAKE2s (sequel-5.111.0.gem) = 51cbee02fce62b9a73d7f275b8ccf5fb431c55c83311679d6fdebfe4aaab7c53
-SHA512 (sequel-5.111.0.gem) = 257baf2ff0beb192edcee19d2052b8dbf6353b5a1e7c870461c517f9f2739485e6de04537d023d8e486e44ca9cdf4509fff7653e57439022751d6fe67eeebb37
-Size (sequel-5.111.0.gem) = 669184 bytes
+BLAKE2s (sequel-5.111.1.gem) = 696a2bd6bbf91dd1aa7dbbf08883b44cb4abfa67240540997bb72bf84383a26a
+SHA512 (sequel-5.111.1.gem) = d800601682461aeacb0c1585f7de6725c6bd9bc94356081aa7ea5f655e51d27318a1cd222e900db2c6b91724cdee7d3b74fe1316e915e47c36aaeeae267b1e13
+Size (sequel-5.111.1.gem) = 669696 bytes
