@@ -1,0 +1,7 @@
+$NetBSD: distinfo,v 1.1 2026/12/07 08:40:01 wiz Exp $
+
+BLAKE2s (gn/4df39f484f1f49f5c7f6264adc88d27811cb7b00.tar.gz) = f73c2ae3bf305f90f5c683f4e8d346e04f8be502df3fba9dda1621011fd2b62d
+SHA512 (gn/4df39f484f1f49f5c7f6264adc88d27811cb7b00.tar.gz) = 6e9fbc4c97e2bb86a2d4a66c2aabe5f9c76bf46be9a3c10f13aeb1aa0043e4d01e354ba798333b207451fd877e8fed753976da1810c934663802987a08e76b92
+Size (gn/4df39f484f1f49f5c7f6264adc88d27811cb7b00.tar.gz) = 1428164 bytes
+SHA1 (patch-build_gen.py) = 1bc49434134cd41cd0089fe06e244cc3e5e61d1a
+SHA1 (patch-src_util_sys__info.cc) = 878b74aea48d8c95d52b9d0326d83132b7d67a38
