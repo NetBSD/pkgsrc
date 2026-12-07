@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8821 2026/12/07 11:47:07 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.8822 2026/12/07 12:15:35 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12992,3 +12992,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated comms/gammu to 1.45.2 [adam 2026-12-07]
 	Updated comms/py-gammu to 3.5.1 [adam 2026-12-07]
 	Updated security/httpx to 1.13.1 [drixter 2026-12-07]
+	Updated textproc/py-sphinx-autodoc-typehints to 3.17.9 [adam 2026-12-07]
+	Updated devel/py-project-api to 1.12.7 [adam 2026-12-07]
