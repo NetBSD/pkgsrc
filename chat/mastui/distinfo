@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/07 18:49:01 adam Exp $
+
+BLAKE2s (mastui-1.14.2.tar.gz) = 5afaca11833c86d98c899986182243d17d7b1501e21d0c15fca790a5a13869e0
+SHA512 (mastui-1.14.2.tar.gz) = 0b6a40f7a54aff8a61e93ccfbb6b7916b2ad091358b32c020e052bd427433b649fb16ffe79e757ec783eafc16133f6f933b5b00965e26fd348d3d8bb68fbb433
+Size (mastui-1.14.2.tar.gz) = 89639 bytes

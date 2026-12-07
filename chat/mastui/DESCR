@@ -1,0 +1,7 @@
+Mastui is a modern Mastodon client for your terminal. Built with Python and the
+powerful Textual framework, it provides a highly efficient, multi-column layout
+that lets you keep an eye on all the action at once.
+
+Whether you're a power user who wants to manage multiple accounts or someone
+who just loves the terminal, Mastui is designed to be your new favorite way to
+interact with Mastodon.

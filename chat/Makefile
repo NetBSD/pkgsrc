@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.313 2026/11/23 10:59:54 wiz Exp $
+# $NetBSD: Makefile,v 1.314 2026/12/07 18:49:01 adam Exp $
 #
 
 COMMENT=	Communication programs
@@ -74,6 +74,7 @@ SUBDIR+=	libstrophe
 SUBDIR+=	libtlen
 SUBDIR+=	loudmouth
 SUBDIR+=	lurch-purple
+SUBDIR+=	mastui
 SUBDIR+=	matrix-synapse
 SUBDIR+=	matterircd
 SUBDIR+=	mcabber
