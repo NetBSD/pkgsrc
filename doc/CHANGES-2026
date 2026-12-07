@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8829 2026/12/07 13:11:26 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8830 2026/12/07 13:19:37 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13007,3 +13007,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated ham/chirp.new to 20261204 [gdt 2026-12-07]
 	Updated audio/py-beets to 2.15.0 [adam 2026-12-07]
 	Updated archivers/py-cramjam to 2.15.0 [adam 2026-12-07]
+	Updated security/py-passlib to 1.9.6 [adam 2026-12-07]
+	Updated textproc/py-humanfriendly to 10.1 [adam 2026-12-07]
