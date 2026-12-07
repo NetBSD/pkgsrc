@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/11/30 13:44:10 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/07 18:46:51 adam Exp $
 
-BLAKE2s (python_slugify-9.2.0.tar.gz) = b96c2b6834e7da9dce6661c6d52d9bb01fb69c922b82c1361e4088e03ad60956
-SHA512 (python_slugify-9.2.0.tar.gz) = f70941a555645538ab3288bdeef75c68303e232cfc07d0b58421404e55d1d6af9dfc88702e310c38e51ae57893048d080420181ffd4da71ccd4dcd16bdffbe23
-Size (python_slugify-9.2.0.tar.gz) = 69018 bytes
+BLAKE2s (python_slugify-9.2.1.tar.gz) = 8b67c9d7218fdf18b142b76ed6d8cbf6a905fb5a6c8748404ab294cb3fd6caf9
+SHA512 (python_slugify-9.2.1.tar.gz) = 72703e91ba4dfda386fcafb0c5992d6f423a349e08cb6d6c30288c331c63f60148c4df7c1d21e89ed50b233a1b6481ea9bc77860c53b796cbb92434acf3153bf
+Size (python_slugify-9.2.1.tar.gz) = 69991 bytes

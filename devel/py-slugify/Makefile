@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/11/30 13:44:10 adam Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/07 18:46:51 adam Exp $
 
-DISTNAME=	python_slugify-9.2.0
+DISTNAME=	python_slugify-9.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/^python_//}
 CATEGORIES=	devel www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/python-slugify/}
