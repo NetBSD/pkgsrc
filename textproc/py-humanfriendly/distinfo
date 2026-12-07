@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2023/07/22 12:08:30 bacon Exp $
+$NetBSD: distinfo,v 1.2 2026/12/07 13:19:18 adam Exp $
 
-BLAKE2s (humanfriendly-10.0.tar.gz) = 1eef488037d461dd31eb367ca3b8995fd31b1c9101e9bc1f6243727ea77984f2
-SHA512 (humanfriendly-10.0.tar.gz) = 496700bcea1dabf003c938558bf807fabb41b71192f69622979dd9e243dda9b4b06c5ac8f65cef217df85ebadf99099dc22b50d63216791a569be11081d267d6
-Size (humanfriendly-10.0.tar.gz) = 360702 bytes
+BLAKE2s (humanfriendly-10.1.tar.gz) = 43a5d94c70bf823897a4c0437a0ac5419812415b3ee09f2e417d3c199f20e7cb
+SHA512 (humanfriendly-10.1.tar.gz) = abc0839a6a1f1ebfa9b9b840e3530e7b9aede4747152b96c19f84f2e1d64472a3787dafe65efacd06b3ab359ac24d5deb432026f558b2858b3f351bc79d7c7fe
+Size (humanfriendly-10.1.tar.gz) = 362946 bytes

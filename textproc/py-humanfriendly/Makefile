@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/02/17 15:22:23 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/07 13:19:18 adam Exp $
 
-DISTNAME=	humanfriendly-10.0
-PKGREVISION=	2
+DISTNAME=	humanfriendly-10.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=h/humanfriendly/}
@@ -23,9 +22,7 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-test-cov>=2.4.0:../../devel/py-test-cov
 
 USE_LANGUAGES=	# none
 
-post-install:
-	cd ${DESTDIR}${PREFIX}/bin && \
-	${MV} humanfriendly humanfriendly-${PYVERSSUFFIX} || ${TRUE}
+PY_RENAME_BINARIES=	humanfriendly
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"
