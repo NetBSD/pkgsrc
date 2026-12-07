@@ -1,0 +1,54 @@
+$NetBSD: patch-third__party_CMakeLists.txt,v 1.1 2026/12/07 08:42:35 wiz Exp $
+
+1) TinyEXIF links against the tinyxml2::tinyxml2 CMake target, which is only
+created by the bundled tinyxml2 subproject.  With USE_SHARED_TINYXML=ON the
+subproject is skipped, so import the target from the system tinyxml2 CMake
+package instead.
+
+2) Add USE_SHARED_LIBARCHIVE support: when on, skip the bundled libarchive
+subproject and link the system libarchive.
+
+--- third_party/CMakeLists.txt.orig
++++ third_party/CMakeLists.txt
+@@ -31,7 +31,7 @@
+   add_subdirectory(giflib)
+ endif()
+ 
+-if(ENABLE_WEBP AND NOT LAF_BACKEND STREQUAL "skia")
++if(ENABLE_WEBP AND NOT LAF_BACKEND STREQUAL "skia" AND NOT USE_SHARED_WEBP)
+   set(WEBP_BUILD_EXTRAS OFF CACHE BOOL "Build extras.")
+   set(WEBP_BUILD_ANIM_UTILS OFF CACHE BOOL "Build animation utilities.")
+   set(WEBP_BUILD_CWEBP OFF CACHE BOOL "Build the cwebp command line tool.")
+@@ -57,6 +57,10 @@
+ endif()
+ 
+ if(NOT USE_SHARED_TINYEXIF)
++  if(USE_SHARED_TINYXML AND NOT TARGET tinyxml2::tinyxml2)
++    find_package(tinyxml2 REQUIRED CONFIG)
++  endif()
++
+   set(BUILD_SHARED_LIBS OFF CACHE BOOL "build as shared library")
+   set(BUILD_STATIC_LIBS ON CACHE BOOL "build as static library")
+   set(LINK_CRT_STATIC_LIBS OFF CACHE BOOL "link CRT static library")
+@@ -148,9 +152,18 @@
+ set(ENABLE_LIBB2 OFF CACHE BOOL "Enable the use of the system LIBB2 library if found")
+ set(ENABLE_ICONV OFF CACHE BOOL "Enable iconv support")
+ set(WINDOWS_VERSION "WS08" CACHE STRING "Set Windows Vista as the target version for compiling libarchive (Windows only)" FORCE)
+-add_subdirectory(libarchive)
+-target_include_directories(archive_static INTERFACE
+-  $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/libarchive/libarchive>)
++if(USE_SHARED_LIBARCHIVE)
++  find_library(ARCHIVE_LIBRARY NAMES archive)
++  if(NOT ARCHIVE_LIBRARY)
++    message(FATAL_ERROR "libarchive not found")
++  endif()
++  add_library(archive_static INTERFACE)
++  target_link_libraries(archive_static INTERFACE ${ARCHIVE_LIBRARY})
++else()
++  add_subdirectory(libarchive)
++  target_include_directories(archive_static INTERFACE
++    $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/libarchive/libarchive>)
++endif()
+ 
+ # benchmark
+ if(ENABLE_BENCHMARKS)

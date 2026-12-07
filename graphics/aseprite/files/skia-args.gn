@@ -1,0 +1,15 @@
+is_debug = false
+is_official_build = true
+target_cpu = "x64"
+target_os = "linux"
+cc = "@CC@"
+cxx = "@CXX@"
+skia_use_system_freetype2 = false
+skia_use_system_harfbuzz = false
+skia_pdf_subset_harfbuzz = true
+skia_use_wuffs = false
+skia_use_dng_sdk = false
+skia_enable_spirv_validation = false
+skia_use_perfetto = false
+extra_cflags = [ "-I@LOCALBASE@/include" ]
+extra_cflags_cc = [ "-I@LOCALBASE@/include" ]

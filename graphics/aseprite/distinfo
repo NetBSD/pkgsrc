@@ -1,0 +1,24 @@
+$NetBSD: distinfo,v 1.1 2026/12/07 08:42:35 wiz Exp $
+
+BLAKE2s (Aseprite-v1.3.18.6-Source.zip) = 230e341c72909cfe5b7aba81c38d6e66ec65cb860dd0c4ce5baa553b374e05f1
+SHA512 (Aseprite-v1.3.18.6-Source.zip) = 75922f7ce7bda140550229e21ac4e59dff638011ccb56a882dde75d56ec49ad35afe7065d71ac735106ca3e22f41d726bbfc1cbcc4ae2760be9efa6b0f21072e
+Size (Aseprite-v1.3.18.6-Source.zip) = 80151325 bytes
+BLAKE2s (aseprite-skia-m124-08a5439a6b.zip) = 7057da5b017856a9ab1348d7716c54014279f28cee83ea36e137bfcbcd65163f
+SHA512 (aseprite-skia-m124-08a5439a6b.zip) = 10428d36c16c1f3d2b887a9bf573103ebf6347bca7e5af7e0229df61d9e8decfe141b26333f6985086c3d1d9b12ebb00b67d0f7b0d992a8d200704d49d52e797
+Size (aseprite-skia-m124-08a5439a6b.zip) = 71240611 bytes
+BLAKE2s (aseprite-freetype2-66a04dd6f858e92766d77deda44a6d8d5dfee5bc.zip) = 21bf4f53cea134a85c5917e46e6ecbb4a5b9efec31ae7e5c4036245ec5aed62f
+SHA512 (aseprite-freetype2-66a04dd6f858e92766d77deda44a6d8d5dfee5bc.zip) = 3d35e5bad0a68ff701a773e8d8e34bdebf256dbc61e447c8da0844c19bf16b632dd51f162c6ac5e5a65ec2b5d5cc063264939bcffedf8def9238a9e42c387a77
+Size (aseprite-freetype2-66a04dd6f858e92766d77deda44a6d8d5dfee5bc.zip) = 2987915 bytes
+BLAKE2s (harfbuzz-harfbuzz-4cfc6d8e173e800df086d7be078da2e8c5cfca19.zip) = 204c47da354ed00bd9c70835b11cd4bbd04e750ee99432f29401d248017a5e81
+SHA512 (harfbuzz-harfbuzz-4cfc6d8e173e800df086d7be078da2e8c5cfca19.zip) = d65c9b28d10e6739105328fee990c36a2eebdacfca6c37d37ff2f7ff7ac94acd2f5c99dd9fc44397be756539a162568e0446199df17c30749145b2ab80c33e85
+Size (harfbuzz-harfbuzz-4cfc6d8e173e800df086d7be078da2e8c5cfca19.zip) = 40150660 bytes
+SHA1 (patch-CMakeLists.txt) = 2a900b7f5d14648868232147e655bf088d91ac6e
+SHA1 (patch-cmake_FindJpegTurbo.cmake) = 76546d4b110e2630215129a7ca5d4818f711b561
+SHA1 (patch-laf_base_thread.cpp) = 79d58853c29dbe24876270d8fb112f1cd9920f3b
+SHA1 (patch-laf_base_version.h) = bbe414682c2d1a33165c6199e369f1c6d487129d
+SHA1 (patch-laf_cmake_FindSkia.cmake) = b7ff141319b77345090d7f2df190708c05b70b9d
+SHA1 (patch-third__party_CMakeLists.txt) = 280c7070cde6938e5b01cfb563900c1c8c72e2f9
+SHA1 (patch-third__party_lua_lprefix.h) = c3ebb08e1884c6c596b47817ba475455e787c04f
+SHA1 (patch-third__party_skia-modules_skcms_src_skcms_TransformHsw.cc) = 2e006998a4831d344bbb044d444941b404cba8e0
+SHA1 (patch-third__party_skia-src_gpu_ganesh_GrAutoLocaleSetter.h) = f1036031e028c5020852401b5d699e7d1f907a85
+SHA1 (patch-third__party_skia-src_ports_SkMemory_malloc.cpp) = 47dc2881fa09c5cfd95f1e04185397f119719fcb

@@ -1,0 +1,48 @@
+$NetBSD: patch-CMakeLists.txt,v 1.1 2026/12/07 08:42:35 wiz Exp $
+
+Add USE_SHARED_WEBP and USE_SHARED_LIBARCHIVE options so the build can use
+the system libwebp/libarchive packages instead of the bundled copies.
+
+With the skia backend, fall back to the system libwebp when Skia was
+built against it instead of a bundled copy.
+
+--- CMakeLists.txt.orig
++++ CMakeLists.txt
+@@ -74,6 +74,8 @@
+ option(USE_SHARED_PIXMAN  "Use your installed copy of pixman" off)
+ option(USE_SHARED_FREETYPE "Use shared FreeType library" off)
+ option(USE_SHARED_HARFBUZZ "Use shared HarfBuzz library" off)
++option(USE_SHARED_WEBP    "Use your installed copy of libwebp" off)
++option(USE_SHARED_LIBARCHIVE "Use your installed copy of libarchive" off)
+ option(ENABLE_ASEPRITE_EXE "Compile main Aseprite executable" on)
+ option(ENABLE_MEMLEAK      "Enable memory-leaks detector (only for developers)" off)
+ option(ENABLE_NEWS         "Enable the news in Home tab" on)
+@@ -375,16 +377,24 @@
+     find_library(WEBP_LIBRARIES webp
+       NAMES libwebp # required for Windows
+       PATHS "${SKIA_LIBRARY_DIR}" NO_DEFAULT_PATH)
+-    set(WEBP_INCLUDE_DIR "${SKIA_DIR}/third_party/externals/libwebp/src")
+     if(WEBP_LIBRARIES)
++      set(WEBP_INCLUDE_DIR "${SKIA_DIR}/third_party/externals/libwebp/src")
+       set(WEBP_FOUND ON)
++    elseif(USE_SHARED_WEBP)
++      set(WEBP_FOUND ON)
++      set(WEBP_LIBRARIES webp webpdemux webpmux)
+     else()
+       set(WEBP_FOUND OFF)
+     endif()
+   else()
+-    set(WEBP_FOUND ON)
+-    set(WEBP_LIBRARIES webp webpdemux libwebpmux)
+-    set(WEBP_INCLUDE_DIR ${LIBWEBP_DIR}/src)
++    if(USE_SHARED_WEBP)
++      set(WEBP_FOUND ON)
++      set(WEBP_LIBRARIES webp webpdemux webpmux)
++    else()
++      set(WEBP_FOUND ON)
++      set(WEBP_LIBRARIES webp webpdemux libwebpmux)
++      set(WEBP_INCLUDE_DIR ${LIBWEBP_DIR}/src)
++    endif()
+   endif()
+ endif()
+ 
