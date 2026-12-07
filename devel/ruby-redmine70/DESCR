@@ -1,0 +1,21 @@
+Redmine is a flexible project management web application using the
+Ruby on Rails framework, it is cross-platform and cross-database.
+
+Redmine 7.0 introduces these new features in these categories:
+
+1. Key feature: Redmine can trigger external webhooks on events.
+2. Rails, Ruby and platform upgrades
+  * Redmine has been migrated to Rails 8.
+  * Ruby 4.0 is now supported.
+  * Several core dependencies have been updated, including Propshaft,
+    Commonmarker, Rubyzip, Trilogy, Rouge, the pg and sqlite3 gems, and
+    others.
+  * The Raphael.js dependency has been removed in favor of native SVG APIs.
+  * ChartJs has been upgraded and migrated to ES Modules.
+  * html-pipeline gem has been removed. Loofah is used now for HTML filtering.
+3. UI / UX improvements
+4. Workflow and usability enhancements
+5. Text formatting and preview
+6. API changes
+7. Performance improvements
+8. Security improvements

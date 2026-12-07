@@ -1,0 +1,8 @@
+$NetBSD: distinfo,v 1.1 2026/12/07 15:03:50 taca Exp $
+
+BLAKE2s (redmine-7.0.4.tar.gz) = 32f39fc2c5119a429db3b9b75760441424671a636363e7cbc2ea5e22de6e1f19
+SHA512 (redmine-7.0.4.tar.gz) = fc96096bed745af9f4cdf10d49ac8d38f42144530d829162bb56021a2ac19cfe7ad2480011114644d183432451e067f5c2222483f2e6749a78cf8578887cb03c
+Size (redmine-7.0.4.tar.gz) = 4274117 bytes
+SHA1 (patch-Gemfile) = 58f0dd71be5ef45224537777a60e35ceceb9bc1c
+SHA1 (patch-config_additional__environment.rb.example) = 7ad913800c5f31fdd9b71aa92294bdbeea7b77fe
+SHA1 (patch-lib_tasks_initializers.rake) = d5ccb73cff6baedee9dfbe7563e25925f1ff9d85
