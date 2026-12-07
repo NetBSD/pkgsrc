@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.32 2026/10/29 16:12:38 adam Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/07 12:58:09 adam Exp $
 
-DISTNAME=	jupyterlab-4.6.5
+DISTNAME=	jupyterlab-4.6.7
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=j/jupyterlab/}

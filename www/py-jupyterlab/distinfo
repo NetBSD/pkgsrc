@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/10/29 16:12:38 adam Exp $
+$NetBSD: distinfo,v 1.21 2026/12/07 12:58:09 adam Exp $
 
-BLAKE2s (jupyterlab-4.6.5.tar.gz) = ec687d82c3954acd6843e3e51c99a3d547c1ea8c0ce80af6288af4b353c1b5b8
-SHA512 (jupyterlab-4.6.5.tar.gz) = e979ec000478ae2dd0d3cf81a676fafe92ab1f1bef309c73116f783364255292587dd269896d1dcb7f49856e84474900834dd796b3adc02bf6606df9de223a9d
-Size (jupyterlab-4.6.5.tar.gz) = 28393095 bytes
+BLAKE2s (jupyterlab-4.6.7.tar.gz) = 2736746f2b86beadd1c391bddd38baab6a2b5b1b40676156ca521570fbf6fe3f
+SHA512 (jupyterlab-4.6.7.tar.gz) = c30143203b7fcd130941113265ec52fb2eb9d22766952b8ef45ac57445a84fe985daa97b9e86c10232b30eb07dad501ac5350eccfbd8004dee4754e9449ede89
+Size (jupyterlab-4.6.7.tar.gz) = 28432140 bytes
