@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/11/25 10:31:19 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/07 18:54:54 adam Exp $
 
-DISTNAME=	python_discovery-1.9.7
+DISTNAME=	python_discovery-1.9.10
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	lang python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/python-discovery/}
