@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4751 2026/12/06 14:37:48 ktnb Exp $
+# $NetBSD: Makefile,v 1.4752 2026/12/07 08:40:22 wiz Exp $
 #
 
 COMMENT=	Development utilities
@@ -495,6 +495,7 @@ SUBDIR+=	global
 SUBDIR+=	gmake
 SUBDIR+=	gmp
 SUBDIR+=	gmtk
+SUBDIR+=	gn
 SUBDIR+=	gnatcoverage
 SUBDIR+=	gng
 SUBDIR+=	gnome-common
