@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.64 2026/10/16 19:43:40 adam Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/07 13:08:01 adam Exp $
 
-DISTNAME=	beets-2.14.1
+DISTNAME=	beets-2.15.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	audio python
 MASTER_SITES=	${MASTER_SITE_PYPI:=b/beets/}
@@ -13,7 +13,7 @@ LICENSE=	mit
 TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=0:../../devel/py-hatchling
 DEPENDS+=	${PYPKGPREFIX}-Unidecode>=1.3.6:../../textproc/py-Unidecode
 DEPENDS+=	${PYPKGPREFIX}-beautifulsoup4>=0:../../www/py-beautifulsoup4
-DEPENDS+=	${PYPKGPREFIX}-confuse>=2.2.0:../../devel/py-confuse
+DEPENDS+=	${PYPKGPREFIX}-confuse>=2.3.0:../../devel/py-confuse
 DEPENDS+=	${PYPKGPREFIX}-jellyfish>=0:../../textproc/py-jellyfish
 DEPENDS+=	${PYPKGPREFIX}-lap>=0.5.12:../../math/py-lap
 DEPENDS+=	${PYPKGPREFIX}-mediafile>=0.17.0:../../audio/py-mediafile
