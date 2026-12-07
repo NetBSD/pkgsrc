@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/10/13 12:22:33 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/07 13:10:38 adam Exp $
 
-DISTNAME=	cramjam-2.14.0
+DISTNAME=	cramjam-2.15.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	archivers python
 MASTER_SITES=	${MASTER_SITE_PYPI:=c/cramjam/}
