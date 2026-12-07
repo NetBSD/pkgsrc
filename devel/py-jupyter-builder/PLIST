@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2026/09/07 09:45:19 adam Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/07 12:54:13 adam Exp $
 bin/jlpm-${PYVERSSUFFIX}
 bin/jupyter-builder-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
@@ -12,15 +12,15 @@ ${PYSITELIB}/${WHEEL_INFODIR}/licenses/THIRD_PARTY_LICENSES/yarn.js.third-party-
 ${PYSITELIB}/jupyter_builder/__init__.py
 ${PYSITELIB}/jupyter_builder/__init__.pyc
 ${PYSITELIB}/jupyter_builder/__init__.pyo
+${PYSITELIB}/jupyter_builder/_node_deps.py
+${PYSITELIB}/jupyter_builder/_node_deps.pyc
+${PYSITELIB}/jupyter_builder/_node_deps.pyo
 ${PYSITELIB}/jupyter_builder/_version.py
 ${PYSITELIB}/jupyter_builder/_version.pyc
 ${PYSITELIB}/jupyter_builder/_version.pyo
 ${PYSITELIB}/jupyter_builder/base_extension_app.py
 ${PYSITELIB}/jupyter_builder/base_extension_app.pyc
 ${PYSITELIB}/jupyter_builder/base_extension_app.pyo
-${PYSITELIB}/jupyter_builder/commands.py
-${PYSITELIB}/jupyter_builder/commands.pyc
-${PYSITELIB}/jupyter_builder/commands.pyo
 ${PYSITELIB}/jupyter_builder/constants.py
 ${PYSITELIB}/jupyter_builder/constants.pyc
 ${PYSITELIB}/jupyter_builder/constants.pyo
@@ -58,4 +58,7 @@ ${PYSITELIB}/jupyter_builder/main.py
 ${PYSITELIB}/jupyter_builder/main.pyc
 ${PYSITELIB}/jupyter_builder/main.pyo
 ${PYSITELIB}/jupyter_builder/py.typed
+${PYSITELIB}/jupyter_builder/version_ranges.py
+${PYSITELIB}/jupyter_builder/version_ranges.pyc
+${PYSITELIB}/jupyter_builder/version_ranges.pyo
 ${PYSITELIB}/jupyter_builder/yarn.js
