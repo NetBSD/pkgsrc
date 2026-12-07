@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.23 2026/12/05 10:24:14 drixter Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/07 09:53:23 wiz Exp $
 
 DISTNAME=	colortail-0.3.5
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=joakim666/}
-GITHUB_TAG=	v${PKGVERSION_NOREV}
+GITHUB_TAG=	${PKGVERSION_NOREV}
 
 MAINTAINER=	drixter@e-utp.net
 HOMEPAGE=	https://github.com/joakim666/colortail
