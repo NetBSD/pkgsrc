@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.704 2026/12/01 13:32:44 wiz Exp $
+# $NetBSD: Makefile,v 1.705 2026/12/07 18:40:10 adam Exp $
 #
 
 COMMENT=	Miscellaneous utilities
@@ -295,6 +295,7 @@ SUBDIR+=	py-anita
 SUBDIR+=	py-ansi
 SUBDIR+=	py-asciinema
 SUBDIR+=	py-autocommand
+SUBDIR+=	py-clipman
 SUBDIR+=	py-copier
 SUBDIR+=	py-crashtest
 SUBDIR+=	py-dep-logic

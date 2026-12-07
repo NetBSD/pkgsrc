@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/07 18:40:10 adam Exp $
+
+BLAKE2s (clipman-3.3.3.tar.gz) = cdc71f844df63bbf7c0482a778b74def93acb6cc5fe9f818e25ad0676bf91440
+SHA512 (clipman-3.3.3.tar.gz) = ef2e5b5f2c1cbfb9579cd999c656b826cb3d722a4fba0dd3ea22dd9669223d9c7d1781dbbf900ebf9e06f6a9f24c0ffa9beacf7dac5bac71d9127a383c6a8aba
+Size (clipman-3.3.3.tar.gz) = 20087 bytes

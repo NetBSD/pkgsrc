@@ -1,0 +1,21 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/07 18:40:10 adam Exp $
+${PYSITELIB}/${WHEEL_INFODIR}/METADATA
+${PYSITELIB}/${WHEEL_INFODIR}/RECORD
+${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
+${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
+${PYSITELIB}/${WHEEL_INFODIR}/top_level.txt
+${PYSITELIB}/clipman/__init__.py
+${PYSITELIB}/clipman/__init__.pyc
+${PYSITELIB}/clipman/__init__.pyo
+${PYSITELIB}/clipman/__version__.py
+${PYSITELIB}/clipman/__version__.pyc
+${PYSITELIB}/clipman/__version__.pyo
+${PYSITELIB}/clipman/exceptions.py
+${PYSITELIB}/clipman/exceptions.pyc
+${PYSITELIB}/clipman/exceptions.pyo
+${PYSITELIB}/clipman/kde.py
+${PYSITELIB}/clipman/kde.pyc
+${PYSITELIB}/clipman/kde.pyo
+${PYSITELIB}/clipman/windows.py
+${PYSITELIB}/clipman/windows.pyc
+${PYSITELIB}/clipman/windows.pyo
