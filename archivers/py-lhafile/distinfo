@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2025/02/25 08:04:09 adam Exp $
+$NetBSD: distinfo,v 1.7 2026/12/07 07:43:19 adam Exp $
 
-BLAKE2s (lhafile-0.3.1.tar.gz) = b073e67695c52f272e65e73a02638c9dbbca62e4cef8849422e9ebf369564d3a
-SHA512 (lhafile-0.3.1.tar.gz) = 6e6d5b1593461d01107777127c91a6ddbeb8f09eeab6e04cc4d85da2783f64e638fec7364cbb7c5b6e6f16cb7b6c057f4e85b7ce1e75a981c1d46ba25ad348b9
-Size (lhafile-0.3.1.tar.gz) = 14541 bytes
+BLAKE2s (lhafile-0.4.1.tar.gz) = f7c8807157ebab085598f5166e24f2cb85355d18e89252a60beec4a48a0a9f95
+SHA512 (lhafile-0.4.1.tar.gz) = 32556f462addc4024430aaedce65ca819cf1cb757cbcd2ba18071863d6e51dce33a377d14330814b5a8773332f321eca274290750a44dd58c9e8e197634d62a9
+Size (lhafile-0.4.1.tar.gz) = 16882 bytes
