@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8823 2026/12/07 12:24:26 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8824 2026/12/07 12:38:32 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12996,3 +12996,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-project-api to 1.12.7 [adam 2026-12-07]
 	Updated audio/eyeD3 to 0.9.10 [adam 2026-12-07]
 	Updated audio/mpg123 to 1.34.0 [adam 2026-12-07]
+	Updated security/pcsc-lite to 2.5.5 [adam 2026-12-07]
+	Updated net/icinga2 to 2.16.7 [adam 2026-12-07]
