@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.64 2026/11/24 10:25:15 adam Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/07 12:26:00 adam Exp $
 
-DISTNAME=	pcsc-lite-2.5.4
+DISTNAME=	pcsc-lite-2.5.5
 CATEGORIES=	security
 MASTER_SITES=	https://pcsclite.apdu.fr/files/
 EXTRACT_SUFX=	.tar.xz
