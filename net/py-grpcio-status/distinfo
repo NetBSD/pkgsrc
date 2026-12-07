@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/11/24 16:57:40 adam Exp $
+$NetBSD: distinfo,v 1.10 2026/12/07 16:32:40 adam Exp $
 
-BLAKE2s (grpcio_status-1.85.4.tar.gz) = d4ca7f7a535192494b83c79bc14feeeb7154712df93566a138efa3d3c68e6f8b
-SHA512 (grpcio_status-1.85.4.tar.gz) = 2c0e903d37a9261194e60da2436ac4ffa501af8e75f2f2fa484010c47da9a56a92749c2de51a4cad1cc2201e0c96462ecf7bb979b0db5851336dd6317462a1c6
-Size (grpcio_status-1.85.4.tar.gz) = 14077 bytes
+BLAKE2s (grpcio_status-1.86.0.tar.gz) = 4fa7f2a55bc168a7661c257824772ac4961f565ed6c2711aa9b7dc465e5b957b
+SHA512 (grpcio_status-1.86.0.tar.gz) = b024a76b658c73428344711a635510fb8facaa0a42123d7b168affb12e3363ba98dd2eb62f95cb44e7833cbef273d44c48f958f7b2b32e063e01a4e1d028192e
+Size (grpcio_status-1.86.0.tar.gz) = 14501 bytes

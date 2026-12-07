@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.95 2026/11/24 16:57:40 adam Exp $
+$NetBSD: distinfo,v 1.96 2026/12/07 16:32:40 adam Exp $
 
-BLAKE2s (grpcio-1.85.4.tar.gz) = f6ef23fe03b3f1031039390162a2a61626380ed50163688710ef6ecb57bfeac5
-SHA512 (grpcio-1.85.4.tar.gz) = a7e6e5b558a661b690376372482fce1fc0016624185b8047ba849edec5133748d9c530877a71dddd79b77be32989a888ee76dd78148db8606a8636f66ad749bb
-Size (grpcio-1.85.4.tar.gz) = 14119566 bytes
+BLAKE2s (grpcio-1.86.0.tar.gz) = 937285a3cc21504af15fe2d586b0fbb617dcde98b586b05e10ad80502df6a926
+SHA512 (grpcio-1.86.0.tar.gz) = 0cbb968ab9d956cafd2be631c201e227b4d3634cc6a0bd082470e52accace2508497f4b8ea8f0b0d8669191934ef1d5b0511007b78ba47cfcf9953abae36dab5
+Size (grpcio-1.86.0.tar.gz) = 14358146 bytes
 SHA1 (patch-src_core_lib_iomgr_port.h) = 8f088cbf22110c03a684c24c9e17ef5fc64e925a

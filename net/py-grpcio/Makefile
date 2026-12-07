@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.119 2026/11/24 16:57:40 adam Exp $
+# $NetBSD: Makefile,v 1.120 2026/12/07 16:32:40 adam Exp $
 
-DISTNAME=	grpcio-1.85.4
+DISTNAME=	grpcio-1.86.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	net python
 MASTER_SITES=	${MASTER_SITE_PYPI:=g/grpcio/}
