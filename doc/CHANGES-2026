@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8815 2026/12/07 10:03:07 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8816 2026/12/07 11:02:21 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12983,3 +12983,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added graphics/aseprite version 1.3.18.6 [wiz 2026-12-07]
 	Updated devel/rudiments to 2.2.0 [adam 2026-12-07]
 	Updated databases/sqlrelay to 2.2.0 [adam 2026-12-07]
+	Updated misc/rozi to 0.3.1 [pin 2026-12-07]
