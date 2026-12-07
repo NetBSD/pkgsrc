@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.17 2026/10/28 13:18:00 adam Exp $
+$NetBSD: distinfo,v 1.18 2026/12/07 12:38:14 adam Exp $
 
-BLAKE2s (icinga2-2.16.6.tar.gz) = 507df81eda1ae7033b4ef9acf288416928231eb7048fd9f3515c6bb620677c42
-SHA512 (icinga2-2.16.6.tar.gz) = f2358c69306d4008a1c857ba9e90f1b8a6926d74a74c22779e71f2ddf3f646739f61ff0297b3a1dd5155aec3f3eb2241fb987b20f123fef5a4c159f5f1ea015c
-Size (icinga2-2.16.6.tar.gz) = 9601293 bytes
+BLAKE2s (icinga2-2.16.7.tar.gz) = 31d73f0bb3011446800db7702d6ed5a02c70e9ccff4fdf405c743fec15a44aec
+SHA512 (icinga2-2.16.7.tar.gz) = e214ccb83eba770d54c7ec59669d6b104c7bbac7c2b58a47c01415c375f2f8b5fd7315a936d366ecfe58642b9653d3d057f74a2bdc591143b3873181b8e7c4a3
+Size (icinga2-2.16.7.tar.gz) = 9604355 bytes
 SHA1 (patch-third-party_cmake_FindMySQL.cmake) = a33567c30db47c4fab379f1b7c358174dd85fdd3

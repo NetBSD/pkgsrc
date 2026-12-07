@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.35 2026/10/28 13:18:00 adam Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/07 12:38:14 adam Exp $
 
-DISTNAME=	icinga2-2.16.6
+DISTNAME=	icinga2-2.16.7
 CATEGORIES=	net sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=icinga/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
