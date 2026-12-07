@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.7 2025/02/11 19:05:47 vins Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/07 11:59:29 tm Exp $
 
 DISTNAME=	filter-dkimsign-0.6
-PKGREVISION=	3
 PKGNAME=	${DISTNAME:S|^|opensmtpd-|}
+PKGREVISION=	4
 CATEGORIES=	mail
-MASTER_SITES=	https://imperialat.at/releases/
+MASTER_SITES=	https://src.imperialat.at/releases/
 
 MAINTAINER=	vins@NetBSD.org
-HOMEPAGE=	http://imperialat.at/dev/filter-dkimsign/
+HOMEPAGE=	https://src.imperialat.at/?action=summary&path=filter-dkimsign.git
 COMMENT=	OpenSMTPD filter integration for signing mail with DKIM
 LICENSE=	isc
 

@@ -1,10 +1,10 @@
-$NetBSD: patch-Makefile.gnu,v 1.3 2024/06/24 09:42:32 jperkin Exp $
+$NetBSD: patch-Makefile.gnu,v 1.4 2026/12/07 11:59:29 tm Exp $
 
 Portability fixes for pkgsrc.
 
---- Makefile.gnu.orig	2021-06-02 10:12:42.000000000 +0000
+--- Makefile.gnu.orig	2025-05-30 08:35:06.000000000 +0000
 +++ Makefile.gnu
-@@ -3,28 +3,15 @@ LOCALBASE?=	/usr/
+@@ -3,25 +3,11 @@ LOCALBASE?=	/usr/
  PROG=		filter-dkimsign
  MAN=		filter-dkimsign.8
  BINDIR=		${LOCALBASE}/libexec/opensmtpd/
@@ -13,9 +13,6 @@ Portability fixes for pkgsrc.
  
  SRCS+=		main.c mheader.c
  
- ifdef HAVE_ED25519
- CFLAGS+=	-DHAVE_ED25519
- endif
 -ifdef LIBCRYPTOPC
 -CRYPT_CFLAGS!=	pkg-config --cflags ${LIBCRYPTOPC}
 -CRYPT_LDFLAGS_L!=pkg-config --libs-only-L ${LIBCRYPTOPC}
@@ -28,14 +25,14 @@ Portability fixes for pkgsrc.
 -CRYPT_LDFLAGS=
 -CRYPT_LDADD=	-lcrypto
 -endif
- 
+-
 -CFLAGS+=	-I${LOCALBASE}/include
 -CFLAGS+=	-Wall -I${.CURDIR}
 +CFLAGS+=	-Wall
  CFLAGS+=	-Wstrict-prototypes -Wmissing-prototypes
  CFLAGS+=	-Wmissing-declarations
  CFLAGS+=	-Wshadow -Wpointer-arith -Wcast-qual
-@@ -32,27 +19,10 @@ CFLAGS+=	-Wsign-compare
+@@ -29,27 +15,10 @@ CFLAGS+=	-Wsign-compare
  CFLAGS+=	${CRYPT_CFLAGS}
  CFLAGS+=	-I${CURDIR} -I${CURDIR}/openbsd-compat/
  
@@ -63,7 +60,7 @@ Portability fixes for pkgsrc.
  ifeq (${MANFORMAT}, mangz)
  TARGET_MAN=		${MAN}.gz
  CLEANFILES+=		${TARGET_MAN}
-@@ -62,6 +32,13 @@ else
+@@ -59,6 +28,13 @@ else
  TARGET_MAN=		${MAN}
  endif
  
@@ -77,7 +74,7 @@ Portability fixes for pkgsrc.
  ifeq (${NEED_REALLOCARRAY}, 1)
  SRCS+=		${CURDIR}/openbsd-compat/reallocarray.c
  CFLAGS+=	-DNEED_REALLOCARRAY=1
-@@ -115,5 +92,5 @@ clean:
+@@ -112,5 +88,5 @@ clean:
  
  .PHONY: install
  install: ${PROG}
