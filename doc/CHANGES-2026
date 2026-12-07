@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8836 2026/12/07 16:33:26 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8837 2026/12/07 16:48:14 leot Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13004,7 +13004,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-jupyterlab to 4.6.7 [adam 2026-12-07]
 	Updated devel/py-termcolor to 3.4.0 [adam 2026-12-07]
 	Updated textproc/py-textile to 4.0.5 [adam 2026-12-07]
-	Updated ham/chirp.new to 20261204 [gdt 2026-12-07]
+	Updated ham/chirp to 20261204 [gdt 2026-12-07]
 	Updated audio/py-beets to 2.15.0 [adam 2026-12-07]
 	Updated archivers/py-cramjam to 2.15.0 [adam 2026-12-07]
 	Updated security/py-passlib to 1.9.6 [adam 2026-12-07]
