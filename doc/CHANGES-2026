@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8818 2026/12/07 11:06:15 pin Exp $
+$NetBSD: CHANGES-2026,v 1.8819 2026/12/07 11:07:16 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12986,3 +12986,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/rozi to 0.3.1 [pin 2026-12-07]
 	Updated net/xfr to 0.15.1 [pin 2026-12-07]
 	Updated x11/xterm to 414 [pin 2026-12-07]
+	Updated math/py-pandas to 3.1.2 [adam 2026-12-07]
+	Updated textproc/py-types-yaml to 6.0.12.20261206 [adam 2026-12-07]
+	Updated www/py-uritools to 7.0.2 [adam 2026-12-07]
