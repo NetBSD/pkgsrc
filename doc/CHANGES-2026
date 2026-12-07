@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8811 2026/12/07 07:45:47 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8812 2026/12/07 08:23:44 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12977,3 +12977,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated geography/gpsd to 3.28 [gdt 2026-12-07]
 	Updated archivers/py-lhafile to 0.4.1 [adam 2026-12-07]
 	Updated devel/py-typeguard to 4.7.0 [adam 2026-12-07]
+	Updated math/py-xarray to 2026.12.0 [adam 2026-12-07]
+	Updated textproc/py-regex to 2026.12.6 [adam 2026-12-07]
