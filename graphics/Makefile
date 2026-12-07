@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1144 2026/11/23 10:29:51 adam Exp $
+# $NetBSD: Makefile,v 1.1145 2026/12/07 08:42:46 wiz Exp $
 #
 
 COMMENT=	Graphics tools and libraries
@@ -60,6 +60,7 @@ SUBDIR+=	apngasm
 SUBDIR+=	arc-theme
 SUBDIR+=	argyllcms
 SUBDIR+=	artist
+SUBDIR+=	aseprite
 SUBDIR+=	autopano-sift-C
 SUBDIR+=	autotrace
 SUBDIR+=	aview
