@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/12/05 09:04:10 pin Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/07 11:01:14 pin Exp $
 
-DISTNAME=	rozi-0.2.2
+DISTNAME=	rozi-0.3.1
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tui-lipan/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

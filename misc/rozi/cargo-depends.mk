@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.21 2026/12/05 09:04:10 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.22 2026/12/07 11:01:14 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	ab_glyph_rasterizer-0.1.10
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
@@ -405,10 +405,10 @@ CARGO_CRATE_DEPENDS+=	toml_parser-1.1.5+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	toml_writer-1.1.3+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	tree_magic_mini-3.2.2
 CARGO_CRATE_DEPENDS+=	ttf-parser-0.25.1
-CARGO_CRATE_DEPENDS+=	tui-lipan-0.50.2
+CARGO_CRATE_DEPENDS+=	tui-lipan-0.51.0
 CARGO_CRATE_DEPENDS+=	tui-lipan-ghostty-vt-src-0.3.0+libghostty-vt.1.0.2
 CARGO_CRATE_DEPENDS+=	tui-lipan-ghostty-vt-sys-0.3.2
-CARGO_CRATE_DEPENDS+=	tui-lipan-macro-0.50.2
+CARGO_CRATE_DEPENDS+=	tui-lipan-macro-0.51.0
 CARGO_CRATE_DEPENDS+=	typed-path-0.12.4
 CARGO_CRATE_DEPENDS+=	typed-path-0.13.0
 CARGO_CRATE_DEPENDS+=	typenum-1.20.1
