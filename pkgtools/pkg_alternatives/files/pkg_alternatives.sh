@@ -1,6 +1,6 @@
 #!@SH@
 #
-# $NetBSD: pkg_alternatives.sh,v 1.7 2012/06/13 15:35:32 jperkin Exp $
+# $NetBSD: pkg_alternatives.sh,v 1.8 2026/12/07 05:56:37 dholland Exp $
 #
 # pkg_alternatives - Generic wrappers for programs with similar interfaces
 # Copyright (c) 2005 Julio M. Merino Vidal <jmmv@NetBSD.org>
@@ -442,14 +442,14 @@ filter() {
         what=${f%%__dE/lImIt/Er__*}
         case ${what} in
             accept)
-                name=$(echo ${f#*__dE/lImIt/Er__} | sed -e 's#__dE/lImIt/Er__# #g')
+                name=$(echo "${f#*__dE/lImIt/Er__}" | sed -e 's#__dE/lImIt/Er__# #g')
                 if echo ${1} | grep "${name}" >/dev/null; then
                     info "filter accepts \`${1}'"
                     return 0
                 fi
                 ;;
             ignore)
-                name=$(echo ${f#*__dE/lImIt/Er__} | sed -e 's#__dE/lImIt/Er__# #g')
+                name=$(echo "${f#*__dE/lImIt/Er__}" | sed -e 's#__dE/lImIt/Er__# #g')
                 if echo ${1} | grep "${name}" >/dev/null; then
                     info "filter ignores \`${1}'"
                     return 1

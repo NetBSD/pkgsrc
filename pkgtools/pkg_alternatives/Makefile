@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.25 2024/07/25 05:41:51 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/07 05:56:37 dholland Exp $
 
-PKGNAME=	pkg_alternatives-1.7
+PKGNAME=	pkg_alternatives-1.8
 CATEGORIES=	pkgtools
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
