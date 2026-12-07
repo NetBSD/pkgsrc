@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.49 2026/09/28 22:21:18 gdt Exp $
+$NetBSD: distinfo,v 1.50 2026/12/07 13:04:27 gdt Exp $
 
-BLAKE2s (chirp-20260904.tar.gz) = 0a4983bf5a7905e776723234a4e0255227dce3cf24366c6d72b7573c55a125b7
-SHA512 (chirp-20260904.tar.gz) = ab5ccdf35ce09d1cbcd5ba9405759fb27a37397ff4a7da892e0f129898f6663ef613316698374c9eb2590bc7f622bf3b72d1912ca3301f34aac6f81d019c18f5
-Size (chirp-20260904.tar.gz) = 2821519 bytes
+BLAKE2s (chirp-20261204.tar.gz) = 1d5adf6b4a6a4095f2fe1fc9bd6e0a072f664ce3801a7e79c670bb736635d251
+SHA512 (chirp-20261204.tar.gz) = 3dec1f6cf102fd3f9d9e19aa231feaafcb1352e546c8a820087f7bdea31e9c1d4e23d1d15bddd10f25a4e28e84ada06f6ace23b40a67a578a57706b1919343d9
+Size (chirp-20261204.tar.gz) = 3458037 bytes
 SHA1 (patch-chirp_platform.py) = ba7e65bb2f797f1ed9a6dc767ab02cde8b6ed61d
 SHA1 (patch-chirp_wxui_____init____.py) = 199c13ef0e5b910dc3ec82de3ea7a1d664203ecb

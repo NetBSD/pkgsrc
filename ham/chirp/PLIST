@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.32 2026/09/04 13:08:27 gdt Exp $
+@comment $NetBSD: PLIST,v 1.33 2026/12/07 13:04:27 gdt Exp $
 bin/chirp
 bin/chirpc
 bin/experttune
@@ -86,6 +86,9 @@ ${PYSITELIB}/chirp/drivers/baofeng_common.pyo
 ${PYSITELIB}/chirp/drivers/baofeng_digital.py
 ${PYSITELIB}/chirp/drivers/baofeng_digital.pyc
 ${PYSITELIB}/chirp/drivers/baofeng_digital.pyo
+${PYSITELIB}/chirp/drivers/baofeng_dm32uv.py
+${PYSITELIB}/chirp/drivers/baofeng_dm32uv.pyc
+${PYSITELIB}/chirp/drivers/baofeng_dm32uv.pyo
 ${PYSITELIB}/chirp/drivers/baofeng_uv17.py
 ${PYSITELIB}/chirp/drivers/baofeng_uv17.pyc
 ${PYSITELIB}/chirp/drivers/baofeng_uv17.pyo
@@ -113,9 +116,21 @@ ${PYSITELIB}/chirp/drivers/bjuv55.pyo
 ${PYSITELIB}/chirp/drivers/boblov_x3plus.py
 ${PYSITELIB}/chirp/drivers/boblov_x3plus.pyc
 ${PYSITELIB}/chirp/drivers/boblov_x3plus.pyo
+${PYSITELIB}/chirp/drivers/br3.py
+${PYSITELIB}/chirp/drivers/br3.pyc
+${PYSITELIB}/chirp/drivers/br3.pyo
+${PYSITELIB}/chirp/drivers/bridgecom_bcm.py
+${PYSITELIB}/chirp/drivers/bridgecom_bcm.pyc
+${PYSITELIB}/chirp/drivers/bridgecom_bcm.pyo
 ${PYSITELIB}/chirp/drivers/btech.py
 ${PYSITELIB}/chirp/drivers/btech.pyc
 ${PYSITELIB}/chirp/drivers/btech.pyo
+${PYSITELIB}/chirp/drivers/btech_uvpro.py
+${PYSITELIB}/chirp/drivers/btech_uvpro.pyc
+${PYSITELIB}/chirp/drivers/btech_uvpro.pyo
+${PYSITELIB}/chirp/drivers/d9000.py
+${PYSITELIB}/chirp/drivers/d9000.pyc
+${PYSITELIB}/chirp/drivers/d9000.pyo
 ${PYSITELIB}/chirp/drivers/fake.py
 ${PYSITELIB}/chirp/drivers/fake.pyc
 ${PYSITELIB}/chirp/drivers/fake.pyo
@@ -161,6 +176,9 @@ ${PYSITELIB}/chirp/drivers/ft7100.pyo
 ${PYSITELIB}/chirp/drivers/ft7800.py
 ${PYSITELIB}/chirp/drivers/ft7800.pyc
 ${PYSITELIB}/chirp/drivers/ft7800.pyo
+${PYSITELIB}/chirp/drivers/ft8000r.py
+${PYSITELIB}/chirp/drivers/ft8000r.pyc
+${PYSITELIB}/chirp/drivers/ft8000r.pyo
 ${PYSITELIB}/chirp/drivers/ft8100.py
 ${PYSITELIB}/chirp/drivers/ft8100.pyc
 ${PYSITELIB}/chirp/drivers/ft8100.pyo
@@ -176,6 +194,12 @@ ${PYSITELIB}/chirp/drivers/ft857.pyo
 ${PYSITELIB}/chirp/drivers/ft90.py
 ${PYSITELIB}/chirp/drivers/ft90.pyc
 ${PYSITELIB}/chirp/drivers/ft90.pyo
+${PYSITELIB}/chirp/drivers/ftm150.py
+${PYSITELIB}/chirp/drivers/ftm150.pyc
+${PYSITELIB}/chirp/drivers/ftm150.pyo
+${PYSITELIB}/chirp/drivers/ftm300d.py
+${PYSITELIB}/chirp/drivers/ftm300d.pyc
+${PYSITELIB}/chirp/drivers/ftm300d.pyo
 ${PYSITELIB}/chirp/drivers/ftm3200d.py
 ${PYSITELIB}/chirp/drivers/ftm3200d.pyc
 ${PYSITELIB}/chirp/drivers/ftm3200d.pyo
@@ -185,6 +209,9 @@ ${PYSITELIB}/chirp/drivers/ftm350.pyo
 ${PYSITELIB}/chirp/drivers/ftm7250d.py
 ${PYSITELIB}/chirp/drivers/ftm7250d.pyc
 ${PYSITELIB}/chirp/drivers/ftm7250d.pyo
+${PYSITELIB}/chirp/drivers/ftx1.py
+${PYSITELIB}/chirp/drivers/ftx1.pyc
+${PYSITELIB}/chirp/drivers/ftx1.pyo
 ${PYSITELIB}/chirp/drivers/ga510.py
 ${PYSITELIB}/chirp/drivers/ga510.pyc
 ${PYSITELIB}/chirp/drivers/ga510.pyo
@@ -353,6 +380,9 @@ ${PYSITELIB}/chirp/drivers/kguv980p.pyo
 ${PYSITELIB}/chirp/drivers/kguv9dplus.py
 ${PYSITELIB}/chirp/drivers/kguv9dplus.pyc
 ${PYSITELIB}/chirp/drivers/kguv9dplus.pyo
+${PYSITELIB}/chirp/drivers/kgwv50.py
+${PYSITELIB}/chirp/drivers/kgwv50.pyc
+${PYSITELIB}/chirp/drivers/kgwv50.pyo
 ${PYSITELIB}/chirp/drivers/ksun_m6.py
 ${PYSITELIB}/chirp/drivers/ksun_m6.pyc
 ${PYSITELIB}/chirp/drivers/ksun_m6.pyo
@@ -440,6 +470,9 @@ ${PYSITELIB}/chirp/drivers/retevis_rb28.pyo
 ${PYSITELIB}/chirp/drivers/retevis_rt1.py
 ${PYSITELIB}/chirp/drivers/retevis_rt1.pyc
 ${PYSITELIB}/chirp/drivers/retevis_rt1.pyo
+${PYSITELIB}/chirp/drivers/retevis_rt18.py
+${PYSITELIB}/chirp/drivers/retevis_rt18.pyc
+${PYSITELIB}/chirp/drivers/retevis_rt18.pyo
 ${PYSITELIB}/chirp/drivers/retevis_rt21.py
 ${PYSITELIB}/chirp/drivers/retevis_rt21.pyc
 ${PYSITELIB}/chirp/drivers/retevis_rt21.pyo
@@ -458,6 +491,9 @@ ${PYSITELIB}/chirp/drivers/retevis_rt76p.pyo
 ${PYSITELIB}/chirp/drivers/retevis_rt87.py
 ${PYSITELIB}/chirp/drivers/retevis_rt87.pyc
 ${PYSITELIB}/chirp/drivers/retevis_rt87.pyo
+${PYSITELIB}/chirp/drivers/retevis_rt97s.py
+${PYSITELIB}/chirp/drivers/retevis_rt97s.pyc
+${PYSITELIB}/chirp/drivers/retevis_rt97s.pyo
 ${PYSITELIB}/chirp/drivers/retevis_rt98.py
 ${PYSITELIB}/chirp/drivers/retevis_rt98.pyc
 ${PYSITELIB}/chirp/drivers/retevis_rt98.pyo
@@ -512,6 +548,9 @@ ${PYSITELIB}/chirp/drivers/thd72.pyo
 ${PYSITELIB}/chirp/drivers/thd74.py
 ${PYSITELIB}/chirp/drivers/thd74.pyc
 ${PYSITELIB}/chirp/drivers/thd74.pyo
+${PYSITELIB}/chirp/drivers/thk20.py
+${PYSITELIB}/chirp/drivers/thk20.pyc
+${PYSITELIB}/chirp/drivers/thk20.pyo
 ${PYSITELIB}/chirp/drivers/thuv1f.py
 ${PYSITELIB}/chirp/drivers/thuv1f.pyc
 ${PYSITELIB}/chirp/drivers/thuv1f.pyo
@@ -551,6 +590,9 @@ ${PYSITELIB}/chirp/drivers/tk8180.pyo
 ${PYSITELIB}/chirp/drivers/tmd710.py
 ${PYSITELIB}/chirp/drivers/tmd710.pyc
 ${PYSITELIB}/chirp/drivers/tmd710.pyo
+${PYSITELIB}/chirp/drivers/tmd750.py
+${PYSITELIB}/chirp/drivers/tmd750.pyc
+${PYSITELIB}/chirp/drivers/tmd750.pyo
 ${PYSITELIB}/chirp/drivers/tmv71.py
 ${PYSITELIB}/chirp/drivers/tmv71.pyc
 ${PYSITELIB}/chirp/drivers/tmv71.pyo
@@ -572,6 +614,9 @@ ${PYSITELIB}/chirp/drivers/ts790e.pyo
 ${PYSITELIB}/chirp/drivers/ts850.py
 ${PYSITELIB}/chirp/drivers/ts850.pyc
 ${PYSITELIB}/chirp/drivers/ts850.pyo
+${PYSITELIB}/chirp/drivers/tyt_uvl15w.py
+${PYSITELIB}/chirp/drivers/tyt_uvl15w.pyc
+${PYSITELIB}/chirp/drivers/tyt_uvl15w.pyo
 ${PYSITELIB}/chirp/drivers/uv5r.py
 ${PYSITELIB}/chirp/drivers/uv5r.pyc
 ${PYSITELIB}/chirp/drivers/uv5r.pyo
@@ -587,9 +632,18 @@ ${PYSITELIB}/chirp/drivers/uvb5.pyo
 ${PYSITELIB}/chirp/drivers/uvk5.py
 ${PYSITELIB}/chirp/drivers/uvk5.pyc
 ${PYSITELIB}/chirp/drivers/uvk5.pyo
+${PYSITELIB}/chirp/drivers/uvk5_cn.py
+${PYSITELIB}/chirp/drivers/uvk5_cn.pyc
+${PYSITELIB}/chirp/drivers/uvk5_cn.pyo
 ${PYSITELIB}/chirp/drivers/uvk5_egzumer.py
 ${PYSITELIB}/chirp/drivers/uvk5_egzumer.pyc
 ${PYSITELIB}/chirp/drivers/uvk5_egzumer.pyo
+${PYSITELIB}/chirp/drivers/v6.py
+${PYSITELIB}/chirp/drivers/v6.pyc
+${PYSITELIB}/chirp/drivers/v6.pyo
+${PYSITELIB}/chirp/drivers/v8plus.py
+${PYSITELIB}/chirp/drivers/v8plus.pyc
+${PYSITELIB}/chirp/drivers/v8plus.pyo
 ${PYSITELIB}/chirp/drivers/vgc.py
 ${PYSITELIB}/chirp/drivers/vgc.pyc
 ${PYSITELIB}/chirp/drivers/vgc.pyo
@@ -671,17 +725,24 @@ ${PYSITELIB}/chirp/platform.pyo
 ${PYSITELIB}/chirp/pyPEG.py
 ${PYSITELIB}/chirp/pyPEG.pyc
 ${PYSITELIB}/chirp/pyPEG.pyo
+${PYSITELIB}/chirp/serialtrace.py
+${PYSITELIB}/chirp/serialtrace.pyc
+${PYSITELIB}/chirp/serialtrace.pyo
 ${PYSITELIB}/chirp/settings.py
 ${PYSITELIB}/chirp/settings.pyc
 ${PYSITELIB}/chirp/settings.pyo
 ${PYSITELIB}/chirp/share/chirp-logo.png
 ${PYSITELIB}/chirp/share/chirp.desktop
+${PYSITELIB}/chirp/share/chirp.icns
 ${PYSITELIB}/chirp/share/chirp.ico
 ${PYSITELIB}/chirp/share/chirp.png
 ${PYSITELIB}/chirp/share/chirp.svg
 ${PYSITELIB}/chirp/share/chirpw.1
 ${PYSITELIB}/chirp/share/com.chirpmyradio.CHIRP.metainfo.xml
-${PYSITELIB}/chirp/share/plus-icon.png
+${PYSITELIB}/chirp/share/make_supported.py
+${PYSITELIB}/chirp/share/make_supported.pyc
+${PYSITELIB}/chirp/share/make_supported.pyo
+${PYSITELIB}/chirp/share/model_alias_map.yaml
 ${PYSITELIB}/chirp/share/welcome_screen.png
 ${PYSITELIB}/chirp/share/welcome_screen_bg.png
 ${PYSITELIB}/chirp/share/welcome_screen_de.png
@@ -795,9 +856,8 @@ ${PYSITELIB}/chirp/wxui/radiothread.pyo
 ${PYSITELIB}/chirp/wxui/report.py
 ${PYSITELIB}/chirp/wxui/report.pyc
 ${PYSITELIB}/chirp/wxui/report.pyo
-${PYSITELIB}/chirp/wxui/serialtrace.py
-${PYSITELIB}/chirp/wxui/serialtrace.pyc
-${PYSITELIB}/chirp/wxui/serialtrace.pyo
 ${PYSITELIB}/chirp/wxui/settingsedit.py
 ${PYSITELIB}/chirp/wxui/settingsedit.pyc
 ${PYSITELIB}/chirp/wxui/settingsedit.pyo
+@pkgdir lib/python3.14/site-packages/tools
+@pkgdir lib/python3.14/site-packages/tests
