@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.59 2026/11/11 11:52:15 wiz Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/07 10:02:23 adam Exp $
 
 PKGNAME=	p5-${DISTNAME}
-PKGREVISION=	19
 COMMENT=	Perl module for SQL Relay
 
 .include "../../databases/sqlrelay/Makefile.common"

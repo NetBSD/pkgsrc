@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.47 2026/11/11 11:52:23 wiz Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/07 10:02:23 adam Exp $
 
 COMMENT=	Ruby extension for SQL Relay
-PKGREVISION=	15
 
 .include "../../databases/sqlrelay/Makefile.common"
 

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile.common,v 1.26 2026/01/03 10:08:10 wiz Exp $
+# $NetBSD: Makefile.common,v 1.27 2026/12/07 10:02:23 adam Exp $
 # used by databases/p5-sqlrelay/Makefile
 # used by databases/php-sqlrelay/Makefile
 # used by databases/py-sqlrelay/Makefile
@@ -11,7 +11,7 @@
 # used by databases/sqlrelay-sqlite/Makefile
 # used by databases/sqlrelay/Makefile
 
-DISTNAME=	sqlrelay-1.9.3
+DISTNAME=	sqlrelay-2.2.0
 CATEGORIES=	databases
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=sqlrelay/}
 
@@ -21,7 +21,7 @@ LICENSE=	gnu-gpl-v2 AND gnu-lgpl-v2
 
 USE_LANGUAGES=	c c++11
 USE_LIBTOOL=	yes
-USE_TOOLS+=	gmake
+USE_TOOLS+=	gmake pkg-config
 GNU_CONFIGURE=	yes
 BUILD_DEFS+=	VARBASE
 

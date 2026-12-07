@@ -1,14 +1,15 @@
-$NetBSD: patch-configure,v 1.11 2025/02/08 03:34:38 taca Exp $
+$NetBSD: patch-configure,v 1.12 2026/12/07 10:02:24 adam Exp $
 
+Replace gnu++98 with gnu++0x to fix build the Perl module.
 Cripple iODBC check, we're using UnixODBC and it was getting in the way.
 Fix PHP lookup.
 Fix Perl lookup.
 Fix Python lookup.
 Fix Ruby support.
 
---- configure.orig	2022-08-09 14:57:21.000000000 +0000
+--- configure.orig	2026-07-27 19:57:07.000000000 +0000
 +++ configure
-@@ -1055,6 +1055,7 @@ CCC
+@@ -1102,6 +1102,7 @@ CXXCPP
  CPP
  LT_SYS_LIBRARY_PATH
  CXXCPP
@@ -16,7 +17,16 @@ Fix Ruby support.
  ERLC
  ERLCFLAGS
  ERL'
-@@ -28286,7 +28287,7 @@ fi
+@@ -19057,7 +19058,7 @@ then :
+ _ACEOF
+ if ac_fn_cxx_try_link "$LINENO"
+ then :
+-  STDGNU98="-std=gnu++98"
++  STDGNU98="-std=gnu++0x"
+ else $as_nop
+   STDGNU98=""
+ fi
+@@ -33745,7 +33746,7 @@ fi
  
  
  
@@ -25,16 +35,26 @@ Fix Ruby support.
  NAME=iodbc
  HEADER=sql.h
  LIBNAME=iodbc
-@@ -34112,7 +34113,7 @@ fi
- 
+@@ -37919,17 +37920,7 @@ fi
  			if ( test -z "$PERL" )
  			then
--				for i in "/usr/bin" "/usr/local/bin" "/usr/pkg/bin" "/usr/local/perl/bin" "/opt/sfw/bin" "/usr/sfw/bin" "/opt/csw/bin" "/sw/bin" "/boot/common/bin" "/resources/index/bin"
-+				for i in "${PREFIX}"
+ 				for i in \
+-					"/usr/bin" \
+-					"/usr/local/bin" \
+-					"/usr/pkg/bin" \
+-					"/usr/local/perl/bin" \
+-					"/opt/sfw/bin" \
+-					"/usr/sfw/bin" \
+-					"/opt/csw/bin" \
+-					"/sw/bin" \
+-					"/usr/freeware/bin" \
+-					"/boot/common/bin" \
+-					"/resources/index/bin"
++					"${PREFIX}"
  				do
  					if ( test -d "$i" )
  					then
-@@ -34300,52 +34301,10 @@ then
+@@ -38157,52 +38148,10 @@ then
  
  		pyext=""
  
@@ -89,7 +109,7 @@ Fix Ruby support.
  			do
  
  				if ( test -n "$pyprefix" )
-@@ -34570,7 +34529,7 @@ echo "******************************"
+@@ -38437,7 +38386,7 @@ echo "***** Ruby *******************"
  echo
  echo "***** Ruby *******************"
  
@@ -98,24 +118,36 @@ Fix Ruby support.
  then
  
  	HAVE_RUBY=""
-@@ -35410,51 +35369,38 @@ then
- 				echo "cross compiling..."
+@@ -39344,93 +39293,41 @@ then
  
  	else
--
+ 
 -		PHPCONFIG=""
 -		for file in "php-config" "php-config-5" "php-config-5.1" "php-config-5.2" "php-config-5.3" "php-config-5.3" "php-config-5.4" "php-config-5.5" "php-config-5.6" "php-config-5.7" "php-config-5.8" "php-config-7.0" "php-config-7.1" "php-config-7.2" "php-config-7.3" "php-config-7.4" "php-config-8.0" "php-config-8.1" "php-config-8.2" "php-config-8.3" "php-config-8.4"
 -		do
 -			if ( test -n "$PHPPATH" )
 -			then
--
++	file="php-config${PHP_VER}"
++	if ( test -n "$PHPPATH" )
++	then
++		if ( test -r ""$PHPPATH/bin/$file"" )
++		then
++			eval "PHPCONFIG=\"$PHPPATH/bin/$file\""
++		fi
++	else
++		i="${prefix}/bin"
++		if ( test -r ""$i/$file"" )
++		then
++			eval "PHPCONFIG=\"$i/$file\""
++		fi
+ 
 -if ( test -r ""$PHPPATH/bin/$file"" )
 -then
 -	eval "PHPCONFIG=\"$PHPPATH/bin/$file\""
 -fi
 -
 -			else
--				for i in "/usr/local/php/bin" "/usr/bin" "/usr/local/bin" "/usr/pkg/bin" "/opt/sfw/bin" "/usr/sfw/bin" "/opt/csw/bin" "/opt/csw/php4/bin" "/opt/csw/php5/bin" "/sw/bin" "/boot/common/bin" "/resources/index/bin"
+-				for i in "/usr/local/php/bin" "/usr/bin" "/usr/local/bin" "/usr/pkg/bin" "/opt/sfw/bin" "/usr/sfw/bin" "/opt/csw/bin" "/opt/csw/php4/bin" "/opt/csw/php5/bin" "/sw/bin" "/usr/freeware/bin" "/boot/common/bin" "/resources/index/bin"
 -				do
 -
 -if ( test -r ""$i/$file"" )
@@ -131,58 +163,88 @@ Fix Ruby support.
 -			fi
 -                done
 -
-+	    file="php-config${PHP_VER}"
-+	    if ( test -n "$PHPPATH" )
-+	    then
-+		if ( test -r ""$PHPPATH/bin/$file"" )
-+		then
-+		    eval "PHPCONFIG=\"$PHPPATH/bin/$file\""
-+		fi
-+	    else
-+		i="${prefix}/bin"
-+		if ( test -r ""$i/$file"" )
-+		then
-+		    eval "PHPCONFIG=\"$i/$file\""
-+		fi
  		if ( test -n "$PHPCONFIG" )
  		then
 -			HAVE_PHP="yes"
 -			PHPPREFIX=`$PHPCONFIG --prefix`
 -															PHPINCLUDES=`$PHPCONFIG --includes | sed -e "s|\\${prefix}|$PHPPREFIX|" | sed -e "s|\\${prefix}|$PHPPREFIX|" | sed -e "s|\\${prefix}|$PHPPREFIX|" | sed -e "s|\\${prefix}|$PHPPREFIX|"`
 -			PHPEXTDIR=`$PHPCONFIG --extension-dir`
+-
+-			PHPMAJORVERSION="0"
 -			PHPVERSION=`$PHPCONFIG --version`
--			PHPMAJORVERSION=`echo "$PHPVERSION" | cut -d'.' -f1`
+-			if ( test "$?" = "0" )
+-			then
+-				PHPMAJORVERSION=`echo "$PHPVERSION" | cut -d'.' -f1`
+-			fi
+-
+-						if ( test -n "$CYGWIN" )
+-			then
+-								PHPLIB="-lphp"
+-			elif ( test -n "$DARWIN" )
+-			then
+-				if ( test -n "$UNDEFINED_DYNAMIC_LOOKUP" )
+-				then
+-					PHPLIB="$UNDEFINED_DYNAMIC_LOOKUP"
+-				elif ( test -n "$BUNDLE_LOADER" )
+-				then
+-					{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for php executable" >&5
+-printf %s "checking for php executable... " >&6; }
+-					PHP="`$PHPCONFIG --php-binary 2>&1 | grep -v Usage`"
+-					if ( test -z "$PHP" )
+-					then
+-						if ( test ! -r "$PHPCONFIG" )
+-						then
+-							PHPCONFIG="`which $PHPCONFIG`"
+-						fi
+-						BINDIR=`dirname $PHPCONFIG`
+-						PHP=$BINDIR/php
+-					fi
+-					if ( test -r "$PHP" )
+-					then
+-						{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: $PHP" >&5
+-printf "%s\n" "$PHP" >&6; }
+-						PHPLIB="-Wl,$BUNDLE_LOADER -Wl,$PHP"
+-					else
+-						{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: no" >&5
+-printf "%s\n" "no" >&6; }
+-						HAVE_PHP=""
+-						{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: WARNING: The PHP API will not be built." >&5
+-printf "%s\n" "$as_me: WARNING: The PHP API will not be built." >&2;}
+-					fi
+-				else
+-										PHPLIB="-lphp"
+-				fi
+-			fi
 -		else
 -			HAVE_PHP=""
--			{ $as_echo "$as_me:${as_lineno-$LINENO}: WARNING: The PHP API will not be built." >&5
--$as_echo "$as_me: WARNING: The PHP API will not be built." >&2;}
-+		    break
+-			{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: WARNING: The PHP API will not be built." >&5
+-printf "%s\n" "$as_me: WARNING: The PHP API will not be built." >&2;}
++			break
  		fi
--
--																fi
--
-+	    fi
-+	    if ( test -n "$PHPCONFIG" )
-+	    then
+ 	fi
+ 
++	if ( test -n "$PHPCONFIG" )
++	then
 +		HAVE_PHP="yes"
 +		PHPPREFIX=`$PHPCONFIG --prefix`
 +		PHPINCLUDES=`$PHPCONFIG --includes | sed -e "s|\\${prefix}|$PHPPREFIX|" | sed -e "s|\\${prefix}|$PHPPREFIX|" | sed -e "s|\\${prefix}|$PHPPREFIX|" | sed -e "s|\\${prefix}|$PHPPREFIX|"`
 +		PHPEXTDIR=`$PHPCONFIG --extension-dir`
 +		PHPVERSION=`$PHPCONFIG --version`
 +		PHPMAJORVERSION=`echo "$PHPVERSION" | cut -d'.' -f1`
-+	    else
++	else
 +		HAVE_PHP=""
 +		{ $as_echo "$as_me:${as_lineno-$LINENO}: WARNING: The PHP API will not be built." >&5
 +		  $as_echo "$as_me: WARNING: The PHP API will not be built." >&2;}
 +	    fi
 +	fi
++
+ 	if ( test -n "$HAVE_PHP" )
+ 	then
  
- if ( test -n "$PHPINCLUDES" )
- then
-@@ -35469,80 +35415,8 @@ fi
+@@ -39448,93 +39345,8 @@ printf %s "checking for PHP config directory... " >&6;
  
- 			{ $as_echo "$as_me:${as_lineno-$LINENO}: checking for PHP config directory" >&5
- $as_echo_n "checking for PHP config directory... " >&6; }
+ 			{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for PHP config directory" >&5
+ printf %s "checking for PHP config directory... " >&6; }
 -	PHPCONFDIR="none"
 -	PHPCONFSTYLE="unknown"
 -	if ( test -d "/etc/php.d" )
@@ -257,8 +319,21 @@ Fix Ruby support.
 -			PHPCONFSTYLE="netbsd"
 -		fi
 -	fi
-+	PHPCONFDIR="/usr/pkg/etc/php/${PHP_VER}/php.d"
+-					if ( test "$PHPCONFSTYLE" = "fedora" -o "$PHPCONFSTYLE" = "unknown" )
+-	then
+-		PHPBINARY="`$PHPCONFIG --php-binary 2> /dev/null | grep -v Usage`"
+-		if ( test -x "$PHPBINARY" )
+-		then
+-			PHPSCANDIR="`$PHPBINARY -r 'echo PHP_CONFIG_FILE_SCAN_DIR;' 2> /dev/null`"
+-			if ( test -n "$PHPSCANDIR" -a -d "$PHPSCANDIR" )
+-			then
+-				PHPCONFDIR="$PHPSCANDIR"
+-				PHPCONFSTYLE="fedora"
+-			fi
+-		fi
+-	fi
++	PHPCONFDIR="${PREFIX}/etc/php/${PHP_VER}/php.d"
 +	PHPCONFSTYLE="pkgsrc"
- 	{ $as_echo "$as_me:${as_lineno-$LINENO}: result: $PHPCONFDIR - $PHPCONFSTYLE style" >&5
- $as_echo "$PHPCONFDIR - $PHPCONFSTYLE style" >&6; }
+ 	{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: $PHPCONFDIR - $PHPCONFSTYLE style" >&5
+ printf "%s\n" "$PHPCONFDIR - $PHPCONFSTYLE style" >&6; }
  

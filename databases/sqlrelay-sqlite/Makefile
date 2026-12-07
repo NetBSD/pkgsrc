@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.65 2026/11/11 11:52:25 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/07 10:02:24 adam Exp $
 
 PKGNAME=	${DISTNAME:S/sqlrelay/sqlrelay-sqlite/}
-PKGREVISION=	15
 COMMENT=	SQLite support for SQL Relay
 
 .include "../../databases/sqlrelay/Makefile.common"

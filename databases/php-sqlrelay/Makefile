@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.55 2026/11/11 11:52:16 wiz Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/07 10:02:23 adam Exp $
 
 PKGNAME=	${PHP_PKG_PREFIX}-${DISTNAME}
-PKGREVISION=	16
 COMMENT=	PHP extension for SQL Relay
 EXTRACT_SUFX=	.tar.gz
 

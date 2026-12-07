@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.52 2026/11/11 11:52:24 wiz Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/07 10:02:24 adam Exp $
 
 PKGNAME=	${DISTNAME:S/sqlrelay/sqlrelay-freetds/}
-PKGREVISION=	15
 COMMENT=	FreeTDS support for SQL Relay
 
 .include "../../databases/sqlrelay/Makefile.common"

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.54 2026/12/05 15:40:37 wiz Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/07 10:02:24 adam Exp $
 
 PKGNAME=	${DISTNAME:S/sqlrelay/sqlrelay-nodejs/}
-PKGREVISION=	16
 COMMENT=	node.js API for SQL Relay
 
 .include "../../databases/sqlrelay/Makefile.common"
@@ -10,7 +9,7 @@ USE_LANGUAGES+=		gnu++20
 
 LICENSE=		gnu-lgpl-v2
 
-DEPENDS+=		http-parser-[0-9]*:../../www/http-parser
+DEPENDS+=		http-parser>=0:../../www/http-parser
 
 CONFIGURE_ARGS+=	--with-nodejs-prefix=${BUILDLINK_PREFIX.nodejs}
 CONFIGURE_ARGS+=	--disable-postgresql
