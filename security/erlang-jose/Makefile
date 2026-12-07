@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.8 2026/12/06 08:21:30 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/07 14:50:35 gdt Exp $
 
 DISTNAME=	jose-1.11.12
 PKGREVISION=	2
@@ -13,7 +13,6 @@ LICENSE=	mpl-2.0
 
 WRKSRC=		${WRKDIR}/${PKGNAME_NOREV}
 USE_LANGUAGES=	# none
-USE_TOOLS+=	gmake
 
 TOOL_DEPENDS+=	elixir>=1.17.0:../../lang/elixir
 
