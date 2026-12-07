@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/11/30 12:43:54 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/07 12:12:32 adam Exp $
 
-DISTNAME=	pyproject_api-1.12.6
+DISTNAME=	pyproject_api-1.12.7
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/^py//:S/_/-/}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pyproject_api/}
