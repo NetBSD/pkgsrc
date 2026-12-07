@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/11/24 08:15:35 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/07 13:16:27 adam Exp $
 
-DISTNAME=	passlib-1.9.5
+DISTNAME=	passlib-1.9.6
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/passlib/}

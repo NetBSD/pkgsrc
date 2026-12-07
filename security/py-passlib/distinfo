@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/11/24 08:15:35 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/07 13:16:27 adam Exp $
 
-BLAKE2s (passlib-1.9.5.tar.gz) = 777188d6254c77b1e4be995df1a0615b826d87be8a71d0e445931aa6199ac238
-SHA512 (passlib-1.9.5.tar.gz) = 779aede4e753940628dc5f20cd3677e3f13dfb9cf5e16fdd9b435e47db265d993e04f663782f6c043fa8859b26de41d8787cb7c67294acbaaf31b23d8aabc572
-Size (passlib-1.9.5.tar.gz) = 652472 bytes
+BLAKE2s (passlib-1.9.6.tar.gz) = bd4eefa6f9f29792fe893cf5a4ca7cd89f55c8fb40aa467ca891392b7d3b574c
+SHA512 (passlib-1.9.6.tar.gz) = 618c2ed81c1b1a49ae7bcf7d5ccddd9ed1aaa20ca1fd565709c83c9f401b4292cbf5a973125339726305def134e17e09bb360a706c5b79044e24d80bf43b9a08
+Size (passlib-1.9.6.tar.gz) = 769955 bytes
