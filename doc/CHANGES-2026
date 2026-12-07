@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8820 2026/12/07 11:16:22 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8821 2026/12/07 11:47:07 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -12991,3 +12991,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-uritools to 7.0.2 [adam 2026-12-07]
 	Updated comms/gammu to 1.45.2 [adam 2026-12-07]
 	Updated comms/py-gammu to 3.5.1 [adam 2026-12-07]
+	Updated security/httpx to 1.13.1 [drixter 2026-12-07]
