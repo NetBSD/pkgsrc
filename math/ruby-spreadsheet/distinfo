@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.60 2026/05/05 12:57:03 taca Exp $
+$NetBSD: distinfo,v 1.61 2026/12/07 15:14:33 taca Exp $
 
-BLAKE2s (spreadsheet-1.3.5.gem) = 67ac1ed1bbba12e0a94840df1b4f3499002c0dfa39ff7558ad4fbc46fce30620
-SHA512 (spreadsheet-1.3.5.gem) = b6d0063d03f97197cbaf3a7049d6ceeb6af28a367b805dc71f0b8e559c893882a0fdb1e9c9c93d677d23d520ff7b68e86f631e1b582414af88ed635f348ebc1e
-Size (spreadsheet-1.3.5.gem) = 370688 bytes
+BLAKE2s (spreadsheet-1.3.6.gem) = 982e6325cfd05b14d4a17ba9bf502865a6ec06ddab813d90d31c31328321a877
+SHA512 (spreadsheet-1.3.6.gem) = cc194c214b237b0c671cf9582120bf35831ffe0d818992c2d5b880448422458aeedfa98712c0feaccdf2ed40e11a9d862b0f8efb134c03499de5711c9ae10f58
+Size (spreadsheet-1.3.6.gem) = 88064 bytes

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.61 2026/05/05 12:57:03 taca Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/07 15:14:33 taca Exp $
 
-DISTNAME=	spreadsheet-1.3.5
+DISTNAME=	spreadsheet-1.3.6
 CATEGORIES=	math
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
