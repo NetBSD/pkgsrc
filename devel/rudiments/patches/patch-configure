@@ -1,15 +1,15 @@
-$NetBSD: patch-configure,v 1.4 2016/07/01 16:02:12 fhajny Exp $
+$NetBSD: patch-configure,v 1.5 2026/12/07 10:01:24 adam Exp $
 
 Portability. Avoid mangling of other compiler debug flags.
 
---- configure.orig	2016-03-26 17:20:08.000000000 +0000
+--- configure.orig	2026-07-27 19:57:02.000000000 +0000
 +++ configure
-@@ -30710,7 +30710,7 @@ GETPGIDLIB=""
+@@ -39910,7 +39910,7 @@ GETPGIDLIB=""
  if ( test "$HAVE_GETPGID" = "yes" )
  then
  SAVECXXFLAGS="$CXXFLAGS"
 -CXXFLAGS=`echo $CXXFLAGS | sed -e "s|-g1||" -e "s|-g2||" -e "s|-g3||" -e "s|-g||"`
-+CXXFLAGS=`echo $CXXFLAGS | sed -e "s|-g1||" -e "s|-g2||" -e "s|-g3||" -e "s|-g ||" -e "s|-g$||"`
- { $as_echo "$as_me:${as_lineno-$LINENO}: checking whether getpgid needs -lg" >&5
- $as_echo_n "checking whether getpgid needs -lg... " >&6; }
++CXXFLAGS=`echo $CXXFLAGS | sed -e "s|-g1||" -e "s|-g2||" -e "s|-g3||" -e "s|-g||" -e "s|-g$||"`
+ { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking whether getpgid needs -lg" >&5
+ printf %s "checking whether getpgid needs -lg... " >&6; }
  cat confdefs.h - <<_ACEOF >conftest.$ac_ext
