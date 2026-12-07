@@ -1,11 +1,11 @@
-# $NetBSD: Makefile.common,v 1.87 2026/08/02 22:11:10 thor Exp $
+# $NetBSD: Makefile.common,v 1.88 2026/12/07 12:24:08 adam Exp $
 #
 # used by audio/mpg123-jack/Makefile
 # used by audio/mpg123-nas/Makefile
 # used by audio/mpg123-pulse/Makefile
 # used by audio/mpg123-sndio/Makefile
 
-DISTNAME=	mpg123-1.33.7
+DISTNAME=	mpg123-1.34.0
 PKGNAME?=	${DISTNAME:C/[[:alnum:]]*/&-${MPG123_MODULE}/}
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=mpg123/}

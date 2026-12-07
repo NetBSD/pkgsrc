@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.87 2026/08/02 22:11:10 thor Exp $
+$NetBSD: distinfo,v 1.88 2026/12/07 12:24:08 adam Exp $
 
-BLAKE2s (mpg123-1.33.7.tar.bz2) = c5e43d8e315bd945f54dd3b121b068ae3b81c2cd5af8692d6df642ee0172a77b
-SHA512 (mpg123-1.33.7.tar.bz2) = 694743802bb7be0f4a39bf62e681ae0bfed769cb87dc6c5b6fb5f9245966631efb5c5b9bd58588f7af55ced5d020f97c8a54993e71b5295bc45ebd152473f40e
-Size (mpg123-1.33.7.tar.bz2) = 1126376 bytes
+BLAKE2s (mpg123-1.34.0.tar.bz2) = ddd8494f8dc51971ee5d8b12ce1e4f9a6b8ea4aed804261d9b6b89e04eea2f37
+SHA512 (mpg123-1.34.0.tar.bz2) = f98ae4433969386bc7e5932dc06099434739956ab103214f48c158fbac3caf258df1248feab4e435d1b7ed0456b40e6302070bef6b75399f3bad62c77b055cba
+Size (mpg123-1.34.0.tar.bz2) = 1141233 bytes
 SHA1 (patch-ad) = f07b637c3fc1d3ea0426013fc25bca8e3aecba56
 SHA1 (patch-src_libout123_modules_sun.c) = aa11e1420fd07f2e1c4a0d911d1642f0fd50b916
