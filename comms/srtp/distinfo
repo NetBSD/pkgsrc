@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.12 2026/09/22 13:16:31 adam Exp $
+$NetBSD: distinfo,v 1.13 2026/12/08 15:58:33 adam Exp $
 
-BLAKE2s (srtp-2.8.1.tar.gz) = 2603f34e89f238756e6923d8b837dee046c2059bd502a535a74bc447ff60b1c6
-SHA512 (srtp-2.8.1.tar.gz) = 78fc02a2341fedf84e5d539745cbae5410ce799ca9522dfe0be9133d13cd4373d79d6fc83d422e5f92e7f8db96e55feddd2cb8f03d9a9ac8c4ea7ac4697ec741
-Size (srtp-2.8.1.tar.gz) = 647097 bytes
+BLAKE2s (srtp-2.8.3.tar.gz) = cbe6ad6daafe2005a9f35c41a830a07cd53013f1c0db7a4942bb2e8860ece42b
+SHA512 (srtp-2.8.3.tar.gz) = 3de17fac1960370e8ab9cd85e6addc543136012e6c4a28e44ecf14ad9274702fe04ca5819142e8b54c68fce37d4dd51e4171820dd68fb020a2d08a86bc03b584
+Size (srtp-2.8.3.tar.gz) = 648774 bytes
 SHA1 (patch-CMakeLists.txt) = a4d8092ed84a354f7f4a963c1548f993eb06b7e3

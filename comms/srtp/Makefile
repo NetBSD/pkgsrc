@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/09/22 13:16:31 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/08 15:58:33 adam Exp $
 
-DISTNAME=	srtp-2.8.1
+DISTNAME=	srtp-2.8.3
 CATEGORIES=	comms security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=cisco/}
 GITHUB_PROJECT=	libsrtp
