@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8869 2026/12/08 17:27:50 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8870 2026/12/08 17:34:55 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13092,3 +13092,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-django-unfold to 0.112.0 [adam 2026-12-08]
 	Updated net/py-ncclient to 0.7.2 [adam 2026-12-08]
 	Updated devel/py-testfixtures to 12.5.0 [adam 2026-12-08]
+	Updated time/py-croniter to 7.0.0 [adam 2026-12-08]
+	Updated devel/py-pydantic-settings to 2.16.4 [adam 2026-12-08]
