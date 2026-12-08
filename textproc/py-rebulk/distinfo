@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2026/11/26 12:19:53 adam Exp $
+$NetBSD: distinfo,v 1.11 2026/12/08 16:18:57 adam Exp $
 
-BLAKE2s (rebulk-6.0.3.tar.gz) = 5a05f6693cca51c48cdb243d24c52f859eb2c2bd4cd61266861a165a0d14841c
-SHA512 (rebulk-6.0.3.tar.gz) = fd264b585c9aa3c678dea88a44466bca4cc2ac3465c1b9204a960cbad8f6faa3721251aeb3f747ceeadf1d131b04a8e07f190f3a6fafada2dbb44f4d6a855a26
-Size (rebulk-6.0.3.tar.gz) = 60567 bytes
+BLAKE2s (rebulk-6.0.4.tar.gz) = 4e56251005968c9c7afda960a3710bd33f1bbd40b4e59a5dc103d21705d78e8f
+SHA512 (rebulk-6.0.4.tar.gz) = a9d1a4e67e896bb5938d226eb8e737626e6f70cb51033c79ffe22af002f14d3f4b4241c34b6f7187ef3631e819a1e8c011c80faadcbce224e7f0f137f702cb00
+Size (rebulk-6.0.4.tar.gz) = 63505 bytes

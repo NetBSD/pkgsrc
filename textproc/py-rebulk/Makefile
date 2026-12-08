@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/11/26 12:19:53 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/08 16:18:57 adam Exp $
 
-DISTNAME=	rebulk-6.0.3
+DISTNAME=	rebulk-6.0.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=r/rebulk/}
