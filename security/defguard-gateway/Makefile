@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.14 2026/11/09 08:14:56 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/08 07:05:02 adam Exp $
 
 .include "../../security/defguard/version.mk"
 
-DISTNAME=	defguard-gateway-${DEFGUARD_VERSION}
+DISTNAME=	defguard-gateway-2.2.0
+PKGREVISION=	1
 GITHUB_PROJECT=	gateway
 
 COMMENT=	True Zero-Trust WireGuard VPN with 2FA/MFA
@@ -10,7 +11,7 @@ COMMENT=	True Zero-Trust WireGuard VPN with 2FA/MFA
 # For internal crates.
 EXTRA_DIST+=	defguard-${DEFGUARD_VERSION}.tar.xz
 
-WRKSRC=		${WRKDIR}/gateway-${DEFGUARD_VERSION}
+WRKSRC=		${WRKDIR}/gateway-${PKGVERSION_NOREV}
 
 RUST_REQ=	1.96
 

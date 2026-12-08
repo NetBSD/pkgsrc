@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.11 2026/11/09 08:14:56 adam Exp $
+$NetBSD: distinfo,v 1.12 2026/12/08 07:05:02 adam Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -177,9 +177,9 @@ Size (darling_macro-0.24.1.crate) = 2481 bytes
 BLAKE2s (data-encoding-2.11.1.crate) = efd2e5d9dc10545cf8288b946d60ae30dbb7f318673dba8b3c304d5092b5acf2
 SHA512 (data-encoding-2.11.1.crate) = ea2040fbd3af700e03cdaaee3f215f9f0bf96508d0b246202c0dce4abc02c6af1b94d4fa5e6194544108c210242dce5f3464f31b3b4820dca63da98607d483ce
 Size (data-encoding-2.11.1.crate) = 22651 bytes
-BLAKE2s (defguard-2.2.0.tar.xz) = d9fd746eee6c25477e3d48dee50f13fd70e8d1e3cc21798da5d391f90bef01cc
-SHA512 (defguard-2.2.0.tar.xz) = bfa5147c429e911987d533d8dd03d55728a162f493e041539045479aa8b18efde9077c96f4d03adf6be4e3faaf8de8e9ba1649b31fa615fe86d87a73eedc0da5
-Size (defguard-2.2.0.tar.xz) = 7083000 bytes
+BLAKE2s (defguard-2.2.1.tar.xz) = 29ae1e847c85b727eb8399a54151386028b198b1f4f0f0dbb904d4105b56b213
+SHA512 (defguard-2.2.1.tar.xz) = 463ecd9880d56a9818a72d99d9f6a4f18480b54c21a1c5459a4f67e4e037a4930d903a66374e7dff7a42d7e2dac5ee206f19f69dd0a28b10d74c0cdc623d7d37
+Size (defguard-2.2.1.tar.xz) = 9831336 bytes
 BLAKE2s (defguard-gateway-2.2.0.tar.xz) = 6334f57cc6fbc5a5bc9dc33b6444b0a2e166e20da709b274c9ee36ff1376712b
 SHA512 (defguard-gateway-2.2.0.tar.xz) = 8c1e7a78693e92faff0f22204e2216d656c7ac6e6c68ed69c1cd1f2b816779ae00157352d5538196b8e56624bfc2ba223fc71e637cf09ac1eb71a96c055fc296
 Size (defguard-gateway-2.2.0.tar.xz) = 208676 bytes
@@ -993,4 +993,4 @@ Size (zlib-rs-0.6.8.crate) = 215857 bytes
 BLAKE2s (zmij-1.0.23.crate) = 09f6f3e1ddf6abff21579db43caec1b708ad2de496f17489b16849f016b7ae5e
 SHA512 (zmij-1.0.23.crate) = 12f8d9726b232b6be68cefbe294505debb7a98715c11b95d89682a596fe1a02d9d7b2a6cdba97f2e8d47fa947ffbce9506a18568f2cab749ca3d03121e5fb66d
 Size (zmij-1.0.23.crate) = 28612 bytes
-SHA1 (patch-Cargo.toml) = 7b0e07909e47ac8a6a88f566f92c4e5531eff860
+SHA1 (patch-Cargo.toml) = 4817b17026d4405ed55f57683fe6dc8bc66d3cf6

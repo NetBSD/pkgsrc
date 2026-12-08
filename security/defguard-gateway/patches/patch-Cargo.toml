@@ -1,4 +1,4 @@
-$NetBSD: patch-Cargo.toml,v 1.10 2026/11/09 08:14:56 adam Exp $
+$NetBSD: patch-Cargo.toml,v 1.11 2026/12/08 07:05:02 adam Exp $
 
 Paths to local crates.
 
@@ -11,9 +11,9 @@ Paths to local crates.
 -defguard_certs = { git = "https://github.com/DefGuard/defguard.git", rev = "442048165cdd0a084f5d14e7b268fbc7a9332775" }
 -defguard_grpc_tls = { git = "https://github.com/DefGuard/defguard.git", rev = "442048165cdd0a084f5d14e7b268fbc7a9332775" }
 -defguard_version = { git = "https://github.com/DefGuard/defguard.git", rev = "442048165cdd0a084f5d14e7b268fbc7a9332775" }
-+defguard_certs = { path = "../defguard-2.2.0/crates/defguard_certs" }
-+defguard_grpc_tls = { path = "../defguard-2.2.0/crates/defguard_grpc_tls" }
-+defguard_version = { path = "../defguard-2.2.0/crates/defguard_version" }
++defguard_certs = { path = "../defguard-2.2.1/crates/defguard_certs" }
++defguard_grpc_tls = { path = "../defguard-2.2.1/crates/defguard_grpc_tls" }
++defguard_version = { path = "../defguard-2.2.1/crates/defguard_version" }
  defguard_wireguard_rs = "0.12"
  rustls = { version = "0.23", default-features = false, features = ["ring"] }
  rustls-pki-types = "1"

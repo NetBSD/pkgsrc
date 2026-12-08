@@ -1,6 +1,6 @@
-# $NetBSD: version.mk,v 1.9 2026/11/09 08:14:56 adam Exp $
+# $NetBSD: version.mk,v 1.10 2026/12/08 07:05:02 adam Exp $
 
-DEFGUARD_VERSION=	2.2.0
+DEFGUARD_VERSION=	2.2.1
 
 CATEGORIES=	security net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=defguard/}
