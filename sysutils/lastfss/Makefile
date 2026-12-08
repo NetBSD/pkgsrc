@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2016/05/03 08:07:27 manu Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/08 16:32:03 manu Exp $
 
-DISTNAME=	lastfss-0.2
+DISTNAME=	lastfss-0.4
 CATEGORIES=	sysutils
 MASTER_SITES=	http://ftp.espci.fr/pub/lastfss/
 EXTRACT_SUFX=	.tgz

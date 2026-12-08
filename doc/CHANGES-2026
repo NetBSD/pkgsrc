@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8862 2026/12/08 16:21:07 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8863 2026/12/08 16:32:03 manu Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13068,3 +13068,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/syncffsd to 0.9 [manu 2026-12-08]
 	Updated textproc/py-rebulk to 6.0.4 [adam 2026-12-08]
 	Updated www/py-uvicorn to 0.56.0 [adam 2026-12-08]
+	Updated sysutils/lastfss to 0.4 [manu 2026-12-08]
