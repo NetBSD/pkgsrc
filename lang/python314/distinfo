@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.15 2026/10/26 12:53:06 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/08 20:26:14 adam Exp $
 
-BLAKE2s (Python-3.14.10.tar.xz) = 25d03f60fcff32960c9070b4e54e5dbb819cdc92f645b2095daec23fca2085c5
-SHA512 (Python-3.14.10.tar.xz) = 730ea64f7e8815a5e1a4280b1205d77719875de630e6807b3140987b44e7b91215918cf75ed77250cf6feb5de98ff4175555cbba96eaf32564d2f421e723994a
-Size (Python-3.14.10.tar.xz) = 24240392 bytes
+BLAKE2s (Python-3.14.11.tar.xz) = 7f5e929a3a7bc5a4d7cbb35874d915e7c01ad86cb8fd9cedb984e513976c4c2a
+SHA512 (Python-3.14.11.tar.xz) = 73312fae8029ac6c1717eac8cb56260810da3ac7820ef5f47df9feb0fba802b515e92a2fb313ba2c7aa7da44a55e7b783a88c9cb922dc1c5c92310b1264456e5
+Size (Python-3.14.11.tar.xz) = 24249692 bytes
 SHA1 (patch-Include_pymacro.h) = 7611315fefc305a48b4965f2f2b9bee53ae3d987
 SHA1 (patch-Lib___pyrepl_terminfo.py) = 905a1b281afa0a97302db22b55a9d6b7880c73ad
 SHA1 (patch-Lib_ctypes_util.py) = 671f4fcccb738ec96c4ba8ad62b66ea016172651
@@ -11,4 +11,4 @@ SHA1 (patch-Makefile.pre.in) = 025dd2aa9f963b49e99708c95ad28ab06e0a0172
 SHA1 (patch-Modules_faulthandler.c) = ca59c378d25bfc0769a7f5da887369d8c913e70c
 SHA1 (patch-Modules_readline.c) = 232f6ac43b5a0e87c915f13117bae91ef069a6c1
 SHA1 (patch-Modules_socketmodule.c) = 9d88a801af6e2cbd36b9935a46c8a86727222d56
-SHA1 (patch-configure) = 4fc561ac0e853dd46a41aea517ec6192be86be2a
+SHA1 (patch-configure) = 42e58ba7ee5a9bbee06c5e28079e02db68b533d5

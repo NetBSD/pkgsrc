@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2026/10/26 12:53:06 adam Exp $
+$NetBSD: distinfo,v 1.12 2026/12/08 20:26:15 adam Exp $
 
-BLAKE2s (python-3.14.10-docs-html.tar.bz2) = af554daa9becc32a3889cdac6ee6fb3c74c2aad5f5e75e5037e214a3c6a96378
-SHA512 (python-3.14.10-docs-html.tar.bz2) = 06cbcfe40fb8c0e0ddaa1577a5e2d9338cc613f70798816d56dd313ee18be76a16ee0071d8b258ae592f117cde3fe246cfb885db02d19014227d8864e157e29f
-Size (python-3.14.10-docs-html.tar.bz2) = 8485984 bytes
+BLAKE2s (python-3.14.11-docs-html.tar.bz2) = 94c630f7e2e186e448ad5891c84dd807b8ce8a926b92353a1981485d7e7c81f3
+SHA512 (python-3.14.11-docs-html.tar.bz2) = 0716477c372c66150e34957849db37de8d5d838e2c8f3f3f4bd11625ca5e1369ed6c47a18e1fc2aa95bf7cfb66c3e1e2311026290fd6e4955e0344c0e8aaa571
+Size (python-3.14.11-docs-html.tar.bz2) = 8441941 bytes

@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.10 2026/10/26 12:53:06 adam Exp $
+@comment $NetBSD: PLIST,v 1.11 2026/12/08 20:26:14 adam Exp $
 bin/idle${PY_VER_SUFFIX}
 bin/pydoc${PY_VER_SUFFIX}
 bin/python${PY_VER_SUFFIX}
@@ -1238,7 +1238,7 @@ lib/python${PY_VER_SUFFIX}/ensurepip/__init__.pyo
 lib/python${PY_VER_SUFFIX}/ensurepip/__main__.py
 lib/python${PY_VER_SUFFIX}/ensurepip/__main__.pyc
 lib/python${PY_VER_SUFFIX}/ensurepip/__main__.pyo
-lib/python${PY_VER_SUFFIX}/ensurepip/_bundled/pip-26.2.2-py3-none-any.whl
+lib/python${PY_VER_SUFFIX}/ensurepip/_bundled/pip-26.3-py3-none-any.whl
 lib/python${PY_VER_SUFFIX}/ensurepip/_uninstall.py
 lib/python${PY_VER_SUFFIX}/ensurepip/_uninstall.pyc
 lib/python${PY_VER_SUFFIX}/ensurepip/_uninstall.pyo
@@ -2644,6 +2644,9 @@ lib/python${PY_VER_SUFFIX}/test/libregrtest/setup.pyo
 lib/python${PY_VER_SUFFIX}/test/libregrtest/single.py
 lib/python${PY_VER_SUFFIX}/test/libregrtest/single.pyc
 lib/python${PY_VER_SUFFIX}/test/libregrtest/single.pyo
+lib/python${PY_VER_SUFFIX}/test/libregrtest/skipped.py
+lib/python${PY_VER_SUFFIX}/test/libregrtest/skipped.pyc
+lib/python${PY_VER_SUFFIX}/test/libregrtest/skipped.pyo
 lib/python${PY_VER_SUFFIX}/test/libregrtest/testresult.py
 lib/python${PY_VER_SUFFIX}/test/libregrtest/testresult.pyc
 lib/python${PY_VER_SUFFIX}/test/libregrtest/testresult.pyo
@@ -4021,6 +4024,9 @@ lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_os.pyo
 lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_pickle.py
 lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_pickle.pyc
 lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_pickle.pyo
+lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_qsbr.py
+lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_qsbr.pyc
+lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_qsbr.pyo
 lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_races.py
 lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_races.pyc
 lib/python${PY_VER_SUFFIX}/test/test_free_threading/test_races.pyo
@@ -6115,7 +6121,7 @@ lib/python${PY_VER_SUFFIX}/test/typinganndata/partialexecution/a.pyo
 lib/python${PY_VER_SUFFIX}/test/typinganndata/partialexecution/b.py
 lib/python${PY_VER_SUFFIX}/test/typinganndata/partialexecution/b.pyc
 lib/python${PY_VER_SUFFIX}/test/typinganndata/partialexecution/b.pyo
-lib/python${PY_VER_SUFFIX}/test/wheeldata/setuptools-79.0.1-py3-none-any.whl
+lib/python${PY_VER_SUFFIX}/test/wheeldata/setuptools-84.2.1-py3-none-any.whl
 lib/python${PY_VER_SUFFIX}/test/win_console_handler.py
 lib/python${PY_VER_SUFFIX}/test/win_console_handler.pyc
 lib/python${PY_VER_SUFFIX}/test/win_console_handler.pyo

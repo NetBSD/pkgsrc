@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.18 2026/12/01 17:40:26 joerg Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/08 20:26:14 adam Exp $
 
-PKGREVISION= 1
 .include "dist.mk"
 
 PKGNAME=	python314-${PY_DISTVERSION}

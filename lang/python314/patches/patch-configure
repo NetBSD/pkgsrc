@@ -1,4 +1,4 @@
-$NetBSD: patch-configure,v 1.2 2026/08/05 15:56:03 adam Exp $
+$NetBSD: patch-configure,v 1.3 2026/12/08 20:26:14 adam Exp $
 
 Chunks 1, 5, 6: Changes for consistency across pkgsrc platforms.
 Chunk 1: Simplify _sysconfigdata to include only platform name.
@@ -8,18 +8,18 @@ Chunk 4: Do not set duplicated HAVE_UUID_H. This is a hack only for pkgsrc.
          For upstream, detection of uuig_create and uuid_enc_be should be
          improved.
 
---- configure.orig	2026-08-05 10:29:49.000000000 +0000
+--- configure.orig	2026-12-08 12:24:15.000000000 +0000
 +++ configure
-@@ -3766,7 +3766,7 @@ fi
+@@ -3769,7 +3769,7 @@ fi
      fi
          ac_cv_prog_PYTHON_FOR_REGEN=$with_build_python
      PYTHON_FOR_FREEZE="$with_build_python"
--    PYTHON_FOR_BUILD='_PYTHON_PROJECT_BASE=$(abs_builddir) _PYTHON_HOST_PLATFORM=$(_PYTHON_HOST_PLATFORM) PYTHONPATH=$(srcdir)/Lib _PYTHON_SYSCONFIGDATA_NAME=_sysconfigdata_$(ABIFLAGS)_$(MACHDEP)_$(MULTIARCH) _PYTHON_SYSCONFIGDATA_PATH=$(shell test -f pybuilddir.txt && echo $(abs_builddir)/`cat pybuilddir.txt`) '$with_build_python
-+    PYTHON_FOR_BUILD='_PYTHON_PROJECT_BASE=$(abs_builddir) _PYTHON_HOST_PLATFORM=$(_PYTHON_HOST_PLATFORM) PYTHONPATH=$(srcdir)/Lib _PYTHON_SYSCONFIGDATA_NAME=_sysconfigdata_$(MACHDEP) _PYTHON_SYSCONFIGDATA_PATH=$(shell test -f pybuilddir.txt && echo $(abs_builddir)/`cat pybuilddir.txt`) '$with_build_python
-     { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: $with_build_python" >&5
- printf "%s\n" "$with_build_python" >&6; }
- 
-@@ -4580,7 +4580,7 @@ fi
+-    PYTHON_FOR_BUILD='_PYTHON_PROJECT_BASE=$(abs_builddir) PYTHONPATH=$(srcdir)/Lib _PYTHON_SYSCONFIGDATA_NAME=_sysconfigdata_$(ABIFLAGS)_$(MACHDEP)_$(MULTIARCH) _PYTHON_SYSCONFIGDATA_PATH=$(shell test -f pybuilddir.txt && echo $(abs_builddir)/`cat pybuilddir.txt`) '$with_build_python
++    PYTHON_FOR_BUILD='_PYTHON_PROJECT_BASE=$(abs_builddir) PYTHONPATH=$(srcdir)/Lib _PYTHON_SYSCONFIGDATA_NAME=_sysconfigdata_$(MACHDEP) _PYTHON_SYSCONFIGDATA_PATH=$(shell test -f pybuilddir.txt && echo $(abs_builddir)/`cat pybuilddir.txt`) '$with_build_python
+         if test "x$cross_compiling" = xyes
+ then :
+   PYTHON_FOR_BUILD='_PYTHON_HOST_PLATFORM=$(_PYTHON_HOST_PLATFORM) '"$PYTHON_FOR_BUILD"
+@@ -4599,7 +4599,7 @@ fi
  
  
  
@@ -28,7 +28,7 @@ Chunk 4: Do not set duplicated HAVE_UUID_H. This is a hack only for pkgsrc.
  	case "$host" in
  	*-*-linux*)
  		case "$host_cpu" in
-@@ -10228,7 +10228,7 @@ fi
+@@ -10252,7 +10252,7 @@ fi
  if test "x$ac_cv_gcc_compat" = xyes
  then :
  
@@ -37,7 +37,7 @@ Chunk 4: Do not set duplicated HAVE_UUID_H. This is a hack only for pkgsrc.
  
  
  
-@@ -14668,14 +14668,6 @@ then :
+@@ -14714,14 +14714,6 @@ then :
  
  fi
  
@@ -52,7 +52,7 @@ Chunk 4: Do not set duplicated HAVE_UUID_H. This is a hack only for pkgsrc.
  
  if test "x$have_uuid" = xmissing
  then :
-@@ -26966,7 +26958,7 @@ printf "%s\n" "#define ALT_SOABI \"${ALT
+@@ -27059,7 +27051,7 @@ printf "%s\n" "#define ALT_SOABI \"${ALT
  fi
  
  
@@ -61,7 +61,7 @@ Chunk 4: Do not set duplicated HAVE_UUID_H. This is a hack only for pkgsrc.
  
  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking LDVERSION" >&5
  printf %s "checking LDVERSION... " >&6; }
-@@ -27036,11 +27028,7 @@ fi
+@@ -27129,11 +27121,7 @@ fi
  
  
  
