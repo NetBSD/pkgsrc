@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.10 2026/11/29 21:23:36 gutteridge Exp $
+$NetBSD: distinfo,v 1.11 2026/12/08 14:14:05 gutteridge Exp $
 
-BLAKE2s (firefox-153.8.0esr.source.tar.xz) = ed304d355364d9881ca337a35cfce27aec50f7c2bada0d44746cfbc7d70fd8f8
-SHA512 (firefox-153.8.0esr.source.tar.xz) = b6991b55e4a0bff7320ac5f3db1330ce63e274a9f77c6e7e623713ec05aca8d7433a9acdf3f6e12aa1b2878cd2d2b81e6fe78100a68a5384a2f327e8de5a02ce
-Size (firefox-153.8.0esr.source.tar.xz) = 805385648 bytes
+BLAKE2s (firefox-153.9.0esr.source.tar.xz) = 420f2ff3c7f66606481562cf5dba2e698c255c34d46f431e38dc32561d022687
+SHA512 (firefox-153.9.0esr.source.tar.xz) = fbb4216481440e9c3ba390c3ca1522d751dfafade5e7c3befcf61a569fe0c7b7563b65d7cb94d817f88b781bc08d7b891d1ffba6f562beee083897c9c5317a23
+Size (firefox-153.9.0esr.source.tar.xz) = 805155752 bytes
 BLAKE2s (nodejs-output-153.0.tgz) = 55a9ae8d1b743f57148a3b763bce2bc9afe2bd902f5b5d6a07a3e597c569aca1
 SHA512 (nodejs-output-153.0.tgz) = 2513c4c47c9bb619a1702a36b8ec316a6c48d6b641656abf86ff33c5ae9e146721947b26a3a1af8295a005daeffb0c77e5f82f36ca9a717decc6850b3518c275
 Size (nodejs-output-153.0.tgz) = 247910 bytes
