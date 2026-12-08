@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8864 2026/12/08 16:55:14 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8865 2026/12/08 17:05:31 manu Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13071,3 +13071,14 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/lastfss to 0.4 [manu 2026-12-08]
 	Updated textproc/py-openapi-pydantic to 0.6.0 [adam 2026-12-08]
 	Updated textproc/py-vobject to 0.9.12 [adam 2026-12-08]
+	Updated net/nagios-plugin-apachecerts to 0.8 [manu 2026-12-08]
+	Updated net/nagios-plugin-dotpid to 0.8 [manu 2026-12-08]
+	Updated net/nagios-plugin-dumpdates to 0.5 [manu 2026-12-08]
+	Updated net/nagios-plugin-fstab to 0.4 [manu 2026-12-08]
+	Updated net/nagios-plugin-raidctl to 0.2 [manu 2026-12-08]
+	Updated net/nagios-plugin-dnsmaster to 0.2 [manu 2026-12-08]
+	Updated net/nagios-plugin-dnsrbl to 0.7 [manu 2026-12-08]
+	Updated net/nagios-plugin-ipf to 0.3 [manu 2026-12-08]
+	Updated net/nagios-plugin-lpd to 0.2 [manu 2026-12-08]
+	Updated net/nagios-plugin-mqueue to 0.3 [manu 2026-12-08]
+	Updated net/nagios-plugin-x509 to 0.3 [manu 2026-12-08]

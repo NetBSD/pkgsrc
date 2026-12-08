@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.2 2024/05/28 13:14:28 manu Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/08 17:05:31 manu Exp $
 #
 
-DISTNAME=	check_apachecerts-0.7
+DISTNAME=	check_apachecerts-0.8
 PKGNAME=	nagios-plugin-apachecerts-${DISTNAME:C/.*-//}
 CATEGORIES=	net
 MASTER_SITES=	http://ftp.espci.fr/pub/nagios-local/

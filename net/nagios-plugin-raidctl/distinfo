@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:06:04 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/08 17:05:31 manu Exp $
 
-BLAKE2s (check_raidctl-0.1.tgz) = dd3bcafd4dd0f1913953e8562e41560727caa4e6f04a0d32ad8bb22f4641b8a5
-SHA512 (check_raidctl-0.1.tgz) = dd1063b30e5a451d79346a4dd300ec15610906ec36a61aff0c8a55e06548b47ed915b683c27a1ec7cb2368cd8f9e0497c53a9c73f173cddfd2a37167d60a28f1
-Size (check_raidctl-0.1.tgz) = 2068 bytes
+BLAKE2s (check_raidctl-0.2.tgz) = 0a4cf1c0b159c1e9d9e573417ca39fe0286f99c6fb5086d289a83c7de88aed2c
+SHA512 (check_raidctl-0.2.tgz) = 494caa0cdb450b1365d1ac3bd66be15d62f2aa1cc998c128c838bda26757f54d6a1928401ff9caa512e0e6161c3eb3d1dee18c32309bb244948650ed00707d91
+Size (check_raidctl-0.2.tgz) = 2067 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 11:06:03 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/08 17:05:32 manu Exp $
 
-BLAKE2s (check_dnsmaster-0.1.tgz) = 1bb0b4105fa70fc02ceb4fd4877121eb4f291df573a3a480dd19e6ebb79d438a
-SHA512 (check_dnsmaster-0.1.tgz) = 1c9e9bf2d79774eff8a0b155f468d7aa12aa12382d9d28482125cd1877d0d76deb6a4028f62b3e71540ab48a0bf0d8e396790cb3b13271b02a0f562bd6b7fb7c
-Size (check_dnsmaster-0.1.tgz) = 5011 bytes
+BLAKE2s (check_dnsmaster-0.2.tgz) = 9ff142267f8f8abc93ca986e36793783c11723495d339287a95f273ed2a06306
+SHA512 (check_dnsmaster-0.2.tgz) = 4e56946c15e8ba2b7b2b7a495646375e8ab1bf113c675b135e094314c3fd9fa0709d4d6225eb21f6584f6ecf6ae99b2adc57c8b1e1e365e740554bd1f4faaedf
+Size (check_dnsmaster-0.2.tgz) = 5009 bytes

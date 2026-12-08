@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.1 2022/05/04 15:19:24 manu Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/08 17:05:32 manu Exp $
 #
 
-DISTNAME=	check_lpd-0.1
+DISTNAME=	check_lpd-0.2
 PKGNAME=	nagios-plugin-lpd-${DISTNAME:C/.*-//}
 CATEGORIES=	net
 MASTER_SITES=	http://ftp.espci.fr/pub/nagios-local/

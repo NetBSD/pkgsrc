@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:06:03 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/08 17:05:31 manu Exp $
 
-BLAKE2s (check_dumpdates-0.3.tgz) = cf2096ee7cd6ac38fe7a4e38d0db442106975cac0fc51867d81da7c716f4cc6a
-SHA512 (check_dumpdates-0.3.tgz) = e74bad39df99391565ba541b2715270a03a14772c86712d95a73c932e5d17294745adcceb2fb26080300d56b5aebdb1301b3903faad961103590cc5d97f3615f
-Size (check_dumpdates-0.3.tgz) = 2387 bytes
+BLAKE2s (check_dumpdates-0.5.tgz) = f7f5615718ec462c19f5c7d176559e7b2dcca66af1c0dafa8a08c329591142e0
+SHA512 (check_dumpdates-0.5.tgz) = 3f570bbf48d28de1a24d88651e84a3be70c5993eb032bb2860a83cf0bb70892be121ea100db2ab142eeaef12f2323a495dcec07802b4d0fcae33d37a9030ac37
+Size (check_dumpdates-0.5.tgz) = 2381 bytes

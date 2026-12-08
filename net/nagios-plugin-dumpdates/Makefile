@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.7 2023/01/09 00:42:46 sekiya Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/08 17:05:31 manu Exp $
 #
 
-DISTNAME=	check_dumpdates-0.3
+DISTNAME=	check_dumpdates-0.5
 PKGNAME=	nagios-plugin-dumpdates-${DISTNAME:C/.*-//}
 CATEGORIES=	net
 MASTER_SITES=	http://ftp.espci.fr/pub/nagios-local/

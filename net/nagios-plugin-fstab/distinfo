@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:06:03 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/08 17:05:31 manu Exp $
 
-BLAKE2s (check_fstab-0.3.tgz) = 6ceb87d0df79bb588e954fe847bb349c54d9299691e9cdce0c7ff3d0b2a27c99
-SHA512 (check_fstab-0.3.tgz) = 81be1a92e1dad58f2373dac2d234543b0ef060fe0463f33792db26bdb900bde0d219ae555994b9d8a1071b4746b0b88a04b2ca3696d8e2f9188acf3e359d6e6d
-Size (check_fstab-0.3.tgz) = 2867 bytes
+BLAKE2s (check_fstab-0.4.tgz) = db3de88ac79adceeceedef9127d8d4af87fe3185942fb7d1422c5d41901af435
+SHA512 (check_fstab-0.4.tgz) = 7afde0aec80ece543c7bb4d49f7de2f3eeadb8aae2e11876bed6078089c2c2a958518c7bcb355b9884c0271327a0dbe0aa064b8e9f6818bf10a4013f48f4c784
+Size (check_fstab-0.4.tgz) = 2867 bytes

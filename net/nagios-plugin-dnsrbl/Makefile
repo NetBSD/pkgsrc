@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2025/11/15 01:00:22 manu Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/08 17:05:32 manu Exp $
 #
 
-DISTNAME=	check_dnsrbl-0.6
+DISTNAME=	check_dnsrbl-0.7
 PKGNAME=	nagios-plugin-dnsrbl-${DISTNAME:C/.*-//}
 CATEGORIES=	net
 MASTER_SITES=	http://ftp.espci.fr/pub/nagios-local/

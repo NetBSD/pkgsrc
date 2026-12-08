@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.2 2023/07/12 20:14:48 nia Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/08 17:05:32 manu Exp $
 #
 
-DISTNAME=	check_mqueue-0.1
+DISTNAME=	check_mqueue-0.3
 PKGNAME=	nagios-plugin-mqueue-${DISTNAME:C/.*-//}
-PKGREVISION=	1
+#PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	http://ftp.espci.fr/pub/nagios-local/
 EXTRACT_SUFX=	.tgz

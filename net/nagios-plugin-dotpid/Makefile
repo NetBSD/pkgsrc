@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2022/02/03 08:03:58 wiz Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/08 17:05:31 manu Exp $
 
-DISTNAME=	check_dotpid-0.7
+DISTNAME=	check_dotpid-0.8
 PKGNAME=	nagios-plugin-dotpid-${DISTNAME:C/.*-//}
 CATEGORIES=	net
 MASTER_SITES=	http://ftp.espci.fr/pub/nagios-local/

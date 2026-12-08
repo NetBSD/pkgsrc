@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2022/05/05 06:46:13 wiz Exp $
+$NetBSD: distinfo,v 1.3 2026/12/08 17:05:32 manu Exp $
 
-BLAKE2s (check_lpd-0.1.tgz) = d284f07fc48c07fffd964b81e312354c37926e4fe11cca6348340ca26daea036
-SHA512 (check_lpd-0.1.tgz) = fa726553e0ddf39e6d5003794bafa44230ec1c3bcdee91f56b9acd63dd4ffd94b04f54fdf3d19474da80b8a1c220190b404c2cac910a3ea8629bfd4b41bdf63d
-Size (check_lpd-0.1.tgz) = 2169 bytes
+BLAKE2s (check_lpd-0.2.tgz) = 191ead055bb8c72c36f9192cee5282028b2f960b24a436206147ef91fbdfb63f
+SHA512 (check_lpd-0.2.tgz) = c5e4f30f14ae079ae8c13ebef803673567c81b0f6b9c6b3cb62871e9e527b374dab9cf2004f8dab431f89532006dc78d832cee6d90cce5a20d4640fb5a11ca1b
+Size (check_lpd-0.2.tgz) = 2183 bytes
