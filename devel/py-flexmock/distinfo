@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/05/12 05:57:16 adam Exp $
+$NetBSD: distinfo,v 1.15 2026/12/08 15:52:06 adam Exp $
 
-BLAKE2s (flexmock-0.13.0.tar.gz) = bc915d16931e819dcf6ed8bed90c9d24c3cf60dca184cdb08ea585670bd9df42
-SHA512 (flexmock-0.13.0.tar.gz) = 4a44bfa1019f3d25dd179f5fff8f62661248b04710812cf622b5e327de998ca31ed58d5241e69a18774574f54bf1cc4a1bf2dd5530e263865a298a264886cff8
-Size (flexmock-0.13.0.tar.gz) = 50748 bytes
+BLAKE2s (flexmock-0.14.0.tar.gz) = 97edd8e9645108bbf1b086412d2dc6b902bc9176a3d31eaaf0bc326cf9fc29ab
+SHA512 (flexmock-0.14.0.tar.gz) = d1aa0e99a0aebedb85acaa4c6f347a51deeea80fdd32bc69d11a15a8e7bafae8f36e24ae82d9d3ff69f1db04bf5ba642d19e87b71e387422c98c33b607c70bc0
+Size (flexmock-0.14.0.tar.gz) = 51309 bytes
