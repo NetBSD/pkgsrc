@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/11/16 11:02:35 adam Exp $
+$NetBSD: distinfo,v 1.6 2026/12/08 15:53:47 adam Exp $
 
-BLAKE2s (pyhanko-0.38.1.tar.gz) = c11a535075a0ce8b9afe745f77b36176ccdaa1ffc803c5a430c84beaee06ed58
-SHA512 (pyhanko-0.38.1.tar.gz) = 89977c3fe6a25b86fe936233efac5945944476742be58dbac4b66e3e046e268e442f14c13af1bedfcea1f3aea4e3bd7332798036ae4edd16c78e191b8e31b209
-Size (pyhanko-0.38.1.tar.gz) = 8004631 bytes
+BLAKE2s (pyhanko-0.38.2.tar.gz) = dd86d6963ada5ef6d59bf47b9f8a8d400475dbbf12168fa22a376fc9326cb31d
+SHA512 (pyhanko-0.38.2.tar.gz) = 39acf9ff01ac4a89d83281732cf97e14a95278bd1bc4976cd4c155cd72e5bfb0a111597c1df64b2ba1a45cfd93226a5f0b259874969077bd0f9b91e81fdf755c
+Size (pyhanko-0.38.2.tar.gz) = 8018822 bytes

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.7 2026/11/16 11:02:35 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/08 15:53:47 adam Exp $
 #
 # Changelog: https://docs.pyhanko.eu/en/latest/changelog.html#pyhanko
 
-DISTNAME=	pyhanko-0.38.1
+DISTNAME=	pyhanko-0.38.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py//}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pyhanko/}
