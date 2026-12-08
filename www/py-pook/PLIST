@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2024/08/28 15:23:11 adam Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/08 08:41:40 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -40,6 +40,12 @@ ${PYSITELIB}/pook/interceptors/__init__.pyo
 ${PYSITELIB}/pook/interceptors/_httpx.py
 ${PYSITELIB}/pook/interceptors/_httpx.pyc
 ${PYSITELIB}/pook/interceptors/_httpx.pyo
+${PYSITELIB}/pook/interceptors/_httpx2.py
+${PYSITELIB}/pook/interceptors/_httpx2.pyc
+${PYSITELIB}/pook/interceptors/_httpx2.pyo
+${PYSITELIB}/pook/interceptors/_httpx_common.py
+${PYSITELIB}/pook/interceptors/_httpx_common.pyc
+${PYSITELIB}/pook/interceptors/_httpx_common.pyo
 ${PYSITELIB}/pook/interceptors/aiohttp.py
 ${PYSITELIB}/pook/interceptors/aiohttp.pyc
 ${PYSITELIB}/pook/interceptors/aiohttp.pyo

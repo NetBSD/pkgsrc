@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/03/12 09:36:20 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/08 08:41:40 adam Exp $
 
-DISTNAME=	pook-2.1.6
+DISTNAME=	pook-2.2.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pook/}
@@ -10,7 +10,7 @@ HOMEPAGE=	https://github.com/h2non/pook
 COMMENT=	HTTP traffic mocking and expectations made easy
 LICENSE=	mit
 
-TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling-[0-9]*:../../devel/py-hatchling
+TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=0:../../devel/py-hatchling
 DEPENDS+=	${PYPKGPREFIX}-furl>=0.5.6:../../www/py-furl
 DEPENDS+=	${PYPKGPREFIX}-jsonschema>=2.5.1:../../textproc/py-jsonschema
 DEPENDS+=	${PYPKGPREFIX}-xmltodict>=0.11.0:../../textproc/py-xmltodict
