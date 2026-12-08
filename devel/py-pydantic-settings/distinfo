@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.17 2026/10/13 13:00:26 adam Exp $
+$NetBSD: distinfo,v 1.18 2026/12/08 17:34:32 adam Exp $
 
-BLAKE2s (pydantic_settings-2.15.0.tar.gz) = 1b407a48d45d7eb93d2fe6315baaa90db2dcccc8dbded92eed538643073ebce7
-SHA512 (pydantic_settings-2.15.0.tar.gz) = 0b8ee285df6d1b89429e2156ed5d462d43ea0aed9fe684cf4adb1d240c2174ea315f8937465f682351da18f93d2454cace52ccb4bce30f6fe4e6cf75069296db
-Size (pydantic_settings-2.15.0.tar.gz) = 261253 bytes
+BLAKE2s (pydantic_settings-2.16.4.tar.gz) = 344b8402953ab75ad42ff569df74fdf8a978de2f44e50cfad5ae363cf5834040
+SHA512 (pydantic_settings-2.16.4.tar.gz) = 5c3f63610f29252ed0864f9fb695bf58e51022739a1a5f4459136a456d02828748b9530f7669bc0384d0f8bdce9fdaf8bcc1e2d6a938faeb955e540a8edefa1f
+Size (pydantic_settings-2.16.4.tar.gz) = 318325 bytes

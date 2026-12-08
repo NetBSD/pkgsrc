@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2026/10/13 13:00:26 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/08 17:34:32 adam Exp $
 
-DISTNAME=	pydantic_settings-2.15.0
+DISTNAME=	pydantic_settings-2.16.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pydantic_settings/}
@@ -11,8 +11,9 @@ COMMENT=	Settings management using Pydantic
 LICENSE=	mit
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=0:../../devel/py-hatchling
-DEPENDS+=	${PYPKGPREFIX}-dotenv>=0.21.0:../../devel/py-dotenv
+DEPENDS+=	${PYPKGPREFIX}-dotenv>=1.2.2:../../devel/py-dotenv
 DEPENDS+=	${PYPKGPREFIX}-pydantic>=2.7.0:../../devel/py-pydantic
+DEPENDS+=	${PYPKGPREFIX}-typing-extensions>=4.0.0:../../devel/py-typing-extensions
 DEPENDS+=	${PYPKGPREFIX}-typing-inspection>=0.4.0:../../devel/py-typing-inspection
 TEST_DEPENDS+=	${PYPKGPREFIX}-test-examples>=0:../../devel/py-test-examples
 TEST_DEPENDS+=	${PYPKGPREFIX}-test-mock>=0:../../devel/py-test-mock
