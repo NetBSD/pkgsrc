@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8865 2026/12/08 17:05:31 manu Exp $
+$NetBSD: CHANGES-2026,v 1.8866 2026/12/08 17:13:40 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13082,3 +13082,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/nagios-plugin-lpd to 0.2 [manu 2026-12-08]
 	Updated net/nagios-plugin-mqueue to 0.3 [manu 2026-12-08]
 	Updated net/nagios-plugin-x509 to 0.3 [manu 2026-12-08]
+	Updated security/py-otp to 2.12.4 [adam 2026-12-08]
+	Updated devel/py-xdg-base-dirs to 6.1.0 [adam 2026-12-08]
+	Updated www/py-posting to 2.11.1 [adam 2026-12-08]
+	Updated textproc/py-textfsm to 2.1.1 [adam 2026-12-08]
