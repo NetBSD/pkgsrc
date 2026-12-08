@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.23 2026/06/01 20:21:03 adam Exp $
+$NetBSD: distinfo,v 1.24 2026/12/08 17:25:13 adam Exp $
 
-BLAKE2s (ncclient-0.7.1.tar.gz) = 12315877a9bf221d1dd916578d408dec7b4425cf8055feaae88267c29eb50333
-SHA512 (ncclient-0.7.1.tar.gz) = d7c84f51933fac83c5777af870db564ab42533e4f80db044920fb5976e9fef61d54f71ddecd3257ae9773ac48b012266aa9c3be36c1e1f1b32ca096978d86bfb
-Size (ncclient-0.7.1.tar.gz) = 123086 bytes
+BLAKE2s (ncclient-0.7.2.tar.gz) = b89790cfa1a26a53a69fe727edbfcedafc3c49fd599e25d7c09a959c7804dd10
+SHA512 (ncclient-0.7.2.tar.gz) = 995ccc124c6291e9f314465525dd52c665f358d80458f992bcc9b0afaee88b59f26f34361243ea0cb1a7723425e0b2f13e2bcca54421c881bae05649e8f7f2a0
+Size (ncclient-0.7.2.tar.gz) = 130387 bytes
 SHA1 (patch-README.rst) = d053d8371219f04ff3ff9cf8e43dcbadf8dd7761
