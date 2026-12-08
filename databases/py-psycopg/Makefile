@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.34 2026/11/25 10:50:13 adam Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/08 11:19:53 adam Exp $
 
-DISTNAME=	psycopg-3.3.9
+DISTNAME=	psycopg-3.3.10
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	databases python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/psycopg/}
