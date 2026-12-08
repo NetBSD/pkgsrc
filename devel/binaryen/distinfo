@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.19 2023/11/06 22:04:25 fcambus Exp $
+$NetBSD: distinfo,v 1.20 2026/12/08 08:34:02 tnn Exp $
 
-BLAKE2s (binaryen-116.tar.gz) = 77d3c20c1a0a2e54fcd116de533dd814d6a1b08bdec7bc20757dbec4abe64308
-SHA512 (binaryen-116.tar.gz) = a7333751befed6fe4236fa86d749fc8d0ee5e34100c265bce5fb29a0b035e719d3e5642240f26793a9f599fb9c01ca90f79cb3a4adf22e510989ae0fb3d054d6
-Size (binaryen-116.tar.gz) = 4792263 bytes
-SHA1 (patch-third__party_CMakeLists.txt) = 02f3f7476049348a29e93ebe3bceb2dbba47ebf3
+BLAKE2s (binaryen-133.tar.gz) = 4b72c723e5888acaab18dd7ec3e66c14eaeefe3eec0d7c4875b89ddb30d63306
+SHA512 (binaryen-133.tar.gz) = ddb32d0fbc36636d511e3ed1a891935a3627994c48b64d2215c7f1c01b88d5c15b9f77a044b0c4a26410981869a7395d2d737df2b41ec4cdc2ce017fa234fab2
+Size (binaryen-133.tar.gz) = 7125749 bytes
+SHA1 (patch-third__party_CMakeLists.txt) = f8e762ec2c91c051360edef9334802d075d35048
