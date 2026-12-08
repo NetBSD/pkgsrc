@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/11/30 13:51:05 adam Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/08 07:28:19 adam Exp $
 
-DISTNAME=	jsonschema_rs-0.63.2
+DISTNAME=	jsonschema_rs-0.65.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=j/jsonschema-rs/}
