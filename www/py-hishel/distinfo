@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2026/11/11 22:45:48 wiz Exp $
+$NetBSD: distinfo,v 1.13 2026/12/08 17:17:54 adam Exp $
 
-BLAKE2s (hishel-2.0.0.tar.gz) = 41cec38558d0cc0a1a50091372d41e4fec23bb14a7f20625226f6ef78d89d609
-SHA512 (hishel-2.0.0.tar.gz) = 8a8bc24e798785f5c87855577e9392dd867fcd3c513711ba97a4f3bc3599f9d2b53acf8938aa4ce4a95eda0058b9815566d2218089a8891641cc490ee8e60e89
-Size (hishel-2.0.0.tar.gz) = 902409 bytes
+BLAKE2s (hishel-2.1.0.tar.gz) = 714b8cae3a57ed5c4f157d8629c229e454130fdb3fc7370d6015ee4308bc820d
+SHA512 (hishel-2.1.0.tar.gz) = e190fe892afe9f960c4ef28cb673b7ee6ba89db46b2d3b7d4e523f254ef98c63060e08db2fc3e98d73c8739c8b81aca845180b65095001fecb1ab044a7910e49
+Size (hishel-2.1.0.tar.gz) = 905062 bytes
