@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/12/04 12:13:00 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/08 15:54:45 adam Exp $
 
-DISTNAME=	httpcore2-2.18.0
+DISTNAME=	httpcore2-2.18.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=h/httpcore2/}
