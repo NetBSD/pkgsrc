@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2025/02/04 11:36:44 adam Exp $
+$NetBSD: distinfo,v 1.5 2026/12/08 15:43:21 adam Exp $
 
-BLAKE2s (loguru-0.7.3.tar.gz) = af851647b7c2ce4b3b5b93e4986d8009f54446e3dd95ead550017682af5c2c5b
-SHA512 (loguru-0.7.3.tar.gz) = ff2e2a8b125b9616a5e6d2ace34a8b8106fa50b206ea632b6275c756dde7ede11130b0a3fc2f288f4f42a39877f4ce3c211ade4feaf876f4947cc1a0b4e73153
-Size (loguru-0.7.3.tar.gz) = 63559 bytes
+BLAKE2s (loguru-0.8.0.tar.gz) = dd4e8bb7dc85bdff64c17f66e28b0967646d6e90ef3bfd788c6a39eef0b00ade
+SHA512 (loguru-0.8.0.tar.gz) = eb8bf79bd11ca4eb2a1f8fb4acd7d4e47eec763f2747163ad0c0a818e3cd9b646ea69f84e8d98225431efbe34867abad4b0a6621833b6de3f12adb4fa794494e
+Size (loguru-0.8.0.tar.gz) = 71232 bytes
