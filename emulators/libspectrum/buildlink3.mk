@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.27 2026/09/29 06:04:55 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.28 2026/12/08 16:14:03 adam Exp $
 
 BUILDLINK_TREE+=	libspectrum
 
@@ -10,7 +10,6 @@ BUILDLINK_ABI_DEPENDS.libspectrum+=	libspectrum>=1.6.4nb2
 BUILDLINK_PKGSRCDIR.libspectrum?=	../../emulators/libspectrum
 
 .include "../../archivers/bzip2/buildlink3.mk"
-.include "../../audio/libaudiofile/buildlink3.mk"
 .include "../../devel/glib2/buildlink3.mk"
 .include "../../devel/zlib/buildlink3.mk"
 .include "../../security/libgcrypt/buildlink3.mk"
