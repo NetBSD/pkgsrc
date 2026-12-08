@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.92 2026/09/29 06:04:38 wiz Exp $
+# $NetBSD: Makefile,v 1.93 2026/12/08 19:24:26 wiz Exp $
 
 DISTNAME=	SDL-2.548
 PKGNAME=	p5-${DISTNAME}
@@ -26,6 +26,8 @@ REPLACE_PERL+=	lib/SDL/Tutorial.pm
 REPLACE_PERL+=	lib/SDL/Tutorial/Animation.pm
 REPLACE_PERL+=	lib/SDL_perl.pm
 REPLACE_PERL+=	lib/SDLx/App.pm
+
+CFLAGS+=	-Wno-implicit-function-declaration
 
 .include "../../audio/SDL_mixer/buildlink3.mk"
 
