@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8875 2026/12/08 19:48:10 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8876 2026/12/08 20:26:45 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13100,3 +13100,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/dbus to 1.16.6 [wiz 2026-12-08]
 	Updated games/frozen-bubble to 2.2.1.0.20170702 [wiz 2026-12-08]
 	Added textproc/wikiman version 2.14.1 [wiz 2026-12-08]
+	Updated databases/sqlite3 to 3.55.0 [adam 2026-12-08]
+	Updated lang/python314 to 3.14.11 [adam 2026-12-08]
+	Updated lang/py314-html-docs to 3.14.11 [adam 2026-12-08]
