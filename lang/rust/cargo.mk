@@ -1,4 +1,4 @@
-# $NetBSD: cargo.mk,v 1.51 2026/11/10 14:40:37 riastradh Exp $
+# $NetBSD: cargo.mk,v 1.52 2026/12/08 20:18:51 wiz Exp $
 #
 # Common logic that can be used by packages that depend on cargo crates
 # from crates.io. This lets existing pkgsrc infrastructure fetch and verify
@@ -107,7 +107,10 @@ DEFAULT_CARGO_ARGS=	--offline -j${_MAKE_JOBS_N}	\
 			  ${CARGO_FEATURES:C/.*/--features/W}	\
 			  ${CARGO_FEATURES:S/ /,/Wg}
 CARGO_ARGS?=		build --release ${DEFAULT_CARGO_ARGS}
-CARGO_INSTALL_ARGS?=	install --path . --root ${DESTDIR}${PREFIX} ${DEFAULT_CARGO_ARGS}
+# set this to the appropriate subdirectory when getting
+# error: found a virtual manifest at `.../Cargo.toml` instead of a package manifest
+CARGO_INSTALL_PATH?=	.
+CARGO_INSTALL_ARGS?=	install --path ${CARGO_INSTALL_PATH} --root ${DESTDIR}${PREFIX} ${DEFAULT_CARGO_ARGS}
 
 MAKE_ENV+=		RUSTFLAGS=${RUSTFLAGS:Q}
 ALL_ENV+=		CARGO_HOME=${WRKDIR}
