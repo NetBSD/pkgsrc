@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:06:59 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/08 16:19:59 manu Exp $
 
-BLAKE2s (syncffsd-0.8.tgz) = e9c87a21198d12d52cb2b8885d6544f4ff61c028ef2a912e3fe92a8642f0e0c8
-SHA512 (syncffsd-0.8.tgz) = ecef3bb3a6baf07522a79fb0a30d091441da5787950ca7b68a3ef264b1ec1541073cd7a944317024cafde33d75eb5843017bae13cbb35b281eb81cf243a6ebbc
-Size (syncffsd-0.8.tgz) = 10401 bytes
+BLAKE2s (syncffsd-0.9.tgz) = 1f7b96857b9b523315124b4ee66cbdd1d60f0a42f861a941233ca8de72aee408
+SHA512 (syncffsd-0.9.tgz) = 93327c28ddeb1a1af0ca8d7595972eb71e122b2485f3a2228bd4606b9635bddda174cfd5af9e132d8eae370e71ab5b7f6d6240856ec53e283ce4773797f33366
+Size (syncffsd-0.9.tgz) = 10361 bytes

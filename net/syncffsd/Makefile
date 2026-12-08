@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.5 2020/03/16 13:42:15 tnn Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/08 16:19:59 manu Exp $
 
-DISTNAME=	syncffsd-0.8
+DISTNAME=	syncffsd-0.9
 CATEGORIES=	net
 MASTER_SITES=	http://ftp.espci.fr/pub/syncffsd/
 EXTRACT_SUFX=	.tgz

@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8860 2026/12/08 16:18:53 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8861 2026/12/08 16:19:59 manu Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13057,7 +13057,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/py-hanko to 0.38.2 [adam 2026-12-08]
 	Updated www/py-httpcore2 to 2.18.1 [adam 2026-12-08]
 	Updated www/py-httpx2 to 2.18.1 [adam 2026-12-08]
-	Added databases/ldapsearchx version 0.3 [manu 2026-12-08Ø
+	Added databases/ldapsearchx version 0.3 [manu 2026-12-08]
 	Updated comms/srtp to 2.8.3 [adam 2026-12-08]
 	Updated emulators/libspectrum to 1.9.0 [adam 2026-12-08]
 	Updated emulators/fuse-emulator to 1.10.2 [adam 2026-12-08]
@@ -13065,3 +13065,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated print/libcups to 2.4.21 [wiz 2026-12-08]
 	Updated print/cups-base to 2.4.21 [wiz 2026-12-08]
 	Updated print/cups to 2.4.21 [wiz 2026-12-08]
+	Updated net/syncffsd to 0.9 [manu 2026-12-08]
