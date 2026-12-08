@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.29 2025/07/02 18:28:03 gutteridge Exp $
+@comment $NetBSD: PLIST,v 1.30 2026/12/08 14:39:59 gutteridge Exp $
 bin/icehelp
 bin/icesh
 bin/icewm
@@ -56,6 +56,7 @@ share/icewm/icons/app_32x32.xpm
 share/icewm/icons/bomb_16x16.xpm
 share/icewm/icons/bomb_32x32.xpm
 share/icewm/icons/cancel-logout_16x16.xpm
+share/icewm/icons/cancel-logout_32x32.xpm
 share/icewm/icons/emacs_16x16.xpm
 share/icewm/icons/emacs_32x32.xpm
 share/icewm/icons/file_16x16.xpm
@@ -75,6 +76,7 @@ share/icewm/icons/hibernate_16x16.xpm
 share/icewm/icons/hibernate_32x32.xpm
 share/icewm/icons/icewm_16x16.png
 share/icewm/icons/icewm_32x32.png
+share/icewm/icons/icewm_48x48.png
 share/icewm/icons/java_16x16.xpm
 share/icewm/icons/java_32x32.xpm
 share/icewm/icons/kde_16x16.xpm

@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.57 2026/10/08 18:20:58 ktnb Exp $
+$NetBSD: distinfo,v 1.58 2026/12/08 14:39:59 gutteridge Exp $
 
-BLAKE2s (icewm-4.1.0.tar.gz) = 6c91b44cbed4ef010d492358d818104dc8c37bfbabcb76ed6fb09ae909627b47
-SHA512 (icewm-4.1.0.tar.gz) = 17aaff00b597a2bd93bcb1f910cf6e0e2ee122542c0a069071d9c003f496aa83303df5c6738c095c6e1f78280150b4caa249c6033b1bc0b294dd929d0d6116e6
-Size (icewm-4.1.0.tar.gz) = 2671230 bytes
+BLAKE2s (icewm-4.2.0.tar.gz) = 3c03250853a0014ed7ef12f3c85eb7efd86bb59b2db1de36a1b00d1654eeaa24
+SHA512 (icewm-4.2.0.tar.gz) = 2f4793392dca80b3cf9199fbd96bdd0bafc02982844bb444c8aa8f8fb5fddbcf844a4f7935742cb039b9edefbb0a1c4b9a5e31f1fa7641b05ad149b0aca614ef
+Size (icewm-4.2.0.tar.gz) = 2682786 bytes
 SHA1 (patch-lib_Makefile.am) = ddc8c6df02c34d66868a15e4dfaeb9a71a9debfb
 SHA1 (patch-src_ylocale.cc) = f5c5bada634b48dd958e37eb32115ee1efefe52d

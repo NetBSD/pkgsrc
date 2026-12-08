@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.66 2026/10/08 18:20:58 ktnb Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/08 14:39:59 gutteridge Exp $
 
-DISTNAME=	icewm-4.1.0
+DISTNAME=	icewm-4.2.0
 CATEGORIES=	wm
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ice-wm/}
 
