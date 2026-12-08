@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1 2026/12/07 18:35:31 adam Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/08 06:57:15 wiz Exp $
 
 DISTNAME=	textual_image-0.14.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
@@ -21,6 +21,8 @@ USE_LANGUAGES=	# none
 REPLACE_PYTHON+=	textual_image/__main__.py
 REPLACE_PYTHON+=	textual_image/demo/renderable.py
 REPLACE_PYTHON+=	textual_image/demo/widget.py
+
+PYTHON_VERSIONS_INCOMPATIBLE=	311 # py-Pillow
 
 .include "../../lang/python/application.mk"
 .include "../../lang/python/wheel.mk"
