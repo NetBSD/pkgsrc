@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8841 2026/12/08 07:05:28 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8842 2026/12/08 07:31:10 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13028,3 +13028,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/py-python-discovery to 1.9.10 [adam 2026-12-07]
 	Updated security/defguard to 2.2.1 [adam 2026-12-08]
 	Updated security/defguard-proxy to 2.2.1 [adam 2026-12-08]
+	Updated textproc/py-jsonschema-rs to 0.65.0 [adam 2026-12-08]
+	Updated devel/py-hypothesis to 6.170.33 [adam 2026-12-08]
