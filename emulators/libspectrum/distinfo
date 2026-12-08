@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.33 2026/11/02 09:10:40 adam Exp $
+$NetBSD: distinfo,v 1.34 2026/12/08 16:07:00 adam Exp $
 
-BLAKE2s (libspectrum-1.8.0.tar.gz) = 7dcd68b4e506a611f10958262d886834401c78e82a1efea1ef2654c98bb40230
-SHA512 (libspectrum-1.8.0.tar.gz) = c54e810de9ddada6447b735dca03e5a02907271419efcc841644544b04be69e776d2885cae7f688f73fde627d42dd8e567d28b78f486f3b58ec0fc5656033dd3
-Size (libspectrum-1.8.0.tar.gz) = 802576 bytes
+BLAKE2s (libspectrum-1.9.0.tar.gz) = c4cb3eaa184715e2236e9caa387241cdce5c9d4a3c629909a255c1a540f7069e
+SHA512 (libspectrum-1.9.0.tar.gz) = 660f4cd269efe62eb9b306c0976f6ca6a5be2e57165092ed9464c806818d3886e021dcb7c89da7391a5571b577558823893c9df2aa391e3783b97c67b8579149
+Size (libspectrum-1.9.0.tar.gz) = 839309 bytes
+SHA1 (patch-filesystem.c) = 54262133789ac2330abf5e62f850f8ed4b9da90a
