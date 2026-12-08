@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2026/12/04 12:14:09 adam Exp $
+$NetBSD: distinfo,v 1.13 2026/12/08 15:55:21 adam Exp $
 
-BLAKE2s (httpx2-2.18.0.tar.gz) = e83bc2186919dbd54a6824445d5067fb4820f8ad2458312d0656189e45802246
-SHA512 (httpx2-2.18.0.tar.gz) = 03d0a0a3fb70d956af866e3493d813cf0d54276e4105f32edf0f0e21f6446bd2ee3976f62a8f9114b66d08b7d74c2fd5a68b89dd7424d1bb70d7693362743e6d
-Size (httpx2-2.18.0.tar.gz) = 106421 bytes
+BLAKE2s (httpx2-2.18.1.tar.gz) = 42ad0be6b918cf2ea0ed6bd58f4f68a236217c59cad183b7d2bb6abc4bc20600
+SHA512 (httpx2-2.18.1.tar.gz) = 48e82fecb807cc2e0be4354f80156d24bf7e9c3ba747e9abcfd05b5966261498e3c8a223c270fc2dbba7ae7e44e3ccde46b90cc29a9b6863db0d44fea2ca1a11
+Size (httpx2-2.18.1.tar.gz) = 106142 bytes
