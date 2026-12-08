@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/10/20 04:39:21 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/08 11:20:39 adam Exp $
 
-DISTNAME=	lazy_object_proxy-1.13.0
+DISTNAME=	lazy_object_proxy-1.13.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=l/lazy-object-proxy/}

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.18 2026/10/20 04:39:21 adam Exp $
+$NetBSD: distinfo,v 1.19 2026/12/08 11:20:39 adam Exp $
 
-BLAKE2s (lazy_object_proxy-1.13.0.tar.gz) = 9e751e8c27c9be84c9f837d7426c7884d7c0c23de99b29f24af8d564e2036dc7
-SHA512 (lazy_object_proxy-1.13.0.tar.gz) = 4e2ec1ae6dee5633119e3e2ab816276f0f198ae36fea66492867dca14aac2249b460ac52f96f800174a58e6a7a5129bfc943dce31e69957266e31688ecd1e538
-Size (lazy_object_proxy-1.13.0.tar.gz) = 45649 bytes
+BLAKE2s (lazy_object_proxy-1.13.1.tar.gz) = a9a6539782f0eb80e07d00a50f25d4856614404dc3f33f4e01b07644a0de7b30
+SHA512 (lazy_object_proxy-1.13.1.tar.gz) = 678e8a6393e92139ec1c17335551b89c1f0620f05ea6f8910c4d6273a206cff041429a9d5b0f69934998bfa504f3dbae05071350a0848250875ece1a1dfa95d4
+Size (lazy_object_proxy-1.13.1.tar.gz) = 46296 bytes
