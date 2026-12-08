@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.37 2026/08/27 05:28:40 adam Exp $
+$NetBSD: distinfo,v 1.38 2026/12/08 10:01:54 adam Exp $
 
-BLAKE2s (libksba-1.8.1.tar.bz2) = e8836e277897c77c353de4e73b8b6406ea6f8184ba6924fe2011c7a75655ba90
-SHA512 (libksba-1.8.1.tar.bz2) = e5859d796fad35b2eece746b6e5d2c4e2a9f9dcbd93d2fd9638aa4eef625f0b1294d4360024c0d6ea3bc9a75443a3d7b33a20f407d7c245e392cfc0fc1ffb78e
-Size (libksba-1.8.1.tar.bz2) = 722040 bytes
+BLAKE2s (libksba-1.9.1.tar.bz2) = 3522fc27305f53582bfe24b2ad870cc88ab349035bdac5b31abbe52e6853ea60
+SHA512 (libksba-1.9.1.tar.bz2) = ee0031cb1254de57eb190d781aa4d3bbd6d06f160685a986587af555d95b6580531558495e5e4aa055314f261002278a5f0068e196ee55a85908517e07a7f69b
+Size (libksba-1.9.1.tar.bz2) = 767904 bytes
 SHA1 (patch-aa) = f2e63361afb95d5469153efaecebcb8719938d58
