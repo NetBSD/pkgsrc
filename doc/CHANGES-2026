@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8850 2026/12/08 14:15:42 gutteridge Exp $
+$NetBSD: CHANGES-2026,v 1.8851 2026/12/08 14:40:09 gutteridge Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13043,3 +13043,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-lazy-object-proxy to 1.13.1 [adam 2026-12-08]
 	Updated www/firefox153 to 153.9.0 [gutteridge 2026-12-08]
 	Updated www/firefox153-l10n to 153.9.0 [gutteridge 2026-12-08]
+	Updated wm/icewm to 4.2.0 [gutteridge 2026-12-08]
