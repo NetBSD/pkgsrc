@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8846 2026/12/08 10:19:10 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8847 2026/12/08 11:03:53 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13037,3 +13037,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/libgcrypt to 1.12.5 [adam 2026-12-08]
 	Updated textproc/py-inflection to 0.6.1 [adam 2026-12-08]
 	Updated www/py-notebook to 7.6.6 [adam 2026-12-08]
+	Updated devel/py-test-remaster to 0.2.0 [adam 2026-12-08]
+	Updated devel/py-test-env to 1.9.0 [adam 2026-12-08]
