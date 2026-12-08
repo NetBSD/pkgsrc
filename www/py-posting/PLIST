@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.8 2026/01/15 09:02:53 adam Exp $
+@comment $NetBSD: PLIST,v 1.9 2026/12/08 17:03:52 adam Exp $
 bin/posting-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -30,6 +30,12 @@ ${PYSITELIB}/posting/commands.pyo
 ${PYSITELIB}/posting/config.py
 ${PYSITELIB}/posting/config.pyc
 ${PYSITELIB}/posting/config.pyo
+${PYSITELIB}/posting/environment_commands.py
+${PYSITELIB}/posting/environment_commands.pyc
+${PYSITELIB}/posting/environment_commands.pyo
+${PYSITELIB}/posting/environments.py
+${PYSITELIB}/posting/environments.pyc
+${PYSITELIB}/posting/environments.pyo
 ${PYSITELIB}/posting/exit_codes.py
 ${PYSITELIB}/posting/exit_codes.pyc
 ${PYSITELIB}/posting/exit_codes.pyo
@@ -48,6 +54,9 @@ ${PYSITELIB}/posting/highlight_url.pyo
 ${PYSITELIB}/posting/highlighters.py
 ${PYSITELIB}/posting/highlighters.pyc
 ${PYSITELIB}/posting/highlighters.pyo
+${PYSITELIB}/posting/history.py
+${PYSITELIB}/posting/history.pyc
+${PYSITELIB}/posting/history.pyo
 ${PYSITELIB}/posting/importing/curl.py
 ${PYSITELIB}/posting/importing/curl.pyc
 ${PYSITELIB}/posting/importing/curl.pyo
@@ -69,6 +78,9 @@ ${PYSITELIB}/posting/locations.pyo
 ${PYSITELIB}/posting/messages.py
 ${PYSITELIB}/posting/messages.pyc
 ${PYSITELIB}/posting/messages.pyo
+${PYSITELIB}/posting/method_styles.py
+${PYSITELIB}/posting/method_styles.pyc
+${PYSITELIB}/posting/method_styles.pyo
 ${PYSITELIB}/posting/posting.scss
 ${PYSITELIB}/posting/request_headers.py
 ${PYSITELIB}/posting/request_headers.pyc
@@ -79,6 +91,9 @@ ${PYSITELIB}/posting/save_request.pyo
 ${PYSITELIB}/posting/scripts.py
 ${PYSITELIB}/posting/scripts.pyc
 ${PYSITELIB}/posting/scripts.pyo
+${PYSITELIB}/posting/session_variables.py
+${PYSITELIB}/posting/session_variables.pyc
+${PYSITELIB}/posting/session_variables.pyo
 ${PYSITELIB}/posting/suggesters.py
 ${PYSITELIB}/posting/suggesters.pyc
 ${PYSITELIB}/posting/suggesters.pyo
@@ -112,6 +127,9 @@ ${PYSITELIB}/posting/widgets/center_middle.pyo
 ${PYSITELIB}/posting/widgets/collection/browser.py
 ${PYSITELIB}/posting/widgets/collection/browser.pyc
 ${PYSITELIB}/posting/widgets/collection/browser.pyo
+${PYSITELIB}/posting/widgets/collection/history.py
+${PYSITELIB}/posting/widgets/collection/history.pyc
+${PYSITELIB}/posting/widgets/collection/history.pyo
 ${PYSITELIB}/posting/widgets/collection/new_request_modal.py
 ${PYSITELIB}/posting/widgets/collection/new_request_modal.pyc
 ${PYSITELIB}/posting/widgets/collection/new_request_modal.pyo
@@ -127,6 +145,12 @@ ${PYSITELIB}/posting/widgets/input.pyo
 ${PYSITELIB}/posting/widgets/key_value.py
 ${PYSITELIB}/posting/widgets/key_value.pyc
 ${PYSITELIB}/posting/widgets/key_value.pyo
+${PYSITELIB}/posting/widgets/key_value_copy_modal.py
+${PYSITELIB}/posting/widgets/key_value_copy_modal.pyc
+${PYSITELIB}/posting/widgets/key_value_copy_modal.pyo
+${PYSITELIB}/posting/widgets/load_env_file_dialog.py
+${PYSITELIB}/posting/widgets/load_env_file_dialog.pyc
+${PYSITELIB}/posting/widgets/load_env_file_dialog.pyo
 ${PYSITELIB}/posting/widgets/request/__init__.py
 ${PYSITELIB}/posting/widgets/request/__init__.pyc
 ${PYSITELIB}/posting/widgets/request/__init__.pyo
@@ -205,6 +229,15 @@ ${PYSITELIB}/posting/widgets/variable_autocomplete.pyo
 ${PYSITELIB}/posting/widgets/variable_input.py
 ${PYSITELIB}/posting/widgets/variable_input.pyc
 ${PYSITELIB}/posting/widgets/variable_input.pyo
+${PYSITELIB}/posting/widgets/variable_text_area.py
+${PYSITELIB}/posting/widgets/variable_text_area.pyc
+${PYSITELIB}/posting/widgets/variable_text_area.pyo
+${PYSITELIB}/posting/widgets/variables_editor.py
+${PYSITELIB}/posting/widgets/variables_editor.pyc
+${PYSITELIB}/posting/widgets/variables_editor.pyo
+${PYSITELIB}/posting/widgets/variables_modal.py
+${PYSITELIB}/posting/widgets/variables_modal.pyc
+${PYSITELIB}/posting/widgets/variables_modal.pyo
 ${PYSITELIB}/posting/xresources.py
 ${PYSITELIB}/posting/xresources.pyc
 ${PYSITELIB}/posting/xresources.pyo

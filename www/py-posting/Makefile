@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/10/16 19:44:29 adam Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/08 17:03:52 adam Exp $
 
-DISTNAME=	posting-2.9.2
+DISTNAME=	posting-2.11.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/posting/}
@@ -10,7 +10,7 @@ HOMEPAGE=	https://github.com/darrenburns/posting
 COMMENT=	Modern API client that lives in your terminal
 LICENSE=	apache-2.0
 
-TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling-[0-9]*:../../devel/py-hatchling
+TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=0:../../devel/py-hatchling
 DEPENDS+=	${PYPKGPREFIX}-click>=8.1.7:../../devel/py-click
 DEPENDS+=	${PYPKGPREFIX}-click-default-group>=1.2.4:../../devel/py-click-default-group
 DEPENDS+=	${PYPKGPREFIX}-dotenv>=1.0.1:../../devel/py-dotenv
@@ -35,13 +35,12 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-textual-dev>=1.5.1:../../comms/py-textual-dev
 
 USE_LANGUAGES=	# none
 
+PY_RENAME_BINARIES=	posting
+
 PYTHON_VERSIONS_INCOMPATIBLE=	311
 
 # as of 2.7.0
 # 56 failed, 115 passed, 1 skipped, 1 warning
-
-post-install:
-	cd ${DESTDIR}${PREFIX}/bin && ${MV} posting posting-${PYVERSSUFFIX}
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/01/15 09:02:53 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/08 17:03:52 adam Exp $
 
-BLAKE2s (posting-2.9.2.tar.gz) = b9eb56514460deff67ef99b5736eebf7ca5da2735b3f8a6403d4b83cd9688b8d
-SHA512 (posting-2.9.2.tar.gz) = 626ea9a127b0db18bb3ba3f3327c2d84e96551a3e82241466eadbaacc24ecdced33578e6dc247a6f3dc8fdd26e97602ece9b16eed5b67412c1ce49fcb01f8012
-Size (posting-2.9.2.tar.gz) = 6020547 bytes
+BLAKE2s (posting-2.11.1.tar.gz) = e6daaedb45e3c151fc237d09dbe1436aaa843521f2c909d77456347cf8c4bfb0
+SHA512 (posting-2.11.1.tar.gz) = d5ea294298f1cdfc3b03dfd2b7d030d384c9d2d6e31721d4e5b3e34e81bed897ccf536fdfea37f443ca6e201b9220305db449b6963689be59006dde5cfc4d36c
+Size (posting-2.11.1.tar.gz) = 7372909 bytes
