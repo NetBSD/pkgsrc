@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.18 2026/11/02 09:15:05 adam Exp $
+$NetBSD: distinfo,v 1.19 2026/12/08 16:12:38 adam Exp $
 
-BLAKE2s (fuse-utils-1.5.1.tar.gz) = 01185830acf3bb31243df1ef8771e22ca9a20f8b22c529a8d3d2b41bfc646a9e
-SHA512 (fuse-utils-1.5.1.tar.gz) = ff16d48c82e5a4a159c0ab9848a88a0b24cb4198337c0cea18edc4164d544a7cd902130ef1c3d84ed41d776063adca37a147e1d380aa8227185f77236a804a96
-Size (fuse-utils-1.5.1.tar.gz) = 588661 bytes
-SHA1 (patch-configure) = bfcc95f0a558f0d10037c9ac125021171f641b67
+BLAKE2s (fuse-utils-1.5.2.tar.gz) = 42e64aee145888b1e3d3817488fa57e009d232ffd05b4445ab697d386936a058
+SHA512 (fuse-utils-1.5.2.tar.gz) = 16cd6067add75b2c82ae1069fe07793010935d01df83b1c648cb133801b780565bd1066d5609da39f0e8ff8402b8eaf4a849e84ec040c550fa5abac8cb8ed19e
+Size (fuse-utils-1.5.2.tar.gz) = 584506 bytes

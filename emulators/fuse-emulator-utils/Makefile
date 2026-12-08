@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.25 2026/11/02 09:15:05 adam Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/08 16:12:38 adam Exp $
 
-DISTNAME=	fuse-utils-1.5.1
+DISTNAME=	fuse-utils-1.5.2
 PKGNAME=	${DISTNAME:S/fuse/fuse-emulator/}
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=fuse-emulator/}
