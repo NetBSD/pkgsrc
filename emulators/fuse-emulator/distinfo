@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.24 2026/11/02 09:14:22 adam Exp $
+$NetBSD: distinfo,v 1.25 2026/12/08 16:09:40 adam Exp $
 
-BLAKE2s (fuse-1.10.1.tar.gz) = 38ed60464f42bac8a34a8a4f171e9781bc37767657a58ab34249f86b504a4188
-SHA512 (fuse-1.10.1.tar.gz) = 396f07e7d9fc5e7b2bf1dda4419a575c66db52dabf9407ebf3944c7ab2009c49d656c94fcd8798bf53e381a23196fb3e5aecc6a1d7f9101e98dfa03a0592179e
-Size (fuse-1.10.1.tar.gz) = 2028873 bytes
+BLAKE2s (fuse-1.10.2.tar.gz) = a540bf976b8aab08a4f185b4ec68d6b401c2dc48be5d9c0583ec09aaad04a21a
+SHA512 (fuse-1.10.2.tar.gz) = d7f9103dca8b65b35e4ad92301940dc903c676b38e46ada5b4b49ac43a10ba6f7476c4a0ab692b05705d38dd6493fccb6f714c31b0d74663bf78d503aae8e276
+Size (fuse-1.10.2.tar.gz) = 2392891 bytes
 SHA1 (patch-sound_osssound.c) = e83d80c984592b4e52faccbea35cdc9b54b71933
