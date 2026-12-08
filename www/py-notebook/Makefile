@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.50 2026/10/29 12:19:36 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/08 10:18:51 adam Exp $
 
-DISTNAME=	notebook-7.6.3
+DISTNAME=	notebook-7.6.6
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=n/notebook/}
