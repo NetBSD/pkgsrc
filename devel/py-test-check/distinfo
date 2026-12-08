@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.21 2026/11/18 16:44:41 adam Exp $
+$NetBSD: distinfo,v 1.22 2026/12/08 08:45:21 adam Exp $
 
-BLAKE2s (pytest_check-3.1.0.tar.gz) = 0088795577d37b2e5075220b846026f6081e5f6828ed57ea060846ff2c064e5f
-SHA512 (pytest_check-3.1.0.tar.gz) = cc4340a3c9519d1556d3d6fadb7c794b3f08b008c6014df8bf66777d3f29c6e492e125ede768655318991b3340f2fb5f402e6ab927c304f06d857087470547fa
-Size (pytest_check-3.1.0.tar.gz) = 51134 bytes
+BLAKE2s (pytest_check-3.2.0.tar.gz) = 2b89558138ae33dcca82158735a7a0cf39cfcddde33b390d5f421e3a7b23de5d
+SHA512 (pytest_check-3.2.0.tar.gz) = 366fc8c321a3696f1de39caef28e943d0537ac284bda36d124221aae8367ee07b1d5d808af64c014664b9f5059c0a4849bd7fbcb993d311bf25395b883e44cee
+Size (pytest_check-3.2.0.tar.gz) = 54677 bytes
