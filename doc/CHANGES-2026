@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8856 2026/12/08 16:12:16 manu Exp $
+$NetBSD: CHANGES-2026,v 1.8857 2026/12/08 16:15:07 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13058,3 +13058,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-httpcore2 to 2.18.1 [adam 2026-12-08]
 	Updated www/py-httpx2 to 2.18.1 [adam 2026-12-08]
 	Added databases/ldapsearchx version 0.3 [manu 2026-12-08Ø
+	Updated comms/srtp to 2.8.3 [adam 2026-12-08]
+	Updated emulators/libspectrum to 1.9.0 [adam 2026-12-08]
+	Updated emulators/fuse-emulator to 1.10.2 [adam 2026-12-08]
+	Updated emulators/fuse-emulator-utils to 1.5.2 [adam 2026-12-08]
