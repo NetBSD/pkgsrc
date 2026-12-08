@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/08/28 10:53:28 adam Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/08 15:33:10 adam Exp $
 
-DISTNAME=	jsonrpclib_pelix-1.2.0
+DISTNAME=	jsonrpclib_pelix-1.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=j/jsonrpclib-pelix/}
