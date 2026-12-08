@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1627 2026/12/01 15:26:37 taca Exp $
+# $NetBSD: Makefile,v 1.1628 2026/12/08 19:48:00 wiz Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -1542,6 +1542,7 @@ SUBDIR+=	vis
 SUBDIR+=	wbxml2
 SUBDIR+=	wdiff
 SUBDIR+=	webdump
+SUBDIR+=	wikiman
 SUBDIR+=	word2vec
 SUBDIR+=	writer2latex
 SUBDIR+=	xalan-j
