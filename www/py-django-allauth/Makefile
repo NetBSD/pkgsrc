@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.28 2026/09/13 07:04:39 adam Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/08 17:21:52 adam Exp $
 
-DISTNAME=	django_allauth-65.19.3
+DISTNAME=	django_allauth-65.23.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/django-allauth/}
@@ -18,7 +18,7 @@ DEPENDS+=	${PYPKGPREFIX}-django>=4.2.16:../../www/py-django
 DEPENDS+=	${PYPKGPREFIX}-openid>=3.0.8:../../security/py-openid
 # socialaccount
 DEPENDS+=	${PYPKGPREFIX}-JWT>=2.0:../../textproc/py-JWT
-DEPENDS+=	${PYPKGPREFIX}-oauthlib>=3.3.0:../../security/py-oauthlib
+DEPENDS+=	${PYPKGPREFIX}-oauthlib>=4.0.1:../../security/py-oauthlib
 DEPENDS+=	${PYPKGPREFIX}-requests>=2.0.0:../../devel/py-requests
 
 USE_LANGUAGES=	# none

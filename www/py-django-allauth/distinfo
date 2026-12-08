@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2026/09/13 07:04:39 adam Exp $
+$NetBSD: distinfo,v 1.24 2026/12/08 17:21:52 adam Exp $
 
-BLAKE2s (django_allauth-65.19.3.tar.gz) = a6904805ba925c27a9759d0e67f4943aa3a6bbad33a4eb1ae606bc5e4f5696e9
-SHA512 (django_allauth-65.19.3.tar.gz) = 01cf55427f0fe001c388f5afe2dc1ef385a70a17c607663cba0063ace1e12791ed8e0e555509ec533dbf5514b87a0212b66843c90ae20b0321c72613dfedc2f4
-Size (django_allauth-65.19.3.tar.gz) = 2291175 bytes
+BLAKE2s (django_allauth-65.23.1.tar.gz) = b3b05703ed5b8eb4b9b842da286a30da3cbc910d77e8e9084d19402ecf39faa6
+SHA512 (django_allauth-65.23.1.tar.gz) = 610b77380782022967e4bb958c185f74dc9a89c5bcfc36a50e88bb6158f12e90f361a9fda66393c190d586986ff79c4362d98fbc8ac320508c90a9c65269120a
+Size (django_allauth-65.23.1.tar.gz) = 2365882 bytes
