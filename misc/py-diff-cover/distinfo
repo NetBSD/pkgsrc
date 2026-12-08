@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/10/08 16:52:25 adam Exp $
+$NetBSD: distinfo,v 1.3 2026/12/08 20:28:56 adam Exp $
 
-BLAKE2s (diff_cover-10.6.0.tar.gz) = 2845c3a5af12ad65688543af1303d73005bb0cc78f3ce6a4c43b7802d7ed6c18
-SHA512 (diff_cover-10.6.0.tar.gz) = dd6f09bd0f0007f0d923dca87aad8005fccfc5230ff4136808a17b7b6458883e2edeb15d5960125f50f766912c97ba5fca47b9561a216ec6b2447aece613b79e
-Size (diff_cover-10.6.0.tar.gz) = 107697 bytes
+BLAKE2s (diff_cover-12.0.0.tar.gz) = 0bd4a69ae8eb24a3764da2556d969bea8ad1cb81cceaf74fcd1fddaf077089fd
+SHA512 (diff_cover-12.0.0.tar.gz) = c01da3643f18c8113573062c0a73e1e6d02c4b05151ee5af6032b3c303f60e11bf7e4284ee2f1b7800a66c003a67e78c9ec45d129e2ddd4a381418a0e6c79f51
+Size (diff_cover-12.0.0.tar.gz) = 113122 bytes

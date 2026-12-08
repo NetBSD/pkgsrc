@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2026/10/12 21:50:11 wiz Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/08 20:28:56 adam Exp $
 
-DISTNAME=	diff_cover-10.6.0
+DISTNAME=	diff_cover-12.0.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	misc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/diff-cover/}
