@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8867 2026/12/08 17:19:18 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8868 2026/12/08 17:23:59 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13088,3 +13088,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-textfsm to 2.1.1 [adam 2026-12-08]
 	Updated www/py-hishel to 2.1.0 [adam 2026-12-08]
 	Updated textproc/py-texttable to 1.7.5 [adam 2026-12-08]
+	Updated www/py-django-allauth to 65.23.1 [adam 2026-12-08]
+	Updated www/py-django-unfold to 0.112.0 [adam 2026-12-08]
