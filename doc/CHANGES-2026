@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8840 2026/12/07 18:55:21 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8841 2026/12/08 07:05:28 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13026,3 +13026,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Added chat/mastui version 1.14.2 [adam 2026-12-07]
 	Updated security/py-cyclonedx-bom to 9.0.2 [adam 2026-12-07]
 	Updated lang/py-python-discovery to 1.9.10 [adam 2026-12-07]
+	Updated security/defguard to 2.2.1 [adam 2026-12-08]
+	Updated security/defguard-proxy to 2.2.1 [adam 2026-12-08]
