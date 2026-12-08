@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/10/04 16:59:30 wiz Exp $
+$NetBSD: distinfo,v 1.2 2026/12/08 11:01:45 adam Exp $
 
-BLAKE2s (pytest_remaster-0.1.0.tar.gz) = d41cba25efd70c3fecd541670538ba454c67ebf291f774e7d03b18a6204656c7
-SHA512 (pytest_remaster-0.1.0.tar.gz) = 082c39a98a94e7faec363701a458c9a2ad77d36c0b633845b803dbc948187682959ac821b7125725762e7eb8386f73c72e6fdedc1c6e77775ff5b88a643b4b36
-Size (pytest_remaster-0.1.0.tar.gz) = 57732 bytes
+BLAKE2s (pytest_remaster-0.2.0.tar.gz) = 4352d5b0f5f45e22184f8cbf952a9de19363f1c58e193b016515f1727ad17ce2
+SHA512 (pytest_remaster-0.2.0.tar.gz) = 07f05ab0666216e34d4bc2a9e49809b6fb8bab3bf76aa4967d08d741f03c755704b8f40bcdf45443cb3bbfdde0f06dde318c3412afc36f2694397d8faed54fe7
+Size (pytest_remaster-0.2.0.tar.gz) = 74879 bytes

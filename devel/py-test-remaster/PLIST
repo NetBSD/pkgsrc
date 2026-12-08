@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2026/10/04 16:59:30 wiz Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/08 11:01:45 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -17,6 +17,9 @@ ${PYSITELIB}/pytest_remaster/factory.pyo
 ${PYSITELIB}/pytest_remaster/golden_master.py
 ${PYSITELIB}/pytest_remaster/golden_master.pyc
 ${PYSITELIB}/pytest_remaster/golden_master.pyo
+${PYSITELIB}/pytest_remaster/inline.py
+${PYSITELIB}/pytest_remaster/inline.pyc
+${PYSITELIB}/pytest_remaster/inline.pyo
 ${PYSITELIB}/pytest_remaster/matchers.py
 ${PYSITELIB}/pytest_remaster/matchers.pyc
 ${PYSITELIB}/pytest_remaster/matchers.pyo
