@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2026/01/06 09:16:46 adam Exp $
+$NetBSD: distinfo,v 1.11 2026/12/08 15:48:47 adam Exp $
 
-BLAKE2s (netcdf4-1.7.4.tar.gz) = 2b046372aeb88da22a66c93e175097580c0a2098584778de019732c4847f6aae
-SHA512 (netcdf4-1.7.4.tar.gz) = e6021d3701cfb27a283592c5804e125b64adde541f60b1636ef5c1c604ea5eca3c4f9b72c72b0af958a341d876a991a5e3d45092ab1d0ed72384b7442cd8f425
-Size (netcdf4-1.7.4.tar.gz) = 838352 bytes
+BLAKE2s (netcdf4-1.7.5.1.post1.tar.gz) = f82c117d2cb60c10ae5b2735c61f797387a4d150fe397dfb5685dfe594c7bff0
+SHA512 (netcdf4-1.7.5.1.post1.tar.gz) = ce9adb771b3bb254515a853ba1d64079275a3965ccafcd54094a9a605796daa8b935512f9a0db943612161467653efba1d62f17039c9d5ff02b27473efa9ec25
+Size (netcdf4-1.7.5.1.post1.tar.gz) = 849840 bytes
