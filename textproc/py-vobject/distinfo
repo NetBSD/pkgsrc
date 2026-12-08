@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.17 2026/11/30 12:51:26 adam Exp $
+$NetBSD: distinfo,v 1.18 2026/12/08 16:54:55 adam Exp $
 
-BLAKE2s (vobject-0.9.10.tar.gz) = d3bf25077ed5a19094a1c4c1f7f6df2a9ff1396d793ffda5acd676d60a780547
-SHA512 (vobject-0.9.10.tar.gz) = 59c3a584fe1f7cb90e569519db3756bdfcbb694aef4183eafaf6dfce4e33fbe6804cee8d36d742ea6bce4ffe0ad9f761383601d0378e9516c6bc0bdd862f4df1
-Size (vobject-0.9.10.tar.gz) = 1211541 bytes
+BLAKE2s (vobject-0.9.12.tar.gz) = c40dde8fffc1070c2a87389ef2c412e2a0ec4f7a0083430681fb24ad14d609e7
+SHA512 (vobject-0.9.12.tar.gz) = 612f0604e44e8c041044bb9eb78e047196f7a189a8b54a01510e649b98f9ee6f5e915cf2b6c8b76c29d58e296c6a6b1af8903098428052d1ebab672e8836ac0e
+Size (vobject-0.9.12.tar.gz) = 1232737 bytes

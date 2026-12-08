@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2026/11/30 12:51:26 adam Exp $
+@comment $NetBSD: PLIST,v 1.10 2026/12/08 16:54:55 adam Exp $
 bin/change_tz-${PYVERSSUFFIX}
 bin/ics_diff-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
@@ -32,6 +32,9 @@ ${PYSITELIB}/vobject/icalendar.pyo
 ${PYSITELIB}/vobject/ics_diff.py
 ${PYSITELIB}/vobject/ics_diff.pyc
 ${PYSITELIB}/vobject/ics_diff.pyo
+${PYSITELIB}/vobject/linebuffer.py
+${PYSITELIB}/vobject/linebuffer.pyc
+${PYSITELIB}/vobject/linebuffer.pyo
 ${PYSITELIB}/vobject/vcard.py
 ${PYSITELIB}/vobject/vcard.pyc
 ${PYSITELIB}/vobject/vcard.pyo
