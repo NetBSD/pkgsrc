@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.109 2026/09/13 06:08:32 adam Exp $
+$NetBSD: distinfo,v 1.110 2026/12/08 10:02:47 adam Exp $
 
-BLAKE2s (libgcrypt-1.12.4.tar.bz2) = 5b509fb9dfb0fcdb5db238bd8401198d8bece99283d553ad7c37563ca791dfea
-SHA512 (libgcrypt-1.12.4.tar.bz2) = 632bac4146ba6b3d5e4672e28b1a8b276fcc8bf17961021240b080c6ea4470e46016968a39ee943d3dcd496bda5c9617bf7704bdec75be55847b738809053d8d
-Size (libgcrypt-1.12.4.tar.bz2) = 4473329 bytes
+BLAKE2s (libgcrypt-1.12.5.tar.bz2) = b17cb7ea5f95bd6ba2083e1f0df030ff80cfe93b494f5926d51ba63620a3155a
+SHA512 (libgcrypt-1.12.5.tar.bz2) = 21be06b6c22468252e1199745270a0826df33cdd8b1a6d517baaa0c5b1ae9feeefd9a4e69757ab80626e4295865e90ab8a38fd53681f80bcebbd41760cbcdabe
+Size (libgcrypt-1.12.5.tar.bz2) = 4526999 bytes
 SHA1 (patch-src_libgcrypt-config.in) = 2b791d7ebe51c52ece864b23dcbeae5354701263

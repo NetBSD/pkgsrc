@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.127 2026/09/13 06:08:32 adam Exp $
+# $NetBSD: Makefile,v 1.128 2026/12/08 10:02:47 adam Exp $
 
-DISTNAME=	libgcrypt-1.12.4
+DISTNAME=	libgcrypt-1.12.5
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GNUPG:=libgcrypt/}
 EXTRACT_SUFX=	.tar.bz2
