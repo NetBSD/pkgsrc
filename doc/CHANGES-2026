@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8851 2026/12/08 14:40:09 gutteridge Exp $
+$NetBSD: CHANGES-2026,v 1.8852 2026/12/08 15:36:26 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13044,3 +13044,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/firefox153 to 153.9.0 [gutteridge 2026-12-08]
 	Updated www/firefox153-l10n to 153.9.0 [gutteridge 2026-12-08]
 	Updated wm/icewm to 4.2.0 [gutteridge 2026-12-08]
+	Updated www/py-gunicorn to 27.0.1 [adam 2026-12-08]
+	Updated textproc/py-xmltodict to 1.1.0 [adam 2026-12-08]
+	Updated textproc/py-jsonrpclib-pelix to 1.2.1 [adam 2026-12-08]
+	Updated textproc/py-html-sanitizer to 2.8.0 [adam 2026-12-08]
