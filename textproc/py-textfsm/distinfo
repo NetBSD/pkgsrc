@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.2 2026/01/11 10:45:01 adam Exp $
+$NetBSD: distinfo,v 1.3 2026/12/08 17:12:30 adam Exp $
 
-BLAKE2s (textfsm-2.1.0.tar.gz) = ccad431f918c103559b35fb5022446eb8de5a1952725524035058380e9ae6036
-SHA512 (textfsm-2.1.0.tar.gz) = 23292d91ab21ef802f794aa880dffd3fbef5bc98396f129538037a1a93931680de78685ada9665f91e519ecd3eac154f2e764f7a8861f8d6ac3d838f51b9f267
-Size (textfsm-2.1.0.tar.gz) = 52040 bytes
+BLAKE2s (textfsm-2.1.1.tar.gz) = 145d8ee77753a76239fabbc0ee407bc30452373a9a963e697f84ec3b5262ebf7
+SHA512 (textfsm-2.1.1.tar.gz) = 79c42f479843a7376e35e310f62eedb204a5e10e90a83f383b88129322f5252217035b6fcfb2756d092d0784fe4fda7d851c68343c170a5ab1ae9a2f8e4406bf
+Size (textfsm-2.1.1.tar.gz) = 57812 bytes
+SHA1 (patch-setup.py) = b8fcbe280022be3648a972eec0dadbb65e06ac68
