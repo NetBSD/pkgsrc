@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/10/20 06:07:51 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/08 15:37:15 adam Exp $
 
-DISTNAME=	astropy_iers_data-0.2026.10.19.0.52.1
+DISTNAME=	astropy_iers_data-0.2026.12.7.0.34.41
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	math python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/astropy-iers-data/}
