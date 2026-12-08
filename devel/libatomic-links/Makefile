@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.5 2025/01/25 09:49:33 riastradh Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/08 20:00:09 wiz Exp $
 
 PKGNAME=		libatomic-links-1.1
 CATEGORIES=		devel
@@ -17,7 +17,6 @@ GENERATE_PLIST=		cd ${DESTDIR}${PREFIX}; \
 			${FIND} lib/libatomic -type l | ${SORT};
 
 # Almost a meta package...
-PKG_DESTDIR_SUPPORT=	user-destdir
 NO_CONFIGURE=		yes
 NO_BUILD=		yes
 DISTFILES=		# none

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.12 2023/10/24 22:09:43 wiz Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/08 20:00:09 wiz Exp $
 
 DISTNAME=	gnarwl-3.6
 PKGREVISION=	5
@@ -10,8 +10,6 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 #HOMEPAGE=	http://www.onyxbits.de/sites/default/files/upload_cck/node/526/
 COMMENT=	LDAP based mail autoresponder
 LICENSE=	gnu-gpl-v2
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 # data/Makefile depends on legacy rule execution order
 MAKE_JOBS_SAFE=	no

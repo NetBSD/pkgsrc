@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.19 2025/11/19 00:14:21 gdt Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/08 20:00:10 wiz Exp $
 
 .include "../../net/openvpn/Makefile.common"
 
@@ -13,8 +13,6 @@ MAINTAINER=	manu@NetBSD.org
 HOMEPAGE=	https://ftp.espci.fr/pub/openvpn-nagios/
 COMMENT=	OpenVPN certificate checks for Nagios
 LICENSE=	2-clause-bsd
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 USE_LIBTOOL=	yes
 USE_TOOLS+=	install

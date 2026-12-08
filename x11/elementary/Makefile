@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.56 2026/11/17 12:08:34 wiz Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/08 20:00:11 wiz Exp $
 
 DISTNAME=	elementary-1.7.10
 PKGREVISION=	25
@@ -10,8 +10,6 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.enlightenment.org/
 COMMENT=	E17 Widget Library
 LICENSE=	gnu-lgpl-v2.1
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 GNU_CONFIGURE=	yes
 USE_LIBTOOL=	yes

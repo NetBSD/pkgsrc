@@ -1,5 +1,4 @@
-# $NetBSD: Makefile,v 1.2 2026/12/08 17:05:32 manu Exp $
-#
+# $NetBSD: Makefile,v 1.3 2026/12/08 20:00:10 wiz Exp $
 
 DISTNAME=	check_lpd-0.2
 PKGNAME=	nagios-plugin-lpd-${DISTNAME:C/.*-//}
@@ -13,8 +12,6 @@ COMMENT=	BSD LPD queue monitoring plugin for Nagios
 LICENSE=	modified-bsd
 
 ONLY_FOR_PLATFORM=	FreeBSD-*-* NetBSD-*-* OpenBSD-*-* DragonFly-*-*
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 INSTALLATION_DIRS+=	libexec/nagios
 

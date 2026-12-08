@@ -1,5 +1,4 @@
-# $NetBSD: Makefile,v 1.3 2026/12/08 17:05:31 manu Exp $
-#
+# $NetBSD: Makefile,v 1.4 2026/12/08 20:00:09 wiz Exp $
 
 DISTNAME=	check_apachecerts-0.8
 PKGNAME=	nagios-plugin-apachecerts-${DISTNAME:C/.*-//}
@@ -11,8 +10,6 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ftp.espci.fr/pub/nagios-local/
 COMMENT=	Apache certificate expiration monitoring plugin for Nagios
 LICENSE=	modified-bsd
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 INSTALLATION_DIRS+=	libexec/nagios
 

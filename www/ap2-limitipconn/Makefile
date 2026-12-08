@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.5 2026/11/25 17:16:34 wiz Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/08 20:00:10 wiz Exp $
 
 LICVER=			limitipconn-0.24
 
@@ -22,7 +22,6 @@ COMMENT=		Limits per-IP connections to an Apache 2 server
 APACHE_MODULE=		yes
 MAKE_FLAGS+=		APXS=${APXS:Q}
 USE_LIBTOOL=		yes
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 INSTALLATION_DIRS+=	lib/httpd
 

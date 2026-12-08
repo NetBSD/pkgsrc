@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.85 2026/11/11 11:56:27 wiz Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/08 20:00:11 wiz Exp $
 
 DISTNAME=	enlightenment-0.17.6
 PKGREVISION=	25
@@ -10,8 +10,6 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://enlightenment.org/
 COMMENT=	Enlightenment Window Manager, Development Release
 LICENSE=	2-clause-bsd
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 GNU_CONFIGURE=	yes
 USE_LIBTOOL=	yes

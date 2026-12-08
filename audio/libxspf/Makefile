@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.9 2025/12/16 22:46:05 wiz Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/08 20:00:08 wiz Exp $
 
 DISTNAME=	libxspf-1.2.1
 PKGREVISION=	1
@@ -10,8 +10,6 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://libspiff.sourceforge.net/
 COMMENT=	XML Shareable Playlist Format (XSPF) library
 LICENSE=	modified-bsd
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 USE_TOOLS+=		pkg-config
 GNU_CONFIGURE=		yes

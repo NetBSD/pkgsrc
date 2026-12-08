@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.110 2026/09/29 06:07:06 wiz Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/08 20:00:09 wiz Exp $
 
 DISTNAME=		nagios-4.4.10
 PKGNAME=		${DISTNAME:S/-/-base-/}
@@ -13,8 +13,6 @@ MAINTAINER=		pkgsrc-users@NetBSD.org
 HOMEPAGE=		https://www.nagios.org/
 COMMENT=		Network monitor
 LICENSE=		gnu-gpl-v2
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 .include "../../mk/bsd.prefs.mk"
 .include "../../net/nagios-base/Makefile.common"

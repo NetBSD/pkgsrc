@@ -1,5 +1,4 @@
-# $NetBSD: Makefile,v 1.3 2026/12/08 17:05:32 manu Exp $
-#
+# $NetBSD: Makefile,v 1.4 2026/12/08 20:00:10 wiz Exp $
 
 DISTNAME=	check_mqueue-0.3
 PKGNAME=	nagios-plugin-mqueue-${DISTNAME:C/.*-//}
@@ -13,10 +12,7 @@ HOMEPAGE=	https://ftp.espci.fr/pub/nagios-local/
 COMMENT=	Sendmail queue monitoring plugin for Nagios
 LICENSE=	modified-bsd
 
-PKG_DESTDIR_SUPPORT=	user-destdir
-
 INSTALLATION_DIRS+=	libexec/nagios
-
 
 BUILD_DEFS+=		NAGIOS_GROUP
 PKG_GROUPS_VARS+=	NAGIOS_GROUP

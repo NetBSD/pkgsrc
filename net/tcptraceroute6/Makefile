@@ -1,5 +1,4 @@
-# $NetBSD: Makefile,v 1.3 2020/01/07 11:08:14 kim Exp $
-#
+# $NetBSD: Makefile,v 1.4 2026/12/08 20:00:10 wiz Exp $
 
 DISTNAME=		ndisc6-${VERSION}
 PKGNAME=		tcptraceroute6-${VERSION}
@@ -12,8 +11,6 @@ MAINTAINER=		he@NetBSD.org
 HOMEPAGE=		https://www.remlab.net/ndisc6/
 COMMENT=		Traceroute6 implementation using TCP packets
 LICENSE=		gnu-gpl-v2
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 GNU_CONFIGURE=		yes
 

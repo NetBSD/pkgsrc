@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.62 2025/07/02 05:37:00 markd Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/08 20:00:10 wiz Exp $
 
 CATEGORIES=	net sysutils
 
@@ -6,8 +6,6 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://sourceforge.net/projects/nagiosplug/
 COMMENT=	Nagios plugins
 LICENSE=	gnu-gpl-v2
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 .include "../../net/nagios-plugins/Makefile.common"
 

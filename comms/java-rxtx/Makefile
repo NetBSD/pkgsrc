@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.17 2025/03/27 19:35:54 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/08 20:00:08 wiz Exp $
 
 DISTNAME=	rxtx-2.1-7r2
 PKGNAME=	java-rxtx-2.1.7r2
@@ -17,8 +17,6 @@ USE_LIBTOOL=	yes
 USE_LANGUAGES=	c c++
 GNU_CONFIGURE=	yes
 MAKE_JOBS_SAFE=	no
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 # Configuration looks for certain versions of JDK - this list can be expanded
 # if the patches are also appropriately updated.

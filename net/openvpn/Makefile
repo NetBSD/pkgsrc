@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.118 2026/12/03 06:15:10 adam Exp $
+# $NetBSD: Makefile,v 1.119 2026/12/08 20:00:10 wiz Exp $
 
 DISTNAME=	${OPENVPN_DISTNAME}
 CATEGORIES=	net
@@ -8,8 +8,6 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://openvpn.net/
 COMMENT=	Easy-to-use SSL VPN daemon
 LICENSE=	gnu-gpl-v2 # soon: apache-2.0
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 USE_LIBTOOL=		yes
 USE_TOOLS+=		grep:run pkg-config

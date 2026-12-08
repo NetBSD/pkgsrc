@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.50 2026/11/11 11:52:32 wiz Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/08 20:00:09 wiz Exp $
 
 DISTNAME=	eio-1.7.10
 PKGREVISION=	25
@@ -10,8 +10,6 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://enlightenment.org/
 COMMENT=	Enlightenned Asynchronous Input Output library
 LICENSE=	gnu-lgpl-v2.1
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 GNU_CONFIGURE=	yes
 USE_LIBTOOL=	yes

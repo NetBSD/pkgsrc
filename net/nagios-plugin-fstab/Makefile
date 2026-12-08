@@ -1,5 +1,4 @@
-# $NetBSD: Makefile,v 1.8 2026/12/08 17:05:31 manu Exp $
-#
+# $NetBSD: Makefile,v 1.9 2026/12/08 20:00:09 wiz Exp $
 
 DISTNAME=	check_fstab-0.4
 PKGNAME=	nagios-plugin-fstab-${DISTNAME:C/.*-//}
@@ -13,8 +12,6 @@ COMMENT=	Mount points and swaps monitoring plugin for Nagios
 LICENSE=	modified-bsd
 
 ONLY_FOR_PLATFORM=	FreeBSD-*-* NetBSD-*-* OpenBSD-*-* DragonFly-*-*
-
-PKG_DESTDIR_SUPPORT=	user-destdir
 
 INSTALLATION_DIRS+=	libexec/nagios
 
