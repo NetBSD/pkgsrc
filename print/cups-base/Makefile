@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.90 2026/11/11 11:55:17 wiz Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/08 16:17:56 wiz Exp $
 
-PKGREVISION= 1
 .include "../../print/cups/Makefile.common"
 
 PKGNAME=	cups-base-${CUPS_VERS}

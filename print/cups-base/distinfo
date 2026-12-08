@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.52 2026/10/13 21:18:32 tnn Exp $
+$NetBSD: distinfo,v 1.53 2026/12/08 16:17:56 wiz Exp $
 
-BLAKE2s (cups-2.4.20-source.tar.gz) = 806705e9e81cd6aa3ac028d87e609b67131f1caf31c13fb31d1413e1b3e93079
-SHA512 (cups-2.4.20-source.tar.gz) = 50be40e33662b32514ef7026a86c80970b2122fd187f32f4b704293468e615c1fcd6eb6575992f84856012a01b0e599a524ac6dd8630d073144b50cc5d6bd683
-Size (cups-2.4.20-source.tar.gz) = 8164882 bytes
+BLAKE2s (cups-2.4.21-source.tar.gz) = 0b5ef753868bd66bf8fa5239ac9988b0e1b7baee7cba68babd45de24c87afbe0
+SHA512 (cups-2.4.21-source.tar.gz) = 146968ec9c9c6c281c796a949f6520ec03d16f823c368f0b4c4fb0877a3d8bc8fb1ccd053dcf266a9c0dcd441af355e62a87f3c0f576962628e224a823de026a
+Size (cups-2.4.21-source.tar.gz) = 8173615 bytes
 SHA1 (patch-ae) = 7f12aa886208f9e634d5c3fd3bc1fd4a385f22a6
 SHA1 (patch-ai) = d4aa1b59c77fa2cbf614eb661d9a791311b399c2
 SHA1 (patch-at) = 9517bff0bf2c892f0723a25f243ba188f7781393
@@ -13,7 +13,6 @@ SHA1 (patch-config-scripts_cups-compiler.m4) = 0804b605a053f5f1d53b633221f37b649
 SHA1 (patch-config-scripts_cups-directories.m4) = 272a10e2ae70c589a65d73fe788f62fcbb2392b0
 SHA1 (patch-config-scripts_cups-gssapi.m4) = 79de7d8c7bb8b2071817f505412d23fa8df5f68f
 SHA1 (patch-cups-tls.c) = b02bc528b6d551283373f271529d6f1956e1c7df
-SHA1 (patch-cups_dest.c) = 9e70766c5d68a21d713b29ae9f4a6bae3b7e3252
 SHA1 (patch-cups_thread.c) = 453f8bd9e13b7b824cc7add75ea9ef49b8e0c991
 SHA1 (patch-doc-help-man-cups-files.conf.html) = 1af4ff8b768d3c2fc5e5b5b11a77ca61804c962f
 SHA1 (patch-man_cups-files.conf.5) = 51c06d39e20bf8c39c784fec1f32f6c8100cf821
