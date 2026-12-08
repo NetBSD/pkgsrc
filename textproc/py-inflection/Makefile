@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2025/04/14 12:14:59 adam Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/08 10:12:09 adam Exp $
 
-DISTNAME=	inflection-0.5.1
+DISTNAME=	inflection-0.6.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=i/inflection/}
 
