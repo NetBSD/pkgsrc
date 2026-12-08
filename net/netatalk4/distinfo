@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.18 2026/10/21 19:19:19 hauke Exp $
+$NetBSD: distinfo,v 1.19 2026/12/08 15:54:38 hauke Exp $
 
-BLAKE2s (netatalk-4-6-1.tar.gz) = 850927ae33f0f11a96fb6a6e9433112991c75e0000d0744d19101f970ac994db
-SHA512 (netatalk-4-6-1.tar.gz) = f547f7dc5717979afa141c8c72b139f1dba0410a315c7c9b9c943419b29f251e25746f4f4730147d496ad1f927f13a8f6b337385d0faaddddbfebd4a171531f7
-Size (netatalk-4-6-1.tar.gz) = 2222038 bytes
+BLAKE2s (netatalk-4-6-2.tar.gz) = 3f144105f3310830ffce4244d25199438d64946247a9619758cb29d3b7989766
+SHA512 (netatalk-4-6-2.tar.gz) = 47225ed97740f989aa60536dbd9869a7008f98fad782c16a59a6be043d5999bce799be1228019ea6b6447efd3a3360029296e20c3485db8eac8c7ff6f239c8df
+Size (netatalk-4-6-2.tar.gz) = 2237097 bytes
 SHA1 (patch-config_meson.build) = 67c48dfd32f2f6489c7dd663d0551a621d584a33
 SHA1 (patch-meson.build) = 843132ef738b89aa404db3f6f4a977b1512c170e
