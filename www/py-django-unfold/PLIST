@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2026/11/30 13:46:13 adam Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/08 17:23:39 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -6,9 +6,27 @@ ${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE.md
 ${PYSITELIB}/unfold/__init__.py
 ${PYSITELIB}/unfold/__init__.pyc
 ${PYSITELIB}/unfold/__init__.pyo
-${PYSITELIB}/unfold/admin.py
-${PYSITELIB}/unfold/admin.pyc
-${PYSITELIB}/unfold/admin.pyo
+${PYSITELIB}/unfold/admin/__init__.py
+${PYSITELIB}/unfold/admin/__init__.pyc
+${PYSITELIB}/unfold/admin/__init__.pyo
+${PYSITELIB}/unfold/admin/base.py
+${PYSITELIB}/unfold/admin/base.pyc
+${PYSITELIB}/unfold/admin/base.pyo
+${PYSITELIB}/unfold/admin/mixins/__init__.py
+${PYSITELIB}/unfold/admin/mixins/__init__.pyc
+${PYSITELIB}/unfold/admin/mixins/__init__.pyo
+${PYSITELIB}/unfold/admin/mixins/action_model_admin.py
+${PYSITELIB}/unfold/admin/mixins/action_model_admin.pyc
+${PYSITELIB}/unfold/admin/mixins/action_model_admin.pyo
+${PYSITELIB}/unfold/admin/mixins/dataset_model_admin.py
+${PYSITELIB}/unfold/admin/mixins/dataset_model_admin.pyc
+${PYSITELIB}/unfold/admin/mixins/dataset_model_admin.pyo
+${PYSITELIB}/unfold/admin/mixins/formfield_model_admin.py
+${PYSITELIB}/unfold/admin/mixins/formfield_model_admin.pyc
+${PYSITELIB}/unfold/admin/mixins/formfield_model_admin.pyo
+${PYSITELIB}/unfold/admin/mixins/nested_inlines_model_admin.py
+${PYSITELIB}/unfold/admin/mixins/nested_inlines_model_admin.pyc
+${PYSITELIB}/unfold/admin/mixins/nested_inlines_model_admin.pyo
 ${PYSITELIB}/unfold/apps.py
 ${PYSITELIB}/unfold/apps.pyc
 ${PYSITELIB}/unfold/apps.pyo
@@ -220,21 +238,6 @@ ${PYSITELIB}/unfold/forms.pyo
 ${PYSITELIB}/unfold/layout.py
 ${PYSITELIB}/unfold/layout.pyc
 ${PYSITELIB}/unfold/layout.pyo
-${PYSITELIB}/unfold/mixins/__init__.py
-${PYSITELIB}/unfold/mixins/__init__.pyc
-${PYSITELIB}/unfold/mixins/__init__.pyo
-${PYSITELIB}/unfold/mixins/action_model_admin.py
-${PYSITELIB}/unfold/mixins/action_model_admin.pyc
-${PYSITELIB}/unfold/mixins/action_model_admin.pyo
-${PYSITELIB}/unfold/mixins/dataset_model_admin.py
-${PYSITELIB}/unfold/mixins/dataset_model_admin.pyc
-${PYSITELIB}/unfold/mixins/dataset_model_admin.pyo
-${PYSITELIB}/unfold/mixins/formfield_model_admin.py
-${PYSITELIB}/unfold/mixins/formfield_model_admin.pyc
-${PYSITELIB}/unfold/mixins/formfield_model_admin.pyo
-${PYSITELIB}/unfold/mixins/nested_inlines_model_admin.py
-${PYSITELIB}/unfold/mixins/nested_inlines_model_admin.pyc
-${PYSITELIB}/unfold/mixins/nested_inlines_model_admin.pyo
 ${PYSITELIB}/unfold/models/__init__.py
 ${PYSITELIB}/unfold/models/__init__.pyc
 ${PYSITELIB}/unfold/models/__init__.pyo
@@ -342,6 +345,7 @@ ${PYSITELIB}/unfold/templates/unfold/helpers/app_list.html
 ${PYSITELIB}/unfold/templates/unfold/helpers/app_list_all.html
 ${PYSITELIB}/unfold/templates/unfold/helpers/app_list_badge.html
 ${PYSITELIB}/unfold/templates/unfold/helpers/app_list_default.html
+${PYSITELIB}/unfold/templates/unfold/helpers/app_rail.html
 ${PYSITELIB}/unfold/templates/unfold/helpers/attrs.html
 ${PYSITELIB}/unfold/templates/unfold/helpers/avatar.html
 ${PYSITELIB}/unfold/templates/unfold/helpers/badge.html
@@ -448,6 +452,7 @@ ${PYSITELIB}/unfold/templates/unfold/layouts/unauthenticated.html
 ${PYSITELIB}/unfold/templates/unfold/templatetags/preserve_changelist_filters.html
 ${PYSITELIB}/unfold/templates/unfold/widgets/clearable_file_input.html
 ${PYSITELIB}/unfold/templates/unfold/widgets/clearable_file_input_small.html
+${PYSITELIB}/unfold/templates/unfold/widgets/color.html
 ${PYSITELIB}/unfold/templates/unfold/widgets/date.html
 ${PYSITELIB}/unfold/templates/unfold/widgets/foreign_key_raw_id.html
 ${PYSITELIB}/unfold/templates/unfold/widgets/json_schema.html
