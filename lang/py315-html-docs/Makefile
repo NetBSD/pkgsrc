@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2026/10/26 05:37:44 adam Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/08 17:52:03 adam Exp $
 
-VERS=		3.15.2
+VERS=		3.15.3
 DISTNAME=	python-${VERS}-docs-html
 PKGNAME=	py315-html-docs-${VERS}
 CATEGORIES=	lang python

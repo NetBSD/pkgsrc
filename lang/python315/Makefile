@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2026/12/01 17:40:26 joerg Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/08 17:52:03 adam Exp $
 
 .include "dist.mk"
 
 PKGNAME=	python315-${PY_DISTVERSION}
-PKGREVISION=	2
 CATEGORIES=	lang python
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

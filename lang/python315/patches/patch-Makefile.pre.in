@@ -1,13 +1,13 @@
-$NetBSD: patch-Makefile.pre.in,v 1.1 2026/10/10 10:34:19 adam Exp $
+$NetBSD: patch-Makefile.pre.in,v 1.2 2026/12/08 17:52:03 adam Exp $
 
 Use only one optimisation level; needed for PLIST and setuptools compatibility.
 Do not build/install libpython3.so.
 Simplify _sysconfigdata to include only platform name.
 Swap targets libinstall and libainstall, to byte-compile python-config.py.
 
---- Makefile.pre.in.orig	2026-10-09 11:16:41.000000000 +0000
+--- Makefile.pre.in.orig	2026-12-08 12:07:03.000000000 +0000
 +++ Makefile.pre.in
-@@ -285,7 +285,7 @@ LIBRARY=	@LIBRARY@
+@@ -286,7 +286,7 @@ LIBRARY=	@LIBRARY@
  LDLIBRARY=      @LDLIBRARY@
  BLDLIBRARY=     @BLDLIBRARY@
  MODULE_LDFLAGS_SHARED=$(if $(LIBPYTHON),$(BLDLIBRARY))
@@ -16,7 +16,7 @@ Swap targets libinstall and libainstall, to byte-compile python-config.py.
  DLLLIBRARY=	@DLLLIBRARY@
  LDLIBRARYDIR=   @LDLIBRARYDIR@
  INSTSONAME=	@INSTSONAME@
-@@ -2454,7 +2454,7 @@ altinstall: commoninstall
+@@ -2467,7 +2467,7 @@ altinstall: commoninstall
  
  .PHONY: commoninstall
  commoninstall:  check-clean-src @FRAMEWORKALTINSTALLFIRST@ \
@@ -25,7 +25,7 @@ Swap targets libinstall and libainstall, to byte-compile python-config.py.
  		sharedinstall altmaninstall @FRAMEWORKALTINSTALLLAST@
  
  # Install shared libraries enabled by Setup
-@@ -2517,7 +2517,8 @@ altbininstall: $(BUILDPYTHON) @FRAMEWORK
+@@ -2530,7 +2530,8 @@ altbininstall: all @FRAMEWORKPYTHONW@
  			if test -n "$(PY3LIBRARY)"; then \
  				$(INSTALL_SHARED) $(PY3LIBRARY) $(DESTDIR)$(LIBDIR)/$(PY3LIBRARY); \
  			fi; \
@@ -35,7 +35,7 @@ Swap targets libinstall and libainstall, to byte-compile python-config.py.
  		fi; \
  	fi
  	if test "x$(LIPO_32BIT_FLAGS)" != "x" ; then \
-@@ -2902,8 +2903,8 @@ libinstall:	all $(srcdir)/Modules/xxmodu
+@@ -2914,8 +2915,8 @@ libinstall:	all $(srcdir)/Modules/xxmodu
  			esac; \
  		done; \
  	done
@@ -46,15 +46,15 @@ Swap targets libinstall and libainstall, to byte-compile python-config.py.
  	$(INSTALL_DATA) `cat pybuilddir.txt`/_missing_stdlib_info.py $(DESTDIR)$(LIBDEST); \
  	$(INSTALL_DATA) $(srcdir)/LICENSE $(DESTDIR)$(LIBDEST)/LICENSE.txt
  	@ # If app store compliance has been configured, apply the patch to the
-@@ -2917,12 +2918,12 @@ libinstall:	all $(srcdir)/Modules/xxmodu
+@@ -2929,12 +2930,12 @@ libinstall:	all $(srcdir)/Modules/xxmodu
  	@ # Build PYC files for the 3 optimization levels (0, 1, 2)
- 	-PYTHONPATH=$(DESTDIR)$(LIBDEST) $(RUNSHARED) \
+ 	-PYTHONPATH=$(DESTDIR)$(LIBDEST) $(RUNSHARED_FOR_BUILD) \
  		$(PYTHON_FOR_BUILD) -Wi $(DESTDIR)$(LIBDEST)/compileall.py \
 -		-o 0 -o 1 -o 2 $(COMPILEALL_OPTS) -d $(LIBDEST) -f \
 +		-o 0 -o 1 $(COMPILEALL_OPTS) -d $(LIBDEST) -f \
  		-x 'bad_coding|badsyntax|site-packages' \
  		$(DESTDIR)$(LIBDEST)
- 	-PYTHONPATH=$(DESTDIR)$(LIBDEST) $(RUNSHARED) \
+ 	-PYTHONPATH=$(DESTDIR)$(LIBDEST) $(RUNSHARED_FOR_BUILD) \
  		$(PYTHON_FOR_BUILD) -Wi $(DESTDIR)$(LIBDEST)/compileall.py \
 -		-o 0 -o 1 -o 2 $(COMPILEALL_OPTS) -d $(LIBDEST)/site-packages -f \
 +		-o 0 -o 1 $(COMPILEALL_OPTS) -d $(LIBDEST)/site-packages -f \

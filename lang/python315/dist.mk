@@ -1,6 +1,6 @@
-# $NetBSD: dist.mk,v 1.3 2026/10/26 05:37:44 adam Exp $
+# $NetBSD: dist.mk,v 1.4 2026/12/08 17:52:03 adam Exp $
 
-PY_DISTVERSION=	3.15.2
+PY_DISTVERSION=	3.15.3
 DISTNAME=	Python-${PY_DISTVERSION}
 EXTRACT_SUFX=	.tar.xz
 DISTINFO_FILE=	${.CURDIR}/../../lang/python315/distinfo
