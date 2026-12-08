@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.32 2026/10/20 06:10:44 adam Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/08 15:40:12 adam Exp $
 
-DISTNAME=	astropy-8.0.2
+DISTNAME=	astropy-8.0.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	math python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/astropy/}
@@ -14,7 +14,7 @@ TOOL_DEPENDS+=	${PYPKGPREFIX}-cython>=3.0.0:../../devel/py-cython
 TOOL_DEPENDS+=	${PYPKGPREFIX}-extension-helpers>=1.4:../../devel/py-extension-helpers
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools_scm>=8.0.0:../../devel/py-setuptools_scm
-DEPENDS+=	${PYPKGPREFIX}-astropy-iers-data>=0.2026.9.28.0.59.37:../../math/py-astropy-iers-data
+DEPENDS+=	${PYPKGPREFIX}-astropy-iers-data>=0.2026.10.19.0.52.1:../../math/py-astropy-iers-data
 DEPENDS+=	${PYPKGPREFIX}-pyerfa>=2.0.1.3:../../math/py-pyerfa
 DEPENDS+=	${PYPKGPREFIX}-packaging>=25.0:../../devel/py-packaging
 DEPENDS+=	${PYPKGPREFIX}-yaml>=6.0.0:../../textproc/py-yaml
