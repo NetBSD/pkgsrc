@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8855 2026/12/08 15:56:09 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8856 2026/12/08 16:12:16 manu Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13057,3 +13057,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/py-hanko to 0.38.2 [adam 2026-12-08]
 	Updated www/py-httpcore2 to 2.18.1 [adam 2026-12-08]
 	Updated www/py-httpx2 to 2.18.1 [adam 2026-12-08]
+	Added databases/ldapsearchx version 0.3 [manu 2026-12-08Ø

@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/08 16:12:17 manu Exp $
+
+BLAKE2s (ldapsearchx-0.3.tgz) = b90bd19b69d739e476da5564cb096b0aa16663877c88246eafca681c9667b899
+SHA512 (ldapsearchx-0.3.tgz) = 57102977cb5a7f7c5c3500bdcce48bb7d651530f8d2221d447315baae2f505b7000e03bc99c8c89ef57b86e505fe1a1a4dfc0fe57117050849da5709a4769ed3
+Size (ldapsearchx-0.3.tgz) = 1777 bytes

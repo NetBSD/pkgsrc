@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.764 2026/11/26 19:43:04 wiz Exp $
+# $NetBSD: Makefile,v 1.765 2026/12/08 16:12:16 manu Exp $
 
 COMMENT=	Databases
 
@@ -71,6 +71,7 @@ SUBDIR+=	kldap
 SUBDIR+=	kyotocabinet
 SUBDIR+=	lbdb
 SUBDIR+=	ldapvi
+SUBDIR+=	ldapsearchx
 SUBDIR+=	leveldb
 SUBDIR+=	libdbh2
 SUBDIR+=	libdbi
