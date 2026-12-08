@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.92 2026/12/08 19:16:47 wiz Exp $
+# $NetBSD: Makefile,v 1.93 2026/12/08 19:44:31 wiz Exp $
 
-DISTNAME=	frozen-bubble-2.2.1-beta1
-PKGNAME=	${DISTNAME:S/-beta/beta/}
-PKGREVISION=	30
+DISTNAME=	frozen-bubble-2.2.1.0.20170702
 CATEGORIES=	games
-#MASTER_SITES=	http://www.frozen-bubble.org/data/
-EXTRACT_SUFX=	.tar.bz2
+MASTER_SITES=	${MASTER_SITE_GITHUB:=kthakore/}
+GITHUB_TAG=	d6a029110ad6ab9e4960052e175addc98807fb7e
+PATCHFILES+=	86.patch
+PATCH_SITES=	https://github.com/kthakore/frozen-bubble/pull/
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/kthakore/frozen-bubble
@@ -18,6 +18,8 @@ DEPENDS+=	p5-Compress-Bzip2-[0-9]*:../../archivers/p5-Compress-Bzip2
 DEPENDS+=	p5-File-Slurp-[0-9]*:../../devel/p5-File-Slurp
 DEPENDS+=	p5-IPC-System-Simple-[0-9]*:../../devel/p5-IPC-System-Simple
 DEPENDS+=	p5-Locale-Maketext-Lexicon-[0-9]*:../../misc/p5-Locale-Maketext-Lexicon
+DEPENDS+=	p5-IO-Socket-SSL>=0:../../security/p5-IO-Socket-SSL
+DEPENDS+=	p5-Net-SSLeay>=0:../../security/p5-Net-SSLeay
 
 USE_TOOLS+=	gmake perl pkg-config
 
@@ -40,5 +42,6 @@ BUILDLINK_TRANSFORM+=	rm:-Werror
 .include "../../audio/SDL_mixer/buildlink3.mk"
 BUILDLINK_API_DEPENDS.SDL_Pango=	SDL_Pango>=0.1.2nb8
 .include "../../devel/SDL_Pango/buildlink3.mk"
+.include "../../www/curl/buildlink3.mk"
 .include "../../lang/perl5/module.mk"
 .include "../../mk/bsd.pkg.mk"

@@ -1,4 +1,6 @@
-$NetBSD: patch-server_tools.c,v 1.1 2019/12/19 22:14:46 joerg Exp $
+$NetBSD: patch-server_tools.c,v 1.2 2026/12/08 19:44:32 wiz Exp $
+
+Fix ctype(3) abuse.
 
 --- server/tools.c.orig	2019-12-19 20:55:27.470742715 +0000
 +++ server/tools.c

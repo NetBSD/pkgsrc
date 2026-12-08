@@ -1,8 +1,10 @@
-$NetBSD: distinfo,v 1.13 2024/11/25 16:05:03 leot Exp $
+$NetBSD: distinfo,v 1.14 2026/12/08 19:44:31 wiz Exp $
 
-BLAKE2s (frozen-bubble-2.2.1-beta1.tar.bz2) = d37d952ddc08f3ecd639487a638060bd5f5ae0e89ae6cc5f4c909146543c2761
-SHA512 (frozen-bubble-2.2.1-beta1.tar.bz2) = a5d1432195bc41b2823678986fe71223acf5c740636a871758e6337072c74a84bca7aa7088af7b299586e4e261521ae0b3341805692ab684d93e85f52174b1ac
-Size (frozen-bubble-2.2.1-beta1.tar.bz2) = 22424798 bytes
+BLAKE2s (86.patch) = ea044ef90578e068b268c7d6a428ed80dee72c6c474a23d5fcfdc146c30d5e4f
+SHA512 (86.patch) = abbdf71c69443768a92537c3f47ec19a1bcafad86ad02385862cb9cf33c394b95ff667e1f1e6089538044d452874c5eb029000acf40ff3ba4cdae2c7611eed99
+Size (86.patch) = 50889 bytes
+BLAKE2s (frozen-bubble-2.2.1.0.20170702-d6a029110ad6ab9e4960052e175addc98807fb7e.tar.gz) = 90ebb732977b8d8b4f3746b629b42b59e3da198ab93c62ea0411c6f8f365d0ba
+SHA512 (frozen-bubble-2.2.1.0.20170702-d6a029110ad6ab9e4960052e175addc98807fb7e.tar.gz) = 2828c9ba9d03a78bb1d7808ca1856dd19d9eaaeeeeb9e973436e55ed62967ac4b4ff895ed13a111415efe9254728271f0d8e23cea2f4b1e1f4f66b691661b178
+Size (frozen-bubble-2.2.1.0.20170702-d6a029110ad6ab9e4960052e175addc98807fb7e.tar.gz) = 22300006 bytes
 SHA1 (patch-inc_My_Builder.pm) = d0f73f219b6676982f86a8069c282ee6d0e661cf
-SHA1 (patch-server_net.c__tmp) = 284fcdb30cab4d6c48d3dd7254a96d0a37210d6a
-SHA1 (patch-server_tools.c) = 18199e083dc0a8743505241c80c53a33883a6fe4
+SHA1 (patch-server_tools.c) = 631755edbc4e340cc03a66ba95db93c0796df606
