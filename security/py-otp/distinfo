@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/06/23 13:19:15 adam Exp $
+$NetBSD: distinfo,v 1.4 2026/12/08 16:57:26 adam Exp $
 
-BLAKE2s (pyotp-2.10.0.tar.gz) = f81b929693a3e1f566c93ba8e61933971164431293cf8c87f27b17bdcd0a2841
-SHA512 (pyotp-2.10.0.tar.gz) = 9eb6005699beed4a14ce2e9c8b90eb7a4b931db703220f209131e6915911ad001dd6ad2b7559e049579425e86196ba825ec6229df448a99a29d48b41fc457b27
-Size (pyotp-2.10.0.tar.gz) = 18625 bytes
+BLAKE2s (pyotp-2.12.4.tar.gz) = 7f4a6bbb37f31d078cdce07294cfc48c8685cceb077dd3ffee46d087644b2e48
+SHA512 (pyotp-2.12.4.tar.gz) = 1d66f32d16a8bf4bb07a3125a352846ac96d02487b9e81e59cec0e8785157593cf1e40ce41e37183e63ed6ceee912225c444db4fd02f9af3e75acca5feb2f36c
+Size (pyotp-2.12.4.tar.gz) = 28799 bytes
