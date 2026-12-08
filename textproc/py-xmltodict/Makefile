@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/12/05 07:14:01 adam Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/08 15:31:18 adam Exp $
 
-DISTNAME=	xmltodict-1.0.6
+DISTNAME=	xmltodict-1.1.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=x/xmltodict/}
