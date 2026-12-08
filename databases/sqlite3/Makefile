@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.175 2026/11/19 14:46:27 thorpej Exp $
+# $NetBSD: Makefile,v 1.176 2026/12/08 20:22:55 adam Exp $
 
-PKGREVISION= 1
 .include "Makefile.common"
 
 DISTNAME=	sqlite-autoconf-${SQLITE3_DISTVERSION}

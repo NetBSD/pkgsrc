@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.156 2026/10/19 05:35:03 adam Exp $
+@comment $NetBSD: PLIST,v 1.157 2026/12/08 20:22:56 adam Exp $
 share/doc/sqlite3/34to35.html
 share/doc/sqlite3/35to36.html
 share/doc/sqlite3/about.html
@@ -418,7 +418,6 @@ share/doc/sqlite3/images/foreignlogos/oracle.gif
 share/doc/sqlite3/images/foreignlogos/philips.gif
 share/doc/sqlite3/images/foreignlogos/php.gif
 share/doc/sqlite3/images/foreignlogos/python.gif
-share/doc/sqlite3/images/foreignlogos/reportr.png
 share/doc/sqlite3/images/foreignlogos/rpm_logo.png
 share/doc/sqlite3/images/foreignlogos/skype.gif
 share/doc/sqlite3/images/foreignlogos/sony.gif
@@ -735,6 +734,7 @@ share/doc/sqlite3/releaselog/3_53_3.html
 share/doc/sqlite3/releaselog/3_53_4.html
 share/doc/sqlite3/releaselog/3_54_0.html
 share/doc/sqlite3/releaselog/3_54_1.html
+share/doc/sqlite3/releaselog/3_55_0.html
 share/doc/sqlite3/releaselog/3_5_0.html
 share/doc/sqlite3/releaselog/3_5_1.html
 share/doc/sqlite3/releaselog/3_5_2.html
