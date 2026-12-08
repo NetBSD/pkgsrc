@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8877 2026/12/08 20:31:39 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8878 2026/12/08 21:31:28 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13105,3 +13105,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/py314-html-docs to 3.14.11 [adam 2026-12-08]
 	Updated misc/py-diff-cover to 12.0.0 [adam 2026-12-08]
 	Updated textproc/py-deepdiff to 9.2.1 [adam 2026-12-08]
+	Updated misc/pciids to 20261208 [drixter 2026-12-08]
