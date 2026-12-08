@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/11/30 12:31:05 adam Exp $
+$NetBSD: distinfo,v 1.5 2026/12/08 17:18:58 adam Exp $
 
-BLAKE2s (texttable-1.7.4.tar.gz) = f1e85227c4346261ead16764adef3cc353ca31e6e94e9e8381b32d93ef247b01
-SHA512 (texttable-1.7.4.tar.gz) = d11229442d8d73912eee44c1fd3ad07d14d93eef4842ce3072ec823b5a91adb8328aaab6018b033d0cfcc14a67b195fcc1835dbdd90ecb794b01da8f6e166fd4
-Size (texttable-1.7.4.tar.gz) = 15923 bytes
+BLAKE2s (texttable-1.7.5.tar.gz) = 1b210bf092fd4e11c18775d92afc5bcbb4828b51dd7cb36a574ee48a69af75d4
+SHA512 (texttable-1.7.5.tar.gz) = 257807dc1874eb5bce3ce09e529b4f6f12de8ff4106c834a85ab5d280735f63c33e35cc47d47f94fd9ecf0f63eabb673e69c5ae76e336a6ffa7ee74612054e4c
+Size (texttable-1.7.5.tar.gz) = 16274 bytes
