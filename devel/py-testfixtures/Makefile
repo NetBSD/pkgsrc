@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/10/26 05:51:52 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/08 17:27:32 adam Exp $
 
-DISTNAME=	testfixtures-12.4.0
+DISTNAME=	testfixtures-12.5.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/testfixtures/}
