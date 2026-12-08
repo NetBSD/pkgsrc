@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8857 2026/12/08 16:15:07 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8858 2026/12/08 16:18:08 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13062,3 +13062,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated emulators/libspectrum to 1.9.0 [adam 2026-12-08]
 	Updated emulators/fuse-emulator to 1.10.2 [adam 2026-12-08]
 	Updated emulators/fuse-emulator-utils to 1.5.2 [adam 2026-12-08]
+	Updated print/libcups to 2.4.21 [wiz 2026-12-08]
