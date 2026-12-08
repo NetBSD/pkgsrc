@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28547 2026/12/07 16:33:27 adam Exp $
+$NetBSD: TODO,v 1.28548 2026/12/08 11:05:48 wiz Exp $
 
 Suggested new packages
 ======================
@@ -767,6 +767,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o icdprog-0.5
 	o icedtea-web-1.6.2
 	o ices-mp3-2.0.2
+	o icewm-4.2
 	o icinga-base-2.12.3
 	o idzebra-2.2.2
 	o ike-2.0.1 [pkg/37032]
@@ -1035,6 +1036,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o p5-ExtUtils-F77-1.26
 	o p5-Fsdb-2.71
 	o p5-GitLab-API-v3-1.06
+	o p5-Image-ExifTool-13.66
 	o p5-Mac-AppleScript-Glue-0.06
 	o p5-Mac-SystemDirectory-0.13
 	o p5-Math-Bezier-0.02
@@ -1178,6 +1180,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o rt4-4.4.4
 	o rtty-4.0 [at ftp://ftp.isc.org/isc/rtty/]
 	o rubber-1.5.1
+	o rumdl-0.4.0
 	o rust-1.100.1 [wip]
 	o rustdesk-1.5.0
 	o rustdesk-server-1.1.16
