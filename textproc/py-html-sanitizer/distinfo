@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/10/26 15:49:19 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/08 15:34:47 adam Exp $
 
-BLAKE2s (html_sanitizer-2.7.0.tar.gz) = 87537fd968f5283f68df88ecb48ba8f94ff2fdd99efb483ee58bb6a86fa92003
-SHA512 (html_sanitizer-2.7.0.tar.gz) = 0e232f76d64985914a05033037b3abc42ac2da35d268cc1775786fd78ba68f2726f2dc8f00d6ce777264fa86eba8b680cfb1ea269c7ba99df8e10e7739561613
-Size (html_sanitizer-2.7.0.tar.gz) = 19391 bytes
+BLAKE2s (html_sanitizer-2.8.0.tar.gz) = a93b7c6aa44d722955723c735dd68f6fe1e81fdc771e87bcf2c795da46712abb
+SHA512 (html_sanitizer-2.8.0.tar.gz) = 607e01c0a6464faeb6c02269c17953e07c45890525fc7772fd551f66aa91ac6a328def978129345111b85360fe8bc269ac15c16a2d655bca0d5b123685bc9e88
+Size (html_sanitizer-2.8.0.tar.gz) = 22645 bytes
