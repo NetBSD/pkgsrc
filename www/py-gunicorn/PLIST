@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.20 2026/09/02 14:40:03 adam Exp $
+@comment $NetBSD: PLIST,v 1.21 2026/12/08 15:30:03 adam Exp $
 bin/gunicorn-${PYVERSSUFFIX}
 bin/gunicornc-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
@@ -88,6 +88,9 @@ ${PYSITELIB}/gunicorn/dirty/client.pyo
 ${PYSITELIB}/gunicorn/dirty/errors.py
 ${PYSITELIB}/gunicorn/dirty/errors.pyc
 ${PYSITELIB}/gunicorn/dirty/errors.pyo
+${PYSITELIB}/gunicorn/dirty/pidfile.py
+${PYSITELIB}/gunicorn/dirty/pidfile.pyc
+${PYSITELIB}/gunicorn/dirty/pidfile.pyo
 ${PYSITELIB}/gunicorn/dirty/protocol.py
 ${PYSITELIB}/gunicorn/dirty/protocol.pyc
 ${PYSITELIB}/gunicorn/dirty/protocol.pyo
@@ -139,6 +142,9 @@ ${PYSITELIB}/gunicorn/http2/connection.pyo
 ${PYSITELIB}/gunicorn/http2/errors.py
 ${PYSITELIB}/gunicorn/http2/errors.pyc
 ${PYSITELIB}/gunicorn/http2/errors.pyo
+${PYSITELIB}/gunicorn/http2/h2conn.py
+${PYSITELIB}/gunicorn/http2/h2conn.pyc
+${PYSITELIB}/gunicorn/http2/h2conn.pyo
 ${PYSITELIB}/gunicorn/http2/negotiation.py
 ${PYSITELIB}/gunicorn/http2/negotiation.pyc
 ${PYSITELIB}/gunicorn/http2/negotiation.pyo

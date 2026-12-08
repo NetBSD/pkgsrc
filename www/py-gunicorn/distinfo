@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.25 2026/09/02 14:40:03 adam Exp $
+$NetBSD: distinfo,v 1.26 2026/12/08 15:30:03 adam Exp $
 
-BLAKE2s (gunicorn-26.2.0.tar.gz) = 918638584ab6933d0b77e8d91ffc7d677e83a71b2d64618c739c5326dc698ae3
-SHA512 (gunicorn-26.2.0.tar.gz) = 9c59b1207fa23e643c83f1b9a9194b7cfb44a28c1542c18c0ead323f13c60dc1fdfa89e7eee46c6ed470dc2387cef41dfe2b0e46eb473ecd61542a79d7a3e5f4
-Size (gunicorn-26.2.0.tar.gz) = 787921 bytes
+BLAKE2s (gunicorn-27.0.1.tar.gz) = 7659d9be8e2dff69599b514d7cc9cbb68cb7d6eb60bca59c7e168fadbf5c21b2
+SHA512 (gunicorn-27.0.1.tar.gz) = 7daa2dc3de51a522e347e5fc058351fe1cee64611b269be051547250d14271e05d37a0a4f30bd7f3710d9f817490a108894d9dca93eecc52879f6bffa108d015
+Size (gunicorn-27.0.1.tar.gz) = 876901 bytes
