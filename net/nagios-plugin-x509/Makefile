@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.3 2023/10/24 22:10:26 wiz Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/08 17:11:09 manu Exp $
 #
 
+DISTNAME=	check_x509-0.3
 PKGNAME=	nagios-plugin-x509-${DISTNAME:C/.*-//}
-PKGREVISION=	2
-DISTNAME=	check_x509-0.1
+#PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	http://ftp.espci.fr/pub/nagios-local/
 EXTRACT_SUFX=	.tgz

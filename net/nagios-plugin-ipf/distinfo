@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2023/01/23 15:29:37 manu Exp $
+$NetBSD: distinfo,v 1.2 2026/12/08 17:11:10 manu Exp $
 
-BLAKE2s (check_ipf-0.2.tgz) = d2744b8678cd423350641c99de67d3d48d0f43acd1f72395908a4a8a5b9dccf1
-SHA512 (check_ipf-0.2.tgz) = 670a2546b569d05c673d80c1d1b1dc2b70214c94ec9bb3198640dae118e6afa5286c23770bfca9b966ff296f1f09162751565c6009863c2a557ed7da1ecf5f0a
-Size (check_ipf-0.2.tgz) = 1844 bytes
+BLAKE2s (check_ipf-0.3.tgz) = 23e85f54f2c9d796822fd9dfa863e19b22dba4972211d6ce11ea7630ee22f57b
+SHA512 (check_ipf-0.3.tgz) = 37f912cb0e4f19c5380544b71d17abb3f59610771b7033b17711fd3712ce9f3f417df2607003218c5cd88f6e9d9dbc7e5670eca924a307d308558adc3e3c8311
+Size (check_ipf-0.3.tgz) = 1859 bytes
