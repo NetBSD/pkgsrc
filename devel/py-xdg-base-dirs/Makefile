@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/09/23 12:50:01 adam Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/08 17:02:11 adam Exp $
 
-DISTNAME=	xdg_base_dirs-6.0.3
+DISTNAME=	xdg_base_dirs-6.1.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=x/xdg_base_dirs/}
