@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8844 2026/12/08 08:46:58 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8845 2026/12/08 10:03:08 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13033,3 +13033,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/binaryen to 133 [tnn 2026-12-08]
 	Updated www/py-pook to 2.2.0 [adam 2026-12-08]
 	Updated devel/py-test-check to 3.2.0 [adam 2026-12-08]
+	Updated security/libksba to 1.9.1 [adam 2026-12-08]
+	Updated security/libgcrypt to 1.12.5 [adam 2026-12-08]
