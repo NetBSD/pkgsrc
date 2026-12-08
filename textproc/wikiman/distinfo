@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/08 19:47:41 wiz Exp $
+
+BLAKE2s (wikiman-2.14.1.tar.gz) = 4e453b423c49e2680eb79c0222b8dc09278649cbfa2264158679e8c50261e6ab
+SHA512 (wikiman-2.14.1.tar.gz) = b65b720f65a747acdce5cf92969eff2f179db7d3b33f71948fe78716f626c3a1853288add36b8b168dfb6a0684bd0de2867681c8bd884020a121b948dee0bb21
+Size (wikiman-2.14.1.tar.gz) = 1377244 bytes

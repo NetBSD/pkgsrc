@@ -1,0 +1,5 @@
+Wikiman is an offline search engine for local manual pages, ArchWiki,
+Gentoo Wiki, FreeBSD documentation and other sources, with full text
+search and an interactive fuzzy finder interface.
+
+The wiki sources are not included and must be downloaded separately.
