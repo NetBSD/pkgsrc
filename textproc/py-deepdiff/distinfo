@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2026/10/22 07:42:15 adam Exp $
+$NetBSD: distinfo,v 1.24 2026/12/08 20:31:13 adam Exp $
 
-BLAKE2s (deepdiff-9.1.0.tar.gz) = 8b0ea4ab37e6950f4d84f4495b5af6855cb7fea1017c8fd5044737dd95eda666
-SHA512 (deepdiff-9.1.0.tar.gz) = a01273f40b891be40e5a93ad4af1ce313a0c5a336bc66e6fb9d0769384687836863699761e1d98db9fb4cfd955957066a4eeb436ac2f4f4dcbae5c51fe14f79d
-Size (deepdiff-9.1.0.tar.gz) = 382149 bytes
+BLAKE2s (deepdiff-9.2.1.tar.gz) = f7295faa20f7a72bd75d2cf81bf045766e8510510909cb65c440afc4aa20ea40
+SHA512 (deepdiff-9.2.1.tar.gz) = 4632c6c36c0e62a38ff7c5cfe64802ac29709063e5701b116af2bacc6152b0a72dbb8ad66c248bec3ceb931ce209708354109ab066135118830732febfa75c38
+Size (deepdiff-9.2.1.tar.gz) = 410282 bytes

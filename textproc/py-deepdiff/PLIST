@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.14 2026/10/22 07:42:15 adam Exp $
+@comment $NetBSD: PLIST,v 1.15 2026/12/08 20:31:13 adam Exp $
 bin/deep-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -18,6 +18,9 @@ ${PYSITELIB}/deepdiff/anyset.pyo
 ${PYSITELIB}/deepdiff/base.py
 ${PYSITELIB}/deepdiff/base.pyc
 ${PYSITELIB}/deepdiff/base.pyo
+${PYSITELIB}/deepdiff/cli.py
+${PYSITELIB}/deepdiff/cli.pyc
+${PYSITELIB}/deepdiff/cli.pyo
 ${PYSITELIB}/deepdiff/colored_view.py
 ${PYSITELIB}/deepdiff/colored_view.pyc
 ${PYSITELIB}/deepdiff/colored_view.pyo
@@ -55,9 +58,11 @@ ${PYSITELIB}/deepdiff/docstrings/faq.rst
 ${PYSITELIB}/deepdiff/docstrings/ignore_order.rst
 ${PYSITELIB}/deepdiff/docstrings/ignore_types_or_values.rst
 ${PYSITELIB}/deepdiff/docstrings/index.rst
+${PYSITELIB}/deepdiff/docstrings/iterable_match_keys.rst
 ${PYSITELIB}/deepdiff/docstrings/numbers.rst
 ${PYSITELIB}/deepdiff/docstrings/optimizations.rst
 ${PYSITELIB}/deepdiff/docstrings/other.rst
+${PYSITELIB}/deepdiff/docstrings/qluster.rst
 ${PYSITELIB}/deepdiff/docstrings/search_doc.rst
 ${PYSITELIB}/deepdiff/docstrings/serialization.rst
 ${PYSITELIB}/deepdiff/docstrings/stats.rst
@@ -70,6 +75,9 @@ ${PYSITELIB}/deepdiff/helper.pyo
 ${PYSITELIB}/deepdiff/lfucache.py
 ${PYSITELIB}/deepdiff/lfucache.pyc
 ${PYSITELIB}/deepdiff/lfucache.pyo
+${PYSITELIB}/deepdiff/match_keys.py
+${PYSITELIB}/deepdiff/match_keys.pyc
+${PYSITELIB}/deepdiff/match_keys.pyo
 ${PYSITELIB}/deepdiff/model.py
 ${PYSITELIB}/deepdiff/model.pyc
 ${PYSITELIB}/deepdiff/model.pyo
