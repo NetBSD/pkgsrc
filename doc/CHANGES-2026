@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8843 2026/12/08 08:34:35 tnn Exp $
+$NetBSD: CHANGES-2026,v 1.8844 2026/12/08 08:46:58 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13031,3 +13031,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-jsonschema-rs to 0.65.0 [adam 2026-12-08]
 	Updated devel/py-hypothesis to 6.170.33 [adam 2026-12-08]
 	Updated devel/binaryen to 133 [tnn 2026-12-08]
+	Updated www/py-pook to 2.2.0 [adam 2026-12-08]
+	Updated devel/py-test-check to 3.2.0 [adam 2026-12-08]
