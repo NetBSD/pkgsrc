@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8870 2026/12/08 17:34:55 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8871 2026/12/08 17:36:04 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13094,3 +13094,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-testfixtures to 12.5.0 [adam 2026-12-08]
 	Updated time/py-croniter to 7.0.0 [adam 2026-12-08]
 	Updated devel/py-pydantic-settings to 2.16.4 [adam 2026-12-08]
+	Updated net/dnscontrol to 5.12.0 [drixter 2026-12-08]
