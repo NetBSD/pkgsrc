@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8854 2026/12/08 15:54:49 hauke Exp $
+$NetBSD: CHANGES-2026,v 1.8855 2026/12/08 15:56:09 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13053,3 +13053,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/py-loguru to 0.8.0 [adam 2026-12-08]
 	Updated math/py-netCDF4 to 1.7.5.1.post1 [adam 2026-12-08]
 	Updated net/netatalk4 to 4.6.2 [hauke 2026-12-08]
+	Updated devel/py-flexmock to 0.14.0 [adam 2026-12-08]
+	Updated security/py-hanko to 0.38.2 [adam 2026-12-08]
+	Updated www/py-httpcore2 to 2.18.1 [adam 2026-12-08]
+	Updated www/py-httpx2 to 2.18.1 [adam 2026-12-08]
