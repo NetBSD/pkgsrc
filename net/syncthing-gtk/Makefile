@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.59 2026/11/11 11:55:12 wiz Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/09 18:33:27 nros Exp $
 
 DISTNAME=	syncthing-gtk-0.9.4.5
 PKGREVISION=	18
@@ -43,8 +43,12 @@ SUBST_SED.path_b=	-e 's|/usr/bin/%s|${PREFIX}/bin/%s|'
 SUBST_SED.path_b+=	-e 's|/usr/bin/syncthing|${PREFIX}/bin/syncthing|'
 SUBST_SED.path_b+=	-e 's|"/usr/bin"|"${PREFIX}/bin"|'
 
+.include "../../mk/bsd.prefs.mk"
+
 post-install:
+.if "${PKGMANDIR}" != "share/man"
 	cd ${DESTDIR}${PREFIX} && ${MV} share/man/man1/* ${PKGMANDIR}/man1
+.endif
 
 BUILDLINK_API_DEPENDS.libnotify+=	libnotify>=0.7.8
 .include "../../sysutils/libnotify/buildlink3.mk"
