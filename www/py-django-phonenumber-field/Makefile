@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/08/12 12:44:21 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/09 10:34:05 adam Exp $
 
-DISTNAME=	django_phonenumber_field-8.5.0
+DISTNAME=	django_phonenumber_field-9.0.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/django-phonenumber-field/}
@@ -12,7 +12,7 @@ LICENSE=	mit
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools_scm>=3.4:../../devel/py-setuptools_scm
-DEPENDS+=	${PYPKGPREFIX}-django>=4.2:../../www/py-django
+DEPENDS+=	${PYPKGPREFIX}-django>=5.2:../../www/py-django
 # phonenumbers
 DEPENDS+=	${PYPKGPREFIX}-phonenumbers>=7.0.2:../../textproc/py-phonenumbers
 

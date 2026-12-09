@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/08/12 12:44:21 adam Exp $
+$NetBSD: distinfo,v 1.10 2026/12/09 10:34:05 adam Exp $
 
-BLAKE2s (django_phonenumber_field-8.5.0.tar.gz) = 34afab0fd3eb069d37b64d11c557226788cb2963bc0af178490bb291887e6384
-SHA512 (django_phonenumber_field-8.5.0.tar.gz) = 7c53a14357d6eae1e40c2af7a9ec640aefc38ad91b063301dda4e94e09789ac985acff04740b58508879ca1336213e6a18594d0569f2b86ef64626023dbf6e81
-Size (django_phonenumber_field-8.5.0.tar.gz) = 46311 bytes
+BLAKE2s (django_phonenumber_field-9.0.0.tar.gz) = 54bb1bc9a9c988dbb3e7abf07ff095df65766bc7482879367bebe36f7f3e94a7
+SHA512 (django_phonenumber_field-9.0.0.tar.gz) = f37a24778d38890d21c8062ad1770a7c82a4427839c258ef077a698bdb49c2d681a900385f3215e64224194fecfeefb6d0e11317f2b61fbd315cf233945709d6
+Size (django_phonenumber_field-9.0.0.tar.gz) = 46891 bytes
