@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/10/16 19:09:15 adam Exp $
+$NetBSD: distinfo,v 1.15 2026/12/09 07:52:18 adam Exp $
 
-BLAKE2s (jedi-0.20.1.tar.gz) = fef4fb664bc2013b12daac49c05a1438fac3b8f965a17c87aea2d9d5f2b4d164
-SHA512 (jedi-0.20.1.tar.gz) = 761f46e092f4f238562824e825d5a940af0d77ec0d4fec60103484743025e71fc3752d7f6d561895735f2e27f5c9bb477e9e80a79fb86de84a28650eb8693a52
-Size (jedi-0.20.1.tar.gz) = 3121738 bytes
+BLAKE2s (jedi-0.20.2.tar.gz) = 780f3a19abcf2990abfb3ab98c1e2e147cab585c2ad8b420501efb65d4409566
+SHA512 (jedi-0.20.2.tar.gz) = 1361a129e3984c9ae95bdaa7289ea13ed3cc969727b87a4ccdac77cfa828983f71edf854b6aaafef3636660342d413fd928bcd3456cca83936786ba95b1fe203
+Size (jedi-0.20.2.tar.gz) = 3128878 bytes

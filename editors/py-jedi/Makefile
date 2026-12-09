@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/10/16 19:09:15 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/09 07:52:18 adam Exp $
 
-DISTNAME=	jedi-0.20.1
+DISTNAME=	jedi-0.20.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	editors python
 MASTER_SITES=	${MASTER_SITE_PYPI:=j/jedi/}
@@ -13,7 +13,7 @@ LICENSE=	mit
 EXTRACT_USING=	bsdtar
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
-DEPENDS+=	${PYPKGPREFIX}-parso>=0.8.4:../../lang/py-parso
+DEPENDS+=	${PYPKGPREFIX}-parso>=0.8.7:../../lang/py-parso
 TEST_DEPENDS+=	${PYPKGPREFIX}-attrs>=0:../../devel/py-attrs
 TEST_DEPENDS+=	${PYPKGPREFIX}-colorama>=0:../../comms/py-colorama
 TEST_DEPENDS+=	${PYPKGPREFIX}-docopt>=0:../../devel/py-docopt
