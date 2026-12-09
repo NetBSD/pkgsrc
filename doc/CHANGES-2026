@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8883 2026/12/09 07:52:36 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8884 2026/12/09 08:02:25 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13114,3 +13114,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-xmltodict to 1.1.1 [adam 2026-12-09]
 	Updated lang/py-parso to 0.8.8 [adam 2026-12-09]
 	Updated editors/py-jedi to 0.20.2 [adam 2026-12-09]
+	Updated audio/fooyin to 0.16.0 [wiz 2026-12-09]
