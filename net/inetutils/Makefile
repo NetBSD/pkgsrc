@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.16 2026/12/09 13:48:32 nros Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/09 14:49:49 nros Exp $
 
 DISTNAME=	inetutils-2.8
 PKGREVISION=	2
@@ -45,6 +45,8 @@ PLIST.talk=		yes
 LN_CLIENT_LIST+=	talk
 LN_DAEMON_LIST+=	talkd
 .endif
+
+PRINT_PLIST_AWK+=	{ if (/talk/) $$0 = "$${PLIST.talk}" $$0 }
 
 post-install:
 .for f in ${LN_CLIENT_LIST}
