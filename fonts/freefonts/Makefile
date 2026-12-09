@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.16 2017/01/19 18:52:09 agc Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/09 17:31:18 wiz Exp $
 
 DISTNAME=	freefonts-0.10
 PKGREVISION=	3
@@ -9,23 +9,16 @@ MASTER_SITES+=	http://download.gimp.org/pub/gimp/fonts/
 MAINTAINER=	reed@reedmedia.net
 COMMENT=	Collection of 79 freely available fonts
 
-PKG_DESTDIR_SUPPORT=	destdir
-
-EXTRACT_ONLY=	# empty
 NO_CONFIGURE=	yes
 NO_BUILD=	yes
 
-USE_TOOLS+=	gzcat tar
-FONTS_DIRS.x11=	${PREFIX}/share/fonts/X11/freefont
-REQD_DIRS=	${PREFIX}/share/fonts/X11/freefont
+WRKSRC=		${WRKDIR}/freefont
 
-INSTALLATION_DIRS=	share/fonts/X11
+FONTS_DIRS.x11=	${PREFIX}/share/fonts/X11/freefont
+
+INSTALLATION_DIRS=	share/fonts/X11/freefont
 
 do-install:
-	${GZCAT} ${_DISTDIR}/${DISTNAME}${EXTRACT_SUFX} | \
-	    ${TAR} -xf - -C ${DESTDIR}${PREFIX}/share/fonts/X11
-	${CHMOD} ${SHAREMODE} ${DESTDIR}${PREFIX}/share/fonts/X11/freefont/*
-	${CHOWN} ${SHAREOWN}:${SHAREGRP} \
-		${DESTDIR}${PREFIX}/share/fonts/X11/freefont/*
+	${INSTALL_DATA} ${WRKSRC}/* ${DESTDIR}${PREFIX}/share/fonts/X11/freefont
 
 .include "../../mk/bsd.pkg.mk"
