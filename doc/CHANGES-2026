@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8887 2026/12/09 08:42:59 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8888 2026/12/09 09:09:14 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13121,3 +13121,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/go127 to 1.27.5 [bsiegert 2026-12-09]
 	Updated devel/py-poetry to 2.5.3 [adam 2026-12-09]
 	Updated textproc/py-sphinx-autodoc-typehints to 3.17.10 [adam 2026-12-09]
+	Updated devel/py-agate to 1.14.2 [adam 2026-12-09]
+	Updated databases/py-agate-dbf to 0.2.4 [adam 2026-12-09]
+	Updated databases/py-agate-excel to 0.4.3 [adam 2026-12-09]
+	Updated databases/py-agate-sql to 0.7.3 [adam 2026-12-09]
