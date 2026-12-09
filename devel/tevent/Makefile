@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.29 2026/11/30 07:48:55 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/09 08:06:29 wiz Exp $
 
 DISTNAME=	tevent-0.17.4
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	https://www.samba.org/ftp/tevent/
 

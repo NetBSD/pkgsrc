@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.229 2026/12/01 12:55:58 adam Exp $
+# $NetBSD: Makefile,v 1.230 2026/12/09 08:06:29 wiz Exp $
 
 # XXX: Fails to build when mit-krb5 is installed.
 DISTNAME=	samba-4.25.2
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	https://download.samba.org/pub/samba/stable/
 

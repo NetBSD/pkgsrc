@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.79 2026/11/11 11:52:41 wiz Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/09 08:06:28 wiz Exp $
 
 DISTNAME=	kio-extras-${KAPPSVER}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/internet/

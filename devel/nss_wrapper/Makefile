@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.2 2026/06/11 07:21:25 wiz Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/09 08:06:28 wiz Exp $
 
 DISTNAME=	nss_wrapper-1.1.16
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	devel
 MASTER_SITES=	https://ftp.samba.org/pub/cwrap/
 
