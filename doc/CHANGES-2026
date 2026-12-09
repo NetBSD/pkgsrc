@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8892 2026/12/09 11:45:08 pin Exp $
+$NetBSD: CHANGES-2026,v 1.8893 2026/12/09 11:46:11 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13130,3 +13130,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/py-Glances to 5.0.0 [fox 2026-12-09]
 	Updated devel/gitpane to 0.20.5 [pin 2026-12-09]
 	Updated net/ttl to 0.27.2 [pin 2026-12-09]
+	Updated sysutils/mirador to 1.22.5 [pin 2026-12-09]
