@@ -1,4 +1,4 @@
-# $NetBSD: perms,v 1.3 2007/07/12 19:41:46 jlam Exp $
+# $NetBSD: perms,v 1.4 2026/12/09 18:11:29 wiz Exp $
 #
 # Generate a +PERMS script that sets the special permissions on files
 # and directories used by the package.
@@ -47,7 +47,7 @@ while read file f_mode f_user f_group; do
 	"")	continue ;;
 	[!/]*)	file="${PKG_PREFIX}/$file" ;;
 	esac
-	${TEST} -f "$file" || continue
+	${TEST} -f "$file" || ${TEST} -d "$file"|| continue
 	filemsg=
 	case $f_mode/$f_user/$f_group in
 	//)
