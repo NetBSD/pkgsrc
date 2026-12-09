@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.62 2026/12/06 16:16:06 wiz Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/09 10:36:39 fox Exp $
 
-DISTNAME=	glances-4.5.10
+DISTNAME=	glances-5.0.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/g/G/}
 CATEGORIES=	sysutils python
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nicolargo/}
@@ -14,47 +14,29 @@ COMMENT=	Cross-platform curses-based monitoring tool
 LICENSE=	gnu-lgpl-v3
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
-DEPENDS+=	${PYPKGPREFIX}-defusedxml-[0-9]*:../../textproc/py-defusedxml
-DEPENDS+=	${PYPKGPREFIX}-packaging-[0-9]*:../../devel/py-packaging
-DEPENDS+=	${PYPKGPREFIX}-psutil>=5.6.7:../../sysutils/py-psutil
 DEPENDS+=	${PYPKGPREFIX}-jinja2>=3.1.6:../../textproc/py-jinja2
+DEPENDS+=	${PYPKGPREFIX}-psutil>=5.6.7:../../sysutils/py-psutil
+DEPENDS+=	${PYPKGPREFIX}-requests>=2.32.4:../../devel/py-requests
+DEPENDS+=	${PYPKGPREFIX}-shtab-[0-9]*:../../devel/py-shtab
 # optional
 DEPENDS+=	${PYPKGPREFIX}-orjson>=0:../../textproc/py-orjson
-TEST_DEPENDS+=	${PYPKGPREFIX}-requests-[0-9]*:../../devel/py-requests
-TEST_DEPENDS+=	${PYPKGPREFIX}-selenium-[0-9]*:../../www/py-selenium
-# DEPENDS for WebUI/RestFull API
+# Server mode, WebUI and RESTful API (glances -s/-w) are optional.
+TEST_DEPENDS+=	${PYPKGPREFIX}-JWT>=2.10.0:../../textproc/py-JWT
 TEST_DEPENDS+=	${PYPKGPREFIX}-fastapi>=0.82.0:../../www/py-fastapi
+TEST_DEPENDS+=	${PYPKGPREFIX}-msgpack>=1.2.3:../../devel/py-msgpack
+TEST_DEPENDS+=	${PYPKGPREFIX}-starlette>=0.49.1:../../www/py-starlette
 TEST_DEPENDS+=	${PYPKGPREFIX}-uvicorn-[0-9]*:../../www/py-uvicorn
+TEST_DEPENDS+=	${PYPKGPREFIX}-selenium-[0-9]*:../../www/py-selenium
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-asyncio-[0-9]*:../../devel/py-test-asyncio
 
 # for testing
 ALLOW_NETWORK_ACCESS=	yes
 TEST_ENV+=		PYTHONPATH=${WRKSRC}
-# chevron is not packaged
-SKIP_TESTS+=	test_actions_sanitize.py::TestActionsArgumentInjection
-SKIP_TESTS+=	test_actions_sanitize.py::TestActionsRunIntegration::test_run_sanitizes_pipe_in_mustache
-SKIP_TESTS+=	test_actions_sanitize.py::TestActionsRunIntegration::test_run_preserves_template_operators
-SKIP_TESTS+=	test_actions_sanitize.py::TestActionsRunIntegration::test_run_preserves_template_redirect
-SKIP_TESTS+=	test_actions_sanitize.py::TestActionsRunIntegration::test_run_preserves_template_chain
-SKIP_TESTS+=	test_actions_sanitize.py::TestActionsRunIntegration::test_run_sanitizes_cmdline_section
-# pySMART is not packaged
-SKIP_TESTS+=	test_plugin_smart.py::test_missing_smartctl_returns_no_device
-.include "../../mk/bsd.prefs.mk"
-.if ${OPSYS} != "Linux"
-# netlink is Linux only
-SKIP_TESTS+=	test_plugin_wifi_nl80211.py::test_station_signals_reads_associated_station_interfaces
-SKIP_TESTS+=	test_plugin_wifi_nl80211.py::test_station_without_signal_is_left_out
-SKIP_TESTS+=	test_plugin_wifi_nl80211.py::test_interface_vanishing_between_requests_is_skipped
-SKIP_TESTS+=	test_plugin_wifi_nl80211.py::test_other_station_errors_propagate
-SKIP_TESTS+=	test_plugin_wifi_nl80211.py::test_no_wireless_hardware_is_empty_not_unavailable
-.endif
-.if ${OPSYS} == "NetBSD" || ${OPSYS} == "OpenBSD"
-# psutil cannot count physical cores on these platforms and documents
-# cpu_count(logical=False) as always None there;
-SKIP_TESTS+=	test_plugin_load.py::TestLoadHelperFunctions::test_phys_core_returns_int
-.endif
+# orjson writes compact JSON, the test expects the spacing of stdlib json
+SKIP_TESTS+=		test_export_wave_b.py::test_kafka_sends_one_json_message_per_plugin_keyed_by_name
 TEST_ENV+=		PYTEST_ADDOPTS=${SKIP_TESTS:S,^,--deselect tests/,:Q}
-# as of 4.5.10
-# 1025 passed, 40 skipped, 22 deselected
+# as of 5.0.0
+# 4198 passed, 522 skipped, 1 deselected
 
 USE_LANGUAGES=	# none
 
@@ -66,13 +48,6 @@ SUBST_SED.prefix=	-e 's,share/man,${PKGMANDIR},'
 
 PY_RENAME_BINARIES+=	glances
 
-post-extract:
-	# Keep the prebuilt WebUI (public, templates), which the web server
-	# needs at startup; remove the nodejs sources it was built from.
-	cd ${WRKSRC}/glances/outputs && \
-	${MV} static static.orig && ${MKDIR} static && \
-	${MV} static.orig/public static.orig/templates static && \
-	${RM} -fr static.orig
 
 post-install:
 	cd ${DESTDIR}${PREFIX} && \
