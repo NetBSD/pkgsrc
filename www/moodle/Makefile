@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.114 2026/11/25 17:16:36 wiz Exp $
+# $NetBSD: Makefile,v 1.115 2026/12/09 21:58:40 wiz Exp $
 
 DISTNAME=	moodle-5.2.1
+PKGREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	https://download.moodle.org/download.php/stable500/ \
 		https://packaging.moodle.org/stable500/ \
@@ -28,7 +29,6 @@ EGDIR=			share/examples/moodle
 MOODLEDIR=		${PREFIX}/share/moodle
 MOODLEDATADIR=		${PREFIX}/moodledata
 
-PKG_DESTDIR_SUPPORT=	destdir
 INSTALLATION_DIRS=	${EGDIR} share/moodle
 
 .include "../../mk/bsd.prefs.mk"
@@ -79,10 +79,6 @@ do-install:
 	cd ${WRKSRC} && ${PAX} -rw . ${DESTDIR}${MOODLEDIR}/
 	${INSTALL_DATA} ${WRKDIR}/moodle.conf \
 		${DESTDIR}${PREFIX}/${EGDIR}/moodle.conf
-
-post-install:
-	${INSTALL_DATA_DIR} ${DESTDIR}${MOODLEDATADIR}
-	${CHOWN} ${APACHE_USER}:${APACHE_GROUP} ${DESTDIR}${MOODLEDATADIR}
 
 .include "../../lang/php/compat.mk"
 .include "../../mk/bsd.pkg.mk"
