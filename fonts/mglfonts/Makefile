@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.9 2020/01/18 23:31:05 rillig Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/09 15:52:52 wiz Exp $
 
 DISTNAME=	fontkit-nobdf
 PKGNAME=	mglfonts-0.1
@@ -13,8 +13,7 @@ WRKSRC=		${WRKDIR}/fontkit
 
 INSTALLATION_DIRS+=	bin lib
 
-#HF#DEPENDS= 	mgl>=0.1.9a:../../graphics/mgl
-
-#HF# .include "../../mk/bsd.prefs.mk"
+CFLAGS+=	-Wno-implicit-function-declaration
+CFLAGS+=	-Wno-implicit-int
 
 .include "../../mk/bsd.pkg.mk"
