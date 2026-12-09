@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.10 2025/02/08 03:44:46 taca Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/09 22:01:46 wiz Exp $
 
 DISTNAME=	mimp-h3-${MIMPVER}
 PKGNAME=	mimp-${MIMPVER}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	mail www
 #MASTER_SITES+=	ftp://ftp.horde.org/pub/mimp/
 
@@ -16,8 +16,6 @@ DEPENDS+=	imp>=4.2:../../mail/imp
 PHP_VERSIONS_ACCEPTED=	56
 
 USE_TOOLS+=	pax
-
-PKG_DESTDIR_SUPPORT=	destdir
 
 DOCDIR=		${PREFIX}/share/doc/mimp
 EGDIR=		${PREFIX}/share/examples/mimp
@@ -61,6 +59,8 @@ REPLACE.php.new=	${PREFIX}/bin/php
 REPLACE_FILES.php=	scripts/bounce_spam.php \
 			scripts/upgrades/convert_vfolders.php
 
+SPECIAL_PERMS+=		${MIMPDIR}/config ${APACHE_USER} ${REAL_ROOT_GROUP} 0750
+
 do-build:
 	${CP} ${FILESDIR}/mimp.conf.dist ${WRKSRC}/mimp.conf.dist
 	${CP} ${WRKSRC}/config/conf.xml ${WRKSRC}/config/conf.xml.dist
@@ -76,20 +76,17 @@ do-install:
 	${INSTALL_DATA} ${WRKSRC}/README ${DESTDIR}${DOCDIR}
 	${INSTALL_DATA} ${WRKSRC}/docs/* ${DESTDIR}${DOCDIR}
 .for d in ${PAXDIRS}
-		${INSTALL_DATA_DIR} ${DESTDIR}${MIMPDIR}/${d}
+	${INSTALL_DATA_DIR} ${DESTDIR}${MIMPDIR}/${d}
 .endfor
 .for d in ${PAXDIRS}
-		cd ${WRKSRC}/${d} && pax -rwpam . ${DESTDIR}${MIMPDIR}/${d}
+	cd ${WRKSRC}/${d} && pax -rwpam . ${DESTDIR}${MIMPDIR}/${d}
 .endfor
 	${INSTALL_DATA} ${WRKSRC}/config/*.dist ${DESTDIR}${MIMPDIR}/config
 	${INSTALL_DATA} ${WRKSRC}/*.php ${DESTDIR}${MIMPDIR}
-	${CHOWN} -R ${SHAREOWN}:${SHAREGRP} ${DESTDIR}${MIMPDIR}
 	${FIND} ${DESTDIR}${MIMPDIR} -type d -print | \
 	${XARGS} ${CHMOD} ${PKGDIRMODE}
 	${FIND} ${DESTDIR}${MIMPDIR} -type f -print | \
 	${XARGS} ${CHMOD} ${SHAREMODE}
-	${CHOWN} ${APACHE_USER}:${ROOT_GROUP} ${DESTDIR}${MIMPDIR}/config
-	${CHMOD} 0750 ${DESTDIR}${MIMPDIR}/config
 
 .include "../../lang/php/phpversion.mk"
 .include "../../mk/bsd.pkg.mk"
