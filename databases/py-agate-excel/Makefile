@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.7 2026/10/16 19:43:43 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/09 09:05:18 adam Exp $
 
-DISTNAME=	agate-excel-0.4.1
-PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
+DISTNAME=	agate_excel-0.4.3
+PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	databases python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/agate-excel/}
 
@@ -12,10 +11,11 @@ COMMENT=	EXCEL read/write support to agate
 LICENSE=	mit
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
-DEPENDS+=	${PYPKGPREFIX}-agate-[0-9]*:../../devel/py-agate
-DEPENDS+=	${PYPKGPREFIX}-olefile-[0-9]*:../../devel/py-olefile
-DEPENDS+=	${PYPKGPREFIX}-openpyxl-[0-9]*:../../textproc/py-openpyxl
-DEPENDS+=	${PYPKGPREFIX}-xlrd-[0-9]*:../../textproc/py-xlrd
+DEPENDS+=	${PYPKGPREFIX}-agate>=1.5.0:../../devel/py-agate
+DEPENDS+=	${PYPKGPREFIX}-olefile>=0:../../devel/py-olefile
+DEPENDS+=	${PYPKGPREFIX}-openpyxl>=2.3.0:../../textproc/py-openpyxl
+DEPENDS+=	${PYPKGPREFIX}-xlrd>=0.9.4:../../textproc/py-xlrd
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-cov>=0:../../devel/py-test-cov
 
 USE_LANGUAGES=	# none
 
