@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.69 2026/12/09 08:36:27 bsiegert Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/09 09:05:53 wiz Exp $
 
 DISTNAME=	nats-server-2.15.3
 PKGREVISION=	1
@@ -22,6 +22,8 @@ NATS_LOGDIR=		${VARBASE}/log/nats-server
 NATS_LOGFILE=		${NATS_LOGDIR}/nats-server.log
 
 CHECK_SSP_SKIP=		bin/nats-server
+
+.include "go-modules.mk"
 
 # Must be included before bsd.prefs.mk because of MKPIE_SUPPORTED.
 .include "../../lang/go/go-module.mk"
@@ -58,7 +60,5 @@ MAKE_DIRS_PERMS+=	${NATS_LOGDIR} ${NATS_USER} ${NATS_GROUP} 0700
 post-install:
 	${ECHO} "# Example config, see https://docs.nats.io/nats-server/configuration" > \
 		${DESTDIR}/${EGDIR}/nats-server.conf
-
-.include "go-modules.mk"
 
 .include "../../mk/bsd.pkg.mk"
