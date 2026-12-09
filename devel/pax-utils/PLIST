@@ -1,11 +1,11 @@
-@comment $NetBSD: PLIST,v 1.2 2022/07/31 17:10:15 fcambus Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/09 13:05:48 nros Exp $
 bin/dumpelf
 bin/lddtree
-bin/pspax
+${PLIST.notsvr4}bin/pspax
 bin/scanelf
 bin/scanmacho
 bin/symtree
 man/man1/dumpelf.1
-man/man1/pspax.1
+${PLIST.notsvr4}man/man1/pspax.1
 man/man1/scanelf.1
 man/man1/scanmacho.1

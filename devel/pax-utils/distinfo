@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.6 2023/01/31 14:44:50 fcambus Exp $
+$NetBSD: distinfo,v 1.7 2026/12/09 13:05:48 nros Exp $
 
 BLAKE2s (pax-utils-1.3.7.tar.xz) = a37734d7686a6747f7e435371f89e8f5bf05d6fb6fd9f4905974d887812b5bd0
 SHA512 (pax-utils-1.3.7.tar.xz) = f1b87a564573da838a02c4cc10e0d5f9754c3b004ecb172a6290b48a8179b30695ae556942457dfac3caf07b91dd56eb1d801475c35e9708e4d671aa507f9576
 Size (pax-utils-1.3.7.tar.xz) = 113740 bytes
-SHA1 (patch-porting.h) = 4967398b589a09f5e0a55dc09d690eebae1a926b
+SHA1 (patch-man_meson.build) = b6b04b5f9e9213f525cc89892f39cf8c593c9ba6
