@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8918 2026/12/09 21:24:36 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.8919 2026/12/09 21:29:07 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13158,3 +13158,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/majordomo to 1.94.5nb29 [wiz 2026-12-09]
 	Updated mail/ja-mh to 3.05nb2 [wiz 2026-12-09]
 	Updated textproc/dasel to 3.12.0 [drixter 2026-12-09]
+	Updated mail/imp to 4.3.11nb4 [wiz 2026-12-09]
