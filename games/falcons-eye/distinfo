@@ -1,10 +1,10 @@
-$NetBSD: distinfo,v 1.23 2021/10/26 10:43:56 nia Exp $
+$NetBSD: distinfo,v 1.24 2026/12/09 17:17:04 wiz Exp $
 
 BLAKE2s (falcons-eye-1.9.3-20050216-2/nethack_source_331_jtp_193.zip) = 91f95c960cdb7459d378f1fcf8d3ae044a6b46985c777df9e05662e9bb5bad89
 SHA512 (falcons-eye-1.9.3-20050216-2/nethack_source_331_jtp_193.zip) = 2355164d664e9f5cae8677fff8f4a0860ba6e315d12027c5edb8ff285a7eb76306026c005276b7787b44e902ac74ef449bf2622d7b308fd6eb425e4c30d503b8
 Size (falcons-eye-1.9.3-20050216-2/nethack_source_331_jtp_193.zip) = 8349587 bytes
 SHA1 (patch-aa) = e068ec41aa17aeb8746475ff33fdef3540a664de
-SHA1 (patch-ab) = b3c6a73755f6f6210d3b2540ce38e1ec8da17a00
+SHA1 (patch-ab) = b2b55168e3bc23f85f0ca3d6317c08c098ac439c
 SHA1 (patch-ac) = 3a88954c950854350938fbec1fef195baaacb2cf
 SHA1 (patch-ad) = dc8de40956abdea203814868c4344b7676dee82d
 SHA1 (patch-ae) = ed76945b95fe4f871cc05b95381dd379e009ff70
@@ -13,7 +13,7 @@ SHA1 (patch-ag) = 6aeae6bde079b9c9081f6e32523687010c9bc674
 SHA1 (patch-ah) = f7cd2d43bfa991e1b1d759db519bdaf1a48357bf
 SHA1 (patch-ai) = cff6d959169b71a0be6b17c685c15d07ea99310d
 SHA1 (patch-aj) = 6da139181fb328e8feeeb93db8f07f6259fddaf5
-SHA1 (patch-ba) = 7234aee5f989ad909b655e3a96a4ec1e4c3d91d1
+SHA1 (patch-ba) = a6def95852386f7263434a7a993e9b3fc669e327
 SHA1 (patch-bb) = 899a966ec39b749618cad9c6e420cfd865eb7d5e
 SHA1 (patch-bc) = ef228db9215e8c4d0e03a079ede1a7a195ecde58
 SHA1 (patch-bd) = 0a62f2805efb78cd071dc95a4c52e5fa167765cc
@@ -22,6 +22,6 @@ SHA1 (patch-bf) = b58009fe635389483c34b50afca6aba9cb75fc72
 SHA1 (patch-bh) = 65bf424d1e60b0ee9b9acc8b04359f2f4621e605
 SHA1 (patch-bi) = 6b3d0d1eca3a23c3086155c1da3c2965d7092d5f
 SHA1 (patch-bj) = 281f1d3b8d9eafe7fbe7ca729861d4bdccea5a41
-SHA1 (patch-bk) = f234c26a95d179c4723676c180db95f26c84bb49
+SHA1 (patch-bk) = 85c2d92dc60459b21ff94410341e24900f29ddff
 SHA1 (patch-win_jtp_jtp__gfl.c) = 0afe313b292c63706e95a8c31dbbab1136187d0d
 SHA1 (patch-win_jtp_winjtp.c) = c304d5ddbb585b5cbf5b8f8f63280ecf1329e99c

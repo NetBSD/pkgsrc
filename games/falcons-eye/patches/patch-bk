@@ -1,8 +1,18 @@
-$NetBSD: patch-bk,v 1.1 2005/02/17 21:05:08 reed Exp $
+$NetBSD: patch-bk,v 1.2 2026/12/09 17:17:04 wiz Exp $
 
---- sys/unix/Makefile.utl.orig	2001-06-24 18:57:24.000000000 -0700
+--- sys/unix/Makefile.utl.orig	2001-06-24 18:57:24.000000000 +0000
 +++ sys/unix/Makefile.utl
-@@ -97,8 +97,8 @@ LIBS =
+@@ -89,16 +89,16 @@
+ # flags for debugging:
+ # CFLAGS = -g -I../include
+ 
+-CFLAGS = -O -I../include
+-LFLAGS =
++CFLAGS += -O -I../include
++LFLAGS = $(LDFLAGS)
+ 
+ LIBS =
+  
  
  # yacc/lex programs to use to generate *_comp.h, *_lex.c, and *_yacc.c.
  # if, instead of yacc/lex you have bison/flex, comment/uncomment the following.

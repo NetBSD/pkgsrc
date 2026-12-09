@@ -1,6 +1,6 @@
-$NetBSD: patch-ab,v 1.4 2011/05/26 12:51:23 obache Exp $
+$NetBSD: patch-ab,v 1.5 2026/12/09 17:17:04 wiz Exp $
 
---- sys/unix/Makefile.top.orig	2001-06-24 09:57:24.000000000 +0000
+--- sys/unix/Makefile.top.orig	2001-06-24 18:57:24.000000000 +0000
 +++ sys/unix/Makefile.top
 @@ -14,19 +14,17 @@
  # MAKE = make
@@ -53,7 +53,7 @@ $NetBSD: patch-ab,v 1.4 2011/05/26 12:51:23 obache Exp $
  
  # ----------------------------------------------
  # Extra configuration for NetHack - Falcon's Eye
-@@ -119,9 +115,12 @@ JTPMANUALFILES = *.jpg *.html *.css
+@@ -119,9 +115,12 @@ $(GAME):
  $(GAME):
  	( cd src ; $(MAKE) )
  
@@ -67,7 +67,7 @@ $NetBSD: patch-ab,v 1.4 2011/05/26 12:51:23 obache Exp $
  Guidebook:
  	( cd doc ; $(MAKE) Guidebook )
  
-@@ -131,6 +130,9 @@ manpages:
+@@ -131,6 +130,9 @@ data:
  data:
  	( cd dat ; $(MAKE) data )
  
@@ -109,7 +109,7 @@ $NetBSD: patch-ab,v 1.4 2011/05/26 12:51:23 obache Exp $
  	cd $(JTPGRAPHICSDIR) ; $(CHOWN) $(GAMEUID) $(JTPGRAPHICSFILES) ; \
  	$(CHGRP) $(GAMEGRP) $(JTPGRAPHICSFILES) ; \
  	chmod $(FILEPERM) $(JTPGRAPHICSFILES) ; \
-@@ -280,19 +285,27 @@ install: $(GAME) $(VARDAT) dungeon spec_
+@@ -280,19 +285,27 @@ install: $(GAME) $(VARDAT) dungeon spec_levs
  # set up the directories
  # not all mkdirs have -p; those that don't will create a -p directory
  	-mkdir -p $(SHELLDIR)
@@ -134,10 +134,10 @@ $NetBSD: patch-ab,v 1.4 2011/05/26 12:51:23 obache Exp $
 +			chmod $(FILEPERM) perm )
 +	-mkdir -p $(PREFIX)/share/doc/$(GAME)
 +	cp doc/Guidebook.txt $(PREFIX)/share/doc/$(GAME)
-+	chown $(GAMEUID):$(GAMEGRP) $(PREFIX)/share/doc/$(GAME)/Guidebook.txt
++	${CHOWN} $(GAMEUID):$(GAMEGRP) $(PREFIX)/share/doc/$(GAME)/Guidebook.txt
 +	chmod $(FILEPERM) $(PREFIX)/share/doc/$(GAME)/Guidebook.txt
 +	cp util/recover $(PREFIX)/bin/recover-$(GAME)
-+	: chown 0:0 $(PREFIX)/bin/recover-$(GAME)
++	: ${CHOWN} 0:0 $(PREFIX)/bin/recover-$(GAME)
 +	chmod 755 $(PREFIX)/bin/recover-$(GAME)
 +
  # and a reminder
