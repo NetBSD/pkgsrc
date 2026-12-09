@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8893 2026/12/09 11:46:11 pin Exp $
+$NetBSD: CHANGES-2026,v 1.8894 2026/12/09 12:03:44 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13131,3 +13131,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/gitpane to 0.20.5 [pin 2026-12-09]
 	Updated net/ttl to 0.27.2 [pin 2026-12-09]
 	Updated sysutils/mirador to 1.22.5 [pin 2026-12-09]
+	Updated databases/py-sqlalchemy to 2.1.10 [adam 2026-12-09]
+	Updated www/py-uritools to 7.0.3 [adam 2026-12-09]
