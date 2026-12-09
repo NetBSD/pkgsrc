@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.33 2026/10/01 06:51:13 adam Exp $
+$NetBSD: distinfo,v 1.34 2026/12/09 08:36:16 adam Exp $
 
-BLAKE2s (uvloop-0.23.0.tar.gz) = 97422ae151fbb2b2b52f76a0314daa02d89014c9844d88ea66ea519114e25336
-SHA512 (uvloop-0.23.0.tar.gz) = a1a47675cc120d194e5b24d1ac0d92f78fd222a777363f9a1942ae950c23a2f286a18635b41195a8db3da52df34969c4f866a7c32fc53804d34adca990754038
-Size (uvloop-0.23.0.tar.gz) = 2559185 bytes
+BLAKE2s (uvloop-0.24.0.tar.gz) = 5cd6d6dd86121efdd6ea78abbfc54ecf36bde67fe1fa3a8de02dc67a826c7f99
+SHA512 (uvloop-0.24.0.tar.gz) = 6efc48f4e4787262c663172329dc6f649f4f094bf1e0a1f6ca769481ccae3f6ee803910db2eab1bf0d23638818b6d2a1a26572510a4863cf46794dff23e83b15
+Size (uvloop-0.24.0.tar.gz) = 2645068 bytes
 SHA1 (patch-setup.py) = e355723d96cd42bc9b8fdbe4164de5727d87de35
 SHA1 (patch-uvloop_loop.c) = 23e35e68c2cc1ab4c9ddedfe74b87f2d293d2f2b
