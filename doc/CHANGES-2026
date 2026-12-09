@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8919 2026/12/09 21:29:07 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8920 2026/12/09 21:46:08 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13159,3 +13159,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/ja-mh to 3.05nb2 [wiz 2026-12-09]
 	Updated textproc/dasel to 3.12.0 [drixter 2026-12-09]
 	Updated mail/imp to 4.3.11nb4 [wiz 2026-12-09]
+	Updated devel/rt-mysql to 2.0.15nb22 [wiz 2026-12-09]
