@@ -1,15 +1,13 @@
-# $NetBSD: Makefile,v 1.55 2026/11/11 11:52:26 wiz Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/09 19:18:07 wiz Exp $
 
 DISTNAME=	Renaissance-0.9.0
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	devel gnustep
 #MASTER_SITES=	http://www.gnustep.it/Renaissance/Download/
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 #HOMEPAGE=	http://www.gnustep.it/Renaissance/
 COMMENT=	Structured GNUstep user interface development framework
-
-PKG_DESTDIR_SUPPORT=	destdir
 
 USE_LANGUAGES=	objc
 

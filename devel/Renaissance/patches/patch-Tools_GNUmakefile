@@ -1,0 +1,15 @@
+$NetBSD: patch-Tools_GNUmakefile,v 1.1 2026/12/09 19:18:07 wiz Exp $
+
+--- Tools/GNUmakefile.orig	2026-12-09 19:14:37.330980954 +0000
++++ Tools/GNUmakefile
+@@ -36,8 +36,8 @@ ifeq ($(FOUNDATION_LIB),gnu)
+      -I../Source
+   ADDITIONAL_LIB_DIRS += -L../Source/obj
+ 
+-  GSMarkupBrowser_GUI_LIBS += -lRenaissance
+-  GSMarkupLocalizableStrings_GUI_LIBS += -lRenaissance
++  GSMarkupBrowser_GUI_LIBS += -lRenaissance -lobjc
++  GSMarkupLocalizableStrings_GUI_LIBS += -lRenaissance -lobjc
+ else
+ 
+   # Renaissance must be installed inside /Library/Frameworks on OSX
