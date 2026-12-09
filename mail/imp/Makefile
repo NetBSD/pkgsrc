@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.69 2025/02/08 03:44:46 taca Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/09 21:28:59 wiz Exp $
 
 DISTNAME=	imp-h3-${IMPVER}
 PKGNAME=	imp-${IMPVER}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	mail www
 #MASTER_SITES+=	ftp://ftp.horde.org/pub/imp/
 
@@ -21,8 +21,6 @@ DEPENDS+=	${PHP_PKG_PREFIX}-pear-Mail_mimeDecode-[0-9]*:../../mail/pear-Mail_mim
 PHP_VERSIONS_ACCEPTED=	56
 
 USE_TOOLS+=	pax
-
-PKG_DESTDIR_SUPPORT=	destdir
 
 .include "../../mk/bsd.prefs.mk"
 
@@ -82,6 +80,8 @@ REPLACE.php.new=	${PREFIX}/bin/php
 REPLACE_FILES.php=	scripts/bounce_spam.php \
 			scripts/upgrades/convert_vfolders.php
 
+SPECIAL_PERMS+=	${IMPDIR}/config ${APACHE_USER} ${REAL_ROOT_GROUP} 0750
+
 .include "options.mk"
 
 do-build:
@@ -99,20 +99,17 @@ do-install:
 	${INSTALL_DATA} ${WRKSRC}/README ${DESTDIR}${DOCDIR}
 	${INSTALL_DATA} ${WRKSRC}/docs/* ${DESTDIR}${DOCDIR}
 .for d in ${PAXDIRS}
-		${INSTALL_DATA_DIR} ${DESTDIR}${IMPDIR}/${d}
+	${INSTALL_DATA_DIR} ${DESTDIR}${IMPDIR}/${d}
 .endfor
 .for d in ${PAXDIRS}
-		cd ${WRKSRC}/${d} && ${PAX} -rwpam . ${DESTDIR}${IMPDIR}/${d}
+	cd ${WRKSRC}/${d} && ${PAX} -rwpam . ${DESTDIR}${IMPDIR}/${d}
 .endfor
 	${INSTALL_DATA} ${WRKSRC}/config/*.dist ${DESTDIR}${IMPDIR}/config
 	${INSTALL_DATA} ${WRKSRC}/*.php ${DESTDIR}${IMPDIR}
-	${CHOWN} -R ${SHAREOWN}:${SHAREGRP} ${DESTDIR}${IMPDIR}
 	${FIND} ${DESTDIR}${IMPDIR} -type d -print | \
 	${XARGS} ${CHMOD} ${PKGDIRMODE}
 	${FIND} ${DESTDIR}${IMPDIR} -type f -print | \
 	${XARGS} ${CHMOD} ${SHAREMODE}
-	${CHOWN} ${APACHE_USER}:${ROOT_GROUP} ${DESTDIR}${IMPDIR}/config
-	${CHMOD} 0750 ${DESTDIR}${IMPDIR}/config
 
 .include "../../lang/php/phpversion.mk"
 .include "../../mk/bsd.pkg.mk"
