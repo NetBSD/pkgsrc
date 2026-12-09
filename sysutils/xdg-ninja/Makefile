@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1 2025/03/06 18:55:00 wiz Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/09 17:59:52 nros Exp $
 
 DISTNAME=	xdg-ninja-0.2.0.2
 CATEGORIES=	sysutils
@@ -15,8 +15,5 @@ DEPENDS+=	jq-[0-9]*:../../devel/jq
 
 USE_LANGUAGES=	# none
 REPLACE_SH=	xdg-ninja.sh
-
-post-install:
-	${MV} ${DESTDIR}${PREFIX}/share/man ${DESTDIR}${PREFIX}/${PKGMANDIR}
 
 .include "../../mk/bsd.pkg.mk"
