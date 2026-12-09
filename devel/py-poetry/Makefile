@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.39 2026/11/25 08:50:02 adam Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/09 08:40:48 adam Exp $
 
-DISTNAME=	poetry-2.5.2
+DISTNAME=	poetry-2.5.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/poetry/}

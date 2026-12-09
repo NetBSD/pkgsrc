@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.27 2026/11/25 08:50:02 adam Exp $
+$NetBSD: distinfo,v 1.28 2026/12/09 08:40:48 adam Exp $
 
-BLAKE2s (poetry-2.5.2.tar.gz) = d9477bf0cbdafb82e90929aebcf7b98ba992f7de29a3541c3192feefb3c7f56e
-SHA512 (poetry-2.5.2.tar.gz) = 535b5e3ec80f25e44ab8b528109255da2fd45930b4ef784b9be56a1c7cd4103a1c0bd7dc313ea98efe012f97cab728108fdee852ffbfd2361c3d741e16d419f2
-Size (poetry-2.5.2.tar.gz) = 3324724 bytes
+BLAKE2s (poetry-2.5.3.tar.gz) = f195b39f015b840850cbf8d37d39b8d963a207266e13b33705a4f10362dfa730
+SHA512 (poetry-2.5.3.tar.gz) = fda37036a7691a3d0dc2b1a18b74377950005bd9ca411f497062121242796eedcfece51c2cf73c68512c7beb1f86472d1371c8cfd30e9c817b1e4c95932192db
+Size (poetry-2.5.3.tar.gz) = 3326029 bytes
