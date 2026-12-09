@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.186 2026/12/06 14:26:45 wiz Exp $
+# $NetBSD: Makefile,v 1.187 2026/12/09 15:37:19 wiz Exp $
 
-DISTNAME=	gnupg-2.5.24
+DISTNAME=	gnupg-2.5.25
 PKGNAME=	${DISTNAME:S/gnupg-/gnupg2-/}
-PKGREVISION=	3
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GNUPG:=gnupg/}
 EXTRACT_SUFX=	.tar.bz2
