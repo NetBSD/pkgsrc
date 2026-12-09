@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8922 2026/12/09 21:53:33 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8923 2026/12/09 21:57:02 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13162,3 +13162,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/rt-mysql to 2.0.15nb22 [wiz 2026-12-09]
 	Updated devel/rt-pgsql to 2.0.15nb12 [wiz 2026-12-09]
 	Updated mail/turba to 2.3.6nb14 [wiz 2026-12-09]
+	Updated mail/ingo to 1.2.6nb4 [wiz 2026-12-09]
