@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/09/03 09:24:23 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/09 10:28:17 adam Exp $
 
-DISTNAME=	django_debug_toolbar-8.0.0
+DISTNAME=	django_debug_toolbar-9.0.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/django-debug-toolbar/}

@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.11 2026/09/03 09:24:23 adam Exp $
+@comment $NetBSD: PLIST,v 1.12 2026/12/09 10:28:17 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -179,12 +179,16 @@ ${PYSITELIB}/debug_toolbar/panels/versions.py
 ${PYSITELIB}/debug_toolbar/panels/versions.pyc
 ${PYSITELIB}/debug_toolbar/panels/versions.pyo
 ${PYSITELIB}/debug_toolbar/py.typed
+${PYSITELIB}/debug_toolbar/recording.py
+${PYSITELIB}/debug_toolbar/recording.pyc
+${PYSITELIB}/debug_toolbar/recording.pyo
 ${PYSITELIB}/debug_toolbar/sanitize.py
 ${PYSITELIB}/debug_toolbar/sanitize.pyc
 ${PYSITELIB}/debug_toolbar/sanitize.pyo
 ${PYSITELIB}/debug_toolbar/settings.py
 ${PYSITELIB}/debug_toolbar/settings.pyc
 ${PYSITELIB}/debug_toolbar/settings.pyo
+${PYSITELIB}/debug_toolbar/static/debug_toolbar/css/fonts.css
 ${PYSITELIB}/debug_toolbar/static/debug_toolbar/css/print.css
 ${PYSITELIB}/debug_toolbar/static/debug_toolbar/css/toolbar.css
 ${PYSITELIB}/debug_toolbar/static/debug_toolbar/fonts/Alef-Bold.ttf
