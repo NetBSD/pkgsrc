@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.15 2026/09/26 07:02:59 wiz Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/09 13:48:32 nros Exp $
 
 DISTNAME=	inetutils-2.8
 PKGREVISION=	2
@@ -33,13 +33,25 @@ TEST_TARGET=		check
 
 AUTO_MKDIRS=		yes
 
+LN_CLIENT_LIST=		dnsdomainname ftp hostname ifconfig logger ping ping6 \
+			rcp rexec rlogin rsh telnet tftp traceroute whois
+
+LN_DAEMON_LIST=		ftpd inetd rexecd rlogind rshd syslogd telnetd tftpd uucpd
+
+
+PLIST_VARS+=		talk
+.if exists(/usr/include/protocols/talkd.h)
+PLIST.talk=		yes
+LN_CLIENT_LIST+=	talk
+LN_DAEMON_LIST+=	talkd
+.endif
+
 post-install:
-.for f in dnsdomainname ftp hostname ifconfig logger ping ping6 \
-	rcp rexec rlogin rsh talk telnet tftp traceroute whois
+.for f in ${LN_CLIENT_LIST}
 	${LN} -sf ${PREFIX}/bin/g${f} ${DESTDIR}${PREFIX}/${PKGGNUDIR}bin/${f}
 	${LN} -sf ${PREFIX}/${PKGMANDIR}/man1/g${f}.1 ${DESTDIR}${PREFIX}/${PKGGNUDIR}${PKGMANDIR}/man1/${f}.1
 .endfor
-.for f in ftpd inetd rexecd rlogind rshd syslogd talkd telnetd tftpd uucpd
+.for f in ${LN_DAEMON_LIST}
 	${LN} -sf ${PREFIX}/libexec/g${f} ${DESTDIR}${PREFIX}/${PKGGNUDIR}libexec/${f}
 	${LN} -sf ${PREFIX}/${PKGMANDIR}/man8/g${f}.8 ${DESTDIR}${PREFIX}/${PKGGNUDIR}${PKGMANDIR}/man8/${f}.8
 .endfor
