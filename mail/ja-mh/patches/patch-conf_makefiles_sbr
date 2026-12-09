@@ -1,0 +1,30 @@
+$NetBSD: patch-conf_makefiles_sbr,v 1.1 2026/12/09 20:58:10 wiz Exp $
+
+--- conf/makefiles/sbr.orig	2001-05-30 14:53:34.000000000 +0000
++++ conf/makefiles/sbr
+@@ -10,13 +10,13 @@ CPP	=	@(MHCPP)
+ CC	=	@(MHCOMPILER)
+ CPP	=	@(MHCPP)
+ @BEGIN: OPTIM
+-CFLAGS	=	$(OPTIONS)
++CFLAGS	+=	$(OPTIONS)
+ @END: OPTIM
+ @BEGIN: DEBUG
+-CFLAGS	=	     $(OPTIONS)
++CFLAGS	+=	     $(OPTIONS)
+ @END: DEBUG
+ LINT	=	lint
+-LFLAGS	=	-bhu $(OPTIONS)
++LFLAGS	=	-bhu $(OPTIONS) $(LDFLAGS)
+ LLIBS	=
+ 
+ 
+@@ -155,7 +155,7 @@ libmh.so:	$(OFILES)
+ 		(cd shared; ld -Bshareable -o ../$@ $(OFILES))
+ @END: FBSDSHLIB
+ @BEGIN: GELFSHLIB
+-		(cd shared; cc -shared -o ../$@ -Wl,-soname,$@.$(SLIBVER) $(OFILES))
++		(cd shared; cc $(LDFLAGS) -shared -o ../$@ -Wl,-soname,$@.$(SLIBVER) $(OFILES))
+ @END: GELFSHLIB
+ 		-@rm -f $@.$(SLIBVER)
+ 		ln $@ $@.$(SLIBVER)

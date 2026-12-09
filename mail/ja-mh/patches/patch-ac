@@ -1,4 +1,4 @@
-$NetBSD: patch-ac,v 1.5 2012/09/24 16:12:15 taca Exp $
+$NetBSD: patch-ac,v 1.6 2026/12/09 20:58:10 wiz Exp $
 
 * Add Dragonfly sport.
 * Care for ELF shared library.
@@ -26,7 +26,7 @@ $NetBSD: patch-ac,v 1.5 2012/09/24 16:12:15 taca Exp $
        echo __ELF__ | $CC -E - | grep -q __ELF__ || sharedlib=gnuelf
        slflags="-fpic"
        slibdir=$libdir
-@@ -3797,6 +3789,12 @@ then
+@@ -3797,6 +3789,12 @@ fi
    fi
  fi
  
@@ -39,7 +39,7 @@ $NetBSD: patch-ac,v 1.5 2012/09/24 16:12:15 taca Exp $
  if test "$ac_cv_func_lockf" = yes -a x"$BSD44" = x
  then
    LOCKF=LOCKF
-@@ -4410,6 +4408,7 @@ s%@mailspool@%$mailspool%g
+@@ -4410,6 +4408,7 @@ s%@SETMG@%$SETMG%g
  s%@mailgroup@%$mailgroup%g
  s%@DBMPWD@%$DBMPWD%g
  s%@SETMG@%$SETMG%g

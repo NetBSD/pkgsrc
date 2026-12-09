@@ -1,10 +1,10 @@
-$NetBSD: patch-ao,v 1.5 2013/03/28 21:31:25 joerg Exp $
+$NetBSD: patch-ao,v 1.6 2026/12/09 20:58:10 wiz Exp $
 
 * Don't declare errno but include <errno.h>.
 
 --- zotnet/mts/lock.c.orig	2001-04-03 07:22:46.000000000 +0000
 +++ zotnet/mts/lock.c
-@@ -77,10 +77,7 @@ static char ident[] = "@(#)$Id: lock.c,v
+@@ -77,10 +77,7 @@ static char ident[] = "@(#)$Id: lock.c,v 2.19 1993/08/
  #define	FLOCK		/* LOCKF will override this, if defined */
  #endif
  
@@ -15,21 +15,22 @@ $NetBSD: patch-ao,v 1.5 2013/03/28 21:31:25 joerg Exp $
  
  #ifdef	LOCKONLY
  #ifndef	MMDFONLY
-@@ -103,7 +100,13 @@ char *lockname_from_fd();
+@@ -103,8 +100,14 @@ static int	b_lkopen(), lockit(), f_lkopen();
  #endif /* MAILLOCK */
  
  static int	b_lkopen(), lockit(), f_lkopen();
 -static		lockname(), timerON(), timerOFF();
 +static		lockname(), timerOFF();
-+
+ 
 +#ifdef LIBLOCKFILE
 +static void timerON (char  *lock, int fd, int ltype);
 +#else
 +static void timerON (char *lock, int fd);
 +#endif
- 
++
  time_t	time ();
  char   *mktemp ();
+ 
 @@ -620,13 +623,10 @@ int	sig;
  /*  */
  
