@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.299 2026/11/30 12:21:34 wiz Exp $
+# $NetBSD: Makefile,v 1.300 2026/12/09 22:18:23 wiz Exp $
 
 .include "license.mk"
 .include "Makefile.common"
 
-PKGREVISION=	3
+PKGREVISION=	4
 
 COMMENT=	Practical Extraction and Report Language
 

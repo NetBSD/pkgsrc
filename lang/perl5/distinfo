@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.204 2026/11/30 12:21:34 wiz Exp $
+$NetBSD: distinfo,v 1.205 2026/12/09 22:18:23 wiz Exp $
 
 BLAKE2s (54cf3d44cbbedd17d774e9a37921963e8fd5d0cb.patch) = f8a0372f796accd11793695d12641d2d1395848f198d54e6900447a3d941fe48
 SHA512 (54cf3d44cbbedd17d774e9a37921963e8fd5d0cb.patch) = 01fef2dfaf3bfd4b9403e92aeb9e93b8e74264cd4cb6478db1e83d7761859fd477c5ff91d9e177f7b940252f7a8b1ab0457da23c23edea81e6d71e7b213af3a2
@@ -11,6 +11,7 @@ SHA512 (perl-5.44.0.tar.gz) = 99116b2c08186d7d20352473152da9c0a0dc5ba24f1cade995
 Size (perl-5.44.0.tar.gz) = 21265451 bytes
 SHA1 (patch-Configure) = 7e04b70aefcb66399679582a2f2e95306cf1e47b
 SHA1 (patch-Makefile.SH) = 0ac10d14a36c5f78611776413fed14413f50046e
+SHA1 (patch-cpan_CPAN-Meta-YAML_lib_CPAN_Meta_YAML.pm) = cddc67b120765ba0e6922c1ec8fe0b43b256c1f4
 SHA1 (patch-cpan_ExtUtils-MakeMaker_lib_ExtUtils_MM__BeOS.pm) = 79e5aeccfa272ca5ec08bffc616d8053ae90ac51
 SHA1 (patch-cpan_ExtUtils-MakeMaker_lib_ExtUtils_MM__Unix.pm) = 996556f221eb0c75c316315462bf6cea6746e030
 SHA1 (patch-cpan_ExtUtils-MakeMaker_t_MM__BeOS.t) = 9b0e7ab85fdab4887b1754599a8879bd7d9f36cc
