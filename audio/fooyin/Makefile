@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/11/11 18:37:43 hauke Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/09 08:02:12 wiz Exp $
 
-DISTNAME=	fooyin-0.15.1
+DISTNAME=	fooyin-0.16.0
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fooyin/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
