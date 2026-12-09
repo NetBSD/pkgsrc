@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2026/05/03 14:53:23 wiz Exp $
+$NetBSD: distinfo,v 1.23 2026/12/09 07:51:37 adam Exp $
 
-BLAKE2s (parso-0.8.7.tar.gz) = e509179b112e369139f890351d77b8452ed0d9481ad7b17f2cc4a57b195f505b
-SHA512 (parso-0.8.7.tar.gz) = 3509f75bfa2407867f1d9b1895440586bcbda67daaa2c60faa11323560e216041878abd22e14932ce0227a953f93e2a484fd5f4fb39300ba5a3c244d3dced7b4
-Size (parso-0.8.7.tar.gz) = 401824 bytes
+BLAKE2s (parso-0.8.8.tar.gz) = bc5ecf40e28877ce5d96539b5d664df31a19217dd1c7a00d078a19cccb6764be
+SHA512 (parso-0.8.8.tar.gz) = d86834d269b41614999dc14eb769b1a5ce24e6732941c1f530e568b76965e4528f272f9d6a4107eb7c3a8517f7b98d9753d4aba8ccc4e8503ab15852cdfa36f5
+Size (parso-0.8.8.tar.gz) = 402136 bytes
