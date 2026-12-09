@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.56 2025/02/08 03:44:48 taca Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/09 21:53:24 wiz Exp $
 
 DISTNAME=	turba-h3-${TURBAVER}
 PKGNAME=	turba-${TURBAVER}
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	mail www
 #MASTER_SITES+=	ftp://ftp.horde.org/pub/turba/
 
@@ -14,8 +14,6 @@ LICENSE=	apache-1.1
 DEPENDS+=	horde>=3.3.7:../../www/horde
 
 PHP_VERSIONS_ACCEPTED=	56 # due to php-mysql via horde
-
-PKG_DESTDIR_SUPPORT=	destdir
 
 .include "../../mk/bsd.prefs.mk"
 
@@ -29,7 +27,7 @@ USE_TOOLS+=	pax perl:run
 
 MESSAGE_SUBST+=	TURBADIR=${TURBADIR:Q}
 MESSAGE_SUBST+=	PKG_SYSCONFDIR=${PKG_SYSCONFDIR:Q}
-REPLACE_PERL+=	${WRKSRC}/scripts/ldap/addou.pl
+REPLACE_PERL+=	scripts/ldap/addou.pl
 
 PKG_SYSCONFSUBDIR?=	httpd
 
@@ -68,6 +66,8 @@ CONF_FILES_PERMS+=	${TURBADIR}/config/prefs.php.dist \
 			${TURBADIR}/config/prefs.php \
 			${APACHE_USER} ${REAL_ROOT_GROUP} 0440
 
+SPECIAL_PERMS+=		${TURBADIR}/config ${APACHE_USER} ${REAL_ROOT_GROUP} 0750
+
 .include "options.mk"
 
 do-build:
@@ -88,24 +88,21 @@ do-install:
 	${INSTALL_DATA} ${WRKSRC}/docs/RELEASE_NOTES ${DESTDIR}${DOCDIR}
 	${INSTALL_DATA} ${WRKSRC}/docs/UPGRADING ${DESTDIR}${DOCDIR}
 
-.	for d in ${PAXDIRS}
-		${INSTALL_DATA_DIR} ${DESTDIR}${TURBADIR}/${d:Q}
-.	endfor
+.for d in ${PAXDIRS}
+	${INSTALL_DATA_DIR} ${DESTDIR}${TURBADIR}/${d:Q}
+.endfor
 
-.	for d in ${PAXDIRS}
-		cd ${WRKSRC}/${d:Q} && ${PAX} -rwpma . \
-			${DESTDIR}${TURBADIR}/${d:Q}
-.	endfor
+.for d in ${PAXDIRS}
+	cd ${WRKSRC}/${d:Q} && ${PAX} -rwpma . \
+		${DESTDIR}${TURBADIR}/${d:Q}
+.endfor
 
 	${INSTALL_DATA} ${WRKSRC}/config/*.dist ${DESTDIR}${TURBADIR}/config
 	${INSTALL_DATA} ${WRKSRC}/*.php ${DESTDIR}${TURBADIR}
-	${CHOWN} -R ${SHAREOWN}:${SHAREGRP} ${DESTDIR}${TURBADIR}
 	${FIND} ${DESTDIR}${TURBADIR} -type d -print | \
 	${XARGS} ${CHMOD} ${PKGDIRMODE}
 	${FIND} ${DESTDIR}${TURBADIR} -type f -print | \
 	${XARGS} ${CHMOD} ${SHAREMODE}
-	${CHOWN} ${APACHE_USER}:${SHAREGRP} ${DESTDIR}${TURBADIR}/config
-	${CHMOD} 0750 ${DESTDIR}${TURBADIR}/config
 
 .include "../../lang/php/phpversion.mk"
 .include "../../mk/bsd.pkg.mk"
