@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.45 2026/12/09 19:11:15 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/09 20:18:52 wiz Exp $
 
 DISTNAME=		xisp-2.7p4
 PKGREVISION=		9
@@ -18,6 +18,8 @@ MAKE_ENV+=		VARBASE=${VARBASE:Q}
 MAKE_ENV+=		INSTALL=${TOOLS_PATH.install:Q}
 MESSAGE_SUBST+=		DIALER_GROUP=${DIALER_GROUP}
 # XXX TODO: maybe do MODEM_DEV also?
+
+BUILD_TARGET=		all xisp.1
 
 INSTALLATION_DIRS+=	bin libexec ${PKGMANDIR}/man1 share/doc/xisp share/examples/xisp/peers
 
