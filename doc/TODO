@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28554 2026/12/09 15:20:56 wiz Exp $
+$NetBSD: TODO,v 1.28555 2026/12/09 20:11:21 wiz Exp $
 
 Suggested new packages
 ======================
@@ -446,6 +446,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o apache-cassandra2-2.2.19
 	o apache-tomcat85-8.5.65
 	o apache-tomcat9-9.0.45
+	o apache24-2.4.72
 	o apollo-1.7
 	o ardour-9.8
 	o argtable-2.9
