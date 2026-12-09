@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8886 2026/12/09 08:41:27 bsiegert Exp $
+$NetBSD: CHANGES-2026,v 1.8887 2026/12/09 08:42:59 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13119,3 +13119,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-uvloop to 0.24.0 [adam 2026-12-09]
 	Updated lang/go126 to 1.26.12 [bsiegert 2026-12-09]
 	Updated lang/go127 to 1.27.5 [bsiegert 2026-12-09]
+	Updated devel/py-poetry to 2.5.3 [adam 2026-12-09]
+	Updated textproc/py-sphinx-autodoc-typehints to 3.17.10 [adam 2026-12-09]
