@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.12 2019/11/04 21:12:55 rillig Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/09 17:39:42 wiz Exp $
 
 DISTNAME=	msu-1.09
+PKGREVISION=	1
 CATEGORIES=	security
 MASTER_SITES=	http://msu.googlecode.com/files/
 EXTRACT_SUFX=	.tbz
@@ -11,6 +12,12 @@ COMMENT=	Mini passwordless su
 
 MAKE_ENV+=	SYSCONFDIR=${PKG_SYSCONFDIR:Q}
 
-PKG_DESTDIR_SUPPORT=	destdir
+INSTALLATION_DIRS=	bin ${PKGMANDIR}/man8
+
+SPECIAL_PERMS+=	bin/msu ${REAL_ROOT_USER} ${REAL_ROOT_GROUP} 04555
+
+do-install:
+	${INSTALL_PROGRAM} ${WRKSRC}/msu ${DESTDIR}${PREFIX}/bin
+	${INSTALL_DATA} ${WRKSRC}/msu.8 ${DESTDIR}${PREFIX}/${PKGMANDIR}/man8
 
 .include "../../mk/bsd.pkg.mk"
