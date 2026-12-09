@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/12/03 14:37:55 adam Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/09 06:45:47 adam Exp $
 
-DISTNAME=	pnpm-12.26.0
+DISTNAME=	pnpm-12.28.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=pnpm/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -21,7 +21,7 @@ CARGO_ARGS=	build --release --bin pnpm ${DEFAULT_CARGO_ARGS}
 
 CARGO_GITHUB_CRATES+=	pnpm dashmap 4401b5c0b2626266dd5d5a9202677bca8b53e57a
 CARGO_GITHUB_CRATES+=	pnpm libsql ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4
-CARGO_GITHUB_CRATES+=	pnpm node-semver-rs 3d74d6b7f4de1de2006cf2f7663aac09de65b1f6
+CARGO_GITHUB_CRATES+=	pnpm node-semver-rs d7e467fbdc3af8127ab208809a66c3946cb5d7af
 
 # Required to generate cas-loader.mjs.inc.
 ENHANCED_RESOLVE_VER=	5.26.0
