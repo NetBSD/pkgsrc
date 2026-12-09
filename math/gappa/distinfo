@@ -1,5 +1,7 @@
-$NetBSD: distinfo,v 1.6 2026/01/09 20:30:29 alnsn Exp $
+$NetBSD: distinfo,v 1.7 2026/12/09 21:02:18 nros Exp $
 
 BLAKE2s (gappa-1.6.1.tar.gz) = 9708c7407e7b01a52e532e41142cc425db97a13f52231c91a87c310c0dd1eea4
 SHA512 (gappa-1.6.1.tar.gz) = d2178369f667db76a1ca993fb134b51cf671b9d8bd43cf2af06f11fc7e6111e16d409aeb8123329f0a76548529e9b953876daab4fff091e2548378e3ea70068c
 Size (gappa-1.6.1.tar.gz) = 400078 bytes
+SHA1 (patch-configure) = ac01cabc08471bebfd63ddd7c2252d32f64c585e
+SHA1 (patch-configure.in) = e711b7755871e11f7c7c0fad3bc80da0af0efc6e

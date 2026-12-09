@@ -1,0 +1,15 @@
+$NetBSD: patch-configure,v 1.1 2026/12/09 21:02:18 nros Exp $
+
+* add pkgsrc flags, makes it possible to add libs like socket and nsl
+
+--- configure.orig	2026-12-09 21:32:33.861261405 +0000
++++ configure
+@@ -6105,7 +6105,7 @@ See \`config.log' for more details" "$LI
+ 	REMAKE=./remake.exe
+ 	;;
+ *)
+-	$CXX_FOR_BUILD -Wall -O2 -o remake remake.cpp
++	$CXX_FOR_BUILD -Wall -O2 $CXXFLAGS $LDFLAGS -o remake remake.cpp
+ 	if test $? != 0; then { { printf "%s\n" "$as_me:${as_lineno-$LINENO}: error: in \`$ac_pwd':" >&5
+ printf "%s\n" "$as_me: error: in \`$ac_pwd':" >&2;}
+ as_fn_error $? "failed
