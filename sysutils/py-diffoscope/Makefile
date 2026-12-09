@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.29 2025/04/14 07:57:34 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/09 14:12:05 wiz Exp $
 
-DISTNAME=	diffoscope-294
+DISTNAME=	diffoscope-341
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	sysutils python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/diffoscope/}
@@ -16,17 +16,20 @@ DEPENDS+=	${PYPKGPREFIX}-magic-[0-9]*:../../sysutils/py-magic
 # comparators
 DEPENDS+=	${PYPKGPREFIX}-defusedxml-[0-9]*:../../textproc/py-defusedxml
 DEPENDS+=	${PYPKGPREFIX}-tlsh-[0-9]*:../../devel/py-tlsh
-# ???
-DEPENDS+=	colordiff-[0-9]*:../../devel/colordiff
-# for xxd
-DEPENDS+=	vim-[0-9]*:../../editors/vim
+# xxd
+DEPENDS+=	vim-share>=0:../../editors/vim-share
 
 USE_LANGUAGES=	c  # for tests
 USE_TOOLS+=	bzip2:run gtar:run xz:run
 
-post-install:
-	cd ${DESTDIR}${PREFIX}/bin && \
-	${MV} diffoscope diffoscope-${PYVERSSUFFIX} || ${TRUE}
+TEST_ENV+=	OPENSSL_CONF=${WRKDIR}/openssl.cnf
+
+# as of 341:
+# 2 failed, 590 passed, 208 skipped, 3 errors
+pre-test:
+	${TOUCH} ${WRKDIR}/openssl.cnf
+
+PY_RENAME_BINARIES=	diffoscope
 
 .include "../../lang/python/batteries-included.mk"
 .include "../../lang/python/wheel.mk"

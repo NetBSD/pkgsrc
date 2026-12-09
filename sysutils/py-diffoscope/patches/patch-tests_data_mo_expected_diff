@@ -1,0 +1,23 @@
+$NetBSD: patch-tests_data_mo_expected_diff,v 1.1 2026/12/09 14:12:05 wiz Exp $
+
+Sent upstream, but can't be applied as-is since it breaks GNU diff:
+https://salsa.debian.org/reproducible-builds/diffoscope/-/work_items/436
+
+The unified diff hunk alignment for ambiguous blank-line context differs
+between GNU diff and the NetBSD base diff(1). Regenerate the expected
+output with the NetBSD diff(1) so the test passes here.
+
+--- tests/data/mo_expected_diff.orig	
++++ tests/data/mo_expected_diff
+@@ -11,9 +11,9 @@
+  "MIME-Version: 1.0\n"
+  "Content-Type: text/plain; charset=UTF-8\n"
+  "Content-Transfer-Encoding: 8bit\n"
+- 
+++
+ +msgid "Another string"
+ +msgstr "Another string"
+-+
++ 
+  msgid "String"
+  msgstr "String"

@@ -1,5 +1,7 @@
-$NetBSD: distinfo,v 1.22 2025/04/14 07:57:34 adam Exp $
+$NetBSD: distinfo,v 1.23 2026/12/09 14:12:05 wiz Exp $
 
-BLAKE2s (diffoscope-294.tar.gz) = a610cd0e4709360371cb98010452b682a06b629a36e5558bbe46067cbbb005cc
-SHA512 (diffoscope-294.tar.gz) = 28574bcb5bada16b30d11f58b7da99e1001a025748777a348a1f615bf7e4c2038090eac680395bb94048c33dfa89230f5fddf797b0672582f90bbf95c8fa4cfe
-Size (diffoscope-294.tar.gz) = 3180863 bytes
+BLAKE2s (diffoscope-341.tar.gz) = 13a2728fb919e3160c25c1a98b8c83e5f464959de675b38a7d35efd73ce3d4e2
+SHA512 (diffoscope-341.tar.gz) = 53e7c200678370f993896aeeb7b98c2b003777e6fbea5c67daa787dfd5d33b5f06e90a597c17e710b2f210a10cf2c86fe19f51a8833c3ed2aaf347770b97f74b
+Size (diffoscope-341.tar.gz) = 3217059 bytes
+SHA1 (patch-diffoscope_comparators_gzip.py) = ec4192aa93ff953fc956bae7f1a8bbd0fccfca4a
+SHA1 (patch-tests_data_mo_expected_diff) = df9ea5a22cb20521b298daf4a5586c8869c0e0c0

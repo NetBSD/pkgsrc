@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.13 2025/04/14 07:57:34 adam Exp $
+@comment $NetBSD: PLIST,v 1.14 2026/12/09 14:12:05 wiz Exp $
 bin/diffoscope-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -150,6 +150,9 @@ ${PYSITELIB}/diffoscope/comparators/lz4.pyo
 ${PYSITELIB}/diffoscope/comparators/lzip.py
 ${PYSITELIB}/diffoscope/comparators/lzip.pyc
 ${PYSITELIB}/diffoscope/comparators/lzip.pyo
+${PYSITELIB}/diffoscope/comparators/lzma.py
+${PYSITELIB}/diffoscope/comparators/lzma.pyc
+${PYSITELIB}/diffoscope/comparators/lzma.pyo
 ${PYSITELIB}/diffoscope/comparators/macho.py
 ${PYSITELIB}/diffoscope/comparators/macho.pyc
 ${PYSITELIB}/diffoscope/comparators/macho.pyo
@@ -159,6 +162,9 @@ ${PYSITELIB}/diffoscope/comparators/missing_file.pyo
 ${PYSITELIB}/diffoscope/comparators/mono.py
 ${PYSITELIB}/diffoscope/comparators/mono.pyc
 ${PYSITELIB}/diffoscope/comparators/mono.pyo
+${PYSITELIB}/diffoscope/comparators/nar.py
+${PYSITELIB}/diffoscope/comparators/nar.pyc
+${PYSITELIB}/diffoscope/comparators/nar.pyo
 ${PYSITELIB}/diffoscope/comparators/ocaml.py
 ${PYSITELIB}/diffoscope/comparators/ocaml.pyc
 ${PYSITELIB}/diffoscope/comparators/ocaml.pyo
@@ -379,6 +385,7 @@ ${PYSITELIB}/diffoscope/readers/utils.py
 ${PYSITELIB}/diffoscope/readers/utils.pyc
 ${PYSITELIB}/diffoscope/readers/utils.pyo
 ${PYSITELIB}/diffoscope/scripts/extract-vmlinux
+${PYSITELIB}/diffoscope/scripts/restore-nar.scm
 ${PYSITELIB}/diffoscope/tempfiles.py
 ${PYSITELIB}/diffoscope/tempfiles.pyc
 ${PYSITELIB}/diffoscope/tempfiles.pyo
