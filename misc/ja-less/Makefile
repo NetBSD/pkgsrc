@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.17 2026/08/03 13:12:30 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/09 15:54:24 wiz Exp $
 
 DISTNAME=	less-382
 PKGNAME=	ja-${DISTNAME}.262.03
-CATEGORIES=	japanese misc
+CATEGORIES=	misc japanese
 MASTER_SITES=	${MASTER_SITE_GNU:=less/}
 
 PATCH_SITES=		http://ryo-on.users.sourceforge.net/distrib/ja-less/
@@ -21,6 +21,9 @@ COMMENT=	Less + zcat + ISO-2022 + UTF-8 - a pager similar to more and pg
 GNU_CONFIGURE=	yes
 
 CONFIGURE_ARGS+=	--sysconfdir=${PKG_SYSCONFDIR:Q}
+
+CFLAGS+=	-Wno-implicit-function-declaration
+CFLAGS+=	-Wno-implicit-int
 
 SUBST_CLASSES+=		cfgdir
 SUBST_STAGE.cfgdir=	post-configure
