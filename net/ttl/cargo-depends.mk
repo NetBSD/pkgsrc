@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.11 2026/12/05 09:06:35 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.12 2026/12/09 11:44:49 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aho-corasick-1.1.4
@@ -291,7 +291,7 @@ CARGO_CRATE_DEPENDS+=	semver-1.0.28
 CARGO_CRATE_DEPENDS+=	serde-1.0.229
 CARGO_CRATE_DEPENDS+=	serde_core-1.0.229
 CARGO_CRATE_DEPENDS+=	serde_derive-1.0.229
-CARGO_CRATE_DEPENDS+=	serde_json-1.0.154
+CARGO_CRATE_DEPENDS+=	serde_json-1.0.157
 CARGO_CRATE_DEPENDS+=	serde_spanned-1.1.3
 CARGO_CRATE_DEPENDS+=	serde_urlencoded-0.7.1
 CARGO_CRATE_DEPENDS+=	sha2-0.10.9
