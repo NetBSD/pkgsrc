@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.28 2026/11/11 11:56:17 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/09 15:21:13 wiz Exp $
 
-PKGREVISION= 1
 .include "../../www/curl/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/curl/libcurl-gnutls/}
