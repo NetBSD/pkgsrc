@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8924 2026/12/09 21:58:50 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8925 2026/12/09 22:01:58 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13164,3 +13164,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/turba to 2.3.6nb14 [wiz 2026-12-09]
 	Updated mail/ingo to 1.2.6nb4 [wiz 2026-12-09]
 	Updated www/moodle to 5.2.1nb1 [wiz 2026-12-09]
+	Updated mail/mimp to 1.1.4nb4 [wiz 2026-12-09]
