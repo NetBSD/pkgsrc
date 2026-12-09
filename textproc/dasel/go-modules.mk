@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.6 2026/06/28 11:07:02 drixter Exp $
+# $NetBSD: go-modules.mk,v 1.7 2026/12/09 21:24:14 drixter Exp $
 
 GO_MODULE_FILES+=	github.com/agext/levenshtein/@v/v1.2.1.mod
 GO_MODULE_FILES+=	github.com/agext/levenshtein/@v/v1.2.1.zip
@@ -32,8 +32,8 @@ GO_MODULE_FILES+=	github.com/clipperhouse/uax29/v2/@v/v2.5.0.mod
 GO_MODULE_FILES+=	github.com/clipperhouse/uax29/v2/@v/v2.5.0.zip
 GO_MODULE_FILES+=	github.com/erikgeiser/coninput/@v/v0.0.0-20211004153227-1c3628e74d0f.mod
 GO_MODULE_FILES+=	github.com/erikgeiser/coninput/@v/v0.0.0-20211004153227-1c3628e74d0f.zip
-GO_MODULE_FILES+=	github.com/goccy/go-json/@v/v0.10.6.mod
-GO_MODULE_FILES+=	github.com/goccy/go-json/@v/v0.10.6.zip
+GO_MODULE_FILES+=	github.com/goccy/go-json/@v/v0.12.0.mod
+GO_MODULE_FILES+=	github.com/goccy/go-json/@v/v0.12.0.zip
 GO_MODULE_FILES+=	github.com/google/go-cmp/@v/v0.7.0.mod
 GO_MODULE_FILES+=	github.com/google/go-cmp/@v/v0.7.0.zip
 GO_MODULE_FILES+=	github.com/hashicorp/hcl/v2/@v/v2.24.0.mod
@@ -54,8 +54,8 @@ GO_MODULE_FILES+=	github.com/muesli/cancelreader/@v/v0.2.2.mod
 GO_MODULE_FILES+=	github.com/muesli/cancelreader/@v/v0.2.2.zip
 GO_MODULE_FILES+=	github.com/muesli/termenv/@v/v0.16.0.mod
 GO_MODULE_FILES+=	github.com/muesli/termenv/@v/v0.16.0.zip
-GO_MODULE_FILES+=	github.com/pelletier/go-toml/v2/@v/v2.2.5-0.20250826075308-a0e846496753.mod
-GO_MODULE_FILES+=	github.com/pelletier/go-toml/v2/@v/v2.2.5-0.20250826075308-a0e846496753.zip
+GO_MODULE_FILES+=	github.com/pelletier/go-toml/v2/@v/v2.4.3.mod
+GO_MODULE_FILES+=	github.com/pelletier/go-toml/v2/@v/v2.4.3.zip
 GO_MODULE_FILES+=	github.com/rivo/uniseg/@v/v0.4.7.mod
 GO_MODULE_FILES+=	github.com/rivo/uniseg/@v/v0.4.7.zip
 GO_MODULE_FILES+=	github.com/stretchr/testify/@v/v1.11.1.mod
@@ -64,8 +64,8 @@ GO_MODULE_FILES+=	github.com/xo/terminfo/@v/v0.0.0-20220910002029-abceb7e1c41e.m
 GO_MODULE_FILES+=	github.com/xo/terminfo/@v/v0.0.0-20220910002029-abceb7e1c41e.zip
 GO_MODULE_FILES+=	github.com/zclconf/go-cty/@v/v1.17.0.mod
 GO_MODULE_FILES+=	github.com/zclconf/go-cty/@v/v1.17.0.zip
-GO_MODULE_FILES+=	go.yaml.in/yaml/v4/@v/v4.0.0-rc.3.mod
-GO_MODULE_FILES+=	go.yaml.in/yaml/v4/@v/v4.0.0-rc.3.zip
+GO_MODULE_FILES+=	go.yaml.in/yaml/v4/@v/v4.0.0-rc.7.mod
+GO_MODULE_FILES+=	go.yaml.in/yaml/v4/@v/v4.0.0-rc.7.zip
 GO_MODULE_FILES+=	golang.org/x/mod/@v/v0.26.0.mod
 GO_MODULE_FILES+=	golang.org/x/mod/@v/v0.26.0.zip
 GO_MODULE_FILES+=	golang.org/x/sync/@v/v0.16.0.mod

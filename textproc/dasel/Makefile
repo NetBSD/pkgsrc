@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.40 2026/12/09 08:36:38 bsiegert Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/09 21:24:14 drixter Exp $
 
-DISTNAME=	dasel-3.11.2
-PKGREVISION=	9
+DISTNAME=	dasel-3.12.0
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=TomWright/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
