@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8910 2026/12/09 17:41:38 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8911 2026/12/09 17:45:40 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13150,3 +13150,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/dgd to 1.2.0.4nb2 [wiz 2026-12-09]
 	Updated security/msu to 1.09nb1 [wiz 2026-12-09]
 	Updated security/msudir to 0.15nb1 [wiz 2026-12-09]
+	Updated devel/gyp to 0.1pre20240206nb2 [wiz 2026-12-09]
