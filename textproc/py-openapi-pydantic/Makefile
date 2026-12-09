@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.3 2026/12/08 16:52:30 adam Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/09 17:47:25 wiz Exp $
 
 DISTNAME=	openapi_pydantic-0.6.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
@@ -10,7 +10,7 @@ HOMEPAGE=	https://github.com/mike-oakley/openapi-pydantic
 COMMENT=	Pydantic OpenAPI schema implementation
 LICENSE=	mit
 
-TOOL_DEPENDS+=	${PYPKGPREFIX}-poetry-core>=2.2.1:../../devel/py-poetry-core
+TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=0:../../devel/py-hatchling
 DEPENDS+=	${PYPKGPREFIX}-pydantic>=1.8:../../devel/py-pydantic
 TEST_DEPENDS+=	${PYPKGPREFIX}-openapi-spec-validator>=0.8.3:../../textproc/py-openapi-spec-validator
 
