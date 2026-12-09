@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.30 2025/02/08 03:44:46 taca Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/09 21:51:29 wiz Exp $
 
 DISTNAME=	ingo-h3-${INGOVER}
 PKGNAME=	ingo-${INGOVER}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	mail www
 #MASTER_SITES+=	ftp://ftp.horde.org/pub/ingo/
 
@@ -14,7 +14,6 @@ LICENSE=	apache-1.1
 DEPENDS+=	horde>=3.2:../../www/horde
 
 PHP_VERSIONS_ACCEPTED=	56
-PKG_DESTDIR_SUPPORT=	destdir
 
 .include "../../mk/bsd.prefs.mk"
 
@@ -61,6 +60,8 @@ CONF_FILES_PERMS+=	${INGODIR}/config/prefs.php.dist \
 			${INGODIR}/config/prefs.php \
 			${APACHE_USER} ${REAL_ROOT_GROUP} 0440
 
+SPECIAL_PERMS+=		${INGODIR}/config ${APACHE_USER} ${SHAREGRP} 0750
+
 .include "options.mk"
 
 do-build:
@@ -79,20 +80,17 @@ do-install:
 	${INSTALL_DATA} ${WRKSRC}/docs/RELEASE_NOTES ${DESTDIR}${DOCDIR}
 	${INSTALL_DATA} ${WRKSRC}/docs/UPGRADING ${DESTDIR}${DOCDIR}
 .for d in ${PAXDIRS}
-		${INSTALL_DATA_DIR} ${DESTDIR}${INGODIR}/${d:Q}
+	${INSTALL_DATA_DIR} ${DESTDIR}${INGODIR}/${d:Q}
 .endfor
 .for d in ${PAXDIRS}
-		cd ${WRKSRC}/${d:Q} && ${PAX} -rwpma . ${DESTDIR}${INGODIR}/${d:Q}
+	cd ${WRKSRC}/${d:Q} && ${PAX} -rwpma . ${DESTDIR}${INGODIR}/${d:Q}
 .endfor
 	${INSTALL_DATA} ${WRKSRC}/config/*.dist ${DESTDIR}${INGODIR}/config
 	${INSTALL_DATA} ${WRKSRC}/*.php ${DESTDIR}${INGODIR}
-	${CHOWN} -R ${SHAREOWN}:${SHAREGRP} ${DESTDIR}${INGODIR}
 	${FIND} ${DESTDIR}${INGODIR} -type d -print | \
 	${XARGS} ${CHMOD} ${PKGDIRMODE}
 	${FIND} ${DESTDIR}${INGODIR} -type f -print | \
 	${XARGS} ${CHMOD} ${SHAREMODE}
-	${CHOWN} ${APACHE_USER}:${SHAREGRP} ${DESTDIR}${INGODIR}/config
-	${CHMOD} 0750 ${DESTDIR}${INGODIR}/config
 
 .include "../../lang/php/phpversion.mk"
 .include "../../mk/bsd.pkg.mk"
