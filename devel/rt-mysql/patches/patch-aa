@@ -1,6 +1,6 @@
-$NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
+$NetBSD: patch-aa,v 1.3 2026/12/09 21:45:58 wiz Exp $
 
---- Makefile.orig	Fri Oct  4 19:48:46 2002
+--- Makefile.orig	2002-10-04 18:48:46.000000000 +0000
 +++ Makefile
 @@ -2,7 +2,7 @@
  # RT is Copyright 1996-2002 Jesse Vincent <jesse@bestpractical.com>
@@ -11,7 +11,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  RT_VERSION_MAJOR	=	2
  RT_VERSION_MINOR	=	0
-@@ -15,7 +15,7 @@ TAG 	   =	rt-$(RT_VERSION_MAJOR)-$(RT_VE
+@@ -15,7 +15,7 @@ BRANCH			=	HEAD
  BRANCH			=	HEAD
  
  # This is the group that all of the installed files will be chgrp'ed to.
@@ -29,7 +29,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  # The rest of these paths are all configurable, but you probably don't want to 
  # put them elsewhere
-@@ -49,6 +49,7 @@ RT_LIB_PATH		=	$(RT_PATH)/lib
+@@ -49,6 +49,7 @@ RT_BIN_PATH		=	$(RT_PATH)/bin
  RT_ETC_PATH		=	$(RT_PATH)/etc
  RT_CONFIG_PATH		=	$(RT_ETC_PATH)
  RT_BIN_PATH		=	$(RT_PATH)/bin
@@ -37,7 +37,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  RT_MAN_PATH		=	$(RT_PATH)/man
  MASON_HTML_PATH		=	$(RT_PATH)/WebRT/html
  
-@@ -60,10 +61,10 @@ MASON_LOCAL_HTML_PATH	=	$(RT_PATH)/local
+@@ -60,10 +61,10 @@ MASON_LOCAL_HTML_PATH	=	$(RT_PATH)/local/WebRT/html
  
  # RT needs to be able to write to MASON_DATA_PATH and MASON_SESSION_PATH
  # RT will create and chown these directories. Don't just set them to /tmp
@@ -51,7 +51,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  # RT_READABLE_DIR_MODE is the mode of directories that are generally meant
  # to be accessable
-@@ -79,17 +80,22 @@ RT_MODPERL_HANDLER	=	$(RT_BIN_PATH)/webm
+@@ -79,17 +80,22 @@ RT_MODPERL_HANDLER	=	$(RT_BIN_PATH)/webmux.pl
  
  # RT_FASTCGI_HANDLER is the mason handler script for FastCGI
  # THIS HANDLER IS NOT CURRENTLY SUPPORTED
@@ -79,7 +79,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  # }}}
  
-@@ -101,13 +107,13 @@ RT_MAILGATE_BIN		=	$(RT_BIN_PATH)/rt-mai
+@@ -101,13 +107,13 @@ RT_MAILGATE_BIN		=	$(RT_BIN_PATH)/rt-mailgate
  # "Pg" is known to work
  # "Oracle" is in the early stages of working.
  
@@ -176,7 +176,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  nondestruct: fixperms
  
-@@ -213,8 +219,8 @@ fixdeps:
+@@ -213,65 +219,49 @@ fixdeps:
  
  
  
@@ -187,7 +187,14 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  fixperms:
  	# Make the libraries readable
-@@ -229,40 +235,54 @@ fixperms:
+ 	chmod -R $(RT_READABLE_DIR_MODE) $(DESTDIR)/$(RT_PATH)
+-	chown -R $(LIBS_OWNER) $(DESTDIR)/$(RT_LIB_PATH)
+-	chgrp -R $(LIBS_GROUP) $(DESTDIR)/$(RT_LIB_PATH)
+ 
+-	chown -R $(BIN_OWNER) $(DESTDIR)/$(RT_BIN_PATH)
+-	chgrp -R $(RTGROUP) $(DESTDIR)/$(RT_BIN_PATH)
+ 
+ 
  	chmod $(RT_READABLE_DIR_MODE) $(DESTDIR)/$(RT_BIN_PATH)
  	chmod $(RT_READABLE_DIR_MODE) $(DESTDIR)/$(RT_BIN_PATH)	
  
@@ -197,55 +204,42 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  	#TODO: the config file should probably be able to have its
  	# owner set seperately from the binaries.
- 	chown -R $(BIN_OWNER) $(DESTDIR)/$(RT_ETC_PATH)
- 	chgrp -R $(RTGROUP) $(DESTDIR)/$(RT_ETC_PATH)
+-	chown -R $(BIN_OWNER) $(DESTDIR)/$(RT_ETC_PATH)
+-	chgrp -R $(RTGROUP) $(DESTDIR)/$(RT_ETC_PATH)
  
 -	chmod 0550 $(DESTDIR)/$(RT_CONFIG)
 +	chmod 0550 $(DESTDIR)/$(RT_CONFIG).default
  
  	# Make the interfaces executable and setgid rt
- 	chown $(BIN_OWNER) $(DESTDIR)/$(RT_MAILGATE_BIN) \
- 			$(DESTDIR)/$(RT_FASTCGI_HANDLER) \
- 			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER) \
- 			$(DESTDIR)/$(RT_CLI_BIN) \
+-	chown $(BIN_OWNER) $(DESTDIR)/$(RT_MAILGATE_BIN) \
+-			$(DESTDIR)/$(RT_FASTCGI_HANDLER) \
+-			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER) \
+-			$(DESTDIR)/$(RT_CLI_BIN) \
 -			$(DESTDIR)/$(RT_CLI_ADMIN_BIN)
-+			$(DESTDIR)/$(RT_CLI_ADMIN_BIN) \
-+			$(DESTDIR)/$(RT_MAILGATE_BIN_WRAPPER) \
-+			$(DESTDIR)/$(RT_FASTCGI_HANDLER_WRAPPER) \
-+			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER_WRAPPER) \
-+			$(DESTDIR)/$(RT_CLI_BIN_WRAPPER) \
-+			$(DESTDIR)/$(RT_CLI_ADMIN_BIN_WRAPPER)
  
- 	chgrp $(RTGROUP) $(DESTDIR)/$(RT_MAILGATE_BIN) \
- 			$(DESTDIR)/$(RT_FASTCGI_HANDLER) \
- 			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER) \
- 			$(DESTDIR)/$(RT_CLI_BIN) \
+-	chgrp $(RTGROUP) $(DESTDIR)/$(RT_MAILGATE_BIN) \
+-			$(DESTDIR)/$(RT_FASTCGI_HANDLER) \
+-			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER) \
+-			$(DESTDIR)/$(RT_CLI_BIN) \
 -			$(DESTDIR)/$(RT_CLI_ADMIN_BIN)
-+			$(DESTDIR)/$(RT_CLI_ADMIN_BIN) \
-+			$(DESTDIR)/$(RT_MAILGATE_BIN_WRAPPER) \
-+			$(DESTDIR)/$(RT_FASTCGI_HANDLER_WRAPPER) \
-+			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER_WRAPPER) \
-+			$(DESTDIR)/$(RT_CLI_BIN_WRAPPER) \
-+			$(DESTDIR)/$(RT_CLI_ADMIN_BIN_WRAPPER)
- 
+-
  	chmod 0755  	$(DESTDIR)/$(RT_MAILGATE_BIN) \
  			$(DESTDIR)/$(RT_FASTCGI_HANDLER) \
  			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER) \
  			$(DESTDIR)/$(RT_CLI_BIN) \
 -			$(DESTDIR)/$(RT_CLI_ADMIN_BIN)
--
--	chmod g+s 	$(DESTDIR)/$(RT_MAILGATE_BIN) \
--			$(DESTDIR)/$(RT_FASTCGI_HANDLER) \
--			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER) \
--			$(DESTDIR)/$(RT_CLI_BIN) \
--			$(DESTDIR)/$(RT_CLI_ADMIN_BIN)
 +			$(DESTDIR)/$(RT_CLI_ADMIN_BIN) \
 +			$(DESTDIR)/$(RT_MAILGATE_BIN_WRAPPER) \
 +			$(DESTDIR)/$(RT_FASTCGI_HANDLER_WRAPPER) \
 +			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER_WRAPPER) \
 +			$(DESTDIR)/$(RT_CLI_BIN_WRAPPER) \
 +			$(DESTDIR)/$(RT_CLI_ADMIN_BIN_WRAPPER)
-+
+ 
+-	chmod g+s 	$(DESTDIR)/$(RT_MAILGATE_BIN) \
+-			$(DESTDIR)/$(RT_FASTCGI_HANDLER) \
+-			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER) \
+-			$(DESTDIR)/$(RT_CLI_BIN) \
+-			$(DESTDIR)/$(RT_CLI_ADMIN_BIN)
 +	chmod u+s 	$(DESTDIR)/$(RT_MAILGATE_BIN_WRAPPER) \
 +			$(DESTDIR)/$(RT_FASTCGI_HANDLER_WRAPPER) \
 +			$(DESTDIR)/$(RT_SPEEDYCGI_HANDLER_WRAPPER) \
@@ -254,15 +248,17 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  	# Make the web ui readable by all. 
  	chmod -R  u+rwX,go-w,go+rX 	$(DESTDIR)/$(MASON_HTML_PATH) \
-@@ -272,6 +292,7 @@ fixperms:
- 	chgrp -R $(LIBS_GROUP) 	$(DESTDIR)/$(MASON_HTML_PATH) \
- 				$(DESTDIR)/$(MASON_LOCAL_HTML_PATH)
+ 					$(DESTDIR)/$(MASON_LOCAL_HTML_PATH)
+-	chown -R $(LIBS_OWNER) 	$(DESTDIR)/$(MASON_HTML_PATH) \
+-				$(DESTDIR)/$(MASON_LOCAL_HTML_PATH)
+-	chgrp -R $(LIBS_GROUP) 	$(DESTDIR)/$(MASON_HTML_PATH) \
+-				$(DESTDIR)/$(MASON_LOCAL_HTML_PATH)
  
 +XXX-fixperms:					# post pkg install
  	# Make the web ui's data dir writable
  	chmod 0770  	$(DESTDIR)/$(MASON_DATA_PATH) \
  			$(DESTDIR)/$(MASON_SESSION_PATH)
-@@ -281,25 +302,33 @@ fixperms:
+@@ -281,25 +271,30 @@ dirs:
  				$(DESTDIR)/$(MASON_SESSION_PATH)
  dirs:
  	mkdir -p $(DESTDIR)/$(RT_BIN_PATH)
@@ -277,9 +273,9 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  libs-install: 
  	[ -d $(DESTDIR)/$(RT_LIB_PATH) ] || mkdir $(DESTDIR)/$(RT_LIB_PATH)
- 	chown -R $(LIBS_OWNER) $(DESTDIR)/$(RT_LIB_PATH)
- 	chgrp -R $(LIBS_GROUP) $(DESTDIR)/$(RT_LIB_PATH)
- 	chmod -R $(RT_READABLE_DIR_MODE) $(DESTDIR)/$(RT_LIB_PATH)
+-	chown -R $(LIBS_OWNER) $(DESTDIR)/$(RT_LIB_PATH)
+-	chgrp -R $(LIBS_GROUP) $(DESTDIR)/$(RT_LIB_PATH)
+-	chmod -R $(RT_READABLE_DIR_MODE) $(DESTDIR)/$(RT_LIB_PATH)
 +
 +perl-build:
  	( cd ./lib; \
@@ -298,7 +294,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  	    make install \
  			   INSTALLSITEMAN1DIR=$(RT_MAN_PATH)/man1 \
  			   INSTALLSITEMAN3DIR=$(RT_MAN_PATH)/man3 \
-@@ -322,13 +351,16 @@ initialize.mysql: createdb acls initdb.r
+@@ -322,13 +317,16 @@ acls:
  initialize.Oracle: acls initdb.rtuser
  
  acls:
@@ -322,7 +318,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  	bin/initacls.$(DB_TYPE) '$(DB_HOME)' '$(DB_HOST)' '$(DB_PORT)' '$(DB_DBA)' '$(DB_DBA_PASSWORD)' '$(DB_DATABASE)' '$(DESTDIR)/$(RT_ETC_PATH)/acl.$(DB_TYPE)' 
  
  
-@@ -338,21 +370,35 @@ dropdb: 
+@@ -338,21 +336,35 @@ createdb: 
  
  
  createdb: 
@@ -359,7 +355,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  bin-install:
  	cp -p ./bin/webmux.pl $(DESTDIR)/$(RT_MODPERL_HANDLER)
-@@ -361,6 +407,11 @@ bin-install:
+@@ -361,6 +373,11 @@ bin-install:
  	cp -p ./bin/rt $(DESTDIR)/$(RT_CLI_BIN)
  	cp -p ./bin/mason_handler.fcgi $(DESTDIR)/$(RT_FASTCGI_HANDLER)
  	cp -p ./bin/mason_handler.scgi $(DESTDIR)/$(RT_SPEEDYCGI_HANDLER)
@@ -371,7 +367,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  
  	$(PERL) -p -i -e "s'!!RT_PATH!!'"$(RT_PATH)"'g;\
  				s'!!PERL!!'"$(PERL)"'g;\
-@@ -379,7 +430,7 @@ config-replace:
+@@ -379,7 +396,7 @@ config-replace:
  	-[ -f $(DESTDIR)/$(RT_CONFIG) ] && \
  		mv $(DESTDIR)/$(RT_CONFIG) $(DESTDIR)/$(RT_CONFIG).old && \
  	 	chmod 000 $(DESTDIR)/$(RT_CONFIG).old
@@ -380,7 +376,7 @@ $NetBSD: patch-aa,v 1.2 2004/02/04 22:19:10 abs Exp $
  	$(PERL) -p -i -e "\
  	s'!!DB_TYPE!!'"$(DB_TYPE)"'g;\
  	s'!!DB_HOST!!'"$(DB_HOST)"'g;\
-@@ -393,7 +444,7 @@ config-replace:
+@@ -393,7 +410,7 @@ config-replace:
  	s'!!MASON_DATA_PATH!!'"$(MASON_DATA_PATH)"'g;\
  	s'!!RT_LOG_PATH!!'"$(RT_LOG_PATH)"'g;\
  	s'!!RT_VERSION!!'"$(RT_VERSION)"'g;\

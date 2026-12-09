@@ -1,4 +1,4 @@
-# $NetBSD: Makefile.common,v 1.26 2026/11/25 17:16:30 wiz Exp $
+# $NetBSD: Makefile.common,v 1.27 2026/12/09 21:45:58 wiz Exp $
 # used by devel/rt-mysql/Makefile
 # used by devel/rt-pgsql/Makefile
 
@@ -10,8 +10,6 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	http://www.bestpractical.com/rt/
 COMMENT=	Industrial-grade ticketing system
 CONFLICTS=	rt-*-[0-9]*
-
-PKG_DESTDIR_SUPPORT=	destdir
 
 .include "../../mk/bsd.prefs.mk"
 
@@ -27,6 +25,8 @@ RT_DB_HOME?=		${PREFIX}
 RT_DB_DATABASE?=	rt2
 RT_DB_USER?=		rt
 RT_DB_PASS?=		changemeplease
+
+CFLAGS+=	-Wno-implicit-function-declaration
 
 RT_WEB_USER?=	nobody
 RT_WEB_GROUP?=	nobody
@@ -115,6 +115,34 @@ SUBST_CLASSES+=		destdir
 SUBST_STAGE.destdir=	post-install
 SUBST_FILES.destdir=	${DESTDIR}${PREFIX}/rt/lib/auto/RT/.packlist
 SUBST_SED.destdir=	-e 's|^${DESTDIR}${PREFIX}|${PREFIX}|'
+
+SPECIAL_PERMS+=	rt/bin/mason_handler.fcgi ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/bin/mason_handler.scgi ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/bin/real/mason_handler.fcgi ${REAL_ROOT_USER} ${RT_GROUP} 4511
+SPECIAL_PERMS+=	rt/bin/real/mason_handler.scgi ${REAL_ROOT_USER} ${RT_GROUP} 4511
+SPECIAL_PERMS+=	rt/bin/real/rt ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/bin/real/rt-mailgate ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/bin/real/rtadmin ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/bin/rt ${REAL_ROOT_USER} ${RT_GROUP} 4511
+SPECIAL_PERMS+=	rt/bin/rt-mailgate ${REAL_ROOT_USER} ${RT_GROUP} 4511
+SPECIAL_PERMS+=	rt/bin/rtadmin ${REAL_ROOT_USER} ${RT_GROUP} 4511
+SPECIAL_PERMS+=	rt/bin/webmux.pl ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/README.pkg ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/README.rt ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/acl.Oracle ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/acl.Pg ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/acl.mysql ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/config.pm.default ${REAL_ROOT_USER} ${RT_GROUP} 0550
+SPECIAL_PERMS+=	rt/etc/initacls.Oracle ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/initacls.Pg ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/initacls.mysql ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/initdb ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/insertdata ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/rtconfig ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/schema.Oracle ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/schema.Pg ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/schema.mysql ${REAL_ROOT_USER} ${RT_GROUP} 0755
+SPECIAL_PERMS+=	rt/etc/schema.pm ${REAL_ROOT_USER} ${RT_GROUP} 0755
 
 post-extract:
 	@${STEP_MSG} "Removing CVS directories from work directory"

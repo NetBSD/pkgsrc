@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2024/01/16 22:57:41 rillig Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/09 21:45:58 wiz Exp $
 
-PKGREVISION=	11
+PKGREVISION=	12
 RT_DB_TYPE=	Pg
 
 .include "../../devel/rt-mysql/Makefile.common"
