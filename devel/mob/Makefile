@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.127 2026/11/10 18:55:07 bsiegert Exp $
+# $NetBSD: Makefile,v 1.128 2026/12/09 08:36:20 bsiegert Exp $
 
 DISTNAME=		mob-5.4.2
-PKGREVISION=		2
+PKGREVISION=		3
 CATEGORIES=		devel
 MASTER_SITES=		${MASTER_SITE_GITHUB:=remotemobprogramming/}
 GITHUB_TAG=		${PKGVERSION_NOREV}

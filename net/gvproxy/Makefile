@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.67 2026/11/10 18:55:13 bsiegert Exp $
+# $NetBSD: Makefile,v 1.68 2026/12/09 08:36:25 bsiegert Exp $
 
 DISTNAME=	gvproxy-0.8.9
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=containers/}
 GITHUB_PROJECT=	gvisor-tap-vsock

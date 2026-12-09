@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.88 2026/11/19 16:44:20 adam Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/09 08:36:37 bsiegert Exp $
 
 DISTNAME=	restic-0.20.0
+PKGREVISION=	1
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=restic/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

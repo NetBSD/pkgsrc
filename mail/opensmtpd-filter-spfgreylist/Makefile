@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.23 2026/11/10 18:55:11 bsiegert Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/09 08:36:23 bsiegert Exp $
 
 DISTNAME=	filter-spfgreylist-1.0.0
 PKGNAME=	${DISTNAME:S|^|opensmtpd-|}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GITHUB:=poolpOrg/}
 GITHUB_PROJECT=	filter-spfgreylist

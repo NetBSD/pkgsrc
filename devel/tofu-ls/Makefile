@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.1 2026/11/30 14:23:50 leot Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/09 08:36:21 bsiegert Exp $
 
 DISTNAME=	tofu-ls-0.5.3
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=opentofu/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

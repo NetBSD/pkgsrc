@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.32 2026/12/05 19:26:46 drixter Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/09 08:36:24 bsiegert Exp $
 
 DISTNAME=	ddns-route53-3.0.0
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=crazy-max/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

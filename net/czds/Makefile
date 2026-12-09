@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.54 2026/11/10 18:55:12 bsiegert Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/09 08:36:24 bsiegert Exp $
 
 DISTNAME=	czds-1.2.14
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lanrat/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

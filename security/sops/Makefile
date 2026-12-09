@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/11/10 18:55:22 bsiegert Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/09 08:36:34 bsiegert Exp $
 
 DISTNAME=	sops-3.13.3
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=getsops/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

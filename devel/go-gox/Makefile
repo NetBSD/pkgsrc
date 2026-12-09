@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.83 2026/11/10 18:55:04 bsiegert Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/09 08:36:17 bsiegert Exp $
 #
 
 DISTNAME=		gox-1.0.1
 PKGNAME=		go-${DISTNAME}
-PKGREVISION=		80
+PKGREVISION=		81
 CATEGORIES=		devel
 MASTER_SITES=		${MASTER_SITE_GITHUB:=mitchellh/}
 GITHUB_PROJECT=		gox

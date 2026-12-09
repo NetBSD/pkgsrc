@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.77 2026/11/10 18:55:24 bsiegert Exp $
+# $NetBSD: Makefile,v 1.78 2026/12/09 08:36:36 bsiegert Exp $
 
 DISTNAME=	direnv-2.38.2
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=direnv/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/11/17 21:38:47 bsiegert Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/09 08:36:40 bsiegert Exp $
 
 DISTNAME=	anubis-src-vendor-npm-1.28.2
 PKGNAME=	${DISTNAME:S/anubis-src-vendor-npm-/anubis-/}
+PKGREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=TecharoHQ/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

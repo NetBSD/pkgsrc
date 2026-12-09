@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.216 2026/11/10 18:55:17 bsiegert Exp $
+# $NetBSD: Makefile,v 1.217 2026/12/09 08:36:29 bsiegert Exp $
 
 DISTNAME=	syncthing-source-v2.0.16
 PKGNAME=	${DISTNAME:S,source-v,,}
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=syncthing/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

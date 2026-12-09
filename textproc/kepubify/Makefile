@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/11/10 18:55:27 bsiegert Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/09 08:36:39 bsiegert Exp $
 
 DISTNAME=	kepubify-4.0.4
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=pgaskin/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

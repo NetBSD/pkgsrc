@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2026/11/22 16:46:35 bsiegert Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/09 08:36:33 bsiegert Exp $
 
 DISTNAME=	openbao-dist-v2.7.3
 PKGNAME=	${DISTNAME:S,-dist-v,-,}
+PKGREVISION=	1
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=openbao/openbao/releases/download/v${PKGVERSION_NOREV}}
 EXTRACT_SUFX=	.tar.xz

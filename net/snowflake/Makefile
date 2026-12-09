@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.30 2026/11/10 18:55:16 bsiegert Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/09 08:36:28 bsiegert Exp $
 
 DISTNAME=	snowflake-v2.8.1
 PKGNAME=	${DISTNAME:S,-v,-,}
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	net security
 MASTER_SITES=	https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/archive/v${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.bz2

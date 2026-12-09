@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.119 2026/11/26 14:35:36 kim Exp $
+# $NetBSD: Makefile,v 1.120 2026/12/09 08:36:25 bsiegert Exp $
 
 # Please also update GH_REL_DATE when upgrading to a new release.
 
 DISTNAME=	gh-2.106.0
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=cli/}
 GITHUB_PROJECT=	cli

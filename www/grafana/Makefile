@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.157 2026/11/13 12:27:34 wiz Exp $
+# $NetBSD: Makefile,v 1.158 2026/12/09 08:36:41 bsiegert Exp $
 
 DISTNAME=	grafana-13.2.6
+PKGREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=grafana/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

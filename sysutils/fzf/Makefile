@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.150 2026/11/10 18:55:24 bsiegert Exp $
+# $NetBSD: Makefile,v 1.151 2026/12/09 08:36:36 bsiegert Exp $
 
 DISTNAME=	fzf-0.75.0
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=junegunn/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

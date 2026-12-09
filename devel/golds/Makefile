@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.15 2026/11/10 18:55:06 bsiegert Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/09 08:36:18 bsiegert Exp $
 
 DISTNAME=	golds-0.8.2
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=go101/}
 GITHUB_TAG=	refs/tags/v${PKGVERSION_NOREV}

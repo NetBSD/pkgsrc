@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/11/10 18:55:23 bsiegert Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/09 08:36:35 bsiegert Exp $
 
 DISTNAME=	xhash-3.6.3
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ricardobranco777/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

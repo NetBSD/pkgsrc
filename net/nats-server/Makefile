@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/11/30 13:32:45 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/09 08:36:27 bsiegert Exp $
 
 DISTNAME=	nats-server-2.15.3
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nats-io/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

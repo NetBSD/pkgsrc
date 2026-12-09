@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.4 2026/11/11 11:56:15 wiz Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/09 08:36:40 bsiegert Exp $
 
 DISTNAME=	forgejo-src-16.0.6
 PKGNAME=	${DISTNAME:S/-src//}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	www devel
 MASTER_SITES=	https://codeberg.org/forgejo/forgejo/releases/download/v${DISTNAME:S/forgejo-src-//}/
 

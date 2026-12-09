@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/11/22 17:40:22 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/09 08:36:42 bsiegert Exp $
 
 DISTNAME=	reader-0.6.1
+PKGREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mrusme/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

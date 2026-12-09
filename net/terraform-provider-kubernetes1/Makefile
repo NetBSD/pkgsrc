@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/11/10 18:55:17 bsiegert Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/09 08:36:29 bsiegert Exp $
 
 DISTNAME=	terraform-provider-kubernetes-1.13.3
 PKGNAME=	${DISTNAME:S/terraform-provider-kubernetes/&1/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hashicorp/}
 GITHUB_PROJECT=	terraform-provider-kubernetes

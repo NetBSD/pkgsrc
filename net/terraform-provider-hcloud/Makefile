@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.1 2026/11/30 14:14:41 leot Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/09 08:36:29 bsiegert Exp $
 
 DISTNAME=	terraform-provider-hcloud-1.70.2
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hetznercloud/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

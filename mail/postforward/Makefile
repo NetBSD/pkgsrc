@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/11/10 18:55:11 bsiegert Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/09 08:36:23 bsiegert Exp $
 
 DISTNAME=		postforward-1.1.1
-PKGREVISION=		31
+PKGREVISION=		32
 CATEGORIES=		mail
 MASTER_SITES=		${MASTER_SITE_GITHUB:=zoni/}
 GITHUB_TAG=		v${PKGVERSION_NOREV}

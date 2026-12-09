@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/11/10 18:55:09 bsiegert Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/09 08:36:21 bsiegert Exp $
 
 DISTNAME=	trunkver-1.1.0
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=crftd-tech/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

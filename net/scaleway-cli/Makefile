@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.32 2026/11/10 18:55:16 bsiegert Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/09 08:36:28 bsiegert Exp $
 
 DISTNAME=	scaleway-cli-2.56.1
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=scaleway/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

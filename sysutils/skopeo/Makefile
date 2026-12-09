@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.27 2026/11/10 18:55:26 bsiegert Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/09 08:36:37 bsiegert Exp $
 
 DISTNAME=	skopeo-1.14.3
 GITHUB_TAG=	v${PKGVERSION_NOREV}
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=containers/}
 

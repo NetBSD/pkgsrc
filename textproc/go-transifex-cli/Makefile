@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.8 2026/11/10 18:55:27 bsiegert Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/09 08:36:39 bsiegert Exp $
 #
 
 DISTNAME=	cli-${VERS}
 PKGNAME=	go-transifex-${DISTNAME}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=transifex/}
 GITHUB_PROJECT=	cli

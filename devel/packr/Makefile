@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.58 2026/11/10 18:55:08 bsiegert Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/09 08:36:20 bsiegert Exp $
 
 DISTNAME=	packr-2.8.1
-PKGREVISION=	57
+PKGREVISION=	58
 CATEGORIES=	devel
 GITHUB_TAG=	v${PKGVERSION_NOREV}
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gobuffalo/}

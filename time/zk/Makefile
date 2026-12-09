@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.4 2026/11/10 18:55:28 bsiegert Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/09 08:36:39 bsiegert Exp $
 
 DISTNAME=	zk-0.15.6
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	time
 MASTER_SITES=	${MASTER_SITE_GITHUB:=zk-org/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

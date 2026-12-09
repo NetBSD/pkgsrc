@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.821 2026/11/10 18:55:20 bsiegert Exp $
+# $NetBSD: Makefile,v 1.822 2026/12/09 08:36:31 bsiegert Exp $
 
 DISTNAME=	pkglint-23.21.1
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	pkgtools
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rillig/}
 GITHUB_TAG=	refs/tags/v${PKGVERSION_NOREV}

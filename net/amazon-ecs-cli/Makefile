@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.71 2026/11/10 18:55:11 bsiegert Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/09 08:36:23 bsiegert Exp $
 
 DISTNAME=		amazon-ecs-cli-1.21.0
-PKGREVISION=		65
+PKGREVISION=		66
 CATEGORIES=		net
 MASTER_SITES=		${MASTER_SITE_GITHUB:=aws/}
 GITHUB_TAG=		v${PKGVERSION_NOREV}

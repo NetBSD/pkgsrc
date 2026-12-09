@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.21 2026/11/10 18:55:27 bsiegert Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/09 08:36:39 bsiegert Exp $
 
 DISTNAME=	gron-0.7.1
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tomnomnom/}
 GITHUB_PROJECT=	gron

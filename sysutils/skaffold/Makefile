@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.22 2026/11/10 18:55:25 bsiegert Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/09 08:36:37 bsiegert Exp $
 
 DISTNAME=	skaffold-2.16.1
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=GoogleContainerTools/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

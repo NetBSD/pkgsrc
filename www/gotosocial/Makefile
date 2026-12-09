@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.72 2026/11/10 18:55:29 bsiegert Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/09 08:36:41 bsiegert Exp $
 
 DISTNAME=	gotosocial-0.22.1-source-code
 PKGNAME=	${DISTNAME:S/-source-code//}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_CODEBERG:=superseriousbusiness/gotosocial/releases/download/v${PKGVERSION_NOREV}/}
 SRC_DISTFILE=	gotosocial-${PKGVERSION_NOREV}-source-code.tar.gz

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.44 2026/11/10 18:55:29 bsiegert Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/09 08:36:40 bsiegert Exp $
 
 DISTNAME=	esbuild-0.28.2
 GITHUB_TAG=	v${PKGVERSION_NOREV}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=evanw/}
 

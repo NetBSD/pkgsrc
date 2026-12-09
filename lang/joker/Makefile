@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.54 2026/11/10 18:55:10 bsiegert Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/09 08:36:22 bsiegert Exp $
 
 DISTNAME=	joker-1.10.0
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GITHUB:=candid82/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

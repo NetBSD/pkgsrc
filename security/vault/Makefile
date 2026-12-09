@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.131 2026/11/10 18:55:23 bsiegert Exp $
+# $NetBSD: Makefile,v 1.132 2026/12/09 08:36:34 bsiegert Exp $
 
 DISTNAME=	vault-1.6.6
-PKGREVISION=	60
+PKGREVISION=	61
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hashicorp/}
 

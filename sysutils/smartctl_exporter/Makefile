@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.6 2026/11/10 18:55:26 bsiegert Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/09 08:36:37 bsiegert Exp $
 
 DISTNAME=	smartctl_exporter-0.14.0
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=prometheus-community/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

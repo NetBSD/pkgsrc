@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.76 2026/11/10 18:55:20 bsiegert Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/09 08:36:32 bsiegert Exp $
 
 DISTNAME=	amass-3.22.1
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=OWASP/}
 GITHUB_PROJECT=	Amass

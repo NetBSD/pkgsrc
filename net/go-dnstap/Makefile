@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.90 2026/11/10 18:55:13 bsiegert Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/09 08:36:25 bsiegert Exp $
 
 DISTNAME=		go-dnstap-0.4.0
-PKGREVISION=		63
+PKGREVISION=		64
 CATEGORIES=		net
 MASTER_SITES=		${MASTER_SITE_GITHUB:=dnstap/}
 GITHUB_PROJECT=		golang-dnstap

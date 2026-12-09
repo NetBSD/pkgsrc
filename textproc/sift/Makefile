@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.100 2026/11/10 18:55:28 bsiegert Exp $
+# $NetBSD: Makefile,v 1.101 2026/12/09 08:36:39 bsiegert Exp $
 
 DISTNAME=	sift-0.9.0
-PKGREVISION=	46
+PKGREVISION=	47
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=svent/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

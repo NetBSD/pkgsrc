@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.47 2026/11/10 18:55:25 bsiegert Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/09 08:36:37 bsiegert Exp $
 #
 # XXX: Note that newer versions use an unacceptable license.
 #
 
 DISTNAME=	packer-1.9.5
-PKGREVISION=	31
+PKGREVISION=	32
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hashicorp/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

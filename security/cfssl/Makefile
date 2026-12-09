@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.46 2026/11/23 13:29:38 iquiw Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/09 08:36:32 bsiegert Exp $
 
 DISTNAME=	cfssl-1.7.2
+PKGREVISION=	1
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=cloudflare/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

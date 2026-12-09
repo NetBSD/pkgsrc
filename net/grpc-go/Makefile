@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.24 2026/11/10 18:55:13 bsiegert Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/09 08:36:25 bsiegert Exp $
 
 DISTNAME=	grpc-go-1.66.0
 GITHUB_TAG=	v${PKGVERSION_NOREV}
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=grpc/}
 

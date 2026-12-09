@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.51 2026/11/10 18:55:22 bsiegert Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/09 08:36:34 bsiegert Exp $
 
 DISTNAME=	subfinder-2.17.0
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=projectdiscovery/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

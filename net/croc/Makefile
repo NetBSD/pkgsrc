@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.48 2026/11/10 18:55:12 bsiegert Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/09 08:36:24 bsiegert Exp $
 
 DISTNAME=	croc-11.3.2
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=schollz/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

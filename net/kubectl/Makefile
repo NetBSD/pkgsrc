@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.73 2026/11/10 18:55:14 bsiegert Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/09 08:36:26 bsiegert Exp $
 
 DISTNAME=	kubectl-1.22.17
-PKGREVISION=	42
+PKGREVISION=	43
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kubernetes/}
 GITHUB_PROJECT=	kubernetes

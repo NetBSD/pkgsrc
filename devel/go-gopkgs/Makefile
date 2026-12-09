@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.89 2026/11/10 18:55:04 bsiegert Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/09 08:36:17 bsiegert Exp $
 
 DISTNAME=	gopkgs-2.1.2
 PKGNAME=	go-${DISTNAME}
-PKGREVISION=	66
+PKGREVISION=	67
 MASTER_SITES=	${MASTER_SITE_GITHUB:=uudashr/}
 CATEGORIES=	devel
 GITHUB_PROJECT=	gopkgs

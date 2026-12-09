@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/11/25 16:14:09 wiz Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/09 08:36:23 bsiegert Exp $
 
 DISTNAME=	bulk-test-essential-20230705
-PKGREVISION=	38
+PKGREVISION=	39
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
 DISTFILES=	# empty

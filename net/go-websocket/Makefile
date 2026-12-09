@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.95 2026/11/10 18:55:13 bsiegert Exp $
+# $NetBSD: Makefile,v 1.96 2026/12/09 08:36:25 bsiegert Exp $
 
 DISTNAME=	websocket-1.4.2
 PKGNAME=	go-${DISTNAME}
-PKGREVISION=	61
+PKGREVISION=	62
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gorilla/}
 CATEGORIES=	net
 GITHUB_TAG=	v${PKGVERSION_NOREV}

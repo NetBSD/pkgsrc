@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.49 2026/11/10 18:55:06 bsiegert Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/09 08:36:18 bsiegert Exp $
 
 GITHUB_TAG=	v${PKGVERSION_NOREV}
 DISTNAME=	gomodifytags-1.16.0
-PKGREVISION=	48
+PKGREVISION=	49
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fatih/}
 

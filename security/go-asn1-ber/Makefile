@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.82 2026/11/10 18:55:21 bsiegert Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/09 08:36:32 bsiegert Exp $
 
 DISTNAME=	asn1-ber-1.3
 PKGNAME=	go-${DISTNAME}
-PKGREVISION=	81
+PKGREVISION=	82
 MASTER_SITES=	${MASTER_SITE_GITHUB:=go-asn1-ber/}
 CATEGORIES=	security
 GITHUB_PROJECT=	asn1-ber

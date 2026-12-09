@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.7 2026/11/10 18:55:15 bsiegert Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/09 08:36:27 bsiegert Exp $
 
 DISTNAME=	opentofu-1.11.14
 PKGNAME=	${DISTNAME:S/opentofu/&111/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=opentofu/}
 GITHUB_PROJECT=	opentofu
