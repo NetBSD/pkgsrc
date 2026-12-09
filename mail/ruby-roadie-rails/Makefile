@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.12 2025/11/03 07:23:18 taca Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/09 07:10:03 taca Exp $
 
 DISTNAME=	roadie-rails-3.4.0
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/rails/rails${RUBY_RAILS}/}
@@ -14,7 +14,7 @@ DEPENDS+=	${RUBY_PKGPREFIX}-roadie>=5.0<6:../../mail/ruby-roadie
 
 USE_LANGUAGES=	# none
 
-RUBY_RAILS_ACCEPTED=	72
+RUBY_RAILS_ACCEPTED=	72 81
 
 .include "../../lang/ruby/gem.mk"
 .include "../../mk/bsd.pkg.mk"
