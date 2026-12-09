@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.5 2026/11/01 15:03:06 adam Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/09 06:56:38 adam Exp $
 
-DISTNAME=	lerc-4.3.0
+DISTNAME=	lerc-4.3.1
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Esri/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
