@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.10 2026/11/10 18:36:58 bsiegert Exp $
+@comment $NetBSD: PLIST,v 1.11 2026/12/09 08:35:17 bsiegert Exp $
 bin/go${GOVERSSUFFIX}
 bin/gofmt${GOVERSSUFFIX}
 go126/CONTRIBUTING.md
@@ -61,7 +61,8 @@ go126/lib/fips140/fips140.sum
 go126/lib/fips140/inprocess.txt
 go126/lib/fips140/v1.0.0-c2097c7c.zip
 go126/lib/fips140/v1.0.0.txt
-go126/lib/fips140/v1.26.0.zip
+go126/lib/fips140/v1.26.0-cd900eea.zip
+go126/lib/fips140/v1.26.0.txt
 go126/lib/hg/goreposum.py
 go126/lib/time/README
 go126/lib/time/mkzip.go
@@ -1115,6 +1116,7 @@ go126/src/cmd/compile/internal/ssa/opt.go
 go126/src/cmd/compile/internal/ssa/pair.go
 go126/src/cmd/compile/internal/ssa/passbm_test.go
 go126/src/cmd/compile/internal/ssa/phiopt.go
+go126/src/cmd/compile/internal/ssa/phiopt_test.go
 go126/src/cmd/compile/internal/ssa/poset.go
 go126/src/cmd/compile/internal/ssa/poset_test.go
 go126/src/cmd/compile/internal/ssa/print.go
@@ -1770,6 +1772,9 @@ go126/src/cmd/go/internal/modfetch/key.go
 go126/src/cmd/go/internal/modfetch/proxy.go
 go126/src/cmd/go/internal/modfetch/repo.go
 go126/src/cmd/go/internal/modfetch/sumdb.go
+go126/src/cmd/go/internal/modfetch/sumdb_client.go
+go126/src/cmd/go/internal/modfetch/sumdb_mldsa.go
+go126/src/cmd/go/internal/modfetch/sumdb_mldsa_stub.go
 go126/src/cmd/go/internal/modfetch/toolchain.go
 go126/src/cmd/go/internal/modfetch/zip_sum_test/testdata/zip_sums.csv
 go126/src/cmd/go/internal/modfetch/zip_sum_test/zip_sum_test.go
@@ -3224,6 +3229,7 @@ go126/src/cmd/internal/fuzztest/testdata/script/test_fuzz_deadline.txt
 go126/src/cmd/internal/fuzztest/testdata/script/test_fuzz_dup_cache.txt
 go126/src/cmd/internal/fuzztest/testdata/script/test_fuzz_err_deadlock.txt
 go126/src/cmd/internal/fuzztest/testdata/script/test_fuzz_fuzztime.txt
+go126/src/cmd/internal/fuzztest/testdata/script/test_fuzz_fuzztime_timeout.txt
 go126/src/cmd/internal/fuzztest/testdata/script/test_fuzz_io_error.txt
 go126/src/cmd/internal/fuzztest/testdata/script/test_fuzz_limit_dup_entry.txt
 go126/src/cmd/internal/fuzztest/testdata/script/test_fuzz_match.txt
@@ -3284,6 +3290,7 @@ go126/src/cmd/internal/obj/ld.go
 go126/src/cmd/internal/obj/line.go
 go126/src/cmd/internal/obj/line_test.go
 go126/src/cmd/internal/obj/link.go
+go126/src/cmd/internal/obj/link_test.go
 go126/src/cmd/internal/obj/loong64/a.out.go
 go126/src/cmd/internal/obj/loong64/anames.go
 go126/src/cmd/internal/obj/loong64/asm.go
@@ -4830,6 +4837,8 @@ go126/src/crypto/internal/cryptotest/aead.go
 go126/src/crypto/internal/cryptotest/allocations.go
 go126/src/crypto/internal/cryptotest/block.go
 go126/src/crypto/internal/cryptotest/blockmode.go
+go126/src/crypto/internal/cryptotest/boundary.go
+go126/src/crypto/internal/cryptotest/boundary_compat.go
 go126/src/crypto/internal/cryptotest/fetchmodule.go
 go126/src/crypto/internal/cryptotest/fips140.go
 go126/src/crypto/internal/cryptotest/hash.go
@@ -5209,7 +5218,6 @@ go126/src/crypto/sha1/_asm/go.sum
 go126/src/crypto/sha1/_asm/sha1block_amd64_asm.go
 go126/src/crypto/sha1/_asm/sha1block_amd64_shani.go
 go126/src/crypto/sha1/example_test.go
-go126/src/crypto/sha1/issue15617_test.go
 go126/src/crypto/sha1/sha1.go
 go126/src/crypto/sha1/sha1_test.go
 go126/src/crypto/sha1/sha1block.go
@@ -5236,7 +5244,6 @@ go126/src/crypto/subtle/constant_time_test.go
 go126/src/crypto/subtle/dit.go
 go126/src/crypto/subtle/dit_test.go
 go126/src/crypto/subtle/xor.go
-go126/src/crypto/subtle/xor_linux_test.go
 go126/src/crypto/subtle/xor_test.go
 go126/src/crypto/tls/alert.go
 go126/src/crypto/tls/auth.go
@@ -5277,6 +5284,8 @@ go126/src/crypto/tls/key_agreement.go
 go126/src/crypto/tls/key_schedule.go
 go126/src/crypto/tls/key_schedule_test.go
 go126/src/crypto/tls/link_test.go
+go126/src/crypto/tls/policy.go
+go126/src/crypto/tls/policy_test.go
 go126/src/crypto/tls/prf.go
 go126/src/crypto/tls/prf_test.go
 go126/src/crypto/tls/quic.go
@@ -7421,6 +7430,9 @@ go126/src/internal/gover/gover_test.go
 go126/src/internal/goversion/goversion.go
 go126/src/internal/lazyregexp/lazyre.go
 go126/src/internal/lazytemplate/lazytemplate.go
+go126/src/internal/mediatype/consume_test.go
+go126/src/internal/mediatype/mediatype.go
+go126/src/internal/mediatype/mediatype_test.go
 go126/src/internal/msan/doc.go
 go126/src/internal/msan/msan.go
 go126/src/internal/msan/nomsan.go
@@ -8973,6 +8985,8 @@ go126/src/net/interface_unix_test.go
 go126/src/net/interface_windows.go
 go126/src/net/internal/cgotest/empty_test.go
 go126/src/net/internal/cgotest/resstate.go
+go126/src/net/internal/cgotest/sockaddr_len.go
+go126/src/net/internal/cgotest/sockaddr_unix.go
 go126/src/net/internal/socktest/main_test.go
 go126/src/net/internal/socktest/main_unix_test.go
 go126/src/net/internal/socktest/switch.go
@@ -10154,6 +10168,7 @@ go126/src/runtime/race/testdata/io_test.go
 go126/src/runtime/race/testdata/issue12225_test.go
 go126/src/runtime/race/testdata/issue12664_test.go
 go126/src/runtime/race/testdata/issue13264_test.go
+go126/src/runtime/race/testdata/issue82771_test.go
 go126/src/runtime/race/testdata/main_test.go
 go126/src/runtime/race/testdata/map_test.go
 go126/src/runtime/race/testdata/mop_test.go
@@ -14172,9 +14187,12 @@ go126/test/fixedbugs/issue81612.go
 go126/test/fixedbugs/issue81687.go
 go126/test/fixedbugs/issue8183.go
 go126/test/fixedbugs/issue81863.go
+go126/test/fixedbugs/issue81990.go
 go126/test/fixedbugs/issue8280.dir/a.go
 go126/test/fixedbugs/issue8280.dir/b.go
 go126/test/fixedbugs/issue8280.go
+go126/test/fixedbugs/issue82825.go
+go126/test/fixedbugs/issue83036.go
 go126/test/fixedbugs/issue8311.go
 go126/test/fixedbugs/issue8325.go
 go126/test/fixedbugs/issue8336.go
