@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8912 2026/12/09 18:51:06 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8913 2026/12/09 19:11:28 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13152,3 +13152,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/msudir to 0.15nb1 [wiz 2026-12-09]
 	Updated devel/gyp to 0.1pre20240206nb2 [wiz 2026-12-09]
 	Updated www/apache-tomcat6 to 6.0.53nb1 [wiz 2026-12-09]
+	Updated comms/xisp to 2.7p4nb9 [wiz 2026-12-09]
