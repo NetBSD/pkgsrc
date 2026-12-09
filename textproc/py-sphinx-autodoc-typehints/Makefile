@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.62 2026/12/07 12:10:49 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/09 08:42:19 adam Exp $
 
-DISTNAME=	sphinx_autodoc_typehints-3.17.9
+DISTNAME=	sphinx_autodoc_typehints-3.17.10
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=s/sphinx-autodoc-typehints/}
