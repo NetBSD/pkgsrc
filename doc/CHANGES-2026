@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8904 2026/12/09 16:28:18 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8905 2026/12/09 16:38:56 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13144,3 +13144,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/libcurl-gnutls to 8.24.0 [wiz 2026-12-09]
 	Updated security/gnupg2 to 2.5.25 [wiz 2026-12-09]
 	Updated parallel/dqs to 3.3.2nb3 [wiz 2026-12-09]
+	Updated misc/heyu to 1.35nb2 [wiz 2026-12-09]
