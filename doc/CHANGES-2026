@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8888 2026/12/09 09:09:14 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8889 2026/12/09 10:35:54 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13125,3 +13125,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated databases/py-agate-dbf to 0.2.4 [adam 2026-12-09]
 	Updated databases/py-agate-excel to 0.4.3 [adam 2026-12-09]
 	Updated databases/py-agate-sql to 0.7.3 [adam 2026-12-09]
+	Updated www/py-django-debug-toolbar to 9.0.0 [adam 2026-12-09]
+	Updated www/py-django-phonenumber-field to 9.0.0 [adam 2026-12-09]
