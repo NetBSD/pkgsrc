@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.7 2023/12/30 21:21:10 zafer Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/09 19:42:58 nros Exp $
 #
 
 DISTNAME=		gate-2.06
@@ -12,6 +12,9 @@ COMMENT=		Lightweight text editor
 
 GNU_CONFIGURE=		yes
 BUILD_TARGET=		# empty
+
+USE_LANGUAGES=		c
+FORCE_C_STD=		gnu89
 
 INSTALL_MAKE_FLAGS+=	prefix=${DESTDIR}${PREFIX} \
 			mandir=${DESTDIR}${PREFIX}/${PKGMANDIR}
