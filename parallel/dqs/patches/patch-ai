@@ -1,10 +1,21 @@
-$NetBSD: patch-ai,v 1.1 2009/12/10 21:19:16 asau Exp $
+$NetBSD: patch-ai,v 1.2 2026/12/09 16:28:09 wiz Exp $
 
 Staged installation (DESTDIR) support.
 
---- SRC/Makefile.proto.orig	2000-12-11 06:02:19.000000000 +0300
-+++ SRC/Makefile.proto	2009-12-10 04:08:35.000000000 +0300
-@@ -764,75 +764,75 @@
+--- SRC/Makefile.proto.orig	2000-12-11 03:02:19.000000000 +0000
++++ SRC/Makefile.proto
+@@ -419,8 +419,8 @@ FC=f77
+ LIBS=
+ INCLUDES= 
+ FC=f77
+-CFLAGS= -g 
+-LFLAGS=
++CFLAGS+= -g 
++LFLAGS+= $(LDFLAGS)
+ AFS=
+ AFSSRC=
+ 
+@@ -764,75 +764,75 @@ clobber:	clean
  		-rm -f $(BIN_DIR)/QMASTER_BIN   $(BIN_DIR)/DSH_BIN
  		-rm -f $(BIN_DIR)/PVM_CLEAN 
  
