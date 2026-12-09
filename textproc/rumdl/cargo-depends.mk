@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.30 2026/11/27 14:09:48 wiz Exp $
+# $NetBSD: cargo-depends.mk,v 1.31 2026/12/09 14:34:38 wiz Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	ahash-0.8.13
@@ -298,7 +298,7 @@ CARGO_CRATE_DEPENDS+=	serde-wasm-bindgen-0.6.5
 CARGO_CRATE_DEPENDS+=	serde_core-1.0.229
 CARGO_CRATE_DEPENDS+=	serde_derive-1.0.229
 CARGO_CRATE_DEPENDS+=	serde_derive_internals-0.30.0
-CARGO_CRATE_DEPENDS+=	serde_json-1.0.154
+CARGO_CRATE_DEPENDS+=	serde_json-1.0.157
 CARGO_CRATE_DEPENDS+=	serde_repr-0.1.21
 CARGO_CRATE_DEPENDS+=	serde_spanned-1.1.3
 CARGO_CRATE_DEPENDS+=	serial_test-4.0.1

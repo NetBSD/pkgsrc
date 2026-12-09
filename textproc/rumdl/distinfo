@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.66 2026/12/06 14:36:51 wiz Exp $
+$NetBSD: distinfo,v 1.67 2026/12/09 14:34:38 wiz Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -816,9 +816,9 @@ Size (reqwest-0.13.5.crate) = 160871 bytes
 BLAKE2s (ring-0.17.14.crate) = 1480ea4de12099a897e831682ebaf48ed6e688e06f58e79e496a06e227ed58bd
 SHA512 (ring-0.17.14.crate) = 88d38205dc1a1f89bd4ae887ec5c168e68a4b749b3ac0612674092331e99d14a9b8d0f4a98d72c1a3853bcc9da420402336da3ee053bedcfd598da8de93afa14
 Size (ring-0.17.14.crate) = 1502610 bytes
-BLAKE2s (rumdl-0.3.11.tar.gz) = 6ea9dba1ca52772c5040ac970f2350fa443a1c93ca6e7cbf868a19b8aa625cbf
-SHA512 (rumdl-0.3.11.tar.gz) = ac92706c80d76d5a3ae059029c8f84898af1d833685ca6de0fc839cff57c4dc90d7fe669bc4e322cef71bcebd6e918b1f84fd6d4be7b5a5e24c77cadaaab3121
-Size (rumdl-0.3.11.tar.gz) = 6355472 bytes
+BLAKE2s (rumdl-0.4.1.tar.gz) = 60f305a19aa5c2623f794e986a2fe9df07f0a5a18cfbf302564070f642b6d0ab
+SHA512 (rumdl-0.4.1.tar.gz) = 6c8a11cbc165f604d224bdd05825c6d0d27ee19a2fef28e71bcb9ce3c38d57cf7bff7ba53367f426acb689ca7c0dfb237cf55b0d2dd2c2e001e022b950aeb3e5
+Size (rumdl-0.4.1.tar.gz) = 6443593 bytes
 BLAKE2s (rustc-hash-2.1.3.crate) = 2b19a9bf51fafa87b1d57886bfaa0c961ddb662ba02537ea4ccb208b322a51d0
 SHA512 (rustc-hash-2.1.3.crate) = d44c38f6775b77b5841a644c53a68c09a2f98541aafd809d385b854f385bbba86399aa4fc76bb3dfadd2cba64ec688db22bd353e1ae4de81e0f6e9d36f0cf629
 Size (rustc-hash-2.1.3.crate) = 14811 bytes
@@ -897,9 +897,9 @@ Size (serde_derive-1.0.229.crate) = 59864 bytes
 BLAKE2s (serde_derive_internals-0.30.0.crate) = 2b02ddc75c8634b146d54183ccdff32dcef5cb9009aedb32c5d017506328a92d
 SHA512 (serde_derive_internals-0.30.0.crate) = f010b33480598523a24765f4267b6a3c0b6a56d4a587367f38ad076f755e3a3d07b53a64f6bc89608a406083e49fc3c082cf6f30b3f46488682ab8a489c0afdc
 Size (serde_derive_internals-0.30.0.crate) = 27140 bytes
-BLAKE2s (serde_json-1.0.154.crate) = 1e5506f513de42a397ce58635ee792a34b596241fc4ae9920d6ad3b2c5314c28
-SHA512 (serde_json-1.0.154.crate) = 64c28e863932fc0a31f5a01876238acd8f245e092e322ce4efc97651abccf285ce4e20805e65d912487d56526e70dca143c96bb66e35d480331ab82cb3b46fbf
-Size (serde_json-1.0.154.crate) = 158079 bytes
+BLAKE2s (serde_json-1.0.157.crate) = bba5d18b64f3f2b5f6b77607ed2320b923c2993d43a1db26f339e5c27967aa0d
+SHA512 (serde_json-1.0.157.crate) = dea36b8ff8de35323a718982b5b4d309705edc46e16fa40066a940a902ab960ceba813f57ff524af5ddc216adb447672aae0f504b29c2f1663d084bebadc6c21
+Size (serde_json-1.0.157.crate) = 160492 bytes
 BLAKE2s (serde_repr-0.1.21.crate) = e3e32f8b1082bdbcbe5742a66674804944e63f56719c2ef7d93c9be5320c8992
 SHA512 (serde_repr-0.1.21.crate) = d4a5405f74ae7e5c8ae37faf1642446e55b92c9b214cdc0c2fbfc248830238e59c6df38521708460645e685f7b49468a194b6c01032edcff24bf1ef611fa9f4f
 Size (serde_repr-0.1.21.crate) = 12412 bytes

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.68 2026/12/06 14:36:51 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/09 14:34:38 wiz Exp $
 
-DISTNAME=	rumdl-0.3.11
+DISTNAME=	rumdl-0.4.1
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rvben/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
