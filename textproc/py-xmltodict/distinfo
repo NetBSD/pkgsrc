@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.15 2026/12/08 15:31:18 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/09 07:37:35 adam Exp $
 
-BLAKE2s (xmltodict-1.1.0.tar.gz) = c02cec4456135c8ea7fb12b75485ece5f37801860aeac44601b9d4d3e5b499d7
-SHA512 (xmltodict-1.1.0.tar.gz) = 8e59c6e6705c8c5ace81de6be1860a2c83a52cf5fd7bce5556e368c919e6ae949ceea4ca291bef4676609cd19445aa2b824b3617804c4aca7bad9b58b8ac6755
-Size (xmltodict-1.1.0.tar.gz) = 33857 bytes
+BLAKE2s (xmltodict-1.1.1.tar.gz) = cc478c94e3449ce6fff8f0089550f006e51d60d1ed66066230633e3a9f1fa436
+SHA512 (xmltodict-1.1.1.tar.gz) = 438fca7766d72d82f42729c6d04b7f17eadfeea607332ccc1864e6e38e279d096161f651e6f5c85b01fdf396a6f2c3d38e12009fa96496f11545bac5ac123d99
+Size (xmltodict-1.1.1.tar.gz) = 34043 bytes
 SHA1 (patch-README.md) = a3205ba2a494bed6094233f9a23277f50c1f7ec1
