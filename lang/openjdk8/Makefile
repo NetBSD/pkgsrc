@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.154 2026/11/11 11:54:15 wiz Exp $
+# $NetBSD: Makefile,v 1.155 2026/12/09 10:49:59 nia Exp $
 
 DISTNAME=	jdk8u-${GITHUB_TAG}
 PKGNAME=	openjdk8-1.8.${GITHUB_TAG:C/.*u([0-9]+).*/\1/}
@@ -112,7 +112,7 @@ MAKE_ENV+=	ARCH_DATA_MODEL=${ABI:Q}
 CFLAGS+=	-Wno-error=incompatible-pointer-types
 .endif
 
-.if !empty(PKGSRC_COMPILER:Mclang)
+.if ${CC_VERSION:Mclang-*}
 CONFIGURE_ARGS+=	--with-toolchain-type=clang
 MAKE_ENV+=		USE_CLANG=true
 _WRAP_EXTRA_ARGS.CC+=	-Wno-return-type
@@ -146,11 +146,14 @@ CWRAPPERS_APPEND.cxx+=	-mstackrealign
 .else
 # GCC
 CONFIGURE_ARGS+=	--with-toolchain-type=gcc
+.  if !${CC_VERSION:Mgcc-[3-9]*}
 CWRAPPERS_APPEND.cc+=	-Wno-int-conversion
 CWRAPPERS_APPEND.cc+=	-Wno-implicit-function-declaration
 CWRAPPERS_APPEND.cc+=	-Wno-builtin-declaration-mismatch
 CWRAPPERS_APPEND.cc+=	-Wno-return-mismatch
 CWRAPPERS_APPEND.cc+=	-Wno-incompatible-pointer-types
+CWRAPPERS_APPEND.cxx+=	-Wno-narrowing
+.  endif
 .endif
 .include "bootstrap.mk"
 
