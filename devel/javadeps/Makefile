@@ -1,5 +1,4 @@
-# $NetBSD: Makefile,v 1.19 2026/11/26 00:57:15 gdt Exp $
-#
+# $NetBSD: Makefile,v 1.20 2026/12/09 17:33:21 wiz Exp $
 
 DISTNAME=	javadeps-1.1
 PKGREVISION=	1
@@ -12,11 +11,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Automatic dependency tracking for Java
 LICENSE=	gnu-gpl-v2
 
-PKG_DESTDIR_SUPPORT=	destdir
-
 WRKSRC=		${WRKDIR}/JavaDeps-1.1
 USE_JAVA=	run
-USE_TOOLS+=	pax
 
 INSTALLATION_DIRS=	bin share/doc/jdeps share/jdeps
 
@@ -29,11 +25,9 @@ do-build:
 	done
 
 do-install:
-	${INSTALL} ${WRKSRC}/jdeps ${DESTDIR}${PREFIX}/bin
+	${INSTALL_SCRIPT} ${WRKSRC}/jdeps ${DESTDIR}${PREFIX}/bin
 	${INSTALL_DATA} ${WRKSRC}/jdeps.jar ${DESTDIR}${PREFIX}/share/jdeps/jdeps.jar
-	cd ${WRKSRC}/doc && pax -rw -pp . ${DESTDIR}${PREFIX}/share/doc/jdeps
-	${CHOWN} -R ${BINOWN}:${BINGRP} \
-		${DESTDIR}${PREFIX}/share/jdeps ${DESTDIR}${PREFIX}/share/doc/jdeps
+	${INSTALL_DATA} ${WRKSRC}/doc/* ${DESTDIR}${PREFIX}/share/doc/jdeps
 
 .include "../../mk/java-vm.mk"
 .include "../../mk/bsd.pkg.mk"
