@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28550 2026/12/09 10:37:43 fox Exp $
+$NetBSD: TODO,v 1.28551 2026/12/09 14:12:17 wiz Exp $
 
 Suggested new packages
 ======================
@@ -627,6 +627,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o ffmpeg-9.0
 	o fifengine-0.4.3
 	o filerunner-14.06.18.10
+	o firefox-162.0
 	o flashplayer-0.4.13
 	o flops-2.2
 	o flow-tools-0.411
@@ -1027,6 +1028,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o p5-Authen-Simple-0.6
 	o p5-Class-DBI-Plugin-1.04
 	o p5-Clipboard-0.28
+	o p5-Crypt-OpenPGP-1.23
 	o p5-DBD-DB2-1.86
 	o p5-DBD-Oracle-1.80
 	o p5-DBD-Sybase-1.16
