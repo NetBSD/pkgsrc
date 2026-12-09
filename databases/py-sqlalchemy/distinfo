@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.88 2026/09/02 15:13:36 adam Exp $
+$NetBSD: distinfo,v 1.89 2026/12/09 12:00:23 adam Exp $
 
-BLAKE2s (sqlalchemy-2.0.52.tar.gz) = 8bd6447af1b3c65b2824130674ea87dbe7ec2fa087fe7da56c972f17fa413754
-SHA512 (sqlalchemy-2.0.52.tar.gz) = 9341389b75b684b37f2f1bba8fde882c95c77a68e5ff15b8ab16b163db9c31088a884352999b750fbabadbd723cff093e971035159e77562d5cd843305258fdd
-Size (sqlalchemy-2.0.52.tar.gz) = 9945637 bytes
+BLAKE2s (sqlalchemy-2.1.10.tar.gz) = 3f1b628cbb952d0b8d712faaccc55166303b87d4111321fb540f01668188f3ea
+SHA512 (sqlalchemy-2.1.10.tar.gz) = dc4a63632a743e85cd6612e15d8620f663e39d5643b55be6207eb610738f18214e9773e3636744b6c2bc58275ddab34a97e2e32905c1611c63c01fed19148c7b
+Size (sqlalchemy-2.1.10.tar.gz) = 10685308 bytes
