@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8890 2026/12/09 10:37:42 fox Exp $
+$NetBSD: CHANGES-2026,v 1.8891 2026/12/09 11:44:05 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13128,3 +13128,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-django-debug-toolbar to 9.0.0 [adam 2026-12-09]
 	Updated www/py-django-phonenumber-field to 9.0.0 [adam 2026-12-09]
 	Updated sysutils/py-Glances to 5.0.0 [fox 2026-12-09]
+	Updated devel/gitpane to 0.20.5 [pin 2026-12-09]
