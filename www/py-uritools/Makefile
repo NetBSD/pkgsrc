@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/12/07 11:04:49 adam Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/09 12:01:05 adam Exp $
 
-DISTNAME=	uritools-7.0.2
+DISTNAME=	uritools-7.0.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=u/uritools/}

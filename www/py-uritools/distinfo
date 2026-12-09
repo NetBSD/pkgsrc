@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/12/07 11:04:49 adam Exp $
+$NetBSD: distinfo,v 1.10 2026/12/09 12:01:05 adam Exp $
 
-BLAKE2s (uritools-7.0.2.tar.gz) = 5a7cc13a647d25265fb51a84f8e22e675c5a71a403d83a3a78ca87a7ea677a08
-SHA512 (uritools-7.0.2.tar.gz) = d14f6ba5016058568d64260e04baece798a3b0d70b04f4668af8a83f41992f4c40a776f3e9c4c2c85492815bfee7a2a97946f720cc6b80e9d2ea9a3458fc1930
-Size (uritools-7.0.2.tar.gz) = 28710 bytes
+BLAKE2s (uritools-7.0.3.tar.gz) = bc6351c68bc2a22822d4d35c89c4cb39f0575a0f24af35cc294b610f2d2be4f9
+SHA512 (uritools-7.0.3.tar.gz) = fcbc9caee065fc67e24117cba6de60d6094e06f8399603f9777429233b15c1c90e39daca2317b7460421a46c38b445eb32d0eb0ddd567d41353bdb5590e88e87
+Size (uritools-7.0.3.tar.gz) = 29387 bytes
