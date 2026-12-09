@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/12/07 11:16:04 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/09 07:36:41 adam Exp $
 
-BLAKE2s (python_gammu-3.5.1.tar.gz) = 92a2c79e861f6498fb023b708a82e818885841ffaec67fbf5335c7e79098cdb1
-SHA512 (python_gammu-3.5.1.tar.gz) = e60d913ae62394af754ae7bb85841bb7405578066fc019e40e27763755a8ba516d9c90a1a7ac4e041525e53cd8a262223ff4642e7dda359a78ba692d05b390b5
-Size (python_gammu-3.5.1.tar.gz) = 159499 bytes
+BLAKE2s (python_gammu-3.5.2.tar.gz) = 6b1da00add5c5f4320c24587e1d88422310f4c7472e79857f93dc85e2d463857
+SHA512 (python_gammu-3.5.2.tar.gz) = 03942164ab56ab49c396e76a4f7650bed82b7634194d060ac6d483b3dd9ba6d3cc4b3380e9a6a361ac5453bf3cd9999041aa7e30a66026bd162472c6b1ac837a
+Size (python_gammu-3.5.2.tar.gz) = 159775 bytes
