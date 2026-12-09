@@ -1,0 +1,45 @@
+$NetBSD: patch-Makefile.in,v 1.1 2026/12/09 16:38:46 wiz Exp $
+
+Permissions are handled in pkgsrc Makefile.
+Honor LDFLAGS.
+
+--- Makefile.in.orig	2003-07-20 03:39:22.000000000 +0000
++++ Makefile.in
+@@ -43,28 +43,16 @@ $(BIN)/heyu:	heyu
+ 
+ $(BIN)/heyu:	heyu
+ 	cp heyu $(BIN)
+-	chgrp $(GROUP) $(BIN)/heyu
+-	chmod 755 $(BIN)/heyu
+-	chown $(OWNER) $(BIN)/heyu
+ 	./install.sh
+ 
+ $(BIN)/makesched:	makesched
+ 	cp makesched $(BIN)
+-	chgrp $(GROUP) $(BIN)/makesched
+-	chmod 755 $(BIN)/makesched
+-	chown $(OWNER) $(BIN)/makesched
+ 
+ $(BIN)/heyuhelper:	heyuhelper
+ 	if test ! -f $(BIN)/heyuhelper ; then cp heyuhelper $(BIN) ; fi
+-	chgrp $(GROUP) $(BIN)/heyuhelper
+-	chmod 755 $(BIN)/heyuhelper
+-	chown $(OWNER) $(BIN)/heyuhelper
+ 
+ $(BIN)/dawndusk:	dawndusk
+ 	cp dawndusk $(BIN)
+-	chgrp $(GROUP) $(BIN)/dawndusk
+-	chmod 755 $(BIN)/dawndusk
+-	chown $(OWNER) $(BIN)/dawndusk
+ 
+ $(MAN)/heyu.1: heyu.1
+ 	if test ! -d $(MAN) ; then mkdir -p -m 775 $(MAN) ; fi
+@@ -158,7 +146,7 @@ dawndusk:	dusk.o sunrise.o
+ 	echo all done
+ 
+ dawndusk:	dusk.o sunrise.o
+-	$(CC) -o dawndusk dusk.o sunrise.o $(LIBS)
++	$(CC) $(LDFLAGS) -o dawndusk dusk.o sunrise.o $(LIBS)
+ 
+ list:
+ 	@ls $(EVERYTHING) | more

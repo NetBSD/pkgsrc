@@ -1,8 +1,11 @@
-$NetBSD: patch-ae,v 1.4 2005/11/10 18:00:09 joerg Exp $
+$NetBSD: patch-ae,v 1.5 2026/12/09 16:38:46 wiz Exp $
+
+Adapt paths to pkgsrc.
+Honor CFLAGS.
 
 --- Configure.orig	2003-03-31 06:58:14.000000000 +0000
 +++ Configure
-@@ -15,9 +15,9 @@ EoF
+@@ -15,9 +15,9 @@ cat >> Makefile <<EoF
  
  # paths:
  cat >> Makefile <<EoF
@@ -15,7 +18,21 @@ $NetBSD: patch-ae,v 1.4 2005/11/10 18:00:09 joerg Exp $
  GROUP = sys
  OWNER = root
  
-@@ -81,7 +81,7 @@ EoF
+@@ -61,7 +61,7 @@ case "$SYS" in
+     linux)
+         cat >> Makefile <<-EoF
+ 	CC = gcc
+-	CFLAGS = -g -O \$(DFLAGS) -Wall
++	CFLAGS += -g -O \$(DFLAGS) -Wall
+ 	DFLAGS = -DSYSV -DPOSIX -DHAS_ITIMER -DLINUX -DHASSELECT
+ 	LIBS = -lm -lc
+ EoF
+@@ -77,14 +77,14 @@ EoF
+ 	fi
+ 	cat >> Makefile <<-EoF
+ 		DFLAGS = -DSYSV -DPOSIX -DSOLARIS -DLOCKDIR=\"/var/spool/locks\" -DHASSELECT
+-		CFLAGS = -g -O \$(DFLAGS) -Wall
++		CFLAGS += -g -O \$(DFLAGS) -Wall
  		LIBS = -lm -lc
  EoF
  	;;
@@ -23,13 +40,63 @@ $NetBSD: patch-ae,v 1.4 2005/11/10 18:00:09 joerg Exp $
 +    freebsd|openbsd|dragonfly)
  	cat >> Makefile <<-EoF
  		CC = gcc
- 		CFLAGS = -g -O \$(DFLAGS) -Wall
-@@ -117,7 +117,7 @@ EoF
+-		CFLAGS = -g -O \$(DFLAGS) -Wall
++		CFLAGS += -g -O \$(DFLAGS) -Wall
+ 		LIBS = -lm -lc
+ 		DFLAGS= -DHASSELECT -DNEEDGTIME -DFREEBSD
+ EoF
+@@ -94,7 +94,7 @@ EoF
+ 		CC = cc
+ 		MAN = /usr/local/man/man.1
+ 		MAN5 = /usr/local/man/man.5
+-		CFLAGS = -O \$(DFLAGS)
++		CFLAGS += -O \$(DFLAGS)
+ 		LIBS = -lm -lc -lsocket
+ 		DFLAGS= -DSYSV -DHASSELECT -DSCO
+ EoF
+@@ -103,23 +103,23 @@ EoF
+     generic)
+     	cat >> Makefile <<-EoF
+ 		CC = gcc
+-		CFLAGS = -g -O \$(DFLAGS) -Wall
++		CFLAGS += -g -O \$(DFLAGS) -Wall
+ 		LIBS = -lm -lc
+ EoF
+ 	;;
+     aix|sysv)
+ 	cat >> Makefile <<-EoF
+ 		CC = gcc
+-		CFLAGS = -g -O \$(DFLAGS) -Wall
++		CFLAGS += -g -O \$(DFLAGS) -Wall
+ 		LIBS = -lm -lc
+ 		DFLAGS = -DSYSV -DPOSIX 
+ EoF
  	;;
      netbsd)
  	cat >> Makefile <<-EoF
 -		DFLAGS = -DPOSIX -DLOCKDIR=\"/var/spool/lock\"
 +		DFLAGS = -DPOSIX -DLOCKDIR=\"/var/spool/lock\" -DNETBSD -DNEEDGTIME
  		CC = gcc
- 		CFLAGS = -g -O \$(DFLAGS) -Wall
+-		CFLAGS = -g -O \$(DFLAGS) -Wall
++		CFLAGS += -g -O \$(DFLAGS) -Wall
  		LIBS = -lm -lc
+ EoF
+ 	;;
+@@ -127,7 +127,7 @@ EoF
+ 	cat >> Makefile <<-EoF
+ 		CC = gcc
+ 		DFLAGS =  -DPOSIX
+-		CFLAGS = -g \$(DFLAGS) -posix
++		CFLAGS += -g \$(DFLAGS) -posix
+ 		LDFLAGS = -posix
+ 		LIBS = -lm -lposix
+ 
+@@ -137,7 +137,7 @@ EoF
+ 	cat >> Makefile <<-EoF
+ 		GROUP = uucp
+ 		CC = gcc
+-		CFLAGS = -g \$(DFLAGS)
++		CFLAGS += -g \$(DFLAGS)
+ 		LIBS = -lm -lc
+ 		DFLAGS = -DSYSV -DHAS_ITIMER -DOSF1 -DLOCKDIR=\"/var/spool/locks\"
+ EoF
