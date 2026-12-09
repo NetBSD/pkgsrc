@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8894 2026/12/09 12:03:44 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8895 2026/12/09 12:10:12 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13133,3 +13133,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/mirador to 1.22.5 [pin 2026-12-09]
 	Updated databases/py-sqlalchemy to 2.1.10 [adam 2026-12-09]
 	Updated www/py-uritools to 7.0.3 [adam 2026-12-09]
+	Updated security/adguardhome to 1.0.2 [adam 2026-12-09]
+	Updated net/helm to 4.3.3 [adam 2026-12-09]
