@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.1 2024/05/21 13:15:24 cheusov Exp $
+$NetBSD: distinfo,v 1.2 2026/12/09 09:08:50 adam Exp $
 
-BLAKE2s (agate-sql-0.7.2.tar.gz) = 7f50452ab2cdf45de78336d54e4fe969fba9e8f5f39ffeda2fcea25e8b28213d
-SHA512 (agate-sql-0.7.2.tar.gz) = c24026d93479003672efaa04654719183eb69bd86d24916f2618ed88ebbe8b51f2dac3c6fcbfd3c18643fbab0a2564670909350e1379eca621ccd42ab411251e
-Size (agate-sql-0.7.2.tar.gz) = 13695 bytes
-SHA1 (patch-tests_test__agatesql.py) = 158fd19be1c60352b58d25396a146eda446af544
+BLAKE2s (agate_sql-0.7.3.tar.gz) = 189557059b21ab2b3c76ad4151e6ead0d3180bd80d28549abed0f88e753670d0
+SHA512 (agate_sql-0.7.3.tar.gz) = 93e1e6e61ae6e9fb610cf8c8cdaf53a443863aa73fcb1655eb31b567e559f6b0551cd3278f79319441749075483c1b58c2236dabee781f981dedef18b5566291
+Size (agate_sql-0.7.3.tar.gz) = 13936 bytes
+SHA1 (patch-tests_test__agatesql.py) = 15f28b9f7a9c602fd0e4492d6761ad0345242a81
