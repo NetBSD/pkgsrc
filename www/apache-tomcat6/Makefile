@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.22 2024/07/18 12:05:42 ryoon Exp $
-#
+# $NetBSD: Makefile,v 1.23 2026/12/09 18:50:53 wiz Exp $
 
 DISTNAME=	apache-tomcat-${TOMCAT_VER}
+PKGREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_APACHE:=tomcat/tomcat-6/v${TOMCAT_VER}/bin/}
 
@@ -19,8 +19,6 @@ USE_JAVA=	run
 USE_JAVA2=	1.5
 USE_TOOLS+=	pax
 
-PKG_DESTDIR_SUPPORT=	destdir
-
 .include "../../mk/bsd.prefs.mk"
 
 TOMCAT_VER=		6.0.53
@@ -31,7 +29,7 @@ RCD_SCRIPTS=		tomcat
 SMF_NAME=		tomcat
 TOMCAT_USER?=		tomcat
 TOMCAT_GROUP?=		tomcat
-USERGROUP_PHASE=	pre-install
+
 PKG_GROUPS=		${TOMCAT_GROUP}
 PKG_USERS=		${TOMCAT_USER}:${TOMCAT_GROUP}
 PKG_GROUPS_VARS+=	TOMCAT_GROUP
@@ -62,6 +60,8 @@ CONF_FILES_PERMS+=	${EGDIR}/${f} ${PKG_SYSCONFDIR.tomcat}/${f} \
 .for d in ${WORK_DIRS}
 OWN_DIRS_PERMS+=	${TOMCAT_HOME}/${d} ${TOMCAT_USER} ${TOMCAT_GROUP} 0755
 .endfor
+
+SPECIAL_PERMS+=		${TOMCAT_HOME}/conf ${TOMCAT_USER} ${TOMCAT_GROUP} ${PKGDIRMODE}
 
 INSTALLATION_DIRS+=	${TOMCAT_HOME} ${EGDIR} ${DOCDIR}
 
@@ -97,10 +97,6 @@ do-install:
 	${FIND} ${DESTDIR}${TOMCAT_HOME} -type f -name \*.sh -print | \
 		${XARGS} ${CHMOD} ${BINMODE}
 
-	${CHOWN} -R ${TOMCAT_USER}:${TOMCAT_GROUP} \
-		${DESTDIR}${TOMCAT_HOME}/webapps
-	${CHOWN} ${TOMCAT_USER}:${TOMCAT_GROUP} \
-		${DESTDIR}${TOMCAT_HOME}/conf
-
+.include "webapps.mk"
 .include "../../mk/java-vm.mk"
 .include "../../mk/bsd.pkg.mk"
