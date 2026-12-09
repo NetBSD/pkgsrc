@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8907 2026/12/09 17:23:48 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8908 2026/12/09 17:36:14 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13147,3 +13147,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/heyu to 1.35nb2 [wiz 2026-12-09]
 	Updated games/falcons-eye to 1.9.3nb18 [wiz 2026-12-09]
 	Updated games/dopewars to 1.6.2nb31 [wiz 2026-12-09]
+	Updated net/dgd to 1.2.0.4nb2 [wiz 2026-12-09]
