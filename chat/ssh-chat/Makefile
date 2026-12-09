@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.41 2026/11/10 18:55:01 bsiegert Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/09 08:36:14 bsiegert Exp $
 
 GITHUB_TAG=	v${PKGVERSION_NOREV}
 DISTNAME=	ssh-chat-1.10
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	chat security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=shazow/}
 GITHUB_PROJECT=	ssh-chat

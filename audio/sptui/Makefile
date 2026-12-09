@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/11/10 18:55:00 bsiegert Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/09 08:36:13 bsiegert Exp $
 
 DISTNAME=	sptui-0.1.4
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=szktkfm/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

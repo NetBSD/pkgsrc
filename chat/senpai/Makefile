@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.54 2026/11/10 18:55:01 bsiegert Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/09 08:36:14 bsiegert Exp $
 
 DISTNAME=	senpai-0.5.0
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GITHUB:=delthas/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

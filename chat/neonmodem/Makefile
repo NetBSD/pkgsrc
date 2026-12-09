@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.39 2026/11/22 17:40:21 wiz Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/09 08:36:14 bsiegert Exp $
 
 DISTNAME=	neonmodem-2.1.0
+PKGREVISION=	1
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mrusme/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

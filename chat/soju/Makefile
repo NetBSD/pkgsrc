@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.25 2026/11/10 18:55:01 bsiegert Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/09 08:36:14 bsiegert Exp $
 
 DISTNAME=	soju-${VERSION}
 VERSION=	0.11.1
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	chat
 MASTER_SITES=	https://codeberg.org/emersion/soju/releases/download/v${VERSION}/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.59 2026/11/10 18:55:04 bsiegert Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/09 08:36:16 bsiegert Exp $
 
 DISTNAME=	fq-0.18.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=wader/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/11/10 18:55:04 bsiegert Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/09 08:36:16 bsiegert Exp $
 
 DISTNAME=	v${PKGVERSION_NOREV}
 PKGNAME=	gitea-runner-3.3.1
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	devel
 MASTER_SITES=	https://gitea.com/gitea/runner/archive/
 DIST_SUBDIR=	runner

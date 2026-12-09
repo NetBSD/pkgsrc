@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.45 2026/11/10 18:55:03 bsiegert Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/09 08:36:15 bsiegert Exp $
 
 DISTNAME=		asdf-0.20.2
-PKGREVISION=		2
+PKGREVISION=		3
 CATEGORIES=		devel
 MASTER_SITES=		${MASTER_SITE_GITHUB:=asdf-vm/}
 GITHUB_TAG=		v${PKGVERSION_NOREV}

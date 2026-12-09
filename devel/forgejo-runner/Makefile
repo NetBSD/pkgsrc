@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2026/12/05 04:39:56 khorben Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/09 08:36:16 bsiegert Exp $
 
 DISTNAME=	v${PKGVERSION_NOREV}
 PKGNAME=	forgejo-runner-13.3.0
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	devel
 MASTER_SITES=	https://code.forgejo.org/forgejo/runner/archive/
 DIST_SUBDIR=	runner
