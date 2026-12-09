@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8880 2026/12/09 06:56:54 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8881 2026/12/09 07:13:49 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13109,3 +13109,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/usbids to 20261125 [drixter 2026-12-08]
 	Updated devel/pnpm to 12.28.0 [adam 2026-12-09]
 	Updated graphics/lerc to 4.3.1 [adam 2026-12-09]
+	Updated devel/cmocka to 2.0.2nb1 [wiz 2026-12-09]
