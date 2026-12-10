@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8950 2026/12/10 13:50:52 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.8951 2026/12/10 15:01:35 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13200,3 +13200,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-Perl-PrereqScanner-NotQuiteLite to 0.9918 [wen 2026-12-10]
 	Updated devel/p5-Test-ExpectAndCheck to 0.08 [wen 2026-12-10]
 	Updated geography/proj-data to 1.25 [gdt 2026-12-10]
+	Updated www/php-contao-manager to 1.10.20 [taca 2026-12-10]
