@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8956 2026/12/10 19:22:29 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8957 2026/12/10 22:30:08 nros Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13223,3 +13223,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/py-certbot-dns-sakuracloud to 5.11.0 [adam 2026-12-10]
 	Updated security/py-certbot-nginx to 5.11.0 [adam 2026-12-10]
 	Updated x11/swt to 4.40 [wiz 2026-12-10]
+	Updated chat/prosody to 13.0.8 [nros 2026-12-10]
