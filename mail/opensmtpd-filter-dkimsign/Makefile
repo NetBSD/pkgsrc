@@ -1,10 +1,12 @@
-# $NetBSD: Makefile,v 1.8 2026/12/07 11:59:29 tm Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/10 07:28:14 wiz Exp $
 
 DISTNAME=	filter-dkimsign-0.6
 PKGNAME=	${DISTNAME:S|^|opensmtpd-|}
 PKGREVISION=	4
 CATEGORIES=	mail
 MASTER_SITES=	https://src.imperialat.at/releases/
+# remove on next update
+DIST_SUBDIR=	filter-dkimsign-0.6v2
 
 MAINTAINER=	vins@NetBSD.org
 HOMEPAGE=	https://src.imperialat.at/?action=summary&path=filter-dkimsign.git
