@@ -1,9 +1,6 @@
-# $NetBSD: Makefile,v 1.70 2026/11/11 11:53:37 wiz Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/10 13:23:05 gdt Exp $
 
-# Note that 9.8.0 caused problems with ETRF due to the EPSG database
-# adding an ensemble, and this release reverts the EPSG database
-# upgrade.
-VERSION_BASE=	9.8.1
+VERSION_BASE=	9.9.0
 # Accommodate testing RCs (names like 9.0RC1, unpacking to 9.0).
 #VERSION_RC=	RC1
 VERSION=	${VERSION_BASE}${VERSION_RC}
@@ -11,7 +8,6 @@ WRKFINAL=	proj-${VERSION_BASE}
 WRKSRC=		${WRKDIR}/${WRKFINAL}
 DISTNAME=	proj-${VERSION}
 #PKGREVISION=	0
-PKGREVISION=	2
 CATEGORIES=	geography
 MASTER_SITES=	https://download.osgeo.org/proj/
 DISTFILES=	${DISTNAME}${EXTRACT_SUFX}
