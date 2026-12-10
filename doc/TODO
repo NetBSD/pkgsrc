@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28564 2026/12/10 19:22:29 wiz Exp $
+$NetBSD: TODO,v 1.28565 2026/12/10 19:23:34 wiz Exp $
 
 Suggested new packages
 ======================
@@ -382,9 +382,6 @@ Suggested new packages
 	libretro-tyrquake (wip), libretro-prboom (wip), libretro-easyrpg,
 	libretro-scummvm, libretro-stonesoup, libretro-cannonball,
 	libretro-reminiscence
-
-	Standard Widget Toolkit (SWT)
-	https://eclipse.dev/eclipse/swt/
 
 
 Suggested package updates
