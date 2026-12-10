@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.29 2026/12/07 11:15:11 adam Exp $
+$NetBSD: distinfo,v 1.30 2026/12/10 11:05:44 adam Exp $
 
-BLAKE2s (Gammu-1.45.2.tar.gz) = 9220259076a84b4338568b27d066efb83e1ff6595f428c255d0374fb038234ca
-SHA512 (Gammu-1.45.2.tar.gz) = 1c8c34b71433f49e357b2dbff86b0e0d8ca5722103a90d9062d8719367022785ebf3ea53b3b24492949dcaf3071a2a22bb72d52d009c50034de161c3e78cb71c
-Size (Gammu-1.45.2.tar.gz) = 3240896 bytes
+BLAKE2s (Gammu-1.45.3.tar.gz) = fa5854ba49f106a2e054d024dfdd6f50fa5136cdbd6c35b675ebf6bc0df961a9
+SHA512 (Gammu-1.45.3.tar.gz) = d7ba9e7418f285e8ce34ab6d3d6b628b1cc56e89e06d93b47b7a047abcc3d93d138e4388b6299257fc6dd84877172adbb2b991c0065b55e873e7fedaeb0761bf
+Size (Gammu-1.45.3.tar.gz) = 3253098 bytes
 SHA1 (patch-contrib_smscgi_sms__cgi.c) = 39598119eae4fd27d6d1844ca4a846fc79b126c1
 SHA1 (patch-libgammu_phone_at_at-sms.c) = 551cd6c659bb5aef6b3f02280cc758564d28988e
 SHA1 (patch-smsd_services_pgsql.c) = bf3ffb6598385895782a70be5cacda3f94d8cd4b

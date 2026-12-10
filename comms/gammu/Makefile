@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.74 2026/12/07 11:15:11 adam Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/10 11:05:44 adam Exp $
 
-DISTNAME=	Gammu-1.45.2
+DISTNAME=	Gammu-1.45.3
 PKGNAME=	${DISTNAME:tl}
 CATEGORIES=	comms
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gammu/}
