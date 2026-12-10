@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.11 2025/09/14 22:33:25 jschauma Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/10 13:20:57 nros Exp $
 
 VERSION=	0.10.0
 DISTNAME=	oqs-provider-${VERSION}
 DIST_SUBDIR=	${PKGNAME_NOREV}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=open-quantum-safe/}
 

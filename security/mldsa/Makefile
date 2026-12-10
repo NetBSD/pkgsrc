@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/11/19 01:18:03 agc Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/10 13:20:57 nros Exp $
 
 DISTNAME=		mldsa-${VERSION}
 VERSION=		20261118
+PKGREVISION=		1
 CATEGORIES=		security
 MASTER_SITES=		-${MASTER_SITE_CODEBERG:=agc-codeberg/mldsa/archive/${VERSION}.tar.gz}
 
