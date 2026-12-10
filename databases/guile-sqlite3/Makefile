@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.23 2026/11/11 11:52:10 wiz Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/10 11:26:30 nros Exp $
 
 DISTNAME=	v0.1.3
 DIST_SUBDIR=	${PKGNAME_NOREV}
 PKGNAME=	guile-sqlite3-${DISTNAME:S/v//}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	databases
 # \todo Update to codeberg
 MASTER_SITES=	https://notabug.org/guile-sqlite3/guile-sqlite3/archive/

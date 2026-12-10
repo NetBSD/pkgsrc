@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.41 2026/10/13 17:54:19 gdt Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/10 11:26:31 nros Exp $
 
 VERSION=	4.7.1
 DISTNAME=	libctl-${VERSION}
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=NanoComp/}
 GITHUB_RELEASE=	v${VERSION}

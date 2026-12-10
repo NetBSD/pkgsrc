@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.4 2022/03/14 15:33:46 nikita Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/10 11:26:32 nros Exp $
 
 DISTNAME=	gash-0.3.0
 PKGNAME=	guile-${DISTNAME}
+PKGREVISION=	1
 CATEGORIES=	shells
 MASTER_SITES=	http://download.savannah.nongnu.org/releases/gash/
 

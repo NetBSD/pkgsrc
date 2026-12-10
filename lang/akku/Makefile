@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.3 2026/10/25 14:08:12 ktnb Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/10 11:26:31 nros Exp $
 
 DISTNAME=	akku-1.2.0
+PKGREVISION=	1
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GITLAB:=-/project/6808260/uploads/44040730f50c8a202e8d39b2c3a8f377/}
 

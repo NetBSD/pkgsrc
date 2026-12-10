@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2022/03/14 15:39:07 nikita Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/10 11:26:30 nros Exp $
 
 DISTNAME=	scheme-bytestructures-1.0.10
 PKGNAME=	${DISTNAME:S/scheme/guile/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=TaylanUB/}
 GITHUB_PROJECT=	scheme-bytestructures

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.7 2026/10/13 17:55:49 gdt Exp $
+# $NetBSD: buildlink3.mk,v 1.8 2026/12/10 11:26:31 nros Exp $
 
 BUILDLINK_TREE+=	libctl
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libctl
 LIBCTL_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libctl+=	libctl>=4.7.1
-BUILDLINK_ABI_DEPENDS.libctl?=	libctl>=4.7.1
+BUILDLINK_ABI_DEPENDS.libctl?=	libctl>=4.7.1nb1
 BUILDLINK_PKGSRCDIR.libctl?=	../../devel/libctl
 
 .include "../../lang/guile30/buildlink3.mk"

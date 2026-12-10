@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.62 2026/10/15 00:02:52 gdt Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/10 11:26:30 nros Exp $
 
 DISTNAME=	guile-pg-0.50
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	databases
 MASTER_SITES=	http://download.savannah.nongnu.org/releases/guile-pg/
 EXTRACT_SUFX=	.tar.lz

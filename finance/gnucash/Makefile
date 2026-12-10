@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.392 2026/11/11 11:53:09 wiz Exp $
+# $NetBSD: Makefile,v 1.393 2026/12/10 11:26:31 nros Exp $
 
 DISTNAME=		gnucash-5.17
-PKGREVISION=		2
+PKGREVISION=		3
 CATEGORIES=		finance
 MASTER_SITES=		${MASTER_SITE_GITHUB:=gnucash/}
 GITHUB_RELEASE=		${PKGVERSION_NOREV}

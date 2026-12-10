@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/11/10 15:43:51 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/10 11:26:32 nros Exp $
 
 DISTNAME=		libmatheval-1.1.12
+PKGREVISION=		1
 CATEGORIES=		math
 MASTER_SITES=		${MASTER_SITE_GNU:=libmatheval/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.25 2026/11/11 11:54:24 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/10 11:26:31 nros Exp $
 
 DISTNAME=	mailutils-3.21
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GNU:=mailutils/}
 

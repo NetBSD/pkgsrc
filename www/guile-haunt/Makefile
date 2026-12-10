@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2023/05/16 15:29:38 nikita Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/10 11:26:32 nros Exp $
 
 DISTNAME=	haunt-0.2.6
 PKGNAME=	guile-${DISTNAME}
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	www
 MASTER_SITES=	https://files.dthompson.us/haunt/
 
