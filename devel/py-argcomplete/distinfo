@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.45 2026/11/24 16:23:36 adam Exp $
+$NetBSD: distinfo,v 1.46 2026/12/10 19:00:35 adam Exp $
 
-BLAKE2s (argcomplete-3.8.0.tar.gz) = 77e44380e8c0fb656bb07a7a83456d1d90b2732e8e2b88bd357c43c954ca871b
-SHA512 (argcomplete-3.8.0.tar.gz) = debddb14741002172abfe40362a7ab64725aa78a13cb362073239ebb82b041fc1d08cdc0d2cd6beb938f325e8ad7cdc6ff5951411be56b45ef454a63bf95745b
-Size (argcomplete-3.8.0.tar.gz) = 82835 bytes
+BLAKE2s (argcomplete-3.9.1.tar.gz) = d6b39816a89433a9cd1215c673174be23b7f37a55d35002cd15e74d1fc1011a7
+SHA512 (argcomplete-3.9.1.tar.gz) = 263d91cbe34cdeb16f7fae0809f9cf18b9f6b0a41a7a419c5c2a91505cc85fdd39dd273bacf867c92fcd7c69a9d1b343c3c1578ba1799f64b93f23fa43fffda3
+Size (argcomplete-3.9.1.tar.gz) = 84145 bytes
