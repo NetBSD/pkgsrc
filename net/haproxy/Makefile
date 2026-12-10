@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.170 2026/11/30 07:48:32 adam Exp $
+# $NetBSD: Makefile,v 1.171 2026/12/10 10:17:44 adam Exp $
 
-DISTNAME=	haproxy-3.4.9
+DISTNAME=	haproxy-3.5.0
 CATEGORIES=	net www
 MASTER_SITES=	https://www.haproxy.org/download/${PKGVERSION_NOREV:R}/src/
 
