@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.31 2026/11/12 08:02:03 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/10 10:09:12 adam Exp $
 
-DISTNAME=	node-v22.23.5
+DISTNAME=	node-v22.24.0
 EXTRACT_SUFX=	.tar.xz
 
 USE_LANGUAGES=	c c++
