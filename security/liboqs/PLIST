@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.6 2026/02/24 16:26:27 triaxx Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/10 13:14:05 nros Exp $
 include/oqs/aes_ops.h
 include/oqs/common.h
 include/oqs/kem.h
@@ -27,5 +27,7 @@ lib/cmake/liboqs/liboqsConfig.cmake
 lib/cmake/liboqs/liboqsConfigVersion.cmake
 lib/cmake/liboqs/liboqsTargets-noconfig.cmake
 lib/cmake/liboqs/liboqsTargets.cmake
-lib/liboqs.a
+lib/liboqs.so
+lib/liboqs.so.${PKGVERSION}
+lib/liboqs.so.9
 lib/pkgconfig/liboqs.pc
