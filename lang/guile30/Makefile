@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.16 2026/12/03 02:51:08 gdt Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/10 11:17:58 nros Exp $
 
 DISTNAME=	guile-3.0.12
 PKGNAME=	${DISTNAME:S/guile/guile30/}
+PKGREVISION=	1
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GNU:=guile/}
 #MASTER_SITES=	https://alpha.gnu.org/gnu/guile/
@@ -80,6 +81,7 @@ BUILDLINK_API_DEPENDS.boehm-gc+=	boehm-gc>=8.0.4nb1
 .include "../../devel/libltdl/buildlink3.mk"
 .include "../../devel/readline/buildlink3.mk"
 .include "../../textproc/libunistring/buildlink3.mk"
+.include "../../mk/atomic64.mk"
 .include "../../mk/pax.mk"
 .include "../../mk/pthread.buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
