@@ -1,0 +1,24 @@
+$NetBSD: patch-configure,v 1.1 2026/12/10 21:23:02 wiz Exp $
+
+Add missing return types.
+
+--- configure.orig	2026-12-10 21:21:56.621412632 +0000
++++ configure
+@@ -622,7 +622,7 @@ cat > conftest.$ac_ext <<EOF
+ cat > conftest.$ac_ext <<EOF
+ #line 624 "configure"
+ #include "confdefs.h"
+-main(){return(0);}
++int main(){return(0);}
+ EOF
+ if { (eval echo configure:628: \"$ac_link\") 1>&5; (eval $ac_link) 2>&5; } && test -s conftest; then
+   ac_cv_prog_cc_works=yes
+@@ -1369,7 +1369,7 @@ sparc_address_test (arg) int arg;
+     }
+   }
+ }
+-main() {
++int main() {
+   pid_t parent = getpid ();
+   pid_t child;
+ 
