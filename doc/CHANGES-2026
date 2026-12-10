@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8936 2026/12/10 09:55:13 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8937 2026/12/10 10:11:02 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13178,3 +13178,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/p5-Image-ExifTool to 13.66 [wiz 2026-12-10]
 	Updated devel/py-pip to 26.3.1 [wiz 2026-12-10]
 	Updated databases/prometheus to 3.13.7 [wiz 2026-12-10]
+	Updated lang/nodejs22 to 22.24.0 [adam 2026-12-10]
+	Updated lang/nodejs24 to 24.24.0 [adam 2026-12-10]
+	Updated lang/nodejs to 26.15.0 [adam 2026-12-10]
