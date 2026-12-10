@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.29 2026/11/04 15:47:52 taca Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/10 15:01:25 taca Exp $
 #
 
 DISTNAME=	${CM_NAME}.phar
@@ -23,7 +23,7 @@ DEPENDS+=	${PHP_PKG_PREFIX}-sodium>=${PHP_BASE_VERS}:../../security/php-sodium
 DEPENDS+=	${PHP_PKG_PREFIX}-pecl-mcrypt>=1.0.1:../../security/php-pecl-mcrypt
 
 CM_NAME=	contao-manager
-CM_VERSION=	1.10.19
+CM_VERSION=	1.10.20
 NO_BUILD=	yes
 
 PHP_VERSIONS_ACCEPTED=	82 83 84 85
