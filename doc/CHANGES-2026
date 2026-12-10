@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8942 2026/12/10 12:22:16 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8943 2026/12/10 12:28:25 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13190,3 +13190,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/apache24 to 2.4.72 [adam 2026-12-10]
 	Updated databases/tdb to 1.4.16 [adam 2026-12-10]
 	Updated security/py-fido2 to 2.3.0 [adam 2026-12-10]
+	Updated textproc/py-tree-sitter to 0.27.0 [adam 2026-12-10]
+	Updated net/py-zeroconf to 0.154.1 [adam 2026-12-10]
