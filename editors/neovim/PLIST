@@ -1,8 +1,8 @@
-@comment $NetBSD: PLIST,v 1.17 2026/12/10 10:36:23 adam Exp $
+@comment $NetBSD: PLIST,v 1.18 2026/12/10 10:48:13 adam Exp $
 bin/nvim
 @pkgdir lib/nvim
 man/man1/nvim.1
-${PLIST.desktop}share/applications/nvim.desktop
+${PLIST.desktop}share/applications/org.neovim.nvim.desktop
 share/icons/hicolor/128x128/apps/nvim.png
 share/locale/af/LC_MESSAGES/nvim.mo
 share/locale/az/LC_MESSAGES/nvim.mo
