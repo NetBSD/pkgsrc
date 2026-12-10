@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.141 2026/12/09 08:36:15 bsiegert Exp $
+# $NetBSD: Makefile,v 1.142 2026/12/10 09:54:50 wiz Exp $
 
 # Note that this package intends to track the Prometheus LTS version.
 # See: https://prometheus.io/docs/introduction/release-cycle/
-DISTNAME=		prometheus-3.13.5
+DISTNAME=		prometheus-3.13.7
 MASTER_SITES=		${MASTER_SITE_GITHUB:=prometheus/}
-PKGREVISION=		2
 CATEGORIES=		databases
 GITHUB_TAG=		v${PKGVERSION_NOREV}
 
