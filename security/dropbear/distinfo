@@ -1,10 +1,9 @@
-$NetBSD: distinfo,v 1.41 2026/08/24 13:09:40 adam Exp $
+$NetBSD: distinfo,v 1.42 2026/12/10 12:44:11 adam Exp $
 
-BLAKE2s (dropbear-2026.94.tar.bz2) = 73b8bfc0665403464c70456668f48e350ee22d51def8e1898f3129331afde7f0
-SHA512 (dropbear-2026.94.tar.bz2) = f69017908533353740167450f678659990d28534a1524efca578ab378ab3ff03e43fe0f9a6f74d9acd4c7f16187c074373009f1cd231efe9865e337e03ce0d51
-Size (dropbear-2026.94.tar.bz2) = 2386978 bytes
+BLAKE2s (dropbear-2026.95.tar.bz2) = 674014db99391d1c4beb88c5b29e787bb211df31abe487a6f193cfabcbfc7234
+SHA512 (dropbear-2026.95.tar.bz2) = b1a911cdcc17b9c0f3e0ea75430f2e3a96a1ce25cef830fa6b48e7a717f822d2ebec53420f0ee34342f62cb3e81cf0dd59712bfe8c32111101b52a4bc3bcfa3a
+Size (dropbear-2026.95.tar.bz2) = 2388379 bytes
 SHA1 (patch-Makefile.in) = 0bb649ed8688666513c35e139e7e349fd83b3a1b
-SHA1 (patch-configure) = b17f647043b212adda53aad7fb8dc7e639be9494
 SHA1 (patch-localoptions.h) = 59ddfe3717e7fb961f597be7645557e11bd6e9fb
 SHA1 (patch-src_default__options.h) = c0be06f186a4fb07ad0aedc26047f7077847e75a
 SHA1 (patch-src_scp.c) = 82cf3046099b80626a9cb6ce35d5e157598a4831

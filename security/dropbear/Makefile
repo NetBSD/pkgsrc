@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.49 2026/08/24 13:09:40 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/10 12:44:11 adam Exp $
 
-DISTNAME=	dropbear-2026.94
+DISTNAME=	dropbear-2026.95
 CATEGORIES=	security
 MASTER_SITES=	https://matt.ucc.asn.au/dropbear/releases/
 EXTRACT_SUFX=	.tar.bz2
