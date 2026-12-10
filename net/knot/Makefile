@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.107 2026/11/11 11:55:03 wiz Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/10 09:29:53 drixter Exp $
 
-DISTNAME=	knot-3.6.2
-PKGREVISION=	1
+DISTNAME=	knot-3.6.3
 CATEGORIES=	net
 MASTER_SITES=	https://knot-dns.nic.cz/release/
 EXTRACT_SUFX=	.tar.xz

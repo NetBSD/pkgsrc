@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.62 2026/10/21 19:27:28 drixter Exp $
+$NetBSD: distinfo,v 1.63 2026/12/10 09:29:53 drixter Exp $
 
-BLAKE2s (knot-3.6.2.tar.xz) = 60a9da528681bb5dc3ff75d522887a997b3143b2a68d45ef0a7458c91e03ca83
-SHA512 (knot-3.6.2.tar.xz) = a3178530cb8f4e1739a70f4267a543ec285e83139f551a5aac664db38a560309e6e7b3cb6f65d74b7b23b69a4636c918f7eee71f107500b0bc5f6453ac340f0a
-Size (knot-3.6.2.tar.xz) = 1857304 bytes
+BLAKE2s (knot-3.6.3.tar.xz) = 1e795dc67041767bad822706926568eac56b3ff16100c091cde65390bc5eed1a
+SHA512 (knot-3.6.3.tar.xz) = bbbb7cbaec4e7e153041376a3bd9a7515f020e2815ed23bf2e807356cf4f6aab976e0983b965682ec8ede26efe634042e55b9e494a3219263d2f8f0023bcc751
+Size (knot-3.6.3.tar.xz) = 1914628 bytes
 SHA1 (patch-samples_Makefile.in) = 499b8742dbd948e489b01d512bc7a8d8e4fe2e7b
