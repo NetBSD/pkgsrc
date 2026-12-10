@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.9 2026/12/10 13:14:05 nros Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/10 13:26:08 nros Exp $
 
 DISTNAME=	liboqs-0.15.0
 PKGREVISION=	1
@@ -32,6 +32,8 @@ CMAKE_CONFIGURE_ARGS+=	-DOQS_ENABLE_KEM_BIKE=OFF
 REPLACE_BASH+=	tests/run_astyle.sh
 REPLACE_BASH+=	tests/test_spdx.sh
 REPLACE_BASH+=	tests/test_vectors.sh
+
+PKGCONFIG_OVERRIDE=	src/liboqs.pc.in
 
 TEST_DEPENDS+=	astyle>=0:../../devel/astyle
 TEST_DEPENDS+=	${PYPKGPREFIX}-test>=0:../../devel/py-test
