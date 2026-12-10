@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8947 2026/12/10 13:27:17 wen Exp $
+$NetBSD: CHANGES-2026,v 1.8948 2026/12/10 13:38:43 wen Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13197,3 +13197,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/nginx to 1.30.9 [he 2026-12-10]
 	Updated geography/proj to 9.9.0 [gdt 2026-12-10]
 	Updated audio/p5-Audio-Scan to 1.14 [wen 2026-12-10]
+	Updated devel/p5-Perl-PrereqScanner-NotQuiteLite to 0.9918 [wen 2026-12-10]
