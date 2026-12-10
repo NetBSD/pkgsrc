@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.4 2024/03/25 15:16:32 nikita Exp $
+$NetBSD: distinfo,v 1.5 2026/12/10 11:33:33 nros Exp $
 
 BLAKE2s (remake-4.3+dbg-1.6.tar.gz) = f87b40a7f2e99746e574e9f80d52970c789da1bc2e6720ff4f7c781efa48e9eb
 SHA512 (remake-4.3+dbg-1.6.tar.gz) = d4f0ed0afa0bebf49e0cf6ef3fcfb0915fd457477424b6ffb5f06c6d2faf8d79bbdc9119a736c24c0787b23ceaeccf072e03a654dc01d05c08c88e030ae33539
 Size (remake-4.3+dbg-1.6.tar.gz) = 2596911 bytes
+SHA1 (patch-src_buildargv.c) = b3f4a1e6e01eb78c26b743ebeee887eac9d3b54d
