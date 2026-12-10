@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2025/12/01 19:08:35 gdt Exp $
+@comment $NetBSD: PLIST,v 1.10 2026/12/10 13:50:50 gdt Exp $
 share/proj/DK
 share/proj/FO
 share/proj/ISL
@@ -77,6 +77,8 @@ share/proj/ch_swisstopo_CHENyx06a.tif
 share/proj/ch_swisstopo_README.txt
 share/proj/ch_swisstopo_chgeo2004_ETRS89_LHN95.tif
 share/proj/ch_swisstopo_chgeo2004_ETRS89_LN02.tif
+share/proj/co_igac_QGeoidCOL2023.tif
+share/proj/co_igac_README.txt
 share/proj/copyright_and_licenses.csv
 share/proj/cz_cuzk_CR-2005.tif
 share/proj/cz_cuzk_README.txt
@@ -98,6 +100,8 @@ share/proj/de_tlbg_thueringen_README.txt
 share/proj/dk_kds_README.txt
 share/proj/dk_kds_dvr90_evrf2019.tif
 share/proj/dk_kds_dvr90_evrf2019_mean_tide.tif
+share/proj/dk_kds_gllat_2025.tif
+share/proj/dk_kds_glmsl_2025.tif
 share/proj/dk_sdfe_DK_bornholm.pol
 share/proj/dk_sdfe_DK_bridges.pol
 share/proj/dk_sdfe_DK_general.pol
@@ -231,6 +235,7 @@ share/proj/no_kv_CD_above_Ell_ETRS89_v2023b.tif
 share/proj/no_kv_ETRS89NO_NGO48_TIN.json
 share/proj/no_kv_HREF2018B_NN2000_EUREF89.tif
 share/proj/no_kv_HREF2018B_NN54_NN2000.tif
+share/proj/no_kv_HREF2025A_NN2000_EUREF89.tif
 share/proj/no_kv_NKGETRF14_EPSG7922_2000.tif
 share/proj/no_kv_README.txt
 share/proj/no_kv_Svalbard_EUREF89_SVD2024.tif
