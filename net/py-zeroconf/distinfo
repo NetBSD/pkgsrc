@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.65 2026/11/16 15:46:18 adam Exp $
+$NetBSD: distinfo,v 1.66 2026/12/10 12:28:06 adam Exp $
 
-BLAKE2s (zeroconf-0.154.0.tar.gz) = a3bd30dd2b605cb58b974efff089564fd4483776d43a9bb35fee387c8d7a3dbd
-SHA512 (zeroconf-0.154.0.tar.gz) = c510662aa41eec5704362f66ebd215c4976f1de4425ee1f66197a3047e15e77d8a75af033f5b76ca99d6e9ebf06f4a8221af96af516cad42a68429fd4930b3b1
-Size (zeroconf-0.154.0.tar.gz) = 226489 bytes
+BLAKE2s (zeroconf-0.154.1.tar.gz) = 92a80ee92973bde76584a7b5c3a13bce0104393e8ce2b3431271c0b20fca81bf
+SHA512 (zeroconf-0.154.1.tar.gz) = 25cbdf28b996f4c2d702a1e3f48b0dcf7e79a6e049156a6b2602f3b695e297d0e02a85a9e104e0618572709d22ddb6036e72eb2ff447225a62b5439418becd40
+Size (zeroconf-0.154.1.tar.gz) = 234922 bytes
 SHA1 (patch-build__ext.py) = ff556d0c880f6f11123e8737713db75c80c9a3ff
