@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.3 2026/12/09 07:10:03 taca Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/10 07:40:16 taca Exp $
 
 DISTNAME=	with_advisory_lock-7.6.0
 CATEGORIES=	databases
@@ -9,8 +9,6 @@ COMMENT=	Advisory locking for ActiveRecord
 LICENSE=	mit
 
 DEPENDS+=	${RUBY_ACTIVERECORD_DEPENDS}
-
-RUBY_VERSIONS_ACCEPTED=	33 34
 
 #
 # This pacakge is for redmine60, redmine61 and redmine70
