@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.41 2026/10/02 00:54:11 taca Exp $
+@comment $NetBSD: PLIST,v 1.42 2026/12/10 12:04:04 adam Exp $
 bin/ab
 bin/apxs
 bin/dbmmanage
@@ -698,6 +698,7 @@ share/httpd/manual/images/filter_arch.png
 share/httpd/manual/images/filter_arch.pt-br.png
 share/httpd/manual/images/filter_arch.tr.png
 share/httpd/manual/images/home.gif
+share/httpd/manual/images/httpd_logo.png
 share/httpd/manual/images/index.gif
 share/httpd/manual/images/left.gif
 share/httpd/manual/images/mod_filter_new.gif
