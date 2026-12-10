@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.11 2026/12/05 16:04:52 wiz Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/10 09:25:14 wiz Exp $
 #
 # needs recursive bumps for _every_ update due to
 # lib/libgallium-${PKGVERSION}.so
 
-DISTNAME=	mesa-26.3.1
-PKGREVISION=	3
+DISTNAME=	mesa-26.3.2
 CATEGORIES=	graphics
 MASTER_SITES=	https://mesa.freedesktop.org/archive/
 MASTER_SITES+=	https://mesa3d.org/archive/
