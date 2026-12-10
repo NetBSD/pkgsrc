@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8937 2026/12/10 10:11:02 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8938 2026/12/10 10:36:50 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13181,3 +13181,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/nodejs22 to 22.24.0 [adam 2026-12-10]
 	Updated lang/nodejs24 to 24.24.0 [adam 2026-12-10]
 	Updated lang/nodejs to 26.15.0 [adam 2026-12-10]
+	Updated net/haproxy to 3.5.0 [adam 2026-12-10]
+	Updated editors/neovim to 0.13.0 [adam 2026-12-10]
