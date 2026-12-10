@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2026/12/01 09:16:40 sborrill Exp $
+$NetBSD: distinfo,v 1.23 2026/12/10 18:48:51 sborrill Exp $
 
-BLAKE2s (acme.sh-3.1.7.tar.gz) = 693d8e9d7b18b50be6421a36dbdb6a3858c4d263c9f414a8f22af720009e207e
-SHA512 (acme.sh-3.1.7.tar.gz) = 8a64462196fc0743ef726ee984b07dbe2568474834cc55a1371050db28dca492bff62c7a0027e6725a4538067a7d1f570a14c6d72f4b4b1aa82cc11a10ec197e
-Size (acme.sh-3.1.7.tar.gz) = 528219 bytes
+BLAKE2s (acme.sh-3.1.8.tar.gz) = c5b30afa748cf49564a498ffd5fee13b0c5df5a571c92a4ee76b3a5f907f2940
+SHA512 (acme.sh-3.1.8.tar.gz) = f901339f089da02e310889f971d71a4f5af84e6012d427249a7b15d3555649363554bff8866f3db56871ec0fb5d8ba95aa815a750ffa0966840e8b0c94925c16
+Size (acme.sh-3.1.8.tar.gz) = 551597 bytes

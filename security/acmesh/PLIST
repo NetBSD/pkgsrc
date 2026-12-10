@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.13 2026/12/01 09:16:40 sborrill Exp $
+@comment $NetBSD: PLIST,v 1.14 2026/12/10 18:48:51 sborrill Exp $
 sbin/acme.sh
 share/acmesh/acme.sh
 share/acmesh/deploy/ali_cdn.sh
@@ -69,10 +69,12 @@ share/acmesh/deploy/zyxel_gs1900.sh
 share/acmesh/dnsapi/dns_1984hosting.sh
 share/acmesh/dnsapi/dns_abion.sh
 share/acmesh/dnsapi/dns_acmedns.sh
+share/acmesh/dnsapi/dns_acmedns_multi.sh
 share/acmesh/dnsapi/dns_acmeproxy.sh
 share/acmesh/dnsapi/dns_active24.sh
 share/acmesh/dnsapi/dns_ad.sh
 share/acmesh/dnsapi/dns_ali.sh
+share/acmesh/dnsapi/dns_aliesa.sh
 share/acmesh/dnsapi/dns_alviy.sh
 share/acmesh/dnsapi/dns_anx.sh
 share/acmesh/dnsapi/dns_artfiles.sh
@@ -183,6 +185,7 @@ share/acmesh/dnsapi/dns_linode_v4.sh
 share/acmesh/dnsapi/dns_loopia.sh
 share/acmesh/dnsapi/dns_lua.sh
 share/acmesh/dnsapi/dns_maradns.sh
+share/acmesh/dnsapi/dns_matchdns.sh
 share/acmesh/dnsapi/dns_me.sh
 share/acmesh/dnsapi/dns_mgwm.sh
 share/acmesh/dnsapi/dns_miab.sh
@@ -196,6 +199,7 @@ share/acmesh/dnsapi/dns_mydevil.sh
 share/acmesh/dnsapi/dns_mydnsjp.sh
 share/acmesh/dnsapi/dns_myloc.sh
 share/acmesh/dnsapi/dns_mythic_beasts.sh
+share/acmesh/dnsapi/dns_n24dns.sh
 share/acmesh/dnsapi/dns_namecheap.sh
 share/acmesh/dnsapi/dns_namecom.sh
 share/acmesh/dnsapi/dns_nameocean.sh
@@ -209,6 +213,7 @@ share/acmesh/dnsapi/dns_nexdns.sh
 share/acmesh/dnsapi/dns_nic.sh
 share/acmesh/dnsapi/dns_njalla.sh
 share/acmesh/dnsapi/dns_nm.sh
+share/acmesh/dnsapi/dns_noderings.sh
 share/acmesh/dnsapi/dns_nsd.sh
 share/acmesh/dnsapi/dns_nsone.sh
 share/acmesh/dnsapi/dns_nsupdate.sh
