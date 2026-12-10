@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.37 2026/06/29 12:02:13 adam Exp $
+@comment $NetBSD: PLIST,v 1.38 2026/12/10 07:10:23 adam Exp $
 bin/GraphicsMagick++-config
 bin/GraphicsMagick-config
 bin/GraphicsMagickWand-config
@@ -137,7 +137,6 @@ lib/${PKGNAME}/modules-Q8/coders/mono.la
 lib/${PKGNAME}/modules-Q8/coders/mpc.la
 lib/${PKGNAME}/modules-Q8/coders/mpeg.la
 lib/${PKGNAME}/modules-Q8/coders/mpr.la
-lib/${PKGNAME}/modules-Q8/coders/msl.la
 lib/${PKGNAME}/modules-Q8/coders/mtv.la
 lib/${PKGNAME}/modules-Q8/coders/mvg.la
 lib/${PKGNAME}/modules-Q8/coders/null.la

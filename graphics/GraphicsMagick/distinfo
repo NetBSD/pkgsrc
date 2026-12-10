@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.63 2026/10/26 07:24:17 nia Exp $
+$NetBSD: distinfo,v 1.64 2026/12/10 07:10:23 adam Exp $
 
-BLAKE2s (GraphicsMagick-1.3.49.tar.xz) = 8316966c4b42cfb8f999f97c4131f75ca4211e6a6b67334b2ce505cfe8eeb5c9
-SHA512 (GraphicsMagick-1.3.49.tar.xz) = ad721c9b57fe94a1d46a6d051156c5072d24742d974650c9200877b813d3a36d2154a8c25c40af3d06fb8f91c0fa4688905b52f49f49ea2c87d627bedb101d3a
-Size (GraphicsMagick-1.3.49.tar.xz) = 6136612 bytes
+BLAKE2s (GraphicsMagick-1.3.50.tar.xz) = 560f0cb0c982e21a50997817a5216d975c71e55c51f0cd64d336ebed9f9af98d
+SHA512 (GraphicsMagick-1.3.50.tar.xz) = 1deb57419c645cb93ac140d9f2202fd392601779fcfac7959b53e4c052417d75329973725eeef2722b42082728eab4552b3aba25ba67988261aedcf750f36a86
+Size (GraphicsMagick-1.3.50.tar.xz) = 6159992 bytes
 SHA1 (patch-config_delegates.mgk.in) = 56e90088424d0f07545abdbe355c6ce97e66dd77
 SHA1 (patch-configure) = 53bd87ed60ea1500ec2596c45fdbbce039f89088
