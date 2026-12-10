@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.60 2026/01/22 21:00:42 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/10 12:17:05 adam Exp $
 
-DISTNAME=	tdb-1.4.15
+DISTNAME=	tdb-1.4.16
 CATEGORIES=	databases
 MASTER_SITES=	https://www.samba.org/ftp/tdb/
 
