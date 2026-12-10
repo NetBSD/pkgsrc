@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.81 2026/11/13 06:11:40 adam Exp $
+$NetBSD: distinfo,v 1.82 2026/12/10 19:05:39 adam Exp $
 
-BLAKE2s (certbot_dns_route53-5.10.0.tar.gz) = df3d5f3e741113330645ad20cb799c80c0fac50995e4c36938e52ad70b7000c1
-SHA512 (certbot_dns_route53-5.10.0.tar.gz) = 249256814a6f358690f729facf3ea4981ffa735a98dfbd3da157673d5f8ac492b93ddcad3326f709b73091e49cb5841192b6d23a9b2415956aab7cfc14084bfe
-Size (certbot_dns_route53-5.10.0.tar.gz) = 15586 bytes
+BLAKE2s (certbot_dns_route53-5.11.0.tar.gz) = 8106f7b2d816c3cc4b748f8440e4d7b069aa4b7735a9897b1a85f50b4fd1e208
+SHA512 (certbot_dns_route53-5.11.0.tar.gz) = 75213355645145b85fccfb6a07ed8c1239fa2b8202637f3bef85fca299cb1867e3cf9482eb2090de40a9f64d4cd592ddede296f3f1262b6d1db5c01d03460d5c
+Size (certbot_dns_route53-5.11.0.tar.gz) = 15734 bytes

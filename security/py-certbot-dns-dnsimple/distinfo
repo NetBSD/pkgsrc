@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.76 2026/11/13 06:11:39 adam Exp $
+$NetBSD: distinfo,v 1.77 2026/12/10 19:05:38 adam Exp $
 
-BLAKE2s (certbot_dns_dnsimple-5.10.0.tar.gz) = df685dba8ae7c4063d98c187e2b49bf65d2aa126bf5a70055aee978a7d29fe1a
-SHA512 (certbot_dns_dnsimple-5.10.0.tar.gz) = a8cf15637efd88e1a6a3e995f02851ed36b1f8410bb53ba50eb7b2397ddfc618a6212323781820277e6c661f7ebe0a8ec5c52c08461b7b92e67de175f5b1f620
-Size (certbot_dns_dnsimple-5.10.0.tar.gz) = 12160 bytes
+BLAKE2s (certbot_dns_dnsimple-5.11.0.tar.gz) = 85b01fee8463b62f4f61338422ccc3676a666f09427ff1fb39bd568374f59d90
+SHA512 (certbot_dns_dnsimple-5.11.0.tar.gz) = 130964427864b3c9b4dfc9c20702058a978c7d3d710e8ac30e140e287db13c1fc7447ecfad19ee1f5e0e4afdf69071774674d50bb155d19fa648f7c896444a9e
+Size (certbot_dns_dnsimple-5.11.0.tar.gz) = 12286 bytes

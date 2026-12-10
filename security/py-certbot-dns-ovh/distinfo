@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.81 2026/11/13 06:11:40 adam Exp $
+$NetBSD: distinfo,v 1.82 2026/12/10 19:05:39 adam Exp $
 
-BLAKE2s (certbot_dns_ovh-5.10.0.tar.gz) = 44f36ac086f4335614a44b2b2ea6aa2ce663f963d4dd36521a515f1f975d05f0
-SHA512 (certbot_dns_ovh-5.10.0.tar.gz) = 0e1919f55b8c369b2e14dfc8bcb6c3a14b0d1b1be936ceb811a418ff86e7b97020dac5ab1c8a052cd20ae33359bc0c511152a322578f12a6e06a15ef40ab3008
-Size (certbot_dns_ovh-5.10.0.tar.gz) = 12628 bytes
+BLAKE2s (certbot_dns_ovh-5.11.0.tar.gz) = 37cbb69a1140c153766690c70ee1263cc062c743b3d1e9ad47416f65e47352a9
+SHA512 (certbot_dns_ovh-5.11.0.tar.gz) = 4338f17f5ebd5f6e103c2ec7844b2fd9cf1cdeb9ac6e9dfe84f204e6c4eb6a5c14995aca69b4934a0da1473511b6136b3a7b4887bd2c423deb695c77ac4fac14
+Size (certbot_dns_ovh-5.11.0.tar.gz) = 12756 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.82 2026/11/13 06:11:40 adam Exp $
+$NetBSD: distinfo,v 1.83 2026/12/10 19:05:40 adam Exp $
 
-BLAKE2s (certbot_nginx-5.10.0.tar.gz) = 395bceea953b7c8d23409c0b6180ca0e261480cc46dbff2f748d999d26bc2894
-SHA512 (certbot_nginx-5.10.0.tar.gz) = 5dfbe92d2c596ea76cecb0cccc11f7c0de84b60d57e2f4f8b53375d02334a6bd1dcb45050eddf6afaca722c3a5f50ab307d8d1658ed3765a24170c2c5540804b
-Size (certbot_nginx-5.10.0.tar.gz) = 6506 bytes
+BLAKE2s (certbot_nginx-5.11.0.tar.gz) = e9f101929194c0bcea952e9ec5463930cd338490ff45846631d875e94583c624
+SHA512 (certbot_nginx-5.11.0.tar.gz) = d448f527cbbd71b66e5a42a2d0ddb5e6c3a0aba02d0c1f2589d917e9d88250e5eb470184ace7729bdd828a5a846fb9355f6d9c0867b4b5a799a18d292fbce6c2
+Size (certbot_nginx-5.11.0.tar.gz) = 6579 bytes

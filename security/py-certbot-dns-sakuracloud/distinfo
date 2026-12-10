@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.81 2026/11/13 06:11:40 adam Exp $
+$NetBSD: distinfo,v 1.82 2026/12/10 19:05:39 adam Exp $
 
-BLAKE2s (certbot_dns_sakuracloud-5.10.0.tar.gz) = 7033744808c7802f31de3db36b9cc8a1459376632771a58c60f606857ccef591
-SHA512 (certbot_dns_sakuracloud-5.10.0.tar.gz) = 44d605c1907df437bfd76ce8149d0d60a535ec9f0b1c47d6fcbbca7b07c698ea08d5e24f5d308d520852de31d9635bf1956b7e7a27392a4b9337b97a4c882053
-Size (certbot_dns_sakuracloud-5.10.0.tar.gz) = 12240 bytes
+BLAKE2s (certbot_dns_sakuracloud-5.11.0.tar.gz) = 2e4f50e1f5ff25bbaff7ad1aa04fe53cbfb4b8fbcb5d5d14fce37a29a5460ee1
+SHA512 (certbot_dns_sakuracloud-5.11.0.tar.gz) = a8e4d149b3b447b2d49a94fbd8bfa28d120e600605e0c9363945cce8f940d03074e82785eb154d253ca845081032675524365bff9c34f0eff4ae9fd600160622
+Size (certbot_dns_sakuracloud-5.11.0.tar.gz) = 12386 bytes

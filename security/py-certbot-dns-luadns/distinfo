@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.81 2026/11/13 06:11:39 adam Exp $
+$NetBSD: distinfo,v 1.82 2026/12/10 19:05:39 adam Exp $
 
-BLAKE2s (certbot_dns_luadns-5.10.0.tar.gz) = 2989618389991ca1742dc2bbd1562dfd9e517593567d389e483778be7acb0ef0
-SHA512 (certbot_dns_luadns-5.10.0.tar.gz) = bf63e20a7f37ce9a081c302bed35a973b4e245058b7635cb63b5d86d33d779658e195a6a6dd4eb74565fa45054d28bf844189eaede8b3f586f9e77b56e0be5af
-Size (certbot_dns_luadns-5.10.0.tar.gz) = 12179 bytes
+BLAKE2s (certbot_dns_luadns-5.11.0.tar.gz) = 9420f02cfa2b50ece901bebfc9ce7ae65952d0cd85d1b990902274db9607cd26
+SHA512 (certbot_dns_luadns-5.11.0.tar.gz) = 91c468b0a2715cf2f8b5231639e97481c43e2373beeacd467f1b56fb182aa32c135b20f9c9adff462cce6241c858b3127573df959e5191579a9f9a1aebad05c4
+Size (certbot_dns_luadns-5.11.0.tar.gz) = 12325 bytes
