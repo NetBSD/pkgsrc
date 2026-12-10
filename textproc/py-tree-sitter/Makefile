@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/07/13 19:24:28 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/10 12:27:02 adam Exp $
 
-DISTNAME=	tree_sitter-0.26.0
+DISTNAME=	tree_sitter-0.27.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/tree-sitter/}
