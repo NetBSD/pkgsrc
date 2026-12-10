@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8952 2026/12/10 15:37:54 sborrill Exp $
+$NetBSD: CHANGES-2026,v 1.8953 2026/12/10 18:49:21 sborrill Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13202,3 +13202,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated geography/proj-data to 1.25 [gdt 2026-12-10]
 	Updated www/php-contao-manager to 1.10.20 [taca 2026-12-10]
 	Updated sysutils/gam to 7.56.00 [sborrill 2026-12-10]
+	Updated security/acmesh to 3.1.8 [sborrill 2026-12-10]
