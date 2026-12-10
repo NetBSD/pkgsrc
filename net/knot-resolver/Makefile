@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.15 2026/12/09 08:06:29 wiz Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/10 09:34:56 drixter Exp $
 
 DISTNAME=	knot-resolver-6.5.1
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	net
 MASTER_SITES=	https://secure.nic.cz/files/knot-resolver/
 EXTRACT_SUFX=	.tar.xz
