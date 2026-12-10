@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8944 2026/12/10 12:47:18 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8945 2026/12/10 13:05:34 he Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13194,3 +13194,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/py-zeroconf to 0.154.1 [adam 2026-12-10]
 	Updated security/dropbear to 2026.95 [adam 2026-12-10]
 	Updated misc/py-platformdirs to 4.14.10 [adam 2026-12-10]
+	Updated www/nginx to 1.30.9 [he 2026-12-10]
