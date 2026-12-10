@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.820 2026/12/03 18:23:09 spz Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.821 2026/12/10 09:28:31 leot Exp $
 #
 #FORMAT 1.0.0
 #
@@ -28892,7 +28892,7 @@ lasso<2.9.0	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2025-4
 lasso<2.9.0	denial-of-service		https://nvd.nist.gov/vuln/detail/CVE-2025-46705
 lasso<2.8.1	denial-of-service		https://nvd.nist.gov/vuln/detail/CVE-2025-46784
 lasso<2.9.0	arbitrary-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2025-47151
-libarchive-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-60753
+libarchive<3.8.4	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-60753
 libmicrohttpd<1.0.3	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-59777
 libmicrohttpd<1.0.3	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-62689
 magento<20.16.0	cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2025-64174
@@ -30241,8 +30241,8 @@ htslib<1.21.1	stack-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-31971
 inetutils-[0-9]*	sensitive-information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2026-32772
 jenkins<2.541.3	symlink-attack	https://nvd.nist.gov/vuln/detail/CVE-2026-33001
 jenkins>=2.426.3<2.541.3	security-bypass	https://nvd.nist.gov/vuln/detail/CVE-2026-33002
-libarchive-[0-9]*	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2026-4424
-libarchive-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-4426
+libarchive<3.8.7	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2026-4424
+libarchive<3.8.7	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-4426
 libexif<0.6.26	integer-underflow	https://nvd.nist.gov/vuln/detail/CVE-2026-32775
 libsoup3<3.6.6	integer-underflow	https://nvd.nist.gov/vuln/detail/CVE-2026-2369
 libsoup-[0-9]*	http-request-smuggling	https://nvd.nist.gov/vuln/detail/CVE-2026-3632
