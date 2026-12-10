@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.39 2026/12/01 12:59:33 adam Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/10 11:03:37 adam Exp $
 
-DISTNAME=	indi-2.2.6
+DISTNAME=	indi-2.2.6.1
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=indilib/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
