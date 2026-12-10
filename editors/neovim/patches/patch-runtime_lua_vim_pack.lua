@@ -1,4 +1,4 @@
-$NetBSD: patch-runtime_lua_vim_pack.lua,v 1.2 2026/05/03 18:21:52 leot Exp $
+$NetBSD: patch-runtime_lua_vim_pack.lua,v 1.3 2026/12/10 10:36:24 adam Exp $
 
 Avoid calling possible unavailable uv.available_parallelism().
 
@@ -7,14 +7,14 @@ not available. It can be easily triggered via:
 
  :lua =vim.uv.available_parallelism()
 
---- runtime/lua/vim/pack.lua.orig	2026-05-02 20:51:52.218912310 +0000
+--- runtime/lua/vim/pack.lua.orig	2026-12-09 16:41:03.000000000 +0000
 +++ runtime/lua/vim/pack.lua
-@@ -507,7 +507,7 @@ end
- local copcall = package.loaded.jit and pcall or require('coxpcall').pcall
+@@ -692,7 +692,7 @@ local max_timeout = 120000
  
+ --- @param funs (async fun())[]
  local function async_join_run_wait(funs)
 -  local n_threads = 2 * (uv.available_parallelism() or 1)
 +  local n_threads = 2 * ((uv.available_parallelism and uv.available_parallelism()) or 1)
    --- @async
    local function joined_f()
-     async.join(n_threads, funs)
+     ---@diagnostic disable-next-line: no-unknown

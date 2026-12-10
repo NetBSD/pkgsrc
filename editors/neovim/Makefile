@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.32 2026/12/04 12:58:03 adam Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/10 10:36:23 adam Exp $
 
-DISTNAME=	neovim-0.12.7
+DISTNAME=	neovim-0.13.0
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_GITHUB:=neovim/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

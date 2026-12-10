@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.30 2026/12/04 12:58:03 adam Exp $
+$NetBSD: distinfo,v 1.31 2026/12/10 10:36:23 adam Exp $
 
-BLAKE2s (neovim-0.12.7.tar.gz) = 2abe01ca61afe0f4d3d5c73ad067727efffd82978a50dd2a9a8ac757273564b0
-SHA512 (neovim-0.12.7.tar.gz) = f792371a9ab7cb8c38be9490b8d150b289f1641236ee1a8073480bfabc22abd7103c24eb43a66e3a7bc0bd6ba012e37fc350d1f3183582ce77a32f8f4ee002a0
-Size (neovim-0.12.7.tar.gz) = 13723829 bytes
-SHA1 (patch-runtime_lua_vim_pack.lua) = 9a3890f7faebb169b26679884e0c7e687627cac6
+BLAKE2s (neovim-0.13.0.tar.gz) = 75b67d27feabe0a3a0fad3bb01078c52bc1869c6d4850d564871d9a5b18eb1e4
+SHA512 (neovim-0.13.0.tar.gz) = a940ddd2ea3fe10904464351b9aea935488094a046dc9f434eb97d711443803571ddbaa46274ab2e4a84b6bc3d83bf49e4c92add5d1807d2ed7af9cc77f6ffe3
+Size (neovim-0.13.0.tar.gz) = 14679079 bytes
+SHA1 (patch-runtime_lua_vim_pack.lua) = fd0c763f905dbb71609f7f25b66f1eb41ee2f528
