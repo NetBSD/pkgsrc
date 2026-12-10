@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.25 2026/12/01 09:22:02 adam Exp $
+$NetBSD: distinfo,v 1.26 2026/12/10 10:10:10 adam Exp $
 
-BLAKE2s (node-v24.23.0.tar.xz) = 9011ec2db46529df263cca4e052be9282dddda7b0715aadd852252f7f66e36d3
-SHA512 (node-v24.23.0.tar.xz) = 8dc79bd529d8e9ca23f26df531e9bcd14f946255e2caea7a0a952d284b544bfc89fafc969fe07d5ab4c9c02609ae1820c21cb59728550cf24f0f53cf0df37c36
-Size (node-v24.23.0.tar.xz) = 58003852 bytes
+BLAKE2s (node-v24.24.0.tar.xz) = 99b7f5f43eb6f13f9bd039004dc24ec214bd77832208038081bf8b19e7f191fd
+SHA512 (node-v24.24.0.tar.xz) = 393c2ed2d19617c4953994e91a41e1ceaa1b7b8b67ac464f6fc823e7042643b91ccefd9307547840abd7f3aab4dbb36046c26376da8d6fcda7015c7dc3d30acb
+Size (node-v24.24.0.tar.xz) = 57137784 bytes
 SHA1 (patch-common.gypi) = 4620bcaf4d953bc415319a957fe41e1a70b94357
 SHA1 (patch-deps_cares_cares.gyp) = 22b44f2ac59963f694dfe4f4585e08960b3dec32
 SHA1 (patch-deps_uv_common.gypi) = 29f0c382b68f77749a71ce39fa2ca37338ca18ec
