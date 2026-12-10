@@ -1,9 +1,10 @@
-$NetBSD: distinfo,v 1.32 2026/10/13 10:29:13 sborrill Exp $
+$NetBSD: distinfo,v 1.33 2026/12/10 22:28:53 nros Exp $
 
-BLAKE2s (prosody-13.0.7.tar.gz) = 79bb4bb6f453f0f80d16cfb0cf9ddc50456ef21540a5aad412988abdc44f7df0
-SHA512 (prosody-13.0.7.tar.gz) = 53056342911f26451ef21f39b8ba53a3f27752a65f190516d21892c4740f8ce163f8a9b943feab438fd32e10643466037a42519c7673c0e0dc85e4dc107a7321
-Size (prosody-13.0.7.tar.gz) = 745079 bytes
+BLAKE2s (prosody-13.0.8.tar.gz) = 22773a3f99b2b10d137cb0999767128796722e92cc765c89749f8c3c5a63ec3b
+SHA512 (prosody-13.0.8.tar.gz) = 8bdfe9915773d183b2753e04ff578e76d23bc754c7e35b26040b32af9981ac30160e1efaa27f6bd9e17217d51881239d114ac5df6f2d35b9ecf8169fab690512
+Size (prosody-13.0.8.tar.gz) = 759548 bytes
 SHA1 (patch-makefile) = 846c12b98ba275f2d091f8d6aaa1c18617a9fd20
 SHA1 (patch-prosody.cfg.lua.dist) = d656a4896d95bc79304924760df46edf8157caa2
 SHA1 (patch-util-src_makefile) = b656902271845237eda3862b7795ccde621e694d
 SHA1 (patch-util-src_pposix.c) = 7e54654382ae4b3ae3acb2a5f9c0a2c64cc27c62
+SHA1 (patch-util-src_strbitop.c) = 733c13f215cb870f4fe9782e2b6253fa4b2a1536
