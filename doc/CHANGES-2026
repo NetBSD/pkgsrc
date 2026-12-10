@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8928 2026/12/09 22:18:34 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8929 2026/12/10 07:02:16 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13168,3 +13168,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated time/p5-TimeDate to 2.36 [wiz 2026-12-09]
 	Updated textproc/p5-YAML-Tiny to 1.77 [wiz 2026-12-09]
 	Updated lang/perl5 to 5.44.0nb4 [wiz 2026-12-09]
+	Updated devel/protobuf to 37.0 [adam 2026-12-10]
+	Updated devel/py-protobuf to 7.37.0 [adam 2026-12-10]
