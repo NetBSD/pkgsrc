@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.120 2026/12/07 16:32:40 adam Exp $
+# $NetBSD: Makefile,v 1.121 2026/12/10 12:06:43 nros Exp $
 
 DISTNAME=	grpcio-1.86.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -31,6 +31,9 @@ SUBST_SED.prefix=	-e 's,"/usr","'${PREFIX:Q}'",'
 SUBST_FILES.prefix=	setup.py
 SUBST_MESSAGE.prefix=	Adapting search path for pkgsrc.
 SUBST_STAGE.prefix=	pre-configure
+
+# Enable FIONREAD on Solaris/Illumos
+CFLAGS.SunOS+=	-DBSD_COMP
 
 pre-test:
 	${RM} -f ${WRKSRC}/third_party/boringssl-with-bazel/src/third_party/googletest/googlemock/test/*py
