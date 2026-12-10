@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.765 2026/12/08 16:12:16 manu Exp $
+# $NetBSD: Makefile,v 1.766 2026/12/10 06:34:49 jnemeth Exp $
 
 COMMENT=	Databases
 
@@ -70,8 +70,8 @@ SUBDIR+=	jdbc-mysql51
 SUBDIR+=	kldap
 SUBDIR+=	kyotocabinet
 SUBDIR+=	lbdb
-SUBDIR+=	ldapvi
 SUBDIR+=	ldapsearchx
+SUBDIR+=	ldapvi
 SUBDIR+=	leveldb
 SUBDIR+=	libdbh2
 SUBDIR+=	libdbi
