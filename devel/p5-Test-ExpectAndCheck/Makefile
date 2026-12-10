@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.5 2026/07/16 19:03:29 wiz Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/10 13:42:53 wen Exp $
 
-DISTNAME=	Test-ExpectAndCheck-0.07
+DISTNAME=	Test-ExpectAndCheck-0.08
 PKGNAME=	p5-${DISTNAME}
-PKGREVISION=	2
 CATEGORIES=	devel perl5
-MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=Test/}
+MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=../../authors/id/P/PE/PEVANS/}
 
 MAINTAINER=	wen@NetBSD.org
 HOMEPAGE=	https://metacpan.org/release/Test-ExpectAndCheck
@@ -15,6 +14,7 @@ USE_LANGUAGES=	# empty
 PERL5_PACKLIST=	auto/Test/ExpectAndCheck/.packlist
 
 DEPENDS+=	p5-Future>=0:../../devel/p5-Future
+DEPENDS+=	p5-Test-Deep>=0:../../devel/p5-Test-Deep
 
 PERL5_MODULE_TYPE=	Module::Build
 
