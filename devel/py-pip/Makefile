@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.96 2026/11/04 16:49:12 ryoon Exp $
+# $NetBSD: Makefile,v 1.97 2026/12/10 09:47:33 wiz Exp $
 
-DISTNAME=	pip-26.3
+DISTNAME=	pip-26.3.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pip/}
 

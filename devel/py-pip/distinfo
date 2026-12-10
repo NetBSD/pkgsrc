@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.81 2026/11/04 16:49:12 ryoon Exp $
+$NetBSD: distinfo,v 1.82 2026/12/10 09:47:33 wiz Exp $
 
-BLAKE2s (pip-26.3.tar.gz) = cb0b3443336242cd4f4de5c5950dd077573caf8ed33ebcb4c28fe56bf7fb11b5
-SHA512 (pip-26.3.tar.gz) = 0acc2d13845f5ad164db491d26c00b0f9f30e211ea2d735ccd3017b67e1daa2d7c42f75376fcc5a061f2d0591bdd7b484a9f08cd063e5ce471e76cea659ff566
-Size (pip-26.3.tar.gz) = 1934348 bytes
+BLAKE2s (pip-26.3.1.tar.gz) = 662cd42711b85bb9500cc44dbe1789a777ec1237c527f822ad741203ce4b6f68
+SHA512 (pip-26.3.1.tar.gz) = 1e87b250567ed978b6c44de4908c8ad2e7672bd9c3dc3ecaf98f222b44631e8dc3c88c4546d49cbfee9b368cedd7bd2eae3098a7c523f0f8ab4b164085098b71
+Size (pip-26.3.1.tar.gz) = 1934584 bytes
 SHA1 (patch-src_pip___internal_build__env_virtual.py) = 237e2e409c8f3332bd5c77531865520fb086c521
 SHA1 (patch-src_pip___internal_commands_install.py) = 2f78c5af7c677d052a2275488dcda2f7b86c6e51
 SHA1 (patch-src_pip___internal_operations_install_wheel.py) = 091b19e61c73cc360c62916886e5f2e9f8e45a46
