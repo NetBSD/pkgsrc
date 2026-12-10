@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.31 2026/09/01 09:04:13 adam Exp $
+@comment $NetBSD: PLIST,v 1.32 2026/12/10 07:01:50 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -56,6 +56,9 @@ ${PYSITELIB}/google/protobuf/field_mask_pb2.pyo
 ${PYSITELIB}/google/protobuf/internal/__init__.py
 ${PYSITELIB}/google/protobuf/internal/__init__.pyc
 ${PYSITELIB}/google/protobuf/internal/__init__.pyo
+${PYSITELIB}/google/protobuf/internal/allocation_count.py
+${PYSITELIB}/google/protobuf/internal/allocation_count.pyc
+${PYSITELIB}/google/protobuf/internal/allocation_count.pyo
 ${PYSITELIB}/google/protobuf/internal/api_implementation.py
 ${PYSITELIB}/google/protobuf/internal/api_implementation.pyc
 ${PYSITELIB}/google/protobuf/internal/api_implementation.pyo

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.113 2026/09/22 07:29:12 adam Exp $
+# $NetBSD: Makefile,v 1.114 2026/12/10 07:01:50 adam Exp $
 #
 # When updating this, please also update devel/py-protobuf.
 #
@@ -8,7 +8,7 @@
 # likely that any upstream release, even if apparently minor, will
 # require a recursive revbump.
 
-DISTNAME=	protobuf-36.2
+DISTNAME=	protobuf-37.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=protocolbuffers/}
 GITHUB_PROJECT=	protobuf

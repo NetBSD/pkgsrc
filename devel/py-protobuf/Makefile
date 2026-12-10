@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.101 2026/09/22 07:29:12 adam Exp $
+# $NetBSD: Makefile,v 1.102 2026/12/10 07:01:50 adam Exp $
 
-DISTNAME=	protobuf-7.36.2
+DISTNAME=	protobuf-7.37.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/protobuf/}
