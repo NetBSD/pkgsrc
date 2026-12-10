@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8940 2026/12/10 11:20:51 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8941 2026/12/10 12:04:25 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13186,3 +13186,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/chawan to 0.5.4 [wiz 2026-12-10]
 	Updated misc/indi to 2.2.6.1 [adam 2026-12-10]
 	Updated comms/gammu to 1.45.3 [adam 2026-12-10]
+	Updated net/rclone to 1.76.1 [adam 2026-12-10]
+	Updated www/apache24 to 2.4.72 [adam 2026-12-10]
