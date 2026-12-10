@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.118 2026/12/09 08:36:28 bsiegert Exp $
+# $NetBSD: Makefile,v 1.119 2026/12/10 11:42:57 adam Exp $
 
 # When updating changelog is available in
 # ${WRKSRC}/docs/content/changelog.md
-DISTNAME=	rclone-1.76.0
-PKGREVISION=	2
+DISTNAME=	rclone-1.76.1
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rclone/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
