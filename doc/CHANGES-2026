@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8934 2026/12/10 09:46:30 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8935 2026/12/10 09:47:52 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13176,3 +13176,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/knot-resolver to 6.5.1nb3 [drixter 2026-12-10]
 	Updated net/knot to 3.6.3 [drixter 2026-12-10]
 	Updated graphics/p5-Image-ExifTool to 13.66 [wiz 2026-12-10]
+	Updated devel/py-pip to 26.3.1 [wiz 2026-12-10]
