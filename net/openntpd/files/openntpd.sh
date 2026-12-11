@@ -1,6 +1,6 @@
 #!@RCD_SCRIPTS_SHELL@
 #
-# $NetBSD: openntpd.sh,v 1.2 2021/07/10 18:32:15 dholland Exp $
+# $NetBSD: openntpd.sh,v 1.3 2026/12/11 20:12:32 gutteridge Exp $
 #
 
 # PROVIDE: openntpd
@@ -14,7 +14,7 @@ rcvar="openntpd"
 command="@PREFIX@/sbin/${name}"
 pidfile="/var/run/${name}.pid"
 required_files="@PKG_SYSCONFDIR@/ntpd.conf"
-start_precmd="$openntpd_precmd"
+start_precmd="openntpd_precmd"
 
 openntpd_precmd()
 {
