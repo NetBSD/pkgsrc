@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1040 2026/11/23 14:31:23 leot Exp $
+# $NetBSD: Makefile,v 1.1041 2026/12/11 16:42:49 leot Exp $
 #
 
 COMMENT=	Security and cryptography tools and libraries
@@ -539,6 +539,7 @@ SUBDIR+=	py-libagent
 SUBDIR+=	py-libnacl
 SUBDIR+=	py-libtaxii
 SUBDIR+=	py-mohawk
+SUBDIR+=	py-msoffcrypto-tool
 SUBDIR+=	py-nacl
 SUBDIR+=	py-noiseprotocol
 SUBDIR+=	py-nvdlib
