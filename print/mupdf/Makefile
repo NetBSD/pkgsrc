@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.147 2026/11/11 11:55:20 wiz Exp $
+# $NetBSD: Makefile,v 1.148 2026/12/11 18:52:34 nros Exp $
 
 DISTNAME=	mupdf-1.28.5-source
 PKGNAME=	${DISTNAME:S/-source//}
@@ -17,7 +17,8 @@ USE_TOOLS+=	bash pkg-config gmake
 USE_CC_FEATURES=	c99
 USE_CXX_FEATURES=	c++11
 
-CFLAGS.SunOS+=	-D_XOPEN_SOURCE=600
+# getentropy and strnlen
+CFLAGS.SunOS+=	-D__EXTENSIONS__
 LDFLAGS+=	${COMPILER_RPATH_FLAG}${X11BASE}/lib
 
 MAKE_FLAGS+=		LDFLAGS=${LDFLAGS:Q}
