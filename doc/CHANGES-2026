@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8963 2026/12/11 08:30:04 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8964 2026/12/11 10:33:14 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13236,3 +13236,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/py-narwhals to 2.31.0 [adam 2026-12-11]
 	Updated devel/py-utils to 5.0.0 [adam 2026-12-11]
 	Updated print/py-weasyprint to 70.0 [adam 2026-12-11]
+	Updated sysutils/py-borgmatic to 2.2.2 [adam 2026-12-11]
+	Updated sysutils/py-pid to 3.0.5 [adam 2026-12-11]
