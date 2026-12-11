@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.35 2026/05/08 13:12:41 gdt Exp $
+@comment $NetBSD: PLIST,v 1.36 2026/12/11 16:51:14 gdt Exp $
 bin/gdal
 bin/gdal-config
 bin/gdal_contour
@@ -210,7 +210,9 @@ man/man1/gdal-vector-clean-coverage.1
 man/man1/gdal-vector-clip.1
 man/man1/gdal-vector-combine.1
 man/man1/gdal-vector-concat.1
+man/man1/gdal-vector-concave-hull.1
 man/man1/gdal-vector-convert.1
+man/man1/gdal-vector-convex-hull.1
 man/man1/gdal-vector-create.1
 man/man1/gdal-vector-dissolve.1
 man/man1/gdal-vector-edit.1
