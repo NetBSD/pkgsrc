@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8965 2026/12/11 10:39:52 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8966 2026/12/11 11:14:08 rhialto Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13240,3 +13240,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/py-pid to 3.0.5 [adam 2026-12-11]
 	Updated devel/py-bitarray to 3.12.5 [adam 2026-12-11]
 	Updated security/py-hanko-certvalidator to 0.33.1 [adam 2026-12-11]
+	Updated converters/cbmconvert to 2.1.7 [rhialto 2026-12-11]
