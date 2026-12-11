@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/11 15:59:52 manu Exp $
+
+BLAKE2s (check_xendomu-0.3.tgz) = 7138e48c5bba5cfe3b2e78d5528fe0fc1b0ce9890c8d1103332c2137fa095b46
+SHA512 (check_xendomu-0.3.tgz) = fece5cb83a9e30243a6af702679d339cb9c039bcecb42b00d631f6ea4a0c7e074ba30b7ab2886d7047a838d6f2d81014d7eb8305308014e6eff8e472471cfc67
+Size (check_xendomu-0.3.tgz) = 1678 bytes

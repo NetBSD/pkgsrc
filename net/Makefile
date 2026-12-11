@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1686 2026/12/03 03:36:29 jnemeth Exp $
+# $NetBSD: Makefile,v 1.1687 2026/12/11 15:59:52 manu Exp $
 #
 
 COMMENT=	Networking tools
@@ -449,6 +449,7 @@ SUBDIR+=	nagios-plugin-snmp_environment
 SUBDIR+=	nagios-plugin-spamd
 SUBDIR+=	nagios-plugin-syncrepl
 SUBDIR+=	nagios-plugin-x509
+SUBDIR+=	nagios-plugin-xendomu
 SUBDIR+=	nagios-plugins
 SUBDIR+=	nagstamon
 SUBDIR+=	nam

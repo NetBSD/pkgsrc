@@ -1,0 +1,4 @@
+$NetBSD: DESCR,v 1.1 2026/12/11 15:59:52 manu Exp $
+
+This Nagios plugin checks that domU configured in /etc/rc.conf are
+actually runnnin.
