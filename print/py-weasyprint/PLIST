@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.15 2025/12/12 10:34:01 adam Exp $
+@comment $NetBSD: PLIST,v 1.16 2026/12/11 08:29:47 adam Exp $
 bin/weasyprint-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -77,6 +77,9 @@ ${PYSITELIB}/weasyprint/formatting_structure/boxes.pyo
 ${PYSITELIB}/weasyprint/formatting_structure/build.py
 ${PYSITELIB}/weasyprint/formatting_structure/build.pyc
 ${PYSITELIB}/weasyprint/formatting_structure/build.pyo
+${PYSITELIB}/weasyprint/formatting_structure/text.py
+${PYSITELIB}/weasyprint/formatting_structure/text.pyc
+${PYSITELIB}/weasyprint/formatting_structure/text.pyo
 ${PYSITELIB}/weasyprint/html.py
 ${PYSITELIB}/weasyprint/html.pyc
 ${PYSITELIB}/weasyprint/html.pyo

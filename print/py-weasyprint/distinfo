@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.35 2026/09/03 06:51:34 adam Exp $
+$NetBSD: distinfo,v 1.36 2026/12/11 08:29:47 adam Exp $
 
-BLAKE2s (weasyprint-69.0.tar.gz) = 65eec470242d52ce272fdedc82b16b60002588162c1b4c00181e82dd3dc158d8
-SHA512 (weasyprint-69.0.tar.gz) = fb56d7f6173f8a67f8ef4c31408c03625b0a774d0efde003f779e3da054737c88afe9f44ee40b6dda5fc92cfacfa5709d4d96bf1a112862d309eaf2d93881ef6
-Size (weasyprint-69.0.tar.gz) = 1549834 bytes
+BLAKE2s (weasyprint-70.0.tar.gz) = c0eb385392c60206dfecf2c8f4b2739950d50c194603a30028e69e1ad4cebb31
+SHA512 (weasyprint-70.0.tar.gz) = 52e93a808419f4af1de4382c814bfb12d04f0f33197ee945209cde6f98de81ea793072d3b44119ec687a0973a174164d03bb8ac06346da7dae171aa97ebbb9a1
+Size (weasyprint-70.0.tar.gz) = 1565482 bytes
