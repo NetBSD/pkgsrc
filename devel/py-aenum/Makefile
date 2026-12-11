@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/04/20 13:49:37 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/11 06:20:07 adam Exp $
 
-DISTNAME=	aenum-3.1.17
+DISTNAME=	aenum-3.1.18
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/aenum/}

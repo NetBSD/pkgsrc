@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2026/04/20 13:49:37 adam Exp $
+$NetBSD: distinfo,v 1.9 2026/12/11 06:20:07 adam Exp $
 
-BLAKE2s (aenum-3.1.17.tar.gz) = e59991db4a83e10282194f8c27635cab2d7bfbfd2a8afacfba73115acfaf8207
-SHA512 (aenum-3.1.17.tar.gz) = 785f89889a719a26c20e3a236c6b301c045aecae0ec43085cf7f2daa5ce8efcfd887203bd5c454b832605f3d1003888681f657230fb6cfd32bdb4fe52abb226e
-Size (aenum-3.1.17.tar.gz) = 137648 bytes
+BLAKE2s (aenum-3.1.18.tar.gz) = 410f4820927c93ad15ebe7622d13ff4e1fed08e7e84e43dc59713c104e231d0a
+SHA512 (aenum-3.1.18.tar.gz) = b7bff209cd369cb9d0cbabba407bb3def7aec4fe080684427802ccd6aeb942737d635ea621cbadd54093538d06185fb93db4f5af56b8bba95c1fae9571fcd4fb
+Size (aenum-3.1.18.tar.gz) = 138377 bytes
