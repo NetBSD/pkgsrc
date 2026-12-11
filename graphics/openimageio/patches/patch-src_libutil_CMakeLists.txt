@@ -1,8 +1,10 @@
-$NetBSD: patch-src_libutil_CMakeLists.txt,v 1.1 2026/12/07 21:04:42 nros Exp $
+$NetBSD: patch-src_libutil_CMakeLists.txt,v 1.2 2026/12/11 12:28:00 nros Exp $
 
-* test for --exclude-libs since not all linkers support it
+* Test for --exclude-libs since not all linkers support it.
+  target_link_options is needed to support the compiler driver independent
+  "LINKER:" prefix.
 
-* link with libproc on SunOS, needed for proc_get_psinfo etc used in sysutil.cpp.
+* Link with libproc on SunOS, needed for proc_get_psinfo etc used in sysutil.cpp.
   sent and applied upstream:
   https://github.com/AcademySoftwareFoundation/OpenImageIO/pull/5726
 
@@ -16,7 +18,7 @@ $NetBSD: patch-src_libutil_CMakeLists.txt,v 1.1 2026/12/07 21:04:42 nros Exp $
 +if (HAVE_LD_EXCLUDE_LIBS_ALL)
      # Hide symbols from any static dependent libraries embedded here.
 -    set (OpenImageIO_Util_LINK_FLAGS "${OpenImageIO_Util_LINK_FLAGS} -Wl,--exclude-libs,ALL")
-+    set (OpenImageIO_Util_LINK_FLAGS "${OpenImageIO_Util_LINK_FLAGS} LINKER:--exclude-libs,ALL")
++    set (OpenImageIO_Util_link_options "${OpenImageIO_Util_link_options} LINKER:--exclude-libs,ALL")
  endif ()
  
  

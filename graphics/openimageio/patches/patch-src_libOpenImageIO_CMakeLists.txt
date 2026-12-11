@@ -1,6 +1,8 @@
-$NetBSD: patch-src_libOpenImageIO_CMakeLists.txt,v 1.3 2026/12/07 21:04:42 nros Exp $
+$NetBSD: patch-src_libOpenImageIO_CMakeLists.txt,v 1.4 2026/12/11 12:28:00 nros Exp $
 
-* test for --exclude-libs since not all linkers support it
+* Test for --exclude-libs since not all linkers support it.
+  target_link_options is needed to support the compiler driver independent
+  "LINKER:" prefix.
 
 --- src/libOpenImageIO/CMakeLists.txt.orig	2026-11-30 13:45:45.000000000 +0000
 +++ src/libOpenImageIO/CMakeLists.txt
@@ -12,7 +14,7 @@ $NetBSD: patch-src_libOpenImageIO_CMakeLists.txt,v 1.3 2026/12/07 21:04:42 nros 
 +if (HAVE_LD_EXCLUDE_LIBS_ALL)
      # Hide symbols from any static dependent libraries embedded here.
 -    set (OpenImageIO_LINK_FLAGS "${OpenImageIO_LINK_FLAGS} -Wl,--exclude-libs,ALL")
-+    set (OpenImageIO_LINK_FLAGS "${OpenImageIO_LINK_FLAGS} LINKER:--exclude-libs,ALL")
++    target_link_options(OpenImageIO PRIVATE "LINKER:--exclude-libs,ALL")
  endif ()
  set_target_properties (OpenImageIO PROPERTIES LINK_FLAGS ${OpenImageIO_LINK_FLAGS})
  
