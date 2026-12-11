@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4753 2026/12/07 15:04:28 taca Exp $
+# $NetBSD: Makefile,v 1.4754 2026/12/11 16:20:35 manu Exp $
 #
 
 COMMENT=	Development utilities
@@ -1491,6 +1491,7 @@ SUBDIR+=	p5-B-Keywords
 SUBDIR+=	p5-B-Utils
 SUBDIR+=	p5-BSD-Resource
 SUBDIR+=	p5-BackPAN-Index
+SUBDIR+=	p5-Badger
 SUBDIR+=	p5-Bit-Vector
 SUBDIR+=	p5-CHI
 SUBDIR+=	p5-CLASS

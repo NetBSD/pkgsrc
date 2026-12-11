@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8977 2026/12/11 16:13:57 manu Exp $
+$NetBSD: CHANGES-2026,v 1.8978 2026/12/11 16:20:34 manu Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13260,3 +13260,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added net/nagios-plugin-xendomu version 0.3 [manu 2026-12-11]
 	Updated net/nagios-plugin-mysqlslave to 0.7 [manu 2026-12-11]
 	Updated net/nagios-nsca to 2.10.3 [manu 2026-12-11]
+	Added devel/p5-Badger version 0.16 [manu 2026-12-11]

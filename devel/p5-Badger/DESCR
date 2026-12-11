@@ -1,0 +1,10 @@
+The Badger toolkit is a collection of Perl modules designed to
+simplify the process of building object-oriented Perl applications.
+It provides a set of foundation classes upon which you can quickly
+build robust and reliable systems that are simple, sexy and scalable.
+See Badger::Intro for further information.
+
+The Badger module is a front-end to other Badger modules. You can
+use it to import any of the exportable items from any other Badger
+module. Simply specify the module name, minus the Badger:: prefix
+as a load option.
