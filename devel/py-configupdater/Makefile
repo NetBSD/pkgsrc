@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.11 2026/12/11 12:47:56 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/11 12:49:11 adam Exp $
 
 DISTNAME=	configupdater-4.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -17,8 +17,6 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-test-randomly>=0:../../devel/py-test-randomly
 TEST_DEPENDS+=	${PYPKGPREFIX}-test-xdist>=0:../../devel/py-test-xdist
 
 USE_LANGUAGES=	# none
-
-#WHEEL_NAME=	${DISTNAME:tl}
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"
