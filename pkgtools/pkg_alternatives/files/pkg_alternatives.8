@@ -1,4 +1,4 @@
-.\" $NetBSD: pkg_alternatives.8,v 1.7 2020/01/10 12:20:50 leot Exp $
+.\" $NetBSD: pkg_alternatives.8,v 1.8 2026/12/11 19:08:58 wiz Exp $
 .\"
 .\" pkg_alternatives - Generic wrappers for programs with similar interfaces
 .\" Copyright (c) 2005 Julio M. Merino Vidal <jmmv@NetBSD.org>
@@ -157,7 +157,7 @@ The following table describes each available action and its behavior when
 working in group mode.
 All these actions are at a higher level than the same actions in wrapper
 mode.
-They always end up using the later at some point, so you should also
+They always end up using the latter at some point, so you should also
 read the next section to be aware of the exact effect of each command.
 .Bl -tag -width XXXX
 .It Cm auto Ar package
@@ -188,7 +188,7 @@ Rebuilds the alternatives database, found in
 .Pa @DBDIR@ ,
 based on the contents of the package database, usually available in
 .Pa @PKG_DBDIR@ .
-Basically, it scans the later looking for packages with an
+Basically, it scans the latter looking for packages with an
 .Pa +ALTERNATIVES
 file in them, and, for each of those, the
 .Cm register
@@ -295,7 +295,7 @@ or
 .Dq ignore .
 The former specifies that, if the regular expression is matched against a
 wrapper name, processing should stop and the wrapper should be created.
-The later is exactly the opposite: if the name matches the expression, the
+The latter is exactly the opposite: if the name matches the expression, the
 wrapper is ignored and processing stops.
 .Pp
 Please note that, after modifying the filter configuration file, the
@@ -325,7 +325,7 @@ System-wide configuration database.
 .El
 .Sh DIAGNOSTICS
 .Nm
-exists 0 on success and 1 if an error occurred.
+exits 0 on success and 1 if an error occurred.
 .Sh EXAMPLES
 .Ss Managing wrapper groups
 The following command tells all Vim related wrappers (which include
