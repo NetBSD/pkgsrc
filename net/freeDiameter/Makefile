@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.53 2026/12/01 19:29:13 wiz Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/11 17:25:18 wiz Exp $
 
-DISTNAME=	freeDiameter-2.0.0
+DISTNAME=	freeDiameter-2.0.1
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=freeDiameter/}
 
@@ -19,8 +19,8 @@ CMAKE_CONFIGURE_ARGS+=	-Wno-dev
 
 LDFLAGS.SunOS+=	-lsocket -lnsl
 
-# needs libraries installed
-#TEST_TARGET=	test
+# needs 'make install'
+TEST_TARGET=	test
 
 .include "options.mk"
 

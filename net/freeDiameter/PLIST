@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2026/12/01 19:29:13 wiz Exp $
+@comment $NetBSD: PLIST,v 1.10 2026/12/11 17:25:18 wiz Exp $
 bin/freeDiameterd
 bin/freeDiameterd-${PKGVERSION}
 ${PLIST.ext}bin/freediameter-sip-ppr
@@ -8,6 +8,10 @@ include/freeDiameter/extension.h
 include/freeDiameter/freeDiameter-host.h
 include/freeDiameter/libfdcore.h
 include/freeDiameter/libfdproto.h
+lib/cmake/freeDiameter/freeDiameter-targets-debug.cmake
+lib/cmake/freeDiameter/freeDiameter-targets.cmake
+lib/cmake/freeDiameter/freeDiameterConfig.cmake
+lib/cmake/freeDiameter/freeDiameterConfigVersion.cmake
 ${PLIST.ext}lib/freeDiameter/acct.rgwx
 lib/freeDiameter/acl_wl.fdx
 ${PLIST.ext}lib/freeDiameter/app_acct.fdx
@@ -50,10 +54,10 @@ lib/freeDiameter/test_cc.fdx
 lib/freeDiameter/test_ccload.fdx
 lib/libfdcore.so
 lib/libfdcore.so.${PKGVERSION}
-lib/libfdcore.so.13
+lib/libfdcore.so.15
 lib/libfdproto.so
 lib/libfdproto.so.${PKGVERSION}
-lib/libfdproto.so.13
+lib/libfdproto.so.15
 share/examples/freeDiameter/README.md
 share/examples/freeDiameter/acl_wl.conf.sample
 share/examples/freeDiameter/app_acct.conf.sample
@@ -73,6 +77,7 @@ share/examples/freeDiameter/echodrop.rgwx.conf.sample
 share/examples/freeDiameter/freediameter.conf.sample
 share/examples/freeDiameter/getting-started.md
 share/examples/freeDiameter/operations.md
+share/examples/freeDiameter/pqc.md
 share/examples/freeDiameter/rfc6733-compatibility.md
 share/examples/freeDiameter/rt_busypeers.conf.sample
 share/examples/freeDiameter/rt_default.conf.sample
