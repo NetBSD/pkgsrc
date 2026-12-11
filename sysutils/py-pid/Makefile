@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2025/04/14 08:31:30 adam Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/11 10:32:58 adam Exp $
 
-DISTNAME=	pid-3.0.4
+DISTNAME=	pid-3.0.5
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	3
 CATEGORIES=	sysutils python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pid/}
 
@@ -12,7 +11,6 @@ COMMENT=	Pidfile featuring stale detection and file-locking
 LICENSE=	apache-2.0
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
-TEST_DEPENDS+=	${PYPKGPREFIX}-nose>=1.0:../../devel/py-nose
 
 USE_LANGUAGES=	# none
 
