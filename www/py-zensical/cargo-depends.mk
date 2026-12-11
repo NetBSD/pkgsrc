@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.14 2026/11/29 16:15:44 wiz Exp $
+# $NetBSD: cargo-depends.mk,v 1.15 2026/12/11 08:01:00 adam Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	ahash-0.8.14
@@ -206,7 +206,7 @@ CARGO_CRATE_DEPENDS+=	phf_generator-0.12.1
 CARGO_CRATE_DEPENDS+=	phf_macros-0.12.1
 CARGO_CRATE_DEPENDS+=	phf_shared-0.12.1
 CARGO_CRATE_DEPENDS+=	pico-args-0.5.0
-CARGO_CRATE_DEPENDS+=	pin-project-lite-0.2.18
+CARGO_CRATE_DEPENDS+=	pin-project-lite-0.2.19
 CARGO_CRATE_DEPENDS+=	png-0.18.1
 CARGO_CRATE_DEPENDS+=	polycool-0.4.0
 CARGO_CRATE_DEPENDS+=	portable-atomic-1.15.0
@@ -255,7 +255,7 @@ CARGO_CRATE_DEPENDS+=	seq-macro-0.3.6
 CARGO_CRATE_DEPENDS+=	serde-1.0.229
 CARGO_CRATE_DEPENDS+=	serde_core-1.0.229
 CARGO_CRATE_DEPENDS+=	serde_derive-1.0.229
-CARGO_CRATE_DEPENDS+=	serde_json-1.0.154
+CARGO_CRATE_DEPENDS+=	serde_json-1.0.157
 CARGO_CRATE_DEPENDS+=	sha1_smol-1.0.1
 CARGO_CRATE_DEPENDS+=	sha2-0.10.9
 CARGO_CRATE_DEPENDS+=	sharded-slab-0.1.7

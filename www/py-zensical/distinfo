@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.25 2026/12/06 09:08:26 adam Exp $
+$NetBSD: distinfo,v 1.26 2026/12/11 08:01:00 adam Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -618,9 +618,9 @@ Size (phf_shared-0.12.1.crate) = 15568 bytes
 BLAKE2s (pico-args-0.5.0.crate) = ecda97dcd69b423f817e848d74253976fbcd0d8d9ec9d69e195a166c3fcdb5f8
 SHA512 (pico-args-0.5.0.crate) = 2d3dc5bf1ae11b0373e03698e7020c20b4e14c9aa482ff2d8e98e68ecacc5c0804152bf7d188779197da9464907bda60cf270cd6fe85e6b9fcbf29b1b82bf99e
 Size (pico-args-0.5.0.crate) = 11545 bytes
-BLAKE2s (pin-project-lite-0.2.18.crate) = eb909b82c5a92eadfd19c06efe380443a4f3826bd0174a121b42ab30b7470020
-SHA512 (pin-project-lite-0.2.18.crate) = 39fa3860d4572ecf02573ea250479f2446070b0474d70ad4ad573c29cd57fe49e9d1b174da853c9e72748c226c601afb8fa77f725e112a2e4351c358826d7d63
-Size (pin-project-lite-0.2.18.crate) = 31543 bytes
+BLAKE2s (pin-project-lite-0.2.19.crate) = 97902ae191ea72289804a652c6b628d69d59f17c2b09b4dd5a97a731f39e6b33
+SHA512 (pin-project-lite-0.2.19.crate) = 35ffee50d07aa35225fb85cfc1e0b268f91388481686dc8eef33c760d57e31e96f47b55aec145ed0f5b1c0eebbff8f3198c97ba3d5fbf7782e86a0951acbb5c9
+Size (pin-project-lite-0.2.19.crate) = 33860 bytes
 BLAKE2s (png-0.18.1.crate) = f453de96bb27f9232d515b03751b47e006d4f137297cc3caf8a05de14512be69
 SHA512 (png-0.18.1.crate) = 1cb257bb663c7091f4ff55545da10a2f5f84d1d448104489d0f2d91df4711e31a2ded7c4e481902f49f20869fb25674f625170e995080f29a2b2e37840a77c35
 Size (png-0.18.1.crate) = 125800 bytes
@@ -765,9 +765,9 @@ Size (serde_core-1.0.229.crate) = 63100 bytes
 BLAKE2s (serde_derive-1.0.229.crate) = 903c3c00f57e366d2bae17e3b00890d9af7d77f15d2a4982a37fa85dedc94e6e
 SHA512 (serde_derive-1.0.229.crate) = 6ff319ba98b7631aede0c985cd47026d4795139beee9d53e5b00ccf0a7f6542e446b094821044fee852c7ff31c3721b964fa9425d15685714ed8f57534070e9d
 Size (serde_derive-1.0.229.crate) = 59864 bytes
-BLAKE2s (serde_json-1.0.154.crate) = 1e5506f513de42a397ce58635ee792a34b596241fc4ae9920d6ad3b2c5314c28
-SHA512 (serde_json-1.0.154.crate) = 64c28e863932fc0a31f5a01876238acd8f245e092e322ce4efc97651abccf285ce4e20805e65d912487d56526e70dca143c96bb66e35d480331ab82cb3b46fbf
-Size (serde_json-1.0.154.crate) = 158079 bytes
+BLAKE2s (serde_json-1.0.157.crate) = bba5d18b64f3f2b5f6b77607ed2320b923c2993d43a1db26f339e5c27967aa0d
+SHA512 (serde_json-1.0.157.crate) = dea36b8ff8de35323a718982b5b4d309705edc46e16fa40066a940a902ab960ceba813f57ff524af5ddc216adb447672aae0f504b29c2f1663d084bebadc6c21
+Size (serde_json-1.0.157.crate) = 160492 bytes
 BLAKE2s (sha1_smol-1.0.1.crate) = 9020143886979f09f1f656010576578f2f091454f9faa4338ab714a3eceace45
 SHA512 (sha1_smol-1.0.1.crate) = d0a67ca75b0617a39d28fdd73ae9aae3d3bf01ba24f6cc579b26da6f06125a304be90d446d17775959ab96ab165145657a54173679e6c0f42562a61c0e932b79
 Size (sha1_smol-1.0.1.crate) = 9809 bytes
@@ -1113,9 +1113,9 @@ Size (yoke-0.8.4.crate) = 33270 bytes
 BLAKE2s (yoke-derive-0.8.4.crate) = c6cdb19f96c8933b7f24d9a46e6788497c3ccd74a7d60bc217b65934ba117bb7
 SHA512 (yoke-derive-0.8.4.crate) = 63882fa14bd002832d867b9c2ed870a87570da85e286b1eb72fca188f18840b1a79d44ce4a1e1a8d9459c8d2b7b13e2b114c6682686774c74ba40f87bec7adbf
 Size (yoke-derive-0.8.4.crate) = 15054 bytes
-BLAKE2s (zensical-0.1.5.tar.gz) = d8009a9b967320bd8f1eb3ebfea9c012370c225a7c32d9763db05d01ae4382ad
-SHA512 (zensical-0.1.5.tar.gz) = 2bde80e7da2eacde61d85e93b326a6a328161ce8451e8afded01630452be17b90ef075b381ab0587ed1f6db5123921bdde6cca98757b64e338e5fe86b233c857
-Size (zensical-0.1.5.tar.gz) = 557370 bytes
+BLAKE2s (zensical-0.1.6.tar.gz) = 56c3fdbbc3debf33ef9a4c84c450189bb3f4c9b23b92f2e15964d996226a3d98
+SHA512 (zensical-0.1.6.tar.gz) = 8834d74a7d111de827a1e7b35cbf4779941d5b98a14f7c3a68fe7c63ec998ef08abd92a222d6017ca3605a67829914a874381357fc13de3d151273898fe76174
+Size (zensical-0.1.6.tar.gz) = 561110 bytes
 BLAKE2s (zerocopy-0.8.66.crate) = e1acb3a8409bea0dcf424802e3afb71f39db12841619d150db07952deb933e7e
 SHA512 (zerocopy-0.8.66.crate) = fe715e939ac94f1cb521b8a323ad77b639894301255c539a5930a9b76344490140eff25ea75c098f3aaa95bd6e3f34c28c7dee5e1f3bea13932c45c39a441c1a
 Size (zerocopy-0.8.66.crate) = 339592 bytes
