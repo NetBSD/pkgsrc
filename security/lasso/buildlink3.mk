@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.39 2026/11/11 11:55:28 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.40 2026/12/11 16:54:26 manu Exp $
 
 BUILDLINK_TREE+=	lasso
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	lasso
 LASSO_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.lasso+=	lasso>=2.2.1
-BUILDLINK_ABI_DEPENDS.lasso+=	lasso>=2.8.2nb6
+BUILDLINK_ABI_DEPENDS.lasso+=	lasso>=2.8.2nb1
 BUILDLINK_PKGSRCDIR.lasso?=	../../security/lasso
 
 .include "../../security/xmlsec1/buildlink3.mk"

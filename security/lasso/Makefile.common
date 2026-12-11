@@ -1,11 +1,11 @@
-# $NetBSD: Makefile.common,v 1.19 2025/07/21 08:57:20 wiz Exp $
+# $NetBSD: Makefile.common,v 1.20 2026/12/11 16:54:26 manu Exp $
 #
 # used by security/lasso/Makefile
 # used by security/py-lasso/Makefile
 
-DISTNAME=	lasso-2.8.2
+DISTNAME=	lasso-2.9.0
 CATEGORIES=	security
-MASTER_SITES=	https://dev.entrouvert.org/lasso/
+MASTER_SITES=	https://dev.entrouvert.org/releases/lasso/
 
 MAINTAINER=	manu@NetBSD.org
 HOMEPAGE=	https://lasso.entrouvert.org/
