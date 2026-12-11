@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1958 2026/12/05 15:08:25 taca Exp $
+# $NetBSD: Makefile,v 1.1959 2026/12/11 16:27:05 manu Exp $
 #
 
 COMMENT=	Packages related to the World Wide Web
@@ -448,6 +448,7 @@ SUBDIR+=	p5-HTML-Parser
 SUBDIR+=	p5-HTML-PrettyPrinter
 SUBDIR+=	p5-HTML-Prototype
 SUBDIR+=	p5-HTML-Prototype-Useful
+SUBDIR+=	p5-HTML-Query
 SUBDIR+=	p5-HTML-Quoted
 SUBDIR+=	p5-HTML-Restrict
 SUBDIR+=	p5-HTML-RewriteAttributes

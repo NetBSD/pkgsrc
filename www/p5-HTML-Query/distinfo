@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/11 16:27:05 manu Exp $
+
+BLAKE2s (HTML-Query-0.09.tar.gz) = 1eac0c656fe2f784de2bc48cd69e652bd60f8d0a1129cfd83e0c66e2c43953d5
+SHA512 (HTML-Query-0.09.tar.gz) = d173bc70188c84615f909181c645c336256bd6c8afa8dbacd56c21c3d3f34fa15ab5afdbd01a24647c14c0fc2b55d8bb97124464df217d7becec825200589676
+Size (HTML-Query-0.09.tar.gz) = 30884 bytes
