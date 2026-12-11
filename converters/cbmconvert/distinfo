@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2024/10/03 13:24:05 rhialto Exp $
+$NetBSD: distinfo,v 1.11 2026/12/11 11:13:58 rhialto Exp $
 
-BLAKE2s (cbmconvert-2.1.6.tar.gz) = 5968be7d00608f4106349ff8bda007d76f6a38818bcc3569abc260da5be0db8e
-SHA512 (cbmconvert-2.1.6.tar.gz) = dd5f3c0f25a27eabb25abbbf6516b326edbceb0ce43d972774cb7d951605838be08017c13c759b4cd8456ac22a79167dbc72eb212a713bd87f099296aea80a26
-Size (cbmconvert-2.1.6.tar.gz) = 70633 bytes
+BLAKE2s (cbmconvert-2.1.7.tar.gz) = 88bb8af39afc71cb6d6a1bfe5aa4c0e2eb18815a751e0d1a4fab142b03c03f3e
+SHA512 (cbmconvert-2.1.7.tar.gz) = fbcd7db6e812a97c584782760fc4d407ce015b2e80a7c483f975e69cf301fe0bddefc71db8a476486a0f9221aebe950fc77675084875a26754e0307430a9ae05
+Size (cbmconvert-2.1.7.tar.gz) = 71006 bytes

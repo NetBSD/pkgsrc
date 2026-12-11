@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.23 2024/10/03 13:24:05 rhialto Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/11 11:13:58 rhialto Exp $
 
-DISTNAME=	cbmconvert-2.1.6
+DISTNAME=	cbmconvert-2.1.7
 CATEGORIES=	converters archivers
 MASTER_SITES=	${MASTER_SITE_GITHUB:=dr-m/}
 GITHUB_PROJECT=	cbmconvert
