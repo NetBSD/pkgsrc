@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8989 2026/12/11 18:44:23 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.8990 2026/12/11 19:02:00 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13273,3 +13273,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added www/anville version 0.2.1 [drixter 2026-12-11]
 	Updated net/raven to 0.5.1 [drixter 2026-12-11]
 	Updated net/bgpipe to 0.30.0 [drixter 2026-12-11]
+	Updated games/warzone2100 to 4.6.3nb10 [wiz 2026-12-11]
