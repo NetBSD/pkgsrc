@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2025/04/13 00:28:42 gutteridge Exp $
+$NetBSD: distinfo,v 1.7 2026/12/11 08:18:43 adam Exp $
 
-BLAKE2s (python-markdown-math-0.9.tar.gz) = b84ac20fbd7387e73042d48bf030f91d5651af68787d9f18bb0bae500451c28f
-SHA512 (python-markdown-math-0.9.tar.gz) = 2b944042151cb63073f6226f43e051bf063b33f93c3b91052bb62b10a5dc5677f6a15b151f095a4aca8db78240ebd10d267b9e457044a7898a10d4434557a6b5
-Size (python-markdown-math-0.9.tar.gz) = 7835 bytes
+BLAKE2s (python_markdown_math-0.10.tar.gz) = b545a3c678bf8fc2c1707076dc2767a8d4387a512f0ee8d004fcb3dbf1846f36
+SHA512 (python_markdown_math-0.10.tar.gz) = aa2de3793a2daa8061ea1302d8ebd6323f5134066bbb8a15220a9a9180cb8ff8df6cc967312f4d679be8e48ca2110ff8d5211d681479e5320c1839cd060cad1b
+Size (python_markdown_math-0.10.tar.gz) = 9683 bytes

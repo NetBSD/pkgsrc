@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2025/04/13 00:28:42 gutteridge Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/11 08:18:43 adam Exp $
 
-DISTNAME=	python-markdown-math-0.9
-PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/python-//}
+DISTNAME=	python_markdown_math-0.10
+PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/python_//:S/_/-/}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/python-markdown-math/}
 
