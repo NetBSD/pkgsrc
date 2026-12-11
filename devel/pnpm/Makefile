@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.5 2026/12/09 06:45:47 adam Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/11 06:17:22 adam Exp $
 
-DISTNAME=	pnpm-12.28.0
+DISTNAME=	pnpm-12.29.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=pnpm/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
