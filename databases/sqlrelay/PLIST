@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.21 2026/12/07 10:02:23 adam Exp $
+@comment $NetBSD: PLIST,v 1.22 2026/12/11 11:21:00 wiz Exp $
 bin/sqlr-cachemanager
 bin/sqlr-connection
 bin/sqlr-export
@@ -159,6 +159,8 @@ libexec/sqlrelay/sqlrpwdenc_sha256.${SOEXT}
 libexec/sqlrelay/sqlrquery_sqlrcmdcstat.${SOEXT}
 libexec/sqlrelay/sqlrquery_sqlrcmdgstat.${SOEXT}
 libexec/sqlrelay/sqlrquerytranslation_listagg_to_string_agg.${SOEXT}
+libexec/sqlrelay/sqlrquerytranslation_normalize.${SOEXT}
+libexec/sqlrelay/sqlrquerytranslation_patterns.${SOEXT}
 libexec/sqlrelay/sqlrquerytranslation_sequence_nextval.${SOEXT}
 libexec/sqlrelay/sqlrresultsetheadertranslation_test.${SOEXT}
 libexec/sqlrelay/sqlrresultsetrowblocktranslation_test.${SOEXT}
@@ -1088,7 +1090,7 @@ share/doc/sqlrelay/support/SQLRelay_single_incident_support_contract.doc
 share/doc/sqlrelay/title.html
 share/doc/sqlrelay/tracker.html
 share/examples/sqlrelay/sqlrelay.conf
-@pkgdir share/examples/sqlrelay/sqlrelay.conf.d
 share/examples/sqlrelay/sqlrelay.xsd
 share/licenses/sqlrelay/COPYING
 share/sqlrelay/autoconf/acsqlrelay.m4
+@pkgdir share/examples/sqlrelay/sqlrelay.conf.d

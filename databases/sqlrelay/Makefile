@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.94 2026/12/07 10:02:23 adam Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/11 11:21:00 wiz Exp $
 
 COMMENT=	Database connection pooling middleware and API
 
@@ -52,6 +52,7 @@ OPSYSVARS+=		SOEXT
 SOEXT.Darwin=		bundle
 SOEXT.*=		so
 PLIST_SUBST+=		SOEXT=${SOEXT}
+PRINT_PLIST_AWK+=	{ gsub(/.so$$/, ".$${SOEXT}") }
 
 FILES_SUBST+=		SQLR_USER=${SQLR_USER}
 FILES_SUBST+=		SQLR_GROUP=${SQLR_GROUP}
@@ -60,5 +61,7 @@ FILES_SUBST+=		SQLR_DATA=${SQLR_DATA}
 RCD_SCRIPTS+=				sqlrelay sqlrcachemanager
 RCD_SCRIPT_SRC.sqlrelay=		${WRKSRC}/init/rc.sqlrelay
 RCD_SCRIPT_SRC.sqlrcachemanager=	${WRKSRC}/init/rc.sqlrcachemanager
+
+BUILD_DEFS+=		VARBASE
 
 .include "../../mk/bsd.pkg.mk"

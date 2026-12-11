@@ -1,4 +1,4 @@
-# $NetBSD: Makefile.common,v 1.27 2026/12/07 10:02:23 adam Exp $
+# $NetBSD: Makefile.common,v 1.28 2026/12/11 11:21:00 wiz Exp $
 # used by databases/p5-sqlrelay/Makefile
 # used by databases/php-sqlrelay/Makefile
 # used by databases/py-sqlrelay/Makefile
@@ -19,11 +19,13 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://sqlrelay.sourceforge.net/
 LICENSE=	gnu-gpl-v2 AND gnu-lgpl-v2
 
-USE_LANGUAGES=	c c++11
+USE_LANGUAGES=	c c++
 USE_LIBTOOL=	yes
 USE_TOOLS+=	gmake pkg-config
 GNU_CONFIGURE=	yes
 BUILD_DEFS+=	VARBASE
+
+USE_CXX_FEATURES=	c++11
 
 DESCR_SRC=	${.CURDIR}/../../databases/sqlrelay/DESCR
 DISTINFO_FILE=	${.CURDIR}/../../databases/sqlrelay/distinfo
