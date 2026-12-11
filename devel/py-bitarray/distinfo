@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.44 2026/09/03 11:45:34 adam Exp $
+$NetBSD: distinfo,v 1.45 2026/12/11 10:37:33 adam Exp $
 
-BLAKE2s (bitarray-3.11.0.tar.gz) = 9de8c897c347adcb6c379ca712276a20514d16c5a69dbec297d102eca9c0a8d5
-SHA512 (bitarray-3.11.0.tar.gz) = de61eff60c8534af4505046e99b1343d49e6a29f39bcd02693ad28a6ff03643c04103c2ab21c19d1515a9720721765a41a3acfb5c1452df44fb4561e8b79c691
-Size (bitarray-3.11.0.tar.gz) = 174911 bytes
+BLAKE2s (bitarray-3.12.5.tar.gz) = 9fa7632018ced72fa29390e944e7c71cde65b68781edd4a2b0b9ec62f4d3f169
+SHA512 (bitarray-3.12.5.tar.gz) = c4a43ca3b1d5d7f7cb7cd53af6e3d5ff462274ddb39023b2d280401256cf195a8838dca82e3710fbc9e52881dbd06d3282e7917a73e6912203bebb31e12161c1
+Size (bitarray-3.12.5.tar.gz) = 174690 bytes

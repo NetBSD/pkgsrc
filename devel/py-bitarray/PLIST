@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.13 2026/09/03 11:45:34 adam Exp $
+@comment $NetBSD: PLIST,v 1.14 2026/12/11 10:37:33 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -11,12 +11,18 @@ ${PYSITELIB}/bitarray/__init__.pyo
 ${PYSITELIB}/bitarray/_bitarray.so
 ${PYSITELIB}/bitarray/_util.so
 ${PYSITELIB}/bitarray/bitarray.h
+${PYSITELIB}/bitarray/bitfields.py
+${PYSITELIB}/bitarray/bitfields.pyc
+${PYSITELIB}/bitarray/bitfields.pyo
+${PYSITELIB}/bitarray/compat.h
 ${PYSITELIB}/bitarray/py.typed
-${PYSITELIB}/bitarray/pythoncapi_compat.h
 ${PYSITELIB}/bitarray/test_281.pickle
 ${PYSITELIB}/bitarray/test_bitarray.py
 ${PYSITELIB}/bitarray/test_bitarray.pyc
 ${PYSITELIB}/bitarray/test_bitarray.pyo
+${PYSITELIB}/bitarray/test_bitfields.py
+${PYSITELIB}/bitarray/test_bitfields.pyc
+${PYSITELIB}/bitarray/test_bitfields.pyo
 ${PYSITELIB}/bitarray/test_free_threading.py
 ${PYSITELIB}/bitarray/test_free_threading.pyc
 ${PYSITELIB}/bitarray/test_free_threading.pyo
