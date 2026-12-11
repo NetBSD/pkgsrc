@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2026/10/27 08:14:05 adam Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/11 07:42:47 adam Exp $
 
-DISTNAME=	poetry_dynamic_versioning-1.10.1
+DISTNAME=	poetry_dynamic_versioning-1.10.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/poetry-dynamic-versioning/}
