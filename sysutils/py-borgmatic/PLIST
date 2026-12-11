@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2026/10/07 17:00:02 adam Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/11 10:31:27 adam Exp $
 bin/borgmatic
 bin/generate-borgmatic-config
 bin/validate-borgmatic-config
@@ -65,15 +65,30 @@ ${PYSITELIB}/borgmatic/actions/browse/repositories_list.pyo
 ${PYSITELIB}/borgmatic/actions/browse/run.py
 ${PYSITELIB}/borgmatic/actions/browse/run.pyc
 ${PYSITELIB}/borgmatic/actions/browse/run.pyo
+${PYSITELIB}/borgmatic/actions/browse/sizes.py
+${PYSITELIB}/borgmatic/actions/browse/sizes.pyc
+${PYSITELIB}/borgmatic/actions/browse/sizes.pyo
 ${PYSITELIB}/borgmatic/actions/browse/workers.py
 ${PYSITELIB}/borgmatic/actions/browse/workers.pyc
 ${PYSITELIB}/borgmatic/actions/browse/workers.pyo
 ${PYSITELIB}/borgmatic/actions/change_passphrase.py
 ${PYSITELIB}/borgmatic/actions/change_passphrase.pyc
 ${PYSITELIB}/borgmatic/actions/change_passphrase.pyo
-${PYSITELIB}/borgmatic/actions/check.py
-${PYSITELIB}/borgmatic/actions/check.pyc
-${PYSITELIB}/borgmatic/actions/check.pyo
+${PYSITELIB}/borgmatic/actions/check/__init__.py
+${PYSITELIB}/borgmatic/actions/check/__init__.pyc
+${PYSITELIB}/borgmatic/actions/check/__init__.pyo
+${PYSITELIB}/borgmatic/actions/check/frequency.py
+${PYSITELIB}/borgmatic/actions/check/frequency.pyc
+${PYSITELIB}/borgmatic/actions/check/frequency.pyo
+${PYSITELIB}/borgmatic/actions/check/paths.py
+${PYSITELIB}/borgmatic/actions/check/paths.pyc
+${PYSITELIB}/borgmatic/actions/check/paths.pyo
+${PYSITELIB}/borgmatic/actions/check/run.py
+${PYSITELIB}/borgmatic/actions/check/run.pyc
+${PYSITELIB}/borgmatic/actions/check/run.pyo
+${PYSITELIB}/borgmatic/actions/check/spot.py
+${PYSITELIB}/borgmatic/actions/check/spot.pyc
+${PYSITELIB}/borgmatic/actions/check/spot.pyo
 ${PYSITELIB}/borgmatic/actions/compact.py
 ${PYSITELIB}/borgmatic/actions/compact.pyc
 ${PYSITELIB}/borgmatic/actions/compact.pyo
@@ -369,6 +384,9 @@ ${PYSITELIB}/borgmatic/hooks/data_source/dump.pyo
 ${PYSITELIB}/borgmatic/hooks/data_source/influxdb.py
 ${PYSITELIB}/borgmatic/hooks/data_source/influxdb.pyc
 ${PYSITELIB}/borgmatic/hooks/data_source/influxdb.pyo
+${PYSITELIB}/borgmatic/hooks/data_source/limits.py
+${PYSITELIB}/borgmatic/hooks/data_source/limits.pyc
+${PYSITELIB}/borgmatic/hooks/data_source/limits.pyo
 ${PYSITELIB}/borgmatic/hooks/data_source/lvm.py
 ${PYSITELIB}/borgmatic/hooks/data_source/lvm.pyc
 ${PYSITELIB}/borgmatic/hooks/data_source/lvm.pyo
@@ -393,6 +411,9 @@ ${PYSITELIB}/borgmatic/hooks/data_source/snapshot.pyo
 ${PYSITELIB}/borgmatic/hooks/data_source/sqlite.py
 ${PYSITELIB}/borgmatic/hooks/data_source/sqlite.pyc
 ${PYSITELIB}/borgmatic/hooks/data_source/sqlite.pyo
+${PYSITELIB}/borgmatic/hooks/data_source/tarballs.py
+${PYSITELIB}/borgmatic/hooks/data_source/tarballs.pyc
+${PYSITELIB}/borgmatic/hooks/data_source/tarballs.pyo
 ${PYSITELIB}/borgmatic/hooks/data_source/zfs.py
 ${PYSITELIB}/borgmatic/hooks/data_source/zfs.pyc
 ${PYSITELIB}/borgmatic/hooks/data_source/zfs.pyo
