@@ -1,4 +1,4 @@
-$NetBSD: patch-3rdparty_basis__universal_encoder_basisu__enc.cpp,v 1.1 2026/12/11 19:01:51 wiz Exp $
+$NetBSD: patch-3rdparty_basis__universal_encoder_basisu__enc.cpp,v 1.2 2026/12/11 19:38:43 wiz Exp $
 
 Backport of
 https://github.com/BinomialLLC/basis_universal/commit/2c6712697cc9c69476e626f98b51ec6135edd570
@@ -10,23 +10,28 @@ the previous code.
 Also for more safety to prevent lockups on buggy C run-times, adding
 a 1s timeout in the thread pool condition variable wait.
 
---- 3rdparty/basis_universal/encoder/basisu_enc.cpp.orig	2026-12-11 18:51:35.934653838 +0000
+Additionally, per riastradh: move notify_all into the lock section.
+
+--- 3rdparty/basis_universal/encoder/basisu_enc.cpp.orig	2026-02-04 17:06:28.000000000 +0000
 +++ 3rdparty/basis_universal/encoder/basisu_enc.cpp
-@@ -2111,8 +2111,11 @@ namespace basisu
+@@ -2111,10 +2111,12 @@ namespace basisu
  	{
  		debug_printf("job_pool::~job_pool\n");
  		
 -		// Notify all workers that they need to die right now.
 -		m_kill_flag = true;
+-		
+-		m_has_work.notify_all();
 +		{
 +			// Notify all workers that they need to die right now.
 +			std::lock_guard<std::mutex> lk(m_mutex);
 +			m_kill_flag = true;
++			m_has_work.notify_all();
 +		}
- 		
- 		m_has_work.notify_all();
  
-@@ -2177,16 +2180,26 @@ namespace basisu
+ 		// Wait for all workers to die.
+ 		for (uint32_t i = 0; i < m_threads.size(); i++)
+@@ -2177,16 +2179,26 @@ namespace basisu
  		BASISU_NOTE_UNUSED(index);
  		//debug_printf("job_pool::job_thread: starting %u\n", index);
  		
