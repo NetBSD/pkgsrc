@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.114 2026/11/11 11:53:33 wiz Exp $
+# $NetBSD: Makefile,v 1.115 2026/12/11 19:01:51 wiz Exp $
 
 DISTNAME=	warzone2100_src
 PKGNAME=	warzone2100-4.6.3
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Warzone2100/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}
@@ -25,10 +25,6 @@ FORCE_CXX_STD=	gnu++17
 
 USE_CXX_FEATURES+=	c++17
 USE_CXX_FEATURES+=	unique_ptr
-
-# hanging process
-# ../3rdparty/basis_universal_host_tool/basis_install/bin/basisu -ktx2 -uastc -uastc_level 3 -uastc_rdo_m -mipmap -resample 256 256
-NOT_FOR_BULK_PLATFORM+=	NetBSD-*-*
 
 .include "../../mk/bsd.prefs.mk"
 
