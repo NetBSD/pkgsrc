@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.11 2026/12/06 16:09:49 wiz Exp $
+# $NetBSD: cargo-depends.mk,v 1.12 2026/12/11 13:36:52 adam Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aho-corasick-1.1.4
@@ -9,7 +9,7 @@ CARGO_CRATE_DEPENDS+=	anstyle-parse-1.0.0
 CARGO_CRATE_DEPENDS+=	anstyle-query-1.1.5
 CARGO_CRATE_DEPENDS+=	anstyle-wincon-3.0.11
 CARGO_CRATE_DEPENDS+=	anyhow-1.0.104
-CARGO_CRATE_DEPENDS+=	archive-trait-0.0.18
+CARGO_CRATE_DEPENDS+=	archive-trait-0.0.21
 CARGO_CRATE_DEPENDS+=	arcstr-1.2.0
 CARGO_CRATE_DEPENDS+=	arrayvec-0.7.8
 CARGO_CRATE_DEPENDS+=	astral-mail-headers-0.0.1
@@ -201,8 +201,8 @@ CARGO_CRATE_DEPENDS+=	strsim-0.11.1
 CARGO_CRATE_DEPENDS+=	syn-2.0.118
 CARGO_CRATE_DEPENDS+=	syn-3.0.9
 CARGO_CRATE_DEPENDS+=	synstructure-0.13.2
-CARGO_CRATE_DEPENDS+=	tar-codec-0.0.18
-CARGO_CRATE_DEPENDS+=	tar-framing-0.0.18
+CARGO_CRATE_DEPENDS+=	tar-codec-0.0.21
+CARGO_CRATE_DEPENDS+=	tar-framing-0.0.21
 CARGO_CRATE_DEPENDS+=	temp-env-0.3.6
 CARGO_CRATE_DEPENDS+=	tempfile-3.27.0
 CARGO_CRATE_DEPENDS+=	terminal_size-0.4.4
