@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.76 2026/12/10 12:04:04 adam Exp $
+$NetBSD: distinfo,v 1.77 2026/12/11 15:52:21 manu Exp $
 
 BLAKE2s (httpd-2.4.72.tar.bz2) = 57add8a8689033ab70279f92c564f09b51a293a2cba30ec73108069d227dda98
 SHA512 (httpd-2.4.72.tar.bz2) = c5f9e8b7e6c3c7ea79125ded7c6b45398fa55193d417266be71dbf5309622a6198e3412e4d83c3a2a72b474bf4e16b4e29fa7e9753406bde845873a45f0502a7
@@ -13,4 +13,4 @@ SHA1 (patch-am) = acdf7198ae8b4353cfc70c8015a0f09de036b777
 SHA1 (patch-aw) = 43cd64df886853ef7b75b91ed20183f329fcc9df
 SHA1 (patch-configure) = 4fc4083c601f67205a10c6d887b69026268c8575
 SHA1 (patch-include_ap__config.h) = 1d056e2d4db80ec97aaf755b6dd6aff69ed2cd96
-SHA1 (patch-modules_filters_mod_substitute.c) = 03470ad602778ad1d97f7ccce3a801de814bbf1a
+SHA1 (patch-modules_filters_mod_substitute.c) = 3aaa93108326328f3a80a994c74d66e46ef251bf

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.154 2026/12/10 12:04:04 adam Exp $
+# $NetBSD: Makefile,v 1.155 2026/12/11 15:52:21 manu Exp $
 #
 # When updating this package, make sure that no strings like
 # "PR 12345" are in the commit message. Upstream likes
@@ -7,6 +7,7 @@
 
 DISTNAME=	httpd-2.4.72
 PKGNAME=	${DISTNAME:S/httpd/apache/}
+PKGREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_APACHE:=httpd/}
 EXTRACT_SUFX=	.tar.bz2
