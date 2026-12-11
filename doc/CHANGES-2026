@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8982 2026/12/11 16:44:06 manu Exp $
+$NetBSD: CHANGES-2026,v 1.8983 2026/12/11 16:51:28 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13265,3 +13265,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Added www/p5-CSS-Inliner version 4027 [manu 2026-12-11]
 	Added security/py-msoffcrypto-tool version 6.1.0 [leot 2026-12-11]
 	Updated devel/rt5 to 5.0.10 [manu 2026-12-11]
+	Updated geography/py-gdal to 3.13.4 [gdt 2026-12-11]
+	Updated geography/gdal-lib to 3.13.4 [gdt 2026-12-11]
