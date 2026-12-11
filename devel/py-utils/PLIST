@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.10 2026/07/23 08:08:46 adam Exp $
+@comment $NetBSD: PLIST,v 1.11 2026/12/11 08:26:12 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -12,6 +12,24 @@ ${PYSITELIB}/python_utils/__init__.pyo
 ${PYSITELIB}/python_utils/_aliases.py
 ${PYSITELIB}/python_utils/_aliases.pyc
 ${PYSITELIB}/python_utils/_aliases.pyo
+${PYSITELIB}/python_utils/_class_logger.py
+${PYSITELIB}/python_utils/_class_logger.pyc
+${PYSITELIB}/python_utils/_class_logger.pyo
+${PYSITELIB}/python_utils/_durations.py
+${PYSITELIB}/python_utils/_durations.pyc
+${PYSITELIB}/python_utils/_durations.pyo
+${PYSITELIB}/python_utils/_messages.py
+${PYSITELIB}/python_utils/_messages.pyc
+${PYSITELIB}/python_utils/_messages.pyo
+${PYSITELIB}/python_utils/_shown.py
+${PYSITELIB}/python_utils/_shown.pyc
+${PYSITELIB}/python_utils/_shown.pyo
+${PYSITELIB}/python_utils/_special.py
+${PYSITELIB}/python_utils/_special.pyc
+${PYSITELIB}/python_utils/_special.pyo
+${PYSITELIB}/python_utils/_tasks.py
+${PYSITELIB}/python_utils/_tasks.pyc
+${PYSITELIB}/python_utils/_tasks.pyo
 ${PYSITELIB}/python_utils/aio.py
 ${PYSITELIB}/python_utils/aio.pyc
 ${PYSITELIB}/python_utils/aio.pyo

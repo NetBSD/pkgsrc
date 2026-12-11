@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2026/11/18 09:22:46 adam Exp $
+$NetBSD: distinfo,v 1.24 2026/12/11 08:26:12 adam Exp $
 
-BLAKE2s (python_utils-4.2.2.tar.gz) = b989588969423616a66b78d3721eaccf3bcece4ff9450e9f58b6a745629933da
-SHA512 (python_utils-4.2.2.tar.gz) = ae3a5e51ac33fd7e39fa7cece94e4947818eed2908743f9000f59f8cf8c587676a293bf7139507c18c4d2140481f1399d1a572f90f02246ab4db3cd3a8bb45a0
-Size (python_utils-4.2.2.tar.gz) = 87746 bytes
+BLAKE2s (python_utils-5.0.0.tar.gz) = f4a5c0e9fc23555c25a5c35e24e4041dd7f7a6765bbd837a5463b2f5b7d319ea
+SHA512 (python_utils-5.0.0.tar.gz) = 70b7a36f6f2a4e94f2e5e4b8d08f0f8f7c5be1050405b173fc8670ab8eec8aceaf6c4b7189ccef848776e349742b1c64aeea1d054874abf65bb380fd0176e91c
+Size (python_utils-5.0.0.tar.gz) = 600007 bytes
