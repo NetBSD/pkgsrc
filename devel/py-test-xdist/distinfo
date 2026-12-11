@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.42 2025/07/01 14:47:25 adam Exp $
+$NetBSD: distinfo,v 1.43 2026/12/11 13:26:47 adam Exp $
 
-BLAKE2s (pytest_xdist-3.8.0.tar.gz) = 119aef036ac7340d606c4db77165352a5b252ebfb50f8dfbaec965c587c7297c
-SHA512 (pytest_xdist-3.8.0.tar.gz) = fedea555be872afe09409cb1a2a3e5c183efefacc2f0eb6edeb306b855ac0ebd1d0b0063186c8c434410c0c35a178f5a80133d7f4b48ad71a4e4e0110315396b
-Size (pytest_xdist-3.8.0.tar.gz) = 88069 bytes
+BLAKE2s (pytest_xdist-3.9.0.tar.gz) = 3bb357888cdbba584d76d4cabfb5f7bef3e91f4c25201cbd64aaf590cf627481
+SHA512 (pytest_xdist-3.9.0.tar.gz) = 65718864c2474aa11dcf31a2a2e42d18c8e600c64c7ed2b6d5b098b6c6ed1d94132a4cfc9781c6571f503c8705f7205101a06c2965547c6a0c2bbaf27aad26ed
+Size (pytest_xdist-3.9.0.tar.gz) = 95780 bytes
