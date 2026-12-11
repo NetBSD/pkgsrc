@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1628 2026/12/08 19:48:00 wiz Exp $
+# $NetBSD: Makefile,v 1.1629 2026/12/11 12:20:04 adam Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -1165,6 +1165,7 @@ SUBDIR+=	py-mdformat
 SUBDIR+=	py-mdit-py-plugins
 SUBDIR+=	py-mecab
 SUBDIR+=	py-merge3
+SUBDIR+=	py-meteorjson
 SUBDIR+=	py-mistune
 SUBDIR+=	py-mkdocs
 SUBDIR+=	py-mkdocs-bootstrap

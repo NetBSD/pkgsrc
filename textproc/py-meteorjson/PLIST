@@ -1,0 +1,13 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/11 12:20:05 adam Exp $
+${PYSITELIB}/${WHEEL_INFODIR}/METADATA
+${PYSITELIB}/${WHEEL_INFODIR}/RECORD
+${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
+${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE-APACHE
+${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE-MIT
+${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE-MPL-2.0
+${PYSITELIB}/meteorjson/__init__.py
+${PYSITELIB}/meteorjson/__init__.pyc
+${PYSITELIB}/meteorjson/__init__.pyi
+${PYSITELIB}/meteorjson/__init__.pyo
+${PYSITELIB}/meteorjson/meteorjson.so
+${PYSITELIB}/meteorjson/py.typed
