@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.821 2026/12/10 09:28:31 leot Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.822 2026/12/11 08:35:56 wiz Exp $
 #
 #FORMAT 1.0.0
 #
@@ -29202,7 +29202,7 @@ binutils-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-6686
 binutils-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-66865
 binutils-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-66866
 coturn>=4.6.3<4.8.0	insufficiently-random-numbers	https://nvd.nist.gov/vuln/detail/CVE-2025-69217
-libheif<1.221.0	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2025-68431
+libheif<1.21.1	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2025-68431
 ming-[0-9]*	buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2025-66869
 ming-[0-9]*	buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2025-66877
 ImageMagick<7.1.2.12	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-68618
@@ -30527,3 +30527,6 @@ py{39,310,311,312,313,314,315}-mercurial<7.2.6	remote-code-execution	https://www
 py{39,310,311,312,313,314,315}-mercurial<7.2.6	arbitrary-code-execution	https://www.mercurial-scm.org/relnotes/7.2#hg-sa-2026-001-arbitrary-code-execution-via-archive-and-others
 py{39,310,311,312,313,314,315}-mercurial>=2.6<7.2.6	local-symlink-race	https://www.mercurial-scm.org/relnotes/7.2#hg-sa-2026-003-writing-through-a-symlink-during-a-parallel-update
 py{39,310,311,312,313,314,315}-mercurial>=7.1<7.2.6	cache-poisoning	https://www.mercurial-scm.org/relnotes/7.2#hg-sa-2026-002-integrity-check-bypass-through-cache-poisoning
+openmpi<4.1.8	concurrent-execution-using-shared-resource-with-improper-synchronization	https://nvd.nist.gov/vuln/detail/CVE-2023-41915
+py{311,312,313,314}-nacl<1.6.2	incomplete-list-of-disallowed-inputs	https://nvd.nist.gov/vuln/detail/CVE-2025-69277
+libpcap<1.10.6	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2025-11964
