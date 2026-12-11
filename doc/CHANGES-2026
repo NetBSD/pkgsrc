@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8979 2026/12/11 16:27:05 manu Exp $
+$NetBSD: CHANGES-2026,v 1.8980 2026/12/11 16:31:17 manu Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13262,3 +13262,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/nagios-nsca to 2.10.3 [manu 2026-12-11]
 	Added devel/p5-Badger version 0.16 [manu 2026-12-11]
 	Added www/p5-HTML-Query version 0.09 [manu 2026-12-11]
+	Added www/p5-CSS-Inliner version 4027 [manu 2026-12-11]

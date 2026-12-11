@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/11 16:31:17 manu Exp $
+
+BLAKE2s (CSS-Inliner-4027.tar.gz) = d799bf9eff2884b19dd34211a5d03db3ebb277da3c06f80e8880aa4a47eadfde
+SHA512 (CSS-Inliner-4027.tar.gz) = 0ded8239b4368d8aa1139c10f21db824b7aef4294bcd7e97a66e3f697ce96fe9fb8a048956401251507eab097f41cd2884d8953a36bd9bfe2e29b7ccbd35681a
+Size (CSS-Inliner-4027.tar.gz) = 33199 bytes

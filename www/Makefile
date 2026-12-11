@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1959 2026/12/11 16:27:05 manu Exp $
+# $NetBSD: Makefile,v 1.1960 2026/12/11 16:31:17 manu Exp $
 #
 
 COMMENT=	Packages related to the World Wide Web
@@ -362,6 +362,7 @@ SUBDIR+=	p5-CGI-Session-Serialize-yaml
 SUBDIR+=	p5-CGI-Simple
 SUBDIR+=	p5-CGI-Struct
 SUBDIR+=	p5-CSS
+SUBDIR+=	p5-CSS-Inliner
 SUBDIR+=	p5-CSS-Minifier-XS
 SUBDIR+=	p5-CSS-Squish
 SUBDIR+=	p5-CSS-Tiny
