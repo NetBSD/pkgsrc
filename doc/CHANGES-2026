@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8972 2026/12/11 13:14:23 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8973 2026/12/11 13:37:20 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13252,3 +13252,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-kafka-python to 3.0.13 [adam 2026-12-11]
 	Updated graphics/py-dot to 4.0.1 [adam 2026-12-11]
 	Updated converters/py-cloudpickle to 3.1.3 [adam 2026-12-11]
+	Updated devel/py-test-xdist to 3.9.0 [adam 2026-12-11]
+	Updated devel/py-uv to 0.13.14 [adam 2026-12-11]
+	Updated devel/py-uv-build to 0.13.14 [adam 2026-12-11]
