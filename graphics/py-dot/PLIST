@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.6 2025/04/15 15:17:47 adam Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/11 13:10:10 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -14,6 +14,9 @@ ${PYSITELIB}/pydot/_vendor/__init__.pyo
 ${PYSITELIB}/pydot/_vendor/tempfile.py
 ${PYSITELIB}/pydot/_vendor/tempfile.pyc
 ${PYSITELIB}/pydot/_vendor/tempfile.pyo
+${PYSITELIB}/pydot/classes.py
+${PYSITELIB}/pydot/classes.pyc
+${PYSITELIB}/pydot/classes.pyo
 ${PYSITELIB}/pydot/core.py
 ${PYSITELIB}/pydot/core.pyc
 ${PYSITELIB}/pydot/core.pyo
@@ -23,3 +26,4 @@ ${PYSITELIB}/pydot/dot_parser.pyo
 ${PYSITELIB}/pydot/exceptions.py
 ${PYSITELIB}/pydot/exceptions.pyc
 ${PYSITELIB}/pydot/exceptions.pyo
+${PYSITELIB}/pydot/py.typed

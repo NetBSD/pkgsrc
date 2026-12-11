@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2025/02/04 12:17:08 adam Exp $
+$NetBSD: distinfo,v 1.12 2026/12/11 13:10:10 adam Exp $
 
-BLAKE2s (pydot-3.0.4.tar.gz) = dcaefff8504ade0afe9c06a7018c323fe54407121655c10b2cb5a21d9c80e496
-SHA512 (pydot-3.0.4.tar.gz) = b2f60930fba79aa1af06bba05bb570bb597a0547685d7aa8cf7ecef8af00ccf856a0749042791b22775f1a5ae56eb5022f6f7567b988f8dacf09a5337a090602
-Size (pydot-3.0.4.tar.gz) = 168167 bytes
+BLAKE2s (pydot-4.0.1.tar.gz) = 2ec32112082249d915b4f8511a96aa271db762b437ac31177bf3c3d8b318ab21
+SHA512 (pydot-4.0.1.tar.gz) = fc46e2aeffad770e7d6e4d69a4c871114a348c7dc3fc6e1e0007f7bdb87c85162b245d2a5606826b5e81d099e1d5be11c65ffa7a4a5ffacc9bd76e4b03b16220
+Size (pydot-4.0.1.tar.gz) = 162594 bytes
