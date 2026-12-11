@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.73 2026/12/11 16:54:26 manu Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/11 17:17:04 wiz Exp $
 
 CONFIGURE_ENV+=		INKSCAPE=/bin/false
 CONFIGURE_ARGS+=	--disable-python
@@ -10,7 +10,6 @@ CONFIGURE_ARGS+=	--enable-gtk-doc
 EXTRACT_USING=		bsdtar
 
 BUILDLINK_API_DEPENDS.gtk-doc+=	gtk-doc>=1.32nb9
-PKGREVISION= 1
 .include "../../textproc/gtk-doc/buildlink3.mk"
 .include "../../security/lasso/Makefile.common"
 .include "../../mk/bsd.pkg.mk"
