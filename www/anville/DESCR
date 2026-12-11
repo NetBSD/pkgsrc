@@ -1,0 +1,16 @@
+anville - HTTP web server written in Rust
+
+In terms of what is already implemented:
+
+Automatic TLS using ACME with http-01 challenge
+Manual TLS with provided certificates
+Reverse proxy to HTTP/1.1 and FastCGI
+HTTP/2 support
+iocaine compatibility
+Automatic zstd compression
+Static file server
+Rewriting paths
+Conditional processing depending on headers, methods, and paths
+Connection pooling
+HTTP caching
+Meanwhile in terms of what is missing

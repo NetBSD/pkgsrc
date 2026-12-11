@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1960 2026/12/11 16:31:17 manu Exp $
+# $NetBSD: Makefile,v 1.1961 2026/12/11 17:56:19 drixter Exp $
 #
 
 COMMENT=	Packages related to the World Wide Web
@@ -36,6 +36,7 @@ SUBDIR+=	album
 SUBDIR+=	album_themes
 SUBDIR+=	analog
 SUBDIR+=	anubis
+SUBDIR+=	anville
 SUBDIR+=	ap-auth-kerb
 SUBDIR+=	ap-auth-openidc
 SUBDIR+=	ap-authnz-crowd
