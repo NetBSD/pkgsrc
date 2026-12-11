@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/08/17 12:28:16 adam Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/11 12:49:58 adam Exp $
 
-DISTNAME=	kafka_python-3.0.11
+DISTNAME=	kafka_python-3.0.13
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=k/kafka-python/}
@@ -11,8 +11,8 @@ COMMENT=	Pure Python client for Apache Kafka
 LICENSE=	apache-2.0
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
-TEST_DEPENDS+=	${PYPKGPREFIX}-test-mock-[0-9]*:../../devel/py-test-mock
-TEST_DEPENDS+=	${PYPKGPREFIX}-test-timeout-[0-9]*:../../devel/py-test-timeout
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-mock>=0:../../devel/py-test-mock
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-timeout>=0:../../devel/py-test-timeout
 
 USE_LANGUAGES=	# none
 

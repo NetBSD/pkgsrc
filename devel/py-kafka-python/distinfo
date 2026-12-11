@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2026/08/17 12:28:16 adam Exp $
+$NetBSD: distinfo,v 1.8 2026/12/11 12:49:59 adam Exp $
 
-BLAKE2s (kafka_python-3.0.11.tar.gz) = af537ef29c034e539d1f00202fbf626c09e54f2df3e8b7b0b4c6091b5914f045
-SHA512 (kafka_python-3.0.11.tar.gz) = 15ef7d7035547477c398bd75a38df77ea1190dd09b9d4cc8dc22ad4fd196038f2513bab6da9ba0fc9642e38d755983bb972eba92b942a6e3c63f807397f0a170
-Size (kafka_python-3.0.11.tar.gz) = 514717 bytes
+BLAKE2s (kafka_python-3.0.13.tar.gz) = e3b8235aa1137484a7c08894bf9e7b19ab37407ed6e1587a5c1fed68ebab98f3
+SHA512 (kafka_python-3.0.13.tar.gz) = 5ff7fcc758ad59c17e955825238b7854691b2ca721035cc6463a36395d6723dfa2c6f474635d3440afdfdc9651d9c1df2dcf6113d436496c7ccd80639c29e3ca
+Size (kafka_python-3.0.13.tar.gz) = 512677 bytes
