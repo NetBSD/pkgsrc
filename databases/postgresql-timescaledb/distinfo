@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.57 2026/11/09 10:45:21 adam Exp $
+$NetBSD: distinfo,v 1.58 2026/12/11 06:41:19 adam Exp $
 
-BLAKE2s (timescaledb-2.31.0.tar.gz) = a0d293e4ff30112199d4dcddddc405af62592f0463375068904baa8d57e11965
-SHA512 (timescaledb-2.31.0.tar.gz) = 2a7e0b6423ada82e44cbacb531fe145473b008967c8492e231ca4c74de43277112f798cc6fed0da5cbfe7380ebf2019cd4d82c0a4b657c8d69037a2987e606f6
-Size (timescaledb-2.31.0.tar.gz) = 9376767 bytes
+BLAKE2s (timescaledb-2.32.3.tar.gz) = 304069cb05e7fd7749e275128b818d9f5a63f715e3a2898679ce194f839ddda2
+SHA512 (timescaledb-2.32.3.tar.gz) = fd4803116a3a6813fb5008969f805f3fe89c8247ab962f3cd9843adcd89bd261d579fcb6e546745da9d93ae6c9026247ff6ad5d8281e3f3ce4256a88c9438b5b
+Size (timescaledb-2.32.3.tar.gz) = 9451311 bytes
