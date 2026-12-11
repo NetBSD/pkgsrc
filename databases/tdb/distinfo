@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.39 2026/12/10 12:17:05 adam Exp $
+$NetBSD: distinfo,v 1.40 2026/12/11 20:16:32 nros Exp $
 
 BLAKE2s (tdb-1.4.16.tar.gz) = e8e4638b3b9f35ae6865bd49fbf6b0e8c92baa33ab128d48bb2cae7984b23fd6
 SHA512 (tdb-1.4.16.tar.gz) = 03f0bd81e68c56910c3292da19f2f1d8cb9ee482d1f6285b4c2d160d47b824b792997d0ac2d06745e7e5d34c88813ac7f31169eef7f3fbd765fe6f3ef773aa03
@@ -7,4 +7,5 @@ SHA1 (patch-buildtools_wafsamba_samba__conftests.py) = 50ff76f5b085f770751ca8bb9
 SHA1 (patch-buildtools_wafsamba_samba__install.py) = d801340617da325e3bb70a90350e45cc8e383c2d
 SHA1 (patch-buildtools_wafsamba_samba__utils.py) = 0a587421870c1974175fadbb02dde215f35938f2
 SHA1 (patch-common_mutex.c) = 4dc326c8a5e7230be8ab3ff9b6cc5548df90430f
+SHA1 (patch-lib_replace_system_network.h) = 466894ff516249b01d86991549c61f40a9c1a704
 SHA1 (patch-third__party_waf_waflib_Tools_python.py) = f3250e0b54285b325ae73184848027d90a957dae
