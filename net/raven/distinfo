@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.3 2026/11/28 15:15:04 drixter Exp $
+$NetBSD: distinfo,v 1.4 2026/12/11 18:37:20 drixter Exp $
 
 BLAKE2s (github.com_beorn7_perks_@v_v1.0.1.mod) = 3386f8007a627917f183391cfdd8aa248c19db3340b5bd857152b8644fc9ca8e
 SHA512 (github.com_beorn7_perks_@v_v1.0.1.mod) = d0c78b8f08d177e05148ce845f8d720fe79a193a420c12ce15504af8fa3dffc4d2fcebea8030f5cca90aff5775013e2252e0c289d4ed5094e07657ea97a79570
@@ -279,6 +279,6 @@ Size (google.golang.org_protobuf_@v_v1.36.11.zip) = 2273786 bytes
 BLAKE2s (gopkg.in_check.v1_@v_v0.0.0-20161208181325-20d25e280405.mod) = 35cd1964700502d06b8c987979fb4dbddc41a5cda3368d037211b89d3587521f
 SHA512 (gopkg.in_check.v1_@v_v0.0.0-20161208181325-20d25e280405.mod) = 9ac0f80ef05881387cb2f48f81560f3207fe586ea16495383662e6d62e43d93fac01dfe72e1d0063d3ab065331dab3a8098d7da4f1830ba1aff6f27f8e1bc1b2
 Size (gopkg.in_check.v1_@v_v0.0.0-20161208181325-20d25e280405.mod) = 25 bytes
-BLAKE2s (raven-0.5.0.tar.gz) = a9dc7beade9099f711c55cc546543b43d63890aa04ec37e6fb5cc01fefe04d56
-SHA512 (raven-0.5.0.tar.gz) = 0f0121fe27410eeff9faa17cc168fa0d3a08122a9b94618c486912538cc3ffb0962eb4635053552b63a5d1961b4d479364df55d4dad9e6ff7c9d17741e0e50b4
-Size (raven-0.5.0.tar.gz) = 830315 bytes
+BLAKE2s (raven-0.5.1.tar.gz) = c232a52ed24cd95e28d64ee618e14354356660a512afb9f69356c969e7bc7c9a
+SHA512 (raven-0.5.1.tar.gz) = 4f3f4da21414926a76b51dff1622ae38ff9c2a8fa62ea1678ba204e1c8167093684d7cd2df461f5e52e3245161f68d41bb5eb8a3375b6951fe084823137aac46
+Size (raven-0.5.1.tar.gz) = 833029 bytes

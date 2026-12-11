@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.3 2026/11/28 15:15:04 drixter Exp $
+# $NetBSD: go-modules.mk,v 1.4 2026/12/11 18:37:20 drixter Exp $
 
 GO_MODULE_FILES+=	github.com/beorn7/perks/@v/v1.0.1.mod
 GO_MODULE_FILES+=	github.com/beorn7/perks/@v/v1.0.1.zip
