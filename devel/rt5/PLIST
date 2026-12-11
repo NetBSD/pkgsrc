@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2025/06/04 11:33:55 markd Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/11 16:44:06 manu Exp $
 share/examples/rt5/RT_Config.pm
 share/examples/rt5/RT_SiteConfig.pm
 share/rt5/bin/rt
@@ -387,7 +387,6 @@ share/rt5/data/html/Asset/Elements/ShowLinks
 share/rt5/data/html/Asset/Elements/ShowPeople
 share/rt5/data/html/Asset/Elements/ShowRoleMembers
 share/rt5/data/html/Asset/Elements/ShowSummary
-share/rt5/data/html/Asset/Elements/TSVExport
 share/rt5/data/html/Asset/Helpers/CreateLinkedTicket
 share/rt5/data/html/Asset/History.html
 share/rt5/data/html/Asset/Modify.html
@@ -942,6 +941,7 @@ share/rt5/data/po/da.po
 share/rt5/data/po/de.po
 share/rt5/data/po/el.po
 share/rt5/data/po/en.po
+share/rt5/data/po/en_CA.po
 share/rt5/data/po/en_GB.po
 share/rt5/data/po/es.po
 share/rt5/data/po/et.po
@@ -955,6 +955,7 @@ share/rt5/data/po/id.po
 share/rt5/data/po/is.po
 share/rt5/data/po/it.po
 share/rt5/data/po/ja.po
+share/rt5/data/po/lo.po
 share/rt5/data/po/lt.po
 share/rt5/data/po/lv.po
 share/rt5/data/po/nb.po
@@ -1684,6 +1685,7 @@ share/rt5/etc/upgrade/5.0.2/content
 share/rt5/etc/upgrade/5.0.3/indexes
 share/rt5/etc/upgrade/5.0.3/schema.Pg
 share/rt5/etc/upgrade/5.0.4/acl.Pg
+share/rt5/etc/upgrade/5.0.4/backcompat-preinit
 share/rt5/etc/upgrade/5.0.4/content
 share/rt5/etc/upgrade/5.0.4/schema.Oracle
 share/rt5/etc/upgrade/5.0.4/schema.Pg
@@ -1696,10 +1698,10 @@ share/rt5/etc/upgrade/5.0.5/schema.Pg
 share/rt5/etc/upgrade/5.0.5/schema.SQLite
 share/rt5/etc/upgrade/5.0.5/schema.mysql
 share/rt5/etc/upgrade/5.0.6/indexes
-share/rt5/etc/upgrade/${PKGVERSION}/indexes
-share/rt5/etc/upgrade/${PKGVERSION}/schema.Oracle
-share/rt5/etc/upgrade/${PKGVERSION}/schema.Pg
-share/rt5/etc/upgrade/${PKGVERSION}/schema.mysql
+share/rt5/etc/upgrade/5.0.8/indexes
+share/rt5/etc/upgrade/5.0.8/schema.Oracle
+share/rt5/etc/upgrade/5.0.8/schema.Pg
+share/rt5/etc/upgrade/5.0.8/schema.mysql
 share/rt5/etc/upgrade/generate-rtaddressregexp
 share/rt5/etc/upgrade/reset-sequences
 share/rt5/etc/upgrade/sanity-check-stylesheets

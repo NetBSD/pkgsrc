@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/10/14 19:33:35 markd Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/11 16:44:06 manu Exp $
 
-DISTNAME=	rt-5.0.8
+DISTNAME=	rt-5.0.10
 PKGNAME=	${DISTNAME:S/rt/rt5/}
 PKGREVISION=	1
 CATEGORIES=	devel
@@ -19,6 +19,7 @@ DEPENDS+=	p5-CGI>=4.00:../../www/p5-CGI
 # CGI::Cookie is a part of p5-CGI.
 DEPENDS+=	p5-CGI-Emulate-PSGI-[0-9]*:../../www/p5-CGI-Emulate-PSGI
 DEPENDS+=	p5-CGI-PSGI-[0-9]*:../../www/p5-CGI-PSGI
+DEPENDS+=	p5-CSS-Inliner-[0-9]*:../../www/p5-CSS-Inliner
 DEPENDS+=	p5-CSS-Minifier-XS-[0-9]*:../../www/p5-CSS-Minifier-XS
 DEPENDS+=	p5-CSS-Squish>=0.06:../../www/p5-CSS-Squish
 DEPENDS+=	p5-Class-Accessor>=0.34:../../devel/p5-Class-Accessor

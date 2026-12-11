@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.5 2026/10/14 19:33:35 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/11 16:44:06 manu Exp $
 
-BLAKE2s (rt-5.0.8.tar.gz) = b0a8f17e49d890b599cb7f837977cb48ff5f14dda0b279abed6c2fcc36e57fcc
-SHA512 (rt-5.0.8.tar.gz) = beb8f792c369915abdeb259eb34201bbbf874cb1db03f81785ff6e3f681ab48355e1a952f7f1af2bc603df1bdb463f9c3ab0e77fc284eae7cb73ae20b731d26c
-Size (rt-5.0.8.tar.gz) = 20268018 bytes
+BLAKE2s (rt-5.0.10.tar.gz) = d146ff3cbbe3125b13bddd3e55e59527603f7a7450a89065b4fd81c63f3682f6
+SHA512 (rt-5.0.10.tar.gz) = 4f38a916fac29e0f89faf3ba8f5a96f7b67efe98eeff8c6127fc6eb31a65a70c70a355c69a5635a7f3502cc8f258c26f76f79077c58568b7dd11edc1f3779c4c
+Size (rt-5.0.10.tar.gz) = 20421256 bytes
 SHA1 (patch-Makefile.in) = 9009623bc764c351dcb79d365a4b0728b18f4205
 SHA1 (patch-config.layout) = 9e94a03bc33ea2bbb353172ce9d89365dc8bc723
 SHA1 (patch-etc_cpanfile) = 2af513ff4b95ca6f4e87563e01e971e571d61390
