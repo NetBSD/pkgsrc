@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/11 16:41:58 leot Exp $
+
+BLAKE2s (msoffcrypto_tool-6.1.0.tar.gz) = d9ea006244bc2829178d0513abd780ef794ca585848dea4400b74a9bbca8eb0d
+SHA512 (msoffcrypto_tool-6.1.0.tar.gz) = 7733063996b2b0aab6db1973e9d7106455577dfc7a34c71110feef9e27e7759404efdeedcaea2981d75e6cf8510ee4bddee92230d18c4ce99ef3248626a0f37d
+Size (msoffcrypto_tool-6.1.0.tar.gz) = 41025 bytes

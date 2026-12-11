@@ -1,0 +1,1 @@
+bin/msoffcrypto-tool @PREFIX@/bin/msoffcrypto-tool-@PYVERSSUFFIX@
