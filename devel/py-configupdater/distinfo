@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2023/12/01 19:27:16 adam Exp $
+$NetBSD: distinfo,v 1.4 2026/12/11 12:47:56 adam Exp $
 
-BLAKE2s (ConfigUpdater-3.2.tar.gz) = 5b4cf49f82ea083137fdbcc3091489af4ff62cfdaaebaad647ae5168820e6ecb
-SHA512 (ConfigUpdater-3.2.tar.gz) = 1868948c9c641abad26f149196eb5a3cd090315258b2e6af90d8202c7db207d08c989b5a2a3ad35582120fccdbea0e312e5837d4971af5ff37f0e9759193a237
-Size (ConfigUpdater-3.2.tar.gz) = 140603 bytes
+BLAKE2s (configupdater-4.2.tar.gz) = 63d1efd6fec4be45d62bf14eb5d76e79de158d7911954c4f4878ba3ed58b5d61
+SHA512 (configupdater-4.2.tar.gz) = 080d49f096c8575945bbea00174194021e222b2382ce68f02eecd1b30bfc245bb2985dc602b310752d099c79cf7f6f812c186b36d91ffc5edd582a382c6e7af6
+Size (configupdater-4.2.tar.gz) = 151021 bytes
