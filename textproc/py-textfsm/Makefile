@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/12/08 17:12:30 adam Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/11 06:43:34 adam Exp $
 
-DISTNAME=	textfsm-2.1.1
+DISTNAME=	textfsm-2.1.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/textfsm/}
