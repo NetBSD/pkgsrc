@@ -1,6 +1,8 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 11:06:02 nia Exp $
+$NetBSD: distinfo,v 1.8 2026/12/11 16:13:58 manu Exp $
 
-BLAKE2s (nsca-2.9.1.tar.gz) = 67c338d506581045cfa178127e4a6e9d33b2f38f3ad131c1f2590c980e6dcf19
-SHA512 (nsca-2.9.1.tar.gz) = 076831a53710c956c394b26521b221885e2a287c505406dc33920799521afdf3b456383c921d76ba7196fda61c8642cbe897876e2d1b1973d6c7e9fc32ec1dfb
-Size (nsca-2.9.1.tar.gz) = 114107 bytes
+BLAKE2s (nsca-2.10.3.tar.gz) = 70bb9bdb8dee87f2fa56a57cb02fea916a41b715e8794355e79a33a7d0be0226
+SHA512 (nsca-2.10.3.tar.gz) = 3de5ea1e1abc679ce9974fede32ff67868b0d9d80254eff2414de5658eef241c9659f3c905cc52156ff22cdce6258847e98d3b3bdef1e995ab6c550da75ea64f
+Size (nsca-2.10.3.tar.gz) = 126943 bytes
 SHA1 (patch-aa) = 3a2b538daeb4a4ec84e4ee947355b59284347ce1
+SHA1 (patch-src_netutils.c) = 4824b3ecf8a1aad783ae38a12e1fb08fa14ba6da
+SHA1 (patch-src_nsca.c) = 7f26b7ff9d8253c5fbe79bc44069730e37767bf4

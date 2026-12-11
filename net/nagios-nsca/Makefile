@@ -1,11 +1,13 @@
-# $NetBSD: Makefile,v 1.20 2022/06/28 11:35:03 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/11 16:13:58 manu Exp $
 #
 
-DISTNAME=	nsca-2.9.1
+DISTNAME=	nsca-2.10.3
 PKGNAME=	nagios-${DISTNAME}
-PKGREVISION=	10
+#PKGREVISION=	1
 CATEGORIES=	net sysutils
-MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=nagios/}
+MASTER_SITES=	${MASTER_SITE_GITHUB:=NagiosEnterprises/}
+GITHUB_PROJECT=	nsca
+GITHUB_RELEASE=	${DISTNAME}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.nagios.org/
