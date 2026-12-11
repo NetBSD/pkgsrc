@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.13 2023/11/30 05:41:48 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/11 11:59:06 adam Exp $
 
-BLAKE2s (pyutil-3.3.6.tar.gz) = e829ed51b9d1d39c973dc4824dddf5c4ccc8868f6b33e999360e88fd16b053cb
-SHA512 (pyutil-3.3.6.tar.gz) = 816b724e36db8822513de903161471eb5dd481781f456a77e9676b9d9e15925ffed99790acb90a2f564d4cc12dc10b9608ced24f804fb2fca8f1e081daddf2e4
-Size (pyutil-3.3.6.tar.gz) = 137461 bytes
-SHA1 (patch-pyproject.toml) = 28ba00d098e91b761d8e4147235ce2c97ed0c18a
+BLAKE2s (pyutil-3.4.1.tar.gz) = 3f757af5730064b89a9b81ce4ea81fcc6c5b2ac8949b13809c538b555ab06034
+SHA512 (pyutil-3.4.1.tar.gz) = 5804751f19443eb3a70b09c04d555311b97d8ddb5ab3f1bc1a6cbe4ef95974c588ebbdc4084800062de1b2dcc6a7d80edf639a6d933e4c224946fb687e7ab821
+Size (pyutil-3.4.1.tar.gz) = 141624 bytes

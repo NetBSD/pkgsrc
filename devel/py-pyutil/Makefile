@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/12/11 11:47:19 gdt Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/11 11:59:06 adam Exp $
 
-DISTNAME=	pyutil-3.3.6
+DISTNAME=	pyutil-3.4.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	2
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pyutil/}
 
@@ -14,7 +13,7 @@ LICENSE=	gnu-gpl-v2
 CONFLICTS+=	passphrase-[0-9]*
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
-TOOL_DEPENDS+=	${PYPKGPREFIX}-versioneer-[0-9]*:../../devel/py-versioneer
+TOOL_DEPENDS+=	${PYPKGPREFIX}-versioneer>=0:../../devel/py-versioneer
 DEPENDS+=	${PYPKGPREFIX}-simplejson>=2.1.0:../../converters/py-simplejson
 TEST_DEPENDS+=	${PYPKGPREFIX}-mock>=1.3.0:../../devel/py-mock
 TEST_DEPENDS+=	${PYPKGPREFIX}-twisted>=0:../../net/py-twisted

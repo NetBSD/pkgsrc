@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.8 2025/04/12 20:03:46 adam Exp $
+@comment $NetBSD: PLIST,v 1.9 2026/12/11 11:59:06 adam Exp $
 bin/lines
 bin/passphrase
 bin/randcookie
@@ -250,9 +250,3 @@ ${PYSITELIB}/pyutil/xor/xor.pyo
 ${PYSITELIB}/pyutil/zlibutil.py
 ${PYSITELIB}/pyutil/zlibutil.pyc
 ${PYSITELIB}/pyutil/zlibutil.pyo
-pyutil/data/wordlist.txt
-share/doc/pyutil/COPYING.GPL
-share/doc/pyutil/COPYING.SPL.txt
-share/doc/pyutil/COPYING.TGPPL.rst
-share/doc/pyutil/CREDITS
-share/doc/pyutil/README.rst
