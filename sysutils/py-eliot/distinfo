@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2026/05/20 13:15:06 adam Exp $
+$NetBSD: distinfo,v 1.12 2026/12/11 12:26:22 adam Exp $
 
-BLAKE2s (eliot-1.18.0.tar.gz) = 86c1436536a5fdda725c6f9487f47870a6d388abb5012631ddcfdac67bcf4933
-SHA512 (eliot-1.18.0.tar.gz) = e194c42c3b00e99d3ce4223b96167d88ec3d4426f9fda53dfbe868fac0214bcabe820c0b4ee50c65f95f30d9f6165c0049f10a00c643f50320afbfe03a50bed0
-Size (eliot-1.18.0.tar.gz) = 719195 bytes
+BLAKE2s (eliot-1.18.1.tar.gz) = de05f30e92e1b79bcc2075af8b6f52d000db745ddc4d6c5b330b67ad4316f530
+SHA512 (eliot-1.18.1.tar.gz) = 9488a3bf978022f445c8c9a20246638a3eac96d4797d1ae4d5c993be6cfdbb086abe8492904b81f52eb897f7703c07a65c02411390a72d48d69153004e536035
+Size (eliot-1.18.1.tar.gz) = 719481 bytes

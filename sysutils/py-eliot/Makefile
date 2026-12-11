@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.15 2026/12/11 11:52:45 wiz Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/11 12:26:22 adam Exp $
 
-DISTNAME=	eliot-1.18.0
+DISTNAME=	eliot-1.18.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
 CATEGORIES=	sysutils python
 MASTER_SITES=	${MASTER_SITE_PYPI:=e/eliot/}
 
@@ -15,10 +14,11 @@ TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools_scm>=0:../../devel/py-setuptools_scm
 TOOL_DEPENDS+=	${PYPKGPREFIX}-versioneer>=0:../../devel/py-versioneer
 DEPENDS+=	${PYPKGPREFIX}-boltons>=19.0.1:../../devel/py-boltons
+DEPENDS+=	${PYPKGPREFIX}-meteorjson>=0:../../textproc/py-meteorjson
 DEPENDS+=	${PYPKGPREFIX}-pyrsistent>=0.11.8:../../devel/py-pyrsistent
-DEPENDS+=	${PYPKGPREFIX}-zope.interface-[0-9]*:../../devel/py-zope.interface
+DEPENDS+=	${PYPKGPREFIX}-zope.interface>=0:../../devel/py-zope.interface
 TEST_DEPENDS+=	${PYPKGPREFIX}-hypothesis>=1.14.0:../../devel/py-hypothesis
-TEST_DEPENDS+=	${PYPKGPREFIX}-test-xdist-[0-9]*:../../devel/py-test-xdist
+TEST_DEPENDS+=	${PYPKGPREFIX}-test-xdist>=0:../../devel/py-test-xdist
 
 USE_LANGUAGES=	# none
 
