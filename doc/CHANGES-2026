@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8958 2026/12/11 06:20:27 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8959 2026/12/11 06:43:53 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13226,3 +13226,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated chat/prosody to 13.0.8 [nros 2026-12-10]
 	Updated devel/pnpm to 12.29.0 [adam 2026-12-11]
 	Updated devel/py-aenum to 3.1.18 [adam 2026-12-11]
+	Updated databases/postgresql-timescaledb to 2.32.3 [adam 2026-12-11]
+	Updated textproc/py-textfsm to 2.1.2 [adam 2026-12-11]
