@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.33 2025/04/12 20:03:46 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/11 11:47:19 gdt Exp $
 
 DISTNAME=	pyutil-3.3.6
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -6,7 +6,7 @@ PKGREVISION=	2
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pyutil/}
 
-MAINTAINER=	gdt@NetBSD.org
+MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/tpltnt/pyutil
 COMMENT=	Collection of mature utilities for Python programmers
 LICENSE=	gnu-gpl-v2
