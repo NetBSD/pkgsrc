@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.52 2026/10/19 12:18:08 adam Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/11 11:53:27 wiz Exp $
 
 DISTNAME=	tortoise_orm-1.1.9
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
+PKGREVISION=	1
 CATEGORIES=	databases python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/tortoise-orm/}
 
@@ -17,7 +18,6 @@ DEPENDS+=	${PYPKGPREFIX}-iso8601>=2.1.0:../../time/py-iso8601
 DEPENDS+=	${PYPKGPREFIX}-pypika-tortoise>=0.6.5:../../databases/py-pypika-tortoise
 # accel
 DEPENDS+=	${PYPKGPREFIX}-ciso8601>=2.1.2:../../time/py-ciso8601
-DEPENDS+=	${PYPKGPREFIX}-orjson>=0:../../textproc/py-orjson
 DEPENDS+=	${PYPKGPREFIX}-uvloop>=0.14.0:../../devel/py-uvloop
 
 USE_LANGUAGES=	# none
