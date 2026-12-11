@@ -1,11 +1,11 @@
-$NetBSD: patch-CMakeLists.txt,v 1.1 2025/04/05 09:19:55 nia Exp $
+$NetBSD: patch-CMakeLists.txt,v 1.2 2026/12/11 14:50:48 adam Exp $
 
 Disable -Werror.
 
---- CMakeLists.txt.orig	2025-04-05 09:19:05.461840572 +0000
+--- CMakeLists.txt.orig	2026-11-20 21:41:23.000000000 +0000
 +++ CMakeLists.txt
-@@ -21,7 +21,7 @@ project(${LIBJWT_PROJECT}
- set(MEMORYCHECK_COMMAND_OPTIONS "-q --tool=memcheck --leak-check=yes --num-callers=50 --trace-children=yes --leak-check=full --track-origins=yes --gen-suppressions=all")
+@@ -32,7 +32,7 @@ set(MEMORYCHECK_SUPPRESSIONS_FILE "${CMA
+ 	CACHE FILEPATH "Valgrind leak suppressions for the memcheck job")
  
  set(CMAKE_POSITION_INDEPENDENT_CODE ON)
 -add_compile_options(-Wall -Werror -Wextra -Wunused)

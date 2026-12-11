@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.12 2026/11/18 07:27:07 adam Exp $
+$NetBSD: distinfo,v 1.13 2026/12/11 14:50:48 adam Exp $
 
-BLAKE2s (libjwt-3.6.4.tar.gz) = 622fa0970f58b52384ab18ebf4d88f3b8d899f754af063ad1fa813b79519a8f0
-SHA512 (libjwt-3.6.4.tar.gz) = 8bb50617d2b59e9268370ea3d238d7846d109d2f32dc7bb5d3f7f2f7835f20e2f3d43a861147fe7ef8869ee78a5b6e4791f798c3e4d364e207c0b164ebebe76d
-Size (libjwt-3.6.4.tar.gz) = 3066741 bytes
-SHA1 (patch-CMakeLists.txt) = dbbf7807ad3004d120d82dc0d53063d025e7d6ff
+BLAKE2s (libjwt-3.8.0.tar.gz) = 67b5ac7da33dd7fcccb8595907858b66d0c4cd34879665a1075973c204d325a0
+SHA512 (libjwt-3.8.0.tar.gz) = 34ce4c7df979c2f6364bb66f85c1ce8bc1dccd274451f69a33b4fd1d7b22c8c3ff8db4160d8ebf73d271db5d820d0a06853c735df949c810d0739ea18cb9bfd9
+Size (libjwt-3.8.0.tar.gz) = 3122936 bytes
+SHA1 (patch-CMakeLists.txt) = 01c93c312cddcea78a2b554720a6dd6e364f421f

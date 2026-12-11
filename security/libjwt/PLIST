@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.12 2026/11/18 07:27:07 adam Exp $
+@comment $NetBSD: PLIST,v 1.13 2026/12/11 14:50:48 adam Exp $
 bin/jwe-decrypt
 bin/jwe-encrypt
 bin/jwk2key
@@ -12,7 +12,7 @@ lib/cmake/LibJWT/LibJWTConfig.cmake
 lib/libjwt.a
 lib/libjwt.so
 lib/libjwt.so.14
-lib/libjwt.so.14.4.4
+lib/libjwt.so.14.5.0
 lib/pkgconfig/libjwt.pc
 man/man1/jwe-decrypt.1
 man/man1/jwe-encrypt.1
@@ -281,12 +281,15 @@ man/man3/jwt_checker_setcb.3
 man/man3/jwt_checker_setjti.3
 man/man3/jwt_checker_setkey.3
 man/man3/jwt_checker_setkeyring.3
+man/man3/jwt_checker_setmaxsize.3
 man/man3/jwt_checker_sig_count.3
+man/man3/jwt_checker_sig_header_get.3
 man/man3/jwt_checker_sig_key.3
 man/man3/jwt_checker_sig_verified.3
 man/man3/jwt_checker_t.3
 man/man3/jwt_checker_time_leeway.3
 man/man3/jwt_checker_understands.3
+man/man3/jwt_checker_verified_jwt.3
 man/man3/jwt_checker_verify.3
 man/man3/jwt_checker_verify_detached.3
 man/man3/jwt_claim_del.3
