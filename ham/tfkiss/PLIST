@@ -1,10 +1,11 @@
-@comment $NetBSD: PLIST,v 1.4 2018/01/01 22:29:38 rillig Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/11 17:33:23 gdt Exp $
 sbin/tfkiss
-share/tfkiss/conf/tfkiss.cfg
-share/tfkiss/conf/tfkiss.ini
-share/tfkiss/doc/alas.eng
-share/tfkiss/doc/alas.txt
-share/tfkiss/doc/copyrght.txt
-share/tfkiss/doc/rfc1226
-share/tfkiss/doc/tfkiss.doc
-@unexec ${RM} -f %D/share/tfkiss/conf/tfkiss.par
+share/doc/tfkiss/alas.eng
+share/doc/tfkiss/alas.txt
+share/doc/tfkiss/copyrght.txt
+share/doc/tfkiss/rfc1226
+share/doc/tfkiss/tfkiss.doc
+share/examples/tfkiss/tfkiss.cfg
+share/examples/tfkiss/tfkiss.ini
+@pkgdir var/run
+@pkgdir var/log
