@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.822 2026/12/11 08:35:56 wiz Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.823 2026/12/11 11:57:23 wiz Exp $
 #
 #FORMAT 1.0.0
 #
@@ -30530,3 +30530,7 @@ py{39,310,311,312,313,314,315}-mercurial>=7.1<7.2.6	cache-poisoning	https://www.
 openmpi<4.1.8	concurrent-execution-using-shared-resource-with-improper-synchronization	https://nvd.nist.gov/vuln/detail/CVE-2023-41915
 py{311,312,313,314}-nacl<1.6.2	incomplete-list-of-disallowed-inputs	https://nvd.nist.gov/vuln/detail/CVE-2025-69277
 libpcap<1.10.6	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2025-11964
+py{311,312,313,314,315}-orjson-[0-9]*	heap-based-buffer-overflow	https://www.cve.org/CVERecord?id=CVE-2026-111186
+py{311,312,313,314,315}-orjson-[0-9]*	use-after-free	https://www.cve.org/CVERecord?id=CVE-2026-111189
+py{311,312,313,314,315}-orjson-[0-9]*	heap-based-buffer-overlow	https://www.cve.org/CVERecord?id=CVE-2026-120506
+py{311,312,313,314,315}-orjson-[0-9]*	use-of-weak-hash	https://www.cve.org/CVERecord?id=CVE-2026-111182
