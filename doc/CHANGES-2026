@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8969 2026/12/11 12:05:13 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8970 2026/12/11 12:30:14 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13245,3 +13245,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated databases/py-tortoise-orm to 1.1.9nb1 [wiz 2026-12-11]
 	Updated devel/py-pyutil to 3.4.1 [adam 2026-12-11]
 	Updated www/py-selenium to 4.55.0 [adam 2026-12-11]
+	Added textproc/py-meteorjson version 3.13.0 [adam 2026-12-11]
+	Updated sysutils/py-eliot to 1.18.1 [adam 2026-12-11]
+	Updated devel/py-hypothesis to 6.173.0 [adam 2026-12-11]
