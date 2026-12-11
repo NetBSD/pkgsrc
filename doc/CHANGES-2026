@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8967 2026/12/11 11:52:56 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.8968 2026/12/11 11:53:36 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13242,3 +13242,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/py-hanko-certvalidator to 0.33.1 [adam 2026-12-11]
 	Updated converters/cbmconvert to 2.1.7 [rhialto 2026-12-11]
 	Updated sysutils/py-eliot to 1.18.0nb1 [wiz 2026-12-11]
+	Updated databases/py-tortoise-orm to 1.1.9nb1 [wiz 2026-12-11]
