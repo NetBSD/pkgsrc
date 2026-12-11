@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8975 2026/12/11 15:59:52 manu Exp $
+$NetBSD: CHANGES-2026,v 1.8976 2026/12/11 16:07:18 manu Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13258,3 +13258,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/samba4 to 4.25.3 [adam 2026-12-11]
 	Updated security/libjwt to 3.8.0 [adam 2026-12-11]
 	Added net/nagios-plugin-xendomu version 0.3 [manu 2026-12-11]
+	Updated net/nagios-plugin-mysqlslave to 0.7 [manu 2026-12-11]

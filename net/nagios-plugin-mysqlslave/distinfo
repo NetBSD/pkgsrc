@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/12/11 00:58:04 manu Exp $
+$NetBSD: distinfo,v 1.9 2026/12/11 16:07:18 manu Exp $
 
-BLAKE2s (check_mysql_slave-0.6.tgz) = 06a381757c94699474b3e6b42395fce344abf20260a9a556d0e1b251ea0a317a
-SHA512 (check_mysql_slave-0.6.tgz) = bae1974e8c09d16072ea44a11ea49629b311d523a158a2676fcb4b78e83bd7cc47ed861ffd3787709e636651e40e55a374a57fb32ae0d6c7c7953402a9edcfd5
-Size (check_mysql_slave-0.6.tgz) = 2828 bytes
+BLAKE2s (check_mysql_slave-0.7.tgz) = 6b6b499da2be76c856d3738587f6d466850bdc0f3428024dd8c7f8399a7faf01
+SHA512 (check_mysql_slave-0.7.tgz) = 3331260c6ee976600bcb9ff9cd1c3e05089b0a957b025cfffae1543980e7c2ff063f381cef925835222ff113943d7cc4ff6ab4d5cd87738e82d4f3095fa68686
+Size (check_mysql_slave-0.7.tgz) = 2833 bytes

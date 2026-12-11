@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.11 2026/08/04 20:29:11 wiz Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/11 16:07:18 manu Exp $
 #
 
-DISTNAME=	check_mysql_slave-0.6
+DISTNAME=	check_mysql_slave-0.7
 PKGNAME=	nagios-plugin-mysqlslave-${DISTNAME:C/.*-//}
 #PKGREVISION=	1
 CATEGORIES=	net
