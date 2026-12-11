@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.13 2021/12/10 13:20:54 nia Exp $
+$NetBSD: distinfo,v 1.14 2026/12/11 21:24:59 nros Exp $
 
 BLAKE2s (luaposix-35.1.tar.gz) = ebbb1dba0a7c5f3c34e24e0bf7361360aa033c23d3f5f5dcfc8d1b459aef4e67
 SHA512 (luaposix-35.1.tar.gz) = f2c36bf69c0d73b4a2c6ab0915f81473addce427c22e82e2d1c334016dec7fecb4365fc980fa6adb0de21ad1a60bc75b73f58579e8a423990ad2067c9ae37775
 Size (luaposix-35.1.tar.gz) = 180002 bytes
+SHA1 (patch-ext_posix_unistd.c) = 2006346ba16db0099823e87b276ea1f95904699a
