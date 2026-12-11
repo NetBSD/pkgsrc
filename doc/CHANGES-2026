@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8964 2026/12/11 10:33:14 adam Exp $
+$NetBSD: CHANGES-2026,v 1.8965 2026/12/11 10:39:52 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13238,3 +13238,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated print/py-weasyprint to 70.0 [adam 2026-12-11]
 	Updated sysutils/py-borgmatic to 2.2.2 [adam 2026-12-11]
 	Updated sysutils/py-pid to 3.0.5 [adam 2026-12-11]
+	Updated devel/py-bitarray to 3.12.5 [adam 2026-12-11]
+	Updated security/py-hanko-certvalidator to 0.33.1 [adam 2026-12-11]
