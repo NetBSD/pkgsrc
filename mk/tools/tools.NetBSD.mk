@@ -1,4 +1,4 @@
-# $NetBSD: tools.NetBSD.mk,v 1.75 2024/04/12 19:53:25 riastradh Exp $
+# $NetBSD: tools.NetBSD.mk,v 1.76 2026/12/12 21:53:36 nia Exp $
 #
 # System-supplied tools for the NetBSD operating system.
 
@@ -150,4 +150,5 @@ NATIVE_CXX:=	/usr/bin/c++ -B /usr/libexec -B /usr/bin
 NATIVE_LD:=	/usr/bin/ld
 NATIVE_AR:=	/usr/bin/ar
 NATIVE_RANLIB:=	/usr/bin/ranlib
+NATIVE_STRIP:=	/usr/bin/strip
 .endif
