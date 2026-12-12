@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9009 2026/12/12 18:11:21 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9010 2026/12/12 20:04:14 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13294,3 +13294,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/shader-slang to 2026.24 [ktnb 2026-12-12]
 	Updated editors/emacs31 to 31.1nb11 [wiz 2026-12-12]
 	Updated editors/emacs31-nox11 to 31.1nb4 [wiz 2026-12-12]
+	Updated net/tailscale to 1.106.5 [ktnb 2026-12-12]
