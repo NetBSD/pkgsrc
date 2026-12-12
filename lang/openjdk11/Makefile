@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.92 2026/11/11 11:54:15 wiz Exp $
+# $NetBSD: Makefile,v 1.93 2026/12/12 22:14:51 nia Exp $
 
 DISTNAME=	jdk11u-${GITHUB_TAG:C/\+/-/}
 PKGNAME=	openjdk11-1.${GITHUB_TAG:C/\+/./:C/jdk-([.0-9]+).*/\1/}
@@ -31,7 +31,7 @@ BUILDLINK_TRANSFORM+=	opt:-std=c++11:-std=gnu++11
 
 GNU_CONFIGURE=		yes
 GNU_CONFIGURE_STRICT=	no # generates the configure script during the build
-USE_GNU_CONFIGURE_HOST=	no
+USE_GNU_CONFIGURE_TARGET=	yes
 CONFIGURE_SCRIPT=	configure
 CONFIG_SHELL=		bash
 CONFIG_SUB_OVERRIDE+=	make/autoconf/build-aux/config.sub
@@ -40,7 +40,10 @@ CONFIG_SUB_OVERRIDE+=	make/autoconf/build-aux/autoconf-config.sub
 CONFIG_GUESS_OVERRIDE+=	make/autoconf/build-aux/autoconf-config.guess
 USE_LANGUAGES=		c c++
 USE_CXX_FEATURES=	c++11
-USE_TOOLS+=		bash gmake pax pkg-config unzip:run zip:run autoconf automake
+USE_TOOLS+=		bash gmake pax pkg-config autoconf automake
+# Need zip/unzip as a host tool when cross-compiling _and_ as a runtime
+# dependency in the final JVM.
+USE_TOOLS+=		zip zip:run unzip unzip:run
 UNLIMIT_RESOURCES=	datasize stacksize virtualsize cputime
 
 BUILDLINK_PASSTHRU_DIRS+=	${ALT_BOOTDIR}
@@ -53,13 +56,12 @@ BOOT_JVMARGS=	-XX:+UnlockDiagnosticVMOptions \
 # to use -j.  Disable it and configure ourselves via configure arguments.
 MAKE_JOBS_METHOD=	manual
 
-CONFIGURE_ARGS+=	--openjdk-target=${MACHINE_GNU_PLATFORM:Q}
 CONFIGURE_ARGS+=	--with-boot-jdk=${ALT_BOOTDIR}
 CONFIGURE_ARGS+=	--with-boot-jdk-jvmargs=${BOOT_JVMARGS:Q}
 CONFIGURE_ARGS+=	--with-zlib=system
 CONFIGURE_ARGS+=	--with-giflib=bundled
 CONFIGURE_ARGS+=	--with-lcms=bundled
-CONFIGURE_ARGS+=	--with-cups-include=${BUILDLINK_PREFIX.libcups}/include
+CONFIGURE_ARGS+=	--with-cups-include=${BUILDLINK_DIR}/include
 CONFIGURE_ARGS+=	--with-freetype=system
 CONFIGURE_ARGS+=	--with-freetype-lib=${BUILDLINK_PREFIX.freetype2}/lib
 CONFIGURE_ARGS+=	--with-freetype-include=${BUILDLINK_PREFIX.freetype2}/include
@@ -68,7 +70,7 @@ CONFIGURE_ARGS+=	--with-num-cores=${MAKE_JOBS:U1}
 CONFIGURE_ARGS+=	--disable-precompiled-headers
 CONFIGURE_ARGS+=	--disable-ccache
 CONFIGURE_ARGS+=	--disable-javac-server
-CONFIGURE_ARGS+=	--with-extra-ldflags="${COMPILER_RPATH_FLAG}${X11BASE}/lib"
+CONFIGURE_ARGS+=	--with-extra-ldflags="${COMPILER_RPATH_FLAG}${X11BASE}/lib ${LDFLAGS}"
 CONFIGURE_ARGS+=	--with-extra-cflags=${CFLAGS:Q}
 CONFIGURE_ARGS+=	--with-extra-cxxflags=${CXXFLAGS:Q}
 CONFIGURE_ARGS+=	--disable-warnings-as-errors
@@ -82,7 +84,7 @@ CONFIGURE_ARGS+=	USER=pkgsrc
 # Avoid build errors when JAVA_HOME and CLASSPATH are defined by user.
 MAKE_ENV+=	JAVA_HOME=
 MAKE_ENV+=	CLASSPATH=
-.if ${OPSYS} == "NetBSD" && ${OPSYS_VERSION} > 099980
+.if ${NATIVE_OPSYS} == "NetBSD" && ${NATIVE_OPSYS_VERSION} > 099980
 ALL_ENV+=	SED="sed -g"
 .endif
 
@@ -94,6 +96,23 @@ BUILDLINK_PASSTHRU_RPATHDIRS+=	${PREFIX}/java/${JAVA_NAME}/lib/server
 WRKSRC=				${WRKDIR}/${DISTNAME}
 
 .include "../../mk/compiler.mk"
+
+.if !empty(CROSS_DESTDIR)
+CONFIGURE_ARGS+=	--with-sysroot=${CROSS_DESTDIR:Q}
+.endif
+
+.if !empty(TOOLDIR)
+CONFIGURE_ARGS+=	--with-toolchain-path=${TOOLDIR:Q}
+
+# Cross compiling, but also need a host toolchain in the build process.
+TOOL_DEPENDS+=		libffi-[0-9]*:../../devel/libffi
+
+# It is intentional to use CONFIGURE_ARGS instead of CONFIGURE_ENV here.
+CONFIGURE_ARGS+=	BUILD_CC="${NATIVE_CC} -I${TOOLBASE}/include -L${TOOLBASE}/lib ${COMPILER_RPATH_FLAG}${TOOLBASE}/lib"
+CONFIGURE_ARGS+=	BUILD_CXX="${NATIVE_CXX} -I${TOOLBASE}/include -L${TOOLBASE}/lib ${COMPILER_RPATH_FLAG}${TOOLBASE}/lib"
+CONFIGURE_ARGS+=	BUILD_AR="${NATIVE_AR}"
+CONFIGURE_ARGS+=	BUILD_STRIP="${NATIVE_STRIP}"
+.endif
 
 .if !empty(PKGSRC_COMPILER:Mclang)
 CONFIGURE_ARGS+=	--with-toolchain-type=clang
@@ -154,6 +173,9 @@ PLIST.jvmci=			yes
 PLIST.internal_vm_compiler=	yes
 PLIST.jvmci=			yes
 .endif
+.if ${MACHINE_ARCH} == "sparc64"
+PLIST.jvmci=			yes
+.endif
 
 .if ${OPSYS} == "NetBSD"
 TOOLS_PLATFORM.unzip=
@@ -169,8 +191,9 @@ post-extract:
 pre-configure: ${WRKDIR}/cacerts.out
 
 ${WRKDIR}/cacerts.out:
+	# TODO: teach tools framework about mozilla-rootcerts
 	mkdir ${WRKDIR}/cacerts && cd ${WRKDIR}/cacerts && 		\
-		${PREFIX}/sbin/mozilla-rootcerts extract
+		${TOOLBASE}/sbin/mozilla-rootcerts extract
 	${_ULIMIT_CMD} for cert in ${WRKDIR}/cacerts/*.pem; do				\
 		${INFO_MSG} "Importing $$cert" &&			\
 		 ${SETENV} ${CONFIGURE_ENV} LC_ALL=C			\
