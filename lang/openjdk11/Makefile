@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.93 2026/12/12 22:14:51 nia Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/12 22:33:32 nia Exp $
 
 DISTNAME=	jdk11u-${GITHUB_TAG:C/\+/-/}
 PKGNAME=	openjdk11-1.${GITHUB_TAG:C/\+/./:C/jdk-([.0-9]+).*/\1/}
@@ -99,9 +99,6 @@ WRKSRC=				${WRKDIR}/${DISTNAME}
 
 .if !empty(CROSS_DESTDIR)
 CONFIGURE_ARGS+=	--with-sysroot=${CROSS_DESTDIR:Q}
-.endif
-
-.if !empty(TOOLDIR)
 CONFIGURE_ARGS+=	--with-toolchain-path=${TOOLDIR:Q}
 
 # Cross compiling, but also need a host toolchain in the build process.
