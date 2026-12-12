@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8995 2026/12/12 03:54:13 wen Exp $
+$NetBSD: CHANGES-2026,v 1.8996 2026/12/12 04:17:24 wen Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13279,3 +13279,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/mediawiki to 1.47.0 [wen 2026-12-12]
 	Updated www/moodle to 5.3.2 [wen 2026-12-12]
 	Updated devel/p5-Test-Alien-CPP to 1.0.4 [wen 2026-12-12]
+	Updated devel/p5-Test-Future-IO-Impl to 0.21 [wen 2026-12-12]
