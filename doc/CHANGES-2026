@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9002 2026/12/12 08:56:00 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9003 2026/12/12 08:56:33 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13284,5 +13284,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-Test-Metrics-Any to 0.02 [wen 2026-12-12]
 	Added comms/py-bleak version 3.1.0 [adam 2026-12-12]
 	Added textproc/py-frostwork version 0.2.2 [adam 2026-12-12]
+	Updated www/py-w3lib to 2.6.0 [adam 2026-12-12]
+	Updated www/py-parsel to 1.12.1 [adam 2026-12-12]
 	Updated www/resterm to 1.18.4 [drixter 2026-12-12]
 	Updated textproc/dasel to 3.12.1 [drixter 2026-12-12]
