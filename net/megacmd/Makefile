@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.27 2026/11/20 10:03:02 kikadf Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/12 10:04:05 kikadf Exp $
 
-DISTNAME=	megacmd-2.7.1
+DISTNAME=	megacmd-2.8.1
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=meganz/}
 GITHUB_PROJECT=	MEGAcmd
 GITHUB_TAG=	${PKGVERSION_NOREV}_Linux
-SDK_VERSION=	v10.21.1
+SDK_VERSION=	v10.23.0
 
 GITHUB_SUBMODULES=	meganz sdk ${SDK_VERSION} sdk
 
