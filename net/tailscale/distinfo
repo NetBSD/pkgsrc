@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.21 2026/12/04 14:36:52 ktnb Exp $
+$NetBSD: distinfo,v 1.22 2026/12/12 20:03:56 ktnb Exp $
 
 BLAKE2s (4d63.com_gocheckcompilerdirectives_@v_v1.4.0.mod) = 6f0b2cbc1dc9440d6fbe1b8a8ded2014f5ac024d61362f95e77c8dd0d8f787a0
 SHA512 (4d63.com_gocheckcompilerdirectives_@v_v1.4.0.mod) = 79a983a219b98631a6a0c3b8b48311ffb5a078ec02cb6f8bda872e2ca92ab6e1198e566cc2eafde81f1577f32c52a9db2e129c4499a8073d9bdc9f53d0db1efc
@@ -4011,9 +4011,9 @@ Size (software.sslmate.com_src_go-pkcs12_@v_v0.7.3.mod) = 100 bytes
 BLAKE2s (software.sslmate.com_src_go-pkcs12_@v_v0.7.3.zip) = 0f26205579fba902735fff979d3ba4f41eef8d5b6e1f15c0671b51876ac04149
 SHA512 (software.sslmate.com_src_go-pkcs12_@v_v0.7.3.zip) = 5ed6376bc4c49043156fcd1cd8ece4088d36f160892e84f9c2347fa32c4ede67ddc1c24d010200b35c4f1ff06f2c8819470794d60978ca34997cfabcebef9381
 Size (software.sslmate.com_src_go-pkcs12_@v_v0.7.3.zip) = 70575 bytes
-BLAKE2s (tailscale-7b8a9bd964a5ba22c78e82944bcffd85e64ba619.tar.gz) = f7f757e5b08602a0a1869db5a07cb6374f46ec6d5e6f6195818b01539e46b9e7
-SHA512 (tailscale-7b8a9bd964a5ba22c78e82944bcffd85e64ba619.tar.gz) = c64094e23dde9b0b3d3087769759feca77533dff3776d843257603b096d0feb465e9eb57ff436b04c2ccc05bec28b2ae8afb512181359bc117a47e855f206087
-Size (tailscale-7b8a9bd964a5ba22c78e82944bcffd85e64ba619.tar.gz) = 6256265 bytes
+BLAKE2s (tailscale-a203066cf36480fadbae3c4beca558bb2267ecfd.tar.gz) = 91108368d69a268c399483409b51bcfc9a37faf16c883ca7b7135a84be9628fc
+SHA512 (tailscale-a203066cf36480fadbae3c4beca558bb2267ecfd.tar.gz) = 0e8aa0a9ef0edd584c98a8012741b4ce0eff43c925074f7e273728f471b5f23bcafe96128bd9321cad396aa036d7bf1d914af1d09fd77ba90502650892486fd8
+Size (tailscale-a203066cf36480fadbae3c4beca558bb2267ecfd.tar.gz) = 6268050 bytes
 BLAKE2s (tailscale.com_client_tailscale_v2_@v_v2.10.1.mod) = b1d0294e5bda7181a77ce77868e0d6b09cdf51f2f0a896c2d187432f1f81dcae
 SHA512 (tailscale.com_client_tailscale_v2_@v_v2.10.1.mod) = cb40ef264651843145bf639dbe1a42da0357dd75d646c8a860801e96acdeb26f21d3eec3e8f8ee044af3aa8a80a511b5a3130ea5cc244721c5e5d292314498fa
 Size (tailscale.com_client_tailscale_v2_@v_v2.10.1.mod) = 342 bytes
