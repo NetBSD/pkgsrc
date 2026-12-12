@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.75 2026/07/30 13:17:11 wen Exp $
+$NetBSD: distinfo,v 1.76 2026/12/12 03:44:10 wen Exp $
 
-BLAKE2s (moodle-5.2.1.tgz) = f31fb45db20a4db48ac91d4b97c1fb92e6c521a76abfe478b76a6bf18a44318f
-SHA512 (moodle-5.2.1.tgz) = ba1ba76ea64cee9e82c7ebe4df51fa4caf12ee4c4d01605e6c7d5fe8150a2eefceab54704cb6ff5a0bea63bf1f6765ecebf69fe721e39c5d114d7c299db5d5ef
-Size (moodle-5.2.1.tgz) = 89646183 bytes
+BLAKE2s (moodle-5.3.2.tgz) = 3321a7e5ef104863c7a0ba48755deed542c216dfe27efaf2497fa19685e2b0da
+SHA512 (moodle-5.3.2.tgz) = dc56049aa4c643a171521fe839442026e5dc917cc12c0d70e0e087399cb63c5d149c158c4a7d4edcb3c7c8e058ceb214b125a9bf8006894673b6e2e5ad2c2370
+Size (moodle-5.3.2.tgz) = 98239265 bytes

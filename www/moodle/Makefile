@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.115 2026/12/09 21:58:40 wiz Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/12 03:44:10 wen Exp $
 
-DISTNAME=	moodle-5.2.1
-PKGREVISION=	1
+DISTNAME=	moodle-5.3.2
 CATEGORIES=	www
 MASTER_SITES=	https://download.moodle.org/download.php/stable500/ \
 		https://packaging.moodle.org/stable500/ \
@@ -51,6 +50,10 @@ OWN_DIRS_PERMS+=	${MOODLEDATADIR} ${APACHE_USER} ${APACHE_GROUP} 0750
 USE_TOOLS+=		pax
 NO_BUILD=		yes
 REPLACE_PERL+=		public/filter/algebra/algebra2tex.pl
+REPLACE_PHP+=		bin/moodle
+
+CHECK_INTERPRETER_SKIP+=	share/moodle/scripts/swizzle.mjs
+CHECK_INTERPRETER_SKIP+=	share/moodle/scripts/update-packages.mjs
 
 PLIST_SRC+=		${PKGDIR}/PLIST ${WRKDIR}/PLIST.AUTO
 
