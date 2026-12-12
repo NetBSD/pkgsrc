@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2026/11/11 11:54:44 wiz Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/12 21:10:00 pin Exp $
 
-DISTNAME=	weatherman-0.5.7
-PKGREVISION=	1
+DISTNAME=	weatherman-0.6.0
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=sorinirimies/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -18,9 +17,7 @@ TOOL_DEPENDS+=	cmake-[0-9]*:../../devel/cmake
 
 .include "cargo-depends.mk"
 
-#RUST_REQ=	1.100.0beta.7
-#Upstream does not state the required MSRV.
-#This package is confirmed to build with Rust 1.100.0beta.7 on amd64
+RUST_REQ=	1.90
 USE_LANGUAGES+=	c c++
 USE_TOOLS+=	pkg-config
 
