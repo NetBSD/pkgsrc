@@ -1,14 +1,40 @@
-$NetBSD: patch-lisp_files.el,v 1.1 2026/11/12 08:11:12 wiz Exp $
+$NetBSD: patch-lisp_files.el,v 1.2 2026/12/12 18:10:55 wiz Exp $
 
+1.
 X3r0Day discovered that Emacs 31.1 did not adequately validate the
 contents of .dir-locals.el before executing code there.
 
 For full details on the vulnerability please see
 <https://debbugs.gnu.org/82213>.
 
+2.
+X3r0Day discovered that Emacs in its default configuration
+unconditionally executes Lisp code in VHDL project files.
+An attacker could include such files in an innocuous tarball or Git
+clone that otherwise has nothing to do with VHDL, and Emacs would
+execute the Lisp.
+
+
 --- lisp/files.el.orig	2026-07-31 10:15:51.000000000 +0000
 +++ lisp/files.el
-@@ -3506,44 +3506,42 @@ Also applies to `magic-fallback-mode-alist'.")
+@@ -769,6 +769,16 @@ See also `trusted-content'."
+                     (setq trusted t)))
+                 trusted))))))))
+ 
++(defun file-trusted-content-p (file-name)
++  "Return non-nil if we trust the contents of a buffer visiting FILE-NAME.
++Here, trust means `trusted-content-p' (which see) returning non-nil in
++such a buffer."
++  (if-let* ((buf (find-buffer-visiting file-name)))
++      (with-current-buffer buf (trusted-content-p))
++    (let ((buf (find-file-noselect file-name)))
++      (unwind-protect (with-current-buffer buf (trusted-content-p))
++        (kill-buffer buf)))))
++
+ ;; This is an odd variable IMO.
+ ;; You might wonder why it is needed, when we could just do:
+ ;; (setq-local enable-local-variables nil)
+@@ -3506,44 +3516,42 @@ Also applies to `magic-fallback-mode-alist'.")
    "Upper limit on `magic-mode-alist' regexp matches.
  Also applies to `magic-fallback-mode-alist'.")
  
@@ -86,7 +112,7 @@ For full details on the vulnerability please see
  
  (defun set-auto-mode--apply-alist (alist keep-mode-if-same dir-local)
    "Helper function for `set-auto-mode'.
-@@ -3555,8 +3553,7 @@ extra checks should be done."
+@@ -3555,8 +3563,7 @@ extra checks should be done."
  DIR-LOCAL non-nil means this call is via directory-locals, and
  extra checks should be done."
    (if buffer-file-name
@@ -96,7 +122,7 @@ For full details on the vulnerability please see
              (remote-id (file-remote-p buffer-file-name))
              (case-insensitive-p (file-name-case-insensitive-p
                                   buffer-file-name)))
-@@ -3566,15 +3563,8 @@ extra checks should be done."
+@@ -3566,15 +3573,8 @@ extra checks should be done."
          (when (and (stringp remote-id)
                     (string-match (regexp-quote remote-id) name))
            (setq name (substring name (match-end 0))))

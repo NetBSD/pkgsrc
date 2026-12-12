@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.11 2026/11/12 08:11:12 wiz Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/12 18:10:55 wiz Exp $
 
 CONFLICTS+=	emacs31-nox11-[0-9]*
 
 .include "../../editors/emacs31/Makefile.common"
 
-PKGREVISION=	10
+PKGREVISION=	11
 
 .include "options.mk"
 
