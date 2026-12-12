@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/10/28 15:33:31 kikadf Exp $
+$NetBSD: distinfo,v 1.4 2026/12/12 10:06:26 kikadf Exp $
 
-BLAKE2s (wvkbd-0.21.tar.gz) = 96dd344f1061ed476c18d9d5355fe8cec6546ec88a74e6e860aabf32dc44e0f0
-SHA512 (wvkbd-0.21.tar.gz) = d446042656b2633cd961207b4532e4ec3da72f06b2a1064132a1ceb037201d354a99fa228b1580039d0b6e0347316ce04936707e42880848e43e00b2ea4167cc
-Size (wvkbd-0.21.tar.gz) = 1492836 bytes
+BLAKE2s (wvkbd-0.21.1.tar.gz) = 7e54d3531cc2b30b6fa989f59c6a5c81d3fcddb19cde04c50f7ec3d49a083351
+SHA512 (wvkbd-0.21.1.tar.gz) = 4b83be735bb2574ff0366f0fe90d4651548acb9ce59e26cd012f01076d648b4d9a2e9c2c98ce9aa924b66ab6021b957b2e3b170dffb658243083d14faf20b71f
+Size (wvkbd-0.21.1.tar.gz) = 1492905 bytes
