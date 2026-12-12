@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9004 2026/12/12 10:04:31 kikadf Exp $
+$NetBSD: CHANGES-2026,v 1.9005 2026/12/12 10:06:42 kikadf Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13289,3 +13289,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/resterm to 1.18.4 [drixter 2026-12-12]
 	Updated textproc/dasel to 3.12.1 [drixter 2026-12-12]
 	Updated net/megacmd to 2.8.1 [kikadf 2026-12-12]
+	Updated wayland/wvkbd to 0.21.1 [kikadf 2026-12-12]
