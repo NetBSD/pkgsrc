@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9000 2026/12/12 08:52:23 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9001 2026/12/12 08:55:13 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13289,3 +13289,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added textproc/py-frostwork version 0.2.2 [adam 2026-12-12]
 >>>>>>> 1.8999
 	Updated www/resterm to 1.18.4 [drixter 2026-12-12]
+	Updated textproc/dasel to 3.12.1 [drixter 2026-12-12]
