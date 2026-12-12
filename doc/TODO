@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28569 2026/12/11 14:51:06 adam Exp $
+$NetBSD: TODO,v 1.28570 2026/12/12 13:43:03 wiz Exp $
 
 Suggested new packages
 ======================
@@ -501,7 +501,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o cacti-spine-1.2.30
 	o calc-2.11.10.1
 	o calcoo-2.1.0
-	o calibre-9.19.0
+	o calibre-9.20.0
 	o calligra-3.0.1 [in wip; koffice successor]
 	o camlp4-4.12
 	o canna-3.7p5
@@ -1175,6 +1175,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o rt4-4.4.4
 	o rtty-4.0 [at ftp://ftp.isc.org/isc/rtty/]
 	o rubber-1.5.1
+	o rumdl-0.4.2
 	o rust-1.100.1 [wip]
 	o rustdesk-1.5.0
 	o rustdesk-server-1.1.16
@@ -1322,7 +1323,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o vm-8.3.2
 	o vms-empire-1.23
 	o vnc-4.0 [http://www.realvnc.com/download.html|pkgsrc-wip]
-	o vulkan-1.4.370
+	o vulkan-1.4.371
 	o wMosaic-3.8.22
 	o wandio-4.2.3
 	o wap-utils-1.4.1
