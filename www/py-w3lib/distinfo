@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/10/05 05:12:02 adam Exp $
+$NetBSD: distinfo,v 1.16 2026/12/12 08:53:21 adam Exp $
 
-BLAKE2s (w3lib-2.5.0.tar.gz) = 7770ac46c786e2b546e18acbd424e168309ce5fc9e27b32d8c702334e597e2e7
-SHA512 (w3lib-2.5.0.tar.gz) = 100e2bcc690cdf40ca64e0c31e1e56f382b41cb75431aac850394df82197b5c7f087ac7b3bad98d3ddc09ad14daa5806964f94f91eeed296b2cee062fce62987
-Size (w3lib-2.5.0.tar.gz) = 385035 bytes
+BLAKE2s (w3lib-2.6.0.tar.gz) = 27a956c0cfd73ff21873df98b42080f80edad77ba0a709e94d195ac9d9030615
+SHA512 (w3lib-2.6.0.tar.gz) = 596f4dc925cb6183820c5f05d05f4c5c0828b56ef5a30a4014f8385fcae7abd943e64fc9b375dd572779937962cf52ac5874fc511501be687b7bfb12bc281cab
+Size (w3lib-2.6.0.tar.gz) = 746064 bytes
