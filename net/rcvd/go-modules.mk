@@ -1,4 +1,5 @@
-# $NetBSD: go-modules.mk,v 1.1 2026/10/06 11:23:17 drixter Exp $
+# $NetBSD: go-modules.mk,v 1.2 2026/12/12 12:36:12 drixter Exp $
+
 GO_MODULE_FILES+=	github.com/!burnt!sushi/toml/@v/v1.6.0.mod
 GO_MODULE_FILES+=	github.com/!burnt!sushi/toml/@v/v1.6.0.zip
 GO_MODULE_FILES+=	github.com/caddyserver/certmagic/@v/v0.25.6.mod
@@ -27,11 +28,11 @@ GO_MODULE_FILES+=	go.uber.org/zap/@v/v1.28.0.mod
 GO_MODULE_FILES+=	go.uber.org/zap/@v/v1.28.0.zip
 GO_MODULE_FILES+=	go.uber.org/zap/exp/@v/v0.3.0.mod
 GO_MODULE_FILES+=	go.uber.org/zap/exp/@v/v0.3.0.zip
-GO_MODULE_FILES+=	golang.org/x/crypto/@v/v0.57.0.mod
-GO_MODULE_FILES+=	golang.org/x/crypto/@v/v0.57.0.zip
-GO_MODULE_FILES+=	golang.org/x/net/@v/v0.59.0.mod
-GO_MODULE_FILES+=	golang.org/x/net/@v/v0.59.0.zip
-GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.48.0.mod
-GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.48.0.zip
-GO_MODULE_FILES+=	golang.org/x/text/@v/v0.42.0.mod
-GO_MODULE_FILES+=	golang.org/x/text/@v/v0.42.0.zip
+GO_MODULE_FILES+=	golang.org/x/crypto/@v/v0.58.0.mod
+GO_MODULE_FILES+=	golang.org/x/crypto/@v/v0.58.0.zip
+GO_MODULE_FILES+=	golang.org/x/net/@v/v0.62.0.mod
+GO_MODULE_FILES+=	golang.org/x/net/@v/v0.62.0.zip
+GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.49.0.mod
+GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.49.0.zip
+GO_MODULE_FILES+=	golang.org/x/text/@v/v0.43.0.mod
+GO_MODULE_FILES+=	golang.org/x/text/@v/v0.43.0.zip

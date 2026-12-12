@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.5 2026/12/09 08:36:28 bsiegert Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/12 12:36:12 drixter Exp $
 
-DISTNAME=	rcvd-0.3.1
-PKGREVISION=	4
+DISTNAME=	rcvd-0.3.2
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rcvd-dns/}
 GITHUB_PROJECT=	rcvd
