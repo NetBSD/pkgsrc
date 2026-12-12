@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.69 2026/07/30 21:48:06 wen Exp $
+$NetBSD: distinfo,v 1.70 2026/12/12 00:59:54 wen Exp $
 
-BLAKE2s (mediawiki-1.46.0.tar.gz) = f7cce56449cd1cbf864155e84882e91e7843f78bb43db096a3823c80471220df
-SHA512 (mediawiki-1.46.0.tar.gz) = 7dd1cb2aaf27c18f35f4fb713244d8a129813c3c674be2d312fe0d1bcba8842abca1b5605952d8a50a67f4c026e8ea8af4635a24f40572e7492d9aa0fd7167e2
-Size (mediawiki-1.46.0.tar.gz) = 98615738 bytes
+BLAKE2s (mediawiki-1.47.0.tar.gz) = e9e3c5b68da0308d17057d8e24601ac12aabbf43ae5e40d331b177c724df66f7
+SHA512 (mediawiki-1.47.0.tar.gz) = 55736042010ccc45a475b1a3e621c99da792e4025b0dc32e53d4c3a0c420e1863529d510e84b5a27c784adf96ad9fb44a5d2e47324e010f33a367db8fed2f935
+Size (mediawiki-1.47.0.tar.gz) = 106734781 bytes
