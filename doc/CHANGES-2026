@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8999 2026/12/12 08:51:30 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9000 2026/12/12 08:52:23 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13282,5 +13282,10 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-Test-Future-IO-Impl to 0.21 [wen 2026-12-12]
 	Updated devel/p5-Test-Inter to 1.13 [wen 2026-12-12]
 	Updated devel/p5-Test-Metrics-Any to 0.02 [wen 2026-12-12]
+<<<<<<< CHANGES-2026
+	Updated www/resterm to 1.18.4 [drixter 2026-12-12]
+=======
 	Added comms/py-bleak version 3.1.0 [adam 2026-12-12]
 	Added textproc/py-frostwork version 0.2.2 [adam 2026-12-12]
+>>>>>>> 1.8999
+	Updated www/resterm to 1.18.4 [drixter 2026-12-12]
