@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9006 2026/12/12 12:36:30 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9007 2026/12/12 14:52:40 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13291,3 +13291,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/megacmd to 2.8.1 [kikadf 2026-12-12]
 	Updated wayland/wvkbd to 0.21.1 [kikadf 2026-12-12]
 	Updated net/rcvd to 0.3.2 [drixter 2026-12-12]
+	Updated graphics/shader-slang to 2026.24 [ktnb 2026-12-12]
