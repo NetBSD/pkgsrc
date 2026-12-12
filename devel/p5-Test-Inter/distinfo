@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2025/08/08 23:46:49 wen Exp $
+$NetBSD: distinfo,v 1.13 2026/12/12 06:02:45 wen Exp $
 
-BLAKE2s (Test-Inter-1.12.tar.gz) = e27f6338237d194b748c0401337a9a90d5461b4f98df366c35087c0d555c802f
-SHA512 (Test-Inter-1.12.tar.gz) = 8db6572ed863458d741b0dad78b3a09d83bf3c0f53e5512f8721c64fc1de675a78d16a58465cf16acb6059a49a735e6d0e1e1781d2cbc9421df4ab7026c01460
-Size (Test-Inter-1.12.tar.gz) = 46208 bytes
+BLAKE2s (Test-Inter-1.13.tar.gz) = 8be07806138194e5eb39aecafc77cd6e1611a9a8c39763094fd768db787f7ae8
+SHA512 (Test-Inter-1.13.tar.gz) = 904ed2a5cc8c216cbbbaa0e643e3cfb5d6ffc7d737cb1d1d9350bfc0951b920916b46532467af52a26be2289ca41fb01885196333890800293ef1fa1314cc9fe
+Size (Test-Inter-1.13.tar.gz) = 45902 bytes
