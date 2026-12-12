@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 10:17:42 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/12 06:05:45 wen Exp $
 
-BLAKE2s (Test-Metrics-Any-0.01.tar.gz) = 2c834e810f12cab34acd331a4a7b9e767e20f5a693f3bf0fd3b58ae0e36bf59b
-SHA512 (Test-Metrics-Any-0.01.tar.gz) = 7102a8bf5c38bb186c648e2544a01914605e7d5e88ef8a848c301f39eca94af1823b2b40889bc9aabb4fd94573191896e2726f495a7ff03b9ab241d81cd4f304
-Size (Test-Metrics-Any-0.01.tar.gz) = 12407 bytes
+BLAKE2s (Test-Metrics-Any-0.02.tar.gz) = fa7e593cf849a2989b639e166a1f596a4ee7dbe6a8907c52aa74ee81f76ea6dc
+SHA512 (Test-Metrics-Any-0.02.tar.gz) = 5a428a01efcdee83288fd0309136ae3fcfe383526df6e09fef33e8fd0c18e77ed942b65816d6cd89870a81e96f32816f7c18bd94192dea8f8fb974d612e3b749
+Size (Test-Metrics-Any-0.02.tar.gz) = 13571 bytes
