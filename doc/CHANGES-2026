@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8993 2026/12/12 01:01:07 wen Exp $
+$NetBSD: CHANGES-2026,v 1.8994 2026/12/12 03:45:15 wen Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13277,3 +13277,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated games/warzone2100 to 4.6.3nb11 [wiz 2026-12-11]
 	Updated geography/mapserver to 8.6.7 [gdt 2026-12-11]
 	Updated www/mediawiki to 1.47.0 [wen 2026-12-12]
+	Updated www/moodle to 5.3.2 [wen 2026-12-12]
