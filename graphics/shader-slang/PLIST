@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/11/19 19:56:43 ktnb Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/12 14:52:19 ktnb Exp $
 bin/slang
 bin/slangc
 bin/slangd
@@ -1259,6 +1259,7 @@ share/doc/slang/generated/tests/design/ast-reference/declarations/assoctype-wher
 share/doc/slang/generated/tests/design/ast-reference/declarations/assoctypedecl-interface.slang
 share/doc/slang/generated/tests/design/ast-reference/declarations/attributedecl-new-spelling-for-existing-class.slang
 share/doc/slang/generated/tests/design/ast-reference/declarations/classdecl-reference-type.slang
+share/doc/slang/generated/tests/design/ast-reference/declarations/classdecl-reference-type.slang.expected
 share/doc/slang/generated/tests/design/ast-reference/declarations/constraint-where-countof-pack.slang
 share/doc/slang/generated/tests/design/ast-reference/declarations/constraint-where-equality.slang
 share/doc/slang/generated/tests/design/ast-reference/declarations/constraint-where-nonempty-pack.slang
@@ -1440,7 +1441,9 @@ share/doc/slang/generated/tests/design/ast-reference/expressions/member-expr-vec
 share/doc/slang/generated/tests/design/ast-reference/expressions/member-missing-field-rejected.slang
 share/doc/slang/generated/tests/design/ast-reference/expressions/modified-type-expr-const.slang
 share/doc/slang/generated/tests/design/ast-reference/expressions/new-expr-class-instance.slang
+share/doc/slang/generated/tests/design/ast-reference/expressions/new-expr-class-instance.slang.expected
 share/doc/slang/generated/tests/design/ast-reference/expressions/new-expr-constructor-args.slang
+share/doc/slang/generated/tests/design/ast-reference/expressions/new-expr-constructor-args.slang.expected
 share/doc/slang/generated/tests/design/ast-reference/expressions/no-applicable-overload-rejected.slang
 share/doc/slang/generated/tests/design/ast-reference/expressions/optional-coerce-numeric-and-interface.slang
 share/doc/slang/generated/tests/design/ast-reference/expressions/overload-ambiguous-rejected.slang
@@ -4180,6 +4183,7 @@ share/doc/slang/generated/tests/design/syntax-reference/grammar/expr-logical-and
 share/doc/slang/generated/tests/design/syntax-reference/grammar/expr-missing-close-paren-rejected.slang
 share/doc/slang/generated/tests/design/syntax-reference/grammar/expr-mul-binds-tighter-than-add.slang
 share/doc/slang/generated/tests/design/syntax-reference/grammar/expr-new-class-instance.slang
+share/doc/slang/generated/tests/design/syntax-reference/grammar/expr-new-class-instance.slang.expected
 share/doc/slang/generated/tests/design/syntax-reference/grammar/expr-paren-atom.slang
 share/doc/slang/generated/tests/design/syntax-reference/grammar/expr-postfix-member-access.slang
 share/doc/slang/generated/tests/design/syntax-reference/grammar/expr-sizeof-keyword.slang
