@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.832 2026/12/12 15:52:48 leot Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.833 2026/12/12 15:56:21 leot Exp $
 #
 #FORMAT 1.0.0
 #
@@ -22894,7 +22894,7 @@ expat<2.4.5		integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-25315
 ghostscript-agpl<9.55.0	arbitrary-command-execution	https://nvd.nist.gov/vuln/detail/CVE-2021-3781
 htmldoc<1.9.12		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-26252
 isync<1.4.2		remote-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2021-3578
-isync<1.5.1		remote-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2021-3657
+isync<1.4.4		remote-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2021-3657
 kcron<21.12.3		insecure-temporary-files	https://nvd.nist.gov/vuln/detail/CVE-2022-24986
 vim<8.2.4359	heap-based-buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-0572
 phoronix-test-suite<10.8.2	cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2022-0571
@@ -26127,7 +26127,7 @@ firefox115<115.16.1		remote-code-execution		https://nvd.nist.gov/vuln/detail/CVE
 liboqs<0.12.0		incorrect-decapsulation		https://nvd.nist.gov/vuln/detail/CVE-2024-54137
 webkit-gtk<2.46.5	memory-corruption	https://nvd.nist.gov/vuln/detail/CVE-2024-54505
 vim<9.1.1003	heap-buffer-overflow	https://github.com/vim/vim/security/advisories/GHSA-5rgf-26wj-48v8
-rsync<3.4.3	file-leak	https://nvd.nist.gov/vuln/detail/CVE-2024-12086
+rsync<3.4.0	file-leak	https://nvd.nist.gov/vuln/detail/CVE-2024-12086
 rsync<3.4.0	path-traversal	https://nvd.nist.gov/vuln/detail/CVE-2024-12087
 git-base<2.48.1	missing-url-sanitizing	https://nvd.nist.gov/vuln/detail/CVE-2024-50349
 pam-u2f<1.3.1	authentication-bypass		https://nvd.nist.gov/vuln/detail/CVE-2025-23013
@@ -29846,12 +29846,12 @@ apache-tomcat>=11<11.0.15	input-validation	https://nvd.nist.gov/vuln/detail/CVE-
 apache-tomcat<9.0.115		input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-24734
 apache-tomcat>=10<10.1.52	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-24734
 apache-tomcat>=11<11.0.18	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-24734
-caddy<2.11.3	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27585
-caddy<2.11.3	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27586
-caddy<2.11.3	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27587
-caddy<2.11.3	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27588
-caddy<2.11.3	cross-site-request-forgery	https://nvd.nist.gov/vuln/detail/CVE-2026-27589
-caddy<2.11.3	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27590
+caddy<2.11.1	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27585
+caddy<2.11.1	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27586
+caddy<2.11.1	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27587
+caddy<2.11.1	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27588
+caddy<2.11.1	cross-site-request-forgery	https://nvd.nist.gov/vuln/detail/CVE-2026-27589
+caddy<2.11.1	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27590
 calibre<9.3.0	path-traversal	https://nvd.nist.gov/vuln/detail/CVE-2026-26064
 calibre<9.3.0	path-traversal	https://nvd.nist.gov/vuln/detail/CVE-2026-26065
 chromium<145.0.7632.45	heap-corruption	https://nvd.nist.gov/vuln/detail/CVE-2026-2313
@@ -29935,7 +29935,7 @@ postgresql18-server<18.2	arbitrary-code-execution	https://nvd.nist.gov/vuln/deta
 postgresql18-server<18.2	heap-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-2007
 py{27,310,311,312,313,314}-Pillow<12.1.1	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2026-25990
 py{27,310,311,312,313,314}-flask<3.1.3	sensitive-information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2026-27205
-py{27,310,311,312,313,314}-nltk<3.9.4	arbitrary-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2025-14009
+py{27,310,311,312,313,314}-nltk<3.9.3	arbitrary-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2025-14009
 py{27,310,311,312,313,314}-pdf<6.7.1	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-27024
 py{27,310,311,312,313,314}-pdf<6.7.1	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-27025
 py{27,310,311,312,313,314}-pdf<6.7.1	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-27026
@@ -30130,7 +30130,7 @@ go126<1.26.1	denial-of-sevice	https://nvd.nist.gov/vuln/detail/CVE-2026-27138
 go125<1.25.8	information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2026-27139
 go126<1.26.1	information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2026-27139
 go125<1.25.8	cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2026-27142
-go126<1.26.3	cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2026-27142
+go126<1.26.1	cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2026-27142
 gpac<26.03	stack-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-4015
 gpac<26.03	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2026-4016
 inetutils<2.8	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2026-32746
@@ -30258,7 +30258,7 @@ ncurses<6.6	buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2025-69720
 nghttp2<1.68.1	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-27135
 p5-XML-Parser<2.48	heap-overflow	https://nvd.nist.gov/vuln/detail/CVE-2006-10002
 p5-XML-Parser<2.48	heap-overflow	https://nvd.nist.gov/vuln/detail/CVE-2006-10003
-p5-YAML-Syck<1.45	heap-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-4177
+p5-YAML-Syck<1.37	heap-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-4177
 py{27,310,311,312,313,314}-Glances<4.5.2	security-bypass		https://nvd.nist.gov/vuln/detail/CVE-2026-32596
 py{27,310,311,312,313,314}-Glances<4.5.2	command-injection	https://nvd.nist.gov/vuln/detail/CVE-2026-32608
 py{27,310,311,312,313,314}-Glances<4.5.2	sensitive-information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2026-32609
@@ -30410,7 +30410,7 @@ nginx{,-devel}>=1.19.0<1.30.1	use-after-free	https://nvd.nist.gov/vuln/detail/CV
 nginx{,-devel}>=1.25.0<1.30.1	spoof-authenticated-packets	https://nvd.nist.gov/vuln/detail/CVE-2026-40460
 nginx{,-devel}>=0.3.50<1.30.1	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2026-42934
 nginx{,-devel}>=0.8.42<1.30.1	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2026-42946
-nginx{,-devel}>=0.6.27<1.30.1	heap-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-42945
+nginx{,-devel}>=0.6.27<1.30.0	heap-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-42945
 nginx{,-devel}>=1.29.4<1.30.1	http-header-injection	https://nvd.nist.gov/vuln/detail/CVE-2026-42926
 nginx{,-devel}>=0.1.17<1.30.2	heap-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-9256
 nginx{,-devel}>=1.31.0<1.31.1	heap-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-9256
@@ -30983,7 +30983,7 @@ rclone<1.73.4	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-32283
 rclone<1.73.4	arbitrary-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2026-27140
 rclone<1.73.4	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-32280
 rclone<1.73.4	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-32281
-rclone<1.74.2	unrestricted-upload-of-file-with-dangerous-type	https://nvd.nist.gov/vuln/detail/CVE-2026-33809
+rclone<1.73.4	unrestricted-upload-of-file-with-dangerous-type	https://nvd.nist.gov/vuln/detail/CVE-2026-33809
 firefox140<140.9.1	integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2026-5732
 firefox140<140.9.1	arbitrary-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2026-5731
 firefox140<140.9.1	arbitrary-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2026-5734
