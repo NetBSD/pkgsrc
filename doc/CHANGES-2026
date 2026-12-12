@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.8997 2026/12/12 06:03:49 wen Exp $
+$NetBSD: CHANGES-2026,v 1.8998 2026/12/12 06:06:39 wen Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13281,3 +13281,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-Test-Alien-CPP to 1.0.4 [wen 2026-12-12]
 	Updated devel/p5-Test-Future-IO-Impl to 0.21 [wen 2026-12-12]
 	Updated devel/p5-Test-Inter to 1.13 [wen 2026-12-12]
+	Updated devel/p5-Test-Metrics-Any to 0.02 [wen 2026-12-12]
