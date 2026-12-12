@@ -1,7 +1,7 @@
-$NetBSD: patch-pam.c,v 1.1 2025/12/18 19:46:12 vins Exp $
+$NetBSD: patch-pam.c,v 1.2 2026/12/12 21:48:34 vins Exp $
 
 pam: always print pam_conv messages to stderr.
-See https://github.com/Duncaen/OpenDoas/issues/95
+From: https://github.com/Duncaen/OpenDoas/issues/95
 
 --- pam.c.orig	2025-12-18 20:38:18.189493362 +0000
 +++ pam.c
