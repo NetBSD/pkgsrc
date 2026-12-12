@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/02/09 13:41:01 adam Exp $
+$NetBSD: distinfo,v 1.15 2026/12/12 08:54:20 adam Exp $
 
-BLAKE2s (parsel-1.11.0.tar.gz) = 820a2eceed74cbf09b33667c7f92f51551b520d6f6888d22421e3cb1e6ab1385
-SHA512 (parsel-1.11.0.tar.gz) = 92d4c16e5dd7864182c1a080705079de74e36b1e1dbd546e3b1367c6811a169f18786d60b80ca405d3ea5605f013619c180e0f6c40ec4be805a2f5ecae79b7ee
-Size (parsel-1.11.0.tar.gz) = 106849 bytes
+BLAKE2s (parsel-1.12.1.tar.gz) = df312700ed9fc942023f028125eed3c9daba8cc75b3a9fe3b35aea8070b0e1a0
+SHA512 (parsel-1.12.1.tar.gz) = 49fafa944585b2bed71919baa02c47382814011c28a5cd7275764a627c098198a5307cb9db57ffdaac187dace6b6268afd474892237d5d89abe031a4284ff38a
+Size (parsel-1.12.1.tar.gz) = 114478 bytes
