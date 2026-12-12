@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/12 08:35:16 adam Exp $
+
+BLAKE2s (bleak-3.1.0.tar.gz) = e825b1651eb0a228055684faf175271b40f53eec5b94985b12528f5ac9adbed7
+SHA512 (bleak-3.1.0.tar.gz) = 306e2ffe31f52cd55a2e1043fd894c95b72034ddd752a244ff883b65745688aabc99b7b1e3ed261b5fcf93ee62f4de6fcfd2a40fb9c5973cfaa33655da753a7b
+Size (bleak-3.1.0.tar.gz) = 152966 bytes

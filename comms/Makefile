@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.150 2026/12/07 18:35:30 adam Exp $
+# $NetBSD: Makefile,v 1.151 2026/12/12 08:35:15 adam Exp $
 #
 
 COMMENT=	Telephony and serial communication utilities
@@ -71,6 +71,7 @@ SUBDIR+=	pilot-link
 SUBDIR+=	pilot-link-libs
 SUBDIR+=	pilotmgr
 SUBDIR+=	plp
+SUBDIR+=	py-bleak
 SUBDIR+=	py-cleo
 SUBDIR+=	py-colorama
 SUBDIR+=	py-esptool
