@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.63.2.2 2026/11/11 20:32:00 maya Exp $
+# $NetBSD: Makefile,v 1.63.2.3 2026/12/12 03:05:07 maya Exp $
 
 GITHUB_TAG=	01cf781a
 DISTNAME=	reftools-0.0.20201119
-PKGREVISION=	64
+PKGREVISION=	65
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=davidrjenni/}
 

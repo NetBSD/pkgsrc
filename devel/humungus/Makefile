@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.25.2.2 2026/11/11 20:31:59 maya Exp $
+# $NetBSD: Makefile,v 1.25.2.3 2026/12/12 03:05:06 maya Exp $
 
 DISTNAME=	humungus-0.9.7
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	devel
 MASTER_SITES=	https://humungus.tedunangst.com/r/humungus/d/
 EXTRACT_SUFX=	.tgz

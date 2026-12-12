@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.43.2.2 2026/11/11 20:32:19 maya Exp $
+# $NetBSD: Makefile,v 1.43.2.3 2026/12/12 03:05:24 maya Exp $
 
 DISTNAME=	podman-5.0.3
 GITHUB_TAG=	v${PKGVERSION_NOREV}
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=containers/}
 

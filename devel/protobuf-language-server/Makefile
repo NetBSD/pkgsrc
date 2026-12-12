@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.26.2.2 2026/11/11 20:32:00 maya Exp $
+# $NetBSD: Makefile,v 1.26.2.3 2026/12/12 03:05:07 maya Exp $
 
 DISTNAME=	protobuf-language-server-0.1.8
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lasorda/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

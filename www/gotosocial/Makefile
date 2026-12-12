@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.69.2.2 2026/11/11 20:32:25 maya Exp $
+# $NetBSD: Makefile,v 1.69.2.3 2026/12/12 03:05:28 maya Exp $
 
 DISTNAME=	gotosocial-0.22.1-source-code
 PKGNAME=	${DISTNAME:S/-source-code//}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_CODEBERG:=superseriousbusiness/gotosocial/releases/download/v${PKGVERSION_NOREV}/}
 SRC_DISTFILE=	gotosocial-${PKGVERSION_NOREV}-source-code.tar.gz

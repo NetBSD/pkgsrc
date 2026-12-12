@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.67.2.2 2026/11/11 20:31:55 maya Exp $
+# $NetBSD: Makefile,v 1.67.2.3 2026/12/12 03:05:02 maya Exp $
 
 GITHUB_TAG=	v${PKGVERSION_NOREV}
 DISTNAME=	errcheck-1.9.0
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kisielk/}
 

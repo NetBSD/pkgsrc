@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.40.2.2 2026/11/11 20:32:13 maya Exp $
+# $NetBSD: Makefile,v 1.40.2.3 2026/12/12 03:05:19 maya Exp $
 
 DISTNAME=	cfssl-1.6.5
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=cloudflare/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

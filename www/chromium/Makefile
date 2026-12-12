@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.81.2.2 2026/11/11 20:32:24 maya Exp $
+# $NetBSD: Makefile,v 1.81.2.3 2026/12/12 03:05:27 maya Exp $
 
 DISTNAME=			chromium-${VERSION}
 VERSION=			152.0.7977.82
-PKGREVISION=			2
+PKGREVISION=			3
 CATEGORIES=			www
 MASTER_SITES=			https://commondatastorage.googleapis.com/chromium-browser-official/
 EXTRACT_SUFX_C=			.tar.xz

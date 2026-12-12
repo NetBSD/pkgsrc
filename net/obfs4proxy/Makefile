@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.92.2.2 2026/11/11 20:32:07 maya Exp $
+# $NetBSD: Makefile,v 1.92.2.3 2026/12/12 03:05:14 maya Exp $
 
 DISTNAME=	obfs4proxy-0.0.11
-PKGREVISION=	57
+PKGREVISION=	58
 CATEGORIES=	net security
 MASTER_SITES=	https://people.torproject.org/~yawning/releases/obfs4proxy/
 EXTRACT_SUFX=	.tar.xz

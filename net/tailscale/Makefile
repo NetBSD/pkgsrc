@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.34.2.2 2026/11/11 20:32:09 maya Exp $
+# $NetBSD: Makefile,v 1.34.2.3 2026/12/12 03:05:15 maya Exp $
 
 DISTNAME=	tailscale
 PKGNAME=	tailscale-1.102.4
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=NuclearKev/}
 GITHUB_PROJECT=	tailscale

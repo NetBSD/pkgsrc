@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.42.2.2 2026/11/11 20:32:13 maya Exp $
+# $NetBSD: Makefile,v 1.42.2.3 2026/12/12 03:05:19 maya Exp $
 
 DISTNAME=	dnsx-1.2.3
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=projectdiscovery/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

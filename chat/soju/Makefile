@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.21.2.2 2026/11/11 20:31:52 maya Exp $
+# $NetBSD: Makefile,v 1.21.2.3 2026/12/12 03:05:00 maya Exp $
 
 DISTNAME=	soju-${VERSION}
 VERSION=	0.10.1
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	chat
 MASTER_SITES=	https://codeberg.org/emersion/soju/releases/download/v${VERSION}/
 

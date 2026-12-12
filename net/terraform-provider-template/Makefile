@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.64.2.2 2026/11/11 20:32:10 maya Exp $
+# $NetBSD: Makefile,v 1.64.2.3 2026/12/12 03:05:17 maya Exp $
 
 DISTNAME=	terraform-provider-template-2.2.0
-PKGREVISION=	64
+PKGREVISION=	65
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hashicorp/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

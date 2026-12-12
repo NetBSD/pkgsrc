@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.38.2.2 2026/11/11 20:32:27 maya Exp $
+# $NetBSD: Makefile,v 1.38.2.3 2026/12/12 03:05:30 maya Exp $
 
 DISTNAME=	shoutrrr-0.8.0
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=containrrr/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

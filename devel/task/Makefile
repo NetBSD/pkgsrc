@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35.2.2 2026/11/11 20:32:01 maya Exp $
+# $NetBSD: Makefile,v 1.35.2.3 2026/12/12 03:05:08 maya Exp $
 
 PKGNAME=	task-3.53.1
-PKGREVISION=	5
+PKGREVISION=	6
 
 DISTNAME=	task-${GITHUB_TAG}
 CATEGORIES=	devel

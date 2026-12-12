@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.112.2.2 2026/11/11 20:32:08 maya Exp $
+# $NetBSD: Makefile,v 1.112.2.3 2026/12/12 03:05:15 maya Exp $
 
 # When updating changelog is available in
 # ${WRKSRC}/docs/content/changelog.md
 DISTNAME=	rclone-1.75.1
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rclone/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

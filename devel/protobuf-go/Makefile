@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.22.2.2 2026/11/11 20:32:00 maya Exp $
+# $NetBSD: Makefile,v 1.22.2.3 2026/12/12 03:05:07 maya Exp $
 
 DISTNAME=	protobuf-go-1.34.1
 GITHUB_TAG=	v${PKGVERSION_NOREV}
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=protocolbuffers/}
 

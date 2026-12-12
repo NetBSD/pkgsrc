@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.8.2.2 2026/11/11 20:32:15 maya Exp $
+# $NetBSD: Makefile,v 1.8.2.3 2026/12/12 03:05:21 maya Exp $
 
 DISTNAME=	hydra-26.2.0
 PKGNAME=	ory-${DISTNAME}
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ory/}
 GITHUB_PROJECT=	hydra

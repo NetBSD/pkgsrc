@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.55.2.2 2026/11/11 20:32:24 maya Exp $
+# $NetBSD: Makefile,v 1.55.2.3 2026/12/12 03:05:27 maya Exp $
 
 DISTNAME=	apisprout-1.3.0
-PKGREVISION=	55
+PKGREVISION=	56
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=danielgtaylor/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

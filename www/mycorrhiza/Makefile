@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33.2.2 2026/11/11 20:32:26 maya Exp $
+# $NetBSD: Makefile,v 1.33.2.3 2026/12/12 03:05:29 maya Exp $
 
 DISTNAME=	mycorrhiza-1.14.0
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=bouncepaw/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

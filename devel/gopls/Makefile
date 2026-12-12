@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.125.2.2 2026/11/11 20:31:58 maya Exp $
+# $NetBSD: Makefile,v 1.125.2.3 2026/12/12 03:05:05 maya Exp $
 #
 # Release notes:
 # https://github.com/golang/tools/releases
 
 DISTNAME=	gopls-0.23.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=golang/}
 GITHUB_PROJECT=	tools

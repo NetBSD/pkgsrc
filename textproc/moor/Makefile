@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.48.2.2 2026/11/11 20:32:23 maya Exp $
+# $NetBSD: Makefile,v 1.48.2.3 2026/12/12 03:05:27 maya Exp $
 
 DISTNAME=		moor-2.17.0
-PKGREVISION=		5
+PKGREVISION=		6
 CATEGORIES=		textproc
 MASTER_SITES=		${MASTER_SITE_GITHUB:=walles/}
 GITHUB_TAG=		v${PKGVERSION_NOREV}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.21.2.2 2026/11/11 20:32:05 maya Exp $
+# $NetBSD: Makefile,v 1.21.2.3 2026/12/12 03:05:12 maya Exp $
 
 DISTNAME=	grpcurl-1.9.1
 GITHUB_TAG=	v${PKGVERSION_NOREV}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fullstorydev/}
 

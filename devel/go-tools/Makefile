@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.120.2.2 2026/11/11 20:31:57 maya Exp $
+# $NetBSD: Makefile,v 1.120.2.3 2026/12/12 03:05:04 maya Exp $
 
 DISTNAME=		tools-0.39.0
 PKGNAME=		go-${DISTNAME}
-PKGREVISION=		13
+PKGREVISION=		14
 CATEGORIES=		devel
 MASTER_SITES=		${MASTER_SITE_GITHUB:=golang/}
 GITHUB_PROJECT=		tools

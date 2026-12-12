@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74.2.2 2026/11/11 20:32:10 maya Exp $
+# $NetBSD: Makefile,v 1.74.2.3 2026/12/12 03:05:17 maya Exp $
 
 DISTNAME=	terraform-provider-vultr-2.30.1
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=vultr/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

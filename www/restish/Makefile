@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.72.2.2 2026/11/11 20:32:27 maya Exp $
+# $NetBSD: Makefile,v 1.72.2.3 2026/12/12 03:05:29 maya Exp $
 #
 # Changelog:
 # https://github.com/rest-sh/restish/releases/
 
 DISTNAME=	restish-2.3.0
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rest-sh/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

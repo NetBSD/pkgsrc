@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.114.2.2 2026/11/11 20:32:05 maya Exp $
+# $NetBSD: Makefile,v 1.114.2.3 2026/12/12 03:05:12 maya Exp $
 
 # Please also update GH_REL_DATE when upgrading to a new release.
 
 DISTNAME=	gh-2.89.0
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=cli/}
 GITHUB_PROJECT=	cli

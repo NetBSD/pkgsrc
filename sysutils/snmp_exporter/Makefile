@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33.2.2 2026/11/11 20:32:20 maya Exp $
+# $NetBSD: Makefile,v 1.33.2.3 2026/12/12 03:05:25 maya Exp $
 
 DISTNAME=	snmp_exporter-0.30.1
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=prometheus/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

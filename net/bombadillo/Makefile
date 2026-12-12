@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.54.2.2 2026/11/11 20:32:04 maya Exp $
+# $NetBSD: Makefile,v 1.54.2.3 2026/12/12 03:05:11 maya Exp $
 
 DISTNAME=	2.4.0
 PKGNAME=	bombadillo-${DISTNAME}
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	net
 MASTER_SITES=	https://tildegit.org/sloum/bombadillo/archive/
 DIST_SUBDIR=	bombadillo

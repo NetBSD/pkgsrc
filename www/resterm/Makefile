@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.52.2.2 2026/11/11 20:32:27 maya Exp $
+# $NetBSD: Makefile,v 1.52.2.3 2026/12/12 03:05:29 maya Exp $
 
 DISTNAME=	resterm-1.8.2
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=unkn0wn-root/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

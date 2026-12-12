@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.41.2.2 2026/11/11 20:32:15 maya Exp $
+# $NetBSD: Makefile,v 1.41.2.3 2026/12/12 03:05:21 maya Exp $
 
 DISTNAME=	oauth2c-1.1.0
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=cloudentity/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

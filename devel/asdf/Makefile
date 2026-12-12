@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.41.2.2 2026/11/11 20:31:54 maya Exp $
+# $NetBSD: Makefile,v 1.41.2.3 2026/12/12 03:05:01 maya Exp $
 
 DISTNAME=		asdf-0.18.0
-PKGREVISION=		18
+PKGREVISION=		19
 CATEGORIES=		devel
 MASTER_SITES=		${MASTER_SITE_GITHUB:=asdf-vm/}
 GITHUB_TAG=		v${PKGVERSION_NOREV}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.30.2.2 2026/11/11 20:31:53 maya Exp $
+# $NetBSD: Makefile,v 1.30.2.3 2026/12/12 03:05:00 maya Exp $
 
 DISTNAME=	mimir-3.2.0
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	databases
 MASTER_SITES=	${MASTER_SITE_GITHUB:=grafana/}
 GITHUB_TAG=	${DISTNAME}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.83.2.2 2026/11/11 20:31:53 maya Exp $
+# $NetBSD: Makefile,v 1.83.2.3 2026/12/12 03:05:00 maya Exp $
 
 DISTNAME=	influxdb-1.8.10
 MASTER_SITES=	${MASTER_SITE_GITHUB:=influxdata/}
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	databases
 GITHUB_PROJECT=	influxdb
 GITHUB_TAG=	v${PKGVERSION_NOREV}

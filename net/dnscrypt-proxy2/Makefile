@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.108.2.2 2026/11/11 20:32:05 maya Exp $
+# $NetBSD: Makefile,v 1.108.2.3 2026/12/12 03:05:12 maya Exp $
 
 PKGNAME=	dnscrypt-proxy2-2.0.45
-PKGREVISION=	64
+PKGREVISION=	65
 DISTNAME=	dnscrypt-proxy-${PKGVERSION_NOREV}
 CATEGORIES=	net security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jedisct1/}

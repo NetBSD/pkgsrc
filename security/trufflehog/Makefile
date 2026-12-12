@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.52.2.2 2026/11/11 20:32:16 maya Exp $
+# $NetBSD: Makefile,v 1.52.2.3 2026/12/12 03:05:21 maya Exp $
 
 DISTNAME=	trufflehog-3.90.5
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=trufflesecurity/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

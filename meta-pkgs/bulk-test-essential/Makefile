@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.40.2.2 2026/11/11 20:32:03 maya Exp $
+# $NetBSD: Makefile,v 1.40.2.3 2026/12/12 03:05:10 maya Exp $
 
 DISTNAME=	bulk-test-essential-20230705
-PKGREVISION=	37
+PKGREVISION=	38
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
 DISTFILES=	# empty

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.85.2.2 2026/11/11 20:31:56 maya Exp $
+# $NetBSD: Makefile,v 1.85.2.3 2026/12/12 03:05:03 maya Exp $
 
 DISTNAME=	goreturns-0.0.20180301
 PKGNAME=	go-${DISTNAME}
-PKGREVISION=	86
+PKGREVISION=	87
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=sqs/}
 GITHUB_PROJECT=	goreturns
