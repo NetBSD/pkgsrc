@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1629 2026/12/11 12:20:04 adam Exp $
+# $NetBSD: Makefile,v 1.1630 2026/12/12 08:51:08 adam Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -1105,6 +1105,7 @@ SUBDIR+=	py-fastjsonschema
 SUBDIR+=	py-feedparser
 SUBDIR+=	py-feedparser-sgmllib
 SUBDIR+=	py-feedparser5
+SUBDIR+=	py-frostwork
 SUBDIR+=	py-ftfy
 SUBDIR+=	py-generateDS
 SUBDIR+=	py-guessit

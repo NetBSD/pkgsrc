@@ -1,0 +1,1 @@
+bin/frostwork-audit @PREFIX@/bin/frostwork-audit-@PYVERSSUFFIX@

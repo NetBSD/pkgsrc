@@ -1,0 +1,11 @@
+Fast HTML extraction for Python and Rust, without a DOM.
+
+Frostwork compiles a set of CSS or XPath selectors and extracts their values in
+one scan of an HTML response. Reuse the schema across Scrapy callbacks,
+web-poet pages or standalone code. Working memory tracks parser state, pending
+matches and returned values, without storing a document tree.
+
+Frostwork supports a focused selector subset, continuously checked against
+Parsel/lxml. Python rejects unsupported selectors before scanning; strict=False
+requests empty columns. There is no parser fallback. Check the compatibility
+contract before migrating code that needs arbitrary tree traversal.
