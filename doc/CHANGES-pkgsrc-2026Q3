@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.16 2026/12/12 03:06:23 maya Exp $
+$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.17 2026/12/13 02:40:33 maya Exp $
 
 Changes to packages and infrastructure on the pkgsrc-2026Q3 branch:
 
@@ -372,3 +372,6 @@ sysutils/xentools420: Security fix
 Pullup ticket #7429 - requested by bsiegert
 lang/go126: Security fix
 lang/go127: Security fix
+
+Pullup ticket #7430 - requested by he
+www/nginx: Security fix
