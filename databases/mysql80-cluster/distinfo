@@ -1,11 +1,11 @@
-$NetBSD: distinfo,v 1.9 2026/11/19 02:18:32 jnemeth Exp $
+$NetBSD: distinfo,v 1.10 2026/12/13 23:43:02 jnemeth Exp $
 
 BLAKE2s (boost_1_77_0.tar.bz2) = 11f9651d7078e67a69a97f46dce3131af1f1b3ba5976c26435cd17a66161cbf1
 SHA512 (boost_1_77_0.tar.bz2) = 39b45c9b60bc5a2a4c669a4463d1272c1e093376b2fb374d7f20a84ea10a3e23bb04b335a735a83a04575731f874d9bff77e89acd947524b3fbbae1b26ae1f2f
 Size (boost_1_77_0.tar.bz2) = 110361537 bytes
-BLAKE2s (mysql-cluster-8.0.50.tar.gz) = 6d2478b799527d5dc20ff70a2adeccd0c7610920b7ddc55c8374a37a91424f8c
-SHA512 (mysql-cluster-8.0.50.tar.gz) = 0f5c5c5b31e6f264f46968dedd83f31f6fecc2cf1c48dc75987f4b9b29756da20c1b86afdc6a0127389690e3495b397ccd46823088e283822528fb76fb9799f9
-Size (mysql-cluster-8.0.50.tar.gz) = 484527146 bytes
+BLAKE2s (mysql-cluster-8.0.51.tar.gz) = ee74168fa74e226e9f2191e4adbb458282e44f5be1660fefa5d3132dc6bec6e4
+SHA512 (mysql-cluster-8.0.51.tar.gz) = 972d4ff2e1de95d2ae24df760fee9e5523532ba33ab321079326d6bb6d18f3d8070114e49970799bb93065578aaec907c322402a3ca8af423b0b3b7cae77c64d
+Size (mysql-cluster-8.0.51.tar.gz) = 484583669 bytes
 SHA1 (patch-CMakeLists.txt) = a248b6793028f094143c57fb629a7b80487b4414
 SHA1 (patch-client_mysqladmin.cc) = 5284dce4df36cc1bdac2749306b163bb066d7742
 SHA1 (patch-cmake_readline.cmake) = 4e902e53b2e2ed83320ad3b3faed250db7933be4

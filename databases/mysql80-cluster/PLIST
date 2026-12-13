@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/11/19 02:18:32 jnemeth Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/13 23:43:02 jnemeth Exp $
 bin/comp_err
 bin/ibd2sdi
 bin/innochecksum
@@ -112,7 +112,7 @@ include/mysql/storage/ndb/ndbapi/ndberror.h
 lib/libmysqlclient.a
 lib/libmysqlclient.so
 lib/libmysqlclient.so.21
-lib/libmysqlclient.so.21.2.50
+lib/libmysqlclient.so.21.2.51
 lib/libmysqlservices.a
 lib/libndbclient.so
 lib/libndbclient.so.6.1.0
