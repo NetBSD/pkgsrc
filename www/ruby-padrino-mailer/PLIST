@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2016/10/19 14:45:26 taca Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/13 15:43:08 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/.document
 ${GEM_LIBDIR}/.gitignore
@@ -38,6 +38,7 @@ ${GEM_LIBDIR}/test/fixtures/views/mailers/partial/_object.erb
 ${GEM_LIBDIR}/test/fixtures/views/mailers/sample/foo.erb
 ${GEM_LIBDIR}/test/helper.rb
 ${GEM_LIBDIR}/test/test_email.rb
+${GEM_LIBDIR}/test/test_mail_message_deprecation.rb
 ${GEM_LIBDIR}/test/test_message.rb
 ${GEM_LIBDIR}/test/test_padrino_mailer.rb
 ${GEM_LIBDIR}/test/test_part.rb

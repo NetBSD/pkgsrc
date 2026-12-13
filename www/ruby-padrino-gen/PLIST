@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.12 2026/11/08 15:10:56 taca Exp $
+@comment $NetBSD: PLIST,v 1.13 2026/12/13 15:43:08 taca Exp $
 bin/padrino-gen${RUBY_SUFFIX}
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/.document
@@ -26,19 +26,16 @@ ${GEM_LIBDIR}/lib/padrino-gen/generators/components/renderers/erb.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/renderers/haml.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/renderers/liquid.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/renderers/slim.rb
-${GEM_LIBDIR}/lib/padrino-gen/generators/components/scripts/dojo.rb
+${GEM_LIBDIR}/lib/padrino-gen/generators/components/scripts/htmx.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/scripts/jquery.rb
-${GEM_LIBDIR}/lib/padrino-gen/generators/components/scripts/mootools.rb
-${GEM_LIBDIR}/lib/padrino-gen/generators/components/scripts/prototype.rb
+${GEM_LIBDIR}/lib/padrino-gen/generators/components/scripts/ujs.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/scripts/vite.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/stylesheets/sass.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/stylesheets/scss.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/stylesheets/tailwind.rb
-${GEM_LIBDIR}/lib/padrino-gen/generators/components/tests/bacon.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/tests/cucumber.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/tests/minitest.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/tests/rspec.rb
-${GEM_LIBDIR}/lib/padrino-gen/generators/components/tests/shoulda.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/components/tests/testunit.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/controller.rb
 ${GEM_LIBDIR}/lib/padrino-gen/generators/helper.rb
@@ -62,6 +59,8 @@ ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/gem/gemspec.tt
 ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/gem/lib/libname.tt
 ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/gem/lib/libname/version.tt
 ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/helper.rb.tt
+${GEM_LIBDIR}/lib/padrino-gen/generators/templates/htmx/LICENSE
+${GEM_LIBDIR}/lib/padrino-gen/generators/templates/htmx/htmx.min.js
 ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/initializer.rb.tt
 ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/mailer.rb.tt
 ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/project_bin.tt
@@ -80,6 +79,7 @@ ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/static/ujs/mootools.js
 ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/static/ujs/prototype.js
 ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/static/ujs/right.js
 ${GEM_LIBDIR}/lib/padrino-gen/generators/templates/task.rb.tt
+${GEM_LIBDIR}/lib/padrino-gen/generators/templates/ujs.js
 ${GEM_LIBDIR}/lib/padrino-gen/padrino-tasks/activerecord.rb
 ${GEM_LIBDIR}/lib/padrino-gen/padrino-tasks/database.rb
 ${GEM_LIBDIR}/lib/padrino-gen/padrino-tasks/mongoid.rb

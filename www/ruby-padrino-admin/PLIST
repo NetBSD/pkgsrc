@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/11/08 15:10:56 taca Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/13 15:43:07 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/.document
 ${GEM_LIBDIR}/.gitignore
@@ -8,6 +8,7 @@ ${GEM_LIBDIR}/README.rdoc
 ${GEM_LIBDIR}/Rakefile
 ${GEM_LIBDIR}/lib/padrino-admin.rb
 ${GEM_LIBDIR}/lib/padrino-admin/access_control.rb
+${GEM_LIBDIR}/lib/padrino-admin/auth.rb
 ${GEM_LIBDIR}/lib/padrino-admin/generators/actions.rb
 ${GEM_LIBDIR}/lib/padrino-admin/generators/admin_app.rb
 ${GEM_LIBDIR}/lib/padrino-admin/generators/admin_page.rb
@@ -115,5 +116,7 @@ ${GEM_LIBDIR}/test/generators/test_admin_page_generator.rb
 ${GEM_LIBDIR}/test/generators/test_admin_rerun_generator.rb
 ${GEM_LIBDIR}/test/helper.rb
 ${GEM_LIBDIR}/test/test_admin_application.rb
+${GEM_LIBDIR}/test/test_auth.rb
+${GEM_LIBDIR}/test/test_generators_loading.rb
 ${GEM_LIBDIR}/test/test_locale.rb
 ${GEM_HOME}/specifications/${GEM_NAME}.gemspec

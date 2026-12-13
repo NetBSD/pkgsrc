@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/12/05 06:40:09 taca Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/13 15:43:07 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/.document
 ${GEM_LIBDIR}/.gitignore
@@ -6,6 +6,7 @@ ${GEM_LIBDIR}/.yardopts
 ${GEM_LIBDIR}/LICENSE.txt
 ${GEM_LIBDIR}/Rakefile
 ${GEM_LIBDIR}/lib/padrino-support.rb
+${GEM_LIBDIR}/lib/padrino-support/colorizer.rb
 ${GEM_LIBDIR}/lib/padrino-support/core_ext/string/colorize.rb
 ${GEM_LIBDIR}/lib/padrino-support/default_inflections.rb
 ${GEM_LIBDIR}/lib/padrino-support/file_set.rb
@@ -32,10 +33,14 @@ ${GEM_LIBDIR}/lib/padrino-support/locale/tr.yml
 ${GEM_LIBDIR}/lib/padrino-support/locale/uk.yml
 ${GEM_LIBDIR}/lib/padrino-support/locale/zh_cn.yml
 ${GEM_LIBDIR}/lib/padrino-support/locale/zh_tw.yml
+${GEM_LIBDIR}/lib/padrino-support/top_level_file_set.rb
 ${GEM_LIBDIR}/lib/padrino-support/utils.rb
 ${GEM_LIBDIR}/padrino-support.gemspec
 ${GEM_LIBDIR}/test/helper.rb
+${GEM_LIBDIR}/test/test_as_version.rb
 ${GEM_LIBDIR}/test/test_colorize.rb
+${GEM_LIBDIR}/test/test_file_set.rb
 ${GEM_LIBDIR}/test/test_inflections.rb
+${GEM_LIBDIR}/test/test_orig_klass_name.rb
 ${GEM_LIBDIR}/test/test_utils.rb
 ${GEM_HOME}/specifications/${GEM_NAME}.gemspec
