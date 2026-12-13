@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.129 2026/12/05 06:03:31 taca Exp $
+$NetBSD: distinfo,v 1.130 2026/12/13 15:36:57 taca Exp $
 
-BLAKE2s (aws-partitions-1.1316.0.gem) = 9415df56685ca1ffe212e3eeeff7b576c94dd36455c11b4c15f0b7f302d812a4
-SHA512 (aws-partitions-1.1316.0.gem) = 9e3c6a20e2dec7a058044e6b92b56bc79086513946f4f3f369005ea5fcc060cfaefdfe8dbbfdf5fdad6f42f695e655d45414eec9e5aaa38518ed07b196022f93
-Size (aws-partitions-1.1316.0.gem) = 84992 bytes
+BLAKE2s (aws-partitions-1.1320.0.gem) = 36e9318611e509788211cc4541c04a40467e32d0a6e43541aa7e307ce5de8d63
+SHA512 (aws-partitions-1.1320.0.gem) = cc09b4c6e0d245e53799fd162910e6d9dd0768a9bd7bd5296aa2bbf91c4e89f3ed058be101010abc9687ad02b32449b2a7532346e8dbeafb66842902f2b186eb
+Size (aws-partitions-1.1320.0.gem) = 84992 bytes
