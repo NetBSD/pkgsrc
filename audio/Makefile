@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.733 2026/12/06 08:04:46 vins Exp $
+# $NetBSD: Makefile,v 1.734 2026/12/13 08:04:51 wiz Exp $
 #
 
 COMMENT=	Audio tools, players, and libraries
@@ -338,6 +338,7 @@ SUBDIR+=	musescore
 SUBDIR+=	musicpd
 SUBDIR+=	nas
 SUBDIR+=	nas-auscope
+SUBDIR+=	navidrome
 SUBDIR+=	ncmpc
 SUBDIR+=	ncmpcpp
 SUBDIR+=	ncspot
