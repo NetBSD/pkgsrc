@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.4 2026/12/12 21:10:00 pin Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/13 09:37:18 pin Exp $
 
 DISTNAME=	weatherman-0.6.0
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=sorinirimies/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
 
-MAINTAINER=	pkgsrc-users@NetBSD.org
+MAINTAINER=	pin@NetBSD.org
 HOMEPAGE=	https://github.com/sorinirimies/weatherman/
 COMMENT=	Desktop and TUI weather app
 LICENSE=	mit
