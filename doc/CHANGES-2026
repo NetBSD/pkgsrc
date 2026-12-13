@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9024 2026/12/13 14:07:00 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9025 2026/12/13 14:16:26 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13309,3 +13309,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated audio/navidrome to 0.65.0nb1 [wiz 2026-12-13]
 	Added comms/openkermit version 11.0.504 [gdt 2026-12-13]
 	Updated comms/openkermit to 11.1.524 [gdt 2026-12-13]
+	Updated comms/kermit to 10.0beta12nb1 [gdt 2026-12-13]
