@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2024/06/15 16:30:53 taca Exp $
+$NetBSD: distinfo,v 1.11 2026/12/13 15:29:05 taca Exp $
 
-BLAKE2s (markaby-0.9.4.gem) = 831cec39bf866c362287b8d2f418f0f416572a49826e8dfb097dea4bc2f3a883
-SHA512 (markaby-0.9.4.gem) = fd3871e4b8f258780662959f329914f231bcff806ffa07b6626d1e66912e80122df1d5ed868a5348de3d8b9f5e6046b454de2bd2917d8285cafbbcafea339ae8
-Size (markaby-0.9.4.gem) = 25600 bytes
+BLAKE2s (markaby-0.9.6.gem) = 25a5c11ff6532da9d3d50a1b99fcae16201317af5935063cddd0815876ec3061
+SHA512 (markaby-0.9.6.gem) = 95916110282b28bd07b915df19842c3da7d1d4957cf70c2dc0a0a9ece640761dc3cbcf0bc55bf795d1f6f73a60c4f3e20ef402406cca9c365ed62e59467a8f95
+Size (markaby-0.9.6.gem) = 28160 bytes

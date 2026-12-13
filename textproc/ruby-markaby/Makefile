@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2024/06/15 16:30:53 taca Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/13 15:29:05 taca Exp $
 
-DISTNAME=	markaby-0.9.4
+DISTNAME=	markaby-0.9.6
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
