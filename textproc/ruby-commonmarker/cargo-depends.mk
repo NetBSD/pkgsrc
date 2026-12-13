@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.9 2026/11/30 15:55:51 taca Exp $
+# $NetBSD: cargo-depends.mk,v 1.10 2026/12/13 15:24:59 taca Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aho-corasick-1.1.4
@@ -13,7 +13,7 @@ CARGO_CRATE_DEPENDS+=	cc-1.2.67
 CARGO_CRATE_DEPENDS+=	cexpr-0.6.0
 CARGO_CRATE_DEPENDS+=	cfg-if-1.0.4
 CARGO_CRATE_DEPENDS+=	clang-sys-1.8.1
-CARGO_CRATE_DEPENDS+=	comrak-1.2.0
+CARGO_CRATE_DEPENDS+=	comrak-1.3.0
 CARGO_CRATE_DEPENDS+=	crc32fast-1.5.0
 CARGO_CRATE_DEPENDS+=	deranged-0.5.8
 CARGO_CRATE_DEPENDS+=	either-1.16.0

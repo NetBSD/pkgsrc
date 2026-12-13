@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.16 2026/11/30 15:55:51 taca Exp $
+$NetBSD: distinfo,v 1.17 2026/12/13 15:24:59 taca Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -39,12 +39,12 @@ Size (cfg-if-1.0.4.crate) = 9360 bytes
 BLAKE2s (clang-sys-1.8.1.crate) = 214b14004732417ef813d486fe0fa6200e5abbfabb1dcda4ce723f6583911648
 SHA512 (clang-sys-1.8.1.crate) = a68c426c20110fddb8bba07d6631517b0528fad45802e5a34a22561d7e6dad82dc5001387019a03f275e9a671b09ee0a06b6e86793c4fb4ec655700bb0f5e125
 Size (clang-sys-1.8.1.crate) = 44009 bytes
-BLAKE2s (commonmarker-3.0.0.gem) = a89a8a69e5d63bc400794a6e377f5531764412dcd100d07cc7c36c71ba83a9c2
-SHA512 (commonmarker-3.0.0.gem) = 97e819134b5f52da86618cd9bdb3f9c5bb8f75c08a504f4d4decdb3ac43344c7cdd606dc025073e53893778682db9993a31ec8c987b17bea34128a351d59b4e2
-Size (commonmarker-3.0.0.gem) = 53760 bytes
-BLAKE2s (comrak-1.2.0.crate) = 062b8ef3a75e7257fb53f0eb991ad4885626125ef4770861027ccae173f9ed94
-SHA512 (comrak-1.2.0.crate) = 95eec7c6cc03ad17cf7abac45788200d3245da78f312f7847e9649e2b9c84dd2b2c79cb0ebbe8708264bc81ad974709fcbc2dd3d2695cd89f45d47742016ee12
-Size (comrak-1.2.0.crate) = 403745 bytes
+BLAKE2s (commonmarker-3.0.1.gem) = d04aff6b639801d3ad47a4a160171acf648adafae47540b063d1e540398f3795
+SHA512 (commonmarker-3.0.1.gem) = 80e340e84f7144f74a80e4e2ed29958eb80e7dc5164e2dd14020374ae5010dffeb296c49412b7416dc978fe6ba0e950df84e72b3f9e0656806c73b0c6ceab686
+Size (commonmarker-3.0.1.gem) = 54272 bytes
+BLAKE2s (comrak-1.3.0.crate) = 8cb5fefbac01d604d041d9c1a375ba1ee35ebf7007763a70059ec4eb13d19ef6
+SHA512 (comrak-1.3.0.crate) = 1d12eb19c081a3d5dc809f615f2e3472f6f2b9449b7adfe7eeed1da62c2adb49608b70421ea2160ceb59ac3ffe264172c7f5ad16fa0f68875969a5a05fb71f39
+Size (comrak-1.3.0.crate) = 434387 bytes
 BLAKE2s (crc32fast-1.5.0.crate) = 6e59f675b6404c35e422facb545e38c3e519f2a1268066914b7111ffc2ed6409
 SHA512 (crc32fast-1.5.0.crate) = 80d473960f004148e14e5fe2f23aa0d1b8c36e96237f49a6765ef713030e8326dbc0250a561afcfc49d8733f5a6d4f9f4677451cc13e2426ffed61f8c00cd81e
 Size (crc32fast-1.5.0.crate) = 40723 bytes
