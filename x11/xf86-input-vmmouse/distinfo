@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2022/10/09 07:41:36 wiz Exp $
+$NetBSD: distinfo,v 1.14 2026/12/13 08:36:12 wiz Exp $
 
-BLAKE2s (xf86-input-vmmouse-13.2.0.tar.xz) = 900e758f5fc0ef0e62a38d55beadd434973f7a3326776de537f98487d157480f
-SHA512 (xf86-input-vmmouse-13.2.0.tar.xz) = 26a01347a679db058abdc7cbd9a363bb4fccd1a727dc18e279d15b8a0dce71f67af5ff54df28b908391da8d2fc311d8c1813f26dcded4e9a2668db7b55ca5687
-Size (xf86-input-vmmouse-13.2.0.tar.xz) = 284684 bytes
+BLAKE2s (xf86-input-vmmouse-13.2.1.tar.xz) = f82467cb3ed4881fb200315be363aa9e016139c476db460d7c82cab5309ba1ba
+SHA512 (xf86-input-vmmouse-13.2.1.tar.xz) = 7419d2682ff70d75ea5f4009fa319533143d03460e717ed3be7aa2932f6d4267e696c3d40c8599da00385ebe70d12bb70238a42e2d85a997397e84c37b193989
+Size (xf86-input-vmmouse-13.2.1.tar.xz) = 298560 bytes
