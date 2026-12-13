@@ -1,0 +1,11 @@
+Open Kermit is home to the continuing development of C-Kermit, a
+communications package.  It has a text UI, a portable scripting
+language (similar in concept to the shell, but with built-in
+screen-scraping automation like expect and built-in file transfer), an
+implementation of the Kermit file transfer protocol protocol, network
+client and server, serial port interface, BBS client, and more.
+Kermit runs on hundreds of platforms, from the long-dead computers of
+the 1970s, pocket calculators of the 1990s, and modern desktop and
+mobile OSs.
+
+This package is a continuation fork of the original Kermit.

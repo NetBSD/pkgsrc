@@ -1,0 +1,4 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/13 13:56:30 gdt Exp $
+bin/kermit
+man/man1/kermit.1
+share/doc/kermit/COPYING.TXT
