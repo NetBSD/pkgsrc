@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.101 2026/12/13 14:15:07 gdt Exp $
+# $NetBSD: Makefile,v 1.102 2026/12/13 14:23:51 gdt Exp $
 
 # https://www.kermitproject.org/ftp/kermit/test/tar/index.html
 # https://www.kermitproject.org/ftp/kermit/test/tar/cku405-beta09.tar.gz
@@ -36,7 +36,7 @@ MAKE_FILE=	makefile
 KFLAGS+=	${BUILDLINK_CPPFLAGS}
 
 LIBS+=		${BUILDLINK_LDADD.termcap}
-LIBS+=		${BUILDLINK_LDFLAGS}
+LIBS+=		${BUILDLINK_LDFLAGS} ${LDFLAGS}
 
 .include "options.mk"
 
