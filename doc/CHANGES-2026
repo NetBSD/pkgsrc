@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9011 2026/12/12 21:10:26 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9012 2026/12/13 08:05:00 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13296,3 +13296,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated editors/emacs31-nox11 to 31.1nb4 [wiz 2026-12-12]
 	Updated net/tailscale to 1.106.5 [ktnb 2026-12-12]
 	Updated misc/weatherman to 0.6.0 [pin 2026-12-12]
+	Added audio/navidrome version 0.65.0 [wiz 2026-12-13]
