@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2026/03/26 11:25:38 ryoon Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/13 18:59:37 adam Exp $
 bin/kyua
 man/man1/kyua-about.1
 man/man1/kyua-config.1
@@ -58,6 +58,10 @@ ${PLIST.tests}tests/kyua/engine/atf_test
 ${PLIST.tests}tests/kyua/engine/config_test
 ${PLIST.tests}tests/kyua/engine/exceptions_test
 ${PLIST.tests}tests/kyua/engine/filters_test
+${PLIST.tests}tests/kyua/engine/googletest_helpers
+${PLIST.tests}tests/kyua/engine/googletest_list_test
+${PLIST.tests}tests/kyua/engine/googletest_result_test
+${PLIST.tests}tests/kyua/engine/googletest_test
 ${PLIST.tests}tests/kyua/engine/kyuafile_test
 ${PLIST.tests}tests/kyua/engine/plain_helpers
 ${PLIST.tests}tests/kyua/engine/plain_test
@@ -121,7 +125,6 @@ ${PLIST.tests}tests/kyua/store/transaction_test
 ${PLIST.tests}tests/kyua/store/write_backend_test
 ${PLIST.tests}tests/kyua/store/write_transaction_test
 ${PLIST.tests}tests/kyua/utils/Kyuafile
-${PLIST.tests}tests/kyua/utils/auto_array_test
 ${PLIST.tests}tests/kyua/utils/cmdline/Kyuafile
 ${PLIST.tests}tests/kyua/utils/cmdline/base_command_test
 ${PLIST.tests}tests/kyua/utils/cmdline/commands_map_test

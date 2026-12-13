@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/03/30 07:52:33 wiz Exp $
+$NetBSD: distinfo,v 1.9 2026/12/13 18:59:37 adam Exp $
 
-BLAKE2s (kyua-0.14.1.tar.gz) = ee34e1f303c67bb2a221a354e2bc72c3efe99fbdfa94db3312cee3697241d7b4
-SHA512 (kyua-0.14.1.tar.gz) = 0829091929548ba3e18fb3306eacf8e381d2b22f3e36245ea7da0a61b3f1cb9a853baa6662929a87bc050934653b7b7b8a109520c8c7294defbf4cc5e3061b90
-Size (kyua-0.14.1.tar.gz) = 996797 bytes
+BLAKE2s (kyua-0.15.2.tar.gz) = d21159d79fee8cc2daa1e543ec71d7303f96a55b401ebdbba47945e749b4e80e
+SHA512 (kyua-0.15.2.tar.gz) = 488c53d812c13475b6fe2dfc97d4dda08518c5a6a431e586e6cc968ae4fed935acf8be45bd0e0d8fb2aaccac105ec0a9c597633d85a184f108e5cb8b45e8e7f1
+Size (kyua-0.15.2.tar.gz) = 1023339 bytes
