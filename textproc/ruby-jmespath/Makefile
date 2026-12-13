@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2022/12/04 15:59:56 taca Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/13 15:26:40 taca Exp $
 
-DISTNAME=	jmespath-1.6.2
+DISTNAME=	jmespath-1.7.0
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

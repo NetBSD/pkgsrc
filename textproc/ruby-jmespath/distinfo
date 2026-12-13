@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2022/12/04 15:59:56 taca Exp $
+$NetBSD: distinfo,v 1.6 2026/12/13 15:26:40 taca Exp $
 
-BLAKE2s (jmespath-1.6.2.gem) = 8ded3593d02c31fa7de3a87ce4c8ee43cd8ac33dc004d0cf52c3fa362fc5389c
-SHA512 (jmespath-1.6.2.gem) = cd95094b00d7b9650d8811e9b7eefe15fcf0286c7a9bd1a7a40eae31a45ec1fb2b86b29901e03200a27743997694eee79fa463de2762044ca76d51f1fa3bd56e
-Size (jmespath-1.6.2.gem) = 20992 bytes
+BLAKE2s (jmespath-1.7.0.gem) = eb32b0626c8f3383c7cec66ade7472221333e9cadfe6e9d89671dc3954908b87
+SHA512 (jmespath-1.7.0.gem) = f2899bcc3935e70337ad2131b9226f7cc14ba3bbbb04e239f01b66c5e89b6eb86e8b48b26428ff9234670e130b9da11f42a37d120f06b87b2bbfd34ebfb68df5
+Size (jmespath-1.7.0.gem) = 23552 bytes
