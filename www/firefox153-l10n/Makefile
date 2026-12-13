@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3.2.6 2026/11/25 14:47:40 maya Exp $
+# $NetBSD: Makefile,v 1.3.2.7 2026/12/13 17:29:50 maya Exp $
 
-FIREFOX_VER=	153.8.0esr
+FIREFOX_VER=	153.9.0esr
 PKGNAME=	firefox153-l10n-${FIREFOX_VER:S/b/beta/:S/esr//}
 DISTNAME=	# empty
 CATEGORIES=	www
