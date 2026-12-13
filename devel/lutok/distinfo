@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2026/09/02 15:24:34 adam Exp $
+$NetBSD: distinfo,v 1.13 2026/12/13 18:56:02 adam Exp $
 
-BLAKE2s (lutok-0.6.3.tar.gz) = d2a917ec6d3ffff13ecf4b548793a928fb053dcc63f939339a175ee858dc5bb1
-SHA512 (lutok-0.6.3.tar.gz) = 04893ccf468462181d2ec050189895565cc4fcd10a55b5d5381ce370519c70645580dbfacc13ff57aa0432236239bd7a7657ad6220f84fc4adfc03fc9e4bf601
-Size (lutok-0.6.3.tar.gz) = 627534 bytes
+BLAKE2s (lutok-0.7.1.tar.gz) = 2ef78d6707c20ea15e82e778e42076d17e2a709a80b483d98f3e5f3975e21c91
+SHA512 (lutok-0.7.1.tar.gz) = 839e0ff79c038bc2dcaa149bace053d645891cd7e287f938c21b9e29927f04e4abb739750724502f010f1a9eb406d109f7158bd8e7b58ce727e234d94fef3928
+Size (lutok-0.7.1.tar.gz) = 526036 bytes

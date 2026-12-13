@@ -1,4 +1,4 @@
-# $NetBSD: options.mk,v 1.1 2025/03/30 08:48:24 wiz Exp $
+# $NetBSD: options.mk,v 1.2 2026/12/13 18:56:02 adam Exp $
 
 PKG_OPTIONS_VAR=	PKG_OPTIONS.lutok
 PKG_SUPPORTED_OPTIONS=	tests
@@ -15,7 +15,7 @@ BUILDLINK_API_DEPENDS.atf+=	atf>=0.21
 .  include "../../devel/atf/buildlink3.mk"
 # detected by configure script, so we can't use TEST_DEPENDS
 # and kyua depends on lutok...
-TOOL_DEPENDS+=	kyua-[0-9]*:../../devel/kyua
+TOOL_DEPENDS+=		kyua>=0:../../devel/kyua
 CONFIGURE_ARGS+=	--enable-atf
 # 97/101 passed (4 failed) as of 0.6.1
 TEST_TARGET=	check
