@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.17 2026/12/13 02:40:33 maya Exp $
+$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.18 2026/12/13 17:30:12 maya Exp $
 
 Changes to packages and infrastructure on the pkgsrc-2026Q3 branch:
 
@@ -375,3 +375,7 @@ lang/go127: Security fix
 
 Pullup ticket #7430 - requested by he
 www/nginx: Security fix
+
+Pullup ticket #7431 - requested by gutteridge
+www/firefox153: Security fix
+www/firefox153-l10n: Security fix
