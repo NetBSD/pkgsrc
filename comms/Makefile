@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.151 2026/12/12 08:35:15 adam Exp $
+# $NetBSD: Makefile,v 1.152 2026/12/13 13:57:20 gdt Exp $
 #
 
 COMMENT=	Telephony and serial communication utilities
@@ -57,6 +57,7 @@ SUBDIR+=	multisync-gui
 SUBDIR+=	obexapp
 SUBDIR+=	obexftp
 SUBDIR+=	op_panel
+SUBDIR+=	openkermit
 SUBDIR+=	openobex
 SUBDIR+=	p5-Asterisk
 SUBDIR+=	p5-Data-AMF
