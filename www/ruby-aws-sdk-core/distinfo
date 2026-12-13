@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.86 2026/12/05 06:06:21 taca Exp $
+$NetBSD: distinfo,v 1.87 2026/12/13 15:37:53 taca Exp $
 
-BLAKE2s (aws-sdk-core-3.274.0.gem) = b9db44deb1a149f0532b7bbff9da39aad3d361c0defd5563484b263aa6812a98
-SHA512 (aws-sdk-core-3.274.0.gem) = 797d58daa1a346db8d225d16bef3b3d49f0b7839647660f544987605799d448f885d68c484ef0331d221590df51b2ea2c2b0b38488fd44dc44304cdf33fa20fb
-Size (aws-sdk-core-3.274.0.gem) = 459776 bytes
+BLAKE2s (aws-sdk-core-3.275.0.gem) = 20de5cb48edb9f14c0522eabb61ae73eb250cc787f82062b468d159bb61c7590
+SHA512 (aws-sdk-core-3.275.0.gem) = 973f29b6265eca6c77f869f48f0a32ac230bbeabc914bc0407552c33b38ee2b946437b74e5d95b09f3ee93e33d6fba4ff3cfd014eb6f28c2f1878c41681bf8f2
+Size (aws-sdk-core-3.275.0.gem) = 461312 bytes
