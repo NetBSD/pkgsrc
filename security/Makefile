@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1041 2026/12/11 16:42:49 leot Exp $
+# $NetBSD: Makefile,v 1.1042 2026/12/13 23:03:10 leot Exp $
 #
 
 COMMENT=	Security and cryptography tools and libraries
@@ -510,6 +510,7 @@ SUBDIR+=	py-certipy
 SUBDIR+=	py-cryptodome
 SUBDIR+=	py-cryptography
 SUBDIR+=	py-cryptography_vectors
+SUBDIR+=	py-cvelib
 SUBDIR+=	py-cybox
 SUBDIR+=	py-cyclonedx-bom
 SUBDIR+=	py-cyclonedx-python-lib
