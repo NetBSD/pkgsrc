@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9032 2026/12/13 15:20:12 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9033 2026/12/13 15:23:39 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13318,3 +13318,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/ruby-metasploit-payloads to 2.0.260 [taca 2026-12-13]
 	Updated security/ruby-net-ssh to 8.3.0 [taca 2026-12-13]
 	Updated security/ruby-net-sftp to 4.2.1 [taca 2026-12-13]
+	Updated textproc/ruby-action_text-trix to 2.1.21 [taca 2026-12-13]
