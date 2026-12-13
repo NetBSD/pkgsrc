@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.24 2026/10/16 19:43:42 adam Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/13 21:32:03 gdt Exp $
 
 DISTNAME=	esptool-5.1.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	comms python
 MASTER_SITES=	${MASTER_SITE_PYPI:=e/esptool/}
 
-MAINTAINER=	gdt@NetBSD.org
+MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/espressif/esptool
 COMMENT=	Firmware tool for ESP8266/ESP32
 LICENSE=	gnu-gpl-v2
