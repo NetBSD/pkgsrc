@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/12/13 13:56:30 gdt Exp $
+$NetBSD: distinfo,v 1.2 2026/12/13 14:06:16 gdt Exp $
 
-BLAKE2s (openkermit-11.0.504/v11.0.504.tar.gz) = f047c37d580e19775ab9225750adfdbe55679fe9437ba637c8022883040a9f48
-SHA512 (openkermit-11.0.504/v11.0.504.tar.gz) = acb3cf9753c35958b0b4277ca6045f7fb7d42d1fca28fa42b78a5a521858c1fbe6a80bfc3c06c8ef798bff32987e2eb85635db7b46c653742fe67ecc41754c9f
-Size (openkermit-11.0.504/v11.0.504.tar.gz) = 3218326 bytes
+BLAKE2s (openkermit-11.1.524/v11.1.524.tar.gz) = 334518a03eabb269fa19b43df814ef2cfcab84dbd372a49860fd18aa98d06d35
+SHA512 (openkermit-11.1.524/v11.1.524.tar.gz) = f95d1761b81864dbb71a950b1fd4fb21321bd05e811682bfa8e2e9fe8c9f616f7e1ba551f27c70b86230aa93ca54eb6efdfa266860366b60be2bb3aaf4a60d61
+Size (openkermit-11.1.524/v11.1.524.tar.gz) = 3644404 bytes

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.1 2026/12/13 13:56:30 gdt Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/13 14:06:16 gdt Exp $
 
 DISTNAME=	ckermit-${PKGVERSION_NOREV}
-PKGNAME=	openkermit-11.0.504
+PKGNAME=	openkermit-11.1.524
 CATEGORIES=	comms
 # \todo Change to ${MASTER_SITE_GITHUB:=OpenKermit/} and adjust.
 MASTER_SITES=	https://github.com/OpenKermit/ckermit/archive/refs/tags/
