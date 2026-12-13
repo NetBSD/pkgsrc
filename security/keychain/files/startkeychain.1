@@ -8,58 +8,75 @@
 .Nd keychain launcher
 .Sh SYNOPSIS
 .Nm
-.Op Fl cdefhq
 .Sh DESCRIPTION
-.Pp
 .Nm
-is a companion script for keychain, designed to automate its usage. The
-script loads all SSH and GPG keys requested by the user, and updates the
-environment by sourcing the generated files found in the
-~/.keychain directory.
-.Sh OPTIONS
- When used interactively, startkeychain accepts a number of options:
-.Bl -tag -width Ds
-.It Fl c
-wipes all existing cached keys/passphrases first.
-.It Fl d
-prints debug info.
-.It Fl e
-ensures that only the specified keys are loaded.
-.It Fl f
-allows keychain to use a forwarded ssh-agent connection.
-.It Fl h
-prints usage.
-.It Fl q
-suppresses routine keychain messages and successful ssh-add reports.
+is a companion script for keychain, designed to automate its usage.
+It must be sourced from a shell startup file, such as
+.Pa ~/.shrc ,
+rather than executed directly.
+The script loads all SSH and GPG keys requested by the user, and
+updates the environment by sourcing the generated files found in
+.Pa ~/.keychain .
+.Pp
+The script loads all SSH and GPG keys requested by the user, and
+updates the current shell environment by sourcing the generated
+files found in ~/.keychain .
+User-specific settings may be provided in an optional
+~/.startkeychainrc configuration file, which is sourced before
+initialization.
 .Sh ENVIRONMENT
 The following environment variables affect the execution of
 .Nm :
 .Bl -tag -width KCHOPTS
 .It Ev KCHOPTS
-This variable takes standard keychain options like "--nocolor" or
-"--noask".  See the keychain manpage for a full list. By default,
-startkeychain will pass `--quiet' to the keychain command line, making
-keychain only print messages in case of warning, error or required
-interactivity.
+This variable takes standard
+.Xr keychain 1
+options.
+See the keychain manual page for a full list.
+If unset or empty, the following options are passed by default:
+.Bd -literal -offset indent
+--immediate --quiet --no-gui
+.Ed
+.Pp
+These options initialize keychain immediately, suppress routine
+messages, and disable graphical passphrase prompts.
+User-defined options override these defaults.
 .It Ev SSHKEYS
-This variable contains the list of keys to be loaded by their file
-names. The keylist has to be space separated. If SSHKEYS is unset,
-startkeychain will attempt to load all user's ssh keys found in ~/.ssh.
-.It Ev GPKEYS
-gpg keys to be loaded by keychain have to be specified by their key ID.
-GPGKEYS defines a single key ID or a space separated list of key IDs. If
-GPGKEYS is unset, startkeychain will not attempt to load any.
+This variable contains a space-separated list of SSH private-key
+filenames to be loaded.
+If unset or empty, startkeychain attempts
+to discover private keys automatically in
+.Pa ~/.ssh .
+Files ending in
+.Pa .pub
+are excluded.
+Recognized private-key headers include OpenSSH, RSA,
+DSA and EC.
+If the
+.Pa ~/.ssh
+directory does not exist, a warning is printed and discovery is
+skipped.
+.It Ev GPGKEYS
+This variable contains a single GPG key ID or a space-separated
+list of key IDs to be loaded.
+If unset or empty, no GPG keys are requested.
 .El
 .Pp
-Defaults may be overridden by either setting these variables on the
-command line, or inside a dedicated ~/.startkeychainrc configuration file.
+Defaults may be overridden by either setting these variables in the
+environment, or inside a dedicated
+.Pa ~/.startkeychainrc
+configuration file.
 An example ~/.startkeychainrc may look as follows:
-
 .Bd -literal -offset indent
 KCHOPTS="--gpg2 --noask --quiet"
 SSHKEYS="user_rsa user_ed25519"
 GPGKEYS="user@netbsd.org"
+.Ed
+.Pp
+If neither SSH nor GPG keys are specified or discovered,
+initialization is aborted with an error.
+If keychain initialization fails, the environment files are not sourced.
 .Sh SEE ALSO
+.Xr gpg-agent 1 ,
 .Xr keychain 1 ,
-.Xr ssh-agent 1 ,
-.Xr gpg-agent 1
+.Xr ssh-agent 1
