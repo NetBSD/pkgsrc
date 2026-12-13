@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28571 2026/12/13 15:50:49 taca Exp $
+$NetBSD: TODO,v 1.28572 2026/12/13 17:58:16 wiz Exp $
 
 Suggested new packages
 ======================
@@ -458,6 +458,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o asapm-3.1
 	o asp2php-2008-08-13
 	o aspell-nb-2.0.10
+	o ast-grep-0.51.4
 	o asymptote-3.01
 	o atril-1.28.4
 	o audacity-4.0.0
@@ -584,6 +585,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o elm-me-2.4.127
 	o elscreen-1.5.3
 	o emerillon-0.1.90
+	o enchant2-2.8.22
 	o endless-sky-0.10.2
 	o enigma-1.30
 	o enlightenment-0.28.0
@@ -666,11 +668,13 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o gdb-18.1
 	o gdb7-7.12
 	o gedit-50
+	o geeqie-3.6
 	o geneweb-7.0.0
 	o gens-2.15.5
 	o gforth-1.0
 	o gfract-0.33
 	o ghc-9.14.1
+	o ghostscript-10.08.1
 	o gif2png-3.0.5
 	o git-cinnabar-0.7.5
 	o gitea-28.0
@@ -716,6 +720,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o gok-2.30.1
 	o golem-0.0.6
 	o goocanvas-2.0.2
+	o gopls-0.25.0
 	o gossip-0.31
 	o gp-autpgrp-1.11
 	o gp-factint-1.6.3
@@ -727,6 +732,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o gprolog-1.5.0 [adds arm64 support]
 	o gps-17.0
 	o grafana-13.4.0 [wip]
+	o grafana-prometheus-datasource-13.4.0
 	o grafx2-2.8.3137
 	o gramps-6.0.6
 	o grantlee-5.0.0
@@ -848,7 +854,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o libgfshare-2.0.0
 	o libgiigic-1.1.2
 	o libgtop-2.40 [blocking update of mate-system-monitor]
-	o libical4-4.0.8
+	o libical4-4.0.9
 	o libisoburn-1.5.4
 	o libisofs-1.5.4
 	o libixp-0.5 [breaks wmii-3.6, wait for compatible version; see also wmii+ixp entry]
@@ -872,6 +878,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o libtrace-4.0.16
 	o libvirt-12.0
 	o libxdg-basedir-1.2.3
+	o libxkbcommon-1.13.3
 	o lilypond-2.26.0
 	o lincvs-2.1.4 [now called CrossVC]
 	o liquidwar-6.0.0.11
@@ -1121,21 +1128,35 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o py-cassa-1.11.0
 	o py-chardet-7.0.1 [we need to decide how to handle https://github.com/chardet/chardet/issues/327]
 	o py-configparser-5.0.0 [drops python-2.x support; pkgsrc only needs this package for python 2.x]
+	o py-curl-7.49.1
 	o py-cutadapt-5.2 [wip]
 	o py-cxfreeze-8.5.3
+	o py-distlib-0.4.5
 	o py-ephem3-3.7.6.0
 	o py-fecon235-6.18.1203
+	o py-filelock-4.5.2
+	o py-google-api-core-2.46.1
+	o py-google-api-python-client-2.204.1
+	o py-google-auth-2.63.5
 	o py-hgview-1.9.0
+	o py-icalendar-7.3.3
+	o py-idna-3.22
 	o py-input-pad-1.4.2
 	o py-omniORBpy-3.7
+	o py-pdf-7.3.1
 	o py-pdf-parser-0.7.4
 	o py-postgresql-5.1.2
+	o py-pspdfutils-3.3.18
+	o py-pylint-4.2.0
+	o py-scikit-build-core-1.2.0
 	o py-simpletal-5.1
+	o py-soupsieve-4.1.5
 	o py-sphinx-9.2.0 [wip; drops Python 3.12 support]
 	o py-sybase-0.37
 	o py-tokyocabinet-0.6
 	o py-torch-2.10
 	o py-uliweb-0.6
+	o py-uv-build-0.13.15
 	o py-wat-0.6.0
 	o py-yubiauth-0.3.10
 	o pythontidy-1.23
@@ -1154,6 +1175,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o razor-qt-0.5.2
 	o rcs-5.10.0
 	o rdp-1.6
+	o re2-20261208
 	o rebar3-3.28.1
 	o regionset-0.2
 	o remind-3.03.06
@@ -1171,6 +1193,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o rp-l2tp-0.4
 	o rp-pppoe-3.11
 	o rpc2-2.14
+	o rspamd-4.3.3
 	o rsyslog-8.2606.0
 	o rt4-4.4.4
 	o rtty-4.0 [at ftp://ftp.isc.org/isc/rtty/]
@@ -1341,6 +1364,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o wmi-11
 	o wordpress-7.2
 	o wordwarvi-1.0.4
+	o wxGTK32-3.4.0
 	o wxRemind-101
 	o x2vnc-1.31
 	o xapian-2.1.0
@@ -1404,6 +1428,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o zookeeper-3.8.5
 	o zopeedit-0.8
 	o zxing-cpp-3.2.1 [wait for 3.2.2, see https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.1]
+	o zxing-cpp-3.2.2
 
 Licenses of packages
 ====================
