@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.19 2026/09/24 04:07:48 taca Exp $
+$NetBSD: distinfo,v 1.20 2026/12/13 15:01:02 taca Exp $
 
-BLAKE2s (google-protobuf-4.36.2.gem) = 153de1f0ee65b2fa2e5c1f44972240b2d3e1bdc3a96d755d1f0f7f6ef0514ce3
-SHA512 (google-protobuf-4.36.2.gem) = 92d8f1ed91ff6df0c8b530086d920c79f67abcc19244bfe08d1b5935fe3c5cf3d2cf33c0c18b4f0f6fafd20396a0866a8b6d705e3d52011ebac4d966de1c4a89
-Size (google-protobuf-4.36.2.gem) = 327680 bytes
+BLAKE2s (google-protobuf-4.37.0.gem) = 71ab98408bdee8973362b81c68dd8bf5b7795a80bd39e9c7ab0e861e32523bda
+SHA512 (google-protobuf-4.37.0.gem) = 11f8d275974f7410d9f548e96cf34fede6016cc8cca0c787b85b69b754b2dc506ebbc6829c120b90860a0e61613ed20bdf56b683ae13b10147fd4446fe6fbddc
+Size (google-protobuf-4.37.0.gem) = 346624 bytes

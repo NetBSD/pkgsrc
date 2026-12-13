@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.6 2026/09/02 16:54:26 taca Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/13 15:01:02 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_EXTSDIR}/gem.build_complete
 ${GEM_EXTSDIR}/google/protobuf_c.${RUBY_DLEXT}
@@ -62,6 +62,7 @@ ${GEM_LIBDIR}/lib/google/protobuf/source_context_pb.rb
 ${GEM_LIBDIR}/lib/google/protobuf/struct_pb.rb
 ${GEM_LIBDIR}/lib/google/protobuf/timestamp_pb.rb
 ${GEM_LIBDIR}/lib/google/protobuf/type_pb.rb
+${GEM_LIBDIR}/lib/google/protobuf/version.rb
 ${GEM_LIBDIR}/lib/google/protobuf/well_known_types.rb
 ${GEM_LIBDIR}/lib/google/protobuf/wrappers_pb.rb
 ${GEM_LIBDIR}/lib/google/protobuf_c.${RUBY_DLEXT}
