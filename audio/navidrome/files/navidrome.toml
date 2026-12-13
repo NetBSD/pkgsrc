@@ -1,0 +1,590 @@
+# Navidrome default configuration
+# Generated from the option descriptions at
+# https://www.navidrome.org/docs/usage/configuration/options/
+# Every option is commented out: uncomment and edit to customize.
+
+# Basic configuration
+
+# Folder where your music library is stored. Can be read-only. This becomes
+# the default library when using multi-library setup
+#MusicFolder="./music"
+
+# Folder to store application data (DB). Defaults to the folder Navidrome is
+# started from.
+#DataFolder="."
+
+# Folder to store cache data (transcoding, images…)
+#CacheFolder="<DataFolder>/cache"
+
+# Log level. Useful for troubleshooting. Possible values: error, warn, info,
+# debug, trace
+#LogLevel="info"
+
+# Path to log file for output. When specified, logs will be written to this
+# file instead of stderr
+#LogFile=Empty (log to stderr)
+
+# Address the server will bind to. Can be an IPv4, IPv6 or a UNIX socket file
+# (unix:/path/to/file)
+#Address=0.0.0.0 and :: (all IPs)
+
+# Base URL to configure Navidrome behind a proxy (examples: /music,
+# https://music.example.com)
+#BaseUrl=Empty
+
+# HTTP port Navidrome will listen to
+#Port=4533
+
+# Controls whether the server will run its Anonymous Data Collection feature
+# to help improve the project.
+#EnableInsightsCollector=false
+
+# Advanced configuration
+
+# Comma-separated list of metadata agents to use for retrieving artist
+# information, biographies, and images. Available agents: lastfm,
+# listenbrainz, and deezer. lastfm is not in the default list, because it
+# needs an API key from a Last.fm Pro account to fetch metadata. The order
+# determines priority - agents are tried in the specified order until one
+# succeeds. Only enabled and configured agents will be used.
+#Agents="deezer,listenbrainz"
+
+# Change how album play count is computed. When set to "normalized", album
+# play count will be divided by the number of album tracks
+#AlbumPlayCountMode="absolute"
+
+# How many login requests can be processed from a single IP during the
+# AuthWindowLength. Set to 0 to disable the limit rater
+#AuthRequestLimit=5
+
+# Window Length for the authentication rate limit
+#AuthWindowLength="20s"
+
+# Enable/disable .m3u playlist auto-import
+#AutoImportPlaylists=true
+
+# Use the client’s transcoding configuration for downloads, if the client does
+# not specify the desired format. If false, the original format will be used,
+# without any transcoding.
+#AutoTranscodeDownload=false
+
+# Set imported playlists as public by default
+#DefaultPlaylistPublicVisibility=false
+
+# Configure the order to look for artist images.
+#ArtistArtPriority="artist.*, album/artist.*, external"
+
+# Configure a centralized folder for artist image lookups. When set and image-
+# folder is included in ArtistArtPriority, Navidrome looks for images in this
+# folder named after the artist’s MusicBrainz ID or name
+#ArtistImageFolder=Empty
+
+# Path to store backups. Set to "" to disable backups. Click here for details
+#Backup.Path="" (disabled)
+
+# Schedule for automatic backups. Use Cron syntax
+#Backup.Schedule="" (disabled)
+
+# Number of backups to keep
+#Backup.Count=0 (disabled)
+
+# Configure the order to look for cover art images. Use special embedded value
+# to get embedded images from the audio files
+#CoverArtPriority="cover.*, folder.*, front.*, embedded, external"
+
+# Set quality percentage for resized cover art images (JPEG and WebP. Does not
+# apply to PNG)
+#CoverArtQuality=75
+
+# Set this to false to completely disable Deezer integration
+#Deezer.Enabled=true
+
+# Comma-separated list of language codes for artist biographies from Deezer,
+# e.g. "pt,en". Navidrome tries them in order and uses the first that returns
+# a result. English is not added automatically; list en last to use it as a
+# fallback
+#Deezer.Language="en"
+
+# Format to transcode to when client requests downsampling (specify maxBitrate
+# without a format)
+#DefaultDownsamplingFormat="opus"
+
+# Sets the default language used by the UI when logging in from a new browser.
+# This value must match one of the file names in the resources/i18n. Ex: for
+# Chinese Simplified it has to be zh-Hans (case sensitive)
+#DefaultLanguage="en"
+
+# Sets the default theme used by the UI when logging in from a new browser.
+# This value must match one of the options in the UI
+#DefaultTheme="Dark"
+
+# Sets the default expiration time for new shares (public links). Accepts
+# durations like “24h” or “45m”.
+#DefaultShareExpiration="8760h" (1 year)
+
+# Sets the default downloadable state for new shares (public links). When
+# enabled, newly created shares will be downloadable by default
+#DefaultDownloadableShare=false
+
+# Sets the default volume used by the UI when logging in from a new browser.
+# This value must be between 0 and 100
+#DefaultUIVolume=100
+
+# Configure the priority order for disc-level cover art sources in multi-disc
+# albums. Uses the same pattern format as CoverArtPriority. The special
+# keyword discsubtitle matches image files whose filenames equal the disc’s
+# subtitle
+#DiscArtPriority="disc*.*, cd*.*, cover.*, folder.*, front.*, discsubtitle, embedded"
+
+# When enabled on Unix-like systems, Navidrome will exit with an error if it
+# detects it’s running as root (UID 0). This validation happens early, before
+# any filesystem operations. This option has no effect on Windows systems
+#EnforceNonRootUser=false
+
+# Enable image pre-caching of new added music
+#EnableArtworkPrecache=true
+
+# Enable artwork upload functionality for playlists, artists, and internet
+# radios via the web UI. Accepted formats: JPEG, PNG, WebP, GIF (max 10 MB).
+# When disabled, only admins can upload artwork
+#EnableArtworkUpload=true
+
+# Maximum allowed image upload size in for artwork uploads
+#MaxImageUploadSize=10MB
+
+# Largest artwork image Navidrome reads, from your files or from external
+# URLs. Navidrome skips larger images. If set below MaxImageUploadSize,
+# Navidrome raises it to that value
+#MaxImageSize=20MB
+
+# Controls whether the player in the UI will animate the album cover
+# (rotation)
+#EnableCoverAnimation=true
+
+# Enable the option in the UI to download music/albums/artists/playlists from
+# the server
+#EnableDownloads=true
+
+# Set this to false to completely disable ALL external integrations, including
+# the anonymous data collection and the nice login background images
+#EnableExternalServices=true
+
+# Enable toggling “Heart”/“Loved” for songs/albums/artists in the UI (maps to
+# “Star”/“Starred” in Subsonic Clients)
+#EnableFavourites=true
+
+# Use Gravatar images as the user profile image. Needs the user’s email to be
+# filled
+#EnableGravatar=false
+
+# Whether or not sensitive information (like tokens and passwords) should be
+# redacted (hidden) in the logs
+#EnableLogRedacting=true
+
+# Allow HTTP/HTTPS URLs in M3U #EXTALBUMARTURL directives for playlist
+# artwork. Local file paths are always accepted regardless of this setting
+#EnableM3UExternalAlbumArt=false
+
+# If set to false, it will return the album CoverArt when a song CoverArt is
+# requested
+#EnableMediaFileCoverArt=true
+
+# Sort names containing numbers in human order (Foo 2 before Foo 10). Off by
+# default because it can slow down large libraries, see #6015
+#EnableNaturalSorting=false
+
+# Enable/disable the Now Playing feature that tracks what songs users are
+# currently listening to. When disabled, the “Now Playing” functionality and
+# admin panel will be unavailable
+#EnableNowPlaying=true
+
+# Enable ReplayGain options in the UI
+#EnableReplayGain=true
+
+# Every 30 minutes, check if the database query statistics are more than 24
+# hours old or were marked stale by a database change, and refresh them with
+# SQLite’s ANALYZE. Navidrome skips the check while a scan runs. Stale
+# statistics can make queries slow on large libraries
+#EnableScheduledDBAnalyze=true
+
+# Enable/disable scrobble history
+#EnableScrobbleHistory=true
+
+# Enable the Sharing feature
+#EnableSharing=true
+
+# Enable 5-star ratings in the UI
+#EnableStarRating=true
+
+# Enables transcoding configuration in the UI
+#EnableTranscodingConfig=false
+
+# Enable regular users to edit their details and change their password
+#EnableUserEditing=true
+
+# Encode resized cover art as WebP instead of JPEG/PNG. Produces smaller
+# images, at the cost of more CPU when resizing. Some older clients may not be
+# able to display WebP images
+#EnableWebPEncoding=false
+
+# Comma separated list of IP CIDRs (or when listening on a UNIX socket the
+# special value @) which are allowed to use reverse proxy authentication.
+# Empty means “deny all”. Click here for details. Note: This option is
+# unnecessary for most reverse proxy setups, only for authenticating reverse
+# proxies.
+#ExtAuth.TrustedSources=Empty
+
+# HTTP header containing the user name from an authenticating proxy. Click
+# here for details.
+#ExtAuth.UserHeader="Remote-User"
+
+# URL to redirect users to after logout when using externalized
+# authentication. Allows completing logout from the external auth provider
+# (SSO, OIDC, etc.)
+#ExtAuth.LogoutURL=Empty
+
+# Path to ffmpeg executable. Use it when Navidrome cannot find it, or you want
+# to use a specific version
+#FFmpegPath=Empty (search in the PATH)
+
+# Send basic info to your own Google Analytics account. Must be in the format
+# UA-XXXXXXXX
+#GATrackingID=Empty (disabled)
+
+# Allows the X-Frame-Options header value to be set with a custom value. Ex:
+# "SAMEORIGIN"
+#HTTPHeaders.FrameOptions="DENY"
+
+# List of ignored articles when sorting/indexing artists
+#IgnoredArticles="The El La Los Las Le Les Os As O A"
+
+# Size of image (art work) cache. Set to "0" to disable cache
+#ImageCacheSize="100MB"
+
+# Space-separated list of entries used to build the artist/folder index (the
+# alphabetical shortcut list). Each entry is normally a single character, but
+# can be a multi-character label (e.g. The) or a group like X-Z(XYZ), which
+# displays as X-Z and links anything starting with X, Y or Z. Anything not
+# covered is placed under #
+#IndexGroups="A B C D E F G H I J K L M N O P Q R S T U V W X-Z(XYZ) [Unknown]([)"
+
+# Backlog limit for inspect request throttling
+#Inspect.BacklogLimit=100
+
+# Backlog timeout for inspect request throttling
+#Inspect.BacklogTimeout="1m"
+
+# Enable/disable inspect endpoints
+#Inspect.Enabled=true
+
+# Maximum concurrent inspect requests
+#Inspect.MaxRequests=1
+
+# Enable the experimental Jellyfin API, so Jellyfin music clients can connect
+# to Navidrome
+#Jellyfin.Enabled=false
+
+# Server name that Jellyfin clients show
+#Jellyfin.ServerName="Navidrome <version>"
+
+# Comma-separated list of usernames that Jellyfin clients can show on their
+# login screen. Anyone who can reach the server can see this list
+#Jellyfin.ExposedPublicUsers=Empty (no users shown)
+
+# Answer Jellyfin client searches on the local network (UDP port 7359), so
+# clients can find the server without a typed address
+#Jellyfin.AutoDiscovery=false
+
+# Let users log in new Jellyfin client devices with a 6-digit code, approved
+# from the web UI or another logged-in client
+#Jellyfin.QuickConnect=true
+
+# How many large list responses Navidrome sends to Jellyfin clients at the
+# same time. Each one holds a database connection until it ends. Extra
+# requests wait
+#Jellyfin.MaxConcurrentStreams=Half the DB connection pool, at least 2
+
+# Enable Jukebox mode (play audio on server’s hardware) Click here for details
+#Jukebox.Enabled=false
+
+# By default, Jukebox mode is only available to Admins. Set this option to
+# false to allow any valid user to control it
+#Jukebox.AdminOnly=true
+
+# List of devices that can be used by the Jukebox. Click here for details
+#Jukebox.Devices=Empty (auto detect)
+
+# Device to use for Jukebox mode, if there are multiple Jukebox.Devices
+# entries. Click here for details
+#Jukebox.Default=Empty (auto detect)
+
+# Set this to false to completely disable Last.fm integration
+#LastFM.Enabled=true
+
+# Last.fm API Key. Starting December 1, 2026, a key from a free Last.fm
+# account can only scrobble. Creating a new key, or using it to fetch
+# metadata, requires Last.fm Pro. See details
+#LastFM.ApiKey=Empty
+
+# Last.fm API Secret
+#LastFM.Secret=Empty
+
+# Comma-separated list of language codes for artist biographies and album
+# descriptions from Last.fm, e.g. "pt,en". Navidrome tries them in order and
+# uses the first that returns a result. English is not added automatically;
+# list en last to use it as a fallback
+#LastFM.Language="en"
+
+# When enabled, only the first artist will be scrobbled for tracks with
+# multiple artists, instead of the display artist or concatenated list
+#LastFM.ScrobbleFirstArtistOnly=false
+
+# Songs at or below this duration are not scrobbled to Last.fm. Set to "0s" to
+# scrobble all songs. Last.fm ignores the scrobble of a song shorter than 30
+# seconds, so Navidrome does not send the duration of these songs to Last.fm
+#LastFM.MinScrobbleDuration="30s"
+
+# Set this to override the default ListenBrainz base URL (useful with self-
+# hosted solutions like Maloja
+#ListenBrainz.BaseURL=https://api.listenbrainz.org/1/
+
+# Set this to false to completely disable ListenBrainz integration
+#ListenBrainz.Enabled=true
+
+# Algorithm used when querying the ListenBrainz Labs similar-artists API for
+# similar artists. Only change this if you know what you are doing
+#ListenBrainz.ArtistAlgorithm="session_based_days_9000_session_300_contribution_5_threshold_15_limit_50_skip_30"
+
+# Algorithm used when querying the ListenBrainz Labs similar-recordings API
+# for similar/top songs. Only change this if you know what you are doing
+#ListenBrainz.TrackAlgorithm="session_based_days_9000_session_300_contribution_5_threshold_15_limit_50_skip_30"
+
+# Controls the order and sources for fetching lyrics. Comma-separated list of
+# sources checked in order: embedded (from tags), file extensions like .lrc,
+# .txt, or any custom extension. Navidrome will search for lyrics files with
+# the same name as the audio file but with the specified extension.
+#LyricsPriority=".ttml,.yaml,.yml,.elrc,.lrc,.srt,.txt,embedded"
+
+# Set the maximum number of playlists shown in the UI’s sidebar. Note that a
+# very large number can cause UI performance issues.
+#MaxSidebarPlaylists=100
+
+# Minimum similarity score (0-100) for the fuzzy matcher when looking up
+# similar songs. Higher values require closer matches
+#Matcher.FuzzyThreshold=85
+
+# Bias the fuzzy matcher toward starred and highly-rated tracks when scoring
+# similar songs
+#Matcher.PreferStarred=true
+
+# Path to mpv executable. Used for Jukebox mode
+#MPVPath=Empty (search in PATH)
+
+# Cmd template used to construct the call of the mpv executable. Used for
+# Jukebox mode
+#MPVCmdTemplate=mpv --audio-device=%d --no-audio-display %f --input-ipc-server=%s
+
+# Passphrase used to encrypt passwords in the DB. Click here for details
+#PasswordEncryptionKey=-
+
+# Set the tag(s) to use as the Album ID. Click here for details
+#PID.Album=musicbrainz_albumid|albumartistid,album,albumversion
+
+# Set the tag(s) to use as the Track ID. Click here for details
+#PID.Track=musicbrainz_trackid|albumid,discnumber,tracknumber,title
+
+# Limit where to search for and import playlists from. Can be a list of
+# folders/globs (separated by : (or ; on Windows). Paths MUST be relative to
+# MusicFolder
+#PlaylistsPath=Empty (meaning any playlist files in your library will be imported)
+
+# Enable the plugin system
+#Plugins.Enabled=true
+
+# Folder where your plugins are stored. Place your .ndp files in here
+#Plugins.Folder="<DataFolder>/plugins"
+
+# Automatically detect when .ndp files in Plugins.Folder are updated and
+# reload plugins immediately
+#Plugins.AutoReload=false
+
+# Log level. Useful for troubleshooting. Possible values: error, warn, info,
+# debug, trace
+#Plugins.LogLevel=LogLevel (LogLevel of your Navidrome instance)
+
+# Size of the plugin compilation cache
+#Plugins.CacheSize="200MB"
+
+# Upper limit for the run time of one plugin task. Each plugin declares its
+# own limit, and Navidrome uses this value if the plugin limit is higher
+#Plugins.MaxTaskDuration="1h"
+
+# Use Sort_* tags to sort columns in the UI.
+#PreferSortTags=false
+
+# Enable extra endpoint with Prometheus metrics.
+#Prometheus.Enabled=false
+
+# Custom path for Prometheus metrics. Useful for blocking unauthorized metrics
+# requests.
+#Prometheus.MetricsPath="/metrics"
+
+# Enables Basic Auth protection for Prometheus endpoint. User will be
+# navidrome. Leave empty to disable Basic Auth protection.
+#Prometheus.Password=Empty (no password/authentication)
+
+# Which date sets the “Recently Added” order of albums and songs, and the
+# created date in the Subsonic and Jellyfin APIs. Possible values: "scan"
+# (when Navidrome first found the files), "birth" (the creation time of the
+# files) and "modtime" (the modification time of the files)
+#RecentlyAddedBy="scan"
+
+# Enable/disable the scanner. Set to false to disable automatic scanning of
+# the music library.
+#Scanner.Enabled=true
+
+# Schedule for automatic scans. Use Cron syntax
+#Scanner.Schedule=0 (disabled)
+
+# Time to wait after a file change is detected before starting a scan. Useful
+# to avoid scanning incomplete files. Set it to 0 to disable the watcher
+#Scanner.WatcherWait="5s"
+
+# Enable/disable scanning the music library on startup. Set to false to
+# disable
+#Scanner.ScanOnStartup=true
+
+# Character string used to join multiple artists in display. Change this if
+# you prefer a different separator between artist names
+#Scanner.ArtistJoiner=" • "
+
+# Comma-separated list of artist names that must never be split by the artist
+# tag separators. Use this to protect names that legitimately contain a
+# separator character (e.g. AC/DC)
+#Scanner.ArtistSplitExceptions=Empty
+
+# Whether to follow symbolic links when scanning directories. When enabled,
+# the scanner will traverse symlinked directories and include their contents
+# in the library. When disabled, symlinked directories are ignored during
+# scanning
+#Scanner.FollowSymlinks=true
+
+# Whether to ignore folders whose name starts with a dot (e.g. .stfolder) when
+# scanning. Set to false to index dot-prefixed folders
+#Scanner.IgnoreDotFolders=true
+
+# Controls when missing files, albums, and artists are purged from the
+# database during scans. Possible values: "never" (default, just mark as
+# missing), "always" (purge after every scan), "full" (purge only after a full
+# scan).
+#Scanner.PurgeMissing="never"
+
+# Skip folders that contain a .nomedia file, and all their subfolders. After
+# you add or remove a .nomedia file, start a scan manually
+#Scanner.RespectNoMedia=false
+
+# Select the search backend. fts uses FTS5 full-text search with BM25 ranking.
+# legacy uses the previous search implementation
+#Search.Backend="fts"
+
+# Match query strings anywhere in searchable fields, not only in word
+# boundaries. Useful for languages where words are not space separated
+#Search.FullString=false
+
+# How long Navidrome will wait before closing web ui idle sessions
+#SessionTimeout="48h"
+
+# Base URL for shared links. Useful when your server address is not a public
+# (ex: when using Tailscale). See discussion here
+#ShareURL=Empty (use server address)
+
+# How often to refresh Smart Playlists. Check the smart playlists docs
+#SmartPlaylistRefreshDelay="5s"
+
+# Append the subtitle tag to the song title in all Subsonic API responses
+#Subsonic.AppendSubtitle=true
+
+# When Subsonic clients request artist’s albums, include albums where the
+# artist participates (ex: Various Artists compilations)
+#Subsonic.ArtistParticipations=false
+
+# Append album version/edition information to album names in Subsonic API
+# responses (e.g., “Album Name (Deluxe Edition)”)
+#Subsonic.AppendAlbumVersion=true
+
+# Set to true to report the real path of the music files in the API. Can be
+# customized individually for each client/player. This can be a security risk,
+# so it is disabled by default
+#Subsonic.DefaultReportRealPath=false
+
+# Controls whether the averageRating attribute is included in Subsonic API
+# responses. When disabled, the average rating across all users is not exposed
+# in API responses, though it is still calculated internally. Set to false to
+# hide other users’ rating data
+#Subsonic.EnableAverageRating=true
+
+# List of clients that does not work with the new OpenSubsonic API
+# improvements.
+#Subsonic.LegacyClients="DSub"
+
+# List of clients that should receive a minimal response for songs and
+# playlists, containing only the bare minimum fields (id, title, etc). Useful
+# for clients that get confused by the extra metadata
+#Subsonic.MinimalClients="SubMusic"
+
+# Configure custom tags to be imported from your music files. Click here for
+# details
+#Tags=Empty
+
+# Path for the TLS certificate file, which should include the signature chain
+# if any
+#TLSCert=Empty (disable TLS)
+
+# Path for the TLS key file
+#TLSKey=Empty (disable TLS)
+
+# Stop the underlying ffmpeg process as soon as a client disconnects mid-
+# stream (e.g. when the user skips, stops, or closes playback). Disabled by
+# default so that an in-progress transcode runs to completion even after the
+# client disconnects: the finished file is stored in the transcoding cache and
+# served instantly the next time it is requested. Enable this to free CPU
+# immediately on disconnect, at the cost of discarding that partially-
+# transcoded work
+#Transcoding.EnableCancellation=false
+
+# Maximum number of concurrent transcodes server-wide. Set to 0 for unlimited.
+# Helps prevent an ffmpeg-based denial of service
+#Transcoding.MaxConcurrent=0 (unlimited)
+
+# Maximum number of concurrent transcodes per user. Set to 0 for unlimited
+#Transcoding.MaxConcurrentPerUser=0 (unlimited)
+
+# Size of transcoding cache. Set to "0" to disable cache
+#TranscodingCacheSize="100MB"
+
+# Show the remixers after the track artists in the Artist column of the web
+# UI. Set to false to show only the track artists. The remixers are still
+# shown in Get Info and returned by the APIs
+#UIAppendRemixers=true
+
+# Size (in pixels) of the cover art images requested by the web UI. Larger
+# values look sharper on high-DPI displays, but use more bandwidth and cache
+# space. Values are clamped to the range 200-1200
+#UICoverArtSize=300
+
+# Change background image used in the Login page
+#UILoginBackgroundUrl=random music image from this Unsplash.com collection
+
+# How often the web UI reports playback progress to the server (used by the
+# Now Playing feature and the playbackReport OpenSubsonic extension)
+#UIPlaybackReportInterval="1m"
+
+# Debounce delay in milliseconds for the search input in the UI. Higher values
+# reduce search requests while typing
+#UISearchDebounceMs=200
+
+# Add a welcome message to the login screen
+#UIWelcomeMessage=Empty
+
+# Set file permissions for Unix Socket File.
+#UnixSocketPerm="0660"
