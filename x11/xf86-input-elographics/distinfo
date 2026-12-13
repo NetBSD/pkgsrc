@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2024/02/28 07:22:07 wiz Exp $
+$NetBSD: distinfo,v 1.8 2026/12/13 08:17:25 wiz Exp $
 
-BLAKE2s (xf86-input-elographics-1.4.4.tar.xz) = 202595da8dd97b4ac59e14739b2278c6f0683e821a31b8759ba1d8a8e47e4f48
-SHA512 (xf86-input-elographics-1.4.4.tar.xz) = 6e3d43d020a0805aca626b1f86027f5b76abf1c7aa8c062715e81dc35d3ac61a079c0f9d8c36a74babafdd64b81bebf453e1d11bfda07d436538b7664aa23ae6
-Size (xf86-input-elographics-1.4.4.tar.xz) = 262488 bytes
+BLAKE2s (xf86-input-elographics-1.5.0.tar.xz) = f15861ee7d173f8a761aea989f51a3917fecf8b58b9494e23adcfbce9886a3bc
+SHA512 (xf86-input-elographics-1.5.0.tar.xz) = 6d0be1d18f40cd3cca5ec16051425cf51cc7026f31874e3ab03e1ac71a0c6ca38a832e9e36806539e3ccf728e61bd8c07343adf6bd09463eaec6c6d36f3a108c
+Size (xf86-input-elographics-1.5.0.tar.xz) = 275916 bytes
