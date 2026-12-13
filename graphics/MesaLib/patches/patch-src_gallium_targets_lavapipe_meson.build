@@ -1,0 +1,15 @@
+$NetBSD: patch-src_gallium_targets_lavapipe_meson.build,v 1.1 2026/12/13 16:56:59 khorben Exp $
+
+Register the missing dependencies for libvulkan_lvp.so.
+
+--- src/gallium/targets/lavapipe/meson.build.orig	2026-12-13 16:46:06.997406257 +0000
++++ src/gallium/targets/lavapipe/meson.build
+@@ -14,7 +14,7 @@ libvulkan_lvp = shared_library(
+   link_with : [libpipe_loader_static, libgallium, libwsw, libswdri, libws_null, libswkmsdri ],
+   gnu_symbol_visibility : 'hidden',
+   link_args : [ld_args_bsymbolic, ld_args_gc_sections],
+-  dependencies : driver_swrast,
++  dependencies : [ driver_swrast, vulkan_wsi_deps ],
+   name_prefix : host_machine.system() == 'windows' ? '' : 'lib',
+   install : true,
+ )
