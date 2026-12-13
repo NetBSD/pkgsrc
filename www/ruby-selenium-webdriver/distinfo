@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.51 2026/12/05 06:47:36 taca Exp $
+$NetBSD: distinfo,v 1.52 2026/12/13 15:49:33 taca Exp $
 
-BLAKE2s (selenium-webdriver-4.54.0.gem) = 4bc7714c0d1cfa5d94366e40e44e7c9e2c8f5b3a5196b82104e6c5224c9c3490
-SHA512 (selenium-webdriver-4.54.0.gem) = 7ba0b3786bd4cb8f711da7f2c22eb1546273bcea8af0cc1aed93cbf53a51fefddd55d94f5e8c1b6213e05ef093281b8f7c1220876290f607b5f491bb412709ce
-Size (selenium-webdriver-4.54.0.gem) = 11188736 bytes
+BLAKE2s (selenium-webdriver-4.55.0.gem) = 025869bc64f804f0d86a5e95f4136e2792551ce6905b14e01c05109e762ee992
+SHA512 (selenium-webdriver-4.55.0.gem) = efd4aad4d321205c1c72a0b44a18d4aea3789736108a2932f4ae41c29c85401962a118b50c92b2aab7d2e34eb7e15ab10e1a150e1f1315478b4f40144a5387d5
+Size (selenium-webdriver-4.55.0.gem) = 11198976 bytes

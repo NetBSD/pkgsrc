@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.28 2026/12/05 06:47:36 taca Exp $
+@comment $NetBSD: PLIST,v 1.29 2026/12/13 15:49:33 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/CHANGES
 ${GEM_LIBDIR}/Gemfile
@@ -22,6 +22,7 @@ ${GEM_LIBDIR}/lib/selenium/webdriver/atoms/mutationListener.js
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/browser.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/browsing_context.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/bidi/context_tree.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/dispatcher.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/dispatcher/listener.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/dispatcher/ordered_listener.rb
@@ -42,6 +43,7 @@ ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/protocol/browser.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/protocol/browsing_context.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/protocol/digital_credentials.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/protocol/domain.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/bidi/protocol/domains.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/protocol/emulation.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/protocol/error_code.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/bidi/protocol/input.rb
@@ -130,13 +132,19 @@ ${GEM_LIBDIR}/lib/selenium/webdriver/common/interactions/typing_interaction.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/interactions/wheel_actions.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/interactions/wheel_input.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/keys.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/common/listener_errors.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/local_driver.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/log_entry.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/logger.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/logs.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/manager.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/navigation.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/common/navigation/document.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/common/navigation/tracker.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/network.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/common/network/authentication_challenge.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/common/network/handler_registry.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/common/network/url_patterns.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/options.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/platform.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/common/port_prober.rb
@@ -190,11 +198,13 @@ ${GEM_LIBDIR}/lib/selenium/webdriver/ie/features.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/ie/options.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/ie/service.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/remote.rb
-${GEM_LIBDIR}/lib/selenium/webdriver/remote/bidi_bridge.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/remote/bidi_commands.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/remote/bidi_connection.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/remote/bridge.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/remote/bridge/commands.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/remote/bridge/locator_converter.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/remote/capabilities.rb
+${GEM_LIBDIR}/lib/selenium/webdriver/remote/deferred_page_load.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/remote/driver.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/remote/features.rb
 ${GEM_LIBDIR}/lib/selenium/webdriver/remote/http/common.rb

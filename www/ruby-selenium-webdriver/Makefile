@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.59 2026/12/05 06:47:36 taca Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/13 15:49:33 taca Exp $
 
-DISTNAME=	selenium-webdriver-4.54.0
+DISTNAME=	selenium-webdriver-4.55.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
