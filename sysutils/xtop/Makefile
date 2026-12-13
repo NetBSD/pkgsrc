@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/10/05 10:22:46 pin Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/13 09:38:00 pin Exp $
 
-DISTNAME=	xtop-0.4.0
+DISTNAME=	xtop-0.4.7
 CATEGORIES=	sysutils
 MASTER_SITES=	https://static.crates.io/crates/xtop/
 EXTRACT_SUFX=	.crate
