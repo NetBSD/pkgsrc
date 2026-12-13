@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/11/05 15:14:09 taca Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/13 15:20:02 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/CHANGES.txt
 ${GEM_LIBDIR}/LICENSE.txt
@@ -21,6 +21,7 @@ ${GEM_LIBDIR}/lib/net/sftp/protocol/03/base.rb
 ${GEM_LIBDIR}/lib/net/sftp/protocol/04/attributes.rb
 ${GEM_LIBDIR}/lib/net/sftp/protocol/04/base.rb
 ${GEM_LIBDIR}/lib/net/sftp/protocol/04/name.rb
+${GEM_LIBDIR}/lib/net/sftp/protocol/05/attributes.rb
 ${GEM_LIBDIR}/lib/net/sftp/protocol/05/base.rb
 ${GEM_LIBDIR}/lib/net/sftp/protocol/06/attributes.rb
 ${GEM_LIBDIR}/lib/net/sftp/protocol/06/base.rb
