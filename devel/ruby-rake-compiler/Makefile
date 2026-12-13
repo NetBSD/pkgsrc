@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/11/04 14:48:52 taca Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/13 15:06:41 taca Exp $
 
-DISTNAME=	rake-compiler-1.3.3
+DISTNAME=	rake-compiler-1.3.4
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
