@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.7 2026/11/27 08:36:49 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.8 2026/12/13 09:39:59 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	allocator-api2-0.2.21
