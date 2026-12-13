@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9016 2026/12/13 08:36:21 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9017 2026/12/13 08:41:05 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13301,3 +13301,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated x11/xf86-input-keyboard to 2.1.1 [wiz 2026-12-13]
 	Updated x11/xf86-input-mouse to 2.0.1 [wiz 2026-12-13]
 	Updated x11/xf86-input-vmmouse to 13.2.1 [wiz 2026-12-13]
+	Updated x11/xf86-input-void to 1.4.3nb2 [wiz 2026-12-13]
