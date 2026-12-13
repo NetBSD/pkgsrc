@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.70 2026/12/05 03:10:06 taca Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/13 15:14:54 taca Exp $
 
-DISTNAME=	metasploit-payloads-2.0.259
+DISTNAME=	metasploit-payloads-2.0.260
 CATEGORIES=	security
 
 MAINTAINER=	minskim@NetBSD.org
