@@ -1,6 +1,6 @@
 #!@RCD_SCRIPTS_SHELL@
 #
-# $NetBSD: navidrome.sh,v 1.1 2026/12/13 08:00:55 wiz Exp $
+# $NetBSD: navidrome.sh,v 1.2 2026/12/13 10:26:30 wiz Exp $
 #
 # PROVIDE: navidrome
 # REQUIRE: DAEMON
@@ -18,19 +18,30 @@ fi
 
 name="navidrome"
 rcvar=$name
-navidrome_user="@NAVIDROME_USER@"
-navidrome_group="@NAVIDROME_GROUP@"
 navidrome_home="@DATADIR@"
-pidfile="@VARBASE@/run/${name}.pid"
-command="@PREFIX@/bin/navidrome"
-command_args="-c @PKG_SYSCONFDIR@/navidrome.toml --datafolder ${navidrome_home} --logfile @LOGDIR@/navidrome.log"
+pidfile="${navidrome_home}/${name}.pid"
+command="@PREFIX@/sbin/daemonize"
+procname="@PREFIX@/bin/${name}"
+proc_args="-c @PKG_SYSCONFDIR@/navidrome.toml --datafolder ${navidrome_home} --logfile @LOGDIR@/navidrome.log"
 start_precmd="navidrome_precmd"
+command_args="${command_args} -p ${pidfile}"
+command_args="${command_args} -o @LOGDIR@/stdout.log"
+command_args="${command_args} -e @LOGDIR@/stderr.log"
+command_args="${command_args} -u @NAVIDROME_USER@"
+command_args="${command_args} -E HOME=${navidrome_home}"
+command_args="${command_args} ${procname} ${proc_args}"
 
 navidrome_precmd() {
-	if [ ! -r "${pidfile}" ]; then
-		touch "${pidfile}"
-		chown "${navidrome_user}:${navidrome_group}" "${pidfile}"
-		chmod 644 "${pidfile}"
+	if [ ! -d @LOGDIR@ ]; then
+		@MKDIR@ @LOGDIR@
+		@CHMOD@ 0750 @LOGDIR@
+		@CHOWN@ @NAVIDROME_USER@:@NAVIDROME_GROUP@ @LOGDIR@
+	fi
+	if [ -f @LOGDIR@/stdout.log ]; then
+		@CHOWN@ @NAVIDROME_USER@:@NAVIDROME_GROUP@ @LOGDIR@/stdout.log
+	fi
+	if [ -f @LOGDIR@/stderr.log ]; then
+		@CHOWN@ @NAVIDROME_USER@:@NAVIDROME_GROUP@ @LOGDIR@/stderr.log
 	fi
 }
 
