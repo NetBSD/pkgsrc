@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.36 2024/11/14 22:17:13 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/13 08:27:14 wiz Exp $
 
-DISTNAME=	xf86-input-keyboard-2.1.0
+DISTNAME=	xf86-input-keyboard-2.1.1
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_XORG:=driver/}
 EXTRACT_SUFX=	.tar.xz
@@ -10,16 +10,13 @@ HOMEPAGE=	https://xorg.freedesktop.org/
 COMMENT=	Modular Xorg keyboard driver
 LICENSE=	mit
 
-USE_LIBTOOL=	YES
-GNU_CONFIGURE=	YES
-USE_TOOLS+=	gmake pkg-config
+USE_TOOLS+=	pkg-config
 
-RELRO_SUPPORTED=	partial
+#RELRO_SUPPORTED=	partial
 
 NOT_FOR_PLATFORM=	Linux-*
 
-CONFIGURE_ENV.SunOS+=	DRIVER_MAN_SUFFIX=4
-
+.include "../../devel/meson/build.mk"
 X11_DRV_NAME=	keyboard
 .include "../../meta-pkgs/modular-xorg/avoid-duplicate.mk"
 .include "../../x11/libxkbfile/buildlink3.mk"

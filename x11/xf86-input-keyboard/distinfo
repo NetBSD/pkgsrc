@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.21 2025/04/22 15:45:04 nia Exp $
+$NetBSD: distinfo,v 1.22 2026/12/13 08:27:14 wiz Exp $
 
-BLAKE2s (xf86-input-keyboard-2.1.0.tar.xz) = 06aa9eabce2b1d22ad3bafc34643bffd44f1c560a2fa95dca503194980b53219
-SHA512 (xf86-input-keyboard-2.1.0.tar.xz) = 635eac7514675370fa383d462676147442b42492c9ecc8d26bfebfb54dc9d7dc21ebeb98035d342aedc600406e26badf131432b2a845812eda9da6d1abcd4278
-Size (xf86-input-keyboard-2.1.0.tar.xz) = 298088 bytes
+BLAKE2s (xf86-input-keyboard-2.1.1.tar.xz) = b6165229b55f68442204bdd695845e6ee88aa549d12c32ffa13642d0cad72c30
+SHA512 (xf86-input-keyboard-2.1.1.tar.xz) = 193aee3c35bf56ef6fe05800823229e187e655568a550bfcb2405b55e23009975a56b7c4511c66c6f241a73e4516c2bb8ed37caf5f63477129bf6d3bdce50cb1
+Size (xf86-input-keyboard-2.1.1.tar.xz) = 309100 bytes
 SHA1 (patch-src_sun__kbd.c) = 616d90bb40aedb37c89fafd2f01ea7070c22bbc4
