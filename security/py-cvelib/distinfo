@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/13 23:02:11 leot Exp $
+
+BLAKE2s (cvelib-1.8.0.tar.gz) = 1f1c59ed7b7c8d4fb3bf5f0d5bfaea87908cd1edf06888d02d1cef674aa84ae4
+SHA512 (cvelib-1.8.0.tar.gz) = 3e32e7bf29b6a49fa52b2b3cf962a0def85716e09e42833ccfcd6f7904ede7ce67b106315f9ef122d879b21c7377e833b1a2dcc254a4bde81c7e84a41f878cd9
+Size (cvelib-1.8.0.tar.gz) = 82250 bytes

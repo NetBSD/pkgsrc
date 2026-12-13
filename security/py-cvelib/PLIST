@@ -1,0 +1,24 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/13 23:02:10 leot Exp $
+bin/cve-${PYVERSSUFFIX}
+${PYSITELIB}/${WHEEL_INFODIR}/METADATA
+${PYSITELIB}/${WHEEL_INFODIR}/RECORD
+${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
+${PYSITELIB}/${WHEEL_INFODIR}/entry_points.txt
+${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
+${PYSITELIB}/cvelib/__init__.py
+${PYSITELIB}/cvelib/__init__.pyc
+${PYSITELIB}/cvelib/__init__.pyo
+${PYSITELIB}/cvelib/cli.py
+${PYSITELIB}/cvelib/cli.pyc
+${PYSITELIB}/cvelib/cli.pyo
+${PYSITELIB}/cvelib/cve_api.py
+${PYSITELIB}/cvelib/cve_api.pyc
+${PYSITELIB}/cvelib/cve_api.pyo
+${PYSITELIB}/cvelib/schemas/CVE_JSON_adpContainer_5.1.1.json
+${PYSITELIB}/cvelib/schemas/CVE_JSON_bundled_5.1.1.json
+${PYSITELIB}/cvelib/schemas/CVE_JSON_cnaPublishedContainer_5.1.1.json
+${PYSITELIB}/cvelib/schemas/CVE_JSON_cnaRejectedContainer_5.1.1.json
+${PYSITELIB}/cvelib/schemas/README.md
+${PYSITELIB}/cvelib/schemas/extract_container_schemas.py
+${PYSITELIB}/cvelib/schemas/extract_container_schemas.pyc
+${PYSITELIB}/cvelib/schemas/extract_container_schemas.pyo
