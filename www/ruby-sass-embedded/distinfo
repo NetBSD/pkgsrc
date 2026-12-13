@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.18 2026/12/05 06:45:22 taca Exp $
+$NetBSD: distinfo,v 1.19 2026/12/13 15:47:34 taca Exp $
 
-BLAKE2s (sass-embedded-1.108.2.gem) = 15aa263c5cd356d87b213cea185d3981f0f3ff7c546c3b611ea67c0753599690
-SHA512 (sass-embedded-1.108.2.gem) = b227e7626ba5458d6f75a0a5ef7a185d0b5b9da6a2b78bbe86c4fe8782c013a24be4dda93709f68cf8e83d8a84959052548a11c8a3ce112519d5ac9eaf3d6725
-Size (sass-embedded-1.108.2.gem) = 1068032 bytes
+BLAKE2s (sass-embedded-1.109.0.gem) = 5329a0405f44fea8a068e0af2677454ca57d9fe102262698a06cec369aa8c9d0
+SHA512 (sass-embedded-1.109.0.gem) = 8135f5e1c9ec2fb9959b67142d734618b49589faa97ef0d7a94b45fbe69b8315c16f7e5e5a3c60af8e75adcad929e08beddf23a3e63f5923bb1f92b45875a2d9
+Size (sass-embedded-1.109.0.gem) = 1071104 bytes
 SHA1 (patch-ext_sass_Rakefile) = 2dc42285621d7929f8e7465afddc87895d84488d
