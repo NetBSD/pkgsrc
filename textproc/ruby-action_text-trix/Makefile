@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.1 2026/11/08 16:20:52 taca Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/13 15:23:26 taca Exp $
 
-DISTNAME=	action_text-trix-2.1.19
+DISTNAME=	action_text-trix-2.1.21
 CATEGORIES=	textproc devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

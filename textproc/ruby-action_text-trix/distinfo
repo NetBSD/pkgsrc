@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/11/08 16:20:52 taca Exp $
+$NetBSD: distinfo,v 1.2 2026/12/13 15:23:26 taca Exp $
 
-BLAKE2s (action_text-trix-2.1.19.gem) = 14efa5cb50fb6ff6ff86f78c1f489e71a7eaa93f6a790284d3e20d7fcf8ac68e
-SHA512 (action_text-trix-2.1.19.gem) = 8b6979deb609cc477ca5110bee941eb016afc9cd2d41e0692fdcbcdb950df965adacb79620997d2e30846cf269b4ca8d59f7d4857166d046782ea8f634e1062b
-Size (action_text-trix-2.1.19.gem) = 112128 bytes
+BLAKE2s (action_text-trix-2.1.21.gem) = 0f1af1a84f369c99efc6b92fd76a742a60051c26948053c49f95925b4f193e2e
+SHA512 (action_text-trix-2.1.21.gem) = 61e1245e2f5ed95c4d7bb89a04cf911f8584435c19adb42d42e8e6afc56c2ecf32b6a489f8248b3e1fc6d41ba62759f8e99ea912ceed616617a2c0ab62a0b7ba
+Size (action_text-trix-2.1.21.gem) = 120832 bytes
