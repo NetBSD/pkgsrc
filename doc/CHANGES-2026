@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9044 2026/12/13 18:59:59 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9045 2026/12/13 19:09:01 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13339,3 +13339,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/atf to 0.27.0 [adam 2026-12-13]
 	Updated devel/lutok to 0.7.1 [adam 2026-12-13]
 	Updated devel/kyua to 0.15.2 [adam 2026-12-13]
+	Updated audio/fluidsynth to 2.6.4 [adam 2026-12-13]
+	Updated net/yt-dlp to 2026.12.12 [adam 2026-12-13]
