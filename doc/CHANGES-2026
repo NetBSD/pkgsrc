@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9029 2026/12/13 15:08:21 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9030 2026/12/13 15:15:08 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13315,3 +13315,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/ruby-mcp to 1.13.1 [taca 2026-12-13]
 	Updated devel/ruby-rake-compiler to 1.3.4 [taca 2026-12-13]
 	Updated mail/ruby-mime-types-data to 3.2026.1209 [taca 2026-12-13]
+	Updated security/ruby-metasploit-payloads to 2.0.260 [taca 2026-12-13]
