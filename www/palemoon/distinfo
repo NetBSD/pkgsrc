@@ -1,14 +1,14 @@
-$NetBSD: distinfo,v 1.51 2026/11/02 14:53:49 nia Exp $
+$NetBSD: distinfo,v 1.52 2026/12/13 22:27:50 nia Exp $
 
-BLAKE2s (palemoon-35.0.3/icudt78b.dat.gz) = f7414c79346600686ea9e0660e2604156b04cf655cb70e04915fdfd15f24ce93
-SHA512 (palemoon-35.0.3/icudt78b.dat.gz) = 5ea8779e6f8809cdd30662da7fc1f578274d8a9ea79ed0f2ae63807bb9ae0bcbe1f8302d4ba4d58d2997d46a3bcb10f0697288b16e19c7cfb5af288358cde314
-Size (palemoon-35.0.3/icudt78b.dat.gz) = 13078670 bytes
-BLAKE2s (palemoon-35.0.3/palemoon.tar.gz) = 9f792b9b16ecf5991b37279fc876bf6ba1e3faeb9ad0575542ccb6675d3c7b19
-SHA512 (palemoon-35.0.3/palemoon.tar.gz) = f3fac2d589a458fcb1d54c8fefecf8d07cee79e06272308c00d719a1a5d8ae72819d104e36157ebca3ce28b7a0130d7701dd5186c7bade6832954e48bddb48b1
-Size (palemoon-35.0.3/palemoon.tar.gz) = 5618230 bytes
-BLAKE2s (palemoon-35.0.3/uxp.tar.gz) = 453dc731c37c2be700335735b02f8f5f889933facbab2cdad925d74dcf636e06
-SHA512 (palemoon-35.0.3/uxp.tar.gz) = 60b4849a92e3e231eecb9c3334e7a8f1ebfaaab45314898306a88a795d48414f91f065426e30a969c2350639796a5c41a8050b6f956d4cc9c98f8eecd037244f
-Size (palemoon-35.0.3/uxp.tar.gz) = 283021523 bytes
+BLAKE2s (palemoon-35.1.0/icudt78b.dat.gz) = f7414c79346600686ea9e0660e2604156b04cf655cb70e04915fdfd15f24ce93
+SHA512 (palemoon-35.1.0/icudt78b.dat.gz) = 5ea8779e6f8809cdd30662da7fc1f578274d8a9ea79ed0f2ae63807bb9ae0bcbe1f8302d4ba4d58d2997d46a3bcb10f0697288b16e19c7cfb5af288358cde314
+Size (palemoon-35.1.0/icudt78b.dat.gz) = 13078670 bytes
+BLAKE2s (palemoon-35.1.0/palemoon.tar.gz) = 9a7e30933648ca0ec3597ad0f1f3af76ef69333919c6fdc38095d0f29d6fee34
+SHA512 (palemoon-35.1.0/palemoon.tar.gz) = cb0f437cc824e8dc24524407a915d72e4bf71a6775b652cd9afd1664c592bb8921b4e1082f83fa627e395fcb421372a2b1ac88e58c3b1dc3281ea381c44b3339
+Size (palemoon-35.1.0/palemoon.tar.gz) = 5618277 bytes
+BLAKE2s (palemoon-35.1.0/uxp.tar.gz) = d4539c3d2c2174d17f30ec59c787a125e7cf95d3141ed005c2a831ec43323a8b
+SHA512 (palemoon-35.1.0/uxp.tar.gz) = 2469d061fb43c1bd14ba538df27d08c42360f5fe3fa7c1a5a740e1841e3ee9890a6d7b2f2a1486eb144cca776424c8e15862a84ce638676604caf60b1c86c404
+Size (palemoon-35.1.0/uxp.tar.gz) = 286438769 bytes
 SHA1 (patch-palemoon_app_profile_palemoon.js) = 0687dccbb5adff1ee0ea71fef4ebd46174a434d4
 SHA1 (patch-platform__ipc__chromium__src__third__party__libevent__kqueue.c) = 4064ba31a324ed9fdcae64274b6a632be7d45fa0
 SHA1 (patch-platform_build_autoconf_compiler-opts.m4) = 070755db1960b1f42c98adcfcc32b0ee79ae0952
@@ -16,13 +16,12 @@ SHA1 (patch-platform_build_moz.build) = 28a2d750b2d31bbbe94f207db89d74ce89f981f6
 SHA1 (patch-platform_gfx_angle_src_libANGLE_renderer_gl_glx_FunctionsGLX.cpp) = 502d79eb3ef41e08328bbac9fbb5048b96660bbb
 SHA1 (patch-platform_ipc_chromium_src_base_atomicops.h) = ab4b489e9f9c22a861a275924ef34a909d210828
 SHA1 (patch-platform_ipc_chromium_src_base_atomicops__internals__arm__gcc.h) = f33b6c391689c52d0a6855e29ff25d863a7f15e5
-SHA1 (patch-platform_js_src_jsprf.cpp) = 3138f6f658ab5af9fcb21e7766e6354b2c2162f6
 SHA1 (patch-platform_js_src_wasm_WasmSignalHandlers.cpp) = 3e3b1253c2ee86b815fc46a891395fe69be6364c
 SHA1 (patch-platform_media_ffvpx_libavutil_arm_bswap.h) = f4d4777533c2c307e1d544aaceaf544bae1bbe09
+SHA1 (patch-platform_media_highway_src_hwy_detect__compiler__arch.h) = da81f3a0e521f6fc7edc7f51c77b3cdee8d0ff4e
 SHA1 (patch-platform_media_libaom_config_linux_arm_config_aom__config.h) = 69ef22fe9892c2288accb6eb00b4533d8cee0299
 SHA1 (patch-platform_media_libcubeb_src_cubeb__sun.c) = ce27774d772d65fa60b6be5bee82fbe4f787f3d1
 SHA1 (patch-platform_media_libtheora_moz.build) = a7bad662dabb87c6a85542a4a50f8ed693064bc6
-SHA1 (patch-platform_media_libvpx_moz.build) = 06063c2b60141a5269ff1af169c9ea3ad9086984
 SHA1 (patch-platform_nsprpub_pr_include_md__netbsd.cfg) = 1dc06ad2dc49eb3297dc0651dce546cff6882f7b
 SHA1 (patch-platform_nsprpub_pr_include_md__netbsd.h) = 72de23f42dc38d9cfacf41776e53af613a0c4f19
 SHA1 (patch-platform_nsprpub_pr_include_private_pprthred.h) = eeee6714ba27e6465701bffbc404915ceb0c9e55
