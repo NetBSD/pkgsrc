@@ -1,7 +1,12 @@
-# $NetBSD: options.mk,v 1.7 2024/09/04 12:34:48 gdt Exp $
+# $NetBSD: options.mk,v 1.8 2026/12/13 14:15:07 gdt Exp $
 
 PKG_OPTIONS_VAR=		PKG_OPTIONS.kermit
-PKG_SUPPORTED_OPTIONS=		kermit-suid-uucp ssl kerberos
+PKG_SUPPORTED_OPTIONS=		kermit-suid-uucp kerberos
+.if ${OPSYS} != "Darwin"
+# ssl without krb5 is not supported on Darwin, and ssl+krb5 is marked
+# experimental.  Avoid for now.
+SSL_TARGET=	ssl
+.endif
 PKG_OPTIONS_OPTIONAL_GROUPS+=	socks
 PKG_OPTIONS_GROUP.socks=	socks4 dante
 
@@ -33,7 +38,6 @@ LIBS+=		-L${BUILDLINK_PREFIX.dante}/lib -lsocks
 
 .if !empty(PKG_OPTIONS:Mkerberos)
 BUILD_TARGET_OPTIONS+=	+krb5
-# \todo Change to krb5.buildlink3.mk (allowing heimdal), or document why not.
 .include "../../security/mit-krb5/buildlink3.mk"
 K5INC=		-I${WRKDIR}/.buildlink/include
 K5LIB=		-L${WRKDIR}/.buildlink/lib ${COMPILER_RPATH_FLAG}${WRKDIR}/.buildlink/lib

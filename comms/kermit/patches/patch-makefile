@@ -1,17 +1,23 @@
-$NetBSD: patch-aa,v 1.11 2025/10/11 22:14:36 mrg Exp $
+$NetBSD: patch-makefile,v 1.1 2026/12/13 14:15:08 gdt Exp $
 
+* Don't override DESTDIR
+* Don't override prefix
+* Don't install the mysterious kermit-sshsub
+* Don't install kermit.ini in bindir, because it doesn't belong there
+  and because (yay!) it is empty, and people don't need empty templates
+* Use DESTDIR harder when installing
 * Get K5LIB, K5INC, SSLLIB and SSLINC from pkgsrc.
 * s/-lgssapi/-lgssapi_krb5/ on netbsd+krb5* 
 * Add $(LIBS) to link command on solaris2xg+openssl+zlib+pam+shadow
 * s@$(K5INC)/krb5@$(K5INC)/kerberosv5/ on solaris9g+krb5+ssl
 * On linux get HAVE_LIBCURSES and HAVE_CURSES from pkgsrc (with the 
   curses include and library pathes coming from BUILDLINK_*FLAGS).
-* Use MAINTYPE=int on NetBSD.
 
+Not yet sent upstream.
 
---- makefile.orig	2011-08-21 08:12:07.000000000 -0700
-+++ makefile	2025-10-11 14:48:36.917185449 -0700
-@@ -824,12 +824,12 @@ manroot = $(prefix)
+--- makefile.orig	2022-12-15 20:11:44.000000000 +0000
++++ makefile
+@@ -849,12 +849,12 @@ manroot = $(prefix)
  
  K4LIB=-L/usr/kerberos/lib
  K4INC=-I/usr/kerberos/include
@@ -28,39 +34,62 @@ $NetBSD: patch-aa,v 1.11 2025/10/11 22:14:36 mrg Exp $
  
  # To override these assignments; for example, if your OpenSSL files are
  # not in /usr/local/ssl, invoke the desired target like this:
-@@ -1812,6 +1812,7 @@ netbsd netbsd2 netbsd15 netbsd16 old-net
- 	"CFLAGS=`grep fseeko /usr/include/stdio.h > /dev/null && \
- 	echo '-D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64'` \
- 	-DBSD44 -DCK_CURSES -DTCPSOCKET -DUSE_STRERROR -DHAVE_OPENPTY \
-+	-DMAINTYPE=int \
- 	-funsigned-char -DHERALD=\"\\\" NetBSD `uname -r`\\\"\" \
- 	-DCK_DTRCD -DCK_DTRCTS -DTPUTSARGTYPE=int -DFNFLOAT $(KFLAGS) -O" \
- 	"LIBS= -lcurses -lcrypt -lm -lutil $(LIBS)"
-@@ -1839,6 +1840,7 @@ netbsd+ssl netbsd+openssl:
- 	$(MAKE) netbsd KTARGET=$${KTARGET:-$(@)} "CC = $(CC)" "CC2 = $(CC2)" \
- 	"KFLAGS= -DCK_AUTHENTICATION -DCK_ENCRYPTION -DCK_CAST $$HAVE_DES \
- 	-DCK_SSL -DCK_PAM -DZLIB -DNO_DCL_INET_ATON $$OPENSSLOPTION \
-+	-DMAINTYPE=int \
- 	$(KFLAGS)" "LNKFLAGS = $(LNKFLAGS)" \
- 	"LIBS= -L/usr/pkg/lib -R/usr/pkg/lib -lssl $$DES_LIB -lcurses \
- 	-lcrypto -lcrypt -lz -lm -lpam -lutil $(LIBS)"
-@@ -1867,9 +1869,10 @@ netbsd+krb5:
- 	$(MAKE) netbsd KTARGET=$${KTARGET:-$(@)} "CC = $(CC)" "CC2 = $(CC2)" \
- 	"KFLAGS= -DCK_AUTHENTICATION -DCK_ENCRYPTION -DCK_KERBEROS -DKRB5 \
+@@ -991,7 +991,7 @@ BOOTFILE=/edition7
+ #
+ WERMIT = makewhat
+ BINARY = wermit
+-DESTDIR =
++DESTDIR ?=
+ BINDIR = $(prefix)/bin
+ MANDIR = $(manroot)/man/man1
+ MANEXT = 1
+@@ -1115,13 +1115,9 @@ install:
+ 	rm -f $(DESTDIR)$(BINDIR)/kermit;\
+ 	cp $(BINARY) $(DESTDIR)$(BINDIR)/kermit || exit 1;\
+ 	chmod 755    $(DESTDIR)$(BINDIR)/kermit || exit 1;\
+-	rm -f        $(DESTDIR)$(BINDIR)/kermit-sshsub;\
+-	ln -s        $(DESTDIR)$(BINDIR)/kermit\
+-		     $(DESTDIR)$(BINDIR)/kermit-sshsub || exit 1;\
+ 	echo 'set flag=f\nPrC Removing binaries' >&3;\
+-	echo "RmF $(DESTDIR)$(BINDIR)/kermit-sshsub" >&3;\
+ 	echo "RmF $(DESTDIR)$(BINDIR)/kermit" >&3;\
+-	if test -f ckermit.ini; then\
++	if false && test -f ckermit.ini; then\
+ 		echo "#!$(BINDIR)/kermit" >\
+ 			$(DESTDIR)$(BINDIR)/_tmp.ini;\
+ 		cat ckermit.ini >> $(DESTDIR)$(BINDIR)/_tmp.ini;\
+@@ -1134,7 +1130,6 @@ install:
+ 	echo 'EfM' >&3;\
+ 	echo "Kermit binary installed:";\
+ 	ls -l $(DESTDIR)$(BINDIR)/kermit\
+-	      $(DESTDIR)$(BINDIR)/kermit-sshsub\
+ 	      $(DESTDIR)$(BINDIR)/ckermit.ini;\
+ 	echo;\
+ 	echo " WARNING: If C-Kermit is to be used for dialing out,";\
+@@ -1147,9 +1142,9 @@ install:
+ 		if test -d $(DESTDIR)$(MANDIR); then\
+ 			echo  "$(DESTDIR)$(MANDIR) exists...";\
+ 		else\
+-			echo "Creating $(MANDIR)...";\
+-			mkdir $(MANDIR) || exit 1;\
+-			chmod 755 $(MANDIR) || exit 1;\
++			echo "Creating $(DESTDIR)$(MANDIR)...";\
++			mkdir $(DESTDIR)$(MANDIR) || exit 1;\
++			chmod 755 $(DESTDIR)$(MANDIR) || exit 1;\
+ 		fi;\
+ 		rm -f $(DESTDIR)$(MANDIR)/kermit.$(MANEXT);\
+ 		cp ckuker.nr $(DESTDIR)$(MANDIR)/kermit.$(MANEXT) || exit 1;\
+@@ -2002,7 +1997,7 @@ netbsd+krb5:
  	-DCK_CAST $$HAVE_DES -DNOFTP_GSSAPI $(K5INC) $(K5INC)/krb5 \
-+	-DMAINTYPE=int \
  	$(KFLAGS)" \
  	"LIBS= $(K5LIB) -L/usr/pkg/lib -R/usr/pkg/lib -lcurses $$DES_LIB \
 -	-lcrypto -lgssapi -lkrb5 -lm -lutil $(LIBS)"
 +	-lcrypto -lgssapi_krb5 -lkrb5 -lm -lutil $(LIBS)"
  
- # NetBSD - With Kerberos 5 and SSL and Zlib.
- # OK: 2011/08/21 on 5.1 with MIT Kerberos.
-@@ -1894,9 +1897,10 @@ netbsd+krb5+ssl netbsd+krb5+openssl+zlib
- 	"KFLAGS= -DCK_AUTHENTICATION -DCK_ENCRYPTION -DCK_CAST $$HAVE_DES \
- 	-DCK_KERBEROS -DKRB5 -DNOFTP_GSSAPI $(K5INC) $(K5INC)/krb5 \
+ # This target added 24 Nov 2022, based on linux+krb5-new.
+ # This is for Heimdal Kerberos, not MIT.
+@@ -2135,7 +2130,7 @@ netbsd+krb5+ssl netbsd+krb5+openssl+zlib
  	-DCK_SSL -DCK_PAM -DZLIB -DNO_DCL_INET_ATON $$OPENSSLOPTION \
-+	-DMAINTYPE=int \
  	$(KFLAGS)" "LNKFLAGS = $(LNKFLAGS)" \
  	"LIBS= $(K5LIB) -L/usr/pkg/lib -R/usr/pkg/lib -lssl $$DES_LIB \
 -	-lcrypto -lcrypt -lgssapi -lkrb5 -lz -lm -lpam -lutil -lcurses $(LIBS)"
@@ -68,23 +97,7 @@ $NetBSD: patch-aa,v 1.11 2025/10/11 22:14:36 mrg Exp $
  
  #Special Security Enhanced NetBSD target with SRP, SSL, and zlib support.
  #To build this, you need to BUILD the pkgsrc srp_client package.  After
-@@ -1911,6 +1915,7 @@ netbsd+ssl+srp+zlib:
- 	"CFLAGS= -DBSD44 -DCK_CURSES -DTCPSOCKET -DUSE_STRERROR -DNETBSD15 \
- 	-DCK_DTRCD -DCK_DTRCTS -DTPUTSARGTYPE=int -DHAVE_OPENPTY \
- 	-I/usr/include/openssl -I/usr/pkg/include \
-+	-DMAINTYPE=int \
- 	-DCK_AUTHENTICATION -DCK_SRP -DPRE_SRP_1_4_5 -DCK_ENCRYPTION \
- 	-DCK_CAST -DCK_DES -DLIBDES -DCK_SSL -DZLIB -DFNFLOAT $(KFLAGS) -O" \
- 	"LIBS= -L/usr/pkg/lib -R/usr/pkg/lib -lcurses -lsrp -lgmp -ldes \
-@@ -1928,6 +1933,7 @@ netbsdn:
- 	$(MAKE) CC=$(CC) CC2=$(CC2) xermit KTARGET=$${KTARGET:-$(@)} \
- 	"CFLAGS=`grep fseeko /usr/include/stdio.h > /dev/null && \
- 	echo '-D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64'` \
-+	-DMAINTYPE=int \
- 	-DBSD44 -DCK_CURSES -DTCPSOCKET -DUSE_STRERROR -DHAVE_OPENPTY \
- 	-DHERALD=\"\\\" NetBSD `uname -r`\\\"\" \
- 	-DCK_DTRCD -DCK_DTRCTS -DTPUTSARGTYPE=int -DFNFLOAT $(KFLAGS) -O" \
-@@ -3544,7 +3550,7 @@ solaris2xg+openssl+zlib+pam+shadow:
+@@ -3874,7 +3869,7 @@ solaris2xg+openssl+zlib+pam+shadow:
  	-DCK_AUTHENTICATION -DCK_SSL -DCK_PAM -DCK_SHADOW  -DZLIB \
  	-DBIGBUFOK $(SSLINC) $(KFLAGS)" \
  	"LIBS= $(SSLLIB) -ltermlib \
@@ -93,7 +106,7 @@ $NetBSD: patch-aa,v 1.11 2025/10/11 22:14:36 mrg Exp $
  
  #Ditto but with GCC 3.1 in which you have to specify 32-bit with -m32.
  #In Solaris 9 (and maybe 8) you'll also need specifiy the Library path.
-@@ -3899,7 +3905,7 @@ solaris9g+krb5+ssl solaris10g+krb5+ssl s
+@@ -4230,7 +4225,7 @@ solaris9g+krb5+ssl solaris10g+krb5+ssl s
  	-DCK_CURSES -DCK_NEWTERM -DDIRENT -DHDBUUCP -DTCPSOCKET  -DBIGBUFOK \
  	-DCK_AUTHENTICATION -DCK_SSL -DZLIB -DCK_KERBEROS -DKRB5 \
  	-DCK_ENCRYPTION -DCK_CAST $$OPENSSLOPTION \
@@ -102,25 +115,35 @@ $NetBSD: patch-aa,v 1.11 2025/10/11 22:14:36 mrg Exp $
  	"LIBS= $(SSLLIB) $(K5LIB) -lz -lssl -ltermlib -lsocket -lnsl -lm \
  	-lresolv -lcrypto \
  	$$GSSAPILIB -lkrb5 -lcom_err -lk5crypto $$DES_LIB $(LIBS)"
-@@ -6095,22 +6101,6 @@ linux:
+@@ -6617,32 +6612,6 @@ linux-2015:
  	if test `grep openpty /usr/include/pty.h | wc -l` -gt 0; \
  	then HAVE_OPENPTY='-DHAVE_OPENPTY'; \
  	else HAVE_OPENPTY=''; fi ; \
 -	HAVE_LIBCURSES=''; \
--	if test -f /usr/lib64/libncurses.so || \
+-	if test -f /lib64/libncurses.so.5 || \
+-	   test -f /lib64/libncurses.so || \
+-	   test -f /lib64/libncurses.a; then \
+-	   HAVE_LIBCURSES='-lncurses'; \
+-	else if test -f /usr/lib64/libncurses.so || \
 -	   test -f /usr/lib/libncurses.a  || \
+-	   test -f /usr/lib64/libncurses.so.5 || \
 -	   test -f /usr/lib/libncurses.so; then \
--	  HAVE_LIBCURSES='-lncurses'; \
+-	   HAVE_LIBCURSES='-lncurses'; \
+-	else if test -f /usr/lib/$(MULTIARCH)/libncurses.so || \
+-	   test -f /usr/lib/$(MULTIARCH)/libncurses.a  || \
+-	   test -f /usr/lib/$(MULTIARCH)/libncurses.so; then \
+-	   HAVE_LIBCURSES='-lncurses'; \
 -	else if test -f /usr/lib64/libcurses.so || \
 -	   test -f /usr/lib/libcurses.a || \
 -	   test -f /usr/lib/libcurses.so; then \
--	     HAVE_LIBCURSES='-lcurses'; fi; fi; \
+-	   HAVE_LIBCURSES='-lcurses'; fi; fi; fi; fi; \
 -	HAVE_CURSES=''; \
 -	if test -n '$$HAVE_LIBCURSES'; then \
 -	  if test -f /usr/include/ncurses.h; then \
 -	    HAVE_CURSES='-DCK_NCURSES  -I/usr/include/ncurses'; \
 -	  else if test -f /usr/include/curses.h; then \
 -	    HAVE_CURSES='-DCK_CURSES'; \
+-	  else HAVE_LIBCURSES=''; \
 -	fi; fi; fi; \
  	if test -f /usr/include/baudboy.h || test -f /usr/include/ttylock.h; \
  	then HAVE_LOCKDEV='-DHAVE_LOCKDEV' ; \
