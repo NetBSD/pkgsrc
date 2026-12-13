@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9037 2026/12/13 15:33:12 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9038 2026/12/13 15:35:03 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13323,3 +13323,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/ruby-jmespath to 1.7.0 [taca 2026-12-13]
 	Updated textproc/ruby-markaby to 0.9.6 [taca 2026-12-13]
 	Updated textproc/ruby-sanitize7 to 7.0.4 [taca 2026-12-13]
+	Updated textproc/ruby-yard to 0.9.47 [taca 2026-12-13]
