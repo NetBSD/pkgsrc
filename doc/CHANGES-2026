@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9021 2026/12/13 09:40:20 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9022 2026/12/13 10:26:39 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13306,3 +13306,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/xtop to 0.4.7 [pin 2026-12-13]
 	Updated textproc/treemd to 0.13.0 [pin 2026-12-13]
 	Updated www/wikid to 3.2.5 [pin 2026-12-13]
+	Updated audio/navidrome to 0.65.0nb1 [wiz 2026-12-13]
