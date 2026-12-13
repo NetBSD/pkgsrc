@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.99 2026/12/06 08:52:38 adam Exp $
+# $NetBSD: Makefile,v 1.100 2026/12/13 19:08:41 adam Exp $
 
-DISTNAME=	yt_dlp-2026.12.6
+DISTNAME=	yt_dlp-2026.12.12
 PKGNAME=	${DISTNAME:S/_/-/}
 CATEGORIES=	net python
 MASTER_SITES=	${MASTER_SITE_PYPI:=y/yt-dlp/}
