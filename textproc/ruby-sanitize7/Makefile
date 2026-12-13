@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.2 2026/12/05 05:47:29 taca Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/13 15:32:54 taca Exp $
 
-DISTNAME=	sanitize-7.0.3
+DISTNAME=	sanitize-7.0.4
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/sanitize/sanitize7/}
 CATEGORIES=	textproc
 

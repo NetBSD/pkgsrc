@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/12/05 05:47:29 taca Exp $
+$NetBSD: distinfo,v 1.3 2026/12/13 15:32:54 taca Exp $
 
-BLAKE2s (sanitize-7.0.3.gem) = 030f77e59a59d14d4fbb8e8e9e6e9085b350184402b35af32b42c11cac601dd0
-SHA512 (sanitize-7.0.3.gem) = c54cdc1b50d058ce7e8a7f6225390148d2c10ef1fcd83706530720f6ce1f9592502c141f8ec0157b53b39e65fa3a7f5529d601f132da9a253b39594f68be6790
-Size (sanitize-7.0.3.gem) = 40960 bytes
+BLAKE2s (sanitize-7.0.4.gem) = bed92bcb4016978a9e02c205e252eeb1fde79f70f98c8061e119ab71f5461670
+SHA512 (sanitize-7.0.4.gem) = e7de488ac0fe2f36edcca4203a2992f49198c25771f8b0f5bbf186447250ca91262923799d0b0d9eb4828a582c7a9df5deca2d19af0eb9aae01962ffe3dec0c9
+Size (sanitize-7.0.4.gem) = 46592 bytes
