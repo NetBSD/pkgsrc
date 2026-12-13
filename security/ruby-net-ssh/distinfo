@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.37 2026/11/30 15:42:20 taca Exp $
+$NetBSD: distinfo,v 1.38 2026/12/13 15:18:42 taca Exp $
 
-BLAKE2s (net-ssh-8.2.0.gem) = 90f6f2de3e6ef0d77f2d245a5587215753c51c5259c45f6af7f40e495c90731d
-SHA512 (net-ssh-8.2.0.gem) = 9527e02cdd8b24ea501e4b41282ccb4b13511a1a388af8b01d5e0514252ba56243ba42a816b6c06b03451038617c007fc9596ff9cf227de05a8b4cfea816df2b
-Size (net-ssh-8.2.0.gem) = 159744 bytes
+BLAKE2s (net-ssh-8.3.0.gem) = 5aa140467ac5bfa7b5d80f4422c0796cfceb71348a55e6086c0d13326798cd5e
+SHA512 (net-ssh-8.3.0.gem) = 18841bcebea126d61c64bd207c63f3d587f8be8f186d2e4ce76dbafebef2eba9484b8717cdc25ac386c00fa7008d2c1ef95d96c48f5802daaa3105987885701e
+Size (net-ssh-8.3.0.gem) = 162304 bytes
