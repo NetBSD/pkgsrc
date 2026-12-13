@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.40 2025/08/13 07:16:14 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/13 08:30:42 wiz Exp $
 
-DISTNAME=	xf86-input-mouse-2.0.0
+DISTNAME=	xf86-input-mouse-2.0.1
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_XORG:=driver/}
 EXTRACT_SUFX=	.tar.xz
@@ -10,12 +10,9 @@ HOMEPAGE=	https://xorg.freedesktop.org/
 COMMENT=	Modular Xorg mouse driver
 LICENSE=	mit
 
-USE_LIBTOOL=	YES
-GNU_CONFIGURE=	YES
 USE_TOOLS+=	pkg-config
 
-CONFIGURE_ENV.SunOS+=	DRIVER_MAN_SUFFIX=4
-
+.include "../../devel/meson/build.mk"
 X11_DRV_NAME=	mouse
 .include "../../meta-pkgs/modular-xorg/avoid-duplicate.mk"
 .include "../../x11/xorgproto/buildlink3.mk"

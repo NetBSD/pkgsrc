@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.27 2025/08/13 07:16:14 wiz Exp $
+$NetBSD: distinfo,v 1.28 2026/12/13 08:30:42 wiz Exp $
 
-BLAKE2s (xf86-input-mouse-2.0.0.tar.xz) = c164202ec8a610d1d603d187e0f7cb140e7f2b0b0365a69dec618d818b5fa562
-SHA512 (xf86-input-mouse-2.0.0.tar.xz) = 8579fe4d7beeb676a93c4f232283bbfccf2bea2859bfffea2af4d945ffac24e453843b002007d7d5e34375bc6f14eff896e519886e7b8886abab5f33b343e15e
-Size (xf86-input-mouse-2.0.0.tar.xz) = 334704 bytes
+BLAKE2s (xf86-input-mouse-2.0.1.tar.xz) = 41e0e4cddc826d281f0f4740c74291ecc982388d8c0a622168298392ec99c9ee
+SHA512 (xf86-input-mouse-2.0.1.tar.xz) = 0555c99b466ef1d6551a08222ae7f7889686df3744ff965e802fda99f9fa9a1bc3f9a7e443d958209a271bf2765768278876898dec57d30d1dbf3565c376b238
+Size (xf86-input-mouse-2.0.1.tar.xz) = 342760 bytes
