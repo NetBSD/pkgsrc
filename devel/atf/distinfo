@@ -1,6 +1,7 @@
-$NetBSD: distinfo,v 1.29 2026/09/23 07:43:44 adam Exp $
+$NetBSD: distinfo,v 1.30 2026/12/13 18:54:04 adam Exp $
 
-BLAKE2s (atf-0.26.tar.gz) = 1467978da34847e13559bf7d145028f15596e262e458c1324ff74e9c491e4c41
-SHA512 (atf-0.26.tar.gz) = 2e6f66e89a88132c4461cbf4e580f5b6dcd47f7956f4ff39bf144dd96deb9ce68ee3096d5c32be419b3ebb65c9514e5324b9f86e3a7487c621d641c890ef74f1
-Size (atf-0.26.tar.gz) = 634227 bytes
-SHA1 (patch-atf-c_tp__test.c) = cfaa36a19ea9d39004c8d5b6099d3de1b2727baa
+BLAKE2s (atf-0.27.0.tar.gz) = 889cee3b99fce01c79465b5a7fc3ba9a0efa91347692522253184ae021697663
+SHA512 (atf-0.27.0.tar.gz) = bee4ed709ba2aaf76a58a5115b46665a364041d889c488c1156731e111ca663a000bda95d0ffabc817cf0e8946943f02cc0fccd4fbd4c5db52c525d11ef639e5
+Size (atf-0.27.0.tar.gz) = 651167 bytes
+SHA1 (patch-atf-c_tp__test.c) = dac3b123520d9c77677231e5ef3be68943c0f973
+SHA1 (patch-atf-sh_libatf-sh_os__stubs.subr) = 95086e073de18903c990c34375983f6e442d4722
