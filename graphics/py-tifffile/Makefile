@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.85 2026/11/27 10:25:37 adam Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/14 13:36:31 adam Exp $
 
-DISTNAME=	tifffile-2026.11.26
+DISTNAME=	tifffile-2026.12.12
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	graphics python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/tifffile/}
