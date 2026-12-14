@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9068 2026/12/14 13:56:38 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9069 2026/12/14 14:02:47 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13374,3 +13374,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-urwid to 5.3.0 [adam 2026-12-14]
 	Updated www/webkit-gtk41 to 2.54.5 [wiz 2026-12-14]
 	Updated www/webkit-gtk60 to 2.54.5 [wiz 2026-12-14]
+	Updated graphics/p5-Image-ExifTool to 13.68 [wiz 2026-12-14]
