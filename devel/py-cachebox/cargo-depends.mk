@@ -1,16 +1,16 @@
-# $NetBSD: cargo-depends.mk,v 1.3 2026/11/30 14:04:36 adam Exp $
+# $NetBSD: cargo-depends.mk,v 1.4 2026/12/14 12:50:27 adam Exp $
 
 CARGO_CRATE_DEPENDS+=	allocator-api2-0.4.0
-CARGO_CRATE_DEPENDS+=	android_system_properties-0.1.6
+CARGO_CRATE_DEPENDS+=	android_system_properties-0.1.7
 CARGO_CRATE_DEPENDS+=	autocfg-1.5.1
 CARGO_CRATE_DEPENDS+=	bitflags-2.13.2
 CARGO_CRATE_DEPENDS+=	bumpalo-3.20.4
-CARGO_CRATE_DEPENDS+=	cc-1.11.2
+CARGO_CRATE_DEPENDS+=	cc-1.13.0
 CARGO_CRATE_DEPENDS+=	cfg-if-1.0.5
 CARGO_CRATE_DEPENDS+=	chrono-0.4.45
 CARGO_CRATE_DEPENDS+=	core-foundation-sys-0.8.7
 CARGO_CRATE_DEPENDS+=	fastrand-2.5.0
-CARGO_CRATE_DEPENDS+=	find-msvc-tools-0.1.15
+CARGO_CRATE_DEPENDS+=	find-msvc-tools-0.1.17
 CARGO_CRATE_DEPENDS+=	futures-core-0.3.34
 CARGO_CRATE_DEPENDS+=	futures-task-0.3.34
 CARGO_CRATE_DEPENDS+=	futures-util-0.3.34
@@ -25,7 +25,7 @@ CARGO_CRATE_DEPENDS+=	num-traits-0.2.19
 CARGO_CRATE_DEPENDS+=	once_cell-1.21.4
 CARGO_CRATE_DEPENDS+=	parking_lot-0.12.5
 CARGO_CRATE_DEPENDS+=	parking_lot_core-0.9.12
-CARGO_CRATE_DEPENDS+=	pin-project-lite-0.2.17
+CARGO_CRATE_DEPENDS+=	pin-project-lite-0.2.19
 CARGO_CRATE_DEPENDS+=	portable-atomic-1.15.0
 CARGO_CRATE_DEPENDS+=	proc-macro2-1.0.107
 CARGO_CRATE_DEPENDS+=	pyo3-0.30.1

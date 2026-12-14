@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/11/30 14:04:36 adam Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/14 12:50:27 adam Exp $
 
-DISTNAME=	cachebox-6.2.11
+DISTNAME=	cachebox-6.2.12
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=c/cachebox/}
