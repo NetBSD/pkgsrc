@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.53 2026/11/25 07:23:38 adam Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/14 14:54:46 adam Exp $
 
-DISTNAME=	django_import_export-4.4.6
+DISTNAME=	django_import_export-4.4.7
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/django-import-export/}

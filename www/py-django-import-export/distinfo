@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.43 2026/11/25 07:23:38 adam Exp $
+$NetBSD: distinfo,v 1.44 2026/12/14 14:54:46 adam Exp $
 
-BLAKE2s (django_import_export-4.4.6.tar.gz) = b9ae21c699f0c07ccd0b1f5343c1ae027254ed86b85e5f911750cbb58fa0e377
-SHA512 (django_import_export-4.4.6.tar.gz) = 924a9681500908bdfbb6c44f1eed94a746e161c5ee1141d1f9d2880814670199af556b33c879573ac5016d337d4f06eecc7c22b50f1dc17c86e6ef3a7f35e03b
-Size (django_import_export-4.4.6.tar.gz) = 2261770 bytes
+BLAKE2s (django_import_export-4.4.7.tar.gz) = 83baff2fcc76c220ff62c20ef88dbf69184eeb8262659058052f26a7832b76f9
+SHA512 (django_import_export-4.4.7.tar.gz) = e7cd7c49eb7dcb413cea42bf9a9c0c8b5155210ef07dfac05dfffa9a5d05740f1efb3e14cbc7612338112f5adcec24dc6093ad4600e4f61deb010da6f7e80fac
+Size (django_import_export-4.4.7.tar.gz) = 2266517 bytes
