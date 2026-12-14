@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.61 2026/09/13 10:38:18 wiz Exp $
+$NetBSD: distinfo,v 1.62 2026/12/14 10:11:57 adam Exp $
 
-BLAKE2s (ghostscript-10.08.0.tar.xz) = b5caf3d37cbcf9fba00b12c33c843d2d63fc8eaada536c7e1b8c2a20869daceb
-SHA512 (ghostscript-10.08.0.tar.xz) = 8006e2a32d03759a905b9548bdd83d4563173041006750e17e428b9eea24ad519aa4452ceecd7c073d3c420a68bf1b07ccc9e0533b1a05935f6b39ea8d9ce875
-Size (ghostscript-10.08.0.tar.xz) = 69197208 bytes
+BLAKE2s (ghostscript-10.08.1.tar.xz) = 7cdb03ed5a85a78d5f22ce9cf603302baf7d1321b42c59f1e59cf8c98053cbef
+SHA512 (ghostscript-10.08.1.tar.xz) = e299d97805904fbc89931ec267302022fb3369635898810965af0530d055d55137726665d57b6179216aa206618c50c2075dd2d3d64955baf3883e914a8c8afa
+Size (ghostscript-10.08.1.tar.xz) = 69742752 bytes
 SHA1 (patch-base_gserrors_h) = 36c8fcf27fcb0bfdcc075ad96efe3e44fb727d9a
 SHA1 (patch-base_lib.mak) = 1a10fc045e2d703095357a4cf40b97d83f90ad6a
 SHA1 (patch-base_mkromfs.c) = 9d9afbd0fbb8c70c8f4f7de3cadc5b54541f0db0
