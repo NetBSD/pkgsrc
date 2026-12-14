@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2026/11/29 17:59:08 wiz Exp $
+$NetBSD: distinfo,v 1.24 2026/12/14 20:56:54 wiz Exp $
 
-BLAKE2s (Sereal-7.009.tar.gz) = 1c5d367f15fa91e10eeebf90652319b71b1208e79c9d738c03c64ae5a9133dc1
-SHA512 (Sereal-7.009.tar.gz) = a92bfdcf3e9705bfecbc72d848575ebb3035f78cb3b14102f31a05779c46ca8bafa9d65ebe42080e5d26252f869a7f80b9b8ac117aed2e5e0e0efcdc5b70bf75
-Size (Sereal-7.009.tar.gz) = 691000 bytes
+BLAKE2s (Sereal-7.013.tar.gz) = 6d0abc1b93a8903ae28bc644c8078701d8778ef174cfc4dc48dd1b3046e79a99
+SHA512 (Sereal-7.013.tar.gz) = 3ae25e5ab120a6a4594da59ca258c22f15506f32e2b4b781fb387311a0c510703c4fa28ccf3452b1c3fb02abce656decba04d8ae3227a0aee244f70298e1662e
+Size (Sereal-7.013.tar.gz) = 694129 bytes
