@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.3 2026/12/14 03:48:46 jnemeth Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/14 06:33:41 jnemeth Exp $
 
 DISTNAME=	baculum-${DIST_VERS}
 CATEGORIES=	sysutils
@@ -15,7 +15,6 @@ COMMENT=	Graphical interface for Bacula
 LICENSE=	gnu-agpl-v3
 
 DEPENDS+=	${PHP_PKG_PREFIX}-bcmath>=${PHP_BASE_VERS}:../../math/php-bcmath
-DEPENDS+=	${PHP_PKG_PREFIX}-xmlrpc>=${PHP_BASE_VERS}:../../net/php-xmlrpc
 DEPENDS+=	${PHP_PKG_PREFIX}-curl>=${PHP_BASE_VERS}:../../www/php-curl
 DEPENDS+=	${PHP_PKG_PREFIX}-mbstring>=${PHP_BASE_VERS}:../../converters/php-mbstring
 
