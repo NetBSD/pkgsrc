@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.32 2026/12/03 07:48:21 adam Exp $
+$NetBSD: distinfo,v 1.33 2026/12/14 13:04:08 adam Exp $
 
-BLAKE2s (soupsieve-4.1.4.tar.gz) = d94493a51182156156e2a4c0df784c031863af7a6b455252482ed1c0798602dc
-SHA512 (soupsieve-4.1.4.tar.gz) = bf80d43ae370a4523c033d776fec37c463cfe6e69d772488e6b48aad650291c7b74ed7e1c821df48c94844209023de503921ea967253bdc0a0795ddab1472d99
-Size (soupsieve-4.1.4.tar.gz) = 189763 bytes
+BLAKE2s (soupsieve-4.1.5.tar.gz) = cfeaba68425ea9ec804dead62cf40847a4cc3adb138f7f2ffc2191a45e10ef8f
+SHA512 (soupsieve-4.1.5.tar.gz) = ee1d10d5193a2e81d2a234430e16347763e54f33b751c4dd43f116d334e473d6a04cff2f81767e5a5168a82ea5f896f25f110732574379d124ae2ee872bd0ccd
+Size (soupsieve-4.1.5.tar.gz) = 193121 bytes
