@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9078 2026/12/14 17:30:48 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9079 2026/12/14 17:31:47 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13387,3 +13387,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/p5-GD to 2.92 [wiz 2026-12-14]
 	Updated converters/p5-JSON to 4.12 [wiz 2026-12-14]
 	Updated net/p5-Net to 3.18 [wiz 2026-12-14]
+	Updated devel/p5-PPI to 1.292 [wiz 2026-12-14]
