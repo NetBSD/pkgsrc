@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.4 2026/12/14 06:33:41 jnemeth Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/14 21:35:14 wiz Exp $
 
-DISTNAME=	baculum-${DIST_VERS}
+DISTNAME=	bacula-community-Release-${DIST_VERS}
+PKGNAME=	baculum-${DIST_VERS}
 CATEGORIES=	sysutils
 MASTER_SITES=	https://gitlab.bacula.org/bacula-community-edition/bacula-community/-/archive/Release-${DIST_VERS}/
-DISTNAME=	bacula-community-Release-${DIST_VERS}
 
 DIST_VERS=	15.0.3
 
