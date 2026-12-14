@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.145 2026/12/03 06:49:27 fox Exp $
+$NetBSD: distinfo,v 1.146 2026/12/14 11:45:03 fox Exp $
 
-BLAKE2s (fasttracker2-2.30.tar.gz) = e99efde0336ad84b35b247088cfbdcbe65c9e43e9b969aafc6c950fea4641347
-SHA512 (fasttracker2-2.30.tar.gz) = e306194f63e830a081f23ea97e5ed9f2406acfd053f22a30611aca3f21c984ac0ba72fb61fda9cd3201a32ea322e6d425cc309200611f18ab28eb9deec8e2836
-Size (fasttracker2-2.30.tar.gz) = 5342958 bytes
+BLAKE2s (fasttracker2-2.31.tar.gz) = 214688729c1be4b1826ae91e80941fe74282adf98e4d3c1c00f55bd3e6eb034a
+SHA512 (fasttracker2-2.31.tar.gz) = 91d8bd75227cf76c7ca84c17a367305664093607ea773246461c673abd7fa978d239dcaa023b9599ecbd5309b7ce93d76d10e7d554d803578e018cc3b34f7fdf
+Size (fasttracker2-2.31.tar.gz) = 5343059 bytes
 SHA1 (patch-CMakeLists.txt) = 6669334a1e2dc6778de61fac3c35ccdab618fe89
