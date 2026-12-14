@@ -1,7 +1,8 @@
-$NetBSD: patch-configure,v 1.2 2025/12/18 19:46:12 vins Exp $
+$NetBSD: patch-configure,v 1.3 2026/12/14 07:18:37 vins Exp $
 
 * Fix value assignment to GID_MAX.
 * Fix compiler host detection, by renaming HOST variable.
+* Support SunOS as target host.
 
 --- configure.orig	2022-01-26 16:01:11.000000000 +0000
 +++ configure
@@ -41,3 +42,24 @@ $NetBSD: patch-configure,v 1.2 2025/12/18 19:46:12 vins Exp $
  fi
  
  if [ -z "$OS" ]; then
+@@ -126,6 +126,11 @@ case "$OS" in
+ 	darwin)
+ 		: ${BINGRP:=wheel}
+ 		;;
++	sunos)
++		OS_CFLAGS="$OS_CFLAGS -D__EXTENSIONS__"
++		OS_CFLAGS="$OS_CFLAGS -D_POSIX_PTHREAD_SEMANTICS"
++		: ${BINGRP:=root}
++		;;
+ esac
+ 
+ : ${PREFIX:=/usr/local}
+@@ -166,7 +171,7 @@ XCC="${CC:=cc} $CFLAGS $OS_CFLAGS $CPPFL
+ # Make sure to disable --as-needed for CC tests.
+ 
+ case "$OS" in
+-	darwin) ;;
++	darwin|sunos) ;;
+ 	*) XCC="$XCC -Wl,--no-as-needed" ;;
+ esac
+ 

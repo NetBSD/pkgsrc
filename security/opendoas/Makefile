@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.11 2026/12/12 21:48:34 vins Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/14 07:18:37 vins Exp $
 
 DISTNAME=	opendoas-6.8.2
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=duncaen/}
 GITHUB_PROJECT=	OpenDoas

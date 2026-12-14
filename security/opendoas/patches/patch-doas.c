@@ -1,12 +1,26 @@
-$NetBSD: patch-doas.c,v 1.3 2025/12/07 12:21:56 vins Exp $
+$NetBSD: patch-doas.c,v 1.4 2026/12/14 07:18:37 vins Exp $
 
-Backport commit from OpenBSD/src, which attempts to make doas more
-resistant to rowhammer attacks.
-https://github.com/openbsd/src/commit/38599afa1d1d1f14a897b01350e8ce94486e1788
+* Backport commit from OpenBSD/src, which attempts to make doas more
+  resistant to rowhammer attacks.
+  https://github.com/openbsd/src/commit/38599afa1d1d1f14a897b01350e8ce94486e1788
 
---- doas.c.orig	2025-12-07 11:59:21.090136657 +0000
+* Prevent missing declaration of GID_MAX on SunOS.
+
+--- doas.c.orig	2022-01-26 16:01:11.000000000 +0000
 +++ doas.c
-@@ -148,6 +148,8 @@ permit(uid_t uid, gid_t *groups, int ngr
+@@ -36,6 +36,11 @@
+ #include <errno.h>
+ #include <fcntl.h>
+ 
++/* GID_MAX not defined on SunOS. */
++#ifndef GID_MAX
++#  define GID_MAX ((gid_t)-1)
++#endif
++
+ #include "openbsd.h"
+ #include "doas.h"
+ 
+@@ -148,6 +153,8 @@ permit(uid_t uid, gid_t *groups, int ngr
  			*lastr = rules[i];
  	}
  	if (!*lastr)
@@ -15,7 +29,7 @@ https://github.com/openbsd/src/commit/38599afa1d1d1f14a897b01350e8ce94486e1788
  		return 0;
  	return (*lastr)->action == PERMIT;
  }
-@@ -184,6 +186,7 @@ checkconfig(const char *confpath, int ar
+@@ -184,6 +191,7 @@ checkconfig(const char *confpath, int ar
      uid_t uid, gid_t *groups, int ngroups, uid_t target)
  {
  	const struct rule *rule;
@@ -23,7 +37,7 @@ https://github.com/openbsd/src/commit/38599afa1d1d1f14a897b01350e8ce94486e1788
  
  	if (setresuid(uid, uid, uid) != 0)
  		err(1, "setresuid");
-@@ -192,8 +195,9 @@ checkconfig(const char *confpath, int ar
+@@ -192,8 +200,9 @@ checkconfig(const char *confpath, int ar
  	if (!argc)
  		exit(0);
  
@@ -35,7 +49,7 @@ https://github.com/openbsd/src/commit/38599afa1d1d1f14a897b01350e8ce94486e1788
  		printf("permit%s\n", (rule->options & NOPASS) ? " nopass" : "");
  		exit(0);
  	} else {
-@@ -347,8 +351,9 @@ main(int argc, char **argv)
+@@ -347,8 +356,9 @@ main(int argc, char **argv)
  	}
  
  	cmd = argv[0];
