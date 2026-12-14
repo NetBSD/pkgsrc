@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9055 2026/12/14 09:18:42 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9056 2026/12/14 09:53:24 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13354,3 +13354,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-xlsxwriter to 3.3.6 [adam 2026-12-14]
 	Updated devel/py-async-lru to 2.5.0 [adam 2026-12-14]
 	Updated textproc/py-types-docutils to 0.23.1.20261212 [adam 2026-12-14]
+	Updated devel/py-inline-snapshot to 0.38.0 [adam 2026-12-14]
+	Updated textproc/py-jsonschema-rs to 0.66.0 [adam 2026-12-14]
