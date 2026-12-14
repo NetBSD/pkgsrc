@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.25 2025/10/13 12:14:46 abs Exp $
+$NetBSD: distinfo,v 1.26 2026/12/14 22:41:44 prlw1 Exp $
 
-BLAKE2s (get_iplayer-3.36.tar.gz) = bb3f39ee1a6dcaca4852b0a75d8618a31d7f5c7cecc795d7875c5205728896ba
-SHA512 (get_iplayer-3.36.tar.gz) = 960db114a2c2edfff16765ef62a45eb18e55732f7ad8f8bbf1ea9d132eb5f39c784faa6ef818fd0bfc953ffa961b5fbb7b0c18af982de9564309cb4e0edb35f7
-Size (get_iplayer-3.36.tar.gz) = 150345 bytes
+BLAKE2s (get_iplayer-3.37.tar.gz) = fc7556ab6c74b214d8c158624336c420df5f6c5cd4a3814dbf51aa102c4accba
+SHA512 (get_iplayer-3.37.tar.gz) = bfb9d447f3ce8310a7cc52c5bb7aa6983258a355680d41cbf7e4d320fe130a05d13711c28158f3d6cf51ebcd36585bd938855d1f740c3e4679fda6965edc91f6
+Size (get_iplayer-3.37.tar.gz) = 151363 bytes

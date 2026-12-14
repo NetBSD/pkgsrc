@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.27 2025/10/13 12:14:46 abs Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/14 22:41:44 prlw1 Exp $
 
-DISTNAME=	get_iplayer-3.36
+DISTNAME=	get_iplayer-3.37
 CATEGORIES=	net multimedia
 MASTER_SITES=	${MASTER_SITE_GITHUB:=get-iplayer/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
