@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9050 2026/12/14 08:43:42 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9051 2026/12/14 08:45:35 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13347,3 +13347,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated databases/mysql80-cluster to 8.0.51 [jnemeth 2026-12-13]
 	Added sysutils/baculum version 15.0.3 [jnemeth 2026-12-14]
 	Updated devel/serie to 0.11.2 [pin 2026-12-14]
+	Updated sysutils/dua-cli to 3.2.0 [pin 2026-12-14]
