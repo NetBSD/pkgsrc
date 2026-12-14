@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9081 2026/12/14 18:20:37 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9082 2026/12/14 18:37:58 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13390,3 +13390,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-PPI to 1.292 [wiz 2026-12-14]
 	Updated textproc/p5-YAML-Tiny to 1.78 [wiz 2026-12-14]
 	Updated net/powerdns to 5.1.8nb2 [drixter 2026-12-14]
+	Updated www/py-idna to 3.22 [adam 2026-12-14]
+	Updated misc/py-icecream to 2.3.1 [adam 2026-12-14]
