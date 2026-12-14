@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9071 2026/12/14 14:06:46 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9072 2026/12/14 14:32:09 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13377,3 +13377,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/p5-Image-ExifTool to 13.68 [wiz 2026-12-14]
 	Updated time/p5-TimeDate to 2.37 [wiz 2026-12-14]
 	Updated audio/amp to 0.7.6nb2 [taca 2026-12-14]
+	Updated audio/fooyin to 0.16.1 [wiz 2026-12-14]
