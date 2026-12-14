@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2026/10/03 08:59:40 adam Exp $
+$NetBSD: distinfo,v 1.9 2026/12/14 14:43:09 adam Exp $
 
-BLAKE2s (python3_discogs_client-2.10.tar.gz) = c37a30cd2dc9f1bfdf0a22ea4bd5d0f222f132ffb6ce0859b598f2008d406d9a
-SHA512 (python3_discogs_client-2.10.tar.gz) = cb7265b8ca8ae35ac4bc1c89129aef252cc38d8764a082e841a0aea9288839887946fd50da02479a0c8a89c949996b3d64d32ba2049705b84750f691f8c10058
-Size (python3_discogs_client-2.10.tar.gz) = 39014 bytes
+BLAKE2s (python3_discogs_client-2.11.tar.gz) = bda9568eb4f1d4a77131da4f1ef7cd1da8a80aa737a83307923b6231d5995d58
+SHA512 (python3_discogs_client-2.11.tar.gz) = 5e6d0f0ca4e0d6167ea782d3fce5e89b34df816a04a4ec8bdaf82047ac9df2dfc8011175b1789bff0a974e037a4e01292f8a269ffbbec4a02093a6c1fe21f0fe
+Size (python3_discogs_client-2.11.tar.gz) = 39948 bytes

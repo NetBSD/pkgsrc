@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/10/03 08:59:40 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/14 14:43:09 adam Exp $
 
-DISTNAME=	python3_discogs_client-2.10
+DISTNAME=	python3_discogs_client-2.11
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/python3_//:S/_/-/}
 CATEGORIES=	audio python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/python3-discogs-client/}
