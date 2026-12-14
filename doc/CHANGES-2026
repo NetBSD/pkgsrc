@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9059 2026/12/14 11:38:29 fox Exp $
+$NetBSD: CHANGES-2026,v 1.9060 2026/12/14 11:45:38 fox Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13362,3 +13362,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added comms/py-esp-pylib version 1.2.1 [adam 2026-12-14]
 	Updated comms/py-esptool to 5.7.0 [adam 2026-12-14]
 	Updated sysutils/py-Glances to 5.0.0.1 [fox 2026-12-14]
+	Updated audio/fasttracker2 to 2.31 [fox 2026-12-14]
