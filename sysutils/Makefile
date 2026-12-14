@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1213 2026/12/05 15:09:01 thorpej Exp $
+# $NetBSD: Makefile,v 1.1214 2026/12/14 01:33:11 jnemeth Exp $
 #
 
 COMMENT=	System utilities
@@ -54,6 +54,7 @@ SUBDIR+=	bacula-clientonly
 SUBDIR+=	bacula-doc
 SUBDIR+=	bacula-qt5-console
 SUBDIR+=	bacula-tray-monitor-qt5
+SUBDIR+=	baculum
 SUBDIR+=	baloo-widgets
 SUBDIR+=	baloo5
 SUBDIR+=	bareos
