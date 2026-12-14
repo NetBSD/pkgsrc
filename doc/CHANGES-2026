@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9056 2026/12/14 09:53:24 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9057 2026/12/14 10:12:30 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13356,3 +13356,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-types-docutils to 0.23.1.20261212 [adam 2026-12-14]
 	Updated devel/py-inline-snapshot to 0.38.0 [adam 2026-12-14]
 	Updated textproc/py-jsonschema-rs to 0.66.0 [adam 2026-12-14]
+	Updated net/unbound to 1.26.3 [adam 2026-12-14]
+	Updated print/ghostscript-agpl to 10.08.1 [adam 2026-12-14]
+	Updated fonts/ghostscript-cidfonts-ryumin to 10.08.1 [adam 2026-12-14]
