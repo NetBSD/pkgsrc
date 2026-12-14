@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.2 2026/12/14 09:36:19 vins Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/14 14:39:50 vins Exp $
 
 DISTNAME=	mirmake_20141220.orig
 PKGNAME=	mirmake-20141220
@@ -29,7 +29,7 @@ MKSH=		${PREFIX}/bin/mksh
 UID=	`id -un`
 GID=	`id -gn`
 
-USE_FEATURES+=		nbcompat
+USE_FEATURES+=		cdefs
 
 CPPFLAGS.SunOS+=	-Du_int8_t=uint8_t -Du_int16_t=uint16_t
 CPPFLAGS.SunOS+=	-Du_int32_t=uint32_t -Du_int64_t=uint64_t
