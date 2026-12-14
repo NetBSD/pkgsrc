@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9061 2026/12/14 12:29:05 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9062 2026/12/14 12:37:07 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13364,3 +13364,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/py-Glances to 5.0.0.1 [fox 2026-12-14]
 	Updated audio/fasttracker2 to 2.31 [fox 2026-12-14]
 	Updated archivers/unrar to 7.3.3 [drixter 2026-12-14]
+	Updated security/ssldump to 2.0 [drixter 2026-12-14]
