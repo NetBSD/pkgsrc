@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.32 2026/11/29 17:56:35 wiz Exp $
+$NetBSD: distinfo,v 1.33 2026/12/14 20:55:43 wiz Exp $
 
-BLAKE2s (Sereal-Decoder-7.009.tar.gz) = ee34cc8b3ff65b9839285c811ffa9b05aaaaa27beb3900aab7900d92a43d127e
-SHA512 (Sereal-Decoder-7.009.tar.gz) = f4039cbb753dc999681bb31a3eb8327a3c3360522899b4736a8b6b707bdeb9e2be75632371705d6ed11c6a3ab7870ec3f931833043f121380c4c4db9713bbd5b
-Size (Sereal-Decoder-7.009.tar.gz) = 1533917 bytes
+BLAKE2s (Sereal-Decoder-7.013.tar.gz) = 58fc5f76a54a4db54b2446065c87c12aea59cc6c057a8eb181b71b54ab961ad2
+SHA512 (Sereal-Decoder-7.013.tar.gz) = bda5d17c9349c89b44a334a85a79db17e938c1bb98ab670d4dac02affb8e7e0297551e04fd8d20b96c108d3df27bce046859b10e16b953f53c67f9f9b2254cde
+Size (Sereal-Decoder-7.013.tar.gz) = 1564351 bytes
