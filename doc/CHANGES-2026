@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9048 2026/12/13 23:43:09 jnemeth Exp $
+$NetBSD: CHANGES-2026,v 1.9049 2026/12/14 01:26:28 jnemeth Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13345,3 +13345,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/palemoon to 35.1.0 [nia 2026-12-13]
 	Added security/py-cvelib version 1.8.0 [leot 2026-12-13]
 	Updated databases/mysql80-cluster to 8.0.51 [jnemeth 2026-12-13]
+	Added sysutils/baculum version 15.0.3 [jnemeth 2026-12-14]
