@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9087 2026/12/14 21:12:06 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9088 2026/12/14 22:42:04 prlw1 Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13397,3 +13397,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated converters/p5-Sereal to 7.013 [wiz 2026-12-14]
 	Removed emulators/darwin_lib [wiz 2026-12-14]
 	Updated net/xymonclient to 4.3.30nb3 [wiz 2026-12-14]
+	Updated net/get_iplayer to 3.37 [prlw1 2026-12-14]
