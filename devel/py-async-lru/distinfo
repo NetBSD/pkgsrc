@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2026/10/13 05:33:51 adam Exp $
+$NetBSD: distinfo,v 1.7 2026/12/14 09:17:04 adam Exp $
 
-BLAKE2s (async_lru-2.4.0.tar.gz) = c175f0b6673682a9c51092eaf695442f877ae12c485161c63662d1c56a3477f7
-SHA512 (async_lru-2.4.0.tar.gz) = 2c3c59b1dad7df18b5158d8cb56da285208f3e816f198ecc495bd95ac2deab1c55da072c93db141f46202d038ef6c8221c72f1124dfc8190de8babf7521b93eb
-Size (async_lru-2.4.0.tar.gz) = 22927 bytes
+BLAKE2s (async_lru-2.5.0.tar.gz) = 25f4dcb0ecca10ccf2bf97b99abb122c79301c35c2acf9ef0b8345b1eccd0386
+SHA512 (async_lru-2.5.0.tar.gz) = aa09cf567eb9368975416d49cd67a4f2d46421f6edba78f0e2875d7c494305fc5071e808a0bf44fcf953c21f0ba4fcf7cbdab7388e40bb3defc366e91b8aae25
+Size (async_lru-2.5.0.tar.gz) = 24835 bytes

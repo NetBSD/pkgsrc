@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/10/16 17:37:28 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/14 09:17:04 adam Exp $
 
-DISTNAME=	async_lru-2.4.0
+DISTNAME=	async_lru-2.5.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/async-lru/}
