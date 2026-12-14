@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/11/16 12:21:26 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/14 09:37:44 adam Exp $
 
-DISTNAME=	inline_snapshot-0.36.2
+DISTNAME=	inline_snapshot-0.38.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=i/inline_snapshot/}
