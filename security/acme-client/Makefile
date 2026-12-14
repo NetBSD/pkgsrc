@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2026/11/15 15:02:42 vins Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/14 07:40:30 vins Exp $
 
 DISTNAME=	acme-client-1.3.8
+PKGREVISION=	1
 CATEGORIES=	security
 # repo at	https://git.wolfsden.cz/acme-client-portable
 MASTER_SITES=	https://files.wolfsden.cz/releases/acme-client/
@@ -18,7 +19,9 @@ GNU_CONFIGURE=	yes
 
 BUILDLINK_TRANSFORM+=		opt:-std=c99:-std=gnu99			# strdup()
 BUILDLINK_TRANSFORM.NetBSD+=	opt:-D_GNU_SOURCE=1:-D_OPENBSD_SOURCE	# strtonum()
+BUILDLINK_TRANSFORM.SunOS+=	opt:-D_GNU_SOURCE=1:-D__EXTENSIONS__
 
+CPPFLAGS.SunOS+=	-Du_int8_t=uint8_t
 LIBS.SunOS+=		-lsocket	# getaddrinfo
 
 EGDIR=			share/examples/${PKGBASE}
