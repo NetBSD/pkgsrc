@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9083 2026/12/14 20:55:53 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9084 2026/12/14 20:56:34 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13393,3 +13393,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-idna to 3.22 [adam 2026-12-14]
 	Updated misc/py-icecream to 2.3.1 [adam 2026-12-14]
 	Updated converters/p5-Sereal-Decoder to 7.013 [wiz 2026-12-14]
+	Updated converters/p5-Sereal-Encoder to 7.013 [wiz 2026-12-14]
