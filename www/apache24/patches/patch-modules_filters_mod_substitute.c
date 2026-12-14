@@ -1,9 +1,9 @@
-$NetBSD: patch-modules_filters_mod_substitute.c,v 1.2 2023/10/19 14:22:02 wiz Exp $
+$NetBSD: patch-modules_filters_mod_substitute.c,v 1.2.24.1 2026/12/14 03:55:50 maya Exp $
 
 expr= support in RHS, from upstream trunk
 
---- modules/filters/mod_substitute.c.orig	2021-04-18 19:11:48.000000000 +0000
-+++ modules/filters/mod_substitute.c
+--- modules/filters/mod_substitute.c.orig	2026-12-06 22:25:29.000000000 +0100
++++ modules/filters/mod_substitute.c	2026-12-11 16:20:37.278918295 +0100
 @@ -30,6 +30,7 @@
  #include "util_varbuf.h"
  #include "apr_buckets.h"
@@ -12,7 +12,7 @@ expr= support in RHS, from upstream trunk
  #define APR_WANT_STRFUNC
  #include "apr_want.h"
  
-@@ -52,6 +53,7 @@ typedef struct subst_pattern_t {
+@@ -52,6 +53,7 @@
      apr_size_t patlen;
      int flatten;
      const char *from;
@@ -20,7 +20,7 @@ expr= support in RHS, from upstream trunk
  } subst_pattern_t;
  
  typedef struct {
-@@ -69,6 +71,11 @@ typedef struct {
+@@ -69,6 +71,11 @@
      apr_pool_t *tpool;
  } substitute_module_ctx;
  
@@ -32,7 +32,7 @@ expr= support in RHS, from upstream trunk
  static void *create_substitute_dcfg(apr_pool_t *p, char *d)
  {
      subst_dir_conf *dcfg =
-@@ -97,7 +104,7 @@ static void *merge_substitute_dcfg(apr_p
+@@ -97,7 +104,7 @@
       * In later 2.2 and 2.4 versions, SubstituteInheritBefore may be toggled
       * 'on' to follow the corrected/expected behavior, without violating POLS.
       */
@@ -41,7 +41,7 @@ expr= support in RHS, from upstream trunk
          a->patterns = apr_array_append(p, base->patterns,
                                            over->patterns);
      }
-@@ -137,11 +144,14 @@ static apr_status_t do_pattmatch(ap_filt
+@@ -153,11 +160,14 @@
      struct ap_varbuf vb;
      apr_bucket *b;
      apr_bucket *tmp_b;
@@ -57,7 +57,7 @@ expr= support in RHS, from upstream trunk
  
      APR_BRIGADE_INSERT_TAIL(mybb, inb);
      ap_varbuf_init(pool, &vb, 0);
-@@ -155,6 +165,16 @@ static apr_status_t do_pattmatch(ap_filt
+@@ -171,6 +181,16 @@
         force_quick = 1;
      }
      for (i = 0; i < cfg->patterns->nelts; i++) {
@@ -74,7 +74,7 @@ expr= support in RHS, from upstream trunk
          for (b = APR_BRIGADE_FIRST(mybb);
               b != APR_BRIGADE_SENTINEL(mybb);
               b = APR_BUCKET_NEXT(b)) {
-@@ -187,12 +207,26 @@ static apr_status_t do_pattmatch(ap_filt
+@@ -203,12 +223,26 @@
                       * line length reaches max_line_length.
                       */
                      apr_size_t space_left = cfg->max_line_length;
@@ -103,7 +103,7 @@ expr= support in RHS, from upstream trunk
                          have_match = 1;
                          /* get offset into buff for pattern */
                          len = (apr_size_t) (repl - buff);
-@@ -205,10 +239,10 @@ static apr_status_t do_pattmatch(ap_filt
+@@ -221,10 +255,10 @@
                               * are constanting allocing space and copying
                               * strings.
                               */
@@ -116,7 +116,7 @@ expr= support in RHS, from upstream trunk
                          }
                          else {
                              /*
-@@ -217,9 +251,9 @@ static apr_status_t do_pattmatch(ap_filt
+@@ -233,9 +267,9 @@
                               * Check if we still have space for this string and
                               * the replacement string.
                               */
@@ -128,7 +128,7 @@ expr= support in RHS, from upstream trunk
                              /*
                               * We now split off the string before the match
                               * as its own bucket, then isolate the matched
-@@ -230,8 +264,8 @@ static apr_status_t do_pattmatch(ap_filt
+@@ -246,8 +280,8 @@
                               * Finally, we create a bucket that contains the
                               * replacement...
                               */
@@ -139,10 +139,10 @@ expr= support in RHS, from upstream trunk
                                        f->r->connection->bucket_alloc);
                              /* ... and insert it */
                              APR_BUCKET_INSERT_BEFORE(b, tmp_b);
-@@ -282,6 +316,20 @@ static apr_status_t do_pattmatch(ap_filt
-                     while (!ap_regexec_len(script->regexp, pos, left,
-                                        AP_MAX_REG_MATCH, regm, 0)) {
-                         apr_status_t rv;
+@@ -341,6 +375,20 @@
+                                 regm[n].rm_eo -= pos - buff;
+                             }
+                         }
 +                        if (!have_match && script->expr_replacement) {
 +                            if (!rconf->expcache[i]) {
 +                                const char *err = NULL;
@@ -160,7 +160,7 @@ expr= support in RHS, from upstream trunk
                          ap_log_rerror(APLOG_MARK, APLOG_TRACE8, 0, f->r,
                                        "Matching found");
                          have_match = 1;
-@@ -296,7 +344,7 @@ static apr_status_t do_pattmatch(ap_filt
+@@ -355,7 +403,7 @@
                              if (regm[0].rm_so > 0)
                                  ap_varbuf_strmemcat(&vb, pos, regm[0].rm_so);
                              /* add replacement string, last argument is unsigned! */
@@ -169,7 +169,7 @@ expr= support in RHS, from upstream trunk
                                                    AP_MAX_REG_MATCH, regm,
                                                    cfg->max_line_length - vb.strlen);
                              if (rv != APR_SUCCESS)
-@@ -311,7 +359,7 @@ static apr_status_t do_pattmatch(ap_filt
+@@ -370,7 +418,7 @@
                                  return APR_ENOMEM;
                              space_left -= regm[0].rm_so;
                              rv = ap_pregsub_ex(pool, &repl,
@@ -178,7 +178,7 @@ expr= support in RHS, from upstream trunk
                                                 AP_MAX_REG_MATCH, regm,
                                                 space_left);
                              if (rv != APR_SUCCESS)
-@@ -464,6 +512,7 @@ static apr_status_t substitute_filter(ap
+@@ -541,6 +589,7 @@
              }
              APR_BUCKET_REMOVE(b);
              APR_BRIGADE_INSERT_TAIL(ctx->passbb, b);
@@ -186,7 +186,7 @@ expr= support in RHS, from upstream trunk
          }
          /*
           * No need to handle FLUSH buckets separately as we call
-@@ -694,6 +743,18 @@ static const char *set_pattern(cmd_parms
+@@ -771,6 +820,18 @@
  
      nscript->replacement = to;
      nscript->replen = strlen(to);
