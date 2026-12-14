@@ -1,11 +1,11 @@
-$NetBSD: patch-dist_scripts_Build.sh,v 1.1 2023/07/12 19:34:39 vins Exp $
+$NetBSD: patch-dist_scripts_Build.sh,v 1.2 2026/12/14 09:36:19 vins Exp $
 
 Support pdksh.
 Do not require perl.
 
 --- dist/scripts/Build.sh.orig	2014-12-20 22:34:27.000000000 +0000
 +++ dist/scripts/Build.sh
-@@ -66,6 +66,7 @@
+@@ -66,6 +66,7 @@ fi
  export SHELL=$new_mirksh
  unset MAKE
  
@@ -13,7 +13,19 @@ Do not require perl.
  [[ -n $BASH_VERSION ]] && shopt -s extglob
  
  # Directories
-@@ -262,9 +263,13 @@
+@@ -158,6 +159,11 @@ GNU)
+ 	dunused='-D__unused=__unused '
+ 	CPPFLAGS="$CPPFLAGS -D_GNU_SOURCE"
+ 	;;
++SunOS)
++        _obfm=ELF
++        _rtld=GNU
++	CPPFLAGS="$CPPFLAGS -D__EXTENSIONS__"
++	;;
+ esac
+ 
+ export CC=${CC:-gcc}
+@@ -262,9 +268,13 @@ cat >_t.c <<-'EOF'
  	}
  EOF
  $CC $CFLAGS -o _t.exe _t.c -Werror || rm -f _t.exe

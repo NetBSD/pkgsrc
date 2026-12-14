@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2023/07/12 19:34:39 vins Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/14 09:36:19 vins Exp $
 
 DISTNAME=	mirmake_20141220.orig
 PKGNAME=	mirmake-20141220
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	http://www.mirbsd.org/MirOS/dist/mir/make/
 
@@ -10,14 +11,13 @@ HOMEPAGE=	http://www.mirbsd.org/man1/make.htm
 COMMENT=	Portable version of MirBSD make(1) and associated tools
 LICENSE=	modified-bsd AND isc AND miros
 
-MKSH_BINPATHS=	/bin /usr/bin /usr/local/bin /sfw/bin /opt/local/bin
+MKSH_BINPATHS=	/bin /usr/bin /usr/local/bin
+MKSH_BINPATHS+=	/sfw/bin /opt/local/bin
 
 .for path in ${MKSH_BINPATHS}
-
 ## Do not require mksh. May cause edge-case issues.
 # .  if exists(${path}/ksh)
 # MKSH=		${path}/ksh
-
 .  if exists(${path}/mksh)
 MKSH=		${path}/mksh
 .  else
@@ -28,6 +28,11 @@ MKSH=		${PREFIX}/bin/mksh
 
 UID=	`id -un`
 GID=	`id -gn`
+
+USE_FEATURES+=		nbcompat
+
+CPPFLAGS.SunOS+=	-Du_int8_t=uint8_t -Du_int16_t=uint16_t
+CPPFLAGS.SunOS+=	-Du_int32_t=uint32_t -Du_int64_t=uint64_t
 
 REPLACE_INTERPRETER+=	mksh
 REPLACE.mksh.old=	.*/bin/env mksh

@@ -1,8 +1,13 @@
-$NetBSD: distinfo,v 1.1 2023/07/12 19:34:39 vins Exp $
+$NetBSD: distinfo,v 1.2 2026/12/14 09:36:19 vins Exp $
 
 BLAKE2s (mirmake_20141220.orig.tar.gz) = 0b7c1d14d47c8a36be95d55c51af816c52b6d54c475ada766fb8be813703a7a1
 SHA512 (mirmake_20141220.orig.tar.gz) = c7a66b8bb4c196ff1e676e4dac2dd67ab7c653ef6b64a2424ce8a3481434a4afca5436b8cb77cb954a4efc7ae7deedb656060f10b2d6f54b4d9f14c759a6d604
 Size (mirmake_20141220.orig.tar.gz) = 390984 bytes
-SHA1 (patch-Build.sh) = f1b5326882a2c5ae77586043567097fbe4e4e735
-SHA1 (patch-dist_scripts_Build.sh) = b733aa915f28af2690fc61b12067c2e2a532879b
+SHA1 (patch-Build.sh) = 4f5be94c660ca2272a28c48d3a8d3b2111b133ab
+SHA1 (patch-dist_contrib_mirmake.h) = 1974eeac4e828d3c193c95022dd8f4be59a9a66c
+SHA1 (patch-dist_scripts_Build.sh) = b79a3733a572a0018559b4cc2eb1ae3cdf4d596e
+SHA1 (patch-dist_src_include_getopt.h) = 0199931a6e32e43730b96032e952ef863d123308
+SHA1 (patch-dist_src_kern_include_libckern.h) = 811d73aba657e36b1f70bc6a47b6fced133fd459
+SHA1 (patch-dist_src_usr.bin_make_lowparse.c) = 9e91d56b235bba79f24699ffdba2e1901f2fc8e0
+SHA1 (patch-dist_src_usr.bin_make_util.c) = ad89a05ab5c776d15d08076976efc9f633531eaa
 SHA1 (patch-dist_src_usr.bin_xinstall_xinstall.c) = 4778683e066d85b03b26ef29d27bf7a50a75b53e
