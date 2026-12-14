@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/12/13 09:39:59 pin Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/14 08:48:13 pin Exp $
 
-DISTNAME=	wikid-3.2.5
+DISTNAME=	wikid-3.3.0
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=sharkthakftw/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
