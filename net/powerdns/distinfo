@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.64 2026/11/26 15:18:39 drixter Exp $
+$NetBSD: distinfo,v 1.65 2026/12/14 18:20:18 drixter Exp $
 
-BLAKE2s (pdns-5.1.7.tar.bz2) = 4cd441c27c1542621f4e3b14faa4e1bd70b3984442ca2368f7802024d2e35f03
-SHA512 (pdns-5.1.7.tar.bz2) = c33864fd70968ae6a9be241ab2f579e172487f7f60b26614614ffd2698a283751088f879ed3c8d6b87700abd303ac3138f35a67e9dafaeb4600b22e344788e63
-Size (pdns-5.1.7.tar.bz2) = 1556838 bytes
+BLAKE2s (pdns-5.1.8.tar.bz2) = 56cbea73bdab1cff512dfc354287d1a3e754fdbde8367c918c64cb10b938935a
+SHA512 (pdns-5.1.8.tar.bz2) = daa25a025fd0a60bbe9ef4c0614fd7d473a40eea3330fa87109df47b6f7ef6efb908e0aadbe0008e3b073580ae173fdd11fa0f6246afd13690af75567961a6c7
+Size (pdns-5.1.8.tar.bz2) = 1556784 bytes
 SHA1 (patch-pdns_misc.hh) = ffc2eea374157e25cae17743db900ff6e3101a66
 SHA1 (patch-pdns_qtype.hh) = 4d086e28e7bacc624cf7db199ac16ebafec88e04
 SHA1 (patch-pdns_version.cc) = 2b6d65a08a3b481a659908b74d5e573284f8b05e
