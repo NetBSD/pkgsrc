@@ -1,0 +1,7 @@
+$NetBSD: distinfo,v 1.1 2026/12/14 01:26:14 jnemeth Exp $
+
+BLAKE2s (bacula-community-Release-15.0.3.tar.gz) = 1b8f29f16af379b3ebb88456beb9352ff11bd776a147773f5f1c26aecd30ae37
+SHA512 (bacula-community-Release-15.0.3.tar.gz) = f94bcaf423e8e906e10516ce95815561f37d9d68d2235eee32cf38ca317ac8bbcb91ead348db4a89c65ed3ff5e29f05be819bd1118389de3f4853b7eefd06ae7
+Size (bacula-community-Release-15.0.3.tar.gz) = 16531731 bytes
+SHA1 (patch-Makefile) = b18327b10755868302dbe9885042d6914ef2be7c
+SHA1 (patch-protected_vendor_pradosoft_prado_framework_I18N_core_MessageSource__gettext.php) = eac91fc09bed36dda334a5eb1bde1530b0e72c64

@@ -1,0 +1,120 @@
+$NetBSD: patch-Makefile,v 1.1 2026/12/14 01:26:14 jnemeth Exp $
+
+* cp -a implies -RpP and some systems don't allow both -r and -R
+* don't install the installation checker script
+* install config files into examples directory
+* don't assume leading /usr
+
+--- Makefile.orig	2021-11-17 02:30:20.000000000 +0000
++++ Makefile
+@@ -15,9 +15,9 @@ SYSCONFDIR = /etc
+ SYSVARDIR = /var
+ CONFDIR = $(SYSCONFDIR)/$(NAME)
+ HTTPDCONFDIR = $(SYSCONFDIR)/$(HTTPDNAME)/$(HTTPDSITECONF)
+-UNITDIR = $(SYSUSRDIR)/lib/systemd/system
+-LOCALEDIR = $(SYSUSRDIR)/share/locale
+-WWWDIR ?= $(SYSUSRDIR)/share/$(NAME)/htdocs
++UNITDIR = /lib/systemd/system
++LOCALEDIR = /share/locale
++WWWDIR ?= /share/$(NAME)/htdocs
+ CACHEDIR = $(SYSVARDIR)/cache/$(NAME)
+ VARLIBDIR = $(SYSVARDIR)/lib/$(NAME)
+ LOGDIR = $(SYSVARDIR)/log
+@@ -83,18 +83,15 @@ build: prepare_build prepare_data prepar
+ 
+ prepare_build:
+ 	if [ -z "$(DESTDIR)" ]; then @echo "No DESTDIR given"; exit 1; fi
+-	mkdir -p $(DESTDIR)$(SYSCONFDIR) \
+-	$(DESTDIR)$(CONFDIR) \
+-	$(DESTDIR)$(HTTPDCONFDIR) \
+-	$(DESTDIR)$(UNITDIR) \
++	mkdir -p $(DESTDIR)$(EGDIR) \
+ 	$(DESTDIR)$(LOCALEDIR) \
+ 	$(DESTDIR)$(WWWDIR) \
+-	$(DESTDIR)$(WWWDIR)/$(cachedir)
+-	mkdir -m 750 -p $(DESTDIR)$(CONFDIR)/$(configdir)-api-apache \
+-	$(DESTDIR)$(CONFDIR)/$(configdir)-api-lighttpd \
+-	$(DESTDIR)$(CONFDIR)/$(configdir)-web-apache \
+-	$(DESTDIR)$(CONFDIR)/$(configdir)-web-lighttpd \
+-	$(DESTDIR)$(WWWDIR)/$(configcachedir) \
++	$(DESTDIR)$(WWWDIR)/$(cachedir) \
++	$(DESTDIR)$(EGDIR)/$(configdir)-api-apache \
++	$(DESTDIR)$(EGDIR)/$(configdir)-api-lighttpd \
++	$(DESTDIR)$(EGDIR)/$(configdir)-web-apache \
++	$(DESTDIR)$(EGDIR)/$(configdir)-web-lighttpd
++	mkdir -m 750 -p $(DESTDIR)$(WWWDIR)/$(configcachedir) \
+ 	$(DESTDIR)$(CACHEDIR) \
+ 	$(DESTDIR)$(VARLIBDIR)
+ 
+@@ -103,18 +100,18 @@ prepare_data: prepare_build
+ 	$(DESTDIR)$(WWWDIR)/$(datadir)/$(webdir) \
+ 	$(DESTDIR)$(WWWDIR)/$(datadir)/$(apidir) \
+ 	$(DESTDIR)$(WWWDIR)/$(datadir)/$(commondir)
+-	cp -ra $(webdatadirsrc) $(DESTDIR)$(WWWDIR)/$(datadir)/$(webdir)
++	cp -a $(webdatadirsrc) $(DESTDIR)$(WWWDIR)/$(datadir)/$(webdir)
+ 	cp -a $(webdatafilesrc) $(DESTDIR)$(WWWDIR)/$(datadir)/$(webdir)
+-	cp -ra $(apidatadirsrc) $(DESTDIR)$(WWWDIR)/$(datadir)/$(apidir)
+-	cp -ra $(commondatadirsrc) $(DESTDIR)$(WWWDIR)/$(datadir)/$(commondir)
++	cp -a $(apidatadirsrc) $(DESTDIR)$(WWWDIR)/$(datadir)/$(apidir)
++	cp -a $(commondatadirsrc) $(DESTDIR)$(WWWDIR)/$(datadir)/$(commondir)
+ 	cp -a $(datafilesrc) $(DESTDIR)$(WWWDIR)/$(datadir)
+ 	cp -a $(miscfilesrc) $(DESTDIR)$(WWWDIR)/
+ 
+ prepare_externals: prepare_build
+-	 cp -ra $(vendordir) $(DESTDIR)$(WWWDIR)/$(datadir)
++	 cp -a $(vendordir) $(DESTDIR)$(WWWDIR)/$(datadir)
+ 
+ prepare_themes: prepare_build
+-	cp -ra $(themesdir) $(DESTDIR)$(WWWDIR)
++	cp -a $(themesdir) $(DESTDIR)$(WWWDIR)
+ 
+ prepare_locale: prepare_build
+ 	for lang in $(localeweblang) ; do \
+@@ -131,16 +128,16 @@ prepare_locale: prepare_build
+ 	done
+ 
+ prepare_samples:
+-	install -m 644 $(samplesdir)/$(NAME)-api-lighttpd.conf $(DESTDIR)$(CONFDIR)
+-	install -m 644 $(samplesdir)/$(NAME)-web-lighttpd.conf $(DESTDIR)$(CONFDIR)
+-	install -m 644 $(samplesdir)/$(NAME)-api-lighttpd.service $(DESTDIR)$(UNITDIR)
+-	install -m 644 $(samplesdir)/$(NAME)-web-lighttpd.service $(DESTDIR)$(UNITDIR)
+-	install -m 644 $(samplesdir)/$(NAME)-api-apache.conf $(DESTDIR)$(HTTPDCONFDIR)/$(NAME)-api.conf
+-	install -m 644 $(samplesdir)/$(NAME)-web-apache.conf $(DESTDIR)$(HTTPDCONFDIR)/$(NAME)-web.conf
+-	install -m 600 $(samplesdir)/$(NAME).users $(DESTDIR)$(CONFDIR)/$(configdir)-api-lighttpd
+-	install -m 600 $(samplesdir)/$(NAME).users $(DESTDIR)$(CONFDIR)/$(configdir)-api-apache
+-	install -m 600 $(samplesdir)/$(NAME).users $(DESTDIR)$(CONFDIR)/$(configdir)-web-lighttpd
+-	install -m 600 $(samplesdir)/$(NAME).users $(DESTDIR)$(CONFDIR)/$(configdir)-web-apache
++	install -m 644 $(samplesdir)/$(NAME)-api-lighttpd.conf $(DESTDIR)$(EGDIR)
++	install -m 644 $(samplesdir)/$(NAME)-web-lighttpd.conf $(DESTDIR)$(EGDIR)
++	install -m 644 $(samplesdir)/$(NAME)-api-lighttpd.service $(DESTDIR)$(EGDIR)
++	install -m 644 $(samplesdir)/$(NAME)-web-lighttpd.service $(DESTDIR)$(EGDIR)
++	install -m 644 $(samplesdir)/$(NAME)-api-apache.conf $(DESTDIR)$(EGDIR)/$(NAME)-api.conf
++	install -m 644 $(samplesdir)/$(NAME)-web-apache.conf $(DESTDIR)$(EGDIR)/$(NAME)-web.conf
++	install -m 600 $(samplesdir)/$(NAME).users $(DESTDIR)$(EGDIR)/$(configdir)-api-lighttpd
++	install -m 600 $(samplesdir)/$(NAME).users $(DESTDIR)$(EGDIR)/$(configdir)-api-apache
++	install -m 600 $(samplesdir)/$(NAME).users $(DESTDIR)$(EGDIR)/$(configdir)-web-lighttpd
++	install -m 600 $(samplesdir)/$(NAME).users $(DESTDIR)$(EGDIR)/$(configdir)-web-apache
+ 	# Default link apache config file
+ 	#ln -s $(DESTDIR)$(CONFDIR)/$(configdir)-api-apache $(DESTDIR)$(WWWDIR)/$(datadir)/$(configdir)
+ 
+@@ -154,13 +151,13 @@ prepare_check_script:
+ 	sed -i -e "s#%HTTPDLOGS#$(HTTPDLOGS)#g" $(DESTDIR)/$(NAME)-install-checker.sh
+ 	sed -i -e "s#%LIGHTTPDLOGS#$(LIGHTTPDLOGS)#g" $(DESTDIR)/$(NAME)-install-checker.sh
+ 
+-setup: prepare_samples prepare_check_script
+-	sed -i -e "s#%DOCUMENTROOT#$(WWWDIR)#g" -e "s#%LOGDIR#$(HTTPDLOGS)#g" $(DESTDIR)$(HTTPDCONFDIR)/$(NAME)-api.conf
+-	sed -i -e "s#%DOCUMENTROOT#$(WWWDIR)#g" -e "s#%LOGDIR#$(HTTPDLOGS)#g" $(DESTDIR)$(HTTPDCONFDIR)/$(NAME)-web.conf
+-	sed -i -e "s#%DOCUMENTROOT#$(WWWDIR)#g" -e "s#%LOGDIR#$(LIGHTTPDLOGS)#g" $(DESTDIR)$(CONFDIR)/$(NAME)-api-lighttpd.conf
+-	sed -i -e "s#%DOCUMENTROOT#$(WWWDIR)#g" -e "s#%LOGDIR#$(LIGHTTPDLOGS)#g" $(DESTDIR)$(CONFDIR)/$(NAME)-web-lighttpd.conf
+-	sed -i -e "s#%CONFDIR#$(CONFDIR)#g" $(DESTDIR)$(UNITDIR)/$(NAME)-api-lighttpd.service
+-	sed -i -e "s#%CONFDIR#$(CONFDIR)#g" $(DESTDIR)$(UNITDIR)/$(NAME)-web-lighttpd.service
++setup: prepare_samples
++	sed -i -e "s#%DOCUMENTROOT#$(WWWDIR)#g" -e "s#%LOGDIR#$(HTTPDLOGS)#g" $(DESTDIR)$(EGDIR)/$(NAME)-api.conf
++	sed -i -e "s#%DOCUMENTROOT#$(WWWDIR)#g" -e "s#%LOGDIR#$(HTTPDLOGS)#g" $(DESTDIR)$(EGDIR)/$(NAME)-web.conf
++	sed -i -e "s#%DOCUMENTROOT#$(WWWDIR)#g" -e "s#%LOGDIR#$(LIGHTTPDLOGS)#g" $(DESTDIR)$(EGDIR)/$(NAME)-api-lighttpd.conf
++	sed -i -e "s#%DOCUMENTROOT#$(WWWDIR)#g" -e "s#%LOGDIR#$(LIGHTTPDLOGS)#g" $(DESTDIR)$(EGDIR)/$(NAME)-web-lighttpd.conf
++	sed -i -e "s#%CONFDIR#$(CONFDIR)#g" $(DESTDIR)$(EGDIR)/$(NAME)-api-lighttpd.service
++	sed -i -e "s#%CONFDIR#$(CONFDIR)#g" $(DESTDIR)$(EGDIR)/$(NAME)-web-lighttpd.service
+ 	find $(DESTDIR)/ -type f -name .gitignore -exec rm -f {} \;
+ 
+ lang_mo:
