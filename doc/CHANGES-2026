@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9057 2026/12/14 10:12:30 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9058 2026/12/14 10:40:13 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13359,3 +13359,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/unbound to 1.26.3 [adam 2026-12-14]
 	Updated print/ghostscript-agpl to 10.08.1 [adam 2026-12-14]
 	Updated fonts/ghostscript-cidfonts-ryumin to 10.08.1 [adam 2026-12-14]
+	Added comms/py-esp-pylib version 1.2.1 [adam 2026-12-14]
+	Updated comms/py-esptool to 5.7.0 [adam 2026-12-14]
