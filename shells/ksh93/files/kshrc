@@ -1,79 +1,147 @@
 #
-# Copyright 2009 Sun Microsystems, Inc.  All rights reserved.
-# Use is subject to license terms.
+# System-wide initialization for interactive ksh93 shells.
+# This file is sourced before ${HOME}/.kshrc.
 #
 
-# The contents of this file are subject to the terms of the
-# Common Development and Distribution License (the "License").
-# You may not use this file except in compliance with the License.
+[[ -o interactive && -n ${KSH_VERSION-} ]] || return 0
 
 #
-# This file is sourced by interactive ksh93 shells before ${HOME}/.kshrc
+# Shell options
 #
 
-# Enable "gmacs"+"multiline" editor mode if the user did not set an
-# input mode yet (for example via ${EDITOR}, ${VISUAL} or any
-# "set -o" flag)
-if [[ "$(set +o)" != ~(Er)--(gmacs|emacs|vi)( .*|) ]] ; then
-	set -o gmacs
-	# enable multiline input mode
-	set -o multiline
-	# enable globstar mode (match subdirs with **/)
-	set -o globstar
+## Set the default editing mode (if none has been selected).
+if [[ "$(set +o)" != ~(Er)--(gmacs|emacs|vi)( .*|) ]]; then
+        set -o gmacs
 fi
 
-#
-# Set a default prompt (<username>@<hostname>:<path><"($|#) ">) if
-# then variable does not exist in the environment.
-#
-if [[ "$(set)" != ~(E)PS1= && -z "${PS1-}" ]] ; then
-	PS1='$(set +o xtrace +o errexit
-                [[ -v COLUMNS ]] && printf "%*s\r%s" COLUMNS ""
-                printf "%s@%s:" "${LOGNAME-}" "$(/bin/hostname)"
-		ellip="${
-			[[ "${LC_ALL-}/${LANG-}" == ~(Elr)(.*UTF-8/.*|/.*UTF-8) ]] &&
-				printf "\u[2026]\n" || print "..." ; }"
-		p="${PWD/~(El)${HOME}/\~}"
-		(( ${#p} > 30 )) &&
-			print -r -n -- "${ellip}${p:${#p}-30:30}" ||
-			print -r -n -- "${p}"
-		[[ "${LOGNAME-}" == "root" ]] && print -n "# " || print -n "\$ "
-		)'
-fi
-
-#
-# Source extentions (pushd, popd and others) provided with ksh93u+m
-#
-fundir="@FUNDIR@"
-funcs=(cd dirs man mcd popd pushd)
-
-for fun in  ${funcs[@]/*/$fundir/\0}; do
-	[[ ! -f "${fun}" ]] || source $fun
+## Enable multiline input and globstar (** matches subdirectories).
+for op in multiline globstar; do
+  [[ ! -o "$op" ]] && set -o "$op"
 done
 
+#
+# Set a default prompt (<username>@<hostname>:<path><"($|#) ">),
+# if the variable does not exist in the environment.
+# Long paths are shortened to their last 30 characters.
+#
+
+## Cache hostname.
+if [[ -x "/bin/hostname" ]]; then
+    _host=$(/bin/hostname -s)
+else
+    _host=$(uname -n)
+fi
+
+if [[ -z "${PS1-}" ]]; then
+        PS1='$(
+
+                ## Determine the effective character locale.
+                _locale=${LC_ALL:-${LC_CTYPE:-${LANG:-}}}
+
+                ## Select an appropriate ellipsis.
+                if [[ $_locale == *[Uu][Tt][Ff]-8* ||
+                      $_locale == *[Uu][Tt][Ff]8* ]]; then
+                         printf -v _el '\u2026'
+                else
+                        _el=...
+                fi
+                ## Format wrkdir.
+                _path=$PWD
+
+                ## Replace $HOME with ~.
+                if [[ -n ${HOME-} ]]; then
+                        case $_path in
+                                "$HOME")
+                                        _path="~"
+                                        ;;
+                                "$HOME"/*)
+                                        _path="~${_path#"$HOME"}"
+                                        ;;
+                        esac
+                fi
+                ## Trim long paths.
+                if (( ${#_path} > 30 )); then
+                        _path="${_el}${_path:${#_path}-30:30}"
+                fi
+                ## Print the prompt.
+                printf "%s@%s:%s" \
+                        "${LOGNAME:-${USER:-unknown}}" \
+                        "$_host" \
+                        "$_path"
+
+                if (( EUID == 0 )); then
+                        printf " # "
+                else
+                        printf " \$ "
+                fi
+        )'
+fi
+
+#
+# Load optional ksh93u+m extensions found at:
+# [@FUNDIR@]
+#
+
+_ksh93_load_extensions()
+{
+        typeset fundir="@FUNDIR@"
+        typeset fun
+	typeset -a funcs=(cd man mcd popd pushd)
+
+	[[ -d $fundir ]] || return 0
+	for fun in ${funcs[@]/*/$fundir/\0}; do
+	    [[ ! -r "${fun}" ]] || source "$fun"
+	done
+}
+
+_ksh93_load_extensions
+unset -f _ksh93_load_extensions
+
+
+#
 # Additional functions
+#
 
-## show history
-hist() {
-	fc -l 1 | sort | uniq;
+## Show command history.
+hist()
+{
+        fc -l "$@"
 }
 
-## clear buffer
-cls() {
-	tput clear; echo $'\e[3J';
+
+## Clear terminal buffer.
+cls()
+{
+        [[ -t 1 ]] || return 1
+
+        command tput clear
 }
 
-## kill job
-stop() {
-	kill -9 "${@:-%%}";
+
+# Terminate a process or job using SIGTERM;
+# with no arguments, terminate the current job.
+stop()
+{
+        if (( $# )); then
+                kill -TERM "$@"
+        else
+                kill -TERM %%
+        fi
 }
 
-## show pid
-pid() {
-	ps -e | grep $@ | cut -d" " -f1;
-}
 
-## print directory tree
-tree() {
-	exec find -- ${1:-.} | sed -Ee '2,$s:[^/]*/:   :g; s:   ([^ ]+)$:|_ \1:'
+## Show process IDs matching a command name or substring.
+pid()
+{
+        if (( $# != 1 )); then
+                printf "Usage: pid command\n" >&2
+                return 2
+        fi
+
+        command ps -ax -o pid= -o comm= |
+                awk -v needle="$1" '
+                        index($2, needle) {
+                                print $1
+                        }
+                '
 }

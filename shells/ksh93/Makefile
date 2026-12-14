@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.18 2026/05/03 06:21:25 vins Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/14 06:29:12 vins Exp $
 
 DISTNAME=	ksh93-1.0.10
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	shells
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ksh93/}
 GITHUB_PROJECT=	ksh
-GITHUB_TAG=	v${PKGVERSION_NOREV:S/beta/-beta/}
+GITHUB_TAG=	v${PKGVERSION_NOREV}
 
 MAINTAINER=	vins@NetBSD.org
 HOMEPAGE=	http://www.kornshell.com/
@@ -41,7 +41,7 @@ MAKE_FLAGS+=		SHELL=${SH:Q} CC=${CC:Q}	\
 
 INSTALL_ENV+=		MANDIR=${PKGMANDIR}
 
-PKG_SHELL=	bin/ksh93
+PKG_SHELL=		bin/ksh93
 
 post-extract:
 	${RUN} cp ${FILESDIR}/kshrc ${WRKSRC}/src/cmd/ksh93

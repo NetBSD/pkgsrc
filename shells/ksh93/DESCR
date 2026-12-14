@@ -1,4 +1,4 @@
-The ksh 93u+m reboot incorporates many of the bugfixes found in the last
-unstable AST beta version (93v-), backported to the most recent official
-release (93u+), plus patches from OpenSUSE, Red Hat, and Solaris, as
-well as many new fixes from the community.
+This is a fork of AT&T ksh93, started off from last stable release (93u+,
+2012-08-01), backporting many of the bugfixes found in the last unstable
+AST beta version (93v-), plus patches from OpenSUSE, Red Hat, and
+Solaris, as well as many new fixes from the community.
