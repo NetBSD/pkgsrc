@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/14 10:38:34 adam Exp $
+
+BLAKE2s (esp_pylib-1.2.1.tar.gz) = 5ff9b0e6efa13588bbac40e862295587e134493d90b025f08d3d14968a9d5801
+SHA512 (esp_pylib-1.2.1.tar.gz) = b8f5f7c5749c1c0369dc065b2bdadcc8c9c8b3f2cd510221bc64f2b50edbd0ccd20bf8fa9a77fc93a117a6528ff3739302b57898fc5f33e7489ec2f819dfbd28
+Size (esp_pylib-1.2.1.tar.gz) = 100567 bytes
