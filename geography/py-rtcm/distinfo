@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2026/12/04 00:23:25 gdt Exp $
+$NetBSD: distinfo,v 1.7 2026/12/14 12:46:14 gdt Exp $
 
-BLAKE2s (pyrtcm-1.2.2.tar.gz) = 74565b3b994ce4e58253578a967a68aee90f89b544d927ee9875e6f37b6db7e4
-SHA512 (pyrtcm-1.2.2.tar.gz) = 5d23b427c024e88c020f8621d558e663e9170290e2c9047a8bfb9aadfcc5f1eff4e2cfc1f876249f333854f431abaf912dbb626647c17f41d24b7c09b4ba2265
-Size (pyrtcm-1.2.2.tar.gz) = 150557 bytes
+BLAKE2s (pyrtcm-1.2.4.tar.gz) = 0d249a2f2b6877d430ed3c0da6a0adf7caa0ed63d482a5f53f245d0fcff7caf8
+SHA512 (pyrtcm-1.2.4.tar.gz) = fcf1c0c605972425fd6971b9bbd059607eee76798c68ecedec471ea39d184e07beb5fc8296f1b43de05c354d825993bcb18a6af3a6c4b1bdcca53a3eb93e29c4
+Size (pyrtcm-1.2.4.tar.gz) = 170954 bytes
