@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2026/04/26 09:05:30 adam Exp $
+$NetBSD: distinfo,v 1.9 2026/12/14 14:52:28 adam Exp $
 
-BLAKE2s (mediafile-0.17.0.tar.gz) = 6f3fff1509cc54c7147e237ad7ab013ff9cb06467c05cb3794cdef356f201177
-SHA512 (mediafile-0.17.0.tar.gz) = dbd2715c519615c5580c4f6569a7ce37b66dd0ab0ff0c2875ef1edf42012772c8338be02dc6abde91997b68431ce3116ff8bf062029e9252df69c5f83a0c4c2f
-Size (mediafile-0.17.0.tar.gz) = 24612 bytes
+BLAKE2s (mediafile-0.18.0.tar.gz) = 4326a6cd9e077ee426c3cf8386b18de69ff33dbd7550135fe45270852e91aac1
+SHA512 (mediafile-0.18.0.tar.gz) = d32b9a32d6a547f3ef2a1f690f53c5791e4d78f4382b616c0f798d2b92cbd6398f2a3465d29ee4eb9ffbe6736db23c41b414fe0274cbef4bd605b3dc43db4d2f
+Size (mediafile-0.18.0.tar.gz) = 24711 bytes
