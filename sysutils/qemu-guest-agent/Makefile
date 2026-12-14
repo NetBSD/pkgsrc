@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.18 2026/09/30 07:18:39 adam Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/14 15:32:45 wiz Exp $
 
 .include "../../emulators/qemu/Makefile.common"
 
@@ -16,8 +16,6 @@ UNLIMIT_RESOURCES=	datasize
 HAS_CONFIGURE=		yes
 
 RCD_SCRIPTS=		qemu-guest-agent
-
-CONFLICTS+=		qemu-[0-9]*
 
 # https://github.com/qemu/qemu/commit/56208a0d473c6db263cc333c787ca48b502d72ab
 GCC_REQD+=		7
