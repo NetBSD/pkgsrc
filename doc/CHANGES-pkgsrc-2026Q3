@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.18 2026/12/13 17:30:12 maya Exp $
+$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.19 2026/12/14 16:49:22 bsiegert Exp $
 
 Changes to packages and infrastructure on the pkgsrc-2026Q3 branch:
 
@@ -245,6 +245,12 @@ devel/ruby-version_gem: Updated to allow other security fixes.
 
 Pullup ticket #7385 - requested by taca
 www/apache24: Security fix
+
+Pullup ticket #7386 - requested by nia
+fonts/fontconfig: font rendering fix
+
+Pullup ticket #7387 - requested by nia
+audio/exaile: build fix
 
 Pullup ticket #7388 - requested by riastradh
 www/nginx: Security fix
