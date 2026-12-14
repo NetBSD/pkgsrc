@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.12 2021/10/26 09:58:46 nia Exp $
+$NetBSD: distinfo,v 1.13 2026/12/14 14:06:31 taca Exp $
 
 BLAKE2s (amp-0.7.6.tgz) = 69470e91e9c55475c7371be38a9389e81ab8b9b84f256b1eebefb5b0c960edd0
 SHA512 (amp-0.7.6.tgz) = 2ea0c3cb5fef2b93cab5bc37e29c994d6c6e43285b0f0d41f3ddd1d0ab6c48bcf9171989eecab00e3d5fbcd85164072b34e006183dc8ed48f309072ccd95b571
@@ -7,7 +7,7 @@ SHA1 (patch-aa) = 56696e88276b770d24b20076e780bc28798d5f8c
 SHA1 (patch-ab) = ebc50cdbad38f3099c633659ecb47d5b99924bc7
 SHA1 (patch-ac) = 67b9b1e200e901ef7ee98f0e384b062c7a99886b
 SHA1 (patch-ad) = 2ef2d0b7c5357309c462261e2c669cc39a774add
-SHA1 (patch-ae) = 02f51831848db99af1b1822a5ae5cb63c1d8527c
+SHA1 (patch-ae) = f880b219c69a87deb15d8e63d26aaf3ff1d7a925
 SHA1 (patch-af) = ba1346af447b2f1b67273c0541c5f8dd78ecd3ee
 SHA1 (patch-ag) = 30198a34d1998630c9bea4d7d1242d3e46d099db
 SHA1 (patch-ah) = c0e41494ad4c71be2f8dd63e9fef4d9b1038310f

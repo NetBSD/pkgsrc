@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.25 2025/04/21 16:21:39 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/14 14:06:31 taca Exp $
 
 DISTNAME=	amp-0.7.6
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_LOCAL}
 # was ftp://ftp.rasip.fer.hr/pub/mpeg/
@@ -13,8 +13,12 @@ COMMENT=	Another mp3 player
 NO_SRC_ON_FTP=	Already in MASTER_SITE_LOCAL
 
 GNU_CONFIGURE=	yes
+USE_TOOLS+=	autoconf
 
 INSTALLATION_DIRS=	bin ${PKGMANDIR}/man1
+
+pre-configure:
+	cd ${WRKSRC} && ${PKGSRC_SETENV} ${CONFIGURE_ENV} autoconf -f
 
 do-install:
 	${INSTALL_PROGRAM} ${WRKSRC}/amp ${DESTDIR}${PREFIX}/bin
