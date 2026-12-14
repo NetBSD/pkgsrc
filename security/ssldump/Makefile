@@ -1,28 +1,23 @@
-# $NetBSD: Makefile,v 1.35 2023/10/24 22:11:00 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/14 12:36:48 drixter Exp $
 #
 
-DISTNAME=	ssldump-0.9b3
-PKGREVISION=	18
+DISTNAME=	ssldump-2.0
 CATEGORIES=	security
-#MASTER_SITES=	http://www.rtfm.com/ssldump/
+MASTER_SITES=	${MASTER_SITE_GITHUB:=adulau/}
+GITHUB_TAG=	v${PKGVERSION_NOREV}
 
-MAINTAINER=	pkgsrc-users@NetBSD.org
-#HOMEPAGE=	http://www.rtfm.com/ssldump/
+MAINTAINER=	drixter@e-utp.net
+HOMEPAGE=	https://github.com/adulau/ssldump/
 COMMENT=	SSLv3/TLS network protocol analyzer
-
-GNU_CONFIGURE=	YES
-USE_TOOLS+=	gmake
-
-CONFIGURE_ARGS+=	--with-pcap-inc=${BUILDLINK_PREFIX.libpcap}/include \
-			--with-pcap-lib=${BUILDLINK_PREFIX.libpcap}/lib \
-			--with-openssl-inc=${BUILDLINK_PREFIX.openssl}/include \
-			--with-openssl-lib=${BUILDLINK_PREFIX.openssl}/lib
-
-INSTALL_MAKE_FLAGS+=	BINDIR=${DESTDIR}${PREFIX}/sbin \
-			MANDIR=${DESTDIR}${PREFIX}/${PKGMANDIR}
+LICENSE=	original-bsd
 
 CFLAGS.SunOS+=	-Du_int16_t=uint16_t
 
+CMAKE_CONFIGURE_ARGS+=	-DCMAKE_INSTALL_BINDIR=sbin
+
+.include "../../devel/cmake/build.mk"
+.include "../../devel/libnet/buildlink3.mk"
+.include "../../textproc/json-c/buildlink3.mk"
 .include "../../net/libpcap/buildlink3.mk"
 .include "../../security/openssl/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"

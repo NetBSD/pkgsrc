@@ -1,11 +1,7 @@
-$NetBSD: distinfo,v 1.15 2021/10/26 11:18:03 nia Exp $
+$NetBSD: distinfo,v 1.16 2026/12/14 12:36:48 drixter Exp $
 
-BLAKE2s (ssldump-0.9b3.tar.gz) = d742b88e7df553b3350cd07c3a051f686d2e01e91a44693d6eac826eb909de8e
-SHA512 (ssldump-0.9b3.tar.gz) = ea81558a243950ab43354c9f33c0a4feae0ae859bc2bd6e6b58838a01f4a1e7a6447f2a9ab1fa40bbe8dbd6c3630c489c17fc9c066cacfddfb64269b0cd5090a
-Size (ssldump-0.9b3.tar.gz) = 137435 bytes
-SHA1 (patch-aa) = 8ab6a65c0e338e99249a0c90b87340252494020a
-SHA1 (patch-ab) = b56510f59ad2b3d520a9b0378c2502cac247268a
-SHA1 (patch-ad) = 585454408e6460b5215054be8682a9240570350a
-SHA1 (patch-aes) = 75180402f5a8d775dd27049700717d30063f3de9
-SHA1 (patch-ssl_ssl_enum.c) = 84758d9404326c7c6d4c009d4aeea8f4bbfa4c67
-SHA1 (patch-ssl_ssl_enums.c) = 62427f95a447193813ca8e7f1f97e1935574b8ab
+BLAKE2s (ssldump-2.0.tar.gz) = 79fcc57328a0bf69e026d5aca39360b1dbdfa9e41025540effbcc929f135ae5c
+SHA512 (ssldump-2.0.tar.gz) = f620492d521d454b386dbfa51fe7b9e9feb9372607be195f6071a99ce69deafc57e126cf49a60de4ae5784578449e3bb4afa9e503854a37a909c8f0a21ba2b44
+Size (ssldump-2.0.tar.gz) = 201353 bytes
+SHA1 (patch-base_pcap-snoop.c.in) = 3421f93f1daec9a1e9d30594e9a372e3ce672146
+SHA1 (patch-pcap_pcap__logger.c) = aaa0d1f3ae5ace6b4d7abb7457f9d1581678c283

@@ -1,0 +1,15 @@
+$NetBSD: patch-base_pcap-snoop.c.in,v 1.1 2026/12/14 12:36:49 drixter Exp $
+
+Follow OpenBSD logic for NetBSD
+
+--- base/pcap-snoop.c.in.orig	2026-12-12 21:05:40.642370508 +0000
++++ base/pcap-snoop.c.in
+@@ -48,7 +48,7 @@
+ 
+ #include <pcap.h>
+ #include <unistd.h>
+-#ifndef __OpenBSD__
++#if !defined(__OpenBSD__) && !defined(__NetBSD__)
+ #include <pcap-bpf.h>
+ #endif
+ #ifndef _WIN32
