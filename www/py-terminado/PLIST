@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2023/12/07 17:28:44 adam Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/14 12:52:44 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -6,6 +6,12 @@ ${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
 ${PYSITELIB}/terminado/__init__.py
 ${PYSITELIB}/terminado/__init__.pyc
 ${PYSITELIB}/terminado/__init__.pyo
+${PYSITELIB}/terminado/_spawn.py
+${PYSITELIB}/terminado/_spawn.pyc
+${PYSITELIB}/terminado/_spawn.pyo
+${PYSITELIB}/terminado/_spawn_helper.py
+${PYSITELIB}/terminado/_spawn_helper.pyc
+${PYSITELIB}/terminado/_spawn_helper.pyo
 ${PYSITELIB}/terminado/_static/terminado.js
 ${PYSITELIB}/terminado/_version.py
 ${PYSITELIB}/terminado/_version.pyc
