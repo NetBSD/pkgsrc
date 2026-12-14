@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.83 2026/11/29 16:10:02 wiz Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/14 13:38:23 adam Exp $
 #
 # Changes: https://urwid.org/changelog.html
 
-DISTNAME=	urwid-5.2.1
+DISTNAME=	urwid-5.3.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=u/urwid/}
@@ -14,7 +14,7 @@ LICENSE=	gnu-lgpl-v2.1
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=80.8.0:../../devel/py-setuptools
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools_scm>=8.1.0:../../devel/py-setuptools_scm
-DEPENDS+=	${PYPKGPREFIX}-wcwidth>=0.4:../../devel/py-wcwidth
+DEPENDS+=	${PYPKGPREFIX}-wcwidth>=0.9.2:../../devel/py-wcwidth
 TEST_DEPENDS+=	${PYPKGPREFIX}-exceptiongroup>=0:../../devel/py-exceptiongroup
 TEST_DEPENDS+=	${PYPKGPREFIX}-gobject3>=0:../../devel/py-gobject3
 TEST_DEPENDS+=	${PYPKGPREFIX}-test-asyncio>=0:../../devel/py-test-asyncio
