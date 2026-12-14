@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9076 2026/12/14 17:29:01 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9077 2026/12/14 17:30:03 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13385,3 +13385,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-django-import-export to 4.4.7 [adam 2026-12-14]
 	Updated converters/p5-Cpanel-JSON-XS to 4.84 [wiz 2026-12-14]
 	Updated graphics/p5-GD to 2.92 [wiz 2026-12-14]
+	Updated converters/p5-JSON to 4.12 [wiz 2026-12-14]
