@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.32 2026/11/22 08:33:00 wiz Exp $
+$NetBSD: distinfo,v 1.33 2026/12/14 17:30:38 wiz Exp $
 
-BLAKE2s (libnet-3.17.tar.gz) = 448e758d391a341eb43e03430f69f77a9aa826d741bfb78c845de61562448976
-SHA512 (libnet-3.17.tar.gz) = caded6aa67c8d231e50856eeae625d1cf38645735d61c589acc3d0b964082b30055d592b68ec9058a67e93ec5ca0b2daca3d536b645407c12bad217eb517bc52
-Size (libnet-3.17.tar.gz) = 102128 bytes
+BLAKE2s (libnet-3.18.tar.gz) = 9f52fe8fcb07ad2f99dc5d948a0857989026b665c489d42cabf214649d9bd195
+SHA512 (libnet-3.18.tar.gz) = caf8e5bb472f6e2b839bf2f628c862bcc940b56e66ec4eb3d743f99ea7d19a1e735c58678ce1ba8c3e3f038015cbe9ff9fa34b750d5df778bd3e7318609fea8e
+Size (libnet-3.18.tar.gz) = 103934 bytes
 SHA1 (patch-aa) = cb38ca4c56af2c8bc1b6592fc115b22bf0ae35a0
