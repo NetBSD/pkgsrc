@@ -1,12 +1,12 @@
-@comment $NetBSD: PLIST,v 1.27 2026/12/09 10:36:39 fox Exp $
+@comment $NetBSD: PLIST,v 1.28 2026/12/14 11:38:09 fox Exp $
 bin/glances-${PYVERSSUFFIX}
-${PYSITELIB}/${WHEEL_INFODIR}/METADATA
-${PYSITELIB}/${WHEEL_INFODIR}/RECORD
-${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
-${PYSITELIB}/${WHEEL_INFODIR}/entry_points.txt
-${PYSITELIB}/${WHEEL_INFODIR}/licenses/AUTHORS
-${PYSITELIB}/${WHEEL_INFODIR}/licenses/COPYING
-${PYSITELIB}/${WHEEL_INFODIR}/top_level.txt
+${PYSITELIB}/glances-5.0.0.dist-info/METADATA
+${PYSITELIB}/glances-5.0.0.dist-info/RECORD
+${PYSITELIB}/glances-5.0.0.dist-info/WHEEL
+${PYSITELIB}/glances-5.0.0.dist-info/entry_points.txt
+${PYSITELIB}/glances-5.0.0.dist-info/licenses/AUTHORS
+${PYSITELIB}/glances-5.0.0.dist-info/licenses/COPYING
+${PYSITELIB}/glances-5.0.0.dist-info/top_level.txt
 ${PYSITELIB}/glances/__init__.py
 ${PYSITELIB}/glances/__init__.pyc
 ${PYSITELIB}/glances/__init__.pyo

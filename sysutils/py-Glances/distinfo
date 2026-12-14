@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.50 2026/12/09 10:36:39 fox Exp $
+$NetBSD: distinfo,v 1.51 2026/12/14 11:38:09 fox Exp $
 
-BLAKE2s (glances/glances-5.0.0.tar.gz) = b1442561b4cf9c0ccf3a472254c0003802fbd6bf064f3bfa7810b3aae5af5c69
-SHA512 (glances/glances-5.0.0.tar.gz) = 477408b4e9662b21721f97cad86356833c3c2b00d4e4a2ed688ed67c0fcad0754ed05df3b3ef11818175f0ae547f8842d011d17e81271b702479fa5e79da364c
-Size (glances/glances-5.0.0.tar.gz) = 10699579 bytes
+BLAKE2s (glances/glances-5.0.0.1.tar.gz) = b31ec7146c93e5fa5e887f0ec116c3ddf9828c8065c866d90ee33658f43735a8
+SHA512 (glances/glances-5.0.0.1.tar.gz) = 4ee2e8bfb0d94b14d47afc658c6c30e949a34971488a408d367927885a3b5503eed793ea60bf4b7817074740e2b2d964c575115fd118a967bbd90ec455e11bcb
+Size (glances/glances-5.0.0.1.tar.gz) = 10699596 bytes
