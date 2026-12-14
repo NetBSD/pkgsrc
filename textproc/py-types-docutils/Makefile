@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/11/25 16:59:13 adam Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/14 09:18:16 adam Exp $
 
-DISTNAME=	types_docutils-0.23.0.20261122
+DISTNAME=	types_docutils-0.23.1.20261212
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/types-docutils/}
