@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/10/17 08:56:05 adam Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/14 14:44:13 adam Exp $
 
-DISTNAME=	distlib-0.4.4
+DISTNAME=	distlib-0.4.5
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/distlib/}
