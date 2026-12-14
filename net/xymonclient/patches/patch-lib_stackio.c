@@ -1,10 +1,25 @@
-$NetBSD: patch-lib_stackio.c,v 1.1 2026/07/28 21:23:17 wiz Exp $
+$NetBSD: patch-lib_stackio.c,v 1.2 2026/12/14 21:11:57 wiz Exp $
+
+Fix memory leak in error case.
 
 Fix ctype(3) usage.
 
---- lib/stackio.c.orig	2026-07-28 21:20:40.501578374 +0000
+--- lib/stackio.c.orig	2019-08-30 23:01:18.000000000 +0000
 +++ lib/stackio.c
-@@ -439,7 +439,7 @@ char *stackfgets(strbuffer_t *buffer, char *extraincl)
+@@ -236,6 +236,12 @@ FILE *stackfopen(char *filename, char *mode, void **v_
+ 			*listhead = newlistitem;
+ 		}
+ 	}
++	else if (fdhead == NULL) {
++		xfree(stackfd_base);
++		stackfd_base = NULL;
++		xfree(stackfd_mode);
++		stackfd_mode = NULL;
++	}
+ 
+ 	MEMUNDEFINE(stackfd_filename);
+ 
+@@ -439,7 +445,7 @@ char *stackfgets(strbuffer_t *buffer, char *extraincl)
  			eol = bufpastwhitespace + strcspn(bufpastwhitespace, "\r\n"); if (eol) { eolchar = *eol; *eol = '\0'; }
  			newfn = bufpastwhitespace + strcspn(bufpastwhitespace, " \t");
  			newfn += strspn(newfn, " \t");
@@ -13,7 +28,7 @@ Fix ctype(3) usage.
  
  			if (*newfn && (stackfopen(newfn, "r", (void **)fdhead->listhead) != NULL))
  				return stackfgets(buffer, extraincl);
-@@ -457,7 +457,7 @@ char *stackfgets(strbuffer_t *buffer, char *extraincl)
+@@ -457,7 +463,7 @@ char *stackfgets(strbuffer_t *buffer, char *extraincl)
  			eol = bufpastwhitespace + strcspn(bufpastwhitespace, "\r\n"); if (eol) { eolchar = *eol; *eol = '\0'; }
  			dirfn = bufpastwhitespace + 9;
  			dirfn += strspn(dirfn, " \t");
