@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.7 2026/12/02 09:49:31 wiz Exp $
+$NetBSD: distinfo,v 1.8 2026/12/14 13:56:14 wiz Exp $
 
-BLAKE2s (webkitgtk-2.54.4.tar.xz) = 6d6a711bc874e5b4800394dd39f139e97376d710f89c935c071d040747d7017c
-SHA512 (webkitgtk-2.54.4.tar.xz) = 9bb45ba392f3e714ed9c340cafa02f4d373868577058038a1420aa929a7af88aabc5e00d33b68e7691d1235bfb5ed24e3a54e2f339d81e3168b01d4c162f5818
-Size (webkitgtk-2.54.4.tar.xz) = 49663480 bytes
+BLAKE2s (webkitgtk-2.54.5.tar.xz) = e9120600d2662c68c340156ef3159af9bf3c04f46c386bd63573b5f4277b4f54
+SHA512 (webkitgtk-2.54.5.tar.xz) = d9a2b20facc5f1456cf0c6b71f717dab34416819ace9b8d1d54f5405ed7fe60f827b478cd6783763c84e71e4a246437f4a2c86847f6b655cc04ef53dec148330
+Size (webkitgtk-2.54.5.tar.xz) = 49662580 bytes
 SHA1 (patch-Source_JavaScriptCore_assembler_ARM64Assembler.h) = 4980f15a5ef0b69345d8d333ded1d3dbbae8b6fc
 SHA1 (patch-Source_JavaScriptCore_runtime_JSCBytecodeCacheVersion.cpp) = 946356c2c8e74a245b4fdd06f6a9a44cfa8af8f0
 SHA1 (patch-Source_JavaScriptCore_runtime_MathCommon.cpp) = 200bf0b3b7746642b1d806b22b3add9ea27af537
