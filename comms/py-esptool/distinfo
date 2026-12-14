@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2025/12/15 11:07:49 triaxx Exp $
+$NetBSD: distinfo,v 1.16 2026/12/14 10:39:54 adam Exp $
 
-BLAKE2s (esptool-5.1.0.tar.gz) = abd74868b37d567ea2dfe0a50c1dc5ac075238581fcd7ed8b34c9daf6f1dd35a
-SHA512 (esptool-5.1.0.tar.gz) = b249a7637f8e0e373a2040bd541ad0e2e90cdcc4040c94747b6d6584bfb081ea69651fd980398eb80a90316ae7039fd6f5314db37b7b37f8ca0dba48deb518e3
-Size (esptool-5.1.0.tar.gz) = 383926 bytes
+BLAKE2s (esptool-5.7.0.tar.gz) = 8a45042db86d51a49982a8446465f841b1b607214abd6c72a7eef7b1a3f6ea13
+SHA512 (esptool-5.7.0.tar.gz) = 54982aebb61c9d153eb1899f5db9c157cee15512958f5b8dffda8eb87aacdbc9cb5253b759e54c209dea4d5a84440607f4a2501fe1aa515421e711190a039e2a
+Size (esptool-5.7.0.tar.gz) = 548061 bytes
