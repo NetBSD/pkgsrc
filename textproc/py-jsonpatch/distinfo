@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/11/25 08:05:13 adam Exp $
+$NetBSD: distinfo,v 1.5 2026/12/14 13:05:46 adam Exp $
 
-BLAKE2s (jsonpatch-1.48.tar.gz) = d528b249d4949552336b5e67b74a6b00097a9263920b7f371c99a36958e0b927
-SHA512 (jsonpatch-1.48.tar.gz) = 9b52b381467f3f87124148dd24c7134febe5af5974f51bdc8ee235c84b83a6bd558f644da7c5bc1e47d53108670f9ac46c74535170c256357a7bee62e5d800d4
-Size (jsonpatch-1.48.tar.gz) = 85549 bytes
+BLAKE2s (jsonpatch-1.49.tar.gz) = b4f2e1b8144c745a092c562cd7b3f57158069c86418457ffdb69565a7112e310
+SHA512 (jsonpatch-1.49.tar.gz) = 47f98b7cc1fb61cbcd46adcf29896a31f0e015824722752e8f23d41f028a9a8bfdd84eb85d0a1c44ab8bb1ad1bcad2040e7bbcb3946acad95c7859f8bff3c37f
+Size (jsonpatch-1.49.tar.gz) = 86579 bytes

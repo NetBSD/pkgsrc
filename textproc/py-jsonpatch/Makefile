@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/11/25 08:05:13 adam Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/14 13:05:46 adam Exp $
 
-DISTNAME=	jsonpatch-1.48
+DISTNAME=	jsonpatch-1.49
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=j/jsonpatch/}
