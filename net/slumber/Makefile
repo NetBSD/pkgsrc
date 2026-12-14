@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.63 2026/11/17 04:10:04 pin Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/14 08:53:24 pin Exp $
 
 DISTNAME=	slumber-5.4.4
+# slumber >= 5.4.5 requires Rust >= 1.100
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=LucasPickering/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
