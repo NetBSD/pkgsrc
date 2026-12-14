@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9052 2026/12/14 08:47:25 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9053 2026/12/14 08:49:20 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13349,3 +13349,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/serie to 0.11.2 [pin 2026-12-14]
 	Updated sysutils/dua-cli to 3.2.0 [pin 2026-12-14]
 	Updated sysutils/mirador to 1.23.0 [pin 2026-12-14]
+	Updated www/wikid to 3.3.0 [pin 2026-12-14]
