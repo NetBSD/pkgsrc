@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.142 2026/11/11 11:55:13 wiz Exp $
+# $NetBSD: Makefile,v 1.143 2026/12/14 10:07:32 adam Exp $
 
-DISTNAME=	unbound-1.26.2
-PKGREVISION=	1
+DISTNAME=	unbound-1.26.3
 CATEGORIES=	net
 MASTER_SITES=	https://nlnetlabs.nl/downloads/unbound/
 
