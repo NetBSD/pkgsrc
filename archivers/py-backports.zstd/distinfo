@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.2 2026/10/12 12:00:51 adam Exp $
+$NetBSD: distinfo,v 1.3 2026/12/14 08:58:26 adam Exp $
 
-BLAKE2s (backports_zstd-1.8.0.tar.gz) = 3d6f255edd7e11c5488aee4173a26ed04c06b469e161880e76072d0b605ebb89
-SHA512 (backports_zstd-1.8.0.tar.gz) = 7323e4253b61b4cb4228eeb48fdabc5e41523b8ccad9f29bc0d14c4dac0415122aa43cb0c0f2c98518b3668df84c06351a3aee45afb483b4f28f53a7213ab735
-Size (backports_zstd-1.8.0.tar.gz) = 1006566 bytes
+BLAKE2s (backports_zstd-1.9.0.tar.gz) = 28b1f3a9f6a135c7e1bef1aea34429faafc18275f56c0da88551054a9db03c5c
+SHA512 (backports_zstd-1.9.0.tar.gz) = 006336147a90befe6415a669db3e128e8b9f8598e04b8ad0cf037c921c6f0375aad3a4042fb2f5fc07162cf1b9281a33fcffb3612283a833e922fcb24981fc3e
+Size (backports_zstd-1.9.0.tar.gz) = 1034323 bytes
 SHA1 (patch-setup.py) = 2fcaa8b92946d1fab3fd7fae3cb8077f00c1d389

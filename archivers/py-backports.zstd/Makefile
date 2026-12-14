@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/10/12 12:00:51 adam Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/14 08:58:26 adam Exp $
 
-DISTNAME=	backports_zstd-1.8.0
+DISTNAME=	backports_zstd-1.9.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/./}
 CATEGORIES=	archivers python
 MASTER_SITES=	${MASTER_SITE_PYPI:=b/backports.zstd/}
