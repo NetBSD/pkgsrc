@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1 2026/12/14 01:26:14 jnemeth Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/14 03:05:56 jnemeth Exp $
 
 DISTNAME=	baculum-${DIST_VERS}
 CATEGORIES=	sysutils
@@ -15,7 +15,6 @@ COMMENT=	Graphical interface for Bacula
 LICENSE=	gnu-agpl-v3
 
 DEPENDS+=	${PHP_PKG_PREFIX}-bcmath>=5.3:../../math/php-bcmath
-DEPENDS+=	${PHP_PKG_PREFIX}-json>=5.3:../../textproc/php-json
 DEPENDS+=	${PHP_PKG_PREFIX}-xmlrpc>=5.3:../../net/php-xmlrpc
 DEPENDS+=	${PHP_PKG_PREFIX}-curl>=5.3:../../www/php-curl
 DEPENDS+=	${PHP_PKG_PREFIX}-mbstring>=5.3:../../converters/php-mbstring
@@ -60,4 +59,5 @@ pre-install:
 	${FIND} ${WRKSRC} -type f -exec chmod ${SHAREMODE} {} \;
 
 .include "../../lang/php/phpversion.mk"
+.include "../../lang/php/json.mk"
 .include "../../mk/bsd.pkg.mk"
