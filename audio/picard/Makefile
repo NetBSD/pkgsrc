@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.55 2026/10/13 09:33:24 wiz Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/15 10:34:01 wiz Exp $
 
-DISTNAME=	picard-2.13.3
-PKGREVISION=	1
+DISTNAME=	picard-3.0.6
 CATEGORIES=	audio python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/picard/}
 
@@ -18,10 +17,8 @@ DEPENDS+=	${PYPKGPREFIX}-discid>=1.0:../../audio/py-discid
 DEPENDS+=	${PYPKGPREFIX}-fasteners>=0.14:../../devel/py-fasteners
 DEPENDS+=	${PYPKGPREFIX}-markdown>=3.2:../../textproc/py-markdown
 DEPENDS+=	${PYPKGPREFIX}-mutagen>=1.37:../../audio/py-mutagen
-DEPENDS+=	${PYPKGPREFIX}-qt5>=5.11:../../x11/py-qt5
+DEPENDS+=	${PYPKGPREFIX}-qt6>=0:../../x11/py-qt5
 DEPENDS+=	${PYPKGPREFIX}-yaml>=5.1:../../textproc/py-yaml
-
-PYTHON_VERSIONS_INCOMPATIBLE=	315 # py-qt5
 
 .include "../../mk/bsd.prefs.mk"
 .if ${OPSYS} == "Darwin"
@@ -34,5 +31,6 @@ USE_TOOLS+=	msgfmt pkg-config
 
 .include "../../graphics/hicolor-icon-theme/buildlink3.mk"
 .include "../../lang/python/wheel.mk"
+.include "../../devel/gettext-tools/msgfmt-desktop.mk"
 .include "../../sysutils/desktop-file-utils/desktopdb.mk"
 .include "../../mk/bsd.pkg.mk"
