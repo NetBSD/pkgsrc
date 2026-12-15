@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28584 2026/12/15 12:36:38 wiz Exp $
+$NetBSD: TODO,v 1.28585 2026/12/15 12:40:16 wiz Exp $
 
 Suggested new packages
 ======================
@@ -1132,7 +1132,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o py-filelock-4.5.2
 	o py-google-api-core-2.46.1
 	o py-google-api-python-client-2.204.1
-	o py-google-auth-2.63.5
 	o py-hgview-1.9.0
 	o py-icalendar-7.3.3
 	o py-input-pad-1.4.2

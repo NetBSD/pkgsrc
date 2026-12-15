@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9104 2026/12/15 12:36:38 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9105 2026/12/15 12:40:16 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13421,3 +13421,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/re2 to 20261208 [wiz 2026-12-15]
 	Updated textproc/enchant2 to 2.8.22 [wiz 2026-12-15]
 	Updated devel/py-scikit-build-core to 1.2.0 [wiz 2026-12-15]
+	Updated security/py-google-auth to 2.63.6 [wiz 2026-12-15]
