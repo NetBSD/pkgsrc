@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.133 2026/11/11 11:54:58 wiz Exp $
+# $NetBSD: Makefile,v 1.134 2026/12/15 17:01:49 bouyer Exp $
 
-PKGREVISION= 1
 .include "Makefile.common"
 
 PKGNAME=	${DISTNAME:S/-server//}

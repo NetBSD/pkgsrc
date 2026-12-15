@@ -1,4 +1,4 @@
-# $NetBSD: DEINSTALL,v 1.5 2023/04/05 09:16:42 adam Exp $
+# $NetBSD: DEINSTALL,v 1.6 2026/12/15 17:01:49 bouyer Exp $
 #
 # Remove default symlinks in ${PKG_SYSCONFDIR} for enabled modules/sites
 #
@@ -7,7 +7,7 @@ SITES_ENABLED="default inner-tunnel"
 MODS_ENABLED="always attr_filter chap date detail detail.log
 	      digest dynamic_clients eap echo exec expiration expr
 	      files linelog logintime mschap ntlm_auth pap passwd preprocess
-	      radutmp realm replicate soh sradutmp totp unix unpack utf8"
+	      radutmp realm replicate sradutmp totp unix unpack utf8"
 
 case ${STAGE} in
 DEINSTALL)

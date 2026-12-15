@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.19 2026/07/16 19:04:21 wiz Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/15 17:01:49 bouyer Exp $
 
-PKGREVISION= 1
 .include "../../net/freeradius/Makefile.module"
 
 PKGNAME=	${DISTNAME:S/-server/-perl/}

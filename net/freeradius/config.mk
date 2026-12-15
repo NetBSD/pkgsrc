@@ -1,4 +1,4 @@
-# $NetBSD: config.mk,v 1.6 2023/04/05 09:16:42 adam Exp $
+# $NetBSD: config.mk,v 1.7 2026/12/15 17:01:49 bouyer Exp $
 
 # cd ${DESTDIR}${EGDIR}/raddb; find . -type f | sort | sed 's,^./,EGFILES+=\t,'
 #
@@ -75,7 +75,6 @@ EGFILES+=	mods-available/replicate
 EGFILES+=	mods-available/rest
 EGFILES+=	mods-available/smbpasswd
 EGFILES+=	mods-available/smsotp
-EGFILES+=	mods-available/soh
 EGFILES+=	mods-available/sometimes
 EGFILES+=	mods-available/sql
 EGFILES+=	mods-available/sql_map
@@ -203,7 +202,6 @@ EGFILES+=	mods-config/sql/moonshot-targeted-ids/sqlite/queries.conf
 EGFILES+=	mods-config/sql/moonshot-targeted-ids/sqlite/schema.sql
 EGFILES+=	mods-config/unbound/default.conf
 EGFILES+=	panic.gdb
-EGFILES+=	policy.d/abfab-tr
 EGFILES+=	policy.d/accounting
 EGFILES+=	policy.d/canonicalization
 EGFILES+=	policy.d/control
@@ -218,7 +216,6 @@ EGFILES+=	policy.d/rfc7542
 EGFILES+=	proxy.conf
 EGFILES+=	radiusd.conf
 EGFILES+=	sites-available/README
-EGFILES+=	sites-available/abfab-tls
 EGFILES+=	sites-available/abfab-tr-idp
 EGFILES+=	sites-available/aws-nlb
 EGFILES+=	sites-available/buffered-sql
@@ -240,8 +237,8 @@ EGFILES+=	sites-available/inner-tunnel
 EGFILES+=	sites-available/originate-coa
 EGFILES+=	sites-available/proxy-inner-tunnel
 EGFILES+=	sites-available/resource-check
+EGFILES+=	sites-available/reverse-coa
 EGFILES+=	sites-available/robust-proxy-accounting
-EGFILES+=	sites-available/soh
 EGFILES+=	sites-available/status
 EGFILES+=	sites-available/tls
 EGFILES+=	sites-available/tls-cache

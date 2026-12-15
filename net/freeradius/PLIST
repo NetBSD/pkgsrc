@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.43 2026/06/02 09:12:54 adam Exp $
+@comment $NetBSD: PLIST,v 1.44 2026/12/15 17:01:49 bouyer Exp $
 bin/dhcpclient
 bin/map_unit
 bin/rad_counter
@@ -104,6 +104,7 @@ lib/rlm_always.${SHLIB_EXT}
 lib/rlm_attr_filter.${SHLIB_EXT}
 lib/rlm_cache.${SHLIB_EXT}
 lib/rlm_cache_rbtree.${SHLIB_EXT}
+lib/rlm_cache_sqlite.${SHLIB_EXT}
 lib/rlm_chap.${SHLIB_EXT}
 lib/rlm_counter.${SHLIB_EXT}
 lib/rlm_date.${SHLIB_EXT}
@@ -118,6 +119,7 @@ lib/rlm_eap_gtc.${SHLIB_EXT}
 lib/rlm_eap_md5.${SHLIB_EXT}
 lib/rlm_eap_mschapv2.${SHLIB_EXT}
 lib/rlm_eap_peap.${SHLIB_EXT}
+lib/rlm_eap_psk.${SHLIB_EXT}
 lib/rlm_eap_pwd.${SHLIB_EXT}
 lib/rlm_eap_sim.${SHLIB_EXT}
 lib/rlm_eap_teap.${SHLIB_EXT}
@@ -139,7 +141,6 @@ lib/rlm_proxy_rate_limit.${SHLIB_EXT}
 lib/rlm_radutmp.${SHLIB_EXT}
 lib/rlm_realm.${SHLIB_EXT}
 lib/rlm_replicate.${SHLIB_EXT}
-lib/rlm_soh.${SHLIB_EXT}
 lib/rlm_sometimes.${SHLIB_EXT}
 lib/rlm_sql.${SHLIB_EXT}
 lib/rlm_sql_map.${SHLIB_EXT}
@@ -400,6 +401,7 @@ share/doc/freeradius/configuration/configurable_failover.rst
 share/doc/freeradius/configuration/dynamic_home_servers.md
 share/doc/freeradius/configuration/load_balance.rst
 share/doc/freeradius/configuration/post_auth_type
+share/doc/freeradius/configuration/reverse_coa.md
 share/doc/freeradius/configuration/session_type
 share/doc/freeradius/configuration/simultaneous_use
 share/doc/freeradius/configuration/snmp
@@ -426,7 +428,6 @@ share/doc/freeradius/modules/rlm_krb5
 share/doc/freeradius/modules/rlm_pam
 share/doc/freeradius/modules/rlm_passwd
 share/doc/freeradius/modules/rlm_python
-share/doc/freeradius/modules/rlm_soh
 share/doc/freeradius/modules/rlm_sql
 share/doc/freeradius/modules/rlm_sqlcounter
 share/doc/freeradius/modules/rlm_sqlippool
@@ -606,7 +607,6 @@ share/examples/freeradius/mods-available/replicate
 share/examples/freeradius/mods-available/rest
 share/examples/freeradius/mods-available/smbpasswd
 share/examples/freeradius/mods-available/smsotp
-share/examples/freeradius/mods-available/soh
 share/examples/freeradius/mods-available/sometimes
 share/examples/freeradius/mods-available/sql
 share/examples/freeradius/mods-available/sql_map
@@ -760,14 +760,12 @@ share/examples/freeradius/mods-enabled/proxy_rate_limit
 share/examples/freeradius/mods-enabled/radutmp
 share/examples/freeradius/mods-enabled/realm
 share/examples/freeradius/mods-enabled/replicate
-share/examples/freeradius/mods-enabled/soh
 share/examples/freeradius/mods-enabled/sradutmp
 share/examples/freeradius/mods-enabled/totp
 share/examples/freeradius/mods-enabled/unix
 share/examples/freeradius/mods-enabled/unpack
 share/examples/freeradius/mods-enabled/utf8
 share/examples/freeradius/panic.gdb
-share/examples/freeradius/policy.d/abfab-tr
 share/examples/freeradius/policy.d/accounting
 share/examples/freeradius/policy.d/canonicalization
 share/examples/freeradius/policy.d/control
@@ -782,7 +780,6 @@ share/examples/freeradius/policy.d/rfc7542
 share/examples/freeradius/proxy.conf
 share/examples/freeradius/radiusd.conf
 share/examples/freeradius/sites-available/README
-share/examples/freeradius/sites-available/abfab-tls
 share/examples/freeradius/sites-available/abfab-tr-idp
 share/examples/freeradius/sites-available/aws-nlb
 share/examples/freeradius/sites-available/buffered-sql
@@ -804,8 +801,8 @@ share/examples/freeradius/sites-available/inner-tunnel
 share/examples/freeradius/sites-available/originate-coa
 share/examples/freeradius/sites-available/proxy-inner-tunnel
 share/examples/freeradius/sites-available/resource-check
+share/examples/freeradius/sites-available/reverse-coa
 share/examples/freeradius/sites-available/robust-proxy-accounting
-share/examples/freeradius/sites-available/soh
 share/examples/freeradius/sites-available/status
 share/examples/freeradius/sites-available/tls
 share/examples/freeradius/sites-available/tls-cache

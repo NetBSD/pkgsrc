@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.33 2026/11/11 11:54:58 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/15 17:01:49 bouyer Exp $
 
-PKGREVISION= 1
 .include "../../net/freeradius/Makefile.module"
 
 PKGNAME=	${DISTNAME:S/-server/-sqlite3/}
