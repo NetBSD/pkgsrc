@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:15:09 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/15 21:59:49 markd Exp $
 
-BLAKE2s (tex-xskak-51432/xskak.tar.xz) = c90ddc26a95df0b958edf02b67f425b1a40bb8183fb07ed591a8a4f1cded2c1c
-SHA512 (tex-xskak-51432/xskak.tar.xz) = 202f61fffbf22346ff6ad6b2b8f411b2a8e4f58a9d53e5613810f2fe0b56b0c73867f0c1c293bb0c1f0edcd4ab73135ae33a953d3709d2d01060c1b638842dd4
-Size (tex-xskak-51432/xskak.tar.xz) = 14052 bytes
+BLAKE2s (xskak.r79618.tar.xz) = d15c8e3dcf1eb818191881fa6c53672d2e1ec17128e7bd685d8916ccf5e83c1c
+SHA512 (xskak.r79618.tar.xz) = 77b915a47ec13626aad3b21c3bcf2b7514abcbdb94bde8db409f3d2ff186d9ed0d70a57b93875d8ed06075a0cc58777af90d9d263baa31fd54df04d9ccd83ac9
+Size (xskak.r79618.tar.xz) = 14052 bytes
