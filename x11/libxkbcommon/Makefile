@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.65 2026/11/11 11:56:37 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/15 11:48:01 wiz Exp $
 
-PKGREVISION= 1
 .include "Makefile.common"
 
 MESON_ARGS+=	-Denable-docs=false
