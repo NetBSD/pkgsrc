@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9128 2026/12/15 15:59:55 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9129 2026/12/15 16:25:10 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13447,3 +13447,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/rumdl to 0.4.2 [wiz 2026-12-15]
 	Updated lang/python315 to 3.15.3nb1 [wiz 2026-12-15]
 	Updated lang/python314 to 3.14.11nb1 [wiz 2026-12-15]
+	Updated www/py-curl to 7.49.1 [wiz 2026-12-15]
