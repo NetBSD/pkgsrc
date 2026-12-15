@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2026/11/15 21:45:33 wiz Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/15 13:42:37 wiz Exp $
 bin/python-sbom
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -13,6 +13,9 @@ ${PYSITELIB}/python_sbom/__init__.pyo
 ${PYSITELIB}/python_sbom/__main__.py
 ${PYSITELIB}/python_sbom/__main__.pyc
 ${PYSITELIB}/python_sbom/__main__.pyo
+${PYSITELIB}/python_sbom/_build.py
+${PYSITELIB}/python_sbom/_build.pyc
+${PYSITELIB}/python_sbom/_build.pyo
 ${PYSITELIB}/python_sbom/_cli/__init__.py
 ${PYSITELIB}/python_sbom/_cli/__init__.pyc
 ${PYSITELIB}/python_sbom/_cli/__init__.pyo
