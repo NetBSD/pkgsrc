@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/15 12:55:29 wiz Exp $
+
+BLAKE2s (python_sbom_backend-0.1.1.tar.gz) = 6462709d38080cb15df33b48994e377bb60cb02277eebee0a2879dd95360c598
+SHA512 (python_sbom_backend-0.1.1.tar.gz) = e01272376354e73216d56add0191c7f6a43b2181ceeeb24e322b018f700e7185606dbe6299fb606116d3cb5bef044e7e2e85382170a79be327ad57a847fa8cc4
+Size (python_sbom_backend-0.1.1.tar.gz) = 4483 bytes

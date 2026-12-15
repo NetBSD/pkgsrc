@@ -1,0 +1,11 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/15 12:55:29 wiz Exp $
+${PYSITELIB}/${WHEEL_INFODIR}/METADATA
+${PYSITELIB}/${WHEEL_INFODIR}/RECORD
+${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
+${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
+${PYSITELIB}/python_sbom_backend/__init__.py
+${PYSITELIB}/python_sbom_backend/__init__.pyc
+${PYSITELIB}/python_sbom_backend/__init__.pyo
+${PYSITELIB}/python_sbom_backend/_backend.py
+${PYSITELIB}/python_sbom_backend/_backend.pyc
+${PYSITELIB}/python_sbom_backend/_backend.pyo
