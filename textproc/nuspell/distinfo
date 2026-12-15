@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/01/12 19:39:23 bsiegert Exp $
+$NetBSD: distinfo,v 1.5 2026/12/15 21:47:58 bsiegert Exp $
 
-BLAKE2s (nuspell-5.1.7.tar.gz) = c17b163b50ea9da48c6cf92b601d9173f58f2e0d3335af5c5ecaa87beb180ef6
-SHA512 (nuspell-5.1.7.tar.gz) = cb030dca90a52000a7cf4ea7f15e10ee90aec59e56e8212f8ba69f37e070f1100390393191cdbbf88b14836f408c8eb2fb9712be3d472491b1c93dd5cedd9a40
-Size (nuspell-5.1.7.tar.gz) = 339465 bytes
+BLAKE2s (nuspell-5.1.9.tar.gz) = dc589ef4d237b93ee9a57a48b849240e5af2f75063db49252385810a36ccf891
+SHA512 (nuspell-5.1.9.tar.gz) = 42b00631a15777bcdd65182e9032e99f41064413d9cc5109753b435e60c92dffce495402333aae7f4a3dd67588c9b1a96294d00e212b103a85d60070cb30c7e8
+Size (nuspell-5.1.9.tar.gz) = 339740 bytes
