@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9093 2026/12/15 10:33:17 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9094 2026/12/15 10:34:11 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13403,3 +13403,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated audio/sox_ng to 14.9.0.1 [wiz 2026-12-15]
 	Updated devel/p5-ExtUtils-MakeMaker-CPANfile to 0.09nb9 [wiz 2026-12-15]
 	Updated graphics/libsquish to 1.15.2nb1 [wiz 2026-12-15]
+	Updated audio/picard to 3.0.6 [wiz 2026-12-15]
