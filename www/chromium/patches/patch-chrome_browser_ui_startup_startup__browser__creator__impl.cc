@@ -1,13 +1,13 @@
-$NetBSD: patch-chrome_browser_ui_startup_startup__browser__creator__impl.cc,v 1.34 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_startup_startup__browser__creator__impl.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/startup/startup_browser_creator_impl.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/startup/startup_browser_creator_impl.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/startup/startup_browser_creator_impl.cc
-@@ -73,7 +73,7 @@
- #include "ui/base/window_open_disposition.h"
+@@ -72,7 +72,7 @@
+ #include "url/gurl.h"
  #include "url/origin.h"
  
 -#if BUILDFLAG(IS_LINUX)
@@ -15,8 +15,8 @@ $NetBSD: patch-chrome_browser_ui_startup_startup__browser__creator__impl.cc,v 1.
  #include "base/nix/xdg_util.h"
  #include "ui/display/screen.h"
  #endif
-@@ -97,7 +97,7 @@
- #include "chrome/browser/ui/browser_window/public/profile_browser_collection.h"
+@@ -92,7 +92,7 @@
+ #include "components/app_restore/full_restore_utils.h"
  #endif
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_ui_startup_startup__browser__creator__impl.cc,v 1.
  #include "chrome/browser/search_integrity/search_integrity.h"
  #include "chrome/browser/search_integrity/search_integrity_factory.h"
  #include "chrome/browser/ui/webui/whats_new/whats_new_fetcher.h"
-@@ -168,7 +168,7 @@ BrowserWindowInterface* GetExistingBrows
+@@ -176,7 +176,7 @@ BrowserWindowInterface* GetExistingBrows
        BrowserCollection::Order::kActivation);
  #endif
  
@@ -33,7 +33,7 @@ $NetBSD: patch-chrome_browser_ui_startup_startup__browser__creator__impl.cc,v 1.
    const bool match_original_profiles =
        process_startup == chrome::startup::IsProcessStartup::kYes;
    display::Screen* const screen = display::Screen::Get();
-@@ -254,7 +254,7 @@ void StartupBrowserCreatorImpl::Launch(
+@@ -261,7 +261,7 @@ void StartupBrowserCreatorImpl::Launch(
    CHECK(profile, base::NotFatalUntil::M162);
    profile_ = profile;
  
@@ -42,16 +42,16 @@ $NetBSD: patch-chrome_browser_ui_startup_startup__browser__creator__impl.cc,v 1.
    // Check for DSE integrity if flag is enabled.
    if (base::FeatureList::IsEnabled(features::kDseIntegrity)) {
      if (auto* search_integrity_service =
-@@ -310,7 +310,7 @@ BrowserWindowInterface* StartupBrowserCr
+@@ -317,7 +317,7 @@ BrowserWindowInterface* StartupBrowserCr
      profile_ = browser->GetProfile();
    }
  
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
-   auto token = base::nix::GetXdgActivationTokenFromCommandLine(*command_line_);
-   if (!token) {
-     token = base::nix::TakeXdgActivationToken();
-@@ -346,7 +346,7 @@ BrowserWindowInterface* StartupBrowserCr
+   // Consume the stored token every time, so a later activation cannot reuse the
+   // old or outdated token.
+   auto token = base::nix::TakeXdgActivationToken();
+@@ -356,7 +356,7 @@ BrowserWindowInterface* StartupBrowserCr
      BrowserWindowCreateParams params(profile_, false);
      params.creation_source =
          BrowserWindowCreateParams::CreationSource::kStartupCreator;
@@ -60,7 +60,7 @@ $NetBSD: patch-chrome_browser_ui_startup_startup__browser__creator__impl.cc,v 1.
      params.startup_id = startup_id;
  #endif
      if (command_line_->HasSwitch(switches::kWindowName)) {
-@@ -383,7 +383,7 @@ BrowserWindowInterface* StartupBrowserCr
+@@ -386,7 +386,7 @@ BrowserWindowInterface* StartupBrowserCr
        continue;
      }
  
@@ -69,7 +69,7 @@ $NetBSD: patch-chrome_browser_ui_startup_startup__browser__creator__impl.cc,v 1.
      // Start the What's New fetch but don't add the tab at this point. The tab
      // will open as the foreground tab only if the remote content can be
      // retrieved successfully. This prevents needing to automatically close the
-@@ -475,7 +475,7 @@ BrowserWindowInterface* StartupBrowserCr
+@@ -479,7 +479,7 @@ BrowserWindowInterface* StartupBrowserCr
      }
    }
  

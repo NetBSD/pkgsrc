@@ -1,10 +1,10 @@
-$NetBSD: patch-media_base_video__frame.cc,v 1.34 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-media_base_video__frame.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- media/base/video_frame.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- media/base/video_frame.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ media/base/video_frame.cc
 @@ -90,7 +90,7 @@ std::string VideoFrame::StorageTypeToStr
        return "OWNED_MEMORY";
@@ -15,7 +15,7 @@ $NetBSD: patch-media_base_video__frame.cc,v 1.34 2026/12/06 14:42:58 kikadf Exp 
      case VideoFrame::STORAGE_DMABUFS:
        return "DMABUFS";
  #endif
-@@ -515,7 +515,7 @@ scoped_refptr<VideoFrame> VideoFrame::Wr
+@@ -517,7 +517,7 @@ scoped_refptr<VideoFrame> VideoFrame::Wr
          plane_size.width() * VideoFrame::BytesPerElement(*format, plane);
    }
    uint64_t modifier = gfx::NativePixmapHandle::kNoModifier;
@@ -24,7 +24,7 @@ $NetBSD: patch-media_base_video__frame.cc,v 1.34 2026/12/06 14:42:58 kikadf Exp 
    if (shared_image->GetGpuMemoryBufferType() ==
        gfx::GpuMemoryBufferType::NATIVE_PIXMAP) {
      const auto gmb_handle = shared_image->CloneGpuMemoryBufferHandle();
-@@ -780,7 +780,7 @@ scoped_refptr<VideoFrame> VideoFrame::Wr
+@@ -782,7 +782,7 @@ scoped_refptr<VideoFrame> VideoFrame::Wr
    return frame;
  }
  
@@ -33,7 +33,7 @@ $NetBSD: patch-media_base_video__frame.cc,v 1.34 2026/12/06 14:42:58 kikadf Exp 
  // static
  scoped_refptr<VideoFrame> VideoFrame::WrapExternalDmabufs(
      const VideoFrameLayout& layout,
-@@ -1515,7 +1515,7 @@ scoped_refptr<gpu::ClientSharedImage> Vi
+@@ -1518,7 +1518,7 @@ scoped_refptr<gpu::ClientSharedImage> Vi
    return wrapped_frame_ ? wrapped_frame_->shared_image() : shared_image_;
  }
  

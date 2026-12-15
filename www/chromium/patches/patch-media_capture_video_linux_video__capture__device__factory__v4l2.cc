@@ -1,12 +1,12 @@
-$NetBSD: patch-media_capture_video_linux_video__capture__device__factory__v4l2.cc,v 1.34 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-media_capture_video_linux_video__capture__device__factory__v4l2.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- media/capture/video/linux/video_capture_device_factory_v4l2.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- media/capture/video/linux/video_capture_device_factory_v4l2.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ media/capture/video/linux/video_capture_device_factory_v4l2.cc
-@@ -28,7 +28,7 @@
+@@ -29,7 +29,7 @@
  #include "media/capture/video/linux/v4l2_capture_device_impl.h"
  #include "media/capture/video/linux/video_capture_device_linux.h"
  
@@ -15,7 +15,7 @@ $NetBSD: patch-media_capture_video_linux_video__capture__device__factory__v4l2.c
  #include <sys/videoio.h>
  #else
  #include <linux/videodev2.h>
-@@ -43,6 +43,7 @@ bool CompareCaptureDevices(const VideoCa
+@@ -44,6 +44,7 @@ bool CompareCaptureDevices(const VideoCa
    return a.descriptor < b.descriptor;
  }
  
@@ -23,7 +23,23 @@ $NetBSD: patch-media_capture_video_linux_video__capture__device__factory__v4l2.c
  // USB VID and PID are both 4 bytes long.
  const size_t kVidPidSize = 4;
  const size_t kMaxInterfaceNameSize = 256;
-@@ -72,11 +73,24 @@ std::string ExtractFileNameFromDeviceId(
+@@ -54,6 +55,7 @@ const char kVidPathTemplate[] = "/sys/cl
+ const char kPidPathTemplate[] = "/sys/class/video4linux/%s/device/../idProduct";
+ const char kInterfacePathTemplate[] =
+     "/sys/class/video4linux/%s/device/interface";
++#endif
+ 
+ // Common sizes tried inside a stepwise or continuous frame size range.
+ constexpr gfx::Size kCommonFrameSizes[] = {
+@@ -76,6 +78,7 @@ bool IsInStepwiseRange(const v4l2_frmsiz
+          (height - stepwise.min_height) % step_height == 0;
+ }
+ 
++#if !BUILDFLAG(IS_OPENBSD) && !BUILDFLAG(IS_NETBSD)
+ bool ReadIdFile(const std::string& path, std::string* id) {
+   std::string content;
+   if (!base::ReadFileToString(base::FilePath(path), &content)) {
+@@ -94,11 +97,24 @@ std::string ExtractFileNameFromDeviceId(
    DCHECK(device_id.starts_with(kDevDir));
    return device_id.substr(kDevDir.length());
  }
@@ -48,7 +64,7 @@ $NetBSD: patch-media_capture_video_linux_video__capture__device__factory__v4l2.c
      const base::FilePath path("/dev/");
      base::FileEnumerator enumerator(path, false, base::FileEnumerator::FILES,
                                      "video*");
-@@ -84,9 +98,13 @@ class DevVideoFilePathsDeviceProvider
+@@ -106,9 +122,13 @@ class DevVideoFilePathsDeviceProvider
        const base::FileEnumerator::FileInfo info = enumerator.GetInfo();
        target_container->emplace_back(path.value() + info.GetName().value());
      }
@@ -62,7 +78,7 @@ $NetBSD: patch-media_capture_video_linux_video__capture__device__factory__v4l2.c
      const std::string file_name = ExtractFileNameFromDeviceId(device_id);
      std::string usb_id;
      const std::string vid_path =
-@@ -103,9 +121,13 @@ class DevVideoFilePathsDeviceProvider
+@@ -125,9 +145,13 @@ class DevVideoFilePathsDeviceProvider
      }
  
      return usb_id;
@@ -76,7 +92,7 @@ $NetBSD: patch-media_capture_video_linux_video__capture__device__factory__v4l2.c
      const std::string file_name = ExtractFileNameFromDeviceId(device_id);
      const std::string interface_path =
          base::StringPrintf(kInterfacePathTemplate, file_name.c_str());
-@@ -116,6 +138,7 @@ class DevVideoFilePathsDeviceProvider
+@@ -138,6 +162,7 @@ class DevVideoFilePathsDeviceProvider
        return std::string();
      }
      return display_name;
@@ -84,7 +100,7 @@ $NetBSD: patch-media_capture_video_linux_video__capture__device__factory__v4l2.c
    }
  };
  
-@@ -221,7 +244,7 @@ void VideoCaptureDeviceFactoryV4L2::GetD
+@@ -243,7 +268,7 @@ void VideoCaptureDeviceFactoryV4L2::GetD
    std::move(callback).Run(std::move(devices_info));
  }
  
@@ -93,7 +109,7 @@ $NetBSD: patch-media_capture_video_linux_video__capture__device__factory__v4l2.c
    return HANDLE_EINTR(v4l2_->ioctl(fd, request, argp));
  }
  
-@@ -281,6 +304,11 @@ std::vector<float> VideoCaptureDeviceFac
+@@ -303,6 +328,11 @@ std::vector<float> VideoCaptureDeviceFac
          frame_rates.push_back(
              frame_interval.discrete.denominator /
              static_cast<float>(frame_interval.discrete.numerator));

@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_sync_sync__service__factory.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_sync_sync__service__factory.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/sync/sync_service_factory.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/sync/sync_service_factory.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/sync/sync_service_factory.cc
 @@ -140,7 +140,7 @@ namespace {
  tab_groups::TabGroupSyncService* GetTabGroupSyncService(Profile* profile) {
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_sync_sync__service__factory.cc,v 1.34 2026/12/06 1
    tab_groups::TabGroupSyncService* service =
        tab_groups::TabGroupSyncServiceFactory::GetForProfile(profile);
    CHECK(service);
-@@ -442,7 +442,7 @@ std::unique_ptr<KeyedService> BuildSyncS
+@@ -443,7 +443,7 @@ std::unique_ptr<KeyedService> BuildSyncS
    bool local_sync_backend_enabled = false;
    // Only check the local sync backend pref on the supported platforms of
    // Windows, Mac and Linux.

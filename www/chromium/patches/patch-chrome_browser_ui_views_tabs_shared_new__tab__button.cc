@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_views_tabs_shared_new__tab__button.cc,v 1.8 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_tabs_shared_new__tab__button.cc,v 1.9 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/tabs/shared/new_tab_button.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/views/tabs/shared/new_tab_button.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/views/tabs/shared/new_tab_button.cc
-@@ -45,7 +45,7 @@ NewTabButton::NewTabButton(BrowserWindow
+@@ -47,7 +47,7 @@ NewTabButton::NewTabButton(BrowserWindow
  
    set_context_menu_controller(this);
  
@@ -15,10 +15,10 @@ $NetBSD: patch-chrome_browser_ui_views_tabs_shared_new__tab__button.cc,v 1.8 202
    // On Linux, middle-clicking the New Tab Button triggers
    // paste and navigate, either to URLs or to search queries.
    SetTriggerableEventFlags(GetTriggerableEventFlags() |
-@@ -116,7 +116,7 @@ void NewTabButton::SetMiddleClickCallbac
- }
+@@ -119,7 +119,7 @@ void NewTabButton::SetMiddleClickCallbac
  
  void NewTabButton::NotifyClick(const ui::Event& event) {
+   base::RecordAction(base::UserMetricsAction("NewTab_Button"));
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    if (event.IsMouseEvent()) {

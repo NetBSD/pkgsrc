@@ -1,12 +1,12 @@
-$NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.33 2026/12/06 14:43:04 kikadf Exp $
+$NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.34 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/accessibility/ax_tree.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/accessibility/ax_tree.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/accessibility/ax_tree.cc
-@@ -706,7 +706,7 @@ struct AXTreeUpdateState {
+@@ -708,7 +708,7 @@ struct AXTreeUpdateState {
    // (crrev.com/c/2892259).
    const raw_ref<const AXTreeUpdate> pending_tree_update;
  
@@ -15,7 +15,7 @@ $NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.33 2026/12/06 14:43:04 kikadf Ex
    bool should_clear_extra_announcement_nodes = false;
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_WIN)
  
-@@ -873,7 +873,7 @@ bool AXTree::ComputeNodeIsIgnoredChanged
+@@ -875,7 +875,7 @@ bool AXTree::ComputeNodeIsIgnoredChanged
    return old_node_is_ignored != new_node_is_ignored;
  }
  
@@ -24,7 +24,7 @@ $NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.33 2026/12/06 14:43:04 kikadf Ex
  ExtraAnnouncementNodes::ExtraAnnouncementNodes(AXNode* root) {
    assertive_node_ = CreateNode("assertive", root);
    polite_node_ = CreateNode("polite", root);
-@@ -950,7 +950,7 @@ AXNode* AXTree::GetFromId(AXNodeID id) c
+@@ -952,7 +952,7 @@ AXNode* AXTree::GetFromId(AXNodeID id) c
  
  void AXTree::Destroy() {
    base::ElapsedThreadTimer timer;
@@ -33,7 +33,7 @@ $NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.33 2026/12/06 14:43:04 kikadf Ex
    ClearExtraAnnouncementNodes();
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_WIN)
  
-@@ -1278,7 +1278,7 @@ bool AXTree::Unserialize(const AXTreeUpd
+@@ -1280,7 +1280,7 @@ bool AXTree::Unserialize(const AXTreeUpd
      }
    }
  
@@ -42,7 +42,7 @@ $NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.33 2026/12/06 14:43:04 kikadf Ex
    if (update_state.should_clear_extra_announcement_nodes &&
        extra_announcement_nodes_) {
      // Notify observers and record both generated IDs for deletion before
-@@ -1365,7 +1365,7 @@ bool AXTree::Unserialize(const AXTreeUpd
+@@ -1372,7 +1372,7 @@ bool AXTree::Unserialize(const AXTreeUpd
    {
      ScopedTreeUpdateInProgressStateSetter tree_update_in_progress(*this);
  
@@ -51,7 +51,7 @@ $NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.33 2026/12/06 14:43:04 kikadf Ex
      // Reset extra announcement nodes before node_id_to_clear or UpdateNode can
      // free the previous root, keeping their parent pointers valid throughout.
      if (update_state.should_clear_extra_announcement_nodes &&
-@@ -1786,7 +1786,7 @@ bool AXTree::ComputePendingChanges(const
+@@ -1795,7 +1795,7 @@ bool AXTree::ComputePendingChanges(const
    // Populate |update_state| with all of the changes that will be performed
    // on the tree during the update.
    int number_of_inline_textboxes = 0;
@@ -60,7 +60,7 @@ $NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.33 2026/12/06 14:43:04 kikadf Ex
    bool root_in_update = false;
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_WIN)
    for (const AXNodeData& new_data : update_state->pending_tree_update->nodes) {
-@@ -1794,7 +1794,7 @@ bool AXTree::ComputePendingChanges(const
+@@ -1803,7 +1803,7 @@ bool AXTree::ComputePendingChanges(const
        RecordError(*update_state, "Node ID is invalid.");
        return false;
      }
@@ -69,7 +69,7 @@ $NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.33 2026/12/06 14:43:04 kikadf Ex
      if (root_ && new_data.id == root_->id()) {
        root_in_update = true;
      }
-@@ -1839,7 +1839,7 @@ bool AXTree::ComputePendingChanges(const
+@@ -1848,7 +1848,7 @@ bool AXTree::ComputePendingChanges(const
  
    update_state->pending_update_status = AXTreePendingStructureStatus::kComplete;
  
@@ -78,7 +78,7 @@ $NetBSD: patch-ui_accessibility_ax__tree.cc,v 1.33 2026/12/06 14:43:04 kikadf Ex
    // Compute after pending_update_status is kComplete because
    // GetPendingDestroyNodeCount() checks that pending structure analysis ended.
    // Latch unconditionally so extra announcement nodes created during
-@@ -2290,7 +2290,7 @@ void AXTree::NotifyNodeAttributesWillCha
+@@ -2299,7 +2299,7 @@ void AXTree::NotifyNodeAttributesWillCha
                      new_data);
  }
  

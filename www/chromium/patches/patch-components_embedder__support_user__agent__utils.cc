@@ -1,10 +1,10 @@
-$NetBSD: patch-components_embedder__support_user__agent__utils.cc,v 1.34 2026/12/06 14:42:54 kikadf Exp $
+$NetBSD: patch-components_embedder__support_user__agent__utils.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/embedder_support/user_agent_utils.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/embedder_support/user_agent_utils.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/embedder_support/user_agent_utils.cc
 @@ -260,7 +260,7 @@ std::string GetUserAgentPlatform() {
    return "";

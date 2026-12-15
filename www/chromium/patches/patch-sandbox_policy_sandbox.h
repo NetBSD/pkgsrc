@@ -1,10 +1,10 @@
-$NetBSD: patch-sandbox_policy_sandbox.h,v 1.34 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-sandbox_policy_sandbox.h,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- sandbox/policy/sandbox.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- sandbox/policy/sandbox.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ sandbox/policy/sandbox.h
 @@ -12,6 +12,14 @@
  #include "sandbox/policy/linux/sandbox_linux.h"

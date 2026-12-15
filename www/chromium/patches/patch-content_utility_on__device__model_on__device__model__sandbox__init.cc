@@ -1,21 +1,31 @@
-$NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__init.cc,v 1.30 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__init.cc,v 1.31 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/utility/on_device_model/on_device_model_sandbox_init.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/utility/on_device_model/on_device_model_sandbox_init.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/utility/on_device_model/on_device_model_sandbox_init.cc
-@@ -18,16 +18,20 @@
+@@ -18,22 +18,30 @@
  #include "services/on_device_model/ml/gpu_blocklist.h"  // nogncheck
  #endif
  
 -#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_BSD)
+ #include <dlfcn.h>
  #include <errno.h>
+ #include <sys/stat.h>
++#if BUILDFLAG(IS_BSD)
++#include <sys/types.h>
++#else
+ #include <sys/sysmacros.h>
++#endif
  
+ #include "base/files/file_enumerator.h"
+ #include "base/strings/stringprintf.h"
  #include "content/common/gpu_pre_sandbox_hook_linux.h"
  #include "gpu/config/gpu_info_collector.h"  // nogncheck
+ #include "sandbox/policy/features.h"
 +#if BUILDFLAG(IS_BSD)
 +#include "sandbox/policy/sandbox.h"
 +#else
@@ -29,7 +39,7 @@ $NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__ini
  #include "base/feature_list.h"
  #include "third_party/dawn/include/dawn/dawn_proc.h"          // nogncheck
  #include "third_party/dawn/include/dawn/native/DawnNative.h"  // nogncheck
-@@ -38,7 +42,7 @@ namespace on_device_model {
+@@ -44,7 +52,7 @@ namespace on_device_model {
  
  namespace {
  
@@ -38,7 +48,7 @@ $NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__ini
  constexpr uint32_t kVendorIdAMD = 0x1002;
  constexpr uint32_t kVendorIdIntel = 0x8086;
  constexpr uint32_t kVendorIdNVIDIA = 0x10DE;
-@@ -67,12 +71,12 @@ void UpdateSandboxOptionsForGpu(
+@@ -107,12 +115,12 @@ void AddVulkanDriverPermissions(
  #endif
  
  #if !BUILDFLAG(IS_FUCHSIA) && \
@@ -53,7 +63,7 @@ $NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__ini
               base::FEATURE_ENABLED_BY_DEFAULT
  #else
               base::FEATURE_DISABLED_BY_DEFAULT
-@@ -82,7 +86,7 @@ BASE_FEATURE(kOnDeviceModelWarmDrivers,
+@@ -122,7 +130,7 @@ BASE_FEATURE(kOnDeviceModelWarmDrivers,
  
  bool ShouldWarmDrivers() {
  #if BUILDFLAG(IS_FUCHSIA) || \
@@ -62,7 +72,7 @@ $NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__ini
    return false;
  #else
    bool is_gpu_not_blocklisted = true;
-@@ -122,7 +126,7 @@ bool PreSandboxInit() {
+@@ -166,7 +174,7 @@ bool PreSandboxInit() {
      // good measure we initialize a device instance for any adapter with an
      // appropriate backend on top of any integrated or discrete GPU.
  #if !BUILDFLAG(IS_FUCHSIA) && \
@@ -71,8 +81,8 @@ $NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__ini
      dawnProcSetProcs(&dawn::native::GetProcs());
      auto instance = std::make_unique<dawn::native::Instance>();
      const wgpu::RequestAdapterOptions adapter_options{
-@@ -154,7 +158,7 @@ bool PreSandboxInit() {
-   return true;
+@@ -212,7 +220,7 @@ bool WasPreSandboxInitCalled() {
+   return g_pre_sandbox_init_called;
  }
  
 -#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
@@ -80,7 +90,18 @@ $NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__ini
  void AddSandboxLinuxOptions(sandbox::policy::SandboxLinux::Options& options) {
    // Make sure any necessary vendor-specific options are set.
    gpu::GPUInfo info;
-@@ -166,6 +170,7 @@ void AddSandboxLinuxOptions(sandbox::pol
+@@ -227,15 +235,18 @@ void AddSandboxLinuxOptions(sandbox::pol
+   // is only needed for the chroot layer.
+   options.check_for_open_directories = false;
+ 
++#if !BUILDFLAG(IS_BSD)
+   if (base::FeatureList::IsEnabled(
+           sandbox::policy::features::
+               kOnDeviceModelExecutionMultiThreadedSandbox)) {
+     // Allow threads during sandbox init. Seccomp-BPF will be applied via TSYNC.
+     options.allow_threads_during_sandbox_init = true;
+   }
++#endif
  }
  
  bool PreSandboxHook(sandbox::policy::SandboxLinux::Options options) {
@@ -88,11 +109,11 @@ $NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__ini
    std::vector<sandbox::syscall_broker::BrokerFilePermission> file_permissions =
        content::FilePermissionsForGpu(options);
    file_permissions.push_back(
-@@ -174,6 +179,7 @@ bool PreSandboxHook(sandbox::policy::San
- 
+@@ -253,6 +264,7 @@ bool PreSandboxHook(sandbox::policy::San
+   command_set.set(sandbox::syscall_broker::COMMAND_READLINK);
    sandbox::policy::SandboxLinux::GetInstance()->StartBrokerProcess(
-       content::CommandSetForGPU(options), file_permissions, options);
+       command_set, file_permissions, options);
 +#endif
  
-   if (!content::LoadLibrariesForGpu(options)) {
-     return false;
+   // Now that the broker process has been forked from a single-threaded process,
+   // warm drivers and load internal libraries. Any threads spawned here will be

@@ -1,10 +1,10 @@
-$NetBSD: patch-components_device__signals_core_browser_user__permission__service__impl.h,v 1.34 2026/12/06 14:42:54 kikadf Exp $
+$NetBSD: patch-components_device__signals_core_browser_user__permission__service__impl.h,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/device_signals/core/browser/user_permission_service_impl.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/device_signals/core/browser/user_permission_service_impl.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/device_signals/core/browser/user_permission_service_impl.h
 @@ -38,7 +38,7 @@ class UserPermissionServiceImpl : public
  

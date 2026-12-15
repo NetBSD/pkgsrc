@@ -1,12 +1,12 @@
-$NetBSD: patch-device_vr_openxr_openxr__render__loop.cc,v 1.3 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-device_vr_openxr_openxr__render__loop.cc,v 1.4 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- device/vr/openxr/openxr_render_loop.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- device/vr/openxr/openxr_render_loop.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ device/vr/openxr/openxr_render_loop.cc
-@@ -1047,7 +1047,7 @@ void OpenXrRenderLoop::SubmitFrameDrawnI
+@@ -1076,7 +1076,7 @@ void OpenXrRenderLoop::SubmitFrameDrawnI
  
    // No GPU fence: a CPU finish guarantees the WebGL write completed before the
    // binding reads the shared image. WaitOnFence is a no-op without a fence FD.
@@ -15,7 +15,7 @@ $NetBSD: patch-device_vr_openxr_openxr__render__loop.cc,v 1.3 2026/12/06 14:42:5
    // The finish is only needed if the flushed write left no fence to wait on.
    gpu::ClientSharedImage::WaitSyncTokenAndSignal(
        std::move(shared_images), std::move(combined_sync_tokens), gl,
-@@ -1065,7 +1065,7 @@ void OpenXrRenderLoop::SubmitFrameDrawnI
+@@ -1094,7 +1094,7 @@ void OpenXrRenderLoop::SubmitFrameDrawnI
  #endif
  }
  

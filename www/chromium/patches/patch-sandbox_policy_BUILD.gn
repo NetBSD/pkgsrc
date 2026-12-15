@@ -1,10 +1,10 @@
-$NetBSD: patch-sandbox_policy_BUILD.gn,v 1.34 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-sandbox_policy_BUILD.gn,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- sandbox/policy/BUILD.gn.orig	2026-11-30 23:13:45.000000000 +0000
+--- sandbox/policy/BUILD.gn.orig	2026-12-02 00:03:02.000000000 +0000
 +++ sandbox/policy/BUILD.gn
 @@ -50,7 +50,7 @@ component("policy") {
        "//third_party/jni_zero",
@@ -15,7 +15,7 @@ $NetBSD: patch-sandbox_policy_BUILD.gn,v 1.34 2026/12/06 14:43:00 kikadf Exp $
      sources += [
        "linux/bpf_audio_policy_linux.cc",
        "linux/bpf_audio_policy_linux.h",
-@@ -128,6 +128,37 @@ component("policy") {
+@@ -132,6 +132,37 @@ component("policy") {
        "//sandbox/linux:suid_sandbox_client",
      ]
    }

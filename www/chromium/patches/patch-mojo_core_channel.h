@@ -1,10 +1,10 @@
-$NetBSD: patch-mojo_core_channel.h,v 1.24 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-mojo_core_channel.h,v 1.25 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- mojo/core/channel.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- mojo/core/channel.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ mojo/core/channel.h
 @@ -169,7 +169,7 @@ class MOJO_SYSTEM_IMPL_EXPORT Channel
        } v2;

@@ -1,10 +1,10 @@
-$NetBSD: patch-media_base_media__switches.cc,v 1.35 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-media_base_media__switches.cc,v 1.36 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- media/base/media_switches.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- media/base/media_switches.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ media/base/media_switches.cc
 @@ -21,7 +21,7 @@
  #include "ui/gl/gl_features.h"
@@ -24,7 +24,7 @@ $NetBSD: patch-media_base_media__switches.cc,v 1.35 2026/12/06 14:42:58 kikadf E
  // The Alsa device to use when opening an audio input stream.
  const char kAlsaInputDevice[] = "alsa-input-device";
  // The Alsa device to use when opening an audio stream.
-@@ -673,7 +673,7 @@ BASE_FEATURE(kH264SkipUnspecifiedNalus,
+@@ -666,7 +666,7 @@ BASE_FEATURE(kH264SkipUnspecifiedNalus,
  BASE_FEATURE(kHardwareMediaKeyHandling,
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC)
               base::FEATURE_ENABLED_BY_DEFAULT
@@ -33,7 +33,7 @@ $NetBSD: patch-media_base_media__switches.cc,v 1.35 2026/12/06 14:42:58 kikadf E
  #if BUILDFLAG(USE_MPRIS)
               base::FEATURE_ENABLED_BY_DEFAULT
  #else
-@@ -1143,7 +1143,7 @@ BASE_FEATURE(kFileDialogsTuckPictureInPi
+@@ -1126,7 +1126,7 @@ BASE_FEATURE(kFileDialogsTuckPictureInPi
  
  // If enabled, users can request Media Remoting without fullscreen-in-tab.
  BASE_FEATURE(kMediaRemotingWithoutFullscreen,
@@ -42,7 +42,7 @@ $NetBSD: patch-media_base_media__switches.cc,v 1.35 2026/12/06 14:42:58 kikadf E
               base::FEATURE_ENABLED_BY_DEFAULT
  #else
               base::FEATURE_DISABLED_BY_DEFAULT
-@@ -1480,7 +1480,7 @@ BASE_FEATURE(kShowForceRespectUiGainsTog
+@@ -1469,7 +1469,7 @@ BASE_FEATURE(kShowForceRespectUiGainsTog
  
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
@@ -51,7 +51,7 @@ $NetBSD: patch-media_base_media__switches.cc,v 1.35 2026/12/06 14:42:58 kikadf E
  // Reduces the number of buffers needed in the output video frame pool to
  // populate the Renderer pipeline for hardware accelerated VideoDecoder in
  // non-low latency scenarios.
-@@ -1507,7 +1507,7 @@ BASE_FEATURE(kFuchsiaMediacodecVideoEnco
+@@ -1496,7 +1496,7 @@ BASE_FEATURE(kFuchsiaMediacodecVideoEnco
  
  #endif  // BUILDFLAG(IS_FUCHSIA)
  
@@ -60,7 +60,7 @@ $NetBSD: patch-media_base_media__switches.cc,v 1.35 2026/12/06 14:42:58 kikadf E
  // Enable vaapi/v4l2 video decoding on linux. This is already enabled by default
  // on chromeos, but needs an experiment on linux.
  BASE_FEATURE(kAcceleratedVideoDecodeLinux,
-@@ -1538,6 +1538,30 @@ BASE_FEATURE(kPulseaudioLoopbackForScree
+@@ -1527,6 +1527,30 @@ BASE_FEATURE(kPulseaudioLoopbackForScree
  // implementations.
  BASE_FEATURE(kVaapiIgnoreDriverChecks, base::FEATURE_DISABLED_BY_DEFAULT);
  
@@ -91,7 +91,7 @@ $NetBSD: patch-media_base_media__switches.cc,v 1.35 2026/12/06 14:42:58 kikadf E
  #endif  // BUILDFLAG(IS_LINUX)
  
  #if BUILDFLAG(IS_MAC)
-@@ -1991,7 +2015,7 @@ bool IsSystemLoopbackCaptureSupported() 
+@@ -1980,7 +2004,7 @@ bool IsSystemLoopbackCaptureSupported() 
  #elif BUILDFLAG(IS_MAC)
    return (IsMacSckSystemLoopbackCaptureSupported() ||
            IsMacCatapSystemLoopbackCaptureSupported());

@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_libphonenumber_src_cpp_src_phonenumbers_base_synchronization_lock.h,v 1.14 2026/12/06 14:43:02 kikadf Exp $
+$NetBSD: patch-third__party_libphonenumber_src_cpp_src_phonenumbers_base_synchronization_lock.h,v 1.15 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/libphonenumber/src/cpp/src/phonenumbers/base/synchronization/lock.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- third_party/libphonenumber/src/cpp/src/phonenumbers/base/synchronization/lock.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ third_party/libphonenumber/src/cpp/src/phonenumbers/base/synchronization/lock.h
 @@ -22,7 +22,7 @@
  #elif (__cplusplus >= 201103L) && defined(I18N_PHONENUMBERS_USE_STDMUTEX)

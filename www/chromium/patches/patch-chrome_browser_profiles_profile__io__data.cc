@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_profiles_profile__io__data.cc,v 1.26 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_profiles_profile__io__data.cc,v 1.27 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/profiles/profile_io_data.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/profiles/profile_io_data.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/profiles/profile_io_data.cc
 @@ -17,7 +17,7 @@
  #include "url/gurl.h"

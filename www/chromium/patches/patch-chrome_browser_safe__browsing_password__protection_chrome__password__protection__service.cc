@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_safe__browsing_chrome__password__protection__service.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_safe__browsing_password__protection_chrome__password__protection__service.cc,v 1.1 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/safe_browsing/chrome_password_protection_service.cc.orig	2026-11-30 23:13:45.000000000 +0000
-+++ chrome/browser/safe_browsing/chrome_password_protection_service.cc
-@@ -1413,7 +1413,7 @@ std::string ChromePasswordProtectionServ
+--- chrome/browser/safe_browsing/password_protection/chrome_password_protection_service.cc.orig	2026-12-02 00:03:02.000000000 +0000
++++ chrome/browser/safe_browsing/password_protection/chrome_password_protection_service.cc
+@@ -1414,7 +1414,7 @@ std::string ChromePasswordProtectionServ
      ReusedPasswordAccountType password_type) const {
    if (base::FeatureList::IsEnabled(
            safe_browsing::kEnterprisePasswordReuseUiRefresh)) {

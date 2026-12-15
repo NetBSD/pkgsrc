@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_ozone_platform_wayland_host_wayland__data__drag__controller.cc,v 1.19 2026/12/06 14:43:05 kikadf Exp $
+$NetBSD: patch-ui_ozone_platform_wayland_host_wayland__data__drag__controller.cc,v 1.20 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/ozone/platform/wayland/host/wayland_data_drag_controller.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/ozone/platform/wayland/host/wayland_data_drag_controller.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/ozone/platform/wayland/host/wayland_data_drag_controller.cc
 @@ -48,7 +48,7 @@
  #include "ui/ozone/platform/wayland/host/wayland_window.h"
@@ -33,7 +33,7 @@ $NetBSD: patch-ui_ozone_platform_wayland_host_wayland__data__drag__controller.cc
    if (GetOfferedExchangeDataProvider()->HasFile()) {
      mime_types.push_back(kMimeTypePortalFileTransfer);
      mime_types.push_back(kMimeTypePortalFiles);
-@@ -625,7 +625,7 @@ void WaylandDataDragController::OnDataSo
+@@ -626,7 +626,7 @@ void WaylandDataDragController::OnDataSo
    CHECK_EQ(data_source_.get(), source);
    VLOG(1) << __FUNCTION__ << " mime=" << mime_type;
  
@@ -42,7 +42,7 @@ $NetBSD: patch-ui_ozone_platform_wayland_host_wayland__data__drag__controller.cc
    if (mime_type == kMimeTypePortalFileTransfer ||
        mime_type == kMimeTypePortalFiles) {
      std::optional<std::vector<FileInfo>> filenames =
-@@ -751,7 +751,7 @@ void WaylandDataDragController::OnDataFe
+@@ -752,7 +752,7 @@ void WaylandDataDragController::OnDataFe
      return;
    }
  

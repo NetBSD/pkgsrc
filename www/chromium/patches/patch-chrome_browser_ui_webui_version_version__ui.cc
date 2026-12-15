@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_webui_version_version__ui.cc,v 1.11 2026/12/06 14:42:53 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_webui_version_version__ui.cc,v 1.12 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/webui/version/version_ui.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/webui/version/version_ui.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/webui/version/version_ui.cc
 @@ -209,7 +209,7 @@ int VersionUI::VersionProcessorVariation
    return IDS_VERSION_UI_64BIT;

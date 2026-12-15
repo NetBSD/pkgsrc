@@ -1,10 +1,10 @@
-$NetBSD: patch-gpu_command__buffer_service_shared__image_ozone__image__backing.cc,v 1.13 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-gpu_command__buffer_service_shared__image_ozone__image__backing.cc,v 1.14 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/command_buffer/service/shared_image/ozone_image_backing.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- gpu/command_buffer/service/shared_image/ozone_image_backing.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ gpu/command_buffer/service/shared_image/ozone_image_backing.cc
 @@ -502,7 +502,7 @@ std::unique_ptr<VulkanImageRepresentatio
      native_pixmap_handle.planes[1].offset = image_size.GetArea();

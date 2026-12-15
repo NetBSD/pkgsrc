@@ -1,12 +1,12 @@
-$NetBSD: patch-ui_views_focus_focus__manager.cc,v 1.34 2026/12/06 14:43:06 kikadf Exp $
+$NetBSD: patch-ui_views_focus_focus__manager.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/views/focus/focus_manager.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/views/focus/focus_manager.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/views/focus/focus_manager.cc
-@@ -649,7 +649,7 @@ bool FocusManager::RedirectAcceleratorTo
+@@ -659,7 +659,7 @@ bool FocusManager::RedirectAcceleratorTo
      return false;
    }
  
@@ -15,7 +15,7 @@ $NetBSD: patch-ui_views_focus_focus__manager.cc,v 1.34 2026/12/06 14:43:06 kikad
    // Processing an accelerator can delete things. Because we
    // need these objects afterwards on Linux, save widget_ as weak pointer and
    // save the close_on_deactivate property value of widget_delegate in a
-@@ -667,7 +667,7 @@ bool FocusManager::RedirectAcceleratorTo
+@@ -677,7 +677,7 @@ bool FocusManager::RedirectAcceleratorTo
    const bool accelerator_processed =
        focus_manager->ProcessAccelerator(accelerator);
  

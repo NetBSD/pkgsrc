@@ -1,10 +1,10 @@
-$NetBSD: patch-base_process_process__handle__freebsd.cc,v 1.34 2026/12/06 14:42:48 kikadf Exp $
+$NetBSD: patch-base_process_process__handle__freebsd.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/process/process_handle_freebsd.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- base/process/process_handle_freebsd.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ base/process/process_handle_freebsd.cc
 @@ -3,6 +3,7 @@
  // found in the LICENSE file.

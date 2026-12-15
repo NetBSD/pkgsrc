@@ -1,14 +1,14 @@
-$NetBSD: patch-media_ffmpeg_scripts_robo__lib_config.py,v 1.34 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-media_ffmpeg_scripts_robo__lib_config.py,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- media/ffmpeg/scripts/robo_lib/config.py.orig	2026-11-30 23:13:45.000000000 +0000
+--- media/ffmpeg/scripts/robo_lib/config.py.orig	2026-12-02 00:03:02.000000000 +0000
 +++ media/ffmpeg/scripts/robo_lib/config.py
-@@ -75,19 +75,13 @@ class RoboConfiguration:
-         self._llvm_path = os.path.join(self.chrome_src(), "third_party",
-                                        "llvm-build", "Release+Asserts", "bin")
+@@ -97,19 +97,13 @@ class RoboConfiguration:
+             "bin",
+         )
  
 -        self.EnsurePathContainsLLVM()
 -        self.EnsureNoMakeInfo()
@@ -26,7 +26,7 @@ $NetBSD: patch-media_ffmpeg_scripts_robo__lib_config.py,v 1.34 2026/12/06 14:42:
  
          # Filename that we'll ask generate_gn.py to write git commands to.
          # TODO(crbug.com/450394703): Should this use script_directory, or stay
-@@ -204,9 +198,9 @@ class RoboConfiguration:
+@@ -227,9 +221,9 @@ class RoboConfiguration:
  
          if re.match(r"i.86", platform.machine()):
              self._host_architecture = "ia32"
@@ -38,9 +38,9 @@ $NetBSD: patch-media_ffmpeg_scripts_robo__lib_config.py,v 1.34 2026/12/06 14:42:
              self._host_architecture = "arm64"
          elif platform.machine() == "mips32":
              self._host_architecture = "mipsel"
-@@ -229,6 +223,12 @@ class RoboConfiguration:
-         elif platform.system() == "Windows" or "CYGWIN_NT" in platform.system(
-         ):
+@@ -252,6 +246,12 @@ class RoboConfiguration:
+             self._host_operating_system = "mac"
+         elif platform.system() == "Windows" or "CYGWIN_NT" in platform.system():
              self._host_operating_system = "win"
 +        elif platform.system() == "OpenBSD":
 +            self._host_operating_system = "openbsd"
@@ -51,7 +51,7 @@ $NetBSD: patch-media_ffmpeg_scripts_robo__lib_config.py,v 1.34 2026/12/06 14:42:
          else:
              raise ValueError(f"Unsupported platform: {platform.system()}")
  
-@@ -237,8 +237,8 @@ class RoboConfiguration:
+@@ -260,8 +260,8 @@ class RoboConfiguration:
          wd = os.getcwd()
          # Walk up the tree until we find src/AUTHORS
          while wd != "/":

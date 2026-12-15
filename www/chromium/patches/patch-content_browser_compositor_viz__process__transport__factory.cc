@@ -1,12 +1,12 @@
-$NetBSD: patch-content_browser_compositor_viz__process__transport__factory.cc,v 1.34 2026/12/06 14:42:56 kikadf Exp $
+$NetBSD: patch-content_browser_compositor_viz__process__transport__factory.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/browser/compositor/viz_process_transport_factory.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/browser/compositor/viz_process_transport_factory.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/browser/compositor/viz_process_transport_factory.cc
-@@ -101,7 +101,7 @@ class HostDisplayClient : public viz::Ho
+@@ -115,7 +115,7 @@ class HostDisplayClient : public viz::Ho
    HostDisplayClient& operator=(const HostDisplayClient&) = delete;
  
    // viz::HostDisplayClient:

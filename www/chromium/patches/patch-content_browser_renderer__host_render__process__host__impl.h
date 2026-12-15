@@ -1,12 +1,12 @@
-$NetBSD: patch-content_browser_renderer__host_render__process__host__impl.h,v 1.34 2026/12/06 14:42:56 kikadf Exp $
+$NetBSD: patch-content_browser_renderer__host_render__process__host__impl.h,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/browser/renderer_host/render_process_host_impl.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/browser/renderer_host/render_process_host_impl.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/browser/renderer_host/render_process_host_impl.h
-@@ -110,7 +110,7 @@
+@@ -111,7 +111,7 @@
  #include "media/fuchsia_media_codec_provider_impl.h"
  #endif
  
@@ -15,7 +15,7 @@ $NetBSD: patch-content_browser_renderer__host_render__process__host__impl.h,v 1.
  #include "content/browser/child_thread_type_switcher_linux.h"
  #include "media/mojo/mojom/video_encode_accelerator.mojom.h"
  #endif
-@@ -1056,7 +1056,7 @@ class CONTENT_EXPORT RenderProcessHostIm
+@@ -1059,7 +1059,7 @@ class CONTENT_EXPORT RenderProcessHostIm
      mojo::Remote<media::mojom::VideoEncodeAcceleratorProviderFactory>
          video_encode_accelerator_factory_remote_;
  #endif
@@ -24,7 +24,7 @@ $NetBSD: patch-content_browser_renderer__host_render__process__host__impl.h,v 1.
      ChildThreadTypeSwitcher child_thread_type_switcher_;
  #endif
    };
-@@ -1326,7 +1326,7 @@ class CONTENT_EXPORT RenderProcessHostIm
+@@ -1329,7 +1329,7 @@ class CONTENT_EXPORT RenderProcessHostIm
    // if the request isn't handled on the IO thread.
    void OnBindHostReceiver(mojo::GenericPendingReceiver receiver);
  

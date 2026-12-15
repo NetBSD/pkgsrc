@@ -1,10 +1,10 @@
-$NetBSD: patch-build_rust_allocator_lib.rs,v 1.30 2026/12/06 14:42:49 kikadf Exp $
+$NetBSD: patch-build_rust_allocator_lib.rs,v 1.31 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- build/rust/allocator/lib.rs.orig	2026-11-30 23:13:45.000000000 +0000
+--- build/rust/allocator/lib.rs.orig	2026-12-02 00:03:02.000000000 +0000
 +++ build/rust/allocator/lib.rs
 @@ -115,6 +115,12 @@ mod both_allocators {
          0

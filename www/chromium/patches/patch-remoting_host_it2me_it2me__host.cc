@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_it2me_it2me__host.cc,v 1.22 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-remoting_host_it2me_it2me__host.cc,v 1.23 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/it2me/it2me_host.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- remoting/host/it2me/it2me_host.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ remoting/host/it2me/it2me_host.cc
 @@ -74,7 +74,7 @@
  #include "remoting/host/chromeos/features.h"

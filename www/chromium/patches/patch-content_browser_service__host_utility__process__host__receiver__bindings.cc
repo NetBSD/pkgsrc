@@ -1,10 +1,10 @@
-$NetBSD: patch-content_browser_service__host_utility__process__host__receiver__bindings.cc,v 1.33 2026/12/06 14:42:56 kikadf Exp $
+$NetBSD: patch-content_browser_service__host_utility__process__host__receiver__bindings.cc,v 1.34 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/browser/service_host/utility_process_host_receiver_bindings.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/browser/service_host/utility_process_host_receiver_bindings.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/browser/service_host/utility_process_host_receiver_bindings.cc
 @@ -10,7 +10,7 @@
  #include "content/public/common/content_client.h"

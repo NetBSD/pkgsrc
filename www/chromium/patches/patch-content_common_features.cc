@@ -1,12 +1,12 @@
-$NetBSD: patch-content_common_features.cc,v 1.34 2026/12/06 14:42:56 kikadf Exp $
+$NetBSD: patch-content_common_features.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/common/features.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/common/features.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/common/features.cc
-@@ -241,7 +241,7 @@ BASE_FEATURE(kKillOnUnexpectedOriginHead
+@@ -245,7 +245,7 @@ BASE_FEATURE(kKillOnUnexpectedOriginHead
  BASE_FEATURE(kEmbeddingRequiresOptIn, base::FEATURE_DISABLED_BY_DEFAULT);
  
  // Enables error reporting for JS errors inside DevTools frontend host
@@ -15,7 +15,7 @@ $NetBSD: patch-content_common_features.cc,v 1.34 2026/12/06 14:42:56 kikadf Exp 
  BASE_FEATURE(kEnableDevToolsJsErrorReporting,
               base::FEATURE_DISABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
-@@ -304,12 +304,12 @@ BASE_FEATURE(kFocusRenderWidgetHostViewA
+@@ -308,12 +308,12 @@ BASE_FEATURE(kFocusRenderWidgetHostViewA
  // fetch fonts from the Browser's FontDataService. It is currently scoped to
  // Linux and ChromeOS. See
  // crbug.com/335680565.
@@ -30,7 +30,7 @@ $NetBSD: patch-content_common_features.cc,v 1.34 2026/12/06 14:42:56 kikadf Exp 
  BASE_FEATURE(kFontDataServiceLinux, base::FEATURE_ENABLED_BY_DEFAULT);
  BASE_FEATURE_ENUM_PARAM(FontDataServiceTypefaceType,
                          kFontDataServiceTypefaceType,
-@@ -335,11 +335,11 @@ BASE_FEATURE(kFontDataManagerPrewarming,
+@@ -339,11 +339,11 @@ BASE_FEATURE(kFontDataManagerPrewarming,
  BASE_FEATURE(kFontDataServiceForCSSLocalFonts,
               base::FEATURE_DISABLED_BY_DEFAULT);
  
@@ -44,7 +44,7 @@ $NetBSD: patch-content_common_features.cc,v 1.34 2026/12/06 14:42:56 kikadf Exp 
    return base::FeatureList::IsEnabled(features::kFontDataServiceLinux);
  #elif BUILDFLAG(IS_CHROMEOS)
    return base::FeatureList::IsEnabled(features::kFontDataServiceChromeOS);
-@@ -876,7 +876,7 @@ BASE_FEATURE(kStrictHighRankProcessLRU, 
+@@ -909,7 +909,7 @@ BASE_FEATURE_PARAM(bool,
  // is handled at a different level and not through the interpretation of scroll
  // events.
  BASE_FEATURE(kTouchpadOverscrollHistoryNavigation,

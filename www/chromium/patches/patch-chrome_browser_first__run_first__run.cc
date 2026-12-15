@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_first__run_first__run.cc,v 1.19 2026/12/06 14:42:50 kikadf Exp $
+$NetBSD: patch-chrome_browser_first__run_first__run.cc,v 1.20 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/first_run/first_run.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/first_run/first_run.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/first_run/first_run.cc
 @@ -309,7 +309,7 @@ void SetupInitialPrefsFromInstallPrefs(
      out_prefs->confirm_to_quit = true;

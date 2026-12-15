@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_first__run_first__run__dialog.h,v 1.34 2026/12/06 14:42:50 kikadf Exp $
+$NetBSD: patch-chrome_browser_first__run_first__run__dialog.h,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/first_run/first_run_dialog.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/first_run/first_run_dialog.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/first_run/first_run_dialog.h
 @@ -9,7 +9,7 @@
  #include "build/build_config.h"

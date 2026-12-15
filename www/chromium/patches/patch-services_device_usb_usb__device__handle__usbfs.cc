@@ -1,10 +1,10 @@
-$NetBSD: patch-services_device_usb_usb__device__handle__usbfs.cc,v 1.33 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-services_device_usb_usb__device__handle__usbfs.cc,v 1.34 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/usb/usb_device_handle_usbfs.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- services/device/usb/usb_device_handle_usbfs.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ services/device/usb/usb_device_handle_usbfs.cc
 @@ -35,7 +35,7 @@
  #include "chromeos/dbus/permission_broker/permission_broker_client.h"
@@ -24,7 +24,7 @@ $NetBSD: patch-services_device_usb_usb__device__handle__usbfs.cc,v 1.33 2026/12/
  // Outcome of detaching a kernel driver before ClaimInterface().
  // These values are persisted to logs. Entries should not be renumbered and
  // numeric values should never be reused.
-@@ -318,7 +318,7 @@ bool UsbDeviceHandleUsbfs::BlockingTaskR
+@@ -320,7 +320,7 @@ bool UsbDeviceHandleUsbfs::BlockingTaskR
    return true;
  }
  
@@ -32,8 +32,8 @@ $NetBSD: patch-services_device_usb_usb__device__handle__usbfs.cc,v 1.33 2026/12/
 +#if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
  bool UsbDeviceHandleUsbfs::BlockingTaskRunnerHelper::DetachInterface(
      int interface_number,
-     const CombinedInterfaceInfo& interface_info) {
-@@ -672,7 +672,7 @@ void UsbDeviceHandleUsbfs::ClaimInterfac
+     const CombinedInterfaceInfo& interface_info,
+@@ -678,7 +678,7 @@ void UsbDeviceHandleUsbfs::ClaimInterfac
      return;
    }
  #endif
@@ -42,7 +42,7 @@ $NetBSD: patch-services_device_usb_usb__device__handle__usbfs.cc,v 1.33 2026/12/
    if (base::FeatureList::IsEnabled(features::kAutomaticUsbDetach)) {
      const mojom::UsbConfigurationInfo* config =
          device_->GetActiveConfiguration();
-@@ -1063,7 +1063,7 @@ void UsbDeviceHandleUsbfs::ReleaseInterf
+@@ -1070,7 +1070,7 @@ void UsbDeviceHandleUsbfs::ReleaseInterf
      return;
    }
  #endif

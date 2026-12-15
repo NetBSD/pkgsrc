@@ -1,10 +1,10 @@
-$NetBSD: patch-v8_include_v8config.h,v 1.34 2026/12/06 14:43:06 kikadf Exp $
+$NetBSD: patch-v8_include_v8config.h,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- v8/include/v8config.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- v8/include/v8config.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ v8/include/v8config.h
 @@ -207,6 +207,9 @@ path. Add it with -I<path> to the comman
    && !defined(V8_TARGET_OS_IOS) \
@@ -56,5 +56,5 @@ $NetBSD: patch-v8_include_v8config.h,v 1.34 2026/12/06 14:43:06 kikadf Exp $
 +     && !defined(__OpenBSD__)                          /* not on OpenBSD */    \
 +     && !defined(__NetBSD__)                           /* not on NetBSD */     \
       && !defined(COMPONENT_BUILD)                      /* no component build */\
+      && !defined(V8_DISABLE_PRESERVE_MOST)             /* embedder opt-out */  \
       && __clang_major__ >= 17                          /* clang >= 17 */
- # define V8_HAS_ATTRIBUTE_PRESERVE_MOST (__has_attribute(preserve_most))

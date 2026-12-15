@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_browser__window_public_browser__window__features.h,v 1.26 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_browser__window_public_browser__window__features.h,v 1.27 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/browser_window/public/browser_window_features.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/browser_window/public/browser_window_features.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/browser_window/public/browser_window_features.h
 @@ -129,7 +129,7 @@ class ZoomBubbleManager;
  class WindowsTaskbarIconUpdater;
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_ui_browser__window_public_browser__window__feature
  namespace session_restore_infobar {
  class SessionRestoreInfobarController;
  }  // namespace session_restore_infobar
-@@ -520,7 +520,7 @@ class BrowserWindowFeatures {
+@@ -528,7 +528,7 @@ class BrowserWindowFeatures {
        pin_infobar_controller_;
  #endif
  

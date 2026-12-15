@@ -1,10 +1,10 @@
-$NetBSD: patch-services_device_usb_usb__device__handle__usbfs.h,v 1.33 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-services_device_usb_usb__device__handle__usbfs.h,v 1.34 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/usb/usb_device_handle_usbfs.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- services/device/usb/usb_device_handle_usbfs.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ services/device/usb/usb_device_handle_usbfs.h
 @@ -20,7 +20,7 @@
  #include "base/threading/sequence_bound.h"
@@ -23,8 +23,8 @@ $NetBSD: patch-services_device_usb_usb__device__handle__usbfs.h,v 1.33 2026/12/0
 +#if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    // Detach the interface from a kernel driver before ClaimInterface
    virtual bool DetachInterface(int interface_number,
-                                const CombinedInterfaceInfo& interfaceInfo);
-@@ -251,7 +251,7 @@ class UsbDeviceHandleUsbfs::BlockingTask
+                                const CombinedInterfaceInfo& interfaceInfo,
+@@ -252,7 +252,7 @@ class UsbDeviceHandleUsbfs::BlockingTask
    // Called when |fd_| is writable without blocking.
    void OnFileCanWriteWithoutBlocking();
  
@@ -33,7 +33,7 @@ $NetBSD: patch-services_device_usb_usb__device__handle__usbfs.h,v 1.33 2026/12/0
    // Called from |DetachInterface|.
    std::string GetKernelDriver(int interface_number) const;
  #endif  // BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_LINUX)
-@@ -263,7 +263,7 @@ class UsbDeviceHandleUsbfs::BlockingTask
+@@ -264,7 +264,7 @@ class UsbDeviceHandleUsbfs::BlockingTask
    std::unique_ptr<base::FileDescriptorWatcher::Controller> watch_controller_;
    SEQUENCE_CHECKER(sequence_checker_);
  

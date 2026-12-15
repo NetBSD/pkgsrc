@@ -1,10 +1,10 @@
-$NetBSD: patch-base_memory_platform__shared__memory__region__posix.cc,v 1.34 2026/12/06 14:42:48 kikadf Exp $
+$NetBSD: patch-base_memory_platform__shared__memory__region__posix.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/memory/platform_shared_memory_region_posix.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- base/memory/platform_shared_memory_region_posix.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ base/memory/platform_shared_memory_region_posix.cc
 @@ -281,7 +281,7 @@ PlatformSharedMemoryRegion PlatformShare
  // static

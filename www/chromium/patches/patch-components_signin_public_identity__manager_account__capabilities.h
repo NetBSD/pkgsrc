@@ -1,10 +1,10 @@
-$NetBSD: patch-components_signin_public_identity__manager_account__capabilities.h,v 1.16 2026/12/06 14:42:55 kikadf Exp $
+$NetBSD: patch-components_signin_public_identity__manager_account__capabilities.h,v 1.17 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/signin/public/identity_manager/account_capabilities.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/signin/public/identity_manager/account_capabilities.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/signin/public/identity_manager/account_capabilities.h
 @@ -91,7 +91,7 @@ class AccountCapabilities {
  #endif

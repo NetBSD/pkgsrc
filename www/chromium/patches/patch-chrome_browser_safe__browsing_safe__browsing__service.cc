@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_safe__browsing_safe__browsing__service.cc,v 1.20 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_safe__browsing_safe__browsing__service.cc,v 1.21 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/safe_browsing/safe_browsing_service.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/safe_browsing/safe_browsing_service.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/safe_browsing/safe_browsing_service.cc
-@@ -81,7 +81,7 @@
+@@ -77,7 +77,7 @@
  #include "services/preferences/public/mojom/tracked_preference_validation_delegate.mojom.h"
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_WIN) || \
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_safe__browsing_safe__browsing__service.cc,v 1.20 2
  #include "chrome/browser/safe_browsing/security_settings_bundle_toast_helper.h"
  #endif
  
-@@ -172,7 +172,7 @@ void TriggerSecuritySettingsBundleToastI
+@@ -168,7 +168,7 @@ void TriggerSecuritySettingsBundleToastI
    }
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_WIN) || \

@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_common_chrome__paths.cc,v 1.34 2026/12/06 14:42:53 kikadf Exp $
+$NetBSD: patch-chrome_common_chrome__paths.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/common/chrome_paths.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/common/chrome_paths.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/common/chrome_paths.cc
 @@ -33,7 +33,7 @@
  #include "base/apple/foundation_util.h"
@@ -15,14 +15,16 @@ $NetBSD: patch-chrome_common_chrome__paths.cc,v 1.34 2026/12/06 14:42:53 kikadf 
  #include "components/policy/core/common/policy_paths.h"
  #endif
  
-@@ -49,14 +49,14 @@ namespace {
- 
+@@ -50,16 +50,16 @@ namespace {
+ bool g_user_data_dir_set_by_policy = false;
  std::optional<bool> g_override_using_default_data_directory_for_testing;
  
 -#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_BSD)
  // The path to the external extension <id>.json files.
  // /usr/share seems like a good choice, see: http://www.pathname.com/fhs/
+ // On ChromeOS, the "arc" sub directory is also exposed as
+ // ash::DIR_ARC_DEFAULT_APPS (ash/constants/ash_paths.cc). Keep them in sync.
  const base::FilePath::CharType kFilepathSinglePrefExtensions[] =
  #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
 -    FILE_PATH_LITERAL("/usr/share/google-chrome/extensions");
@@ -33,7 +35,7 @@ $NetBSD: patch-chrome_common_chrome__paths.cc,v 1.34 2026/12/06 14:42:53 kikadf 
  #endif  // BUILDFLAG(GOOGLE_CHROME_BRANDING)
  
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
-@@ -174,7 +174,7 @@ bool PathProvider(int key, base::FilePat
+@@ -177,7 +177,7 @@ bool PathProvider(int key, base::FilePat
        }
        break;
      case chrome::DIR_DEFAULT_DOWNLOADS_SAFE:
@@ -42,7 +44,7 @@ $NetBSD: patch-chrome_common_chrome__paths.cc,v 1.34 2026/12/06 14:42:53 kikadf 
        if (!GetUserDownloadsDirectorySafe(&cur)) {
          return false;
        }
-@@ -412,13 +412,13 @@ bool PathProvider(int key, base::FilePat
+@@ -415,13 +415,13 @@ bool PathProvider(int key, base::FilePat
        break;
      }
  #endif
@@ -58,7 +60,7 @@ $NetBSD: patch-chrome_common_chrome__paths.cc,v 1.34 2026/12/06 14:42:53 kikadf 
      (BUILDFLAG(IS_LINUX) && BUILDFLAG(CHROMIUM_BRANDING))
      case chrome::DIR_USER_EXTERNAL_EXTENSIONS: {
        if (!base::PathService::Get(chrome::DIR_USER_DATA, &cur)) {
-@@ -428,7 +428,7 @@ bool PathProvider(int key, base::FilePat
+@@ -431,7 +431,7 @@ bool PathProvider(int key, base::FilePat
        break;
      }
  #endif
@@ -67,7 +69,7 @@ $NetBSD: patch-chrome_common_chrome__paths.cc,v 1.34 2026/12/06 14:42:53 kikadf 
      case chrome::DIR_STANDALONE_EXTERNAL_EXTENSIONS: {
        cur = base::FilePath(kFilepathSinglePrefExtensions);
        break;
-@@ -455,7 +455,7 @@ bool PathProvider(int key, base::FilePat
+@@ -458,7 +458,7 @@ bool PathProvider(int key, base::FilePat
  
  #if BUILDFLAG(ENABLE_EXTENSIONS_CORE) &&                                   \
      (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_MAC) || \
@@ -76,7 +78,7 @@ $NetBSD: patch-chrome_common_chrome__paths.cc,v 1.34 2026/12/06 14:42:53 kikadf 
      case chrome::DIR_NATIVE_MESSAGING:
  #if BUILDFLAG(IS_MAC)
  #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
-@@ -472,6 +472,9 @@ bool PathProvider(int key, base::FilePat
+@@ -475,6 +475,9 @@ bool PathProvider(int key, base::FilePat
  #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
        cur = base::FilePath(
            FILE_PATH_LITERAL("/etc/opt/chrome/native-messaging-hosts"));

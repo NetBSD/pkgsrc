@@ -1,10 +1,10 @@
-$NetBSD: patch-content_shell_browser_shell__browser__main__parts.cc,v 1.34 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-content_shell_browser_shell__browser__main__parts.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/shell/browser/shell_browser_main_parts.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/shell/browser/shell_browser_main_parts.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/shell/browser/shell_browser_main_parts.cc
 @@ -49,7 +49,7 @@
  #include "net/base/network_change_notifier.h"

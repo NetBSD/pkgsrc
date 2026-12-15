@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_views_user__education_browser__user__education__service.cc,v 1.34 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_user__education_browser__user__education__service.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/user_education/browser_user_education_service.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/views/user_education/browser_user_education_service.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/views/user_education/browser_user_education_service.cc
-@@ -402,7 +402,7 @@ CreateNavigationAction(GURL target) {
+@@ -403,7 +403,7 @@ CreateNavigationAction(GURL target) {
  }
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_ui_views_user__education_browser__user__education_
  void NavigateToSettingsPage(ContextPtr ctx,
                              user_education::FeaturePromoHandle promo_handle) {
    BrowserWindowInterface* const browser = GetBrowser(ctx);
-@@ -1683,7 +1683,7 @@ void MaybeRegisterChromeFeaturePromos(
+@@ -1704,7 +1704,7 @@ void MaybeRegisterChromeFeaturePromos(
                  "Triggered when a shared tab becomes the active tab.")));
    }
  
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_ui_views_user__education_browser__user__education_
    // kIPHSupervisedUserProfileSigninFeature:
    registry.RegisterFeature(std::move(
        FeaturePromoSpecification::CreateForCustomAction(
-@@ -2053,7 +2053,7 @@ void MaybeRegisterChromeFeaturePromos(
+@@ -2031,7 +2031,7 @@ void MaybeRegisterChromeFeaturePromos(
                Metadata::FeatureSet{&omnibox::kWebUIOmniboxAskGAboutThisPage})));
  
  #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_WIN) || \
@@ -33,8 +33,8 @@ $NetBSD: patch-chrome_browser_ui_views_user__education_browser__user__education_
    // kIPHDesktopPWAsLinkCapturingLaunch:
    registry.RegisterFeature(std::move(
        FeaturePromoSpecification::CreateForCustomAction(
-@@ -3039,7 +3039,7 @@ void MaybeRegisterChromeNewBadges(user_e
-                                "Shown on the Focus on group item in the "
+@@ -3017,7 +3017,7 @@ void MaybeRegisterChromeNewBadges(user_e
+                                "Shown on the Focus on tab(s) item in the "
                                 "tab context menu.")));
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)

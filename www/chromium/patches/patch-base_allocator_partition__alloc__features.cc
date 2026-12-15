@@ -1,12 +1,12 @@
-$NetBSD: patch-base_allocator_partition__alloc__features.cc,v 1.16 2026/12/06 14:42:47 kikadf Exp $
+$NetBSD: patch-base_allocator_partition__alloc__features.cc,v 1.17 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/allocator/partition_alloc_features.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- base/allocator/partition_alloc_features.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ base/allocator/partition_alloc_features.cc
-@@ -132,7 +132,7 @@ constinit const FeatureParam<std::string
+@@ -138,7 +138,7 @@ constinit const FeatureParam<std::string
      kPartitionAllocSchedulerLoopQuarantineConfig{
          &kPartitionAllocSchedulerLoopQuarantine,
          "PartitionAllocSchedulerLoopQuarantineConfig",

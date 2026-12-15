@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_renderer__preferences__util.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_renderer__preferences__util.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/renderer_preferences_util.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/renderer_preferences_util.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/renderer_preferences_util.cc
-@@ -42,12 +42,12 @@
+@@ -41,12 +41,12 @@
  #include "ui/events/keycodes/keyboard_codes.h"
  #include "ui/native_theme/native_theme.h"
  
@@ -21,7 +21,7 @@ $NetBSD: patch-chrome_browser_renderer__preferences__util.cc,v 1.34 2026/12/06 1
  #include "base/environment.h"
  #include "base/nix/xdg_util.h"
  #include "ui/linux/linux_ui.h"
-@@ -116,7 +116,7 @@ void UpdateFromSystemSettings(blink::Ren
+@@ -115,7 +115,7 @@ void UpdateFromSystemSettings(blink::Ren
                                Profile* profile) {
    const PrefService* pref_service = profile->GetPrefs();
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_ANDROID) || \
@@ -30,7 +30,7 @@ $NetBSD: patch-chrome_browser_renderer__preferences__util.cc,v 1.34 2026/12/06 1
    content::UpdateFontRendererPreferencesFromSystemSettings(prefs);
  #endif
    prefs->focus_ring_color = BUILDFLAG(IS_MAC) ? SkColorSetRGB(0x00, 0x5F, 0xCC)
-@@ -130,7 +130,7 @@ void UpdateFromSystemSettings(blink::Ren
+@@ -129,7 +129,7 @@ void UpdateFromSystemSettings(blink::Ren
    prefs->inactive_selection_fg_color = SK_ColorBLACK;
  #endif
  
@@ -39,7 +39,7 @@ $NetBSD: patch-chrome_browser_renderer__preferences__util.cc,v 1.34 2026/12/06 1
    if (auto* linux_ui_theme = ui::LinuxUiTheme::GetForProfile(profile)) {
      if (ThemeServiceFactory::GetForProfile(profile)->UsingSystemTheme()) {
        linux_ui_theme->GetFocusRingColor(&prefs->focus_ring_color);
-@@ -147,7 +147,7 @@ void UpdateFromSystemSettings(blink::Ren
+@@ -146,7 +146,7 @@ void UpdateFromSystemSettings(blink::Ren
  #endif  // BUILDFLAG(IS_LINUX)
  #endif  // BUILDFLAG(USE_AURA)
  
@@ -48,7 +48,7 @@ $NetBSD: patch-chrome_browser_renderer__preferences__util.cc,v 1.34 2026/12/06 1
    if (auto* linux_ui = ui::LinuxUi::instance()) {
      prefs->middle_click_paste_allowed = linux_ui->PrimaryPasteEnabled();
    }
-@@ -247,7 +247,7 @@ void UpdateFromSystemSettings(blink::Ren
+@@ -246,7 +246,7 @@ void UpdateFromSystemSettings(blink::Ren
    prefs->view_source_line_wrap_enabled =
        pref_service->GetBoolean(prefs::kViewSourceLineWrappingEnabled);
  

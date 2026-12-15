@@ -1,12 +1,12 @@
-$NetBSD: patch-gpu_config_gpu__info__collector.cc,v 1.34 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-gpu_config_gpu__info__collector.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/config/gpu_info_collector.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- gpu/config/gpu_info_collector.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ gpu/config/gpu_info_collector.cc
-@@ -366,7 +366,7 @@ void ReportWebGPUAdapterMetrics(dawn::na
+@@ -368,7 +368,7 @@ void ReportWebGPUAdapterMetrics(dawn::na
  
  void ReportWebGPUSupportMetrics(dawn::native::Instance* instance) {
    static BASE_FEATURE(kCollectWebGPUSupportMetrics,
@@ -15,7 +15,7 @@ $NetBSD: patch-gpu_config_gpu__info__collector.cc,v 1.34 2026/12/06 14:42:57 kik
                        base::FEATURE_DISABLED_BY_DEFAULT);
  #else
                        base::FEATURE_ENABLED_BY_DEFAULT);
-@@ -946,7 +946,7 @@ void CollectDawnInfo(const gpu::GpuPrefe
+@@ -1006,7 +1006,7 @@ void CollectDawnInfo(const gpu::GpuPrefe
  #if BUILDFLAG(IS_WIN)
        {wgpu::FeatureLevel::Compatibility, wgpu::BackendType::D3D11},
  #endif

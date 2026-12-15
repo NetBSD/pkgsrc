@@ -1,12 +1,12 @@
-$NetBSD: patch-media_gpu_chromeos_video__decoder__pipeline.cc,v 1.34 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-media_gpu_chromeos_video__decoder__pipeline.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- media/gpu/chromeos/video_decoder_pipeline.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- media/gpu/chromeos/video_decoder_pipeline.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ media/gpu/chromeos/video_decoder_pipeline.cc
-@@ -720,7 +720,7 @@ void VideoDecoderPipeline::InitializeTas
+@@ -732,7 +732,7 @@ void VideoDecoderPipeline::InitializeTas
        NOTREACHED();
  #endif  // BUILDFLAG(ENABLE_OOP_VIDEO_DECODER)
      } else {
@@ -15,7 +15,7 @@ $NetBSD: patch-media_gpu_chromeos_video__decoder__pipeline.cc,v 1.34 2026/12/06 
        if (!main_frame_pool_) {
          get_original_frame_cb = base::NullCallback();
        } else
-@@ -1179,7 +1179,7 @@ VideoDecoderPipeline::PickDecoderOutputF
+@@ -1191,7 +1191,7 @@ VideoDecoderPipeline::PickDecoderOutputF
    }
  #endif
  
@@ -24,7 +24,7 @@ $NetBSD: patch-media_gpu_chromeos_video__decoder__pipeline.cc,v 1.34 2026/12/06 
    // Linux: behavior depends on which backend the decoder represents, signaled
    // by whether it supplied a custom allocator.
    if (allocator.has_value()) {
-@@ -1374,7 +1374,7 @@ VideoDecoderPipeline::PickDecoderOutputF
+@@ -1386,7 +1386,7 @@ VideoDecoderPipeline::PickDecoderOutputF
               << " VideoFrames";
      auxiliary_frame_pool_->set_parent_task_runner(decoder_task_runner_);
  

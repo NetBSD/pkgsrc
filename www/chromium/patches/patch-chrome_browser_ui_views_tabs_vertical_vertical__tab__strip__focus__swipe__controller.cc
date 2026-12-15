@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_views_tabs_vertical_vertical__tab__strip__focus__swipe__controller.cc,v 1.8 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_tabs_vertical_vertical__tab__strip__focus__swipe__controller.cc,v 1.9 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/tabs/vertical/vertical_tab_strip_focus_swipe_controller.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/views/tabs/vertical/vertical_tab_strip_focus_swipe_controller.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/views/tabs/vertical/vertical_tab_strip_focus_swipe_controller.cc
-@@ -25,7 +25,7 @@ VerticalTabStripFocusSwipeController::~V
+@@ -26,7 +26,7 @@ VerticalTabStripFocusSwipeController::~V
    region_view_->RemovePreTargetHandler(this);
  }
  
@@ -14,4 +14,4 @@ $NetBSD: patch-chrome_browser_ui_views_tabs_vertical_vertical__tab__strip__focus
 +#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_BSD)
  void VerticalTabStripFocusSwipeController::OnMouseEvent(ui::MouseEvent* event) {
    if (!base::FeatureList::IsEnabled(features::kTabGroupsFocusing) ||
-       !region_view_ || region_view_->IsDragging() ||
+       region_view_->IsDragging() ||

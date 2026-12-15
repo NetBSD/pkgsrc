@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_sessions_session__restore.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_sessions_session__restore.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/sessions/session_restore.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/sessions/session_restore.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/sessions/session_restore.cc
-@@ -136,7 +136,7 @@
+@@ -140,7 +140,7 @@
  #include "ui/aura/window_occlusion_tracker.h"
  #endif
  
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_sessions_session__restore.cc,v 1.34 2026/12/06 14:
  #include "chrome/browser/ui/webui/whats_new/whats_new_fetcher.h"
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
-@@ -1430,7 +1430,7 @@ class SessionRestoreImpl : public Browse
+@@ -1451,7 +1451,7 @@ class SessionRestoreImpl : public Browse
      bool is_first_tab = true;
      for (const auto& startup_tab : startup_tabs) {
        const GURL& url = startup_tab.url;

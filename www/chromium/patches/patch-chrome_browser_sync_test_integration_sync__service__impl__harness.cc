@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_sync_test_integration_sync__service__impl__harness.cc,v 1.21 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_sync_test_integration_sync__service__impl__harness.cc,v 1.22 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/sync/test/integration/sync_service_impl_harness.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/sync/test/integration/sync_service_impl_harness.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/sync/test/integration/sync_service_impl_harness.cc
 @@ -482,7 +482,7 @@ bool SyncServiceImplHarness::EnableHisto
    // Tabs and history are bundled together in the same toggle.

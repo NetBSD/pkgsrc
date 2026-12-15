@@ -1,10 +1,10 @@
-$NetBSD: patch-components_feature__engagement_public_tracker.h,v 1.13 2026/12/06 14:42:54 kikadf Exp $
+$NetBSD: patch-components_feature__engagement_public_tracker.h,v 1.14 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/feature_engagement/public/tracker.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/feature_engagement/public/tracker.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/feature_engagement/public/tracker.h
 @@ -249,7 +249,7 @@ class Tracker : public KeyedService, pub
      Dismissed(feature);

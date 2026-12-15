@@ -1,10 +1,10 @@
-$NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.34 2026/12/06 14:43:06 kikadf Exp $
+$NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- v8/src/base/platform/platform-posix.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- v8/src/base/platform/platform-posix.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ v8/src/base/platform/platform-posix.cc
 @@ -77,9 +77,11 @@
  #include <sys/syscall.h>
@@ -33,7 +33,7 @@ $NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.34 2026/12/06 14:43:06
  // static
  void* OS::GetRandomMmapAddr() {
    uintptr_t raw_addr;
-@@ -468,6 +477,7 @@ void* OS::GetRandomMmapAddr() {
+@@ -469,6 +478,7 @@ void* OS::GetRandomMmapAddr() {
  #endif
    return reinterpret_cast<void*>(raw_addr);
  }
@@ -41,7 +41,7 @@ $NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.34 2026/12/06 14:43:06
  
  // TODO(bbudge) Move Cygwin and Fuchsia stuff into platform-specific files.
  #if !V8_OS_CYGWIN && !V8_OS_FUCHSIA
-@@ -783,7 +793,7 @@ void OS::DestroySharedMemoryHandle(Share
+@@ -784,7 +794,7 @@ void OS::DestroySharedMemoryHandle(Share
  #if !V8_OS_ZOS
  // static
  bool OS::HasLazyCommits() {
@@ -50,7 +50,7 @@ $NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.34 2026/12/06 14:43:06
    return true;
  #else
    // TODO(bbudge) Return true for all POSIX platforms.
-@@ -1234,7 +1244,11 @@ Thread::Thread(const Options& options)
+@@ -1235,7 +1245,11 @@ Thread::Thread(const Options& options)
        stack_size_(options.stack_size()),
        priority_(options.priority()),
        start_semaphore_(nullptr) {
@@ -62,7 +62,7 @@ $NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.34 2026/12/06 14:43:06
    if (stack_size_ > 0) stack_size_ = std::max(stack_size_, min_stack_size);
    set_name(options.name());
  }
-@@ -1249,7 +1263,7 @@ static void SetThreadName(const char* na
+@@ -1250,7 +1264,7 @@ static void SetThreadName(const char* na
    pthread_set_name_np(pthread_self(), name);
  #elif V8_OS_NETBSD
    static_assert(Thread::kMaxThreadNameLength <= PTHREAD_MAX_NAMELEN_NP);
@@ -71,7 +71,7 @@ $NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.34 2026/12/06 14:43:06
  #elif V8_OS_DARWIN
    // pthread_setname_np is only available in 10.6 or later, so test
    // for it at runtime.
-@@ -1426,7 +1440,7 @@ void Thread::SetThreadLocal(LocalStorage
+@@ -1427,7 +1441,7 @@ void Thread::SetThreadLocal(LocalStorage
  // keep this version in POSIX as most Linux-compatible derivatives will
  // support it. MacOS and FreeBSD are different here.
  #if !defined(V8_OS_FREEBSD) && !defined(V8_OS_DARWIN) && !defined(_AIX) && \
@@ -80,7 +80,7 @@ $NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.34 2026/12/06 14:43:06
  
  namespace {
  #if DEBUG
-@@ -1488,19 +1502,13 @@ Stack::StackSlot Stack::ObtainCurrentThr
+@@ -1489,19 +1503,13 @@ Stack::StackSlot Stack::ObtainCurrentThr
    return stack_start;
  #endif  // V8_OS_ZOS
  }
@@ -102,7 +102,7 @@ $NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.34 2026/12/06 14:43:06
  #else
  // For most libcs, pthread_getattr_np() returns the the stack reserved
  // limit on the main thread, but musl only returns the current high-water
-@@ -1511,7 +1519,11 @@ Stack::StackSlot Stack::ObtainCurrentThr
+@@ -1512,7 +1520,11 @@ Stack::StackSlot Stack::ObtainCurrentThr
    if (syscall(__NR_gettid) == getpid()) return nullptr;
  #endif
    pthread_attr_t attr;
@@ -114,7 +114,7 @@ $NetBSD: patch-v8_src_base_platform_platform-posix.cc,v 1.34 2026/12/06 14:43:06
    if (error) {
      DCHECK(MainThreadIsCurrentThread());
      return nullptr;
-@@ -1525,10 +1537,6 @@ Stack::StackSlot Stack::ObtainCurrentThr
+@@ -1526,10 +1538,6 @@ Stack::StackSlot Stack::ObtainCurrentThr
  #endif  // V8_OS_ZOS
  }
  

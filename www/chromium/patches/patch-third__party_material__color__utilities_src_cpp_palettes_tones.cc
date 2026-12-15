@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_material__color__utilities_src_cpp_palettes_tones.cc,v 1.34 2026/12/06 14:43:02 kikadf Exp $
+$NetBSD: patch-third__party_material__color__utilities_src_cpp_palettes_tones.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/material_color_utilities/src/cpp/palettes/tones.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- third_party/material_color_utilities/src/cpp/palettes/tones.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ third_party/material_color_utilities/src/cpp/palettes/tones.cc
 @@ -14,6 +14,8 @@
   * limitations under the License.

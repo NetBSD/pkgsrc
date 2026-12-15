@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_extensions_sync_extension__sync__service.cc,v 1.24 2026/12/06 14:42:50 kikadf Exp $
+$NetBSD: patch-chrome_browser_extensions_sync_extension__sync__service.cc,v 1.25 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/extensions/sync/extension_sync_service.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/extensions/sync/extension_sync_service.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/extensions/sync/extension_sync_service.cc
-@@ -682,7 +682,7 @@ void ExtensionSyncService::ApplySyncData
+@@ -722,7 +722,7 @@ void ExtensionSyncService::ApplySyncData
      AccountExtensionTracker::Get(profile_)->OnExtensionSyncDataReceived(id);
    }
  

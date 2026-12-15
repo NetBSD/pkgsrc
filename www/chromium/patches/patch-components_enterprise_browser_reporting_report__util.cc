@@ -1,12 +1,12 @@
-$NetBSD: patch-components_enterprise_browser_reporting_report__util.cc,v 1.30 2026/12/06 14:42:54 kikadf Exp $
+$NetBSD: patch-components_enterprise_browser_reporting_report__util.cc,v 1.31 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/enterprise/browser/reporting/report_util.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/enterprise/browser/reporting/report_util.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/enterprise/browser/reporting/report_util.cc
-@@ -214,7 +214,7 @@ std::string GetSecuritySignalsInReport(
+@@ -222,7 +222,7 @@ bool PopulateSecuritySignalsDict(
      signals_dict.Set("antivirus_info", std::move(anti_virus_list));
  
      signals_dict.Set("hotfixes", RepeatedFieldptrToList(os_report.hotfixes()));

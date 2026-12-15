@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_tabs_public_tab__features.h,v 1.26 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_tabs_public_tab__features.h,v 1.27 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/tabs/public/tab_features.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/tabs/public/tab_features.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/tabs/public/tab_features.h
 @@ -335,13 +335,13 @@ class TabContextualizationController;
  
@@ -22,7 +22,7 @@ $NetBSD: patch-chrome_browser_ui_tabs_public_tab__features.h,v 1.26 2026/12/06 1
  namespace wallet {
  class ChromeWalletablePassClient;
  }  // namespace wallet
-@@ -836,7 +836,7 @@ class TabFeatures {
+@@ -749,7 +749,7 @@ class TabFeatures {
        page_context_eligibility_helper_;
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -31,7 +31,7 @@ $NetBSD: patch-chrome_browser_ui_tabs_public_tab__features.h,v 1.26 2026/12/06 1
    std::unique_ptr<wallet::ChromeWalletablePassClient> walletable_pass_client_;
  #endif
  
-@@ -851,13 +851,13 @@ class TabFeatures {
+@@ -764,13 +764,13 @@ class TabFeatures {
    std::unique_ptr<skills::SkillsUpdateObserver> skills_update_observer_;
  #endif  //  !BUILDFLAG(IS_ANDROID)
  

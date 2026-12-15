@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_gl_gl__switches.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
+$NetBSD: patch-ui_gl_gl__switches.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/gl/gl_switches.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/gl/gl_switches.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/gl/gl_switches.cc
 @@ -27,7 +27,7 @@
  #endif
@@ -15,7 +15,7 @@ $NetBSD: patch-ui_gl_gl__switches.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
  #include <vulkan/vulkan_core.h>
  #include "third_party/angle/src/gpu_info_util/SystemInfo.h"  // nogncheck
  #endif  // BUILDFLAG(ENABLE_VULKAN) && (BUILDFLAG(IS_LINUX) ||
-@@ -470,7 +470,7 @@ bool IsDefaultANGLEVulkan() {
+@@ -490,7 +490,7 @@ bool IsDefaultANGLEVulkan() {
    }
  #endif  // BUILDFLAG(IS_ANDROID)
  #if BUILDFLAG(ENABLE_VULKAN) && \
@@ -24,7 +24,7 @@ $NetBSD: patch-ui_gl_gl__switches.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
    angle::SystemInfo system_info;
    {
      TRACE_EVENT("gpu,startup", "angle::GetSystemInfoVulkan");
-@@ -564,7 +564,7 @@ bool IsDefaultANGLEVulkan() {
+@@ -585,7 +585,7 @@ bool IsDefaultANGLEVulkan() {
    }
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -33,7 +33,7 @@ $NetBSD: patch-ui_gl_gl__switches.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
    // AMDVLK driver is buggy, so disable Vulkan with AMDVLK for now.
    // crbug.com/1340081
    if (active_gpu.driverId == VK_DRIVER_ID_AMD_OPEN_SOURCE)
-@@ -613,7 +613,7 @@ bool CheckVulkanCompatibilities(
+@@ -634,7 +634,7 @@ bool CheckVulkanCompatibilities(
  #if !BUILDFLAG(ENABLE_VULKAN)
    return false;
  #elif !BUILDFLAG(IS_ANDROID)

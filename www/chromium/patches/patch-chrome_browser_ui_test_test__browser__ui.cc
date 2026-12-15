@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_test_test__browser__ui.cc,v 1.34 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_test_test__browser__ui.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/test/test_browser_ui.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/test/test_browser_ui.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/test/test_browser_ui.cc
-@@ -24,7 +24,7 @@
+@@ -26,7 +26,7 @@
  #include "ui/events/test/event_generator.h"  // nogncheck
  #endif
  
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_ui_test_test__browser__ui.cc,v 1.34 2026/12/06 14:
  #include "content/public/common/content_switches.h"
  #include "ui/base/test/skia_gold_matching_algorithm.h"
  #include "ui/compositor/compositor.h"
-@@ -38,7 +38,7 @@
+@@ -40,7 +40,7 @@
  #endif
  
  // TODO(crbug.com/40625383) support Mac for pixel tests.

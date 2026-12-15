@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__profiles.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__profiles.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/profiles/chrome_browser_main_extra_parts_profiles.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/profiles/chrome_browser_main_extra_parts_profiles.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/profiles/chrome_browser_main_extra_parts_profiles.cc
-@@ -434,7 +434,7 @@
+@@ -436,7 +436,7 @@
  #endif
  
  #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
  #include "chrome/browser/enterprise/idle/idle_service_factory.h"
  #endif
  
-@@ -486,7 +486,7 @@
+@@ -491,7 +491,7 @@
  #include "chrome/browser/enterprise/connectors/device_trust/device_trust_service_factory.h"
  
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
  #include "chrome/browser/ui/tabs/saved_tab_groups/collaboration_messaging_observer_factory.h"
  #endif
  
-@@ -500,11 +500,11 @@
+@@ -505,11 +505,11 @@
  #include "chrome/browser/webauthn/passkey_unlock_manager_factory.h"
  #include "device/fido/public/features.h"
  #endif
@@ -38,7 +38,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
  #include "chrome/browser/browser_switcher/browser_switcher_service_factory.h"
  #include "chrome/browser/enterprise/signin/enterprise_signin_service_factory.h"
  #include "chrome/browser/enterprise/signin/oidc_authentication_signin_interceptor_factory.h"
-@@ -594,7 +594,7 @@
+@@ -599,7 +599,7 @@
  #include "chrome/browser/sessions/session_service_factory.h"
  #endif
  
@@ -47,7 +47,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
  #include "chrome/browser/gapis/gapis_service_factory.h"
  #include "components/gapis/features.h"
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC)
-@@ -736,7 +736,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -741,7 +741,7 @@ void ChromeBrowserMainExtraPartsProfiles
  #if !BUILDFLAG(IS_ANDROID)
    AutoPictureInPictureHatsServiceFactory::GetInstance();
  #endif
@@ -56,7 +56,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    AccountsPolicyManagerFactory::GetInstance();
    search_integrity::SearchIntegrityFactory::GetInstance();
  #endif
-@@ -796,7 +796,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -801,7 +801,7 @@ void ChromeBrowserMainExtraPartsProfiles
    autofill::AutofillOfferManagerFactory::GetInstance();
    autofill::AutofillOptimizationGuideDeciderFactory::GetInstance();
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -64,8 +64,8 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
 +    BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_BSD)
    autofill::CrossTabCopyPasteTrackerFactory::GetInstance();
  #endif
-   autofill::EntitySuppressionManagerFactory::GetInstance();
-@@ -841,7 +841,7 @@ void ChromeBrowserMainExtraPartsProfiles
+   autofill::MlLogRouterFactory::GetInstance();
+@@ -847,7 +847,7 @@ void ChromeBrowserMainExtraPartsProfiles
  #endif
    browser_actuator::BrowserActuatorServiceFactory::GetInstance();
    browser_actuator::transport::TransportServiceFactory::GetInstance();
@@ -74,7 +74,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    browser_switcher::BrowserSwitcherServiceFactory::GetInstance();
  #endif
  #if !BUILDFLAG(IS_ANDROID)
-@@ -896,7 +896,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -902,7 +902,7 @@ void ChromeBrowserMainExtraPartsProfiles
    collaboration::comments::CommentsServiceFactory::GetInstance();
    collaboration::messaging::MessagingBackendServiceFactory::GetInstance();
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -83,7 +83,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    tab_groups::CollaborationMessagingObserverFactory::GetInstance();
  #endif
    commerce::ShoppingServiceFactory::GetInstance();
-@@ -910,7 +910,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -916,7 +916,7 @@ void ChromeBrowserMainExtraPartsProfiles
    contextual_tasks::SearchJourneyTrackerFactory::GetInstance();
  
    ContentIndexProviderFactory::GetInstance();
@@ -92,7 +92,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    glic::ContextualCueingServiceFactory::GetInstance();
  #endif
    ContextualSearchServiceFactory::GetInstance();
-@@ -972,7 +972,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -977,7 +977,7 @@ void ChromeBrowserMainExtraPartsProfiles
    enterprise_connectors::ExtensionInstallEventRouterFactory::GetInstance();
    enterprise_connectors::ExtensionTelemetryEventRouterFactory::GetInstance();
  #endif
@@ -101,7 +101,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
      BUILDFLAG(ENTERPRISE_LOCAL_CONTENT_ANALYSIS) &&                    \
      BUILDFLAG(SAFE_BROWSING_AVAILABLE)
    enterprise_connectors::LocalBinaryUploadServiceFactory::GetInstance();
-@@ -993,7 +993,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -998,7 +998,7 @@ void ChromeBrowserMainExtraPartsProfiles
    enterprise_groups::EnterpriseGroupsProfileHandlerFactory::GetInstance();
  #endif
  #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -110,7 +110,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    enterprise_idle::IdleServiceFactory::GetInstance();
  #endif
    enterprise_isolated_mode::IsolatedModeSettingsServiceFactory::GetInstance();
-@@ -1005,10 +1005,10 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -1010,10 +1010,10 @@ void ChromeBrowserMainExtraPartsProfiles
    enterprise_reporting::LegacyTechServiceFactory::GetInstance();
    enterprise_reporting::SaasUsageReportingControllerFactory::GetInstance();
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -123,7 +123,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    enterprise_signin::EnterpriseSigninServiceFactory::GetInstance();
  #endif
  #if !BUILDFLAG(IS_ANDROID)
-@@ -1059,7 +1059,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -1064,7 +1064,7 @@ void ChromeBrowserMainExtraPartsProfiles
  #if BUILDFLAG(IS_CHROMEOS)
    GalleryWatchManager::EnsureFactoryBuilt();
  #endif
@@ -132,7 +132,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    if (base::FeatureList::IsEnabled(gapis::kEnableGapis)) {
      GapisServiceFactory::GetInstance();
    }
-@@ -1152,7 +1152,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -1154,7 +1154,7 @@ void ChromeBrowserMainExtraPartsProfiles
  #if BUILDFLAG(IS_ANDROID)
    MerchantViewerDataManagerFactory::GetInstance();
  #endif
@@ -141,7 +141,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    metrics::DesktopProfileSessionDurationsServiceFactory::GetInstance();
  #endif
    private_insights::PrivateInsightsServiceFactory::GetInstance();
-@@ -1261,7 +1261,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -1264,7 +1264,7 @@ void ChromeBrowserMainExtraPartsProfiles
    PasswordChangeServiceFactory::GetInstance();
    PasswordCounterFactory::GetInstance();
  #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || \
@@ -150,7 +150,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    PasswordManagerBlocklistPolicyFactory::GetInstance();
  #endif
    PasswordManagerSettingsServiceFactory::GetInstance();
-@@ -1313,7 +1313,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -1316,7 +1316,7 @@ void ChromeBrowserMainExtraPartsProfiles
  #if BUILDFLAG(IS_CHROMEOS)
    policy::PolicyCertServiceFactory::GetInstance();
  #endif
@@ -159,7 +159,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    policy::ProfileTokenPolicyWebSigninServiceFactory::GetInstance();
  #endif
    policy::UserCloudPolicyInvalidatorFactory::GetInstance();
-@@ -1323,7 +1323,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -1326,7 +1326,7 @@ void ChromeBrowserMainExtraPartsProfiles
  #else
    policy::UserPolicySigninServiceFactory::GetInstance();
  #endif
@@ -168,7 +168,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    policy::UserPolicyOidcSigninServiceFactory::GetInstance();
  #endif
    PredictionModelHandlerProviderFactory::GetInstance();
-@@ -1345,7 +1345,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -1348,7 +1348,7 @@ void ChromeBrowserMainExtraPartsProfiles
  #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_CHROMEOS)
    ProfileStatisticsFactory::GetInstance();
  #endif
@@ -177,7 +177,7 @@ $NetBSD: patch-chrome_browser_profiles_chrome__browser__main__extra__parts__prof
    ProfileTokenWebSigninInterceptorFactory::GetInstance();
    OidcAuthenticationSigninInterceptorFactory::GetInstance();
  #endif
-@@ -1367,7 +1367,7 @@ void ChromeBrowserMainExtraPartsProfiles
+@@ -1371,7 +1371,7 @@ void ChromeBrowserMainExtraPartsProfiles
    ReduceAcceptLanguageFactory::GetInstance();
    RendererUpdaterFactory::GetInstance();
    regional_capabilities::RegionalCapabilitiesServiceFactory::GetInstance();

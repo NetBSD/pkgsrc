@@ -1,12 +1,12 @@
-$NetBSD: patch-base_process_internal__linux.h,v 1.34 2026/12/06 14:42:48 kikadf Exp $
+$NetBSD: patch-base_process_internal__linux.h,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/process/internal_linux.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- base/process/internal_linux.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ base/process/internal_linux.h
-@@ -142,6 +142,9 @@ TimeDelta ClockTicksToTimeDelta(int64_t 
+@@ -151,6 +151,9 @@ TimeDelta ClockTicksToTimeDelta(int64_t 
  // arguments to the lambda.
  template <typename Lambda>
  void ForEachProcessTask(base::ProcessHandle process, Lambda&& lambda) {
@@ -16,7 +16,7 @@ $NetBSD: patch-base_process_internal__linux.h,v 1.34 2026/12/06 14:42:48 kikadf 
    // Iterate through the different threads tracked in /proc/<pid>/task.
    FilePath fd_path = GetProcPidDir(process).Append("task");
  
-@@ -166,6 +169,7 @@ void ForEachProcessTask(base::ProcessHan
+@@ -175,6 +178,7 @@ void ForEachProcessTask(base::ProcessHan
      FilePath task_path = fd_path.Append(tid_str);
      lambda(tid, task_path);
    }

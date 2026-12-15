@@ -1,12 +1,12 @@
-$NetBSD: patch-components_viz_service_display_skia__renderer.cc,v 1.34 2026/12/06 14:42:56 kikadf Exp $
+$NetBSD: patch-components_viz_service_display_skia__renderer.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/viz/service/display/skia_renderer.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/viz/service/display/skia_renderer.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/viz/service/display/skia_renderer.cc
-@@ -1462,7 +1462,7 @@ void SkiaRenderer::ClearFramebuffer() {
+@@ -1470,7 +1470,7 @@ void SkiaRenderer::ClearFramebuffer() {
    if (current_frame()->current_render_pass->has_transparent_background) {
      ClearCanvas(SkColors::kTransparent);
    } else {

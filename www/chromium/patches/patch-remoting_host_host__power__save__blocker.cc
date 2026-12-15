@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_host__power__save__blocker.cc,v 1.26 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-remoting_host_host__power__save__blocker.cc,v 1.27 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/host_power_save_blocker.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- remoting/host/host_power_save_blocker.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ remoting/host/host_power_save_blocker.cc
 @@ -29,7 +29,7 @@ HostPowerSaveBlocker::~HostPowerSaveBloc
  

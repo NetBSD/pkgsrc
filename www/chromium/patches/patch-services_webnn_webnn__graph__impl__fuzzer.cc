@@ -1,12 +1,12 @@
-$NetBSD: patch-services_webnn_webnn__graph__impl__fuzzer.cc,v 1.14 2026/12/06 14:43:01 kikadf Exp $
+$NetBSD: patch-services_webnn_webnn__graph__impl__fuzzer.cc,v 1.15 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/webnn/webnn_graph_impl_fuzzer.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- services/webnn/webnn_graph_impl_fuzzer.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ services/webnn/webnn_graph_impl_fuzzer.cc
-@@ -2126,7 +2126,7 @@ std::optional<Conv2dDescriptors> SetUpCo
+@@ -2120,7 +2120,7 @@ std::optional<Conv2dDescriptors> SetUpCo
      params.groups = params.input_channels;
    }
  
@@ -15,7 +15,7 @@ $NetBSD: patch-services_webnn_webnn__graph__impl__fuzzer.cc,v 1.14 2026/12/06 14
    if (params.conv2d_kind == mojom::Conv2d::Kind::kTransposed) {
      // ConvTranspose2d does not support dilation and groups for TFLite backend:
      // https://source.chromium.org/chromium/chromium/src/+/db6bda50f023057ffa82845f232852dea0f271e1:services/webnn/tflite/graph_builder_tflite.cc;l=4125
-@@ -2542,7 +2542,7 @@ std::optional<Pool2dDescriptors> SetUpPo
+@@ -2536,7 +2536,7 @@ std::optional<Pool2dDescriptors> SetUpPo
      Pool2dParams& params) {
    InputOperandLayout input_layout = context_properties.input_operand_layout;
  

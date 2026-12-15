@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_views_tabs_shared_drop__arrow.cc,v 1.16 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_tabs_shared_drop__arrow.cc,v 1.17 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/tabs/shared/drop_arrow.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/views/tabs/shared/drop_arrow.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/views/tabs/shared/drop_arrow.cc
-@@ -82,7 +82,7 @@ DropArrow::~DropArrow() {
+@@ -83,7 +83,7 @@ DropArrow::~DropArrow() {
  
  // static
  void DropArrow::MaybeAdjustDisplayBounds(gfx::Rect& display_bounds) {

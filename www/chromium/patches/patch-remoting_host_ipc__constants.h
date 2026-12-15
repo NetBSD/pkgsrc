@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_ipc__constants.h,v 1.19 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-remoting_host_ipc__constants.h,v 1.20 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/ipc_constants.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- remoting/host/ipc_constants.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ remoting/host/ipc_constants.h
 @@ -38,7 +38,7 @@ bool GetInstalledBinaryPath(const base::
  const mojo::NamedPlatformChannel::ServerName&

@@ -1,11 +1,11 @@
-$NetBSD: patch-components_safe__browsing_content_common_file__type__policies__unittest.cc,v 1.34 2026/12/06 14:42:55 kikadf Exp $
+$NetBSD: patch-components_safe__browsing_content_common_file__type__policies_file__type__policies__unittest.cc,v 1.1 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/safe_browsing/content/common/file_type_policies_unittest.cc.orig	2026-11-30 23:13:45.000000000 +0000
-+++ components/safe_browsing/content/common/file_type_policies_unittest.cc
+--- components/safe_browsing/content/common/file_type_policies/file_type_policies_unittest.cc.orig	2026-12-02 00:03:02.000000000 +0000
++++ components/safe_browsing/content/common/file_type_policies/file_type_policies_unittest.cc
 @@ -146,7 +146,7 @@ TEST_F(FileTypePoliciesTest, UnpackResou
    EXPECT_EQ(142, file_type.uma_value());
    EXPECT_FALSE(file_type.is_archive());

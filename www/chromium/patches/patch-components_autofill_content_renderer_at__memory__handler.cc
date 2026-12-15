@@ -1,10 +1,10 @@
-$NetBSD: patch-components_autofill_content_renderer_at__memory__handler.cc,v 1.9 2026/12/06 14:42:54 kikadf Exp $
+$NetBSD: patch-components_autofill_content_renderer_at__memory__handler.cc,v 1.10 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/autofill/content/renderer/at_memory_handler.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/autofill/content/renderer/at_memory_handler.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/autofill/content/renderer/at_memory_handler.cc
 @@ -66,7 +66,7 @@ bool IsPrintable(const WebKeyboardEvent&
    if (base::IsAsciiControl(event.text[0]) || event.text[1] != 0) {

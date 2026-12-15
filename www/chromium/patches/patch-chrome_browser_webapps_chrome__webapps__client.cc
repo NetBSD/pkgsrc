@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_webapps_chrome__webapps__client.cc,v 1.26 2026/12/06 14:42:53 kikadf Exp $
+$NetBSD: patch-chrome_browser_webapps_chrome__webapps__client.cc,v 1.27 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/webapps/chrome_webapps_client.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/webapps/chrome_webapps_client.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/webapps/chrome_webapps_client.cc
 @@ -11,7 +11,7 @@
  #include "url/origin.h"

@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_webui_app__home_app__home__page__handler.cc,v 1.34 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_webui_app__home_app__home__page__handler.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/webui/app_home/app_home_page_handler.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/webui/app_home/app_home_page_handler.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/webui/app_home/app_home_page_handler.cc
 @@ -65,7 +65,7 @@
  #include "ui/base/window_open_disposition_utils.h"

@@ -1,10 +1,10 @@
-$NetBSD: patch-base_threading_platform__thread__metrics.cc,v 1.30 2026/12/06 14:42:48 kikadf Exp $
+$NetBSD: patch-base_threading_platform__thread__metrics.cc,v 1.31 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/threading/platform_thread_metrics.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- base/threading/platform_thread_metrics.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ base/threading/platform_thread_metrics.cc
 @@ -54,7 +54,7 @@ PlatformThreadMetrics::CreateForCurrentT
  }

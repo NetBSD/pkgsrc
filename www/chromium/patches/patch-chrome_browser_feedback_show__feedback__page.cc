@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_feedback_show__feedback__page.cc,v 1.16 2026/12/06 14:42:50 kikadf Exp $
+$NetBSD: patch-chrome_browser_feedback_show__feedback__page.cc,v 1.17 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/feedback/show_feedback_page.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/feedback/show_feedback_page.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/feedback/show_feedback_page.cc
 @@ -30,7 +30,7 @@
  #include "third_party/re2/src/re2/re2.h"
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_feedback_show__feedback__page.cc,v 1.16 2026/12/06
  #include "chrome/browser/feedback/feedback_disabled_dialog.h"
  #endif
  
-@@ -264,7 +264,7 @@ void ShowFeedbackPageImpl(gfx::NativeWin
+@@ -265,7 +265,7 @@ void ShowFeedbackPageImpl(gfx::NativeWin
      return;
    }
    if (!CanSubmitFeedback(profile)) {
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_feedback_show__feedback__page.cc,v 1.16 2026/12/06
      ShowFeedbackDisabledDialog(parent, profile);
  #endif
      base::UmaHistogramEnumeration("Feedback.NotAllowed.RequestSource", source,
-@@ -295,7 +295,7 @@ bool CanSubmitFeedback(const Profile* pr
+@@ -296,7 +296,7 @@ bool CanSubmitFeedback(const Profile* pr
      return false;
    }
  
@@ -33,7 +33,7 @@ $NetBSD: patch-chrome_browser_feedback_show__feedback__page.cc,v 1.16 2026/12/06
  
    // Incognito profiles should apply the same restrictions as their original
    // profile.
-@@ -325,7 +325,7 @@ bool CanShowFeedback(const Profile* prof
+@@ -326,7 +326,7 @@ bool CanShowFeedback(const Profile* prof
      return false;
    }
  

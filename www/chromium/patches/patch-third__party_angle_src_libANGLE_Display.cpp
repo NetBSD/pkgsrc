@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_angle_src_libANGLE_Display.cpp,v 1.34 2026/12/06 14:43:01 kikadf Exp $
+$NetBSD: patch-third__party_angle_src_libANGLE_Display.cpp,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/angle/src/libANGLE/Display.cpp.orig	2026-11-30 23:13:45.000000000 +0000
+--- third_party/angle/src/libANGLE/Display.cpp.orig	2026-12-02 00:03:02.000000000 +0000
 +++ third_party/angle/src/libANGLE/Display.cpp
 @@ -73,7 +73,7 @@
  #        include "libANGLE/renderer/gl/wgl/DisplayWGL.h"
@@ -15,7 +15,7 @@ $NetBSD: patch-third__party_angle_src_libANGLE_Display.cpp,v 1.34 2026/12/06 14:
  #        include "libANGLE/renderer/gl/egl/DisplayEGL.h"
  #        if defined(ANGLE_USE_X11)
  #            include "libANGLE/renderer/gl/glx/DisplayGLX_api.h"
-@@ -616,7 +616,7 @@ rx::DisplayImpl *CreateDisplayFromAttrib
+@@ -619,7 +619,7 @@ rx::DisplayImpl *CreateDisplayFromAttrib
              impl = new rx::DisplayCGL(state);
              break;
  
@@ -24,7 +24,7 @@ $NetBSD: patch-third__party_angle_src_libANGLE_Display.cpp,v 1.34 2026/12/06 14:
  #        if defined(ANGLE_USE_GBM) || defined(ANGLE_USE_WAYLAND)
              if (platformType == 0)
              {
-@@ -674,7 +674,7 @@ rx::DisplayImpl *CreateDisplayFromAttrib
+@@ -677,7 +677,7 @@ rx::DisplayImpl *CreateDisplayFromAttrib
  #if defined(ANGLE_ENABLE_OPENGL)
  #    if defined(ANGLE_PLATFORM_WINDOWS)
              impl = new rx::DisplayWGL(state);
@@ -33,7 +33,7 @@ $NetBSD: patch-third__party_angle_src_libANGLE_Display.cpp,v 1.34 2026/12/06 14:
  #        if defined(ANGLE_USE_GBM) || defined(ANGLE_USE_WAYLAND)
              if (platformType == 0)
              {
-@@ -737,7 +737,7 @@ rx::DisplayImpl *CreateDisplayFromAttrib
+@@ -740,7 +740,7 @@ rx::DisplayImpl *CreateDisplayFromAttrib
                  impl = rx::CreateVulkanWin32Display(state);
              }
              break;
@@ -42,7 +42,7 @@ $NetBSD: patch-third__party_angle_src_libANGLE_Display.cpp,v 1.34 2026/12/06 14:
  #        if defined(ANGLE_USE_GBM)
              if (platformType == EGL_PLATFORM_GBM_KHR && rx::IsVulkanGbmDisplayAvailable())
              {
-@@ -2525,7 +2525,7 @@ static ClientExtensions GenerateClientEx
+@@ -2546,7 +2546,7 @@ static ClientExtensions GenerateClientEx
      extensions.platformWaylandEXT = true;
  #endif
  
@@ -51,7 +51,7 @@ $NetBSD: patch-third__party_angle_src_libANGLE_Display.cpp,v 1.34 2026/12/06 14:
      extensions.platformSurfacelessMESA = true;
  #endif
  
-@@ -2572,7 +2572,7 @@ static ClientExtensions GenerateClientEx
+@@ -2593,7 +2593,7 @@ static ClientExtensions GenerateClientEx
      extensions.x11Visual = true;
  #endif
  

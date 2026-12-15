@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_background_extensions_background__mode__manager.cc,v 1.33 2026/12/06 14:42:49 kikadf Exp $
+$NetBSD: patch-chrome_browser_background_extensions_background__mode__manager.cc,v 1.34 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/background/extensions/background_mode_manager.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/background/extensions/background_mode_manager.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/background/extensions/background_mode_manager.cc
-@@ -890,7 +890,7 @@ gfx::ImageSkia GetStatusTrayIcon() {
+@@ -927,7 +927,7 @@ gfx::ImageSkia GetStatusTrayIcon() {
    }
  
    return family->CreateExact(size).AsImageSkia();

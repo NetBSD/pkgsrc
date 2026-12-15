@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_ozone_platform_x11_x11__clipboard__ozone.cc,v 1.19 2026/12/06 14:43:05 kikadf Exp $
+$NetBSD: patch-ui_ozone_platform_x11_x11__clipboard__ozone.cc,v 1.20 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/ozone/platform/x11/x11_clipboard_ozone.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/ozone/platform/x11/x11_clipboard_ozone.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/ozone/platform/x11/x11_clipboard_ozone.cc
 @@ -14,7 +14,7 @@
  #include "ui/base/clipboard/clipboard_constants.h"
@@ -14,17 +14,17 @@ $NetBSD: patch-ui_ozone_platform_x11_x11__clipboard__ozone.cc,v 1.19 2026/12/06 
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
  #include "base/strings/string_view_util.h"
  #include "ui/base/clipboard/clipboard_util_linux.h"
- #include "ui/gfx/x/atom_cache.h"
+ #include "ui/gfx/x/connection.h"
 @@ -54,7 +54,7 @@ void X11ClipboardOzone::RequestClipboard
      PlatformClipboard::RequestDataClosure callback) {
-   DCHECK(!callback.is_null());
+   CHECK(!callback.is_null(), base::NotFatalUntil::M163);
  
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    if (mime_type == kMimeTypeUriList) {
      auto uri_list_atoms = helper_->GetAtomsForFormat(
          ClipboardFormatType::CustomPlatformType(kMimeTypeUriList));
-@@ -85,7 +85,7 @@ void X11ClipboardOzone::RequestClipboard
+@@ -86,7 +86,7 @@ void X11ClipboardOzone::RequestClipboard
                           std::move(callback)));
  }
  
@@ -33,7 +33,7 @@ $NetBSD: patch-ui_ozone_platform_x11_x11__clipboard__ozone.cc,v 1.19 2026/12/06 
  void X11ClipboardOzone::OnPortalKeyRead(
      PlatformClipboard::RequestDataClosure callback,
      SelectionData selection_data) {
-@@ -145,7 +145,7 @@ void X11ClipboardOzone::OnSelectionChang
+@@ -146,7 +146,7 @@ void X11ClipboardOzone::OnSelectionChang
      clipboard_changed_callback_.Run(buffer);
  }
  

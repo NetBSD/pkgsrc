@@ -1,12 +1,12 @@
-$NetBSD: patch-content_common_features.h,v 1.34 2026/12/06 14:42:56 kikadf Exp $
+$NetBSD: patch-content_common_features.h,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/common/features.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/common/features.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/common/features.h
-@@ -93,7 +93,7 @@ CONTENT_EXPORT BASE_DECLARE_FEATURE(kEar
+@@ -94,7 +94,7 @@ CONTENT_EXPORT BASE_DECLARE_FEATURE(kEar
  #endif
  CONTENT_EXPORT BASE_DECLARE_FEATURE(kEditContextSelectionSync);
  CONTENT_EXPORT BASE_DECLARE_FEATURE(kKillOnUnexpectedOriginHeader);
@@ -15,7 +15,7 @@ $NetBSD: patch-content_common_features.h,v 1.34 2026/12/06 14:42:56 kikadf Exp $
  CONTENT_EXPORT BASE_DECLARE_FEATURE(kEnableDevToolsJsErrorReporting);
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
  CONTENT_EXPORT BASE_DECLARE_FEATURE(kEnforceGamepadPermissionsPolicy);
-@@ -111,8 +111,8 @@ CONTENT_EXPORT BASE_DECLARE_FEATURE(
+@@ -112,8 +112,8 @@ CONTENT_EXPORT BASE_DECLARE_FEATURE(
      kFocusRenderWidgetHostViewAndroidOnMouseDown);
  #endif
  
@@ -26,7 +26,7 @@ $NetBSD: patch-content_common_features.h,v 1.34 2026/12/06 14:42:56 kikadf Exp $
  CONTENT_EXPORT BASE_DECLARE_FEATURE(kFontDataServiceLinux);
  #else
  CONTENT_EXPORT BASE_DECLARE_FEATURE(kFontDataServiceChromeOS);
-@@ -128,7 +128,7 @@ CONTENT_EXPORT BASE_DECLARE_FEATURE_PARA
+@@ -129,7 +129,7 @@ CONTENT_EXPORT BASE_DECLARE_FEATURE_PARA
  CONTENT_EXPORT BASE_DECLARE_FEATURE(kFontDataManagerPrewarming);
  CONTENT_EXPORT BASE_DECLARE_FEATURE(kFontDataServiceForCSSLocalFonts);
  

@@ -1,10 +1,10 @@
-$NetBSD: patch-media_audio_sndio_sndio__output.cc,v 1.34 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-media_audio_sndio_sndio__output.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- media/audio/sndio/sndio_output.cc.orig	2026-12-05 17:47:20.942300181 +0000
+--- media/audio/sndio/sndio_output.cc.orig	2026-12-15 15:39:49.844088414 +0000
 +++ media/audio/sndio/sndio_output.cc
 @@ -0,0 +1,194 @@
 +// Copyright (c) 2012 The Chromium Authors. All rights reserved.

@@ -1,10 +1,10 @@
-$NetBSD: patch-services_network_url__request__context__builder__mojo.h,v 1.3 2026/12/06 14:43:01 kikadf Exp $
+$NetBSD: patch-services_network_url__request__context__builder__mojo.h,v 1.4 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/network/url_request_context_builder_mojo.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- services/network/url_request_context_builder_mojo.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ services/network/url_request_context_builder_mojo.h
 @@ -14,7 +14,7 @@
  #include "services/network/url_request_context_owner.h"

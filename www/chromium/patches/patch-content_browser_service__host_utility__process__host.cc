@@ -1,12 +1,12 @@
-$NetBSD: patch-content_browser_service__host_utility__process__host.cc,v 1.33 2026/12/06 14:42:56 kikadf Exp $
+$NetBSD: patch-content_browser_service__host_utility__process__host.cc,v 1.34 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/browser/service_host/utility_process_host.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/browser/service_host/utility_process_host.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/browser/service_host/utility_process_host.cc
-@@ -66,7 +66,7 @@
+@@ -67,7 +67,7 @@
  #include "content/browser/v8_snapshot_files.h"
  #endif
  
@@ -15,7 +15,7 @@ $NetBSD: patch-content_browser_service__host_utility__process__host.cc,v 1.33 20
  #include "base/files/file_util.h"
  #include "base/files/scoped_file.h"
  #include "base/pickle.h"
-@@ -99,7 +99,7 @@ namespace content {
+@@ -100,7 +100,7 @@ namespace content {
  
  namespace {
  
@@ -24,7 +24,7 @@ $NetBSD: patch-content_browser_service__host_utility__process__host.cc,v 1.33 20
  base::ScopedFD PassNetworkContextParentDirs(
      std::vector<base::FilePath> network_context_parent_dirs) {
    base::Pickle pickle;
-@@ -544,7 +544,7 @@ bool UtilityProcessHost::StartProcess() 
+@@ -546,7 +546,7 @@ bool UtilityProcessHost::StartProcess() 
        GetV8SnapshotFilesToPreload(*cmd_line));
  #endif  // BUILDFLAG(IS_POSIX)
  
@@ -33,7 +33,7 @@ $NetBSD: patch-content_browser_service__host_utility__process__host.cc,v 1.33 20
    // The network service should have access to the parent directories
    // necessary for its usage.
    if (options_.sandbox_type_ == sandbox::mojom::Sandbox::kNetwork) {
-@@ -562,7 +562,7 @@ bool UtilityProcessHost::StartProcess() 
+@@ -564,7 +564,7 @@ bool UtilityProcessHost::StartProcess() 
        video_capture::mojom::VideoCaptureService::Name_) {
      bool pass_gpu_buffer_flag =
          switches::IsVideoCaptureUseGpuMemoryBufferEnabled();

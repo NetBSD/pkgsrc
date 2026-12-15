@@ -1,10 +1,10 @@
-$NetBSD: patch-services_device_hid_hid__service.cc,v 1.34 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-services_device_hid_hid__service.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/hid/hid_service.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- services/device/hid/hid_service.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ services/device/hid/hid_service.cc
 @@ -22,6 +22,12 @@
  

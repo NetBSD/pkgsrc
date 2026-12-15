@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_signin_signin__hats__util.cc,v 1.30 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_signin_signin__hats__util.cc,v 1.31 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/signin/signin_hats_util.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/signin/signin_hats_util.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/signin/signin_hats_util.cc
-@@ -46,7 +46,7 @@
+@@ -45,7 +45,7 @@
  
  namespace {
  
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_signin_signin__hats__util.cc,v 1.30 2026/12/06 14:
  constexpr char kChannel[] = "Channel";
  constexpr char kChromeVersion[] = "Chrome Version";
  constexpr char kNumberOfChromeProfiles[] = "Number of Chrome Profiles";
-@@ -240,7 +240,7 @@ void LaunchHatsSurveyForProfileInternal(
+@@ -236,7 +236,7 @@ void LaunchHatsSurveyForProfileInternal(
      Profile* profile,
      bool defer_if_no_browser,
      base::OnceCallback<SurveyStringData()> data_factory) {
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_signin_signin__hats__util.cc,v 1.30 2026/12/06 14:
    if (!profile || profile->IsOffTheRecord() ||
        !IsSurveyEnabledForHatsTrigger(trigger)) {
      return;
-@@ -286,7 +286,7 @@ void LaunchHatsSurveyForProfile(const st
+@@ -282,7 +282,7 @@ void LaunchHatsSurveyForProfile(const st
                                      access_point_for_data_type_promo) {
    LaunchHatsSurveyForProfileInternal(
        trigger, profile, defer_if_no_browser,

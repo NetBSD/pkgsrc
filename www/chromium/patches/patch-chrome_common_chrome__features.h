@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_common_chrome__features.h,v 1.34 2026/12/06 14:42:53 kikadf Exp $
+$NetBSD: patch-chrome_common_chrome__features.h,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/common/chrome_features.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/common/chrome_features.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/common/chrome_features.h
-@@ -59,7 +59,7 @@ BASE_DECLARE_FEATURE(kKeychainKeyProvide
+@@ -61,7 +61,7 @@ BASE_DECLARE_FEATURE(kKeychainKeyProvide
  #endif  // BUILDFLAG(IS_MAC)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_common_chrome__features.h,v 1.34 2026/12/06 14:42:53 kikad
  COMPONENT_EXPORT(CHROME_FEATURES) BASE_DECLARE_FEATURE(kAutofillAddressSurvey);
  COMPONENT_EXPORT(CHROME_FEATURES) BASE_DECLARE_FEATURE(kAutofillCardSurvey);
  COMPONENT_EXPORT(CHROME_FEATURES) BASE_DECLARE_FEATURE(kAutofillPasswordSurvey);
-@@ -143,7 +143,7 @@ BASE_DECLARE_FEATURE(kDesktopPWAsWindowC
+@@ -153,7 +153,7 @@ BASE_DECLARE_FEATURE(kDesktopPWAsWindowC
  COMPONENT_EXPORT(CHROME_FEATURES)
  BASE_DECLARE_FEATURE(kDocumentPipStandaloneWindow);
  
@@ -24,16 +24,16 @@ $NetBSD: patch-chrome_common_chrome__features.h,v 1.34 2026/12/06 14:42:53 kikad
  COMPONENT_EXPORT(CHROME_FEATURES) BASE_DECLARE_FEATURE(kChromeAppsDeprecation);
  #endif
  
-@@ -953,7 +953,7 @@ COMPONENT_EXPORT(CHROME_FEATURES)
+@@ -935,7 +935,7 @@ COMPONENT_EXPORT(CHROME_FEATURES)
  BASE_DECLARE_FEATURE(kIsolatedWebAppBundleCache);
  #endif
  
 -#if BUILDFLAG(IS_LINUX) && !BUILDFLAG(IS_CHROMEOS)
-+#if (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD))&& !BUILDFLAG(IS_CHROMEOS)
- COMPONENT_EXPORT(CHROME_FEATURES)
- BASE_DECLARE_FEATURE(kLinuxLogindShutdownInhibitor);
++#if (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)) && !BUILDFLAG(IS_CHROMEOS)
  COMPONENT_EXPORT(CHROME_FEATURES) BASE_DECLARE_FEATURE(kLinuxLowMemoryMonitor);
-@@ -963,7 +963,7 @@ COMPONENT_EXPORT(CHROME_FEATURES)
+ COMPONENT_EXPORT(CHROME_FEATURES)
+ extern const base::FeatureParam<int> kLinuxLowMemoryMonitorModerateLevel;
+@@ -943,7 +943,7 @@ COMPONENT_EXPORT(CHROME_FEATURES)
  extern const base::FeatureParam<int> kLinuxLowMemoryMonitorCriticalLevel;
  #endif  // BUILDFLAG(IS_LINUX) && !BUILDFLAG(IS_CHROMEOS)
  

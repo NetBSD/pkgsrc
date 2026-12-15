@@ -1,10 +1,10 @@
-$NetBSD: patch-build_gn__run__binary.py,v 1.34 2026/12/06 14:42:49 kikadf Exp $
+$NetBSD: patch-build_gn__run__binary.py,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- build/gn_run_binary.py.orig	2026-11-30 23:13:45.000000000 +0000
+--- build/gn_run_binary.py.orig	2026-12-02 00:03:02.000000000 +0000
 +++ build/gn_run_binary.py
 @@ -22,7 +22,7 @@ if not os.path.isabs(path):
  # The rest of the arguments are passed directly to the executable.

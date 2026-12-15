@@ -1,13 +1,13 @@
-$NetBSD: patch-components_password__manager_core_browser_features_password__features.h,v 1.34 2026/12/06 14:42:55 kikadf Exp $
+$NetBSD: patch-components_password__manager_core_browser_features_password__features.h,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/password_manager/core/browser/features/password_features.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/password_manager/core/browser/features/password_features.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/password_manager/core/browser/features/password_features.h
-@@ -182,7 +182,7 @@ BASE_DECLARE_FEATURE(kPasswordManualFall
- BASE_DECLARE_FEATURE(kPasswordSaveInContextErrorResolution);
+@@ -189,7 +189,7 @@ extern const base::FeatureParam<int>
+ #endif
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
 -    BUILDFLAG(IS_CHROMEOS)
@@ -15,7 +15,7 @@ $NetBSD: patch-components_password__manager_core_browser_features_password__feat
  // Enables resolution of Trusted Vault encryption errors directly within the
  // sign-in autofill dropdown.
  BASE_DECLARE_FEATURE(kPasswordSignInInContextErrorResolution);
-@@ -201,7 +201,7 @@ BASE_DECLARE_FEATURE(kPreventPasswordMan
+@@ -208,7 +208,7 @@ BASE_DECLARE_FEATURE(kPreventPasswordMan
  // vault passphrase type.
  BASE_DECLARE_FEATURE(kRecordPasswordReadiness);
  

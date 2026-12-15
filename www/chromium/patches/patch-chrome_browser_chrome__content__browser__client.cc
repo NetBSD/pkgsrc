@@ -1,21 +1,21 @@
-$NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12/06 14:42:49 kikadf Exp $
+$NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/chrome_content_browser_client.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/chrome_content_browser_client.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/chrome_content_browser_client.cc
-@@ -644,7 +644,7 @@
- #include "third_party/cros_system_api/switches/chrome_switches.h"
- #endif  // BUILDFLAG(IS_CHROMEOS)
+@@ -652,7 +652,7 @@
+ #include "chrome/browser/smart_card/chromeos_smart_card_delegate.h"
+ #endif  // BUILDFLAG(ENABLE_SMART_CARD)
  
 -#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_BSD)
  #include "components/crash/core/app/crash_switches.h"
  #include "components/crash/core/app/crashpad.h"
  #endif
-@@ -657,7 +657,7 @@
+@@ -665,7 +665,7 @@
  #endif
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
  #include "components/webapps/isolated_web_apps/scheme.h"
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) ||
          // BUILDFLAG(IS_CHROMEOS)
-@@ -914,7 +914,7 @@ GURL ReplaceURLHostAndPath(const GURL& u
+@@ -922,7 +922,7 @@ GURL ReplaceURLHostAndPath(const GURL& u
  
  bool IsIsolatedWebAppOrigin(const url::Origin& origin) {
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -33,7 +33,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    return origin.scheme() == webapps::kIsolatedAppScheme;
  #else
    return false;
-@@ -932,7 +932,7 @@ bool IsClipboardFocusExemptOrigin(const 
+@@ -940,7 +940,7 @@ bool IsClipboardFocusExemptOrigin(const 
  }
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -42,7 +42,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
  bool IsIsolatedWebAppUrl(const GURL& url) {
    return url.SchemeIs(webapps::kIsolatedAppScheme);
  }
-@@ -1027,7 +1027,7 @@ blink::mojom::AutoplayPolicy DetermineWe
+@@ -1034,7 +1034,7 @@ blink::mojom::AutoplayPolicy DetermineWe
    }
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -51,7 +51,16 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    // If a user requests Read Aloud audio playbaback through the "Listen to this
    // page" entry point in the context menu, page distillation and TTS engine
    // readiness may take longer than the user gesture timeout. Thus, we allow
-@@ -1628,7 +1628,7 @@ void ChromeContentBrowserClient::Registe
+@@ -1237,7 +1237,7 @@ const char kDisableSandboxExternalProtoc
+ // Direct launch schemes (google-chrome:, chromium:) are not supported on
+ // Android.
+ #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
+-    BUILDFLAG(IS_WIN)
++    BUILDFLAG(IS_WIN) || BUILDFLAG(IS_BSD)
+ // Opens the inner URL of a direct launch scheme URL (e.g. google-chrome:) in
+ // `web_contents`, if it still exists.
+ void OpenDirectLaunchUrl(base::WeakPtr<content::WebContents> web_contents,
+@@ -1631,7 +1631,7 @@ void ChromeContentBrowserClient::Registe
    registry->RegisterBooleanPref(prefs::kDataURLWhitespacePreservationEnabled,
                                  true);
    registry->RegisterBooleanPref(prefs::kEnableUnsafeSwiftShader, false);
@@ -60,7 +69,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    registry->RegisterBooleanPref(prefs::kOutOfProcessSystemDnsResolutionEnabled,
                                  true);
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_ANDROID)
-@@ -3096,7 +3096,9 @@ void AppendExtraCommandLineSwitchesFromP
+@@ -3106,7 +3106,9 @@ void AppendExtraCommandLineSwitchesFromP
  void ChromeContentBrowserClient::AppendExtraCommandLineSwitches(
      base::CommandLine* command_line,
      int child_process_id) {
@@ -70,7 +79,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
  #if BUILDFLAG(IS_MAC)
    std::unique_ptr<metrics::ClientInfo> client_info =
        GoogleUpdateSettings::LoadMetricsClientInfo();
-@@ -3105,7 +3107,7 @@ void ChromeContentBrowserClient::AppendE
+@@ -3115,7 +3117,7 @@ void ChromeContentBrowserClient::AppendE
                                      client_info->client_id);
    }
  #elif BUILDFLAG(IS_POSIX)
@@ -79,7 +88,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    pid_t pid;
    if (crash_reporter::GetHandlerSocket(nullptr, &pid)) {
      command_line->AppendSwitchASCII(
-@@ -3347,7 +3349,7 @@ void ChromeContentBrowserClient::AppendE
+@@ -3357,7 +3359,7 @@ void ChromeContentBrowserClient::AppendE
      }
    }
  
@@ -88,7 +97,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    // Opt into a hardened stack canary mitigation if it hasn't already been
    // force-disabled.
    if (!browser_command_line.HasSwitch(switches::kChangeStackGuardOnFork)) {
-@@ -4180,7 +4182,7 @@ GetPreferredColorScheme(const WebPrefere
+@@ -4192,7 +4194,7 @@ GetPreferredColorScheme(const WebPrefere
  
  std::optional<SkColor> GetRootScrollbarThemeColor(WebContents* web_contents) {
    bool root_scrollbar_follows_browser_theme = false;
@@ -97,7 +106,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    root_scrollbar_follows_browser_theme = base::FeatureList::IsEnabled(
        blink::features::kRootScrollbarFollowsBrowserTheme);
  #endif
-@@ -5057,7 +5059,7 @@ void ChromeContentBrowserClient::Overrid
+@@ -5082,7 +5084,7 @@ void ChromeContentBrowserClient::Overrid
    web_prefs->touch_drag_drop_enabled =
        base::FeatureList::IsEnabled(features::kTouchDragAndDrop);
  
@@ -106,7 +115,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    web_prefs->touch_dragend_context_menu =
        base::FeatureList::IsEnabled(features::kTouchDragAndDrop);
  #endif
-@@ -5328,7 +5330,7 @@ void ChromeContentBrowserClient::GetAddi
+@@ -5353,7 +5355,7 @@ void ChromeContentBrowserClient::GetAddi
    additional_allowed_schemes->push_back(content::kChromeUIScheme);
    additional_allowed_schemes->push_back(content::kChromeUIUntrustedScheme);
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -115,7 +124,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    additional_allowed_schemes->push_back(webapps::kIsolatedAppScheme);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) ||
          // BUILDFLAG(IS_CHROMEOS)
-@@ -5366,7 +5368,7 @@ void ChromeContentBrowserClient::GetAddi
+@@ -5391,7 +5393,7 @@ void ChromeContentBrowserClient::GetAddi
                                      additional_backends);
  }
  
@@ -124,7 +133,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
  void ChromeContentBrowserClient::GetAdditionalMappedFilesForChildProcess(
      const base::CommandLine& command_line,
      int child_process_id,
-@@ -6422,7 +6424,7 @@ ChromeContentBrowserClient::CreateNonNet
+@@ -6475,7 +6477,7 @@ ChromeContentBrowserClient::CreateNonNet
    }
  #endif  // BUILDFLAG(IS_CHROMEOS)
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -133,8 +142,8 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    if (scheme == webapps::kIsolatedAppScheme) {
      if (content::AreIsolatedWebAppsEnabled(browser_context) &&
          !browser_context->ShutdownStarted()) {
-@@ -6494,7 +6496,7 @@ void ChromeContentBrowserClient::
-   DCHECK(factories);
+@@ -6547,7 +6549,7 @@ void ChromeContentBrowserClient::
+   CHECK(factories, base::NotFatalUntil::M163);
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
 -    BUILDFLAG(IS_CHROMEOS)
@@ -142,8 +151,8 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    if (content::AreIsolatedWebAppsEnabled(browser_context) &&
        !browser_context->ShutdownStarted()) {
      std::optional<url::Origin> app_origin;
-@@ -6540,7 +6542,7 @@ void ChromeContentBrowserClient::
-   DCHECK(factories);
+@@ -6594,7 +6596,7 @@ void ChromeContentBrowserClient::
+   CHECK(factories, base::NotFatalUntil::M163);
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
 -    BUILDFLAG(IS_CHROMEOS)
@@ -151,7 +160,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    if (content::AreIsolatedWebAppsEnabled(browser_context) &&
        !browser_context->ShutdownStarted()) {
      factories->emplace(webapps::kIsolatedAppScheme,
-@@ -6832,7 +6834,7 @@ void ChromeContentBrowserClient::
+@@ -6886,7 +6888,7 @@ void ChromeContentBrowserClient::
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -160,16 +169,16 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    {
      auto* rph = content::RenderProcessHost::FromID(render_process_id);
      content::BrowserContext* browser_context = rph->GetBrowserContext();
-@@ -7538,7 +7540,7 @@ bool ChromeContentBrowserClient::HandleE
-   CHECK(content::BrowserThread::CurrentlyOn(content::BrowserThread::UI));
- 
+@@ -7628,7 +7630,7 @@ bool ChromeContentBrowserClient::HandleE
+   // Direct launch schemes (google-chrome:, chromium:) are not supported on
+   // Android.
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
 -    BUILDFLAG(IS_WIN)
 +    BUILDFLAG(IS_WIN) || BUILDFLAG(IS_BSD)
    // Handle the google-chrome:// scheme (and chromium://).
    // If the scheme is present, we strip it and navigate to the inner URL.
    // This avoids launching a new browser instance via the OS handler.
-@@ -7694,7 +7696,7 @@ bool ChromeContentBrowserClient::HandleW
+@@ -7795,7 +7797,7 @@ bool ChromeContentBrowserClient::HandleW
    }
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -178,7 +187,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
  
    // Rewrite chrome://settings/addresses to chrome://settings/contactInfo.
    if (url->SchemeIs(content::kChromeUIScheme) &&
-@@ -7979,7 +7981,7 @@ bool ChromeContentBrowserClient::ShouldS
+@@ -8078,7 +8080,7 @@ bool ChromeContentBrowserClient::ShouldS
  bool ChromeContentBrowserClient::ShouldRunOutOfProcessSystemDnsResolution() {
  // This enterprise policy is supported on Android, but the feature will not be
  // launched there.
@@ -187,7 +196,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    // This is possibly called before `g_browser_process` is initialized.
    PrefService* local_state;
    if (g_browser_process) {
-@@ -8418,7 +8420,7 @@ void ChromeContentBrowserClient::
+@@ -8523,7 +8525,7 @@ void ChromeContentBrowserClient::
      GrantAdditionalRequestPrivilegesToWorkerProcess(int child_id,
                                                      const GURL& script_url) {
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -196,7 +205,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    // IWA Service Workers need to be explicitly granted access to their origin
    // because isolated-app: isn't a web-safe scheme that can be accessed by
    // default.
-@@ -8941,7 +8943,7 @@ ChromeContentBrowserClient::GetAlternati
+@@ -9051,7 +9053,7 @@ ChromeContentBrowserClient::GetAlternati
    }
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -205,7 +214,7 @@ $NetBSD: patch-chrome_browser_chrome__content__browser__client.cc,v 1.34 2026/12
    if (navigation_handle.IsInPrimaryMainFrame() &&
        content::AreIsolatedWebAppsEnabled(browser_context) &&
        IsIsolatedWebAppUrl(url)) {
-@@ -9091,7 +9093,7 @@ base::FilePath ChromeContentBrowserClien
+@@ -9201,7 +9203,7 @@ base::FilePath ChromeContentBrowserClien
      content::ChildProcessId child_process_id) {
    // TODO(crbug.com/558598893): Support launching patched renderer binaries on
    // macOS.

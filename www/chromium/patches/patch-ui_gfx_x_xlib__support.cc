@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_gfx_x_xlib__support.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
+$NetBSD: patch-ui_gfx_x_xlib__support.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/gfx/x/xlib_support.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/gfx/x/xlib_support.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/gfx/x/xlib_support.cc
 @@ -39,10 +39,18 @@ void InitXlib() {
      return;

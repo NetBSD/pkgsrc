@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_webauthn_chrome__web__authentication__delegate.cc,v 1.16 2026/12/06 14:42:53 kikadf Exp $
+$NetBSD: patch-chrome_browser_webauthn_chrome__web__authentication__delegate.cc,v 1.17 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/webauthn/chrome_web_authentication_delegate.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/webauthn/chrome_web_authentication_delegate.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/webauthn/chrome_web_authentication_delegate.cc
 @@ -70,7 +70,7 @@
  #include "url/url_constants.h"

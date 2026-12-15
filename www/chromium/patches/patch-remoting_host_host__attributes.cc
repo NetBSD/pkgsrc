@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_host__attributes.cc,v 1.30 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-remoting_host_host__attributes.cc,v 1.31 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/host_attributes.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- remoting/host/host_attributes.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ remoting/host/host_attributes.cc
 @@ -18,7 +18,7 @@
  #include "remoting/host/win/evaluate_d3d.h"

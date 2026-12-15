@@ -1,0 +1,17 @@
+$NetBSD: patch-chrome_browser_extensions_api_image__writer__private_BUILD.gn,v 1.1 2026/12/15 19:45:04 kikadf Exp $
+
+* Part of patchset to build chromium on NetBSD
+* Based on OpenBSD's chromium patches, and
+  pkgsrc's qt5-qtwebengine patches
+
+--- chrome/browser/extensions/api/image_writer_private/BUILD.gn.orig	2026-12-02 00:03:02.000000000 +0000
++++ chrome/browser/extensions/api/image_writer_private/BUILD.gn
+@@ -114,7 +114,7 @@ source_set("image_writer_private") {
+     ]
+   }
+ 
+-  if (is_linux) {
++  if (is_linux && !is_bsd) {
+     sources += [ "removable_storage_provider_linux.cc" ]
+     if (use_udev) {
+       deps += [ "//device/udev_linux" ]

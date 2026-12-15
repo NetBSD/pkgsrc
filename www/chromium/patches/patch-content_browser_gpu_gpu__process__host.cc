@@ -1,12 +1,12 @@
-$NetBSD: patch-content_browser_gpu_gpu__process__host.cc,v 1.34 2026/12/06 14:42:56 kikadf Exp $
+$NetBSD: patch-content_browser_gpu_gpu__process__host.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/browser/gpu/gpu_process_host.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/browser/gpu/gpu_process_host.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/browser/gpu/gpu_process_host.cc
-@@ -297,6 +297,7 @@ static const char* const kSwitchNames[] 
+@@ -290,6 +290,7 @@ static const char* const kSwitchNames[] 
      switches::kDisableSkiaGraphite,
      switches::kDisableSkiaGraphitePrecompilation,
      switches::kDisableLowEndDeviceMode,
@@ -14,7 +14,7 @@ $NetBSD: patch-content_browser_gpu_gpu__process__host.cc,v 1.34 2026/12/06 14:42
      switches::kProfilingAtStart,
      switches::kProfilingFile,
      switches::kProfilingFlush,
-@@ -321,7 +322,7 @@ static const char* const kSwitchNames[] 
+@@ -314,7 +315,7 @@ static const char* const kSwitchNames[] 
      switches::kEnableNativeGpuMemoryBuffers,
      switches::kRenderNodeOverride,
  #endif

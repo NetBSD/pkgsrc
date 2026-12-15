@@ -1,10 +1,10 @@
-$NetBSD: patch-media_mojo_mojom_video__frame__mojom__traits.h,v 1.33 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-media_mojo_mojom_video__frame__mojom__traits.h,v 1.34 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- media/mojo/mojom/video_frame_mojom_traits.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- media/mojo/mojom/video_frame_mojom_traits.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ media/mojo/mojom/video_frame_mojom_traits.h
 @@ -18,7 +18,7 @@
  

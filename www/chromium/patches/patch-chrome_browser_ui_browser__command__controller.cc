@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/browser_command_controller.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/browser_command_controller.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/browser_command_controller.cc
-@@ -187,7 +187,7 @@
+@@ -189,7 +189,7 @@
  #include "components/user_manager/user_manager.h"
  #endif
  
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/
  #include "ui/base/ime/text_edit_commands.h"
  #include "ui/base/ime/text_input_flags.h"
  #include "ui/linux/linux_ui.h"
-@@ -197,7 +197,7 @@
+@@ -199,7 +199,7 @@
  #include "ui/ozone/public/ozone_platform.h"
  #endif
  
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/
  #include "chrome/browser/ui/shortcuts/desktop_shortcuts_utils.h"
  #endif  // BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_WIN)
  
-@@ -543,7 +543,7 @@ bool BrowserCommandController::IsReserve
+@@ -545,7 +545,7 @@ bool BrowserCommandController::IsReserve
  #endif
    }
  
@@ -33,7 +33,7 @@ $NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/
    // If this key was registered by the user as a content editing hotkey, then
    // it is not reserved.
    auto* linux_ui = ui::LinuxUi::instance();
-@@ -909,7 +909,7 @@ void BrowserCommandController::HandleCom
+@@ -911,7 +911,7 @@ void BrowserCommandController::HandleCom
        break;
  #endif
  
@@ -42,7 +42,7 @@ $NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/
      case IDC_MINIMIZE_WINDOW:
        browser_->GetWindow()->Minimize();
        break;
-@@ -922,7 +922,7 @@ void BrowserCommandController::HandleCom
+@@ -924,7 +924,7 @@ void BrowserCommandController::HandleCom
  
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_WIN)
  
@@ -51,7 +51,7 @@ $NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/
      case IDC_USE_SYSTEM_TITLE_BAR: {
        PrefService* prefs = profile()->GetPrefs();
        prefs->SetBoolean(prefs::kUseCustomChromeFrame,
-@@ -1184,7 +1184,7 @@ void BrowserCommandController::HandleCom
+@@ -1186,7 +1186,7 @@ void BrowserCommandController::HandleCom
        break;
      case IDC_CREATE_SHORTCUT:
        base::RecordAction(base::UserMetricsAction("CreateShortcut"));
@@ -60,7 +60,7 @@ $NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/
        chrome::CreateDesktopShortcutForActiveWebContents(browser_);
  #else
        web_app::CreateWebAppFromCurrentWebContents(
-@@ -1390,7 +1390,7 @@ void BrowserCommandController::HandleCom
+@@ -1392,7 +1392,7 @@ void BrowserCommandController::HandleCom
      case IDC_UPGRADE_DIALOG:
        MaybeUpdateChrome(browser_);
        break;
@@ -69,7 +69,7 @@ $NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/
      case IDC_SCHEDULED_RESTART_DIALOG:
        OpenScheduledRestartDialog(browser_);
        break;
-@@ -1414,7 +1414,7 @@ void BrowserCommandController::HandleCom
+@@ -1416,7 +1416,7 @@ void BrowserCommandController::HandleCom
  #endif  // BUILDFLAG(GOOGLE_CHROME_BRANDING)
      case IDC_CHROME_WHATS_NEW:
  #if BUILDFLAG(GOOGLE_CHROME_BRANDING) && \
@@ -94,7 +94,7 @@ $NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/
    bool use_system_title_bar = true;
  #if BUILDFLAG(IS_OZONE)
    use_system_title_bar = ui::OzonePlatform::GetInstance()
-@@ -2069,7 +2069,7 @@ void BrowserCommandController::InitComma
+@@ -2068,7 +2068,7 @@ void BrowserCommandController::InitComma
  
    // These are always enabled; the menu determines their menu item visibility.
    command_updater_->UpdateCommandEnabled(IDC_UPGRADE_DIALOG, true);
@@ -103,7 +103,7 @@ $NetBSD: patch-chrome_browser_ui_browser__command__controller.cc,v 1.34 2026/12/
    command_updater_->UpdateCommandEnabled(IDC_SCHEDULED_RESTART_DIALOG, true);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
    command_updater_->UpdateCommandEnabled(IDC_SET_BROWSER_AS_DEFAULT, true);
-@@ -2290,7 +2290,7 @@ void BrowserCommandController::UpdateCom
+@@ -2289,7 +2289,7 @@ void BrowserCommandController::UpdateCom
    bool can_create_web_app = web_app::CanCreateWebApp(browser_);
    command_updater_->UpdateCommandEnabled(IDC_INSTALL_PWA, can_create_web_app);
  

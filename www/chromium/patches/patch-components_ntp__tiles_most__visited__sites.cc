@@ -1,10 +1,10 @@
-$NetBSD: patch-components_ntp__tiles_most__visited__sites.cc,v 1.3 2026/12/06 14:42:55 kikadf Exp $
+$NetBSD: patch-components_ntp__tiles_most__visited__sites.cc,v 1.4 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/ntp_tiles/most_visited_sites.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/ntp_tiles/most_visited_sites.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/ntp_tiles/most_visited_sites.cc
 @@ -52,7 +52,7 @@
  #endif

@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:49 kikadf Exp $
+$NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/chrome_browser_main.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/chrome_browser_main.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/chrome_browser_main.cc
-@@ -175,7 +175,7 @@
+@@ -176,7 +176,7 @@
  #endif
  
  #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || \
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
  #include "sql/database.h"
  #endif
  
-@@ -201,12 +201,12 @@
+@@ -202,12 +202,12 @@
  #include "components/enterprise/browser/controller/chrome_browser_cloud_management_controller.h"
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
@@ -30,7 +30,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
  #include "chrome/browser/headless/headless_mode_metrics.h"  // nogncheck
  #include "chrome/browser/headless/headless_mode_util.h"     // nogncheck
  #include "chrome/browser/metrics/desktop_session_duration/desktop_session_duration_tracker.h"
-@@ -217,7 +217,7 @@
+@@ -218,7 +218,7 @@
  #include "ui/gfx/switches.h"
  #endif
  
@@ -39,7 +39,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
  #include "chrome/browser/first_run/upgrade_util.h"
  #endif
  
-@@ -333,7 +333,7 @@
+@@ -335,7 +335,7 @@
  #include "chrome/browser/chrome_browser_main_mac.h"
  #elif BUILDFLAG(IS_CHROMEOS)
  #include "chrome/browser/ash/main_parts/chrome_browser_main_parts_ash.h"
@@ -48,7 +48,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
  #include "chrome/browser/chrome_browser_main_linux.h"
  #elif BUILDFLAG(IS_ANDROID)
  #include "chrome/browser/chrome_browser_main_android.h"
-@@ -341,7 +341,7 @@
+@@ -343,7 +343,7 @@
  #include "chrome/browser/chrome_browser_main_posix.h"
  #endif
  
@@ -57,7 +57,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
  #include "chrome/browser/chrome_browser_main_extra_parts_linux.h"
  #elif BUILDFLAG(IS_OZONE)
  #include "chrome/browser/chrome_browser_main_extra_parts_ozone.h"
-@@ -361,7 +361,7 @@
+@@ -363,7 +363,7 @@
  namespace {
  
  #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || \
@@ -66,7 +66,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
  constexpr base::FilePath::CharType kMediaHistoryDatabaseName[] =
      FILE_PATH_LITERAL("Media History");
  
-@@ -616,7 +616,7 @@ bool ProcessSingletonNotificationCallbac
+@@ -628,7 +628,7 @@ bool ProcessSingletonNotificationCallbac
  
    // Drop the request if headless mode is in effect or the request is from
    // a headless Chrome process.
@@ -75,7 +75,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    if (headless::IsHeadlessMode() ||
        command_line.HasSwitch(switches::kHeadless)) {
      return false;
-@@ -782,7 +782,7 @@ std::unique_ptr<content::BrowserMainPart
+@@ -794,7 +794,7 @@ std::unique_ptr<content::BrowserMainPart
  #elif BUILDFLAG(IS_CHROMEOS)
    main_parts = std::make_unique<ash::ChromeBrowserMainPartsAsh>(
        is_integration_test, startup_data);
@@ -84,7 +84,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    main_parts = std::make_unique<ChromeBrowserMainPartsLinux>(
        is_integration_test, startup_data);
  #elif BUILDFLAG(IS_ANDROID)
-@@ -812,7 +812,7 @@ std::unique_ptr<content::BrowserMainPart
+@@ -824,7 +824,7 @@ std::unique_ptr<content::BrowserMainPart
    // Construct additional browser parts. Stages are called in the order in
    // which they are added.
  #if defined(TOOLKIT_VIEWS)
@@ -93,7 +93,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    main_parts->AddParts(
        std::make_unique<ChromeBrowserMainExtraPartsViewsLinux>());
  #else
-@@ -829,7 +829,7 @@ std::unique_ptr<content::BrowserMainPart
+@@ -841,7 +841,7 @@ std::unique_ptr<content::BrowserMainPart
    main_parts->AddParts(std::make_unique<ChromeBrowserMainExtraPartsAsh>());
  #endif
  
@@ -102,7 +102,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    main_parts->AddParts(std::make_unique<ChromeBrowserMainExtraPartsLinux>());
  #elif BUILDFLAG(IS_OZONE)
    main_parts->AddParts(std::make_unique<ChromeBrowserMainExtraPartsOzone>());
-@@ -1347,7 +1347,7 @@ int ChromeBrowserMainParts::PreCreateThr
+@@ -1370,7 +1370,7 @@ int ChromeBrowserMainParts::PreCreateThr
  
  #if BUILDFLAG(ENABLE_EXTENSIONS_CORE) &&                                   \
      (BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -111,7 +111,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    // Create directory for user-level Native Messaging manifest files. This
    // makes it less likely that the directory will be created by third-party
    // software with incorrect owner or permission. See crbug.com/41321051 .
-@@ -1391,7 +1391,7 @@ int ChromeBrowserMainParts::PreCreateThr
+@@ -1414,7 +1414,7 @@ int ChromeBrowserMainParts::PreCreateThr
  
  #endif  // BUILDFLAG(IS_MAC)
  
@@ -120,7 +120,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    metrics::DesktopSessionDurationTracker::Initialize();
    ProfileActivityMetricsRecorder::Initialize();
    TouchUIControllerStatsTracker::Initialize(
-@@ -1624,7 +1624,7 @@ void ChromeBrowserMainParts::PostProfile
+@@ -1647,7 +1647,7 @@ void ChromeBrowserMainParts::PostProfile
  #endif  // BUILDFLAG(IS_WIN)
  
  #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || \
@@ -129,7 +129,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    // Delete the media history database if it still exists.
    // TODO(crbug.com/40177301): Remove this.
    base::ThreadPool::PostTask(
-@@ -1692,7 +1692,7 @@ void ChromeBrowserMainParts::PostProfile
+@@ -1723,7 +1723,7 @@ void ChromeBrowserMainParts::PostProfile
        *UrlLanguageHistogramFactory::GetForBrowserContext(profile));
  #endif
  
@@ -138,7 +138,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    if (headless::IsHeadlessMode()) {
      headless::ReportHeadlessActionMetrics();
    }
-@@ -1782,7 +1782,7 @@ int ChromeBrowserMainParts::PreMainMessa
+@@ -1813,7 +1813,7 @@ int ChromeBrowserMainParts::PreMainMessa
  #endif
  
    // Should be done before starting metrics recording.
@@ -147,7 +147,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    // On Linux, the EULA dialog requires Views, so it is shown here rather than
    // when applying the first-run prefs.
    if (first_run::IsChromeFirstRun() && master_prefs_->eula_required &&
-@@ -1818,7 +1818,7 @@ int ChromeBrowserMainParts::PreMainMessa
+@@ -1849,7 +1849,7 @@ int ChromeBrowserMainParts::PreMainMessa
    // In headless mode provide alternate SelectFileDialog factory overriding
    // any platform specific SelectFileDialog implementation that may have been
    // set.
@@ -156,7 +156,7 @@ $NetBSD: patch-chrome_browser_chrome__browser__main.cc,v 1.34 2026/12/06 14:42:4
    if (headless::IsHeadlessMode()) {
      headless::HeadlessSelectFileDialogFactory::SetUp();
    }
-@@ -2135,7 +2135,7 @@ int ChromeBrowserMainParts::PreMainMessa
+@@ -2166,7 +2166,7 @@ int ChromeBrowserMainParts::PreMainMessa
      browser_process_->StartAutoupdateTimer();
  #endif
  

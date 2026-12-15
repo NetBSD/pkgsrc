@@ -1,12 +1,12 @@
-$NetBSD: patch-third__party_vulkan-loader_src_loader_vk__loader__platform.c,v 1.2 2026/12/06 14:43:04 kikadf Exp $
+$NetBSD: patch-third__party_vulkan-loader_src_loader_vk__loader__platform.c,v 1.3 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/vulkan-loader/src/loader/vk_loader_platform.c.orig	2026-11-30 23:13:45.000000000 +0000
+--- third_party/vulkan-loader/src/loader/vk_loader_platform.c.orig	2026-12-02 00:03:02.000000000 +0000
 +++ third_party/vulkan-loader/src/loader/vk_loader_platform.c
-@@ -133,7 +133,29 @@ char *loader_platform_executable_path(co
+@@ -133,7 +133,29 @@ char* loader_platform_executable_path(co
  
      return buffer;
  }
@@ -34,6 +34,6 @@ $NetBSD: patch-third__party_vulkan-loader_src_loader_vk__loader__platform.c,v 1.
 +    return buffer;
 +}
 +#elif defined(__Fuchsia__)
- char *loader_platform_executable_path(const struct loader_instance *inst, bool *oom) {
+ char* loader_platform_executable_path(const struct loader_instance* inst, bool* oom) {
      (void)inst;
      (void)oom;

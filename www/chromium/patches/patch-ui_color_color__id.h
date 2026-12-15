@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_color_color__id.h,v 1.34 2026/12/06 14:43:05 kikadf Exp $
+$NetBSD: patch-ui_color_color__id.h,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/color/color_id.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/color/color_id.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/color/color_id.h
 @@ -667,7 +667,7 @@
    E_CPONLY(kColorCrosSysPositive) \

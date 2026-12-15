@@ -1,20 +1,20 @@
-$NetBSD: patch-ui_ozone_platform_wayland_host_wayland__clipboard.cc,v 1.19 2026/12/06 14:43:05 kikadf Exp $
+$NetBSD: patch-ui_ozone_platform_wayland_host_wayland__clipboard.cc,v 1.20 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/ozone/platform/wayland/host/wayland_clipboard.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/ozone/platform/wayland/host/wayland_clipboard.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/ozone/platform/wayland/host/wayland_clipboard.cc
-@@ -35,7 +35,7 @@
+@@ -36,7 +36,7 @@
  #include "ui/ozone/platform/wayland/host/zwp_primary_selection_device_manager.h"
  #include "ui/ozone/public/platform_clipboard.h"
  
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
- #include "base/strings/string_util.h"
  #include "ui/base/clipboard/clipboard_util_linux.h"
  #include "ui/ozone/platform/wayland/host/wayland_exchange_data_provider.h"
+ #endif
 @@ -107,7 +107,7 @@ class ClipboardImpl final : public Clipb
  
    void ReadFileTransfer(
@@ -33,7 +33,7 @@ $NetBSD: patch-ui_ozone_platform_wayland_host_wayland__clipboard.cc,v 1.19 2026/
      if (offered_data_.contains(ui::kMimeTypeUriList)) {
        if (!offered_data_.contains(ui::kMimeTypePortalFileTransfer)) {
          mime_types.push_back(ui::kMimeTypePortalFileTransfer);
-@@ -221,7 +221,7 @@ class ClipboardImpl final : public Clipb
+@@ -229,7 +229,7 @@ class ClipboardImpl final : public Clipb
      NotifyClipboardChanged();
    }
  
@@ -42,7 +42,7 @@ $NetBSD: patch-ui_ozone_platform_wayland_host_wayland__clipboard.cc,v 1.19 2026/
    void OnPortalKeyRead(ui::PlatformClipboard::RequestDataClosure callback,
                         const ui::PlatformClipboard::Data& data) {
      if (!data) {
-@@ -283,7 +283,7 @@ class ClipboardImpl final : public Clipb
+@@ -291,7 +291,7 @@ class ClipboardImpl final : public Clipb
        DataSource* source,
        const std::string& mime_type,
        typename DataSource::Delegate::ContentCallback callback) override {

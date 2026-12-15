@@ -1,10 +1,10 @@
-$NetBSD: patch-printing_sandbox_print__backend__sandbox__hook__linux.cc,v 1.34 2026/12/06 14:42:59 kikadf Exp $
+$NetBSD: patch-printing_sandbox_print__backend__sandbox__hook__linux.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- printing/sandbox/print_backend_sandbox_hook_linux.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- printing/sandbox/print_backend_sandbox_hook_linux.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ printing/sandbox/print_backend_sandbox_hook_linux.cc
 @@ -10,20 +10,27 @@
  #include "base/path_service.h"

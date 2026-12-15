@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_base_x_selection__owner.cc,v 1.16 2026/12/06 14:43:04 kikadf Exp $
+$NetBSD: patch-ui_base_x_selection__owner.cc,v 1.17 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/base/x/selection_owner.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/base/x/selection_owner.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/base/x/selection_owner.cc
 @@ -19,7 +19,7 @@
  #include "ui/gfx/x/window_event_manager.h"
@@ -22,7 +22,7 @@ $NetBSD: patch-ui_base_x_selection__owner.cc,v 1.16 2026/12/06 14:43:04 kikadf E
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    // Lazily advertise portal atoms if we have a URI list.
-   if (format_map_.contains(x11::GetAtom(kMimeTypeUriList))) {
+   if (format_map_.contains(connection_->GetAtom(kMimeTypeUriList))) {
      for (const char* mime :
 @@ -162,7 +162,7 @@ void SelectionOwner::OnSelectionRequest(
    x11::Atom requested_target = request.target;

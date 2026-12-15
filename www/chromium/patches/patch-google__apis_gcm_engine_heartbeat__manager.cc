@@ -1,12 +1,12 @@
-$NetBSD: patch-google__apis_gcm_engine_heartbeat__manager.cc,v 1.34 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-google__apis_gcm_engine_heartbeat__manager.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- google_apis/gcm/engine/heartbeat_manager.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- google_apis/gcm/engine/heartbeat_manager.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ google_apis/gcm/engine/heartbeat_manager.cc
-@@ -31,7 +31,7 @@ const int kMinClientHeartbeatIntervalMs 
+@@ -29,7 +29,7 @@ const int kHeartbeatAckDefaultMs = 1000 
  // Minimum time spent sleeping before we force a new heartbeat.
  const int kMinSuspendTimeMs = 1000 * 10; // 10 seconds.
  
@@ -15,7 +15,7 @@ $NetBSD: patch-google__apis_gcm_engine_heartbeat__manager.cc,v 1.34 2026/12/06 1
  // The period at which to check if the heartbeat time has passed. Used to
  // protect against platforms where the timer is delayed by the system being
  // suspended.  Only needed on linux because the other OSes provide a standard
-@@ -190,7 +190,7 @@ void HeartbeatManager::RestartTimer() {
+@@ -173,7 +173,7 @@ void HeartbeatManager::RestartTimer() {
        base::BindRepeating(&HeartbeatManager::OnHeartbeatTriggered,
                            weak_ptr_factory_.GetWeakPtr()));
  
@@ -24,7 +24,7 @@ $NetBSD: patch-google__apis_gcm_engine_heartbeat__manager.cc,v 1.34 2026/12/06 1
    // Windows, Mac, Android, iOS, and Chrome OS all provide a way to be notified
    // when the system is suspending or resuming.  The only one that does not is
    // Linux so we need to poll to check for missed heartbeats.
-@@ -213,7 +213,7 @@ void HeartbeatManager::CheckForMissedHea
+@@ -196,7 +196,7 @@ void HeartbeatManager::CheckForMissedHea
      return;
    }
  

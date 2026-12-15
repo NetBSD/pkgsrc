@@ -1,10 +1,10 @@
-$NetBSD: patch-components_collaboration_public_collaboration__controller__delegate.h,v 1.26 2026/12/06 14:42:54 kikadf Exp $
+$NetBSD: patch-components_collaboration_public_collaboration__controller__delegate.h,v 1.27 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/collaboration/public/collaboration_controller_delegate.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/collaboration/public/collaboration_controller_delegate.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/collaboration/public/collaboration_controller_delegate.h
 @@ -124,7 +124,7 @@ class CollaborationControllerDelegate {
          case Type::kSigninDisabledByPolicy:

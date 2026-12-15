@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_profiles_profile__impl.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_profiles_profile__impl.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/profiles/profile_impl.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/profiles/profile_impl.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/profiles/profile_impl.cc
-@@ -284,7 +284,7 @@
+@@ -274,7 +274,7 @@
  #include "chrome/browser/safe_browsing/safe_browsing_service.h"
  #endif
  
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_profiles_profile__impl.cc,v 1.34 2026/12/06 14:42:
  #include "chrome/browser/gapis/gapis_service_factory.h"
  #include "components/gapis/gapis_service.h"
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC)
-@@ -293,6 +293,10 @@
+@@ -283,6 +283,10 @@
  #include "chrome/browser/themes/theme_service_factory.h"
  #endif  // !BUILDFLAG(IS_ANDROID)
  
@@ -26,7 +26,7 @@ $NetBSD: patch-chrome_browser_profiles_profile__impl.cc,v 1.34 2026/12/06 14:42:
  using bookmarks::BookmarkModel;
  using content::BrowserThread;
  using content::DownloadManagerDelegate;
-@@ -654,7 +658,7 @@ void ProfileImpl::LoadPrefsForNormalStar
+@@ -672,7 +676,7 @@ void ProfileImpl::LoadPrefsForNormalStar
    policy_provider = GetUserCloudPolicyManagerAsh();
  #else  // !BUILDFLAG(IS_CHROMEOS)
    {
@@ -35,7 +35,7 @@ $NetBSD: patch-chrome_browser_profiles_profile__impl.cc,v 1.34 2026/12/06 14:42:
      if (GetTestingCloudPolicyManagerFactory()) {
        auto result = GetTestingCloudPolicyManagerFactory().Run(this);
        if (std::holds_alternative<
-@@ -673,7 +677,7 @@ void ProfileImpl::LoadPrefsForNormalStar
+@@ -691,7 +695,7 @@ void ProfileImpl::LoadPrefsForNormalStar
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
      if (!cloud_policy_manager) {
@@ -44,7 +44,7 @@ $NetBSD: patch-chrome_browser_profiles_profile__impl.cc,v 1.34 2026/12/06 14:42:
        ProfileAttributesEntry* entry = nullptr;
        if (g_browser_process->profile_manager()) {
          entry = g_browser_process->profile_manager()
-@@ -866,7 +870,7 @@ void ProfileImpl::DoFinalInit(CreateMode
+@@ -884,7 +888,7 @@ void ProfileImpl::DoFinalInit(CreateMode
    }
  #endif
  
@@ -53,7 +53,7 @@ $NetBSD: patch-chrome_browser_profiles_profile__impl.cc,v 1.34 2026/12/06 14:42:
    // Bootstrap and initialize the Gapis service.
    if (gapis::GapisService* gapis_service =
            GapisServiceFactory::GetForProfile(this)) {
-@@ -1026,7 +1030,17 @@ void ProfileImpl::DoFinalInit(CreateMode
+@@ -986,7 +990,17 @@ void ProfileImpl::DoFinalInit(CreateMode
  }
  
  base::FilePath ProfileImpl::last_selected_directory() {

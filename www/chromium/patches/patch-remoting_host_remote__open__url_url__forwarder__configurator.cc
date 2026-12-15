@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_remote__open__url_url__forwarder__configurator.cc,v 1.34 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-remoting_host_remote__open__url_url__forwarder__configurator.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/remote_open_url/url_forwarder_configurator.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- remoting/host/remote_open_url/url_forwarder_configurator.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ remoting/host/remote_open_url/url_forwarder_configurator.cc
 @@ -13,7 +13,7 @@ UrlForwarderConfigurator::UrlForwarderCo
  

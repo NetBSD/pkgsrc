@@ -1,10 +1,10 @@
-$NetBSD: patch-content_public_common_content__features.cc,v 1.34 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-content_public_common_content__features.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/public/common/content_features.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/public/common/content_features.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/public/common/content_features.cc
 @@ -146,7 +146,7 @@ BASE_FEATURE(kAttachUnownedInnerWebConte
  
@@ -24,7 +24,7 @@ $NetBSD: patch-content_public_common_content__features.cc,v 1.34 2026/12/06 14:4
               base::FEATURE_ENABLED_BY_DEFAULT
  #else
               base::FEATURE_DISABLED_BY_DEFAULT
-@@ -1375,10 +1375,10 @@ BASE_FEATURE(kWebAssemblyTiering, base::
+@@ -1408,10 +1408,10 @@ BASE_FEATURE(kWebAssemblyTiering, base::
  
  // Enable WebAssembly trap handler.
  BASE_FEATURE(kWebAssemblyTrapHandler,
@@ -37,7 +37,7 @@ $NetBSD: patch-content_public_common_content__features.cc,v 1.34 2026/12/06 14:4
       defined(ARCH_CPU_ARM64))
               base::FEATURE_ENABLED_BY_DEFAULT
  #else
-@@ -1447,7 +1447,11 @@ BASE_FEATURE(kWebUIInProcessResourceLoad
+@@ -1480,7 +1480,11 @@ BASE_FEATURE(kWebUIInProcessResourceLoad
  
  // Controls whether the WebUSB API is enabled:
  // https://wicg.github.io/webusb

@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_themes_theme__service__aura__linux.cc,v 1.34 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_themes_theme__service__aura__linux.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/themes/theme_service_aura_linux.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/themes/theme_service_aura_linux.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/themes/theme_service_aura_linux.cc
 @@ -24,7 +24,7 @@ namespace {
  ui::SystemTheme ValidateSystemTheme(ui::SystemTheme system_theme) {

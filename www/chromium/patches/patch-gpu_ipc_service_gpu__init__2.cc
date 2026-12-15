@@ -1,21 +1,12 @@
-$NetBSD: patch-gpu_ipc_service_gpu__init__2.cc,v 1.3 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-gpu_ipc_service_gpu__init__2.cc,v 1.4 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/ipc/service/gpu_init_2.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- gpu/ipc/service/gpu_init_2.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ gpu/ipc/service/gpu_init_2.cc
-@@ -597,7 +597,7 @@ void GpuInit2::InitializeInProcess(base:
-     }
-   }
- 
--#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
-+#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_BSD)
-   // Driver may create a compatibility profile context when collect graphics
-   // information on Linux platform. Try to collect graphics information
-   // based on core profile context after disabling platform extensions.
-@@ -748,7 +748,7 @@ void GpuInit2::MaybeFallbackToSwiftShade
+@@ -744,7 +744,7 @@ void GpuInit2::ConfigureGpuSelection() {
  }
  
  void GpuInit2::StartWatchdogAndMaybeSandboxEarly(InitState& state) {
@@ -24,8 +15,8 @@ $NetBSD: patch-gpu_ipc_service_gpu__init__2.cc,v 1.3 2026/12/06 14:42:57 kikadf 
    bool gpu_sandbox_start_early = gpu_preferences_.gpu_sandbox_start_early;
  #else   // !(BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS))
    // For some reasons MacOSX's VideoToolbox might crash when called after
-@@ -774,7 +774,7 @@ void GpuInit2::StartWatchdogAndMaybeSand
-     state.watchdog.Create(gl_use_swiftshader_);
+@@ -772,7 +772,7 @@ void GpuInit2::StartWatchdogAndMaybeSand
+             state.command_line));
    }
  
 -#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
@@ -42,7 +33,7 @@ $NetBSD: patch-gpu_ipc_service_gpu__init__2.cc,v 1.3 2026/12/06 14:42:57 kikadf 
    // The ContentSandboxHelper is currently the only one implementation of
    // GpuSandboxHelper and it has no dependency. Except on Linux where
    // VaapiWrapper checks the GL implementation to determine which display
-@@ -996,7 +996,7 @@ bool GpuInit2::FinalizeGLInitialization(
+@@ -969,7 +969,7 @@ bool GpuInit2::FinalizeGLInitialization(
      }
    }
  

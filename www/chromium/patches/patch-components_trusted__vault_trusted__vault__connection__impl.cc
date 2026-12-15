@@ -1,12 +1,12 @@
-$NetBSD: patch-components_trusted__vault_trusted__vault__connection__impl.cc,v 1.34 2026/12/06 14:42:55 kikadf Exp $
+$NetBSD: patch-components_trusted__vault_trusted__vault__connection__impl.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/trusted_vault/trusted_vault_connection_impl.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/trusted_vault/trusted_vault_connection_impl.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/trusted_vault/trusted_vault_connection_impl.cc
-@@ -105,7 +105,7 @@ GetLocalPhysicalDeviceType() {
+@@ -112,7 +112,7 @@ GetLocalPhysicalDeviceType() {
    // currently used or even built on all platforms.
  #if BUILDFLAG(IS_CHROMEOS)
    return trusted_vault_pb::PhysicalDeviceMetadata::DEVICE_TYPE_CHROMEOS;

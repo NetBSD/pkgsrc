@@ -1,21 +1,21 @@
-$NetBSD: patch-chrome_browser_extensions_api_image__writer__private_removable__storage__provider.cc,v 1.34 2026/12/06 14:42:50 kikadf Exp $
+$NetBSD: patch-chrome_browser_extensions_api_image__writer__private_removable__storage__provider.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/extensions/api/image_writer_private/removable_storage_provider.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/extensions/api/image_writer_private/removable_storage_provider.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/extensions/api/image_writer_private/removable_storage_provider.cc
-@@ -9,6 +9,8 @@
- #include "base/task/thread_pool.h"
- #include "content/public/browser/browser_thread.h"
+@@ -15,6 +15,8 @@
+ #include "chrome/browser/extensions/api/image_writer_private/removable_storage_provider_android.h"
+ #endif
  
 +#include "base/notimplemented.h"
 +
  namespace extensions {
  
  // A device list to be returned when testing.
-@@ -20,6 +22,7 @@ static base::LazyInstance<scoped_refptr<
+@@ -26,6 +28,7 @@ static base::LazyInstance<scoped_refptr<
  
  void RemovableStorageProvider::GetAllDevices(DeviceListReadyCallback callback) {
    CHECK_CURRENTLY_ON(content::BrowserThread::UI, base::NotFatalUntil::M161);
@@ -23,10 +23,10 @@ $NetBSD: patch-chrome_browser_extensions_api_image__writer__private_removable__s
    if (g_test_device_list.Get().get() != nullptr) {
      base::SingleThreadTaskRunner::GetCurrentDefault()->PostTask(
          FROM_HERE,
-@@ -33,6 +36,9 @@ void RemovableStorageProvider::GetAllDev
-        base::TaskShutdownBehavior::SKIP_ON_SHUTDOWN},
+@@ -43,6 +46,9 @@ void RemovableStorageProvider::GetAllDev
        base::BindOnce(&RemovableStorageProvider::PopulateDeviceList),
        std::move(callback));
+ #endif
 +#else
 +  NOTIMPLEMENTED();
 +#endif

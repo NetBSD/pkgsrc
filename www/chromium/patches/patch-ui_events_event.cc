@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_events_event.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
+$NetBSD: patch-ui_events_event.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/events/event.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/events/event.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/events/event.cc
 @@ -408,7 +408,7 @@ std::string LocatedEvent::ToString() con
  MouseEvent::MouseEvent(const PlatformEvent& native_event)
@@ -15,7 +15,7 @@ $NetBSD: patch-ui_events_event.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
        movement_(GetMouseMovementFromNative(native_event)),
  #endif
        pointer_details_(GetMousePointerDetailsFromNative(native_event)) {
-@@ -664,7 +664,7 @@ std::unique_ptr<Event> MouseWheelEvent::
+@@ -665,7 +665,7 @@ std::unique_ptr<Event> MouseWheelEvent::
    return std::make_unique<MouseWheelEvent>(*this);
  }
  
@@ -24,7 +24,7 @@ $NetBSD: patch-ui_events_event.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
  // This value matches Windows, Fuchsia WHEEL_DELTA, and (roughly) Firefox on
  // Linux.
  // static
-@@ -927,7 +927,7 @@ void KeyEvent::InitializeNative() {
+@@ -928,7 +928,7 @@ void KeyEvent::InitializeNative() {
      SetFlags(flags() | EF_IS_REPEAT);
    }
  

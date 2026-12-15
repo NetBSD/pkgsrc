@@ -1,10 +1,10 @@
-$NetBSD: patch-components_supervised__user_core_browser_list__family__members__service.h,v 1.33 2026/12/06 14:42:55 kikadf Exp $
+$NetBSD: patch-components_supervised__user_core_browser_list__family__members__service.h,v 1.34 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/supervised_user/core/browser/list_family_members_service.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/supervised_user/core/browser/list_family_members_service.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/supervised_user/core/browser/list_family_members_service.h
 @@ -31,7 +31,7 @@ namespace supervised_user {
  // If true, this fetcher is active for all users with CanFetchFamilyMemberInfo

@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_iamf__tools_src_iamf_cli_codec_opus__decoder.cc,v 1.9 2026/12/06 14:43:02 kikadf Exp $
+$NetBSD: patch-third__party_iamf__tools_src_iamf_cli_codec_opus__decoder.cc,v 1.10 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/iamf_tools/src/iamf/cli/codec/opus_decoder.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- third_party/iamf_tools/src/iamf/cli/codec/opus_decoder.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ third_party/iamf_tools/src/iamf/cli/codec/opus_decoder.cc
 @@ -30,8 +30,8 @@
  #include "iamf/obu/decoder_config/opus_decoder_config.h"

@@ -1,12 +1,12 @@
-$NetBSD: patch-services_webnn_public_cpp_webnn__sandbox__init.cc,v 1.10 2026/12/06 14:43:01 kikadf Exp $
+$NetBSD: patch-services_webnn_public_cpp_webnn__sandbox__init.cc,v 1.11 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/webnn/public/cpp/webnn_sandbox_init.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- services/webnn/public/cpp/webnn_sandbox_init.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ services/webnn/public/cpp/webnn_sandbox_init.cc
-@@ -13,7 +13,7 @@
+@@ -14,7 +14,7 @@
  #include "services/webnn/public/cpp/webnn_buildflags.h"
  #include "services/webnn/public/mojom/features.mojom-features.h"
  
@@ -15,7 +15,7 @@ $NetBSD: patch-services_webnn_public_cpp_webnn__sandbox__init.cc,v 1.10 2026/12/
  #include <dlfcn.h>
  #endif
  
-@@ -21,7 +21,7 @@ namespace webnn {
+@@ -22,7 +22,7 @@ namespace webnn {
  
  void PreSandboxWebNNInitialization(bool is_gpu_process) {
  #if BUILDFLAG(WEBNN_USE_WEBGPU_ACCELERATOR) && \
@@ -24,7 +24,7 @@ $NetBSD: patch-services_webnn_public_cpp_webnn__sandbox__init.cc,v 1.10 2026/12/
  #if BUILDFLAG(IS_WIN)
    if (!base::FeatureList::IsEnabled(
            webnn::mojom::features::kWebMachineLearningNeuralNetwork)) {
-@@ -40,7 +40,7 @@ void PreSandboxWebNNInitialization(bool 
+@@ -41,7 +41,7 @@ void PreSandboxWebNNInitialization(bool 
  
    constexpr base::FilePath::StringViewType kLibraryName =
        FILE_PATH_LITERAL("libLiteRtWebGpuAccelerator.dll");
@@ -33,7 +33,7 @@ $NetBSD: patch-services_webnn_public_cpp_webnn__sandbox__init.cc,v 1.10 2026/12/
    // On Linux, the library is preloaded once in the Zygote process during
    // PreSandboxInit(), allowing all forked renderers to share the library
    // pages via copy-on-write without repeating initialization. The Zygote
-@@ -59,7 +59,7 @@ void PreSandboxWebNNInitialization(bool 
+@@ -60,7 +60,7 @@ void PreSandboxWebNNInitialization(bool 
  
  #if BUILDFLAG(IS_WIN)
    base::LoadNativeLibrary(library_path, nullptr);

@@ -1,10 +1,10 @@
-$NetBSD: patch-content_browser_gpu_gpu__data__manager__impl__private.h,v 1.34 2026/12/06 14:42:56 kikadf Exp $
+$NetBSD: patch-content_browser_gpu_gpu__data__manager__impl__private.h,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/browser/gpu/gpu_data_manager_impl_private.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/browser/gpu/gpu_data_manager_impl_private.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/browser/gpu/gpu_data_manager_impl_private.h
 @@ -148,7 +148,7 @@ class CONTENT_EXPORT GpuDataManagerImplP
    void OnDisplayMetricsChanged(const display::Display& display,
@@ -15,7 +15,7 @@ $NetBSD: patch-content_browser_gpu_gpu__data__manager__impl__private.h,v 1.34 20
    bool IsGpuMemoryBufferNV12Supported();
  #endif  // BUILDFLAG(IS_LINUX)
  
-@@ -310,7 +310,7 @@ class CONTENT_EXPORT GpuDataManagerImplP
+@@ -313,7 +313,7 @@ class CONTENT_EXPORT GpuDataManagerImplP
    bool application_is_visible_ = true;
  
    bool disable_gpu_compositing_ = false;

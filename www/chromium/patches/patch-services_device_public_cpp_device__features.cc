@@ -1,12 +1,12 @@
-$NetBSD: patch-services_device_public_cpp_device__features.cc,v 1.33 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-services_device_public_cpp_device__features.cc,v 1.34 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/public/cpp/device_features.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- services/device/public/cpp/device_features.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ services/device/public/cpp/device_features.cc
-@@ -226,11 +226,11 @@ device::mojom::LocationProviderManagerMo
+@@ -226,17 +226,17 @@ device::mojom::LocationProviderManagerMo
  // a USB interface is busy.
  #if BUILDFLAG(IS_ANDROID)
  BASE_FEATURE(kAutomaticUsbDetach, base::FEATURE_ENABLED_BY_DEFAULT);
@@ -20,3 +20,10 @@ $NetBSD: patch-services_device_public_cpp_device__features.cc,v 1.33 2026/12/06 
  // Controls whether we report the product name (like macOS and Win)
  // over the HID_NAME in the WebHID API.
  BASE_FEATURE(kProductNameOverHidName, base::FEATURE_ENABLED_BY_DEFAULT);
+ #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
+ 
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+ // When running in a Flatpak or Snap sandbox, acquire wake locks through the
+ // org.freedesktop.portal.Inhibit portal before falling back to the session bus
+ // APIs. Can be disabled as a kill switch if needed.

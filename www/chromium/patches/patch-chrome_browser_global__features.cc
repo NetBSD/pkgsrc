@@ -1,13 +1,13 @@
-$NetBSD: patch-chrome_browser_global__features.cc,v 1.34 2026/12/06 14:42:50 kikadf Exp $
+$NetBSD: patch-chrome_browser_global__features.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/global_features.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/global_features.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/global_features.cc
-@@ -44,7 +44,7 @@
- #include "chrome/browser/ui/tabs/tab_drag_api/desktop_tab_drag_impl/tab_drag_session_desktop_injector.h"
+@@ -49,7 +49,7 @@
+ #include "components/autofill/core/common/autofill_switches.h"
  #endif
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_global__features.cc,v 1.34 2026/12/06 14:42:50 kik
  #include "chrome/browser/default_browser/default_browser_manager.h"
  #include "chrome/browser/ui/startup/default_browser_prompt/default_browser_prompt_manager.h"
  #include "chrome/browser/ui/webui/whats_new/whats_new_registrar.h"
-@@ -56,7 +56,7 @@
+@@ -61,7 +61,7 @@
  #include "chrome/browser/win/installer_downloader/installer_downloader_infobar_delegate.h"
  #endif
  
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_global__features.cc,v 1.34 2026/12/06 14:42:50 kik
  #include "chrome/browser/lifetime/scheduled_restart_manager.h"
  #endif
  
-@@ -68,7 +68,7 @@
+@@ -73,7 +73,7 @@
  #include "chrome/common/chrome_features.h"
  #endif  // !BUILDFLAG(IS_ANDROID)
  
@@ -33,7 +33,7 @@ $NetBSD: patch-chrome_browser_global__features.cc,v 1.34 2026/12/06 14:42:50 kik
  #include "chrome/browser/lifetime/scheduled_restart_manager.h"
  #include "chrome/browser/ui/views/scheduled_restart/scheduled_restart_bubble_controller.h"
  #endif
-@@ -191,7 +191,7 @@ void GlobalFeatures::PostBrowserProcessI
+@@ -198,7 +198,7 @@ void GlobalFeatures::PostBrowserProcessI
    }
  #endif  // !BUILDFLAG(IS_ANDROID)
  
@@ -42,7 +42,7 @@ $NetBSD: patch-chrome_browser_global__features.cc,v 1.34 2026/12/06 14:42:50 kik
    default_browser_manager_ =
        GetUserDataFactory()
            .CreateInstance<default_browser::DefaultBrowserManager>(
-@@ -224,7 +224,7 @@ void GlobalFeatures::PostBrowserProcessI
+@@ -231,7 +231,7 @@ void GlobalFeatures::PostBrowserProcessI
    }
  #endif
    system_permissions_platform_handle_ = CreateSystemPermissionsPlatformHandle();
@@ -51,7 +51,7 @@ $NetBSD: patch-chrome_browser_global__features.cc,v 1.34 2026/12/06 14:42:50 kik
    // TODO(crbug.com/463742800): Migrate WhatsNewRegistry (and other non-core
    // features) to Init().
    whats_new_registry_ = CreateWhatsNewRegistry();
-@@ -298,7 +298,7 @@ void GlobalFeatures::PostMainMessageLoop
+@@ -321,7 +321,7 @@ void GlobalFeatures::PostMainMessageLoop
    profile_launch_observer_.reset();
  #endif  // !BUILDFLAG(IS_ANDROID)
  
@@ -60,7 +60,7 @@ $NetBSD: patch-chrome_browser_global__features.cc,v 1.34 2026/12/06 14:42:50 kik
    scheduled_restart_bubble_controller_.reset();
    scheduled_restart_manager_.reset();
  #endif
-@@ -330,7 +330,7 @@ void GlobalFeatures::PostMainMessageLoop
+@@ -353,7 +353,7 @@ void GlobalFeatures::PostMainMessageLoop
  #endif
  #endif
  
@@ -69,7 +69,7 @@ $NetBSD: patch-chrome_browser_global__features.cc,v 1.34 2026/12/06 14:42:50 kik
    DefaultBrowserPromptManager::GetInstance()->CloseAllPrompts(
        DefaultBrowserPromptManager::CloseReason::kDismiss);
    default_browser_manager_.reset();
-@@ -350,7 +350,7 @@ GlobalFeatures::CreateSystemPermissionsP
+@@ -378,7 +378,7 @@ GlobalFeatures::CreateSystemPermissionsP
    return system_permission_settings::PlatformHandle::Create();
  }
  
@@ -78,7 +78,7 @@ $NetBSD: patch-chrome_browser_global__features.cc,v 1.34 2026/12/06 14:42:50 kik
  std::unique_ptr<whats_new::WhatsNewRegistry>
  GlobalFeatures::CreateWhatsNewRegistry() {
    return whats_new::CreateWhatsNewRegistry();
-@@ -362,7 +362,7 @@ GlobalFeatures::CreateGlobalBrowserColle
+@@ -390,7 +390,7 @@ GlobalFeatures::CreateGlobalBrowserColle
    return std::make_unique<GlobalBrowserCollection>();
  }
  

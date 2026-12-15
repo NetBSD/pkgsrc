@@ -1,12 +1,12 @@
-$NetBSD: patch-components_optimization__guide_core_optimization__guide__util.cc,v 1.34 2026/12/06 14:42:55 kikadf Exp $
+$NetBSD: patch-components_optimization__guide_core_optimization__guide__util.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/optimization_guide/core/optimization_guide_util.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/optimization_guide/core/optimization_guide_util.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/optimization_guide/core/optimization_guide_util.cc
-@@ -37,7 +37,7 @@ optimization_guide::proto::Platform GetP
+@@ -36,7 +36,7 @@ optimization_guide::proto::Platform GetP
    return optimization_guide::proto::PLATFORM_CHROMEOS;
  #elif BUILDFLAG(IS_ANDROID)
    return optimization_guide::proto::PLATFORM_ANDROID;
@@ -15,7 +15,7 @@ $NetBSD: patch-components_optimization__guide_core_optimization__guide__util.cc,
    return optimization_guide::proto::PLATFORM_LINUX;
  #else
    return optimization_guide::proto::PLATFORM_UNDEFINED;
-@@ -199,7 +199,7 @@ optimization_guide::proto::ChromePlatfor
+@@ -198,7 +198,7 @@ optimization_guide::proto::ChromePlatfor
    return optimization_guide::proto::CHROME_PLATFORM_CHROMEOS;
  #elif BUILDFLAG(IS_ANDROID)
    return optimization_guide::proto::CHROME_PLATFORM_ANDROID;

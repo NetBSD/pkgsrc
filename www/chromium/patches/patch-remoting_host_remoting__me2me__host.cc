@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_remoting__me2me__host.cc,v 1.34 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-remoting_host_remoting__me2me__host.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/remoting_me2me_host.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- remoting/host/remoting_me2me_host.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ remoting/host/remoting_me2me_host.cc
 @@ -160,7 +160,7 @@
  #include "remoting/host/mac/permission_utils.h"
@@ -132,7 +132,7 @@ $NetBSD: patch-remoting_host_remoting__me2me__host.cc,v 1.34 2026/12/06 14:43:00
    // For Multi-process hosts and Mac, ChromotingHostServices connections are
    // handled by another process, then the message pipe is forwarded to the
    // network process.
-@@ -2431,7 +2431,7 @@ int HostProcessMain(bool multi_process) 
+@@ -2438,7 +2438,7 @@ int HostProcessMain(bool multi_process) 
                                                     : " (single-process)");
    const base::CommandLine* cmd_line = base::CommandLine::ForCurrentProcess();
  
@@ -141,7 +141,7 @@ $NetBSD: patch-remoting_host_remoting__me2me__host.cc,v 1.34 2026/12/06 14:43:00
    // For the multi-process host, screen capturing and UI rendering should be
    // done by the desktop process.
    if (!multi_process) {
-@@ -2488,7 +2488,7 @@ int HostProcessMain(bool multi_process) 
+@@ -2495,7 +2495,7 @@ int HostProcessMain(bool multi_process) 
    std::unique_ptr<net::NetworkChangeNotifier> network_change_notifier(
        net::NetworkChangeNotifier::CreateIfNeeded());
  

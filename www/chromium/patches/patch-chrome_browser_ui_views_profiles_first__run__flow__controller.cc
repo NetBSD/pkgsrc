@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_views_profiles_first__run__flow__controller.cc,v 1.18 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_profiles_first__run__flow__controller.cc,v 1.19 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/profiles/first_run_flow_controller.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/views/profiles/first_run_flow_controller.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/views/profiles/first_run_flow_controller.cc
-@@ -86,7 +86,7 @@
+@@ -88,7 +88,7 @@
  #include "chrome/installer/util/shell_util.h"
  #endif
  
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_ui_views_profiles_first__run__flow__controller.cc,
  #include "base/check_deref.h"
  #include "base/i18n/language_tag.h"
  #include "chrome/browser/browser_process.h"
-@@ -1191,7 +1191,7 @@ bool FirstRunFlowController::AreEffectsE
+@@ -1194,7 +1194,7 @@ bool FirstRunFlowController::AreEffectsE
  }
  
  void FirstRunFlowController::MaybeTriggerHatsSurvey() {

@@ -1,10 +1,10 @@
-$NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__init.h,v 1.30 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__init.h,v 1.31 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/utility/on_device_model/on_device_model_sandbox_init.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- content/utility/on_device_model/on_device_model_sandbox_init.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ content/utility/on_device_model/on_device_model_sandbox_init.h
 @@ -11,6 +11,10 @@
  #include "sandbox/policy/linux/sandbox_linux.h"
@@ -16,8 +16,8 @@ $NetBSD: patch-content_utility_on__device__model_on__device__model__sandbox__ini
 +
  namespace on_device_model {
  
- // Must be called in the service's process before sandbox initialization.
-@@ -21,7 +25,7 @@ namespace on_device_model {
+ // This file and the corresponding .cc file require a review from Linux sandbox
+@@ -35,7 +39,7 @@ bool WasPreSandboxInitCalled();
  // Must be called in the service's process after the run loop finished.
  [[nodiscard]] bool Shutdown();
  

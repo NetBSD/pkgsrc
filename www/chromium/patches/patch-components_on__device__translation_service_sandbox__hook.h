@@ -1,10 +1,10 @@
-$NetBSD: patch-components_on__device__translation_service_sandbox__hook.h,v 1.20 2026/12/06 14:42:55 kikadf Exp $
+$NetBSD: patch-components_on__device__translation_service_sandbox__hook.h,v 1.21 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/on_device_translation/service/sandbox_hook.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/on_device_translation/service/sandbox_hook.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/on_device_translation/service/sandbox_hook.h
 @@ -5,7 +5,13 @@
  #ifndef COMPONENTS_ON_DEVICE_TRANSLATION_SERVICE_SANDBOX_HOOK_H_

@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_libvpx_source_config_linux_arm64-highbd_vpx__dsp__rtcd.h,v 1.14 2026/12/06 14:43:02 kikadf Exp $
+$NetBSD: patch-third__party_libvpx_source_config_linux_arm64-highbd_vpx__dsp__rtcd.h,v 1.15 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/libvpx/source/config/linux/arm64-highbd/vpx_dsp_rtcd.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- third_party/libvpx/source/config/linux/arm64-highbd/vpx_dsp_rtcd.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ third_party/libvpx/source/config/linux/arm64-highbd/vpx_dsp_rtcd.h
 @@ -2174,32 +2174,26 @@ uint32_t vpx_sub_pixel_avg_variance8x8_n
  

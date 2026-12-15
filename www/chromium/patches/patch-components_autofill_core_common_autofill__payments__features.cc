@@ -1,10 +1,10 @@
-$NetBSD: patch-components_autofill_core_common_autofill__payments__features.cc,v 1.34 2026/12/06 14:42:54 kikadf Exp $
+$NetBSD: patch-components_autofill_core_common_autofill__payments__features.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/autofill/core/common/autofill_payments_features.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/autofill/core/common/autofill_payments_features.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/autofill/core/common/autofill_payments_features.cc
 @@ -38,7 +38,7 @@ BASE_FEATURE(kAutofillDisableWalletDirec
  // page using server-side AI.
@@ -87,7 +87,7 @@ $NetBSD: patch-components_autofill_core_common_autofill__payments__features.cc,v
               base::FEATURE_ENABLED_BY_DEFAULT);
  #else
               base::FEATURE_DISABLED_BY_DEFAULT);
-@@ -251,7 +251,7 @@ BASE_FEATURE(kAutofillEnablePayNowPayLat
+@@ -246,7 +246,7 @@ BASE_FEATURE(kAutofillEnablePayNowPayLat
  // prompted to turn it back on in instances where they can benefit from it.
  BASE_FEATURE(kAutofillEnableResurrectingPaymentsUsers,
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -96,7 +96,7 @@ $NetBSD: patch-components_autofill_core_common_autofill__payments__features.cc,v
               base::FEATURE_ENABLED_BY_DEFAULT);
  #else
               base::FEATURE_DISABLED_BY_DEFAULT);
-@@ -283,7 +283,7 @@ BASE_FEATURE(kAutofillEnableTravelCatego
+@@ -278,7 +278,7 @@ BASE_FEATURE(kAutofillEnableTravelCatego
  // the card, and FIDO is not.
  BASE_FEATURE(kAutofillEnableVcn3dsAuthentication,
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -105,7 +105,7 @@ $NetBSD: patch-components_autofill_core_common_autofill__payments__features.cc,v
               base::FEATURE_ENABLED_BY_DEFAULT);
  #else
               base::FEATURE_DISABLED_BY_DEFAULT);
-@@ -350,7 +350,7 @@ BASE_FEATURE(kAutofillParseLegalMessageL
+@@ -345,7 +345,7 @@ BASE_FEATURE(kAutofillParseLegalMessageL
  // eligibility.
  BASE_FEATURE(kAutofillPreferBuyNowPayLaterBlocklists,
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \

@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_swiftshader_src_System_Linux_MemFd.cpp,v 1.34 2026/12/06 14:43:03 kikadf Exp $
+$NetBSD: patch-third__party_swiftshader_src_System_Linux_MemFd.cpp,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/swiftshader/src/System/Linux/MemFd.cpp.orig	2026-11-30 23:13:45.000000000 +0000
+--- third_party/swiftshader/src/System/Linux/MemFd.cpp.orig	2026-12-02 00:03:02.000000000 +0000
 +++ third_party/swiftshader/src/System/Linux/MemFd.cpp
 @@ -25,6 +25,7 @@
  #	define MFD_CLOEXEC 0x0001U

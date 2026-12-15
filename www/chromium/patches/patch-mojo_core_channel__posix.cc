@@ -1,10 +1,10 @@
-$NetBSD: patch-mojo_core_channel__posix.cc,v 1.24 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-mojo_core_channel__posix.cc,v 1.25 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- mojo/core/channel_posix.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- mojo/core/channel_posix.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ mojo/core/channel_posix.cc
 @@ -444,10 +444,11 @@ bool ChannelPosix::WriteNoLock(MessageVi
      if (result < 0) {

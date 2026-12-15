@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_startup_bad__flags__prompt.cc,v 1.34 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_startup_bad__flags__prompt.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/startup/bad_flags_prompt.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/startup/bad_flags_prompt.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/startup/bad_flags_prompt.cc
-@@ -127,7 +127,7 @@ const char* const kBadFlags[] = {
+@@ -129,7 +129,7 @@ const char* const kBadFlags[] = {
      extensions::switches::kAllowlistedExtensionID,
  #endif
  

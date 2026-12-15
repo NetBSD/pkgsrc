@@ -1,12 +1,12 @@
-$NetBSD: patch-components_startup__metric__utils_browser_startup__metric__utils.cc,v 1.10 2026/12/06 14:42:55 kikadf Exp $
+$NetBSD: patch-components_startup__metric__utils_browser_startup__metric__utils.cc,v 1.11 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/startup_metric_utils/browser/startup_metric_utils.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/startup_metric_utils/browser/startup_metric_utils.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/startup_metric_utils/browser/startup_metric_utils.cc
-@@ -36,11 +36,11 @@
+@@ -35,11 +35,11 @@
  #elif BUILDFLAG(IS_MAC)
  #include <mach/mach.h>
  #include <mach/task.h>
@@ -20,7 +20,7 @@ $NetBSD: patch-components_startup__metric__utils_browser_startup__metric__utils.
  namespace {
  
  // These values are taken from the
-@@ -302,7 +302,7 @@ BrowserStartupMetricRecorder::GetHardFau
+@@ -301,7 +301,7 @@ BrowserStartupMetricRecorder::GetHardFau
    }
    return base::saturated_cast<uint32_t>(events_info.pageins);
  }
@@ -29,16 +29,16 @@ $NetBSD: patch-components_startup__metric__utils_browser_startup__metric__utils.
  std::optional<uint32_t>
  BrowserStartupMetricRecorder::GetHardFaultCountForCurrentProcess() {
    struct rusage usage;
-@@ -616,7 +616,7 @@ void BrowserStartupMetricRecorder::Recor
+@@ -600,7 +600,7 @@ void BrowserStartupMetricRecorder::Recor
+     return;
    }
    is_first_call = false;
-   RecordBrowserWindowFirstPaintTicks(ticks);
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    // Mirror Startup.BrowserMessageLoopStartHardFault{Count,Bytes} at the first
    // paint checkpoint (using a higher 1M cap for Count to avoid saturation).
    // We record this unconditionally (even if ShouldLogStartupHistogram() is
-@@ -654,7 +654,7 @@ void BrowserStartupMetricRecorder::Recor
+@@ -638,7 +638,7 @@ void BrowserStartupMetricRecorder::Recor
  }
  
  void BrowserStartupMetricRecorder::RecordHardFaultHistogram() {

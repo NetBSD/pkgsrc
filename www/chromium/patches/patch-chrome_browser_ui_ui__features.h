@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_ui_ui__features.h,v 1.34 2026/12/06 14:42:52 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_ui__features.h,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/ui_features.h.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/ui/ui_features.h.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/ui/ui_features.h
-@@ -28,7 +28,7 @@ BASE_DECLARE_FEATURE(kCtrlTabMru);
+@@ -35,7 +35,7 @@ BASE_DECLARE_FEATURE(kCtrlTabMru);
  
  BASE_DECLARE_FEATURE(kFastFaviconDisplay);
  
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_ui_ui__features.h,v 1.34 2026/12/06 14:42:52 kikad
  BASE_DECLARE_FEATURE(kDseIntegrity);
  BASE_DECLARE_FEATURE(kFeedbackDisabledDialog);
  BASE_DECLARE_FEATURE(kLegacySearchIntegrityCheck);
-@@ -44,7 +44,7 @@ BASE_DECLARE_FEATURE(kInfoBarQueuedCount
+@@ -57,7 +57,7 @@ BASE_DECLARE_FEATURE(kFindInPageSkipView
  
  BASE_DECLARE_FEATURE(kKeyboardLockHeldEscExitsTabFullscreen);
  
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_ui_ui__features.h,v 1.34 2026/12/06 14:42:52 kikad
  BASE_DECLARE_FEATURE(kLinuxPerProfileAppId);
  #endif
  
-@@ -108,7 +108,7 @@ BASE_DECLARE_FEATURE_PARAM(int,
+@@ -126,7 +126,7 @@ BASE_DECLARE_FEATURE_PARAM(int,
  BASE_DECLARE_FEATURE_PARAM(int, kSeparateDefaultAndPinPromptMessageVersion);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC)
  

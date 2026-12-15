@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_peer__connection__process__main.cc,v 1.9 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-remoting_host_peer__connection__process__main.cc,v 1.10 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/peer_connection_process_main.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- remoting/host/peer_connection_process_main.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ remoting/host/peer_connection_process_main.cc
 @@ -26,7 +26,7 @@
  #include "base/files/file_descriptor_watcher_posix.h"
@@ -12,10 +12,10 @@ $NetBSD: patch-remoting_host_peer__connection__process__main.cc,v 1.9 2026/12/06
  
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
- #include <memory>
+ #include <unistd.h>
  
- #include "base/logging.h"
-@@ -83,7 +83,7 @@ int PeerConnectionProcessMain() {
+ #include <memory>
+@@ -152,7 +152,7 @@ int PeerConnectionProcessMain() {
      return kInitializationFailed;
    }
  

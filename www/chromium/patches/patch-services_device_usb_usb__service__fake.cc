@@ -1,10 +1,10 @@
-$NetBSD: patch-services_device_usb_usb__service__fake.cc,v 1.34 2026/12/06 14:43:00 kikadf Exp $
+$NetBSD: patch-services_device_usb_usb__service__fake.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/usb/usb_service_fake.cc.orig	2026-12-05 17:47:20.975603879 +0000
+--- services/device/usb/usb_service_fake.cc.orig	2026-12-15 15:39:49.901487178 +0000
 +++ services/device/usb/usb_service_fake.cc
 @@ -0,0 +1,49 @@
 +// Copyright 2014 The Chromium Authors

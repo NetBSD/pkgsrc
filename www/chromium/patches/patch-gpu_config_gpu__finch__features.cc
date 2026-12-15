@@ -1,10 +1,10 @@
-$NetBSD: patch-gpu_config_gpu__finch__features.cc,v 1.34 2026/12/06 14:42:57 kikadf Exp $
+$NetBSD: patch-gpu_config_gpu__finch__features.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/config/gpu_finch_features.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- gpu/config/gpu_finch_features.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ gpu/config/gpu_finch_features.cc
 @@ -199,7 +199,7 @@ const base::FeatureParam<std::string>
  // of associating with an unused IPC::Channel.
@@ -15,7 +15,7 @@ $NetBSD: patch-gpu_config_gpu__finch__features.cc,v 1.34 2026/12/06 14:42:57 kik
  // Feature flag to control whether SharedImageStub sequence uses high priority
  // on ChromeOS and Linux. Enabled by default.
  BASE_FEATURE(kSharedImageStubHighPriority, base::FEATURE_DISABLED_BY_DEFAULT);
-@@ -522,7 +522,7 @@ BASE_FEATURE(kGPUDriverBugListTestGroup,
+@@ -519,7 +519,7 @@ BASE_FEATURE(kGPUDriverBugListTestGroup,
  const base::FeatureParam<int> kGPUDriverBugListTestGroupId{
      &kGPUDriverBugListTestGroup, "test_group", 0};
  

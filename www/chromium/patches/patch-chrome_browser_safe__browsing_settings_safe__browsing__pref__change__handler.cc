@@ -1,11 +1,11 @@
-$NetBSD: patch-chrome_browser_safe__browsing_safe__browsing__pref__change__handler.cc,v 1.33 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_safe__browsing_settings_safe__browsing__pref__change__handler.cc,v 1.1 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/safe_browsing/safe_browsing_pref_change_handler.cc.orig	2026-11-30 23:13:45.000000000 +0000
-+++ chrome/browser/safe_browsing/safe_browsing_pref_change_handler.cc
+--- chrome/browser/safe_browsing/settings/safe_browsing_pref_change_handler.cc.orig	2026-12-02 00:03:02.000000000 +0000
++++ chrome/browser/safe_browsing/settings/safe_browsing_pref_change_handler.cc
 @@ -19,7 +19,7 @@
  #include "content/public/browser/web_contents.h"
  
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_safe__browsing_safe__browsing__pref__change__handl
    if (!profile_ ||
        !base::FeatureList::IsEnabled(safe_browsing::kEsbAsASyncedSetting)) {
      return;
-@@ -260,7 +260,7 @@ void SafeBrowsingPrefChangeHandler::
+@@ -256,7 +256,7 @@ void SafeBrowsingPrefChangeHandler::
  }
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_WIN) || \

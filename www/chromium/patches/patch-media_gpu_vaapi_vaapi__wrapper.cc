@@ -1,12 +1,12 @@
-$NetBSD: patch-media_gpu_vaapi_vaapi__wrapper.cc,v 1.34 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-media_gpu_vaapi_vaapi__wrapper.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- media/gpu/vaapi/vaapi_wrapper.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- media/gpu/vaapi/vaapi_wrapper.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ media/gpu/vaapi/vaapi_wrapper.cc
-@@ -84,7 +84,7 @@
+@@ -85,7 +85,7 @@
  using media_gpu_vaapi::kModuleVa_prot;
  #endif
  

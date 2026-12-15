@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_ozone_platform_x11_x11__screen__ozone.cc,v 1.34 2026/12/06 14:43:05 kikadf Exp $
+$NetBSD: patch-ui_ozone_platform_x11_x11__screen__ozone.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/ozone/platform/x11/x11_screen_ozone.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/ozone/platform/x11/x11_screen_ozone.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/ozone/platform/x11/x11_screen_ozone.cc
 @@ -22,7 +22,7 @@
  #include "ui/ozone/platform/x11/x11_window.h"
@@ -18,7 +18,7 @@ $NetBSD: patch-ui_ozone_platform_x11_x11__screen__ozone.cc,v 1.34 2026/12/06 14:
 @@ -77,7 +77,7 @@ X11ScreenOzone::X11ScreenOzone()
        window_manager_(X11WindowManager::GetInstance()),
        x11_display_manager_(std::make_unique<XDisplayManager>(this)) {
-   DCHECK(window_manager_);
+   CHECK(window_manager_, base::NotFatalUntil::M163);
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    if (auto* linux_ui = ui::LinuxUi::instance()) {

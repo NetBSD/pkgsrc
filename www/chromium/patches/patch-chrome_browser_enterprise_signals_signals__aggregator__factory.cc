@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_enterprise_signals_signals__aggregator__factory.cc,v 1.30 2026/12/06 14:42:50 kikadf Exp $
+$NetBSD: patch-chrome_browser_enterprise_signals_signals__aggregator__factory.cc,v 1.31 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/enterprise/signals/signals_aggregator_factory.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/enterprise/signals/signals_aggregator_factory.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/enterprise/signals/signals_aggregator_factory.cc
-@@ -63,7 +63,7 @@
+@@ -64,7 +64,7 @@
  #include "components/device_signals/core/browser/settings_client.h"
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC)
  
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_browser_enterprise_signals_signals__aggregator__factory.cc
  #include "components/device_signals/core/browser/agent_signals_collector.h"
  #include "components/device_signals/core/browser/crowdstrike_client.h"
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-@@ -103,7 +103,7 @@ SignalsAggregatorFactory::SignalsAggrega
+@@ -104,7 +104,7 @@ SignalsAggregatorFactory::SignalsAggrega
    DependsOn(UserPermissionServiceFactory::GetInstance());
    DependsOn(enterprise::ProfileIdServiceFactory::GetInstance());
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_browser_enterprise_signals_signals__aggregator__factory.cc
    DependsOn(ProfileNetworkContextServiceFactory::GetInstance());
  #endif
  }
-@@ -131,7 +131,7 @@ SignalsAggregatorFactory::BuildServiceIn
+@@ -132,7 +132,7 @@ SignalsAggregatorFactory::BuildServiceIn
            service_host));
  #endif  // !BUILDFLAG(IS_ANDROID)
  
@@ -33,7 +33,7 @@ $NetBSD: patch-chrome_browser_enterprise_signals_signals__aggregator__factory.cc
    collectors.push_back(std::make_unique<device_signals::AgentSignalsCollector>(
        device_signals::CrowdStrikeClient::Create()));
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-@@ -143,7 +143,7 @@ SignalsAggregatorFactory::BuildServiceIn
+@@ -144,7 +144,7 @@ SignalsAggregatorFactory::BuildServiceIn
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \

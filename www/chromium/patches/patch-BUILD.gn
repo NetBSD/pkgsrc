@@ -1,10 +1,10 @@
-$NetBSD: patch-BUILD.gn,v 1.34 2026/12/06 14:42:47 kikadf Exp $
+$NetBSD: patch-BUILD.gn,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- BUILD.gn.orig	2026-11-30 23:13:45.000000000 +0000
+--- BUILD.gn.orig	2026-12-02 00:03:02.000000000 +0000
 +++ BUILD.gn
 @@ -69,7 +69,7 @@ declare_args() {
    root_extra_deps = []
@@ -93,7 +93,7 @@ $NetBSD: patch-BUILD.gn,v 1.34 2026/12/06 14:42:47 kikadf Exp $
        # Using the default toolchain for this tool, as it's run during tests not
        # during the build. This places a symlink in the root_build_dir for scrips
        # to use.
-@@ -1583,7 +1591,7 @@ group("chromium_builder_perf") {
+@@ -1575,7 +1583,7 @@ group("chromium_builder_perf") {
        data_deps += [ "//chrome/test:performance_browser_tests" ]
      }
  

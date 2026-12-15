@@ -1,12 +1,12 @@
-$NetBSD: patch-components_feed_core_v2_feed__network__impl__unittest.cc,v 1.34 2026/12/06 14:42:54 kikadf Exp $
+$NetBSD: patch-components_feed_core_v2_feed__network__impl__unittest.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/feed/core/v2/feed_network_impl_unittest.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/feed/core/v2/feed_network_impl_unittest.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/feed/core/v2/feed_network_impl_unittest.cc
-@@ -749,8 +749,8 @@ TEST_F(FeedNetworkTest, SendApiRequest_D
+@@ -746,8 +746,8 @@ TEST_F(FeedNetworkTest, SendApiRequest_D
  
    EXPECT_EQ(feedwire::ClientInfo::CHROME_ANDROID, client_info.app_type());
    EXPECT_EQ(feedwire::Version::RELEASE, client_info.app_version().build_type());

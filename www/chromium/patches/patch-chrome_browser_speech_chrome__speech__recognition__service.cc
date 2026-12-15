@@ -1,12 +1,12 @@
-$NetBSD: patch-chrome_browser_speech_chrome__speech__recognition__service.cc,v 1.3 2026/12/06 14:42:51 kikadf Exp $
+$NetBSD: patch-chrome_browser_speech_chrome__speech__recognition__service.cc,v 1.4 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/speech/chrome_speech_recognition_service.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- chrome/browser/speech/chrome_speech_recognition_service.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ chrome/browser/speech/chrome_speech_recognition_service.cc
-@@ -351,7 +351,7 @@ void ChromeSpeechRecognitionService::Lau
+@@ -342,7 +342,7 @@ void ChromeSpeechRecognitionService::Lau
  
    content::ServiceProcessHost::Options options;
    options.WithDisplayName(IDS_UTILITY_PROCESS_SPEECH_RECOGNITION_SERVICE_NAME);

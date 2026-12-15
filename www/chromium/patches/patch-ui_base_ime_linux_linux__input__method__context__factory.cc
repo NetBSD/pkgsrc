@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_base_ime_linux_linux__input__method__context__factory.cc,v 1.34 2026/12/06 14:43:04 kikadf Exp $
+$NetBSD: patch-ui_base_ime_linux_linux__input__method__context__factory.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/base/ime/linux/linux_input_method_context_factory.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- ui/base/ime/linux/linux_input_method_context_factory.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ ui/base/ime/linux/linux_input_method_context_factory.cc
 @@ -9,7 +9,7 @@
  #include "build/build_config.h"

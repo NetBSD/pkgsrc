@@ -1,12 +1,12 @@
-$NetBSD: patch-base_files_file__util__unittest.cc,v 1.34 2026/12/06 14:42:48 kikadf Exp $
+$NetBSD: patch-base_files_file__util__unittest.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/files/file_util_unittest.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- base/files/file_util_unittest.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ base/files/file_util_unittest.cc
-@@ -4402,7 +4402,7 @@ TEST_F(FileUtilTest, ReadFileToStringWit
+@@ -4417,7 +4417,7 @@ TEST_F(FileUtilTest, ReadFileToStringWit
  }
  #endif  // BUILDFLAG(IS_WIN)
  
@@ -15,7 +15,7 @@ $NetBSD: patch-base_files_file__util__unittest.cc,v 1.34 2026/12/06 14:42:48 kik
  TEST_F(FileUtilTest, ReadFileToStringWithProcFileSystem) {
    FilePath file_path("/proc/cpuinfo");
    std::string data = "temp";
-@@ -4985,6 +4985,19 @@ TEST_F(FileUtilTest, CreateDirectoryOnly
+@@ -5000,6 +5000,19 @@ TEST_F(FileUtilTest, CreateDirectoryOnly
  
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -35,7 +35,7 @@ $NetBSD: patch-base_files_file__util__unittest.cc,v 1.34 2026/12/06 14:42:48 kik
  #if BUILDFLAG(IS_WIN) && BUILDFLAG(GOOGLE_CHROME_BRANDING) && \
      defined(ARCH_CPU_32_BITS)
  // TODO(crbug.com/327582285): Re-enable these tests. They may be failing due to
-@@ -5151,7 +5164,7 @@ TEST(FileUtilMultiThreadedTest, MultiThr
+@@ -5166,7 +5179,7 @@ TEST(FileUtilMultiThreadedTest, MultiThr
                  NULL);
  #else
      size_t bytes_written =

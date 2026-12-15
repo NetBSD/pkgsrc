@@ -1,10 +1,10 @@
-$NetBSD: patch-components_enterprise_connectors_core_analysis__service__settings__base.cc,v 1.8 2026/12/06 14:42:54 kikadf Exp $
+$NetBSD: patch-components_enterprise_connectors_core_analysis__service__settings__base.cc,v 1.9 2026/12/15 19:45:05 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/enterprise/connectors/core/analysis_service_settings_base.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- components/enterprise/connectors/core/analysis_service_settings_base.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ components/enterprise/connectors/core/analysis_service_settings_base.cc
 @@ -283,7 +283,7 @@ void AnalysisServiceSettingsBase::ParseV
    const char* verification_key = kKeyWindowsVerification;

@@ -1,10 +1,10 @@
-$NetBSD: patch-media_gpu_v4l2_v4l2__utils.cc,v 1.26 2026/12/06 14:42:58 kikadf Exp $
+$NetBSD: patch-media_gpu_v4l2_v4l2__utils.cc,v 1.27 2026/12/15 19:45:06 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- media/gpu/v4l2/v4l2_utils.cc.orig	2026-11-30 23:13:45.000000000 +0000
+--- media/gpu/v4l2/v4l2_utils.cc.orig	2026-12-02 00:03:02.000000000 +0000
 +++ media/gpu/v4l2/v4l2_utils.cc
 @@ -17,7 +17,7 @@
  #include "base/compiler_specific.h"
