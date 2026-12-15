@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.55 2026/11/01 07:55:19 wiz Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/15 19:00:24 wiz Exp $
 
-DISTNAME=	Error-0.17031
+DISTNAME=	Error-0.17032
 PKGNAME=	p5-${DISTNAME}
 CATEGORIES=	devel perl5
 MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=../../authors/id/S/SH/SHLOMIF/}
