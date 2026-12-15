@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9129 2026/12/15 16:25:10 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9130 2026/12/15 17:03:27 bouyer Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13448,3 +13448,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/python315 to 3.15.3nb1 [wiz 2026-12-15]
 	Updated lang/python314 to 3.14.11nb1 [wiz 2026-12-15]
 	Updated www/py-curl to 7.49.1 [wiz 2026-12-15]
+	Updated net/freeradius to 3.2.11 [bouyer 2026-12-15]
