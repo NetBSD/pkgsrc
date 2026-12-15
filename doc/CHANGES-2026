@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9132 2026/12/15 18:35:24 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9133 2026/12/15 18:56:33 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13451,3 +13451,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/freeradius to 3.2.11 [bouyer 2026-12-15]
 	Updated textproc/py-dill to 0.4.1nb1 [wiz 2026-12-15]
 	Updated devel/appstream to 1.2.3nb1 [wiz 2026-12-15]
+	Updated security/p5-CryptX to 0.092 [wiz 2026-12-15]
