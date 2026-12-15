@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.53 2026/08/14 12:49:21 ryoon Exp $
+$NetBSD: distinfo,v 1.54 2026/12/15 15:34:56 nia Exp $
 
 BLAKE2s (bootstrap-jdk-1.11.0.15.10-netbsd-8-earmv6hf-20220525.tar.xz) = f93572f551f242344e5d6d5e46b9812e5b426772842b5fa06fea4422e327c871
 SHA512 (bootstrap-jdk-1.11.0.15.10-netbsd-8-earmv6hf-20220525.tar.xz) = c4030c99e4c1bb209f0c1ca6c10665c3f4c906f9d7dc13b912c3fbb8031f3dbb6f8d2e5e966cbbc452c307ba5d6de816c0f000b5b7c5d4e3fe8511baf12aab49
@@ -6,6 +6,9 @@ Size (bootstrap-jdk-1.11.0.15.10-netbsd-8-earmv6hf-20220525.tar.xz) = 92279544 b
 BLAKE2s (bootstrap-jdk-1.11.0.27.6-netbsd-9-aarch64-20250804.tar.xz) = 68bd15487eb52b1800fc32fff95625b7bc512c82f0ca7ec7326df237124afa72
 SHA512 (bootstrap-jdk-1.11.0.27.6-netbsd-9-aarch64-20250804.tar.xz) = d6800c43357104ab09c7a9fb86443005de7951385a1a1128f1a943445764af9f730ea146cb3194f84a8da6c10d4000ce8675f67ab2142ebab6b68d3f3faaba9a
 Size (bootstrap-jdk-1.11.0.27.6-netbsd-9-aarch64-20250804.tar.xz) = 110043364 bytes
+BLAKE2s (bootstrap-jdk-1.11.0.32.9-netbsd-9-sparc64-20261213.tar.gz) = e2f860cecb3fe7e026ed5e79cff04ea086c778296c4a02bfd2671e2dfb353d6e
+SHA512 (bootstrap-jdk-1.11.0.32.9-netbsd-9-sparc64-20261213.tar.gz) = ce8b0dce26211646d836a9a918a475d838405edc1b7b1a925d672bf50ca8684f480b9f97a83b78256f0dc3288d3b1c3814ac2fc1b69c1cb93b374de7553d0e08
+Size (bootstrap-jdk-1.11.0.32.9-netbsd-9-sparc64-20261213.tar.gz) = 116456909 bytes
 BLAKE2s (bootstrap-jdk-1.11.0.5.8-netbsd-7-amd64-20190928.tar.xz) = b57b09661581b7dc6e3700a777f030dfa2fef6f953533456686bfd0dde9157d0
 SHA512 (bootstrap-jdk-1.11.0.5.8-netbsd-7-amd64-20190928.tar.xz) = 6e61996f7e3c3492b0c878644db30d72021dc4096639992e53b4440d4e2e18cd92e5630ecd4600d1917a1e63a7c814b63f74f811a40588febfe19ad8d3208a9d
 Size (bootstrap-jdk-1.11.0.5.8-netbsd-7-amd64-20190928.tar.xz) = 105760636 bytes

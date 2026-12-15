@@ -1,4 +1,4 @@
-# $NetBSD: bootstrap.mk,v 1.11 2026/12/12 22:14:51 nia Exp $
+# $NetBSD: bootstrap.mk,v 1.12 2026/12/15 15:34:56 nia Exp $
 
 .if ${OPSYS} == "NetBSD" && ${OPSYS_VERSION} < 080000
 PKG_FAIL_REASON+=		"Only supports NetBSD >= 8"
@@ -7,6 +7,11 @@ PKG_FAIL_REASON+=		"Only supports NetBSD >= 8"
 .if !empty(NATIVE_MACHINE_PLATFORM:MNetBSD-*-aarch64) && \
     ${NATIVE_OPSYS_VERSION} < 090400
 PKG_FAIL_REASON+=		"Only supports NetBSD >= 9.4"
+.endif
+
+.if !empty(NATIVE_MACHINE_PLATFORM:MNetBSD-*-sparc64) && \
+    ${NATIVE_OPSYS_VERSION} < 090500
+PKG_FAIL_REASON+=		"Only supports NetBSD >= 9.5"
 .endif
 
 ONLY_FOR_PLATFORM+=		NetBSD-*-i386
@@ -39,6 +44,14 @@ SITES.${BOOT.nb8-earmv6hf}=	${MASTER_SITE_LOCAL:=openjdk11/}
 .if !empty(NATIVE_MACHINE_PLATFORM:MNetBSD-*-earmv[67]hf) || make(distinfo)
 DISTFILES+=			${BOOT.nb8-earmv6hf}
 EXTRACT_ONLY+=			${BOOT.nb8-earmv6hf}
+.endif
+
+ONLY_FOR_PLATFORM+=		NetBSD-*-sparc64
+BOOT.nb9-sparc64=		bootstrap-jdk-1.11.0.32.9-netbsd-9-sparc64-20261213.tar.gz
+SITES.${BOOT.nb9-sparc64}=	https://cdn.NetBSD.org/pub/pkgsrc/misc/nia/jdk/
+.if !empty(NATIVE_MACHINE_PLATFORM:MNetBSD-*-sparc64) || make(distinfo)
+DISTFILES+=			${BOOT.nb9-sparc64}
+EXTRACT_ONLY+=			${BOOT.nb9-sparc64}
 .endif
 
 CONFIGURE_ENV+=		LD_LIBRARY_PATH=${ALT_BOOTDIR}/lib:${ALT_BOOTDIR}/lib/jli
