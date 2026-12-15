@@ -1,8 +1,11 @@
-$NetBSD: distinfo,v 1.16 2026/04/30 07:05:41 adam Exp $
+$NetBSD: distinfo,v 1.17 2026/12/15 10:25:40 wiz Exp $
 
 BLAKE2s (pyqt6-6.11.0.tar.gz) = 9b2795981fbd4ad00f519b8cfc15e15f021d3d279c3853d53feac24c93ce369c
 SHA512 (pyqt6-6.11.0.tar.gz) = 41f5f1f33eb2120d4966775455c63cdfeb8375dd268d330f163b6a76928a958b9cf53a6bad3050d819b9deadaa2118f194a84c19e518c9d75db34a146aa52366
 Size (pyqt6-6.11.0.tar.gz) = 1087430 bytes
 SHA1 (patch-designer_designer.pro-in) = 8b7d885c4a5c5336dbdbead2bd88a4da02026ee2
-SHA1 (patch-project.py) = 0317997dbf5d99f952b475db02123da4949c1bef
+SHA1 (patch-project.py) = e847c6a289a1becf0dd397d5e8e277a33234f78b
 SHA1 (patch-qmlscene_qmlscene.pro-in) = 055ad9670d9d67dd8fca2f293a0b8b8c71512a4d
+SHA1 (patch-qpy_QtCore_qpycore__pyqtproperty.cpp) = 43499d4164baea7d7f2e3923e4d89d1b9f2bcdac
+SHA1 (patch-qpy_QtCore_qpycore__pyqtslot.cpp) = 344ebb70273c47d087f4a63eafec975ce3f4ee5c
+SHA1 (patch-qpy_QtCore_qpycore__qobject__helpers.cpp) = 4611a5d7cdd6ed24d7b38d124e8d1cebb5cd2ed0

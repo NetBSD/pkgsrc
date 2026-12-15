@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.43 2026/11/11 11:56:44 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/15 10:25:40 wiz Exp $
 
 DISTNAME=	pyqt6-6.11.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py//}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	x11 python
 MASTER_SITES=	${MASTER_SITE_PYPI:=P/PyQt6/}
 
@@ -28,8 +28,6 @@ SUBST_SED.x11lib+=	-e 's,@X11LIB@,${X11BASE}/lib,'
 
 pre-configure:
 	${LN} -sf ${QTDIR}/bin/qmake ${BUILDLINK_DIR}/bin/
-
-PYTHON_VERSIONS_INCOMPATIBLE=	315
 
 .include "../../mk/bsd.prefs.mk"
 
