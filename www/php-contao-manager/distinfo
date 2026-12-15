@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.27 2026/12/10 15:01:25 taca Exp $
+$NetBSD: distinfo,v 1.28 2026/12/15 14:54:14 taca Exp $
 
-BLAKE2s (contao-manager/1.10.20/contao-manager.phar) = 7498987238220e18457fc801a1b4ef2622715c1e4e50e9b2d119e8fce621fe17
-SHA512 (contao-manager/1.10.20/contao-manager.phar) = 658505030c0824f2566f5e91ce5d5585c86241ecdb9d78e34b8fbcb101607bfdafb3aafb18e8aaffef6be24e768461e85a94c9da2a62b018a705fe6d467beee5
-Size (contao-manager/1.10.20/contao-manager.phar) = 26755970 bytes
+BLAKE2s (contao-manager/1.10.21/contao-manager.phar) = ebe2f301b4871752428a3a1254cc422f912cdea99af640e2b00d29196b9b4903
+SHA512 (contao-manager/1.10.21/contao-manager.phar) = 0f59d771cea5f087fd9d00cd0b117c210f5dca636f7f5965b5b3b046f2cfa197cd2297323d45bd33eaecb752890835a6b086755c1812034a295bbb6d9cdd7240
+Size (contao-manager/1.10.21/contao-manager.phar) = 26756699 bytes
