@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9109 2026/12/15 13:42:47 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9110 2026/12/15 13:45:05 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13428,3 +13428,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added devel/py-sbom-backend version 0.1.1 [wiz 2026-12-15]
 	Updated shells/shuck to 0.2.13 [drixter 2026-12-15]
 	Updated devel/py-sbom to 0.6.0 [wiz 2026-12-15]
+	Updated devel/py-filelock to 4.6.1 [wiz 2026-12-15]
