@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.26 2025/05/14 05:22:59 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/15 11:06:40 adam Exp $
 
-DISTNAME=	rhash-1.4.6
+DISTNAME=	rhash-1.4.7
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rhash/}
 GITHUB_PROJECT=	RHash
@@ -29,12 +29,8 @@ INSTALL_TARGET=		build-install-binary install-man
 INSTALL_TARGET+=	install-pkg-config install-lib-shared
 INSTALL_TARGET+=	install-lib-headers
 INSTALLATION_DIRS=	share/examples/rhash
-
-USE_LIBTOOL=		yes
-BUILD_TARGET+=		librhash/librhash.la rhash
 TEST_TARGET=		test
 
-MAKE_FLAGS+=		LIBRHASH_SHARED=librhash/librhash.la
 MAKE_FLAGS+=		CFLAGS=${CFLAGS:Q}
 MAKE_FLAGS+=		LDFLAGS=${LDFLAGS:Q}
 
@@ -45,8 +41,6 @@ MAKE_FLAGS+=		LDFLAGS=${LDFLAGS:Q}
 LDFLAGS+=	-lMacportsLegacySupport
 .  include "../../devel/macports-legacy-support/buildlink3.mk"
 .endif
-
-LDFLAGS+=	-lcrypto
 
 PKGCONFIG_OVERRIDE=		dist/librhash.pc
 PKGCONFIG_OVERRIDE_STAGE=	post-configure

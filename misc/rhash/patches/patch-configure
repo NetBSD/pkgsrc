@@ -1,13 +1,15 @@
-$NetBSD: patch-configure,v 1.6 2025/05/14 05:22:59 adam Exp $
+$NetBSD: patch-configure,v 1.7 2026/12/15 11:06:40 adam Exp $
 
 Skip compiler detection magic.
 
 Avoid choosing aligned_alloc() when it's not present, such as CentOS 6
 with lang/gcc7 and older Solaris releases.
 
---- configure.orig	2025-05-13 20:58:34.000000000 +0000
+Fix install_name on Darwin.
+
+--- configure.orig	2026-12-14 20:43:57.000000000 +0000
 +++ configure
-@@ -655,8 +655,6 @@ else
+@@ -683,8 +683,6 @@ else
      fi
    done
  fi # icc
@@ -16,7 +18,7 @@ with lang/gcc7 and older Solaris releases.
  
  log_start "compiler working with default options"
  if ! cc_check_cflag; then
-@@ -788,6 +786,16 @@ if test "$OPT_SHANI" = "auto"; then
+@@ -817,6 +815,16 @@ if test "$OPT_SHANI" = "auto"; then
    finish_check "$HAS_X86_SSE4_SHANI"
  fi
  
@@ -33,3 +35,12 @@ with lang/gcc7 and older Solaris releases.
  SHARED_VSCRIPT=
  if ! darwin; then
    start_check "linker support for --version-script"
+@@ -858,7 +866,7 @@ if win32; then
+   LIBRHASH_EXPORTS_SKIP="__NO_SKIP__"
+ elif darwin; then
+   LIBRHASH_SH_CFLAGS="-fpic"
+-  LIBRHASH_SH_LDFLAGS='-dynamiclib -Wl,-install_name,$(LIBRHASH_SO_MAJ)/$@'
++  LIBRHASH_SH_LDFLAGS='-dynamiclib -Wl,-install_name,$(PREFIX)/lib/$@'
+ else
+   LIBRHASH_SH_CFLAGS="-fPIC"
+   LIBRHASH_SH_LDFLAGS="-shared -Wl${SHARED_VSCRIPT},-soname,\$(LIBRHASH_SO_MAJ)"
