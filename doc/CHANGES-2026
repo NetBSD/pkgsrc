@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9106 2026/12/15 12:43:32 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9107 2026/12/15 12:56:17 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13425,3 +13425,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/py-lexicon to 3.28.0 [adam 2026-12-15]
 	Updated www/py-publicsuffixlist to 1.1.2.20261214 [adam 2026-12-15]
 	Updated net/py-dnsdiag to 2.10.1 [adam 2026-12-15]
+	Added devel/py-sbom-backend version 0.1.1 [wiz 2026-12-15]
