@@ -1,7 +1,9 @@
-$NetBSD: patch-Python_ceval.c,v 1.1 2026/12/15 15:59:45 wiz Exp $
+$NetBSD: patch-Python_ceval.c,v 1.2 2026/12/15 16:16:27 wiz Exp $
 
 NetBSD's stack size problem with posix_spawn was fixed in
 https://gnats.netbsd.org/60653
+
+https://github.com/python/cpython/issues/163755
 
 --- Python/ceval.c.orig	2026-12-08 12:24:15.000000000 +0000
 +++ Python/ceval.c
