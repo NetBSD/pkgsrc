@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9101 2026/12/15 11:48:36 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9102 2026/12/15 11:49:55 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13418,3 +13418,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/perl5 to 5.44.0nb5 [wiz 2026-12-15]
 	Updated x11/libxkbcommon to 1.13.3 [wiz 2026-12-15]
 	Updated x11/libxkbcommon-docs to 1.13.3 [wiz 2026-12-15]
+	Updated devel/re2 to 20261208 [wiz 2026-12-15]
