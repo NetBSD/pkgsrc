@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.20 2026/09/26 07:38:07 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.21 2026/12/15 11:47:39 adam Exp $
 
 BUILDLINK_TREE+=	protobuf-c
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	protobuf-c
 PROTOBUF_C_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.protobuf-c+=	protobuf-c>=1.1.1
-BUILDLINK_ABI_DEPENDS.protobuf-c+=	protobuf-c>=1.5.2nb6
+BUILDLINK_ABI_DEPENDS.protobuf-c+=	protobuf-c>=1.5.2nb7
 BUILDLINK_PKGSRCDIR.protobuf-c?=	../../devel/protobuf-c
 
 .include "../../devel/protobuf/buildlink3.mk"

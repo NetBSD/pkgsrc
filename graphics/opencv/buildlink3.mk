@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.48 2026/11/08 15:43:59 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.49 2026/12/15 11:47:40 adam Exp $
 
 BUILDLINK_TREE+=	opencv
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	opencv
 OPENCV_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.opencv+=	opencv>=3.0.0
-BUILDLINK_ABI_DEPENDS.opencv+=	opencv>=4.14.0nb8
+BUILDLINK_ABI_DEPENDS.opencv+=	opencv>=4.14.0nb10
 BUILDLINK_PKGSRCDIR.opencv?=	../../graphics/opencv
 
 BUILDLINK_INCDIRS.opencv+=	include/opencv4

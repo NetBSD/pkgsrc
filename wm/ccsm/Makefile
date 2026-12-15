@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.64 2026/11/11 11:56:08 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/15 11:47:43 adam Exp $
 
 PKGVER=			0.8.4
 DISTNAME=		ccsm-${PKGVER}
-PKGREVISION=		41
+PKGREVISION=		42
 CATEGORIES=		wm gnome
 MASTER_SITES=		#
 

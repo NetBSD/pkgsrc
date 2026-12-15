@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.130 2026/11/25 14:42:02 wiz Exp $
+# $NetBSD: Makefile,v 1.131 2026/12/15 11:47:37 adam Exp $
 
 V=		10.0.6
 DISTNAME=	kicad-${V}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	cad
 MASTER_SITES=	${MASTER_SITE_GITLAB:=kicad/code/}
 GITLAB_PROJECT=	kicad

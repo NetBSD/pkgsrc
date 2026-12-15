@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.10 2026/10/17 19:05:27 wiz Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/15 11:47:38 adam Exp $
 
 DISTNAME=	gurk-rs-0.10.2
 PKGNAME=	${DISTNAME:S/-rs//}
+PKGREVISION=	1
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GITHUB:=boxdot/}
 GITHUB_PROJECT=	gurk-rs

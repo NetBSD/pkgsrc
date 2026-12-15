@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.36 2026/11/11 11:52:00 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.37 2026/12/15 11:47:38 adam Exp $
 
 BUILDLINK_TREE+=	libgadu
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libgadu
 LIBGADU_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libgadu+=	libgadu>=1.12.2
-BUILDLINK_ABI_DEPENDS.libgadu?=	libgadu>=1.12.2nb47
+BUILDLINK_ABI_DEPENDS.libgadu?=	libgadu>=1.12.2nb48
 BUILDLINK_PKGSRCDIR.libgadu?=	../../chat/libgadu
 
 .include "../../devel/protobuf-c/buildlink3.mk"

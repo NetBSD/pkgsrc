@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.108 2026/11/11 11:52:30 wiz Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/15 11:47:39 adam Exp $
 
 PKGVER=		0.8.8
 DISTNAME=	compizconfig-backend-gconf-${PKGVER}
-PKGREVISION=	82
+PKGREVISION=	83
 CATEGORIES=	devel gnome
 MASTER_SITES=	#
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.44 2026/11/11 11:55:46 wiz Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/15 11:47:43 adam Exp $
 
 DISTNAME=	riemann-c-client-2.2.0
 PKGNAME=	${DISTNAME:S/c-//}
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	sysutils
 MASTER_SITES=	https://git.madhouse-project.org/algernon/riemann-c-client/archive/
 

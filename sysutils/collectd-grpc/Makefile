@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.29 2026/09/26 07:38:11 wiz Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/15 11:47:42 adam Exp $
 
 COLLECTD_PACKAGE=	grpc
 
 COMMENT=	Statistics collection daemon - grpc plugin
-PKGREVISION=	24
+PKGREVISION=	25
 
 BROKEN+=	"fatal error: absl/synchronization/mutex.h: No such file or directory"
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.50 2026/11/15 19:37:06 wiz Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/15 11:47:38 adam Exp $
 
 PKGNAME=	${DISTNAME:S/-/-server-/}
-PKGREVISION=	4
+PKGREVISION=	5
 COMMENT=	MySQL 8, a free SQL database (server)
 
 CONFLICTS=	mysql3-server-[0-9]*

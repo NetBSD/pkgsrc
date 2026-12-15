@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.57 2026/11/11 11:55:10 wiz Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/15 11:47:42 adam Exp $
 
 DISTNAME=	qtgrpc-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtgrpc-${QTVERSION}
-PKGREVISION=	2
+PKGREVISION=	3
 COMMENT=	Qt6 gRPC and Protobuf module
 CATEGORIES=	net
 LICENSE=	gnu-gpl-v3

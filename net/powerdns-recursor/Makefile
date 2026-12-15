@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.74 2026/11/11 11:55:10 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/15 11:47:42 adam Exp $
 
 DISTNAME=	pdns-recursor-5.4.9
 PKGNAME=	${DISTNAME:S/pdns/powerdns/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	net
 MASTER_SITES=	https://downloads.powerdns.com/releases/
 EXTRACT_SUFX=	.tar.xz

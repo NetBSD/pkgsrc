@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.6 2026/09/26 07:38:07 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.7 2026/12/15 11:47:38 adam Exp $
 
 BUILDLINK_TREE+=	libomemo-c
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libomemo-c
 LIBOMEMO_C_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libomemo-c+=	libomemo-c>=0.5.1
-BUILDLINK_ABI_DEPENDS.libomemo-c?=	libomemo-c>=0.5.1nb5
+BUILDLINK_ABI_DEPENDS.libomemo-c?=	libomemo-c>=0.5.1nb6
 BUILDLINK_PKGSRCDIR.libomemo-c?=	../../chat/libomemo-c
 
 .include "../../devel/protobuf-c/buildlink3.mk"

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.136 2026/12/07 00:23:40 gdt Exp $
+# $NetBSD: Makefile,v 1.137 2026/12/15 11:47:41 adam Exp $
 
 DISTNAME=	marble-${KAPPSVER}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	misc
 
 HOMEPAGE=	https://marble.kde.org/

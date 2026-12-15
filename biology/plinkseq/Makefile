@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.30 2026/09/26 07:38:06 wiz Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/15 11:47:37 adam Exp $
 
 DISTNAME=	plinkseq-0.08
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	biology
 MASTER_SITES=	#
 

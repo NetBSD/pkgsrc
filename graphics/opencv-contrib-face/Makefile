@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.64 2026/11/08 15:43:59 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/15 11:47:40 adam Exp $
 
 # can't use ninja because we only want to install parts of it
 CMAKE_GENERATORS_INCOMPATIBLE=	ninja
 INSTALL_DIRS=		modules/face modules/plot modules/tracking
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "../../graphics/opencv/Makefile.common"
 
 DISTNAME=	opencv_contrib-${OPENCV_VERSION}

@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.4 2026/11/18 13:45:40 he Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/15 11:47:41 adam Exp $
 
 DISTNAME=	bind-${BIND_VERSION}
 PKGNAME=	${DISTNAME:S/-P/pl/}
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	https://downloads.isc.org/isc/bind9/${BIND_VERSION}/
 EXTRACT_SUFX=	.tar.xz

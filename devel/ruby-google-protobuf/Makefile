@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/12/13 15:01:02 taca Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/15 11:47:39 adam Exp $
 
 DISTNAME=	google-protobuf-4.37.0
+PKGREVISION=	1
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

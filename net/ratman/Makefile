@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.17 2026/09/26 07:38:11 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/15 11:47:42 adam Exp $
 
 DISTNAME=	irdest-ratman-0.3.1
 PKGNAME=	${DISTNAME:S/^irdest-//g}
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	net
 #MASTER_SITES=	https://git.irde.st/we/irdest/-/archive/ratman-${PKGVERSION_NOREV}/
 

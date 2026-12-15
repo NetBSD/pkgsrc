@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.45 2026/11/11 11:55:37 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/15 11:47:42 adam Exp $
 
 COLLECTD_PACKAGE=	write_prometheus
 
 COMMENT=		Statistics collection daemon - write_prometheus plugin
-PKGREVISION=		32
+PKGREVISION=		33
 
 .include "../../devel/protobuf-c/buildlink3.mk"
 COLLECTD_LIB.protobuf-c=${BUILDLINK_PREFIX.protobuf-c}

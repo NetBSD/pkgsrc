@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.98 2026/11/11 11:51:59 wiz Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/15 11:47:38 adam Exp $
 
 DISTNAME=	ekg-20200501
-PKGREVISION=	36
+PKGREVISION=	37
 CATEGORIES=	chat
 MASTER_SITES=	http://ekg.chmurka.net/
 MASTER_SITES+=	http://ekg.chmurka.net/archive/
