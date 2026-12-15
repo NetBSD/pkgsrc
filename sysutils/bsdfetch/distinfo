@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.5 2023/07/02 18:53:41 vins Exp $
+$NetBSD: distinfo,v 1.6 2026/12/15 22:13:06 vins Exp $
 
-BLAKE2s (bsdfetch-1.1.2-e0b77bfb2ea7adad197eb392c8a64536bd9315e4.tar.gz) = e14e8b406ef47edbffd91ed7167f668ee7867c44f62c546bd4af0ef278859a9b
-SHA512 (bsdfetch-1.1.2-e0b77bfb2ea7adad197eb392c8a64536bd9315e4.tar.gz) = f73b43101afe2921017567db475f894b71b45463e41d5dbbdeb69cdc526562855439e63681f2f79ec213bb0f0a6a4ce9ba514dba2a5ba4687aacc7a9e5414a95
-Size (bsdfetch-1.1.2-e0b77bfb2ea7adad197eb392c8a64536bd9315e4.tar.gz) = 5301 bytes
+BLAKE2s (bsdfetch-1.1.3.tar.gz) = 7c9545a55e05728ff08634777d5764a498212a47a45ae7c98162ad3458682e18
+SHA512 (bsdfetch-1.1.3.tar.gz) = 9ea42ebdeb03a255ff99540ab99514351fc3e77f923a962bdbf9be95c87113be0bd1ff6ef9415ae3e23e0f5556cb059ed9579103c54deb439da7c6f01f43be78
+Size (bsdfetch-1.1.3.tar.gz) = 7378 bytes
 SHA1 (patch-Makefile) = a174feb69e2b26e3d131228cb3e9b2371668808d

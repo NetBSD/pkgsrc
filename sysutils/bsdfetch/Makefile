@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.6 2025/09/30 16:07:39 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/15 22:13:06 vins Exp $
 
-DISTNAME=	bsdfetch-1.1.2
+DISTNAME=	bsdfetch-1.1.3
 CATEGORIES=	sysutils
-MASTER_SITES=	${MASTER_SITE_GITHUB:=jhx0/}
-GITHUB_TAG=	e0b77bfb2ea7adad197eb392c8a64536bd9315e4
+MASTER_SITES=	${MASTER_SITE_GITHUB:=nbvins/}
+GITHUB_TAG=	${PKGVERSION_NOREV}
 
 MAINTAINER=	vins@NetBSD.org
 HOMEPAGE=	https://github.com/jhx0/bsdfetch/
@@ -14,10 +14,5 @@ ONLY_FOR_PLATFORM+=	FreeBSD-*-*
 ONLY_FOR_PLATFORM+=	NetBSD-*-*
 ONLY_FOR_PLATFORM+=	OpenBSD-*-*
 ONLY_FOR_PLATFORM+=	DragonFly-*-*
-
-INSTALLATION_DIRS+=	bin
-
-do-install:
-	${INSTALL_PROGRAM} ${WRKSRC}/bsdfetch ${DESTDIR}${PREFIX}/bin
 
 .include "../../mk/bsd.pkg.mk"

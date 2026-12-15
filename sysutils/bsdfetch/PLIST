@@ -1,2 +1,3 @@
-@comment $NetBSD: PLIST,v 1.1 2022/12/18 14:30:56 vins Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/15 22:13:06 vins Exp $
 bin/bsdfetch
+man/man1/bsdfetch.1
