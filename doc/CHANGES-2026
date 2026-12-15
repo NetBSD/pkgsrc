@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9119 2026/12/15 14:56:01 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9120 2026/12/15 15:00:42 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13438,3 +13438,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-pylint to 4.2.0 [wiz 2026-12-15]
 	Updated www/php-contao-manager to 1.10.21 [taca 2026-12-15]
 	Updated textproc/py-pdf to 7.4.0 [wiz 2026-12-15]
+	Updated print/py-pspdfutils to 3.3.18 [wiz 2026-12-15]
