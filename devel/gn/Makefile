@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.1 2026/12/07 08:40:01 wiz Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/15 15:21:36 kikadf Exp $
 
 DISTNAME=	gn-20261110
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	https://gn.googlesource.com/gn.git/+archive/
 GN_REVISION=	4df39f484f1f49f5c7f6264adc88d27811cb7b00
@@ -17,6 +18,8 @@ TOOL_DEPENDS+=	ninja-build-[0-9]*:../../devel/ninja-build
 REPLACE_PYTHON=	build/gen.py
 
 USE_LANGUAGES=	c c++
+
+USE_CXX_FEATURES=	c++23
 
 HAS_CONFIGURE=		yes
 CONFIG_SHELL=		${PYTHONBIN}
