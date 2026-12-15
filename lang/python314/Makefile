@@ -1,4 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/12/08 20:26:14 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/15 15:59:45 wiz Exp $
+
+PKGREVISION=	1
 
 .include "dist.mk"
 
