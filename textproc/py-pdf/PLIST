@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.23 2026/10/12 13:53:12 wiz Exp $
+@comment $NetBSD: PLIST,v 1.24 2026/12/15 14:55:52 wiz Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -15,6 +15,9 @@ ${PYSITELIB}/pypdf/_codecs/__init__.pyo
 ${PYSITELIB}/pypdf/_codecs/_codecs.py
 ${PYSITELIB}/pypdf/_codecs/_codecs.pyc
 ${PYSITELIB}/pypdf/_codecs/_codecs.pyo
+${PYSITELIB}/pypdf/_codecs/_predictors.py
+${PYSITELIB}/pypdf/_codecs/_predictors.pyc
+${PYSITELIB}/pypdf/_codecs/_predictors.pyo
 ${PYSITELIB}/pypdf/_codecs/adobe_glyphs.py
 ${PYSITELIB}/pypdf/_codecs/adobe_glyphs.pyc
 ${PYSITELIB}/pypdf/_codecs/adobe_glyphs.pyo

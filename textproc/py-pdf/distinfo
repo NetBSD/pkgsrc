@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.80 2026/11/29 16:36:37 wiz Exp $
+$NetBSD: distinfo,v 1.81 2026/12/15 14:55:52 wiz Exp $
 
-BLAKE2s (pypdf-7.2.0.tar.gz) = 8ac07edb6007bee5d4d66ab7fe8f917527be8b40455b30fa242d984fe8a1528b
-SHA512 (pypdf-7.2.0.tar.gz) = 6010b747be83e9f54b87097e76a01bf70f00b0aeb0cfd00f05a16033c1034ae3baa9b29840624abf55be4d701231dd3d89e3abb01f20855f0d0dbff7b036293c
-Size (pypdf-7.2.0.tar.gz) = 7253070 bytes
+BLAKE2s (pypdf-7.4.0.tar.gz) = 16b1bf2cd0e3971b0cba239ef34ebcd37010ed305680c54b561ee84414a69b19
+SHA512 (pypdf-7.4.0.tar.gz) = 97a7bc28a383964920f12a37823c1acb41f8ab9f7b0984d5f9c0285a74f3a8fabfa31d3af89986042f03dcaaaf90660736f9974e16d2dd06a1da4624453879a6
+Size (pypdf-7.4.0.tar.gz) = 7294846 bytes
