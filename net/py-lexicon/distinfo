@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.98 2026/11/02 09:26:23 adam Exp $
+$NetBSD: distinfo,v 1.99 2026/12/15 12:32:07 adam Exp $
 
-BLAKE2s (dns_lexicon-3.26.0.tar.gz) = 595b31b701321d51c5a9412426736c3fef0261085a12e8172328f08ca9dd63b4
-SHA512 (dns_lexicon-3.26.0.tar.gz) = 0534d551ab779006fd67ebf972ed42dd3e519ee4ba6f992da3627d8fe2236f9e55e67add406b8e61fcdd7ee9b50c3c3c806ecfd84dd40ab7f671378a16b48ce4
-Size (dns_lexicon-3.26.0.tar.gz) = 177359 bytes
+BLAKE2s (dns_lexicon-3.28.0.tar.gz) = 0274f33ff920d67c9781d869483a50373ff2e9539fbce41a550468323e8ec2a2
+SHA512 (dns_lexicon-3.28.0.tar.gz) = c16e2b632f98dab320f3980594d14fdfa353e040043c74b032806ed58a7286b45bc93a3bdf475bf4c7c1a3b51cf6d2f4fac1f65a32de6c6ba0fe722121f913cc
+Size (dns_lexicon-3.28.0.tar.gz) = 180726 bytes
