@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9112 2026/12/15 14:22:26 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9113 2026/12/15 14:22:42 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13431,3 +13431,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-filelock to 4.6.1 [wiz 2026-12-15]
 	Updated misc/rhash to 1.4.7nb1 [wiz 2026-12-15]
 	Updated devel/py-uv-build to 0.13.15 [wiz 2026-12-15]
+	Updated devel/py-uv to 0.13.15 [wiz 2026-12-15]
