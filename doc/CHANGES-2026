@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9110 2026/12/15 13:45:05 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9111 2026/12/15 14:06:06 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13429,3 +13429,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated shells/shuck to 0.2.13 [drixter 2026-12-15]
 	Updated devel/py-sbom to 0.6.0 [wiz 2026-12-15]
 	Updated devel/py-filelock to 4.6.1 [wiz 2026-12-15]
+	Updated misc/rhash to 1.4.7nb1 [wiz 2026-12-15]
