@@ -1,0 +1,6 @@
+Project-local library installer using Quicklisp facility.
+qlot will allow you to install Quicklisp dependencies per-project.
+Quicklisp itself can only install per system user and the user can
+only select the month of release not each dependency's specific
+release. qlot gives you the ability to version lock your Common Lisp
+dependencies easily.
