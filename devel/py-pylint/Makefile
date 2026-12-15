@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.128 2026/11/30 08:58:16 adam Exp $
+# $NetBSD: Makefile,v 1.129 2026/12/15 14:41:58 wiz Exp $
 #
 # Changes: https://github.com/pylint-dev/pylint/releases
 
-DISTNAME=	pylint-4.1.5
+DISTNAME=	pylint-4.2.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pylint/}
@@ -13,7 +13,7 @@ COMMENT=	Python source code analyzer
 LICENSE=	gnu-gpl-v2
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
-DEPENDS+=	${PYPKGPREFIX}-astroid>=4.3.4:../../devel/py-astroid
+DEPENDS+=	${PYPKGPREFIX}-astroid>=4.4.1:../../devel/py-astroid
 DEPENDS+=	${PYPKGPREFIX}-dill>=0.3.7:../../textproc/py-dill
 DEPENDS+=	${PYPKGPREFIX}-isort>=5:../../devel/py-isort
 DEPENDS+=	${PYPKGPREFIX}-mccabe>=0.6:../../devel/py-mccabe
@@ -27,8 +27,8 @@ USE_LANGUAGES=	# none
 
 PY_RENAME_BINARIES=	pylint pylint-config pyreverse symilar
 
-# as of 4.1.4
-# 78 failed, 2295 passed, 290 skipped, 5 xfailed
+# as of 4.2.0
+# 72 failed, 2453 passed, 303 skipped, 5 xfailed, 4 errors
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"
