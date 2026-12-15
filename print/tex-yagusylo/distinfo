@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2022/08/20 23:27:37 wiz Exp $
+$NetBSD: distinfo,v 1.2 2026/12/15 21:57:08 markd Exp $
 
-BLAKE2s (yagusylo.r29803.tar.xz) = c5a18181fad70ddc1a2bd6d5e26658955dcbc83ff5ffe427a8f814c8bb474f55
-SHA512 (yagusylo.r29803.tar.xz) = f6f367155aa16ab0133957fea3c099d4e839f248a87ccca430e43c08257b2aed3a11c77ceaf8484097910bcee2dfadf260ab5047fa7f0244b43bcf332f367bf0
-Size (yagusylo.r29803.tar.xz) = 5812 bytes
+BLAKE2s (yagusylo.r79618.tar.xz) = de310ac24683a64b7b200b5ab4b334fcba049718ed32e43494946f9a1848b723
+SHA512 (yagusylo.r79618.tar.xz) = c291f9136e1b03407d7bc17736ef2576ffec97884db51eea81d49b27ed861d4333335a8a2fe28fea99d19391b9aa78bb940613b8d9ed204cba6f4e8bfe0e8e85
+Size (yagusylo.r79618.tar.xz) = 5792 bytes

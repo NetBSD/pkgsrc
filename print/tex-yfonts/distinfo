@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:15:10 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/15 21:57:09 markd Exp $
 
-BLAKE2s (tex-yfonts-50755/yfonts.tar.xz) = 7e1d33d19991fed9b251f17e42dc21c06e386fd5fefb51a9b671cee34483eead
-SHA512 (tex-yfonts-50755/yfonts.tar.xz) = 1caa22023c93ae1e6a2fd94676da61fd576890f991a79d6a9724a4e5f7e653a752c6af792a1b15d44aa956f5788aa995614a33c2d97e95865d6a364f833e539f
-Size (tex-yfonts-50755/yfonts.tar.xz) = 1820 bytes
+BLAKE2s (yfonts.r79618.tar.xz) = e499f0df071aa44091c487a7fab7348094a721159f8ff3f001bd07803b4e7526
+SHA512 (yfonts.r79618.tar.xz) = a9f1b10f76b1acf0d5aca49ac5ca7508dc58ace8aadb9898b1848593691afe5670fe927384c5a5dc0c56ca6a6234b57b04803d2c60658da27b76e471a0f5284a
+Size (yfonts.r79618.tar.xz) = 1812 bytes
