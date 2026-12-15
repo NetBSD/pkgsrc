@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.130 2026/12/06 15:20:48 wiz Exp $
+$NetBSD: distinfo,v 1.131 2026/12/15 14:33:51 wiz Exp $
 
-BLAKE2s (google_api_python_client-2.203.0.tar.gz) = 7111266eeec43f56ca119b4db552548a5313ebc54baa0aa6ced9df8983ca15c6
-SHA512 (google_api_python_client-2.203.0.tar.gz) = 8380bc4d1af6b95a41da5592803cd8e548856a0aa3ddd99c10a3d2420727c9ffa880755ffd6f061710473281af4b13603ebeeea41dd55932896689c3aa25c69c
-Size (google_api_python_client-2.203.0.tar.gz) = 16561154 bytes
+BLAKE2s (google_api_python_client-2.204.1.tar.gz) = 2d28aa1ddfa8ae774542993453257082601d3679a089f78a32521224ae0943e6
+SHA512 (google_api_python_client-2.204.1.tar.gz) = 08a06ec068e0215b2efdc1b0bed1af0752bb7fe530ada7bdd058bec38240fdcc5c2e82902b573f056e08b7b2c3e5a43b468d57ef12fe2c4f7860fdc3af8bc7d7
+Size (google_api_python_client-2.204.1.tar.gz) = 16646705 bytes
 SHA1 (patch-setup.py) = 7ac2eb92d8ee49f0416ea5be88203355aa6fbd45

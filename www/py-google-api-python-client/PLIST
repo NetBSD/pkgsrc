@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.66 2026/12/06 15:20:48 wiz Exp $
+@comment $NetBSD: PLIST,v 1.67 2026/12/15 14:33:51 wiz Exp $
 ${PYSITELIB}/apiclient/__init__.py
 ${PYSITELIB}/apiclient/__init__.pyc
 ${PYSITELIB}/apiclient/__init__.pyo
@@ -16,6 +16,9 @@ ${PYSITELIB}/googleapiclient/_auth.pyo
 ${PYSITELIB}/googleapiclient/_helpers.py
 ${PYSITELIB}/googleapiclient/_helpers.pyc
 ${PYSITELIB}/googleapiclient/_helpers.pyo
+${PYSITELIB}/googleapiclient/_universe.py
+${PYSITELIB}/googleapiclient/_universe.pyc
+${PYSITELIB}/googleapiclient/_universe.pyo
 ${PYSITELIB}/googleapiclient/channel.py
 ${PYSITELIB}/googleapiclient/channel.pyc
 ${PYSITELIB}/googleapiclient/channel.pyo
