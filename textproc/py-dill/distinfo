@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.8 2026/01/21 08:52:07 adam Exp $
+$NetBSD: distinfo,v 1.9 2026/12/15 17:51:46 wiz Exp $
 
 BLAKE2s (dill-0.4.1.tar.gz) = 248937f5f54cc831a61365a594a5b2b50447e7f869a3cd5e2bd2fed3837534a6
 SHA512 (dill-0.4.1.tar.gz) = af74f28e2cbf1cebae03f3b3f08ebff8ab90d5a2caba46529736c0f522806284da9a2967f1facb44eb7817c4213a88196d98d77883873dae8f7d7abb71dc9b2b
 Size (dill-0.4.1.tar.gz) = 187315 bytes
+SHA1 (patch-dill___dill.py) = 2ffff7a37dd115da47edada7a9bdd3a4201b7912
