@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9091 2026/12/15 10:29:16 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9092 2026/12/15 10:32:42 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13401,3 +13401,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added misc/rust-petname version 3.2.0 [kim 2026-12-15]
 	Updated x11/py-qt6 to 6.11.0nb8 [wiz 2026-12-15]
 	Updated audio/sox_ng to 14.9.0.1 [wiz 2026-12-15]
+	Updated devel/p5-ExtUtils-MakeMaker-CPANfile to 0.09nb9 [wiz 2026-12-15]
