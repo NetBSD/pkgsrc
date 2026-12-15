@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.116 2026/12/06 15:23:13 wiz Exp $
+# $NetBSD: Makefile,v 1.117 2026/12/15 12:40:08 wiz Exp $
 
-DISTNAME=	google_auth-2.63.3
+DISTNAME=	google_auth-2.63.6
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	security python
 MASTER_SITES=	${MASTER_SITE_PYPI:=g/google_auth/}
