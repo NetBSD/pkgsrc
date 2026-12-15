@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9097 2026/12/15 11:07:02 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9098 2026/12/15 11:22:43 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13414,3 +13414,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-urllib3 to 2.8.1 [adam 2026-12-15]
 	Updated devel/cargo-nextest to 0.9.154 [adam 2026-12-15]
 	Updated misc/rhash to 1.4.7 [adam 2026-12-15]
+	Updated security/vulnx to 2.1.2 [drixter 2026-12-15]
