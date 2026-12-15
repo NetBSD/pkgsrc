@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9118 2026/12/15 14:54:24 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9119 2026/12/15 14:56:01 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13437,3 +13437,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-google-api-python-client to 2.204.1 [wiz 2026-12-15]
 	Updated devel/py-pylint to 4.2.0 [wiz 2026-12-15]
 	Updated www/php-contao-manager to 1.10.21 [taca 2026-12-15]
+	Updated textproc/py-pdf to 7.4.0 [wiz 2026-12-15]
