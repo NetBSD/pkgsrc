@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.6 2026/11/11 11:56:37 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/15 11:48:17 wiz Exp $
 
-PKGREVISION= 1
 .include "../../x11/libxkbcommon/Makefile.common"
 
 PKGNAME=		${DISTNAME:S/common/common-docs/:S/^/lib/}
