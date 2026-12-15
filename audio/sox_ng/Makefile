@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2026/07/13 04:35:23 wiz Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/15 10:29:09 wiz Exp $
 
-DISTNAME=	sox_ng-14.8.0.1
-PKGREVISION=	1
+DISTNAME=	sox_ng-14.9.0.1
 CATEGORIES=	audio
 MASTER_SITES=	https://codeberg.org/sox_ng/sox_ng/releases/download/${DISTNAME}/
 

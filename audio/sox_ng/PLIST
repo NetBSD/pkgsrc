@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2026/07/03 10:59:09 wiz Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/15 10:29:09 wiz Exp $
 bin/play
 bin/play_ng
 bin/rec
@@ -9,6 +9,7 @@ bin/soxi
 bin/soxi_ng
 include/sox.h
 include/sox_ng.h
+@comment do not remove this and the .so line - the .la file does not refer to them
 lib/libsox.a
 lib/libsox.la
 lib/libsox.so
