@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/11/11 11:53:32 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/15 11:02:59 wiz Exp $
 
 DISTNAME=	vcmi-1.7.5
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=vcmi/}
 

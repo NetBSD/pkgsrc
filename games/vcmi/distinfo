@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.7 2026/08/24 08:23:12 adam Exp $
+$NetBSD: distinfo,v 1.8 2026/12/15 11:02:59 wiz Exp $
 
 BLAKE2s (fuzzylite-fuzzylite-13b3122f5c353c0389ed4e66041d548c44ec9df6.tar.gz) = 18e7168f6ebeb87875d4009c28ca853c7d6c131e1c404de8672c294ddefc7925
 SHA512 (fuzzylite-fuzzylite-13b3122f5c353c0389ed4e66041d548c44ec9df6.tar.gz) = b0f052a4b55605c4f49b9f6b85c84e8c58e3861ce57b8d99b8426f6a952541650469415fd6baff0218eb54858b9bee6989deddd72a4f85538b5b051f7cbec891
@@ -17,7 +17,7 @@ SHA1 (patch-AI_StupidAI_CMakeLists.txt) = 76dea342b5b7be935fd44c0b51e07cadba4971
 SHA1 (patch-CMakeLists.txt) = fc9aa8e94c8174a1d647cc5f00ff62b5c17ec172
 SHA1 (patch-Global.h) = 7a587fa006fb4cb2ab3c9a48c303027a8baa6ed3
 SHA1 (patch-client_render_hdEdition_DdsFormat.cpp) = 4a281d6304b20f0e571c355813a2c301359a29a2
-SHA1 (patch-cmake__modules_Findlibsquish.cmake) = c4b8d7af961fb42e505015dcde6b7f4f2a091d96
+SHA1 (patch-cmake__modules_Findlibsquish.cmake) = 57e799bc76101f1f9bbf244fa8464ae69f7fdd29
 SHA1 (patch-launcher_lib_innoextract_CMakeLists.txt) = 1df24702ad1de1a4360d5d889d794c3818af161f
 SHA1 (patch-lib_CMakeLists.txt) = ef4de94dbd684a0361719ff9ba65e715ebd26abd
 SHA1 (patch-lib_CStopWatch.h) = a5c75887c1fed973a46478de19b9c4f85838cb21
