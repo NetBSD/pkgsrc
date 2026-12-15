@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.5 2026/12/15 15:55:17 wiz Exp $
+$NetBSD: distinfo,v 1.6 2026/12/15 16:16:06 wiz Exp $
 
 BLAKE2s (Python-3.15.3.tar.xz) = b8e2a56bc35c1d7fdbb4a0dbfaa57c54360dbeb8d488c1bf7444f75d1ce80371
 SHA512 (Python-3.15.3.tar.xz) = 598fed4b298f2c9858e26f77cd0fa3ec3af513cbeb867c83e5277cb9f8dfb5ac0b118d56c1ecd41a91960daa6dd192f3cff8b14e86e08bb39dd40947d6e5ff5d
@@ -11,5 +11,5 @@ SHA1 (patch-Makefile.pre.in) = 90506f5db58ed6cec5d9cb3b7796174612b3b90b
 SHA1 (patch-Modules_faulthandler.c) = ca59c378d25bfc0769a7f5da887369d8c913e70c
 SHA1 (patch-Modules_readline.c) = 232f6ac43b5a0e87c915f13117bae91ef069a6c1
 SHA1 (patch-Modules_socketmodule.c) = 9d88a801af6e2cbd36b9935a46c8a86727222d56
-SHA1 (patch-Python_ceval.c) = 8e9e3c29ec277aea9fde0d4c6d552395575cd764
+SHA1 (patch-Python_ceval.c) = e6dcb13320a3c761f875cac4cdc9794453666e37
 SHA1 (patch-configure) = c3d23f5b413010624b42a1ae187dd36d1571e478
