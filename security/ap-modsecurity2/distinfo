@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/10/01 10:26:29 drixter Exp $
+$NetBSD: distinfo,v 1.15 2026/12/15 20:14:22 drixter Exp $
 
-BLAKE2s (modsecurity-v2.9.15.tar.gz) = 32c08f097dbd3522c52d877b446f7d047edd5bf23fe485f1e673d4fa73d9db5d
-SHA512 (modsecurity-v2.9.15.tar.gz) = ee8a36b1edfc248741bee555713aa776a70e8e33d39644b55cdc1d90071bbc726189c3a3f81139944017559f471ab6f32a3e3a5dde22aef015c4801ff3e41ddb
-Size (modsecurity-v2.9.15.tar.gz) = 6533729 bytes
+BLAKE2s (modsecurity-v2.9.16.tar.gz) = 4053d61a7158e67d97bf4cb3972f770316c8e9a73bcd681fc63fa17d203be87e
+SHA512 (modsecurity-v2.9.16.tar.gz) = e4849bd7b1d4e4cb80271fe70a5dca429539dfc5d5863dbaf774935073b119970cbd797fe7ea4ce6b1af0d2f4c9ab8cc54fd9c61c374229d8697ce151274f1f5
+Size (modsecurity-v2.9.16.tar.gz) = 6648221 bytes
