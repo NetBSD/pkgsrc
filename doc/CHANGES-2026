@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9134 2026/12/15 19:00:37 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9135 2026/12/15 19:38:59 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13453,3 +13453,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/appstream to 1.2.3nb1 [wiz 2026-12-15]
 	Updated security/p5-CryptX to 0.092 [wiz 2026-12-15]
 	Updated devel/p5-Error to 0.17032 [wiz 2026-12-15]
+	Updated devel/p5-Clone to 0.52 [wiz 2026-12-15]
