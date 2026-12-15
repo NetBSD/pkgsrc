@@ -1,0 +1,12 @@
+Petname generates human-readable random names, such as "unified-platypus".
+They are useful for naming large numbers of resources, like servers or
+services, when the names should be easy to remember and to communicate
+unambiguously.
+
+It comes with small, medium, and large English word lists, as well as
+Turkish and Luxembourgish ones, and can also use custom word lists. Names
+can be alliterative, and can be generated in bulk or as a continuous
+stream.
+
+This is a Rust implementation of Dustin Kirkland's petname, and is mostly
+compatible with the original on the command line.

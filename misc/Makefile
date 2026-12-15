@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.705 2026/12/07 18:40:10 adam Exp $
+# $NetBSD: Makefile,v 1.706 2026/12/15 06:06:25 kim Exp $
 #
 
 COMMENT=	Miscellaneous utilities
@@ -374,6 +374,7 @@ SUBDIR+=	ruby-typed-array
 SUBDIR+=	ruby-uniform_notifier
 SUBDIR+=	ruby-windows_error
 SUBDIR+=	rust-kanban
+SUBDIR+=	rust-petname
 SUBDIR+=	s6-portable-utils
 SUBDIR+=	sch
 SUBDIR+=	sci
