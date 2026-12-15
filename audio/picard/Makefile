@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.56 2026/12/15 10:34:01 wiz Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/15 11:54:40 wiz Exp $
 
 DISTNAME=	picard-3.0.6
 CATEGORIES=	audio python
@@ -17,7 +17,7 @@ DEPENDS+=	${PYPKGPREFIX}-discid>=1.0:../../audio/py-discid
 DEPENDS+=	${PYPKGPREFIX}-fasteners>=0.14:../../devel/py-fasteners
 DEPENDS+=	${PYPKGPREFIX}-markdown>=3.2:../../textproc/py-markdown
 DEPENDS+=	${PYPKGPREFIX}-mutagen>=1.37:../../audio/py-mutagen
-DEPENDS+=	${PYPKGPREFIX}-qt6>=0:../../x11/py-qt5
+DEPENDS+=	${PYPKGPREFIX}-qt6>=0:../../x11/py-qt6
 DEPENDS+=	${PYPKGPREFIX}-yaml>=5.1:../../textproc/py-yaml
 
 .include "../../mk/bsd.prefs.mk"
