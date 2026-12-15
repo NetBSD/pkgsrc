@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9121 2026/12/15 15:05:12 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9122 2026/12/15 15:10:23 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13440,3 +13440,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-pdf to 7.4.0 [wiz 2026-12-15]
 	Updated print/py-pspdfutils to 3.3.18 [wiz 2026-12-15]
 	Updated devel/gopls to 0.25.0 [wiz 2026-12-15]
+	Updated graphics/geeqie to 3.6 [wiz 2026-12-15]
