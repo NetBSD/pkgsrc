@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.26 2026/12/07 12:20:09 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/15 10:46:12 adam Exp $
 
-DISTNAME=	eyed3-0.9.10
+DISTNAME=	eyed3-0.9.11
 PKGNAME=	${DISTNAME:S/d3/D3/}
 CATEGORIES=	audio python
 MASTER_SITES=	${MASTER_SITE_PYPI:=e/eyed3/}

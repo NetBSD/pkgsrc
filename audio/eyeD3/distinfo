@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2026/12/07 12:20:09 adam Exp $
+$NetBSD: distinfo,v 1.13 2026/12/15 10:46:12 adam Exp $
 
-BLAKE2s (eyed3-0.9.10.tar.gz) = 9aaafdc8f522a1fc743e25b86dd1fcc31189c4952f9e9763243de7f38ea886cd
-SHA512 (eyed3-0.9.10.tar.gz) = 2fd4ea473f7d0d48d9a09dc919d876e4ad85e956bd29e0aefba0399a706d8e4366e84b02ef3584db36c4dd9a1ef8198e81746ad8e8cb88315ffa3b553ad37fcd
-Size (eyed3-0.9.10.tar.gz) = 220727 bytes
+BLAKE2s (eyed3-0.9.11.tar.gz) = 16bd9379a6fd11e19a41bf4eea1e1fbc1bbb5954b72a65c74351a8b034d3318f
+SHA512 (eyed3-0.9.11.tar.gz) = 9e1644e81a90ac279220c6dede05a085b14e76e07f7e8be940cd58d3739e00d38827474bca266ba989808a9805b0521a49d3dd6f0e4c5c2a562107f6fb4f55b0
+Size (eyed3-0.9.11.tar.gz) = 226396 bytes
