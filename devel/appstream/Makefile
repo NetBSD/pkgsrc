@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.42 2026/11/17 09:24:51 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/15 18:35:15 wiz Exp $
 
 DISTNAME=	appstream-1.2.3
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ximion/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -31,10 +32,7 @@ MAKE_ENV+=	DYLD_LIBRARY_PATH=${WRKSRC}/output/src
 PKGCONFIG_OVERRIDE+=		output/meson-private/appstream.pc
 PKGCONFIG_OVERRIDE_STAGE=	post-configure
 
-.include "../../devel/wayland/platform.mk"
-.if !empty(PLATFORM_SUPPORTS_WAYLAND:Myes)
-.include "../../devel/wayland/buildlink3.mk"
-.endif
+.include "options.mk"
 
 .include "../../archivers/zstd/buildlink3.mk"
 .include "../../devel/glib2/buildlink3.mk"
