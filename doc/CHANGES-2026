@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9113 2026/12/15 14:22:42 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9114 2026/12/15 14:29:20 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13432,3 +13432,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/rhash to 1.4.7nb1 [wiz 2026-12-15]
 	Updated devel/py-uv-build to 0.13.15 [wiz 2026-12-15]
 	Updated devel/py-uv to 0.13.15 [wiz 2026-12-15]
+	Updated time/py-icalendar to 7.3.3 [wiz 2026-12-15]
