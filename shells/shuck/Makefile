@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.9 2026/11/30 07:36:37 drixter Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/15 13:28:58 drixter Exp $
 
-DISTNAME=	shuck-0.2.12
+DISTNAME=	shuck-0.2.13
 CATEGORIES=	shells
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ewhauser/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
 
-MAINTAINER=	pkgsrc-users@NetBSD.org
+MAINTAINER=	drixter@e-utp.net
 HOMEPAGE=	https://github.com/ewhauser/shuck/
 COMMENT=	Lightning fast shell linter/formatter/LSP server
 LICENSE=	mit

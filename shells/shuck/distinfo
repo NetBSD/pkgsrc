@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.9 2026/11/30 07:36:37 drixter Exp $
+$NetBSD: distinfo,v 1.10 2026/12/15 13:28:58 drixter Exp $
 
 BLAKE2s (addr2line-0.25.1.crate) = cc5c422ec48ccef5c2c46379d2f600644609490afafea5020f2020815d1146e6
 SHA512 (addr2line-0.25.1.crate) = c400f3b6ccaff8a1c0d7d82c708a1784b8fd5ba64b6e420e85819d59b1cadb55fa59c852925093b921469f272d1d5140cf12f013ae75d1e1bc85021097df8fc2
@@ -546,9 +546,9 @@ Size (serde_core-1.0.228.crate) = 63111 bytes
 BLAKE2s (serde_derive-1.0.228.crate) = 96ba1b9a1d86ef1d6189da828e4acb22c58e4c75bb851d67131f2b85dd11d75c
 SHA512 (serde_derive-1.0.228.crate) = 8bfdfeee10ee7ef0670972aa963ef63b13e8eb2c8a09b9e0b717f92551aa89b3dd2a0dcbae6ccf20a1caece07e6adb18f0db56fdac020e4e0281b0d24e376003
 Size (serde_derive-1.0.228.crate) = 59605 bytes
-BLAKE2s (serde_json-1.0.151.crate) = 8ed04b70efc031ac05e760d79978ae9c36217de0676915d661908c77933a4c48
-SHA512 (serde_json-1.0.151.crate) = 351407187b98416a57d4d9b380cfdfd28acb10af0b3e9b9eaac3a4810ed4b58bc3572d97dc7cb4a45b0284466787ca82952ca6659fb37fb23afac40da0d4f315
-Size (serde_json-1.0.151.crate) = 156556 bytes
+BLAKE2s (serde_json-1.0.157.crate) = bba5d18b64f3f2b5f6b77607ed2320b923c2993d43a1db26f339e5c27967aa0d
+SHA512 (serde_json-1.0.157.crate) = dea36b8ff8de35323a718982b5b4d309705edc46e16fa40066a940a902ab960ceba813f57ff524af5ddc216adb447672aae0f504b29c2f1663d084bebadc6c21
+Size (serde_json-1.0.157.crate) = 160492 bytes
 BLAKE2s (serde_repr-0.1.20.crate) = 9a262c1ccdd7b793a194b32fb77405e7f7a7b34f8027fba61086752596bc5bc2
 SHA512 (serde_repr-0.1.20.crate) = 0b47cacfd34f914acd48f443b62247667565b12f2a5bd5b80f6474074e08bb7a3bc85b8711bb3d45e17003c181f3366da6669382cfed6276cfa88b6ea55c3e68
 Size (serde_repr-0.1.20.crate) = 12627 bytes
@@ -570,9 +570,9 @@ Size (sharded-slab-0.1.7.crate) = 58227 bytes
 BLAKE2s (shlex-1.3.0.crate) = 00a54f2882a7a2c2170fca55bd1acd51eea79f115f972ce143b5f4c9c974ee43
 SHA512 (shlex-1.3.0.crate) = 5c8cedbe666a14b8a0874defb9208146ce64579cde52ed483e4a794cac5dde6a24bf8d684404edff582f842e1fd4fa3fbeddbe074f191e4ec4aa517aa456fe8a
 Size (shlex-1.3.0.crate) = 18713 bytes
-BLAKE2s (shuck-0.2.12.tar.gz) = b17680335e88e82ec4b329b1720688e0fe566fb525a5aa3ea91125d3ffcec217
-SHA512 (shuck-0.2.12.tar.gz) = c9474106cdccf3ed4c7e535c8cecdab469527ae3c5911453f5e3321eb6abcc4d16e4e4bc438a976c15f8cd9449e819f4aaab4e288e8db724b147ba70c41f8007
-Size (shuck-0.2.12.tar.gz) = 3471297 bytes
+BLAKE2s (shuck-0.2.13.tar.gz) = dab6383e37ef51808fe7d5c5896386ef8e7be4d86fec78e585717ba25ea892d7
+SHA512 (shuck-0.2.13.tar.gz) = bea78d0ab28448cb64e4efb5a33f2403024385a7c8a9f0fe60396bc12e4873a5cbe86ccc7a96eb5603e6a2d2e51fb1c5a2c600736d27c701300860e7aa1bcb45
+Size (shuck-0.2.13.tar.gz) = 3477903 bytes
 BLAKE2s (similar-2.7.0.crate) = cbcc450d798ccb4a8000a81702e71e2c6542770e5933810ac5831548bc696020
 SHA512 (similar-2.7.0.crate) = 4a2559d2e47e7747eb2bde0f02a0e652ff0e116d1d3c3756dd86fd48f114e2b42157b860165e5cc29c2123cf19c64ebd17f023aaa05950de03ab5752562206b3
 Size (similar-2.7.0.crate) = 53928 bytes

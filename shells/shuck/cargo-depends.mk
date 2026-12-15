@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.4 2026/11/30 07:36:37 drixter Exp $
+# $NetBSD: cargo-depends.mk,v 1.5 2026/12/15 13:28:58 drixter Exp $
 
 CARGO_CRATE_DEPENDS+=	addr2line-0.25.1
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
@@ -182,7 +182,7 @@ CARGO_CRATE_DEPENDS+=	semver-1.0.28
 CARGO_CRATE_DEPENDS+=	serde-1.0.228
 CARGO_CRATE_DEPENDS+=	serde_core-1.0.228
 CARGO_CRATE_DEPENDS+=	serde_derive-1.0.228
-CARGO_CRATE_DEPENDS+=	serde_json-1.0.151
+CARGO_CRATE_DEPENDS+=	serde_json-1.0.157
 CARGO_CRATE_DEPENDS+=	serde_repr-0.1.20
 CARGO_CRATE_DEPENDS+=	serde_spanned-0.6.9
 CARGO_CRATE_DEPENDS+=	serde_yaml-0.9.34+deprecated
