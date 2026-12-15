@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.26 2026/10/04 05:38:49 wiz Exp $
+$NetBSD: distinfo,v 1.27 2026/12/15 19:38:11 wiz Exp $
 
-BLAKE2s (Clone-0.51.tar.gz) = 0144831b034695cc20d818423724043d6018274722ff598ae002d562ff456daf
-SHA512 (Clone-0.51.tar.gz) = 6d0366f2ec22074a84f9ee81d17156b0e5e9e17e23f9d6a47e1eaeb15e587ffc26053d69d6661979f51f9bf387ade4c38c2365c84d234cbf1af468d6bd94ccd2
-Size (Clone-0.51.tar.gz) = 194584 bytes
+BLAKE2s (Clone-0.52.tar.gz) = aad33d2084e115fe2b81cdbb3e9d9dbd26f42ac079208a0a54316e29ef4f9f01
+SHA512 (Clone-0.52.tar.gz) = a9602b208241ad428ff16478a22ace57f5ee0fe3b21cf1ceb7c76ac4ef6dafaad6cbdf826c6ca991c06867e39c847b53971a9cabd7f483345e1a451c35b5fde4
+Size (Clone-0.52.tar.gz) = 216093 bytes
