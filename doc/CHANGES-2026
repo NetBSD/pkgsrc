@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9140 2026/12/15 21:48:14 bsiegert Exp $
+$NetBSD: CHANGES-2026,v 1.9141 2026/12/15 22:13:36 vins Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13459,3 +13459,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added devel/qlot version 1.8.7 [ktnb 2026-12-15]
 	Updated www/anubis to 1.29.0 [bsiegert 2026-12-15]
 	Updated textproc/nuspell to 5.1.9 [bsiegert 2026-12-15]
+	Updated sysutils/bsdfetch to 1.1.3 [vins 2026-12-15]
