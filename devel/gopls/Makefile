@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.130 2026/12/09 08:36:18 bsiegert Exp $
+# $NetBSD: Makefile,v 1.131 2026/12/15 15:05:04 wiz Exp $
 #
 # Release notes:
 # https://github.com/golang/tools/releases
 
-DISTNAME=	gopls-0.24.0
-PKGREVISION=	3
+DISTNAME=	gopls-0.25.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=golang/}
 GITHUB_PROJECT=	tools
