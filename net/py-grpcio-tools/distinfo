@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.89 2026/12/07 16:32:40 adam Exp $
+$NetBSD: distinfo,v 1.90 2026/12/15 10:47:10 adam Exp $
 
-BLAKE2s (grpcio_tools-1.86.0.tar.gz) = ac05333387a53872240b5fe18cfd320b9fe86c7ce9dce6a7584fb6f4a0e5a5c1
-SHA512 (grpcio_tools-1.86.0.tar.gz) = 814565de5c83b97dce10f0ff0c5afc01245488e38c2380c1b359a8cff4484e4a705540fb79aafb880870adc4e0b0f52b3da714890b460c49b81be732f60add88
-Size (grpcio_tools-1.86.0.tar.gz) = 6582957 bytes
+BLAKE2s (grpcio_tools-1.86.1.tar.gz) = 016f62ddeb743979e351a961e10d2d665ab43dbe04654fe88c2c28ee66b89415
+SHA512 (grpcio_tools-1.86.1.tar.gz) = 699177ff443408ea194f9ada02c13897869eeeff62a0d0db54033f3b33aed1a86d04d0de6974d54b1cf03261b554cc441e522767d1a9638ac6e779b8999e6d0f
+Size (grpcio_tools-1.86.1.tar.gz) = 6652780 bytes
 SHA1 (patch-setup.py) = aa2998fcf6a2f8b865503b690347827a23fc7b62
