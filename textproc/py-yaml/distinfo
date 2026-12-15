@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.24 2026/11/22 20:44:09 wiz Exp $
+$NetBSD: distinfo,v 1.25 2026/12/15 10:50:56 adam Exp $
 
-BLAKE2s (pyyaml-6.0.4.tar.gz) = 50ad49fbe6b519fe7be9e820d685356b245cd23bf9c31a60c49e8b1ab2d62150
-SHA512 (pyyaml-6.0.4.tar.gz) = 4fc671c8e952cc5d5bb08c3123bdeca035417c30a3bdb5b8f945d6bd48029d50ddaa48d8ff1d87307a461fc706ffe0cccc048093b65c9398fd2f5ffefee9b708
-Size (pyyaml-6.0.4.tar.gz) = 136336 bytes
+BLAKE2s (pyyaml-6.0.5.tar.gz) = 8f72704252d7229f215be1a74e2687d6f26ba3a3fa8a053c68851be70146afa0
+SHA512 (pyyaml-6.0.5.tar.gz) = b8e95c16aa8071e7a8da139835b6ea4b16bff9ed2f6134b6b959435699f2e198354c37645da18616c15719b3c96542e3aa367958f02c278e80ef4a8de1c884bc
+Size (pyyaml-6.0.5.tar.gz) = 139350 bytes
