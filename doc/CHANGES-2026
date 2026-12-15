@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9098 2026/12/15 11:22:43 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9099 2026/12/15 11:41:00 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13415,3 +13415,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/cargo-nextest to 0.9.154 [adam 2026-12-15]
 	Updated misc/rhash to 1.4.7 [adam 2026-12-15]
 	Updated security/vulnx to 2.1.2 [drixter 2026-12-15]
+	Updated lang/perl5 to 5.44.0nb5 [wiz 2026-12-15]
