@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.55 2026/12/11 13:36:52 adam Exp $
+$NetBSD: distinfo,v 1.56 2026/12/15 14:22:17 wiz Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -720,9 +720,9 @@ Size (utf8parse-0.2.2.crate) = 13499 bytes
 BLAKE2s (uuid-1.29.0.crate) = a63448f3439e125bc935b2db4c1b078eb031ae9d7bef12f42536d8af416606ca
 SHA512 (uuid-1.29.0.crate) = d94be3ce976c494bbc1e4fe6fe559f92213d3c3738b4300c588882c7ea461a8cdcdf943cbf60ed29e2f0c458fc1ac8407b9045c27acaebad41c7485968188192
 Size (uuid-1.29.0.crate) = 67939 bytes
-BLAKE2s (uv_build-0.13.14.tar.gz) = 34759ae4fdf0a5b9a5f5345dcfc85366359655f9a96f88403206bf00bf338019
-SHA512 (uv_build-0.13.14.tar.gz) = 27bbf52de061bf9550e395bd85e69f39b0c0886065a6e224920f12cb40b1c4d43a4fa62f4b9069380a457c65fc704b8c3207dc3db8ce45b374f72d1beaf2bb0e
-Size (uv_build-0.13.14.tar.gz) = 481999 bytes
+BLAKE2s (uv_build-0.13.15.tar.gz) = 60778a944b79af8b8ca1a9414b33ee9adc7872029d94e43261d10a6631463da1
+SHA512 (uv_build-0.13.15.tar.gz) = aac8d58c8353bbfa1400e21d48d7a29d4214b4e666951992c9b05d56b593a62b42641709acfb765f30fe30cf06fe2025d4a56f0697c638612dcff51079d857cf
+Size (uv_build-0.13.15.tar.gz) = 481977 bytes
 BLAKE2s (valuable-0.1.1.crate) = df7602da20aa0212438759173532cf82c56ba05307e036b22bfddb318e2f82b7
 SHA512 (valuable-0.1.1.crate) = d8a4bffdc8a166d1ee11b87dd91cd68e5c898916b14db7039ad2faaad34f4bfef76f3fc3d17d6e7bf05e495778f7c9d5223fbf45331bd114f93fb6ec950eadbf
 Size (valuable-0.1.1.crate) = 28679 bytes
