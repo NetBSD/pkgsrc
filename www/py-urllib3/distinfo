@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.59 2026/09/22 11:41:35 adam Exp $
+$NetBSD: distinfo,v 1.60 2026/12/15 10:58:08 adam Exp $
 
-BLAKE2s (urllib3-2.8.0.tar.gz) = a800cb95f60aa6137d6b1374259da639ec0abecb0ea018bc09f7f60c8472089a
-SHA512 (urllib3-2.8.0.tar.gz) = 3104f0b89b9d7421b0b13ff34c9e68a315772f2e1271c8b02da516b7dc4108676e632145ab9b390c3d9033019253f36a48ca44c5b89269058eebb0d21f472383
-Size (urllib3-2.8.0.tar.gz) = 458972 bytes
+BLAKE2s (urllib3-2.8.1.tar.gz) = 290a236c5a07df106a1c39ee0133dedddf67cc69c3908c6715cc75f7f9aea7e5
+SHA512 (urllib3-2.8.1.tar.gz) = 9c89af41d908f60023ca6c9fcf47e75e4f0e1dc7dec0a77d2c2bec89418c2af3bc3cbb94d171bb38c3f26480dd39bd1f6f91872464e624411c05bfaa213df1a6
+Size (urllib3-2.8.1.tar.gz) = 538743 bytes
