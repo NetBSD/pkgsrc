@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.19 2026/11/08 13:19:32 gdt Exp $
+@comment $NetBSD: PLIST,v 1.20 2026/12/15 15:10:16 wiz Exp $
 bin/geeqie
 lib/geeqie/downsize
 lib/geeqie/geeqie-camera-import
@@ -35,7 +35,6 @@ share/geeqie/applications/org.geeqie.resize-image.desktop
 share/geeqie/applications/org.geeqie.rotate.desktop
 share/geeqie/applications/org.geeqie.symlink.desktop
 share/geeqie/applications/org.geeqie.tethered-photography.desktop
-share/geeqie/applications/org.geeqie.video-player.desktop
 share/geeqie/org.geeqie.template.desktop
 share/icons/hicolor/scalable/apps/geeqie.svg
 share/icons/hicolor/scalable/apps/org.geeqie.Geeqie.svg

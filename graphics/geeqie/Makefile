@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.181 2026/12/15 11:47:40 adam Exp $
+# $NetBSD: Makefile,v 1.182 2026/12/15 15:10:16 wiz Exp $
 
-DISTNAME=	geeqie-3.4
-PKGREVISION=	2
+DISTNAME=	geeqie-3.6
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=BestImageViewer/}
 EXTRACT_SUFX=	.tar.xz
@@ -36,9 +35,10 @@ MESON_ARGS+=	--localedir='${PKGLOCALEDIR}/locale'
 
 INSTALLATION_DIRS=	${PKGMANDIR}/man1
 
-# test status as of 3.3
-# Ok:                1045
-# Fail:              1
+# test status as of 3.6
+# Ok:                1267
+# Fail:              2
+# Skipped:           1
 
 .include "../../mk/bsd.fast.prefs.mk"
 
@@ -50,6 +50,7 @@ post-install:
 .include "options.mk"
 
 .include "../../devel/meson/build.mk"
+.include "../../lang/python/tool.mk"
 .include "../../graphics/exiv2/buildlink3.mk"
 .include "../../graphics/hicolor-icon-theme/buildlink3.mk"
 .include "../../graphics/lcms2/buildlink3.mk"
