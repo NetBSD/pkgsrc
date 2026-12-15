@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.28 2026/12/15 14:05:58 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/15 16:13:22 adam Exp $
 
 DISTNAME=	rhash-1.4.7
 PKGREVISION=	1
@@ -51,7 +51,11 @@ CONF_FILES+=	${PREFIX}/share/examples/rhash/rhashrc ${PKG_SYSCONFDIR}/rhashrc
 post-install:
 	${INSTALL_DATA} ${WRKSRC}/dist/rhashrc.sample \
 		${DESTDIR}${PREFIX}/share/examples/rhash/rhashrc
-	${LN} -s librhash.so.${PKGVERSION_NOREV} ${DESTDIR}${PREFIX}/lib/librhash.so
+.if ${OPSYS} == "Darwin"
+	${LN} -s librhash.${PKGVERSION_NOREV}.${SHLIB_EXT} ${DESTDIR}${PREFIX}/lib/librhash.${SHLIB_EXT}
+.else
+	${LN} -s librhash.${SHLIB_EXT}.${PKGVERSION_NOREV} ${DESTDIR}${PREFIX}/lib/librhash.${SHLIB_EXT}
+.endif
 
 .include "../../devel/gettext-lib/buildlink3.mk"
 .include "../../security/openssl/buildlink3.mk"
