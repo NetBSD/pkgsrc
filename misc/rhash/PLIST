@@ -1,7 +1,8 @@
-@comment $NetBSD: PLIST,v 1.6 2026/12/15 11:06:40 adam Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/15 14:05:58 wiz Exp $
 bin/rhash
 include/rhash.h
 include/rhash_torrent.h
+lib/librhash.so
 lib/librhash.so.1
 lib/librhash.so.1.4.7
 lib/pkgconfig/librhash.pc

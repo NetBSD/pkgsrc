@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.27 2026/12/15 11:06:40 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/15 14:05:58 wiz Exp $
 
 DISTNAME=	rhash-1.4.7
+PKGREVISION=	1
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rhash/}
 GITHUB_PROJECT=	RHash
@@ -50,6 +51,7 @@ CONF_FILES+=	${PREFIX}/share/examples/rhash/rhashrc ${PKG_SYSCONFDIR}/rhashrc
 post-install:
 	${INSTALL_DATA} ${WRKSRC}/dist/rhashrc.sample \
 		${DESTDIR}${PREFIX}/share/examples/rhash/rhashrc
+	${LN} -s librhash.so.${PKGVERSION_NOREV} ${DESTDIR}${PREFIX}/lib/librhash.so
 
 .include "../../devel/gettext-lib/buildlink3.mk"
 .include "../../security/openssl/buildlink3.mk"
