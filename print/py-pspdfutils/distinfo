@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.21 2026/09/08 13:30:00 adam Exp $
+$NetBSD: distinfo,v 1.22 2026/12/15 15:00:20 wiz Exp $
 
-BLAKE2s (psutils-3.3.17.tar.gz) = f4b483db8b46020e09b3e23dc8bee2205bffdcb5f31bf3028bb324b3a328a457
-SHA512 (psutils-3.3.17.tar.gz) = ec0cb57120ac2099109a3a957cf90a9331206471d55f14172e20aad2168550ea7815a8a28ccc071ae61d824340e54c6033ce2d12dedb41771972c534c34ed157
-Size (psutils-3.3.17.tar.gz) = 1255066 bytes
+BLAKE2s (psutils-3.3.18.tar.gz) = db04ffc9d8cc14c292e08866d1719d64916f215af6777e2ffa8fd205702e1900
+SHA512 (psutils-3.3.18.tar.gz) = bc26b9da6875b2a69a4d06ed41862dc303604be5d556c2d219499d386c5f889d8149e7d2a3ac657f9e993a5fd9433fa493343ac9b752ee41fb7a779946931709
+Size (psutils-3.3.18.tar.gz) = 1254570 bytes
