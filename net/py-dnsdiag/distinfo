@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/08/13 07:26:59 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/15 12:41:21 adam Exp $
 
-BLAKE2s (dnsdiag-2.9.4.tar.gz) = 66f1ec777b49e476aed0ace1c0f1b90952f2acf876621ecd1941230b0af2ef0f
-SHA512 (dnsdiag-2.9.4.tar.gz) = 2d265a45beef45b0cb7d1b5273a1961380d62a61bc76698e1f35af4389f649a104230aa6367b8872506324be3a87a3b06791b32e623b0b0213813824b4f922c6
-Size (dnsdiag-2.9.4.tar.gz) = 51230 bytes
+BLAKE2s (dnsdiag-2.10.1.tar.gz) = 092dc50e643a8bd93d8ae5967c91e3c2328dbcd1a5c0c5cf237bfc5e2dd5dbdf
+SHA512 (dnsdiag-2.10.1.tar.gz) = 1a520b3230c47ccd6f14c10cef9d9551cdf4dc88c9ee62c6aa3fa1ba195e47fb6739ea66ce316e3b9dc18ed1d88a4aba9056b9b114fcb526f39c83ec1062e7cf
+Size (dnsdiag-2.10.1.tar.gz) = 61637 bytes
