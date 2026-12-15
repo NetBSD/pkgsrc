@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.73 2026/12/06 15:16:36 wiz Exp $
+$NetBSD: distinfo,v 1.74 2026/12/15 13:44:55 wiz Exp $
 
-BLAKE2s (filelock-4.3.3.tar.gz) = fbef30cbac494d6a7ede5558af36289b1c517cd5ef94a32e1b041cbb555ad4a8
-SHA512 (filelock-4.3.3.tar.gz) = 1c02343bd631fa442ae270f0d9319853edda20fb7f6b2f87c4ccef4311b60ffe8291346705868b808cef66d06d060cc4640367f7698e200f78739bf4ef833ad2
-Size (filelock-4.3.3.tar.gz) = 746439 bytes
+BLAKE2s (filelock-4.6.1.tar.gz) = d45bf5420dcc18e1e389e66d01a52e5963011fcfce9345d26fe67eee58a02a09
+SHA512 (filelock-4.6.1.tar.gz) = b6039160cf421c7af0e5fadf0720aa949ceb97261b14f6d2b1d7751621c59c7b4262e3ba4a9bd142e64eaacbef5dafc36aefc495886e310fd8edd019d91ce862
+Size (filelock-4.6.1.tar.gz) = 771746 bytes
