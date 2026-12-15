@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.35 2026/08/26 10:19:05 adam Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/15 11:49:47 wiz Exp $
 
 DISTNAME=	re2-${GITHUB_TAG:S/-//g}
-PKGREVISION=	3
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=google/}
-GITHUB_TAG=	2025-11-05
+GITHUB_TAG=	2026-12-08
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://github.com/google/re2
