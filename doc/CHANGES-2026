@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9094 2026/12/15 10:34:11 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9095 2026/12/15 10:47:47 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13404,3 +13404,9 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-ExtUtils-MakeMaker-CPANfile to 0.09nb9 [wiz 2026-12-15]
 	Updated graphics/libsquish to 1.15.2nb1 [wiz 2026-12-15]
 	Updated audio/picard to 3.0.6 [wiz 2026-12-15]
+	Updated audio/eyeD3 to 0.9.11 [adam 2026-12-15]
+	Updated net/grpc to 1.86.1 [adam 2026-12-15]
+	Updated net/py-grpcio to 1.86.1 [adam 2026-12-15]
+	Updated net/py-grpcio-status to 1.86.1 [adam 2026-12-15]
+	Updated net/py-grpcio-testing to 1.86.1 [adam 2026-12-15]
+	Updated net/py-grpcio-tools to 1.86.1 [adam 2026-12-15]
