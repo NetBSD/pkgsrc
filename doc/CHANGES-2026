@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9137 2026/12/15 20:14:43 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9138 2026/12/15 21:14:30 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13456,3 +13456,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-Clone to 0.52 [wiz 2026-12-15]
 	Updated www/chromium to 159.0.8154.58 [kikadf 2026-12-15]
 	Updated security/ap-modsecurity2 to 2.9.16 [drixter 2026-12-15]
+	Added devel/qlot version 1.8.7 [ktnb 2026-12-15]
