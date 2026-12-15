@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.65 2026/12/06 15:18:31 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/15 14:31:43 wiz Exp $
 
-DISTNAME=	google_api_core-2.45.0
+DISTNAME=	google_api_core-2.46.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=g/google-api-core/}
@@ -29,7 +29,7 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-test-mock-[0-9]*:../../devel/py-test-mock
 USE_LANGUAGES=	# none
 
 # as of 2.45.0
-# 1955 passed, 90 skipped
+# 1949 passed, 90 skipped
 #
 # pytest-asyncio emits a PytestDeprecationWarning when
 # asyncio_default_fixture_loop_scope is unset; pyproject.toml

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.60 2026/12/06 15:18:31 wiz Exp $
+$NetBSD: distinfo,v 1.61 2026/12/15 14:31:43 wiz Exp $
 
-BLAKE2s (google_api_core-2.45.0.tar.gz) = 7b4ecfbe13dae7bc534dddcc6f917322e25356b92a68a104aa4c11c9d8937215
-SHA512 (google_api_core-2.45.0.tar.gz) = 18c3b8778855e8a97a0f073e962d060c4418419529dbda8f57771528fdc4e74fac62918493baf72f6298bfea097590e4f2a90c711b4a5a95d74dada938c925a3
-Size (google_api_core-2.45.0.tar.gz) = 317649 bytes
+BLAKE2s (google_api_core-2.46.1.tar.gz) = 69018ecdce58d6cf1a6010236175911302640c09e07651dc82798eaed846b759
+SHA512 (google_api_core-2.46.1.tar.gz) = 41a95ba8db664ff36bc5c8b54d4625aacf01ae18f583a840bb4fbced0ef9d219dd2aec304b9670d6f9ccc1d49e1d16084a9b5cf72ac99be98ccd10019a311d0c
+Size (google_api_core-2.46.1.tar.gz) = 315811 bytes
