@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4754 2026/12/11 16:20:35 manu Exp $
+# $NetBSD: Makefile,v 1.4755 2026/12/15 12:56:10 wiz Exp $
 #
 
 COMMENT=	Development utilities
@@ -3155,6 +3155,7 @@ SUBDIR+=	py-ruff
 SUBDIR+=	py-ruff-lsp
 SUBDIR+=	py-sarge
 SUBDIR+=	py-sbom
+SUBDIR+=	py-sbom-backend
 SUBDIR+=	py-scard
 SUBDIR+=	py-scikit-build
 SUBDIR+=	py-scikit-build-core
