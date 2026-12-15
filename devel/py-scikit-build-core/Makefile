@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.31 2026/12/01 17:40:25 joerg Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/15 12:36:30 wiz Exp $
 
-DISTNAME=	scikit_build_core-1.1.2
+DISTNAME=	scikit_build_core-1.2.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=s/scikit-build-core/}
@@ -32,8 +32,8 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-wheel>=0.40:../../devel/py-wheel
 # only needed for tests
 USE_LANGUAGES=	c c++
 
-# as of 1.1.1
-# 15 failed, 1141 passed, 93 skipped, 18 warnings
+# as of 1.2.0
+# 15 failed, 1282 passed, 92 skipped, 18 warnings
 .if make(test)
 ALLOW_NETWORK_ACCESS=	yes
 .endif
