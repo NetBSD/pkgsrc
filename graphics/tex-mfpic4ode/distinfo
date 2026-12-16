@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:47:05 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 22:57:31 markd Exp $
 
-BLAKE2s (tex-mfpic4ode-17745/mfpic4ode.tar.xz) = b0c19aaa1be7f382b945a4e4877503bfdad9648a8882ec3f02c04b9868ed5064
-SHA512 (tex-mfpic4ode-17745/mfpic4ode.tar.xz) = 6a1f497c713827f6fef38f8ad0f6b8729d4e3cc6be040034b29e2b5bd9bf5a60a2a4e43facf00f2ed11ab683c12da3ce4270bdde3ef31e61fe792a8024ea54be
-Size (tex-mfpic4ode-17745/mfpic4ode.tar.xz) = 2388 bytes
+BLAKE2s (mfpic4ode.r79618.tar.xz) = 21b8d8382e147fb3c4bd80ba9de77fe27a03ab3dfc7d6a9f7538280f80a341c6
+SHA512 (mfpic4ode.r79618.tar.xz) = c175c40a328444d6de99c713af6a48fcd3301acb2276035789b3c9b1e7b9ca9cb401c71026eea85c0549fc264273206b2234627618c565ba6d1a1a6aba10b20d
+Size (mfpic4ode.r79618.tar.xz) = 2348 bytes
