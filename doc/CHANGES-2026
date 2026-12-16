@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9142 2026/12/16 00:26:01 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9143 2026/12/16 00:33:10 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13461,3 +13461,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/nuspell to 5.1.9 [bsiegert 2026-12-15]
 	Updated sysutils/bsdfetch to 1.1.3 [vins 2026-12-15]
 	Updated geography/proj to 9.9.1 [gdt 2026-12-16]
+	Updated geography/proj-data to 1.26 [gdt 2026-12-16]
