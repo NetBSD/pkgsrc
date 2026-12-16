@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.24 2026/12/02 10:10:54 adam Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/16 07:07:22 adam Exp $
 
-DISTNAME=	wcmatch-13.0
+DISTNAME=	wcmatch-13.0.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=w/wcmatch/}
@@ -11,7 +11,7 @@ COMMENT=	Wildcard/glob file name matcher
 LICENSE=	mit
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=0.21.1:../../devel/py-hatchling
-DEPENDS+=	${PYPKGPREFIX}-bracex>=3.2.3:../../textproc/py-bracex
+DEPENDS+=	${PYPKGPREFIX}-bracex>=3.3:../../textproc/py-bracex
 
 USE_LANGUAGES=	# none
 

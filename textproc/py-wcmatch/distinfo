@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2026/12/02 10:10:54 adam Exp $
+$NetBSD: distinfo,v 1.23 2026/12/16 07:07:22 adam Exp $
 
-BLAKE2s (wcmatch-13.0.tar.gz) = fe7065cd00833bd3a3bfa3433a2236c987dd794359eef642215ba6d6e6796379
-SHA512 (wcmatch-13.0.tar.gz) = e874166f2f81af4df7898d8be5331970c3b74a20085be78cf9cadea1a608affd43723e5fb9d15b69d30dd592e41770db37c327d1a1bcf35bc75bab255a33cba2
-Size (wcmatch-13.0.tar.gz) = 189360 bytes
+BLAKE2s (wcmatch-13.0.1.tar.gz) = 7ed9dc610cbf9844327768bbb8596ace0943ec01824e07bdf0d4cc55127b8acd
+SHA512 (wcmatch-13.0.1.tar.gz) = 1383dbc591a809c19bad8cf31cf919b117248bd3a5ae63683269b1f7f32afae68ab22002f8bd24451d8b34cc91579f6ac026c46900c3f479bd0492dcaa8d69fc
+Size (wcmatch-13.0.1.tar.gz) = 199445 bytes
