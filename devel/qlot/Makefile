@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1 2026/12/15 21:13:59 ktnb Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/16 20:41:35 ktnb Exp $
 
 ALEXANDRIA_DATE=		2026-11-29
 BABEL_DATE=			2026-01-01
@@ -175,6 +175,8 @@ USE_TOOLS=	pax
 
 QLOT_DIR=	${PREFIX}/share/qlot
 BUNDLE=		${WRKSRC}/.bundle-libs
+
+NOT_FOR_PLATFORM+=	*-*-i386
 
 MKPIE_SUPPORTED=	no
 CHECK_RELRO_SKIP+=	bin/qlot share/qlot
