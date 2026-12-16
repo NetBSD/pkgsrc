@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:14:13 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/16 22:27:32 markd Exp $
 
-BLAKE2s (tex-onlyamsmath-42927/onlyamsmath.doc.tar.xz) = bc9f1bb52cd54bfeb9c92a55a531595024c31b19bccd78065ec4ceea0c3fab80
-SHA512 (tex-onlyamsmath-42927/onlyamsmath.doc.tar.xz) = cf7439999ccf44698c0ee931fbd84f01a6bbf7a5d29655e6b6dcf71802812b4f4c64ef4afabe3f65c17ae454a86b83f91f1f2858231bc69d1443045c1c9b4cbc
-Size (tex-onlyamsmath-42927/onlyamsmath.doc.tar.xz) = 215088 bytes
+BLAKE2s (onlyamsmath.doc.r79618.tar.xz) = 9c7e54cc2a7a5af329d20e205b2c99b4f4d66d20ea5f890265dff979338254dc
+SHA512 (onlyamsmath.doc.r79618.tar.xz) = cfecf0c636b0ec5d952d859905aaf371da5269f394e0100eecc0f6d4213707bf9740f286559719951943e1801284adefd9a1895706bdfb704c5761854f91d8a9
+Size (onlyamsmath.doc.r79618.tar.xz) = 215084 bytes

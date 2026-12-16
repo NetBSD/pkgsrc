@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:13 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 22:27:32 markd Exp $
 
-BLAKE2s (tex-oinuit-28668/oinuit.doc.tar.xz) = 62f0061701b495852bf73f50958452df2de2df1f92b35c7a40902e16af5032d3
-SHA512 (tex-oinuit-28668/oinuit.doc.tar.xz) = 021e4d1e87c15f35e7be6de17ebe200af34b055ff75b6b207a07cce8754fd6543d4c6e149652e7a9ab5d658eb2850b5c8bfd83312d87f477a9b676816ca946a5
-Size (tex-oinuit-28668/oinuit.doc.tar.xz) = 150876 bytes
+BLAKE2s (oinuit.doc.r79618.tar.xz) = 587d8e4206b8b3fe9efd845ccae6536fe80099064617a8c1c253c4b84798cdde
+SHA512 (oinuit.doc.r79618.tar.xz) = 8968d779d870c986a558891e56226defa094baa832e0e98b6af7141fce243d836e05a137a8349fb39511018b73fac5fda617a3866f84807f1115c6f5b864d4cb
+Size (oinuit.doc.r79618.tar.xz) = 150228 bytes
