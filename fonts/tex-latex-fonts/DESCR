@@ -1,3 +1,10 @@
-These fonts are mostly variations of CM fonts, but the line and circle
-fonts used in LaTeX picture mode area also included.  The distribution
-is based on the MetaFont sources.
+This is a collection of fonts for use with standard LaTeX
+packages and classes. It includes 'invisible' fonts (for use
+with the slides class), line and circle fonts (for use in the
+picture environment) and 'LaTeX symbol' fonts. For full support
+of a LaTeX installation, some Computer Modern font variants
+cmbsy(6-9), cmcsc(8,9), cmex(7-9) and cmmib(5-9) from the
+amsfonts distribution, are also necessary. The fonts are
+available as Metafont source, and metric (tfm) files are also
+provided. Most of the fonts are also available in Adobe Type 1
+format, in the amsfonts distribution.

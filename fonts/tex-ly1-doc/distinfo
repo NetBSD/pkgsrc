@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2022/09/01 04:39:30 markd Exp $
+$NetBSD: distinfo,v 1.8 2026/12/16 23:11:03 markd Exp $
 
-BLAKE2s (ly1.doc.r63565.tar.xz) = ab5343145a8ce17b0a5ce8b43f86a026685f0d0cd9f81e8073eefc85629a8281
-SHA512 (ly1.doc.r63565.tar.xz) = c1a39c96000fa3e929ab6518acb71c26bb06179cf06af4f4eb1f2bde0d21816e108c6a89dfa2f7dd71f95887a37d532bb2914a03732dfe4080541ffa204e8e43
-Size (ly1.doc.r63565.tar.xz) = 3652 bytes
+BLAKE2s (ly1.doc.r79618.tar.xz) = 9aeeec1e29bec3ccf9271ef5066c3aff19b2eb3dbd04eb1ab33bd920f250b396
+SHA512 (ly1.doc.r79618.tar.xz) = 49d1220b228cbee8c9d1608d3641ebed4cf15b8ae191317b2635311692a20662df326901431434a8c4b66ec8665638df04363d61cfe3bbaa4d5386bfab385a35
+Size (ly1.doc.r79618.tar.xz) = 3652 bytes

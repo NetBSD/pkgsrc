@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2021/10/26 10:28:09 nia Exp $
+$NetBSD: distinfo,v 1.9 2026/12/16 23:11:03 markd Exp $
 
-BLAKE2s (tex-latex-fonts-28888/latex-fonts.tar.xz) = 465fc64032b435e34e05080c4b401f061710437a8e0dae0355cf40e6b739f78d
-SHA512 (tex-latex-fonts-28888/latex-fonts.tar.xz) = c6606d8713ec91742c7fb93c4e63dedca8caf5565c65c91e9796d4b8db71ededea75bef5b455141bd7b1e7495eaf5b1aedaeffb415c2318a32650b71ae53332b
-Size (tex-latex-fonts-28888/latex-fonts.tar.xz) = 17960 bytes
+BLAKE2s (latex-fonts.r79618.tar.xz) = 5b663ddd70a5c3a24a32b6556ae0796ce1f487607d7108aff49519383f4e470a
+SHA512 (latex-fonts.r79618.tar.xz) = 64915845acf0218c69802c9602ceb126412cc02cf856f430dd89e915536c318c61f53801db8a888b2eb1d03ef252eb3cd2563612f4ee26891ff261737ceabd1e
+Size (latex-fonts.r79618.tar.xz) = 17956 bytes
