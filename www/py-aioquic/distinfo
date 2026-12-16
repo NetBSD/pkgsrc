@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/11/13 05:15:09 adam Exp $
+$NetBSD: distinfo,v 1.10 2026/12/16 07:04:31 adam Exp $
 
-BLAKE2s (aioquic-1.8.0.tar.gz) = 3263d3cc5191d05189d810e4dd923eac590ef4f38d8de26cd6d49cb58afe4257
-SHA512 (aioquic-1.8.0.tar.gz) = 531589728befb9f19bdd36c305acf7aca27b2e6b8f7b52b7f74719ee44b143186eab58ff1cf2e6e2d4b96ccfaebc50db0b3e04a9bd5ab92a5d28185e3bfa57eb
-Size (aioquic-1.8.0.tar.gz) = 252834 bytes
+BLAKE2s (aioquic-1.9.3.tar.gz) = dccbe97c6a2d2aed2016bc7f6f357f2b9876c2cf38f89e5ea7ecf780c93fe4b1
+SHA512 (aioquic-1.9.3.tar.gz) = c2d894055836b03f6756af68763ae26217cc5f7a600ddefa11aa44488494f0ec9891a62552eda4cfc1044f7a6b3a736e5f8eb9fcca2124697b70def9cf7a146f
+Size (aioquic-1.9.3.tar.gz) = 302057 bytes
