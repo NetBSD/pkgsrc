@@ -1,12 +1,12 @@
-# $NetBSD: Makefile,v 1.15 2026/03/26 08:07:44 markd Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/16 23:26:44 markd Exp $
 
 DISTNAME=	hyphen-icelandic
 PKGNAME=	tex-${DISTNAME}-2026
-TEXLIVE_REV=	78069
+TEXLIVE_REV=	79618
 
 MAINTAINER=	minskim@NetBSD.org
 COMMENT=	Icelandic hyphenation patterns
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.2
 
 DEPENDS+=	tex-hyph-utf8-[0-9]*:../../print/tex-hyph-utf8
 DEPENDS+=	tex-hyphen-base-[0-9]*:../../print/tex-hyphen-base

@@ -1,12 +1,12 @@
-# $NetBSD: Makefile,v 1.15 2026/03/26 08:07:42 markd Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/16 23:26:44 markd Exp $
 
 DISTNAME=	hyphen-dutch
 PKGNAME=	tex-${DISTNAME}-2026
-TEXLIVE_REV=	78069
+TEXLIVE_REV=	79618
 
 MAINTAINER=	minskim@NetBSD.org
 COMMENT=	Hyphenation patterns for Dutch
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.0
 
 DEPENDS+=	tex-hyph-utf8-[0-9]*:../../print/tex-hyph-utf8
 DEPENDS+=	tex-hyphen-base-[0-9]*:../../print/tex-hyphen-base

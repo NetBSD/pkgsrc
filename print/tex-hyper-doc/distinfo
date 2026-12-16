@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:33 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 23:26:43 markd Exp $
 
-BLAKE2s (tex-hyper-doc-4.2d/hyper.doc.tar.xz) = 0359fa762706d3419585d0a5f391ff4830855c36aedb3561bd11e91488a7b7ed
-SHA512 (tex-hyper-doc-4.2d/hyper.doc.tar.xz) = 05ecc7cbc1ebe62daad798d45901af4429f5c5afc6f8473714eeef70d1fedb67a3a50a6586afb7530c8345146dac715bcff6c0378dfae69bdf6ce2b6cb7660fa
-Size (tex-hyper-doc-4.2d/hyper.doc.tar.xz) = 278528 bytes
+BLAKE2s (hyper.doc.r79618.tar.xz) = 20907e9f4f8f6221ef1805a1ce6af35b04c9046dbea78f50bfaa93676e1cfa77
+SHA512 (hyper.doc.r79618.tar.xz) = da6dadd2eeb1e0adebf5f43f3a09e9fbbb2e6d544f8e3e8edb0b7b9ae1748296e8701df9cbb6b681acca906fc40948642131b222f4031ef333c9c6b8add9a816
+Size (hyper.doc.r79618.tar.xz) = 278532 bytes

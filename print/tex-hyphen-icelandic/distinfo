@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/03/26 08:07:44 markd Exp $
+$NetBSD: distinfo,v 1.14 2026/12/16 23:26:44 markd Exp $
 
-BLAKE2s (hyphen-icelandic.r78069.tar.xz) = 46d4f83ebc6d072a10b4791ab7fa4709f54b6c0ed07b4b660bda672cc92ebf79
-SHA512 (hyphen-icelandic.r78069.tar.xz) = 1a2b78be1d11dcddb0a2c7bffff840dacc7f151f1bf0c2aff307967370344968bdefc204ae3fef30966680c8d51d245635931c4405d5f9005e2eab9e874460dd
-Size (hyphen-icelandic.r78069.tar.xz) = 19488 bytes
+BLAKE2s (hyphen-icelandic.r79618.tar.xz) = 082798f6ac68ad2d6ef5796ef91ae723c12e28aeca95a1264ea6753e17f2ad42
+SHA512 (hyphen-icelandic.r79618.tar.xz) = c8057f70ad5f929cf14be69c20ce7aad8c00ba55309c8a4e17e786db5ce769dc41de175ab53116d92c6ae267585f18ec0bac9e6e4c4bdcce1e65e67450e59a5e
+Size (hyphen-icelandic.r79618.tar.xz) = 19496 bytes

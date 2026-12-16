@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/03/26 08:07:42 markd Exp $
+$NetBSD: distinfo,v 1.14 2026/12/16 23:26:44 markd Exp $
 
-BLAKE2s (hyphen-dutch.r78069.tar.xz) = 069a2c5237baca4dd2c0c1d54ba6e74ffb839752c803a3ab34d822039f69775f
-SHA512 (hyphen-dutch.r78069.tar.xz) = b78097078c2db057febda4afb38ee80d97cf406ce17956ab548adca0f19adbf22f05602745451b03a9fd273188b2fadb40060216286f41299d3d17edaffdd73b
-Size (hyphen-dutch.r78069.tar.xz) = 37984 bytes
+BLAKE2s (hyphen-dutch.r79618.tar.xz) = e46f3acf99d755ed8b379a15f8b1e8bd5eccc5a903890a54efc60338aa2e5fdc
+SHA512 (hyphen-dutch.r79618.tar.xz) = 4cd1c07016710d79b3ef6e0ba480394aef9a1dbb534c139adceb8405c9870de995d5e9af8803d2e2eb01ffac8a524e62e224dbdbc4d847efe0b6d7632cbe58f7
+Size (hyphen-dutch.r79618.tar.xz) = 37984 bytes
