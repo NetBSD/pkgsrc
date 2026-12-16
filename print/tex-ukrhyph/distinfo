@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 11:15:00 nia Exp $
+$NetBSD: distinfo,v 1.8 2026/12/16 01:08:23 markd Exp $
 
-BLAKE2s (tex-ukrhyph-21081/ukrhyph.tar.xz) = 8a0d9176ded6b5e0ba9775f49c7bfe198f4ab753ea217c5df3f471c743ae1cac
-SHA512 (tex-ukrhyph-21081/ukrhyph.tar.xz) = 70b5ae20960ec5e187392f5177aef82e23f712fe1b4d22260309bf4dcdd305d1ea70a61d2c9eeedd9433495af0d38eed49d403a86a33ffaf7b44affbd055fb70
-Size (tex-ukrhyph-21081/ukrhyph.tar.xz) = 39120 bytes
+BLAKE2s (ukrhyph.r79618.tar.xz) = 2def76708fba5ee00dc4c68297c606b3f48318436ab76ccfc697ea9d71fe23d1
+SHA512 (ukrhyph.r79618.tar.xz) = de8b279e91e6aadc7e47b446f57296e3626fce4a9a969f01d10179b7019d6ec260d1131bd164c16d75a1951624a216b97eb4a71c4d4074dfa845afc26108c72f
+Size (ukrhyph.r79618.tar.xz) = 39096 bytes

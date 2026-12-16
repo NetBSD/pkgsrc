@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.5 2019/12/06 20:23:38 markd Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/16 01:08:23 markd Exp $
 
 DISTNAME=	ukrhyph.doc
 PKGNAME=	tex-${DISTNAME:S/./-/}-2010
-TEXLIVE_REV=	21081
+TEXLIVE_REV=	79618
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/ukrhyph
 COMMENT=	Documentation for tex-ukrhyph
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.0
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"
