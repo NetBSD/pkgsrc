@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.1 2022/08/20 21:22:10 wiz Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/16 23:16:59 markd Exp $
 
 DISTNAME=	kurdishlipsum
 PKGNAME=	tex-${DISTNAME}-1.1
-TEXLIVE_REV=	47518
+TEXLIVE_REV=	79618
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/kurdishlipsum
 COMMENT=	'lipsum' package for the Kurdish language
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.2
 
 DEPENDS+=	tex-bidi-[0-9]*:../../print/tex-bidi
 
