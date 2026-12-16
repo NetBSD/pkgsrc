@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2022/04/09 21:53:22 markd Exp $
+$NetBSD: distinfo,v 1.13 2026/12/16 22:43:04 markd Exp $
 
-BLAKE2s (nomencl.doc.r61029.tar.xz) = 1490bd6b0bf237eb676343358ed3e0ebe3e0004fb375dc90da0fdc9aecc3be9f
-SHA512 (nomencl.doc.r61029.tar.xz) = 1caa5bcde6c1a3ac5de024f513793c52011285e70e32664d6c5d1a103027c74d45c716d01aaf849726b5b7ffac511ebe6cd16ba669bfeb5fdf37addc59e24a6e
-Size (nomencl.doc.r61029.tar.xz) = 547080 bytes
+BLAKE2s (nomencl.doc.r79618.tar.xz) = 8bb50300d9238dde7e4f709ba88b06225c7f2be6f253b88af64b625d67d98711
+SHA512 (nomencl.doc.r79618.tar.xz) = 9ccd7650d2289586d49d8657a1a0e402827b03fbe33e7cb1a5844088813d0ad382113a8ffebb038f9cce81e166ac627827a0921379fe7586d5fdbe544a0dcbd3
+Size (nomencl.doc.r79618.tar.xz) = 547084 bytes

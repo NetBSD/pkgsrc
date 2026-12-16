@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:14:08 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/16 22:43:04 markd Exp $
 
-BLAKE2s (tex-natbib-20668/natbib.tar.xz) = 3b2b9a243488d732e741b80724e82dc4ed68c83b1d6b27c73bf05fb69a1e2015
-SHA512 (tex-natbib-20668/natbib.tar.xz) = dd497d18f34d205d006684b7ca4984924b3d0c98ad8388bb1751692bd3512e63c4203e022a0ed00c7c43908fc7381c8520decacd7600ba2ec464c30aceb2873f
-Size (tex-natbib-20668/natbib.tar.xz) = 16576 bytes
+BLAKE2s (natbib.r79618.tar.xz) = 569f00b7a4adea2211afb4a21ac30373a919d54ae1d510271aa178a8a4b4575b
+SHA512 (natbib.r79618.tar.xz) = 0527994cc2d6c24595ade08021400126fb9d08abbc19f6e6252d0c56dad3daf7343e92014753b31b064c9cedc452fc2c6cb57b71f213e1ba429e89ce17347c9d
+Size (natbib.r79618.tar.xz) = 16604 bytes

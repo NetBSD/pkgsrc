@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:11 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 22:43:04 markd Exp $
 
-BLAKE2s (tex-ntheorem-27609/ntheorem.tar.xz) = bb67919632c3976664c46e82c70de1774d19160ba3d643a6f31cd998d56aefd3
-SHA512 (tex-ntheorem-27609/ntheorem.tar.xz) = 97e6645d0e4f2ca762234e4205e3872641f59b501c49ba1f8cb1dbf68662b0db623a8f697df3aad978322222e77e4cd70055dddd8f4c28b4ac05d1c68e854945
-Size (tex-ntheorem-27609/ntheorem.tar.xz) = 9556 bytes
+BLAKE2s (ntheorem.r79618.tar.xz) = dfbf3c85b6dc573c7dfe9acd130563102d070070b26b13642862ffce57c8162d
+SHA512 (ntheorem.r79618.tar.xz) = 377a23e36c9f5cdcd9de36b338defcea19bce677c80e542777aeb05529c2b3b4a0a92e2c750a20c4ba21aee484968c9b6aecfeb202729a1b7a63fbb93755632e
+Size (ntheorem.r79618.tar.xz) = 9652 bytes

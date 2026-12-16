@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 11:14:12 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/16 22:43:04 markd Exp $
 
-BLAKE2s (tex-numprint-27498/numprint.tar.xz) = d37d4861f3c3984d9fb572cafb9202818a0546af4b70ba78a621cd55b914495e
-SHA512 (tex-numprint-27498/numprint.tar.xz) = 5c7f54b17e8254e38495082d8d2fc02611ae2e99e5b908f99966203895552d82a0bdd318cb0265aca635afa2b06d7476a88533983c56808ba8560397a18cc1e3
-Size (tex-numprint-27498/numprint.tar.xz) = 10548 bytes
+BLAKE2s (numprint.r79618.tar.xz) = 26b004c8a7d3aa5634a67570f3b74b7e4ddb9140117f50d968df25761e9c95e7
+SHA512 (numprint.r79618.tar.xz) = 3474b22c70fba6fb790ff6c913e1bab3841102b35248c4fd114323446fcd31b19d6dc26441aa4d7b9ae9e76f3c9e9a0eba3e9949cb7aebe94b3620e157025300
+Size (numprint.r79618.tar.xz) = 10548 bytes
