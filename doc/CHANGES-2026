@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9154 2026/12/16 18:08:31 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9155 2026/12/16 20:35:39 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13474,3 +13474,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/wikid to 4.0.0 [pin 2026-12-16]
 	Updated security/gsasl to 2.2.5 [wiz 2026-12-16]
 	Updated sysutils/proc-cli to 2.6.0 [drixter 2026-12-16]
+	Added net/subnetcalc version 3.0.2 [drixter 2026-12-16]
