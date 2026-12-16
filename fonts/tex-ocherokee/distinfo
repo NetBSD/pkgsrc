@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 10:28:19 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/16 22:26:12 markd Exp $
 
-BLAKE2s (tex-ocherokee-25689/ocherokee.tar.xz) = 3cef364acb73e101e5b7b6707b25d4e7436d2db63ec001082f1dcf8373327f6a
-SHA512 (tex-ocherokee-25689/ocherokee.tar.xz) = 9351b7990368b27f4e45563d469c855d68d78b28cedbc6eb20a96a7b7e159d1144ece851f84dea331370b20b585a2ebca0bc2de7e3baec1747a3295fb9fab5cb
-Size (tex-ocherokee-25689/ocherokee.tar.xz) = 71068 bytes
+BLAKE2s (ocherokee.r79618.tar.xz) = ab44b82f6c6189a539486251ea8ecd1a50a6cb2f54edf4e64353556f6b9fed41
+SHA512 (ocherokee.r79618.tar.xz) = e6866d3ebff739e4d5977ca9e00d5a35d11dbbb65532f504ed7b49a88a077ba5960eff2aba922238af3eeda5fc0ebf0c5dd0a48afa2cb5ca2c5ec8d34bf2872d
+Size (ocherokee.r79618.tar.xz) = 70948 bytes
