@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9156 2026/12/16 20:44:12 vins Exp $
+$NetBSD: CHANGES-2026,v 1.9157 2026/12/16 21:47:20 alnsn Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13476,3 +13476,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/proc-cli to 2.6.0 [drixter 2026-12-16]
 	Added net/subnetcalc version 3.0.2 [drixter 2026-12-16]
 	Updated sysutils/bsdfetch to 1.2 [vins 2026-12-16]
+	Updated math/gecode to 6.6.3 [alnsn 2026-12-16]
+	Updated math/minizinc to 2.11.1 [alnsn 2026-12-16]
