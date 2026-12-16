@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1 2026/12/06 14:37:48 ktnb Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/16 20:41:17 ktnb Exp $
 
 DISTNAME=	ocicl-2.21.0
 CATEGORIES=	devel
@@ -11,6 +11,8 @@ COMMENT=	Modern ASDF system distribution and management tool for Common Lisp
 LICENSE=	mit
 
 WRKSRC=	${WRKDIR}/${DISTNAME}
+
+NOT_FOR_PLATFORM+=	*-*-i386
 
 DEPENDS+=	sbcl-[0-9]*:../../lang/sbcl
 
