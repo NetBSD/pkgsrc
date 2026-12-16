@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9144 2026/12/16 07:07:49 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9145 2026/12/16 12:09:43 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13466,3 +13466,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-aioquic to 1.9.3 [adam 2026-12-16]
 	Updated textproc/py-bracex to 3.3 [adam 2026-12-16]
 	Updated textproc/py-wcmatch to 13.0.1 [adam 2026-12-16]
+	Updated devel/serie to 0.11.3 [pin 2026-12-16]
