@@ -1,6 +1,12 @@
-$NetBSD: distinfo,v 1.2 2026/11/17 01:10:16 alnsn Exp $
+$NetBSD: distinfo,v 1.3 2026/12/16 21:41:32 alnsn Exp $
 
-BLAKE2s (libminizinc-2.10.1.tar.gz) = 39fcc6e5da1c58ee8c378eeef5fba419d0788ea3ded34b14ce69a1c13cf964d1
-SHA512 (libminizinc-2.10.1.tar.gz) = 70d8864273b1cd2e4e46483e5207f16da3ed41cd304e2b4a24d1c0efe5be6653ff47b44e39438f027616f0a82f40008aa760c0053f3a653341fc8aca6841a3e3
-Size (libminizinc-2.10.1.tar.gz) = 8571096 bytes
+BLAKE2s (libminizinc-2.11.1.tar.gz) = e11b929161e4659424cfd98c7fd5d1f3dc76d76c484ff66df7cb708752357967
+SHA512 (libminizinc-2.11.1.tar.gz) = e3d1166a5d55a4d6ffaf9a96f9c898760494ad55af45302564d2f86b1d1d04613dd613cdf1a6598ac8dd65525002f7cdb64dde9fb26c3c607be85f1484c813eb
+Size (libminizinc-2.11.1.tar.gz) = 8532968 bytes
+BLAKE2s (tree-feller-0.1.1.tar.gz) = e7a55438ad6c07a34835cb1d49ff93f0310c85b107ba0af94a2116ef0ee5e4bc
+SHA512 (tree-feller-0.1.1.tar.gz) = c27b0e33b464aa29637e094133cab68287ca7a9ab6b66c310223f1eaa75a46f28b969182131afd6b59304ba06a5342067e8da79ce9dc5117851bbb37994bbe34
+Size (tree-feller-0.1.1.tar.gz) = 110556 bytes
+BLAKE2s (tree-sitter-0.26.12.tar.gz) = fe45d2e6bbbc0672ee948da2f05670057f24e2645429bb7c92ffedbf6ff0c0fc
+SHA512 (tree-sitter-0.26.12.tar.gz) = d0e5596b9445bf94177927f5ca6053f473bced8eee9d27f878677c37ad4e1f13d8898220c7156743b57f6c9591840c9c1accb9e1f6f54a6ac302a6875c48466b
+Size (tree-sitter-0.26.12.tar.gz) = 923279 bytes
 SHA1 (patch-include_minizinc_process.hh) = b893f3b3f63f200ac4ab8a1d37fcf448a6ef316b
