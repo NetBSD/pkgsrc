@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.2 2026/12/16 20:41:17 ktnb Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/16 20:48:20 ktnb Exp $
 
 DISTNAME=	ocicl-2.21.0
 CATEGORIES=	devel
@@ -46,7 +46,7 @@ pre-build:
 do-build:
 	cd ${WRKSRC} && OCICL_PREFIX=${DESTDIR}/${PREFIX} \
 		XDG_CACHE_HOME=${WRKDIR} XDG_DATA_HOME=${WRKDIR} \
-		${PREFIX}/bin/sbcl --load setup.lisp
+		${PREFIX}/bin/sbcl --non-interactive --load setup.lisp
 
 # The setup.lisp will build and install. There is no easy way to
 # run the build and then the install because the lisp images has the
