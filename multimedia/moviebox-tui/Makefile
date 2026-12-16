@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/11/23 12:24:14 pin Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/16 12:10:34 pin Exp $
 
-DISTNAME=	MovieBox-Tui-0.1.30
+DISTNAME=	MovieBox-Tui-0.1.31
 PKGNAME=	${DISTNAME:tl}
 CATEGORIES=	multimedia
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mesamirh/}
@@ -13,7 +13,7 @@ LICENSE=	apache-2.0 OR mit
 
 .include "cargo-depends.mk"
 
-WRKSRC=		${WRKDIR}/MovieBox-Tui-0.1.30
+WRKSRC=		${WRKDIR}/MovieBox-Tui-0.1.31
 RUST_REQ=	1.90
 
 DEPENDS+=	mpv-[0-9]*:../../multimedia/mpv
