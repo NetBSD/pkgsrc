@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/12/15 22:13:06 vins Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/16 20:43:38 vins Exp $
 
-DISTNAME=	bsdfetch-1.1.3
+DISTNAME=	bsdfetch-1.2
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nbvins/}
 GITHUB_TAG=	${PKGVERSION_NOREV}
