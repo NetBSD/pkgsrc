@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.71 2026/12/10 13:23:05 gdt Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/16 00:25:59 gdt Exp $
 
-VERSION_BASE=	9.9.0
+VERSION_BASE=	9.9.1
 # Accommodate testing RCs (names like 9.0RC1, unpacking to 9.0).
 #VERSION_RC=	RC1
 VERSION=	${VERSION_BASE}${VERSION_RC}

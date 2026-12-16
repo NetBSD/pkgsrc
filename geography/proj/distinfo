@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.38 2026/12/10 13:23:05 gdt Exp $
+$NetBSD: distinfo,v 1.39 2026/12/16 00:25:59 gdt Exp $
 
-BLAKE2s (proj-9.9.0.tar.gz) = 86d647ab306dc3cf0b79a2058e3ff8609a8e11690b0c2e317ba3d755c01cd6b9
-SHA512 (proj-9.9.0.tar.gz) = 53d9fe2badac919e7b4f17c5f1adb91898125de6d152c3da28d826fc7212263dca923aae90eac6036415f6bbca3c8e603e16e3b2b4890e32f0f99dc87eba97bc
-Size (proj-9.9.0.tar.gz) = 6048023 bytes
+BLAKE2s (proj-9.9.1.tar.gz) = 4476fc43b837830bd64dce70542e58139510e350bf4102bb838ba97cdef1bcde
+SHA512 (proj-9.9.1.tar.gz) = ce315cdd36df061df6726c68a6440ab86b0edd813c32c9ff8ffe371af526416a79b39dd3928d89667b486b96dc7a02fced00f71f85712bb76aef2092f287942b
+Size (proj-9.9.1.tar.gz) = 6190019 bytes
