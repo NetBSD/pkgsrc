@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/16 20:35:15 drixter Exp $
+
+BLAKE2s (subnetcalc-3.0.2.tar.xz) = e5e2e2d1a9f56ff22cd1f2fe6823ccc32bc53369f368febddde56b4617912991
+SHA512 (subnetcalc-3.0.2.tar.xz) = 03c6358ba69395746d56b37fb8bfe7c4c1023958b91d501a2be2d50fc3363ae731036820ccad4d54c694262f84cfff9a792511e695db64ce3390253cdcffa3cb
+Size (subnetcalc-3.0.2.tar.xz) = 249544 bytes

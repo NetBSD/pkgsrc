@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1687 2026/12/11 15:59:52 manu Exp $
+# $NetBSD: Makefile,v 1.1688 2026/12/16 20:35:15 drixter Exp $
 #
 
 COMMENT=	Networking tools
@@ -953,6 +953,7 @@ SUBDIR+=	statzone
 SUBDIR+=	stayrtr
 SUBDIR+=	stern
 SUBDIR+=	stund
+SUBDIR+=	subnetcalc
 SUBDIR+=	sup
 SUBDIR+=	syncffsd
 SUBDIR+=	syncthing
