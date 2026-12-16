@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9150 2026/12/16 12:59:39 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9151 2026/12/16 13:00:40 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13470,5 +13470,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated multimedia/moviebox-tui to 0.1.31 [pin 2026-12-16]
 	Updated sysutils/gravityfile to 0.6.0 [pin 2026-12-16]
 	Updated www/wikid to 3.4.1 [pin 2026-12-16]
-	Updated chat/matrix-synapse to 1.167.0 [gdt 2026-12-16]
 	Updated chat/matrix-synapse to 1.167.0 [gdt 2026-12-16]
