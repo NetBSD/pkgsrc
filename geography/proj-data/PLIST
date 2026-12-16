@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.10 2026/12/10 13:50:50 gdt Exp $
+@comment $NetBSD: PLIST,v 1.11 2026/12/16 00:33:08 gdt Exp $
 share/proj/DK
 share/proj/FO
 share/proj/ISL
@@ -80,6 +80,8 @@ share/proj/ch_swisstopo_chgeo2004_ETRS89_LN02.tif
 share/proj/co_igac_QGeoidCOL2023.tif
 share/proj/co_igac_README.txt
 share/proj/copyright_and_licenses.csv
+share/proj/cy_dls_CY_Geoid.tif
+share/proj/cy_dls_README.txt
 share/proj/cz_cuzk_CR-2005.tif
 share/proj/cz_cuzk_README.txt
 share/proj/cz_cuzk_table_-y-x_3_v1710.tif
@@ -212,6 +214,7 @@ share/proj/is_lmi_README.txt
 share/proj/jp_gsi_README.txt
 share/proj/jp_gsi_gsigeo2011.tif
 share/proj/jp_gsi_jpgeo2024.tif
+share/proj/lv_lgia_LV14_2020.tif
 share/proj/lv_lgia_README.txt
 share/proj/lv_lgia_lks92to2020.tif
 share/proj/lv_lgia_lv14.tif
@@ -232,6 +235,7 @@ share/proj/nl_nsgi_rdcorr2018.tif
 share/proj/nl_nsgi_rdtrans2018.tif
 share/proj/no_kv_CD_above_Ell_ETRS89_v2021a.tif
 share/proj/no_kv_CD_above_Ell_ETRS89_v2023b.tif
+share/proj/no_kv_CD_above_Ell_ETRS89_v2026b.tif
 share/proj/no_kv_ETRS89NO_NGO48_TIN.json
 share/proj/no_kv_HREF2018B_NN2000_EUREF89.tif
 share/proj/no_kv_HREF2018B_NN54_NN2000.tif
