@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:55 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 21:15:11 markd Exp $
 
-BLAKE2s (tex-totpages-15878/totpages.tar.xz) = 2c685bda07005103220d73132e83ca26a44b98bc82461dc7b6bfb72dc1779366
-SHA512 (tex-totpages-15878/totpages.tar.xz) = a6986a29d45a9669168e05d7b3b478e31baeb01d5368b6e07d4f346e8d2e5a8661410b03cf8c9604605892d8e870a81b94b49e9da3076592899112d12ed2e6fe
-Size (tex-totpages-15878/totpages.tar.xz) = 3004 bytes
+BLAKE2s (totpages.r79618.tar.xz) = 02db0e467c4e7d0b9e0bc9dc8a60a499ae6513269496a26db8578573da620e2e
+SHA512 (totpages.r79618.tar.xz) = 29a9e235bb8af53e18681cfa82f545f9aeada222af3a2ea292539134851f19f4b0c5df8797df89defd57931444b4a59fd2b4adb62fcaf71b26dbeb82948076ce
+Size (totpages.r79618.tar.xz) = 3020 bytes

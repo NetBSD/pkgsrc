@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:50 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 21:15:10 markd Exp $
 
-BLAKE2s (tex-texmate-15878/texmate.tar.xz) = e56f4ef2a0fa9603e16288fcfbc44e9fcfe86fd42c19b4968f24e29c85cd7639
-SHA512 (tex-texmate-15878/texmate.tar.xz) = 01b8a2d1661cbb31e4e963916c51f58b7e97ab87373ffaf5a920b457ec88a1a8cdaac566d1b6a443a6a5f3493ad23608cb4c49adf35697d7943c8896a80145dd
-Size (tex-texmate-15878/texmate.tar.xz) = 5992 bytes
+BLAKE2s (texmate.r79618.tar.xz) = 95f8b4912b0947ebdd2ac73b9d2dc809b92095b3e7a6c591e32bf84dec3a4799
+SHA512 (texmate.r79618.tar.xz) = 2bd4ca4c706784540fb45f96538c58dd9171cdd58a28d1fd946daa4202bfd5db9cbd55e5cbbcc25619e18d79c715ad97ef4a330074becfa726b8169323fc15e8
+Size (texmate.r79618.tar.xz) = 5980 bytes

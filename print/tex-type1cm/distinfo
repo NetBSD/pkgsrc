@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 11:14:58 nia Exp $
+$NetBSD: distinfo,v 1.8 2026/12/16 21:15:11 markd Exp $
 
-BLAKE2s (tex-type1cm-21820/type1cm.tar.xz) = cb2b195ed5f3ef589e5938180c7bf622fccbe58621716cd1773659008ccabdf4
-SHA512 (tex-type1cm-21820/type1cm.tar.xz) = 217058855e6b373c9ff57f3d33d25b951c1a10d2881b387a4d916a21a35992bfd17c05944195c71f0bfbeb952f8439f0a2ec24adea9390147564f64607f08b45
-Size (tex-type1cm-21820/type1cm.tar.xz) = 2044 bytes
+BLAKE2s (type1cm.r79618.tar.xz) = efb9cb1716c2f4497ab1d898c0b79ca07df859e6a0311adf28858afb6f037e96
+SHA512 (type1cm.r79618.tar.xz) = ec4662dc04c594027a88c0478c006bcf41c4188bd245deb18a334a839e5501556ad1eac5333197b7d21a218fbfef58c434679a99d2416d74823d1c6bbe6068b8
+Size (type1cm.r79618.tar.xz) = 2052 bytes

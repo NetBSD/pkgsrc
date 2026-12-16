@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2025/10/07 19:35:06 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/16 21:15:11 markd Exp $
 
-BLAKE2s (turnstile.doc.r64967.tar.xz) = 9ec95f553663c5eb4db8a783814e360d65a4577f20f2becda324ec2a3be3f69a
-SHA512 (turnstile.doc.r64967.tar.xz) = de25995e56ac3fd556aa3c50e8b041b201e2f881d38ec2183b55c5799bc0f110e12e2daf387dc9a6d72a9a85377c6e4c1610f6b54811abe617e8698a40e659c0
-Size (turnstile.doc.r64967.tar.xz) = 598160 bytes
+BLAKE2s (turnstile.doc.r79618.tar.xz) = 7bd7f3775a95f665c3491fc4e3455ac21ea6a9cbdb46f3d8937fce29bc135130
+SHA512 (turnstile.doc.r79618.tar.xz) = e9704b7d460ff85c269d21b447c01d055f677ceaa11fe06ea5cbd59128470345233434389a8ba138c0cac7d607204a5afacaec2fc102c8170b2a3e73d4279eb4
+Size (turnstile.doc.r79618.tar.xz) = 598160 bytes

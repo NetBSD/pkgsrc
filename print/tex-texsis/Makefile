@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.6 2025/05/08 08:15:44 markd Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/16 21:15:11 markd Exp $
 
 DISTNAME=	texsis
 PKGNAME=	tex-${DISTNAME}-2.18.69742
-TEXLIVE_REV=	69742
+TEXLIVE_REV=	79618
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/texsis
 COMMENT=	Plain TeX macros for Physicists
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.0
 
 DEPENDS+=	tex-knuth-lib-[0-9]*:../../fonts/tex-knuth-lib
 DEPENDS+=	tex-pdftex-[0-9]*:../../print/tex-pdftex
