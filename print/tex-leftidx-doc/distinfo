@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:54 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 23:11:52 markd Exp $
 
-BLAKE2s (tex-leftidx-15878/leftidx.doc.tar.xz) = 34850dc46e3c9fe680bb78a0a0d41e32eb15c3bafb087196ecd9b7ba7fb3ce28
-SHA512 (tex-leftidx-15878/leftidx.doc.tar.xz) = eb4637ccf7f7ded07492d8c3a9c119d69f3359d26e1f078414a9caba1149c0b44b417eca5544f8b52f25ca01d23f8d7ac347609bea6f79239985ce70b7a4c8a4
-Size (tex-leftidx-15878/leftidx.doc.tar.xz) = 50916 bytes
+BLAKE2s (leftidx.doc.r79618.tar.xz) = 6aa2c26f0e64aae5d24371aa1f572e24f59cb85aa89907685158e15288ccc5fa
+SHA512 (leftidx.doc.r79618.tar.xz) = 343e4bd5aacb44ebb062b103f6403412580fc9c8961274b659f1c9183f5d26e5726ee3ee93cc3196186c5805777dfbff77f49a16e72da815772e9905f675cd9d
+Size (leftidx.doc.r79618.tar.xz) = 50916 bytes

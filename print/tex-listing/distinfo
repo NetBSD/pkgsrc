@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:55 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 23:11:52 markd Exp $
 
-BLAKE2s (tex-listing-1.2/listing.tar.xz) = 0470f2fa171ccb6f5cca68826b12e1a9bd0636b15e100dad91fb5774963d564c
-SHA512 (tex-listing-1.2/listing.tar.xz) = 82f2d316ad2f5e7595546cb338e6f03e1c4d0aee5976b3a1440ed0cc4818f719ee47d39e81725d3f63f235be55adcd6b36647300775e397c6100010cad48151b
-Size (tex-listing-1.2/listing.tar.xz) = 1952 bytes
+BLAKE2s (listing.r79618.tar.xz) = 27135708054b0fc465e4726eaecb4f8ed83544310d1829ec2559e45e3dfb2fc1
+SHA512 (listing.r79618.tar.xz) = 473cd4dc956e58bb441374d66cb937040f6659e14f81bc43950660f623b9cc7e1e4a9fe34b4b0e766a232be35c5dc109318f8bce20c284b663b60f2edffaa031
+Size (listing.r79618.tar.xz) = 1964 bytes
