@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.140 2026/12/05 13:52:12 gdt Exp $
+# $NetBSD: Makefile,v 1.141 2026/12/16 12:59:37 gdt Exp $
 
-DISTNAME=	matrix-synapse-1.166.0
+DISTNAME=	matrix-synapse-1.167.0
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GITHUB:=element-hq/}
 GITHUB_PROJECT=	synapse
