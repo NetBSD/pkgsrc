@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:15:05 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 00:55:35 markd Exp $
 
-BLAKE2s (tex-vmargin-15878/vmargin.doc.tar.xz) = 3d0eed23f15d981b3b25bf0a88bb786240a14a332883d5844f1b1718ce67cfba
-SHA512 (tex-vmargin-15878/vmargin.doc.tar.xz) = bdf1c64542459861d9c8389f2f339c895466ecf106b6acb3b37dc20d13462f1bc31e469baed1154cfc9fd3b76b83773cc02882e0b60fc50ab15a30e1340051c8
-Size (tex-vmargin-15878/vmargin.doc.tar.xz) = 155344 bytes
+BLAKE2s (vmargin.doc.r79618.tar.xz) = 3b2b69a9d9a487af56785201bd541a1b87d6706569319368ad20fac7c3c5e96d
+SHA512 (vmargin.doc.r79618.tar.xz) = 4c95e865d01c035338681532d0caeb53a981d329a00738daac821b27d38702b2403ab59c07617cc567003d508a822c32aa03e80395266d47b35e6a080df65228
+Size (vmargin.doc.r79618.tar.xz) = 155348 bytes
