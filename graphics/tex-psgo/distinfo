@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:47:08 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 22:13:40 markd Exp $
 
-BLAKE2s (tex-psgo-15878/psgo.tar.xz) = 22720bc91a20babfc8ef197fb68fc1c72102ab24af1664b39526738be0abccce
-SHA512 (tex-psgo-15878/psgo.tar.xz) = 869d61468320a6cbc27cdbe74d0e24ba6ee1f3b531df1683f9e702b23d6d2eccaf7cf4ef5f0b6a2dfcba608cf89c48084ce1b5f3fa150751e1646983cb545e44
-Size (tex-psgo-15878/psgo.tar.xz) = 3020 bytes
+BLAKE2s (psgo.r79618.tar.xz) = 55fbadaa12156548f8d542dcc16790b4139c9a0800ce2cc085a8d40d20d56486
+SHA512 (psgo.r79618.tar.xz) = 381b58d46bab7b2c382462aa21ad1dff25b543b1097b2b0db39b338e13bc64c121135a156c3b4e2877beae867d76ba4ef91cdeeed4ee4b1364b3fb77e45a6588
+Size (psgo.r79618.tar.xz) = 3016 bytes
