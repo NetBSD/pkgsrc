@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.1 2026/11/16 22:58:51 alnsn Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/16 21:41:17 alnsn Exp $
 
-DISTNAME=	gecode-6.6.0
+DISTNAME=	gecode-6.6.3
 CATEGORIES=	math
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Gecode/}
 GITHUB_PROJECT=	gecode
@@ -15,6 +15,8 @@ USE_LANGUAGES=		c c++
 USE_CXX_FEATURES+=	c++17
 
 WRKSRC=		${WRKDIR}/gecode-${GITHUB_TAG}
+
+TEST_TARGET=	check
 
 .include "../../devel/gmp/buildlink3.mk"
 .include "../../math/mpfr/buildlink3.mk"

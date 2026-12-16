@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/11/16 22:58:52 alnsn Exp $
+$NetBSD: distinfo,v 1.2 2026/12/16 21:41:17 alnsn Exp $
 
-BLAKE2s (gecode-6.6.0.tar.gz) = df6473ac60df81b4889b866f1e626e58cd3be3c987e105f2d9bc18b617c11097
-SHA512 (gecode-6.6.0.tar.gz) = c1ce2a5ce5a5db7eea8ca52fb72ca09f12699fc4c2372150fa8466c8e611f001b9cfa6d3d4cce037074ab5d037066780f2265a2442386425aecd4799f0c588bc
-Size (gecode-6.6.0.tar.gz) = 6063675 bytes
+BLAKE2s (gecode-6.6.3.tar.gz) = e5f2ce117f186d59f8e6fd8a2a535159d8f1ecb784fc934e3ea39d611c93266e
+SHA512 (gecode-6.6.3.tar.gz) = 04810626740279a28ed5b9a55e49d9932a64f0e15348d2d3f5e6ac9e792ffac9efb3fc60711177ef65872f14153dc05e5bb0b450e405e0f92f17e6725e7b3d09
+Size (gecode-6.6.3.tar.gz) = 6083275 bytes
