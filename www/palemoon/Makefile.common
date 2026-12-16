@@ -1,11 +1,11 @@
-# $NetBSD: Makefile.common,v 1.10.2.2 2026/10/11 02:40:33 maya Exp $
+# $NetBSD: Makefile.common,v 1.10.2.3 2026/12/16 21:38:09 bsiegert Exp $
 # used by www/palemoon/Makefile
 # used by www/palemoon-gtk3/Makefile
 #
 # for build instructions see
 # https://developer.palemoon.org/build/linux/
 
-PM_VER=		35.0.2
+PM_VER=		35.1.0
 CATEGORIES=	www
 
 DISTINFO_FILE=	${.CURDIR}/../../www/palemoon/distinfo
@@ -24,7 +24,7 @@ SITES.palemoon.tar.gz= \
 	-https://repo.palemoon.org/MoonchildProductions/Pale-Moon/archive/${PM_VER}_Release.tar.gz
 
 SITES.uxp.tar.gz= \
-	-https://repo.palemoon.org/MoonchildProductions/UXP/archive/RB_20261006.tar.gz
+	-https://repo.palemoon.org/MoonchildProductions/UXP/archive/RB_20261208.tar.gz
 
 SITES.icudt${ICU_MAJOR}b.dat.gz=	${MASTER_SITE_LOCAL}
 
