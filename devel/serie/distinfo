@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.36 2026/12/14 08:42:46 pin Exp $
+$NetBSD: distinfo,v 1.37 2026/12/16 12:09:24 pin Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -618,9 +618,9 @@ Size (serde_derive-1.0.230.crate) = 59724 bytes
 BLAKE2s (serde_spanned-1.1.3.crate) = 783f64cf4a80d42639605d2d5fa9891886b068576a8cc4839f6d81314a2cfa53
 SHA512 (serde_spanned-1.1.3.crate) = 73fabcecc1f7547bbacb5caf92721b23edb6e9ce054912f86004d99ba73f7b26003abc0dbc3ac4332effc8797e73662f5294a911415aabd157cf89d9e261fd7d
 Size (serde_spanned-1.1.3.crate) = 11176 bytes
-BLAKE2s (serie-0.11.2.tar.gz) = c42260c2f3117d487ad383f1c74650d17ab99fbe082bce1a47445d17be7fcd4c
-SHA512 (serie-0.11.2.tar.gz) = 66df199374c8cd6d6c6abcf1590931883cdddf93cb385b15b66fa77ae1c83c4b1d6316ba1cb672fac0063a75b94e7882d174b08885c1d39166b9aa84c7d98caa
-Size (serie-0.11.2.tar.gz) = 15422750 bytes
+BLAKE2s (serie-0.11.3.tar.gz) = 899d04075d14826d7c4fe50875c4dea31f5cedcf44d025f66685b0cf048c7ef2
+SHA512 (serie-0.11.3.tar.gz) = ae0900fbdc97169e0633b58dace9f01364ca90a63e0851a3266b8897bbd503beac11838ef5f814f72f0e02441f4fe8579b0ca2d304388c8c37f42a646bef1a93
+Size (serie-0.11.3.tar.gz) = 15422665 bytes
 BLAKE2s (sha2-0.10.9.crate) = b0b7a333d767acd0419a8fa55bd26673d2d2b82a30ce17d140d9cd25f4d2a8d9
 SHA512 (sha2-0.10.9.crate) = 963adeeb4ed8b0e7fc19085e8721ea13e9b3aea5d115ca1b3dbca495ad14810c6450991dd3753807c293c415aaeb1054b8b4124c72e7090cd9e86f09fcbb4f80
 Size (sha2-0.10.9.crate) = 29271 bytes
