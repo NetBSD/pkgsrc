@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 10:28:13 nia Exp $
+$NetBSD: distinfo,v 1.8 2026/12/16 22:56:14 markd Exp $
 
-BLAKE2s (tex-manfnt-35799/manfnt.tar.xz) = c3ba35c72a0ebd67e72bdf3817b4ce91b0441d56551ef20ae8c2a7c0212d96e7
-SHA512 (tex-manfnt-35799/manfnt.tar.xz) = 3d4ac5ab7d883a823831af38619589dfb74f874a1211277adaf36e6eb75a4a1e97fc8da58c011d7c8ac188a25cb17bac799a9cc37968e2069a7223576f422f31
-Size (tex-manfnt-35799/manfnt.tar.xz) = 1432 bytes
+BLAKE2s (manfnt.r79618.tar.xz) = 2fc115fddfc14f3af713561d4966fe1e828223c73d3777e3fb0ed367d8460355
+SHA512 (manfnt.r79618.tar.xz) = 4fbea0c45c000b702159f00a84ce720c7333e254e11f58d1de41e6bcfeffadcc082c1a256c3adc5d772fb5eb42f85164f57f40d3336553d67ab170fffe16c6c1
+Size (manfnt.r79618.tar.xz) = 1436 bytes

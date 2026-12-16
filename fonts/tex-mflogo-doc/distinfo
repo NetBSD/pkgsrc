@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2021/10/26 10:28:15 nia Exp $
+$NetBSD: distinfo,v 1.10 2026/12/16 22:56:15 markd Exp $
 
-BLAKE2s (tex-mflogo-38628/mflogo.doc.tar.xz) = 693952979c47c02a8d94f2032ed9d75d3a9b54622f4672c68c85c1c4e4b8c3a1
-SHA512 (tex-mflogo-38628/mflogo.doc.tar.xz) = fb0cb0e01d04f7f79da2ea28e28c3f6fe357927b0c20ed30d84d0ab059da82744baa65a77bfc3d579f51b9bb9adcd40d299cdc3b360c026824e05b12b80653e7
-Size (tex-mflogo-38628/mflogo.doc.tar.xz) = 239480 bytes
+BLAKE2s (mflogo.doc.r79618.tar.xz) = 900d2045f30373d30bf4e470d52347334c181ab2e28c1a1888fa84e35eaaf1a8
+SHA512 (mflogo.doc.r79618.tar.xz) = 0ea2516cda50be1f49f17904c6941ae48e99d33d0834f03a2d414245f7d8d7bcdd879c7a73c4e31caac7179508e80bb15266c658e8adfe07f43b9985c5294899
+Size (mflogo.doc.r79618.tar.xz) = 239476 bytes

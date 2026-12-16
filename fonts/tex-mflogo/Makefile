@@ -1,16 +1,15 @@
-# $NetBSD: Makefile,v 1.11 2020/01/26 17:31:12 rillig Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/16 22:56:15 markd Exp $
 
 DISTNAME=	mflogo
 # should be
 #PKGNAME=	tex-${DISTNAME}-2.0
 PKGNAME=	tex-${DISTNAME}-2016
-TEXLIVE_REV=	38628
+TEXLIVE_REV=	79618
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/mflogo
-COMMENT=	LaTeX support for MetaFont logo fonts
-LICENSE=	lppl-1.3c
+COMMENT=	LaTeX support for Metafont logo fonts
+LICENSE=	lppl-1.0
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"
