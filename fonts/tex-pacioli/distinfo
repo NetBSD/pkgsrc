@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:28:22 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 22:12:46 markd Exp $
 
-BLAKE2s (tex-pacioli-24947/pacioli.tar.xz) = a0279cd2a79211b314262839d180baafcce5a5ebd6f29cd44b506b8d0a6d37c6
-SHA512 (tex-pacioli-24947/pacioli.tar.xz) = cc5232678a9cf216279c6017064ff4b3cb14e64a999ef6835add36f0bfa7742bc3a20125d2324620ec0d95cd92bd2108432b65fb706bb3b4dc83b58bbc2a0910
-Size (tex-pacioli-24947/pacioli.tar.xz) = 14920 bytes
+BLAKE2s (pacioli.r79618.tar.xz) = 91f7ca319f2c76963d83ef94f8ec1b482ac9aa221137b15fb91c091983d06eb7
+SHA512 (pacioli.r79618.tar.xz) = 43d79dbc4a14e1ccb9607f0fcfe9ffed43800cf01b61b9be6c73b5ab26efe493cccf58dca5599c6c1f3b1be1b5ed57f19cf7f29dcfbf231afc3996cd0f3106f9
+Size (pacioli.r79618.tar.xz) = 14924 bytes

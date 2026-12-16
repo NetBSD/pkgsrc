@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:28:22 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 22:12:47 markd Exp $
 
-BLAKE2s (tex-phonetic-21871/phonetic.doc.tar.xz) = 2ac9a1c7fafe535e8f56d9aa768237ca9952f53699f100e90fcf78e735cd02ce
-SHA512 (tex-phonetic-21871/phonetic.doc.tar.xz) = 702d97481e874a6dcc82478a6ab0c74b5ec3a5a33d537a3effe853315289c2b8ffe1faa5fae2a236c0a8b1d8e1831a6c0a3b3107df1ac55a1055b0a2ec186537
-Size (tex-phonetic-21871/phonetic.doc.tar.xz) = 47260 bytes
+BLAKE2s (phonetic.doc.r79618.tar.xz) = 2163af9fde3bce018068cb5d6e0565afe7fd6726894330b8afd2cdcacf8634b3
+SHA512 (phonetic.doc.r79618.tar.xz) = 33ae698c2de83d994bd8961fd315677fc578475c8d78ef8ed5c963923f798c456e757fcdf7f4964cc103c6e13d6ce91d8e7e4f706a630842a3894483519f3e41
+Size (phonetic.doc.r79618.tar.xz) = 46824 bytes

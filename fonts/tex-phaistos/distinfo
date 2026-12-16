@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:28:22 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 22:12:46 markd Exp $
 
-BLAKE2s (tex-phaistos-18651/phaistos.tar.xz) = 9234870b9570fed99bb177fe8ac5425e73e4134722e2ef24e26bf59804cf35a3
-SHA512 (tex-phaistos-18651/phaistos.tar.xz) = e2685ca3f16ec182014f807591eb46d85a8b1af03ed69e85fd1b3480978482e73e8c82937cd3809d5ae2d1f01f9af9e225b51734f04aeb3c72b9816f721e988c
-Size (tex-phaistos-18651/phaistos.tar.xz) = 183376 bytes
+BLAKE2s (phaistos.r79618.tar.xz) = 2670255cfc4c6a460a5b522f5b8212706389a6a4f60ebc7b155a5b59bc447a55
+SHA512 (phaistos.r79618.tar.xz) = f955209a9bc9909f8a0b9fe4d9ff3ebd296d0f950f37f541ec4ca114ef1dc5c49b9e248d5b282cdc78c6c53601caa156b035c1955b22d084facbebe0c25d32ec
+Size (phaistos.r79618.tar.xz) = 183348 bytes

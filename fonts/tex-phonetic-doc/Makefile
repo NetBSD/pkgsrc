@@ -1,14 +1,13 @@
-# $NetBSD: Makefile,v 1.3 2020/01/18 23:31:48 rillig Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/16 22:12:47 markd Exp $
 
 DISTNAME=	phonetic.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2014
-TEXLIVE_REV=	21871
+PKGNAME=	tex-${DISTNAME:S/./-/}-2026
+TEXLIVE_REV=	79618
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/phonetic
 COMMENT=	Documentation for tex-phonetic
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.0
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"
