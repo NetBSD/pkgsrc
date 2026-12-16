@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/03/30 20:03:26 markd Exp $
+$NetBSD: distinfo,v 1.4 2026/12/16 22:14:34 markd Exp $
 
-BLAKE2s (paracol.doc.r77682.tar.xz) = fcccc13955313e02ac494ba2b37f75314a54d1cba0573802089c3074dcf18910
-SHA512 (paracol.doc.r77682.tar.xz) = 4da06bbebe89d561041748ae8ab9f7863dee2e3c07349b4db3f8aac975265475e4a2b81a4c9d1890e94423722eb055010ae87d33f53d1d7ad6de8d9b7cab1e45
-Size (paracol.doc.r77682.tar.xz) = 2466588 bytes
+BLAKE2s (paracol.doc.r79618.tar.xz) = 6e54560e7309d16c28f0046842da3bc758ce5a1116ad68a79ec0cf324ec90396
+SHA512 (paracol.doc.r79618.tar.xz) = a6711c8d64b4c5f4325397d86c8917b509d11c9eeeb2c6c775215dc38a5d66db9b407d7335c7eb74a015a3870ae698ba453b0d77ed6fea9a75e7014c1f528af8
+Size (paracol.doc.r79618.tar.xz) = 2466588 bytes

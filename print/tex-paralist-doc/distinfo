@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2021/10/26 11:14:16 nia Exp $
+$NetBSD: distinfo,v 1.10 2026/12/16 22:14:35 markd Exp $
 
-BLAKE2s (tex-paralist-43021/paralist.doc.tar.xz) = cb9c26fd21ae4e07535aa3f3f6a66a9fd252b1e31145ab3ef6974e33e93b25d1
-SHA512 (tex-paralist-43021/paralist.doc.tar.xz) = 9779cafcaccb6db5b3c8502fef772f688c25df78ceb5f0025972266a5a76fc2f3aa7e3e3c408155da4815fafe83792c29e02b1f9ee5aec60f52c3fe1bf4ea051
-Size (tex-paralist-43021/paralist.doc.tar.xz) = 209076 bytes
+BLAKE2s (paralist.doc.r79618.tar.xz) = befe9139dc42525f47b41f6606aab40e040538b860199aea80b6fd23ca8e6aa7
+SHA512 (paralist.doc.r79618.tar.xz) = 6f44ab06231616c7df81f750104803a46d26df836e08853f82b60a80bf065e30c8c8c2eff44ae7d52c3e38dd66cdba9755ecbf86978524b0e953d98afb595ecf
+Size (paralist.doc.r79618.tar.xz) = 209088 bytes
