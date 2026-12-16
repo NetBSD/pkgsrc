@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:01 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 22:58:24 markd Exp $
 
-BLAKE2s (tex-mathcomp-15878/mathcomp.doc.tar.xz) = 28edb253e044984f8af377246570089c303d990f617fd7f077c78e69bbb2a860
-SHA512 (tex-mathcomp-15878/mathcomp.doc.tar.xz) = 102e0a910f3e8ea1de128dd8972e3df87eae05ab315b7219f67b78e1a79a6b5384057a94faf2d6e7fa3b3d3c94827cdad442b92b30661ed511b15f15b1835474
-Size (tex-mathcomp-15878/mathcomp.doc.tar.xz) = 166132 bytes
+BLAKE2s (mathcomp.doc.r79618.tar.xz) = 76b8f666551a73596df9eafeec9ef4ec9f85107a371f08538f0a599aa4867d34
+SHA512 (mathcomp.doc.r79618.tar.xz) = 607cb423a1cac53f792e30401f4af822823cb2392f2a31a0397ae7be2cc2d51419859e8f70bf4d4525c1da2687a86438f27265fbb9e4a010658090014be91d73
+Size (mathcomp.doc.r79618.tar.xz) = 166132 bytes
