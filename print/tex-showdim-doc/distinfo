@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:37 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 21:37:43 markd Exp $
 
-BLAKE2s (tex-showdim-28918/showdim.doc.tar.xz) = 5e54c09a67e86a4f388dee37588976974f7c7b4343000fe9ad7b97102b101efa
-SHA512 (tex-showdim-28918/showdim.doc.tar.xz) = 379499f61249865b572299539bcbeb1995f824c079e0a30d4ef47aa3dc13db66c00bba7291ee83fc28cc258f10def406cdcc3ba0215bf81d8efaca678a06a46f
-Size (tex-showdim-28918/showdim.doc.tar.xz) = 928 bytes
+BLAKE2s (showdim.doc.r79618.tar.xz) = ef417cc154504c74c15919987fdb4360b40c5dc1d47058298ed40ebf4b260b9f
+SHA512 (showdim.doc.r79618.tar.xz) = 3edfed812a26d2675a6d7ba6e3a1073019dc10d1b73ba5966ea6494489a6fa8fd33f12119774638ea3a98c55745636f59820dd8bf3c78287a02e1cb1b79cacbe
+Size (showdim.doc.r79618.tar.xz) = 928 bytes

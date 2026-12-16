@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:14:35 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/16 21:37:43 markd Exp $
 
-BLAKE2s (tex-sectsty-15878.2010/sectsty.doc.tar.xz) = 9f5d37d28fd1fdf11b8f98b472a977eaa3286798c3ccfbf129eecb106e1d0293
-SHA512 (tex-sectsty-15878.2010/sectsty.doc.tar.xz) = 09810b81f3a7fcdb4bb0d3b7ffb55261721554d6b0612eb94212a0f0900156ff9cfd2473303257b8e48ee81d8efc45b1fd1cc7aeeadaafd6df5ebec22597fac5
-Size (tex-sectsty-15878.2010/sectsty.doc.tar.xz) = 216824 bytes
+BLAKE2s (sectsty.doc.r79618.tar.xz) = b0293b07c14f9f5b882aeffb0134953c5b25f652bfc96e812647a6b8aac7de43
+SHA512 (sectsty.doc.r79618.tar.xz) = 2f5c66e5741499e8fa18d9f521a2df85b36c2743be948f4b25224c85c83f85bb42eecdc35c690028c10d5c9b77cde8cb70010d7c9fd8b3475569d6221d340050
+Size (sectsty.doc.r79618.tar.xz) = 216820 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:37 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 21:37:43 markd Exp $
 
-BLAKE2s (tex-shadow-20312/shadow.doc.tar.xz) = 8e5df7e502418d403b2c1771ad534d1068ed6216570c447d60f6754ab63ed349
-SHA512 (tex-shadow-20312/shadow.doc.tar.xz) = 221a249a86ecb8dc59d1bd93766743f8d466669b5cd6cdcda460e514d4604246f968cf84d4da3759858061e741990a8364f982711c856cd28e17c76d7fad51a3
-Size (tex-shadow-20312/shadow.doc.tar.xz) = 223580 bytes
+BLAKE2s (shadow.doc.r79618.tar.xz) = b82960e516fcdfd39a96e2a5846dac54d6e83a872fb4d25a4293dc368a58d21e
+SHA512 (shadow.doc.r79618.tar.xz) = 7faab969aaa02458529341e7075f6a43159f58244f00b288b5887bba141eba940178ce908fcac41721fe1f7746bbf3bcbaa9480b8f6ec7757e6d947c8791ae92
+Size (shadow.doc.r79618.tar.xz) = 223584 bytes

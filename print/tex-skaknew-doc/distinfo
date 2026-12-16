@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:39 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 21:37:44 markd Exp $
 
-BLAKE2s (tex-skaknew-20031/skaknew.doc.tar.xz) = 19b587c31a3cb25728d3a5df54b5c002c8691d3343fc74aa008a9ca7da1b1083
-SHA512 (tex-skaknew-20031/skaknew.doc.tar.xz) = 5456595d03da4b2576995abb801d1c7f46c7f1e44f635e889efeb7359e44d2ddef7e934b453a21598d8328110aa585137393325468d272816c072eb1743efeda
-Size (tex-skaknew-20031/skaknew.doc.tar.xz) = 316212 bytes
+BLAKE2s (skaknew.doc.r79618.tar.xz) = bf84242257090d940287a37143e285c105b95a8fc9ed6e9eabef862831d14bf1
+SHA512 (skaknew.doc.r79618.tar.xz) = 7adef296257aebec026a5d365a496e6ac77f4f3e20e1b7fae16f2413a04b2b37d57affadd3632fdab82fa0fd0475482b2379f772e184022ce5eafe50556fbb78
+Size (skaknew.doc.r79618.tar.xz) = 316216 bytes

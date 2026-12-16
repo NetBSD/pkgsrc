@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 11:14:36 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/16 21:37:43 markd Exp $
 
-BLAKE2s (tex-semantic-15878/semantic.doc.tar.xz) = 0efa67a889ce67b076c9eecb4830f6d9d80f70898250cbf1099c06e8ce18e83f
-SHA512 (tex-semantic-15878/semantic.doc.tar.xz) = 8e381764fcb23c40db87146990bb81499c5a6ce7d825aab6c93acfb4fc2b54e33639469777a47917d4a877b435721197ec1da14bea1d2e55d425685370f0544a
-Size (tex-semantic-15878/semantic.doc.tar.xz) = 357820 bytes
+BLAKE2s (semantic.doc.r79618.tar.xz) = 1be146d42972a0830f6cd32a6002b940aa1e0a384945a77f2649f07d675df861
+SHA512 (semantic.doc.r79618.tar.xz) = 99470d6df3330fb72d8d273eee18b58b82c1410ebe73c404945175dfdb4e2f1d24c06f29f6cc9fa6cafc302051fc83e59a5eaebe4f10a9afc48837cb7e07af9b
+Size (semantic.doc.r79618.tar.xz) = 357824 bytes

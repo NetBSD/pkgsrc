@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:41 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 21:37:44 markd Exp $
 
-BLAKE2s (tex-statex-20306/statex.doc.tar.xz) = 21df54d2289c598b0c5ca85c3b4bce70c8f182163d6440fe2ad7d89adb445c4e
-SHA512 (tex-statex-20306/statex.doc.tar.xz) = ce1f239dbbb2023dd42347ffdbd3467562126df56bc05911fa6ad4fa253c4e8ba7d4cc58953030c3ea0e8edcce92136b103bf0de6087317b186097a2cea7ce9c
-Size (tex-statex-20306/statex.doc.tar.xz) = 177208 bytes
+BLAKE2s (statex.doc.r79618.tar.xz) = 04fe1cb7ce24baaab868cabf15d8ce575c9adce075bf4fc840431f2e4729765c
+SHA512 (statex.doc.r79618.tar.xz) = b0ce0bfc4d81da570fe301be6a51fa550b37bef266a7037ba12b585fcc88d901d64efa98801de0ebfba7074dc53a2ede14e884b3af1c15c19923af38160278ad
+Size (statex.doc.r79618.tar.xz) = 177212 bytes

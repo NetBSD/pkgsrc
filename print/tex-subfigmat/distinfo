@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:43 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 21:37:44 markd Exp $
 
-BLAKE2s (tex-subfigmat-20308/subfigmat.tar.xz) = 37236a626c9692fb3f07a71af3728bcfe851f5d65b419603e94d855eeb4d714b
-SHA512 (tex-subfigmat-20308/subfigmat.tar.xz) = 151c20d06fddde046320797396d2319c93deb35fcc311d862ad5abf40080a94cdd68eb9a598b1c3efb654acf096771c2037d937fa4ae89b19e2664e744d079e9
-Size (tex-subfigmat-20308/subfigmat.tar.xz) = 2584 bytes
+BLAKE2s (subfigmat.r79618.tar.xz) = 500746df42af881ab7ca2803e624b27433ef7ea8decfdbd6454c8614e08db45c
+SHA512 (subfigmat.r79618.tar.xz) = dbc204daeb32667752636eea5ea9e613a8ee9f51857985f802203e48fca552f9a5686c560e7117763b7d972baa67045c7ef820e72ae56db0b545054e03aabf45
+Size (subfigmat.r79618.tar.xz) = 2572 bytes

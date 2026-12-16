@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.7 2019/12/06 20:23:22 markd Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/16 21:37:44 markd Exp $
 
 DISTNAME=	subfigure.doc
 PKGNAME=	tex-${DISTNAME:S/./-/}-2.1.5
-TEXLIVE_REV=	15878
+TEXLIVE_REV=	79618
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/subfigure
 COMMENT=	Documentation for tex-subfigure
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.2
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"

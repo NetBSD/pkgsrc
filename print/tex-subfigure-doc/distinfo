@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 11:14:43 nia Exp $
+$NetBSD: distinfo,v 1.8 2026/12/16 21:37:44 markd Exp $
 
-BLAKE2s (tex-subfigure-15878/subfigure.doc.tar.xz) = c4031cda1e72e0edc82b453f4591370e9f5a3674519466abbf7c195b8ad14c22
-SHA512 (tex-subfigure-15878/subfigure.doc.tar.xz) = b3eb910ec996a061b200b38faf4ff6066a9fabf49b09629b5cadaafc56908128cab81b8e53418d44e6d0c91af8b23e9fc6254599ae4d05c90dfd8f6a95049d9f
-Size (tex-subfigure-15878/subfigure.doc.tar.xz) = 344700 bytes
+BLAKE2s (subfigure.doc.r79618.tar.xz) = 930998382007775cec73f36e38124c302632076233b6bd3372f9fd166828425c
+SHA512 (subfigure.doc.r79618.tar.xz) = f148ef68cc8472074fb6f6e7c35ca1df4b6f5962c73a768900477ae33e95800c1df8cae92a680b8a57e73aa0745277e2c5e7c5800fce1a89a1d411d31730cec7
+Size (subfigure.doc.r79618.tar.xz) = 344716 bytes

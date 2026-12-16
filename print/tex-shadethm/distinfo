@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:14:36 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/16 21:37:43 markd Exp $
 
-BLAKE2s (tex-shadethm-20319/shadethm.tar.xz) = ddc479bc1ff3e5b37d89086e2eda562c580d6771b187e7f1e7e2299f20840f5b
-SHA512 (tex-shadethm-20319/shadethm.tar.xz) = a3d1bf5f612396a23f058ae97f11b841b7318436faece136b175b8e17bc06bfc3b20ed4147421aca1bf7e69f931883c7e10c15efc3c2f9e282316911eeb343bb
-Size (tex-shadethm-20319/shadethm.tar.xz) = 7368 bytes
+BLAKE2s (shadethm.r79618.tar.xz) = d8aa986b9743d03b2865456b7cac875d6c2a66ad48fe42aaf3d57d1511421149
+SHA512 (shadethm.r79618.tar.xz) = 016cc10a5c33e9f8c67142fa6d7bd9b44fbafc906ce1ef13b1bf4942b91cd3f778256005fe919f8fd74f830b113ba4ed58b942da88a7b227caacec4351078c34
+Size (shadethm.r79618.tar.xz) = 7556 bytes
