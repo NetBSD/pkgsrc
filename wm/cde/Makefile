@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.9 2025/11/27 20:31:27 vins Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/16 21:12:24 vins Exp $
 
 DISTNAME=	cde-2.5.3
+PKGREVISION=	1
 CATEGORIES=	wm x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=cdesktopenv/files/src/}
 
