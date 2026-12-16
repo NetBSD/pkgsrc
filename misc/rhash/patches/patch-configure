@@ -1,6 +1,8 @@
-$NetBSD: patch-configure,v 1.7 2026/12/15 11:06:40 adam Exp $
+$NetBSD: patch-configure,v 1.8 2026/12/16 13:41:08 adam Exp $
 
 Skip compiler detection magic.
+
+Always provide versioned shared library.
 
 Avoid choosing aligned_alloc() when it's not present, such as CentOS 6
 with lang/gcc7 and older Solaris releases.
@@ -18,6 +20,15 @@ Fix install_name on Darwin.
  
  log_start "compiler working with default options"
  if ! cc_check_cflag; then
+@@ -753,7 +751,7 @@ elif darwin; then
+   SHARED_EXT=".${RHASH_VERSION}.dylib"
+   SO_MAJ_EXT=".${RHASH_VERSION_MAJOR}.dylib"
+   SOLINK_EXT=".dylib"
+-elif linux || bsd || gnu; then
++else
+   # use the full library version for the library file extension
+   SHARED_EXT=".so.${RHASH_VERSION}"
+ fi
 @@ -817,6 +815,16 @@ if test "$OPT_SHANI" = "auto"; then
    finish_check "$HAS_X86_SSE4_SHANI"
  fi

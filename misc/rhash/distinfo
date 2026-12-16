@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.28 2026/12/15 11:06:40 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/16 13:41:07 adam Exp $
 
 BLAKE2s (rhash-1.4.7.tar.gz) = bae9a9239cdce51350a8c4ff9230f52da6827a808634fc271eb22e26419e4071
 SHA512 (rhash-1.4.7.tar.gz) = cfb5fa9ac35b991a3f17c1e45b03509112bd62b243c042d7d8e9f79a3f288ba5a66324335c86e2781ccb0426b31db846ff8f5ac6ad3b0c10c70d03e75ecab00b
 Size (rhash-1.4.7.tar.gz) = 481015 bytes
-SHA1 (patch-configure) = d68f62790cd144c8fd21180903a0dd80e0fac6a5
+SHA1 (patch-configure) = 973a2462e606d33a251a45d80dcc52de13d9dc49
