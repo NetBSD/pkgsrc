@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9152 2026/12/16 13:10:18 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9153 2026/12/16 15:51:05 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13472,3 +13472,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/wikid to 3.4.1 [pin 2026-12-16]
 	Updated chat/matrix-synapse to 1.167.0 [gdt 2026-12-16]
 	Updated www/wikid to 4.0.0 [pin 2026-12-16]
+	Updated security/gsasl to 2.2.5 [wiz 2026-12-16]
