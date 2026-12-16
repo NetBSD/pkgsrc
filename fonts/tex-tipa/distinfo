@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 10:28:32 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/16 21:15:56 markd Exp $
 
-BLAKE2s (tex-tipa-29349/tipa.tar.xz) = 8bf1a1a8cff6849bdf6655eac4466947f428bca41857363f9209250e5475b34d
-SHA512 (tex-tipa-29349/tipa.tar.xz) = 74f6964334104b47a27f0a95ee9ef5719eba48c80a40b72ff53fd90de8d415376c895b6cf6bdafaea7f8b26a1b43086e02be24b4c7c277ddf03b397998f2422e
-Size (tex-tipa-29349/tipa.tar.xz) = 2875752 bytes
+BLAKE2s (tipa.r79618.tar.xz) = 3c6f6464df271cb01a7967cc969945475b1587d39f3085c48225a6b66f7c543c
+SHA512 (tipa.r79618.tar.xz) = 6e9290916d8bb72e45d68fb988eb31ffc7dce0a51476af55a7b4d89f5d384c32a65b62d95ab3a0bc960696a0e2a264c05d2215bd2d4f3b3e9a5a09a09c8bdf9c
+Size (tipa.r79618.tar.xz) = 2876100 bytes
