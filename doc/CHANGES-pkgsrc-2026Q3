@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.19 2026/12/14 16:49:22 bsiegert Exp $
+$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.20 2026/12/16 21:38:51 bsiegert Exp $
 
 Changes to packages and infrastructure on the pkgsrc-2026Q3 branch:
 
@@ -385,3 +385,7 @@ www/nginx: Security fix
 Pullup ticket #7431 - requested by gutteridge
 www/firefox153: Security fix
 www/firefox153-l10n: Security fix
+
+Pullup ticket #7433 - requested by nia
+www/palemoon: security fix
+
