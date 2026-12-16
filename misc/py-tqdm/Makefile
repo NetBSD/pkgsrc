@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.62 2026/09/22 04:42:25 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/16 07:02:47 adam Exp $
 
-DISTNAME=	tqdm-4.70.1
+DISTNAME=	tqdm-4.70.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	misc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/tqdm/}

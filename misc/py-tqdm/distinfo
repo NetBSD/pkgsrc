@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.54 2026/09/22 04:42:25 adam Exp $
+$NetBSD: distinfo,v 1.55 2026/12/16 07:02:47 adam Exp $
 
-BLAKE2s (tqdm-4.70.1.tar.gz) = 4f9770e236cf3f84b2e54f6681a8ee7d7fb272a667be977e4263aecfaf308388
-SHA512 (tqdm-4.70.1.tar.gz) = 4751b31258842ff25fa09a3ffeea68dbc373d5d0c20c3c34570b8d3ba3bb4feb246e141c413915f7b59435c6cfc5b23a52d13bbefd681740c4ea388e9219dda5
-Size (tqdm-4.70.1.tar.gz) = 171846 bytes
+BLAKE2s (tqdm-4.70.2.tar.gz) = dc87fe29ea087faba854691a929b165d0ea262bbca969284845fd3c603c39568
+SHA512 (tqdm-4.70.2.tar.gz) = 6274c757ba01c93331d6e67aa9f8c2002d2a5d3bb2759cee49b3226a6238ae46cfb5ec69c746f4f8e451d5dc61c242d85c230f9874f4abbabaf86e6980355e08
+Size (tqdm-4.70.2.tar.gz) = 167685 bytes
