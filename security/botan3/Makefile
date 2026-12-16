@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.27 2026/11/11 11:55:24 wiz Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/16 20:54:17 nros Exp $
 
-PKGREVISION= 1
+PKGREVISION= 2
 .include "Makefile.common"
 
 PKGNAME=	${DISTNAME:S/Botan/botan3/}
@@ -26,7 +26,7 @@ CONFIGURE_ARGS+=	--with-zlib
 CONFIGURE_ARGS+=	--docdir=share/doc
 CONFIGURE_ARGS+=	--without-sphinx
 CONFIGURE_ARGS+=	--program-suffix=3
-CONFIGURE_ARGS+=	--system-cert-bundle=${PREFIX}/share/mozilla-rootcerts/cacert.pem
+CONFIGURE_ARGS+=	--system-cert-bundle=${SSLCERTBUNDLE}
 CONFIGURE_ARGS+=	--no-install-python-module
 
 PKGCONFIG_OVERRIDE=	src/build-data/botan.pc.in
@@ -67,4 +67,5 @@ TEST_TARGET=	check
 BUILDLINK_API_DEPENDS.sqlite3+=	sqlite3>=3.37.0
 .include "../../databases/sqlite3/buildlink3.mk"
 .include "../../lang/python/tool.mk"
+.include "../../mk/ssl.mk"
 .include "../../mk/bsd.pkg.mk"
