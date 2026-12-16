@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.3 2019/12/06 20:23:10 markd Exp $
-# TeX Live Revision 15878
+# $NetBSD: Makefile,v 1.4 2026/12/16 21:49:10 markd Exp $
 
 DISTNAME=	rcsinfo
 PKGNAME=	tex-${DISTNAME}-1.11
+TEXLIVE_REV=	79618
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/rcsinfo
 COMMENT=	Support for the revision control system
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.0
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"

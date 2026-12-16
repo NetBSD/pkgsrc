@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:30 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 21:49:11 markd Exp $
 
-BLAKE2s (tex-rcsinfo-doc-1.11/rcsinfo.doc.tar.xz) = 564b649da79a883a88174deac939d7f71cf7c8a70a2932a7bda42d1a3ad90b82
-SHA512 (tex-rcsinfo-doc-1.11/rcsinfo.doc.tar.xz) = 7875ea80570b5d1e6a7ff67cc5f94395e3c1ea06d84bec8f030b8f9e00dbce621f100693d74352bd6590f2caf26297d9d35d8441331231e819178588935eca7a
-Size (tex-rcsinfo-doc-1.11/rcsinfo.doc.tar.xz) = 148312 bytes
+BLAKE2s (rcsinfo.doc.r79618.tar.xz) = 394f0cebcbc26f387c9ee245442017f14694754ed5ee5bea129aeddb82444367
+SHA512 (rcsinfo.doc.r79618.tar.xz) = b03835e1ebfacb088ff711800bc0af0089fd632d073b1415cde0ae3221676e42e24e66f70499800a5a42e40b4473987a5b3ac94cd10742017457b551d3dc7421
+Size (rcsinfo.doc.r79618.tar.xz) = 148308 bytes

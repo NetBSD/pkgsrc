@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:33 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/16 21:49:11 markd Exp $
 
-BLAKE2s (tex-rotfloat-18292/rotfloat.doc.tar.xz) = 9e902aa33c43ca15994c391260699ac37b7781739ed373f79c598944fafd535f
-SHA512 (tex-rotfloat-18292/rotfloat.doc.tar.xz) = 89a9e29b43a66e85cac6628fbe4ccbddfcc6d2442af4c5953ddb6d4a01a7d5392387072a7481589a53bc1d28ecba09972c93e09bf4c1415e36bc142760a5264c
-Size (tex-rotfloat-18292/rotfloat.doc.tar.xz) = 214740 bytes
+BLAKE2s (rotfloat.doc.r79618.tar.xz) = bdd505ddeaa80e577ea5d07d727e95d8af90072b1d997c879758a9f76e761153
+SHA512 (rotfloat.doc.r79618.tar.xz) = 03d911b82ea5b499f7c237e5c418fbd63871e9e49e6aa6f7f8b0968633e770a53af4fcdfdb9edcc32a9e590bbbbfb9fa4e419e112ecc2cba80028f065e9b338f
+Size (rotfloat.doc.r79618.tar.xz) = 214720 bytes

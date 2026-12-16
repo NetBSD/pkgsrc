@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 11:14:33 nia Exp $
+$NetBSD: distinfo,v 1.8 2026/12/16 21:49:11 markd Exp $
 
-BLAKE2s (tex-ruhyphen-21081/ruhyphen.tar.xz) = e3337a2f255aee258efa217c295bfe48d5daa83c5b87f038a27ef9f0b33b9d75
-SHA512 (tex-ruhyphen-21081/ruhyphen.tar.xz) = 61434bd3df47d224f4c31213601f976dac8e70e6745e3e4073163195cd00094f6990def3c404eb3e6e6a267f9ecc9ecfa6150afd0951f28275238cba1ddb716b
-Size (tex-ruhyphen-21081/ruhyphen.tar.xz) = 56844 bytes
+BLAKE2s (ruhyphen.r79618.tar.xz) = c928e63bac4feca39f3fa45edf42f0ff66b6995d1ce5ba2646efdc5452e992d5
+SHA512 (ruhyphen.r79618.tar.xz) = 505f21709bfa977584649f0caab88002f0e1d3744fc5c0d1d1f92884b75ee44d9bb60d62b4d68a70b4f3c9c2095cb0ef23a913daa0e9d0194c36af96cede5d7b
+Size (ruhyphen.r79618.tar.xz) = 56708 bytes
