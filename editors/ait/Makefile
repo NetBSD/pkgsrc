@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.7 2026/11/16 01:59:29 ktnb Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/16 14:43:34 ktnb Exp $
 
 DISTNAME=	ait-1.16
 CATEGORIES=	editors
@@ -13,5 +13,11 @@ WRKSRC=		${WRKDIR}/ait
 MAKE_FILE=	makefile
 
 INSTALLATION_DIRS+=	bin man/man1
+
+.include "../../mk/bsd.prefs.mk"
+
+.if ${OPSYS} == "SunOS"
+MAKE_ENV+=	LDOPTFLAGS=-Wl,-z,ignore
+.endif
 
 .include "../../mk/bsd.pkg.mk"
