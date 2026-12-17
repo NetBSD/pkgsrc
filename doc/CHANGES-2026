@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9198 2026/12/17 18:40:44 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9199 2026/12/17 18:41:47 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13559,3 +13559,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-Clone to 0.53 [wiz 2026-12-17]
 	Updated sysutils/mirador to 1.24.0 [pin 2026-12-17]
 	Updated sysutils/onefetch to 3.4.0 [pin 2026-12-17]
+	Updated www/wikid to 4.0.1 [pin 2026-12-17]
