@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:27:48 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 01:50:32 markd Exp $
 
-BLAKE2s (tex-dingbat-27918/dingbat.tar.xz) = b7aaf7e3ac9342cbe3c9c50247c86546ab48d90fd881ea47c378d29ad23d6d90
-SHA512 (tex-dingbat-27918/dingbat.tar.xz) = 50e5e2fe361bf276c0697f23d8a79b7003391fe3402d7544bd005d568a859a45112f9910d2e3be5d60474640261284d81049c2258b27e3f74a21eaa30fecd042
-Size (tex-dingbat-27918/dingbat.tar.xz) = 9240 bytes
+BLAKE2s (dingbat.r79618.tar.xz) = 5a4251beede6d7d367eb8589c24efa797c5998f45243dad63f9026585968585e
+SHA512 (dingbat.r79618.tar.xz) = a4a5d1564dddeeff97a0d91f4b651bacacdcb3aa04cf020e7552d632bda33357e044892eba14320c66d49865c636beb539c2c1c38f8d13d6a2fba15f6d5fed18
+Size (dingbat.r79618.tar.xz) = 9248 bytes
