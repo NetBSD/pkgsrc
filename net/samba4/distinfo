@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.135 2026/12/11 14:39:13 adam Exp $
+$NetBSD: distinfo,v 1.136 2026/12/17 20:38:51 adam Exp $
 
-BLAKE2s (samba-4.25.3.tar.gz) = 82965e84b4e601c36cc107c517727f1c405e6a0e5a8c48d6b9e16ecfa160341d
-SHA512 (samba-4.25.3.tar.gz) = c4b7a2b7ee5795ca07fd0644643dcc71fc856aa5f07550212a5fd9354fc91c8fcb49efed6b4ff8f7a3be12da5838a07e237771f1bc42a84fffa7efdece8076a8
-Size (samba-4.25.3.tar.gz) = 43636161 bytes
+BLAKE2s (samba-4.25.4.tar.gz) = 883cd4e0e6ef957ad600b2ba3c7cf8ad3e9eda0ef0dcd9e53ba46ef14bf908be
+SHA512 (samba-4.25.4.tar.gz) = 637a3b3893dd1f8eca960702ce45b5d359992fd0816281650a2f2426f14ea6207d56dcd34ed1e8bcd9ac32c6a34bcc3d7fe43a8f63e1ff82015583575265555c
+Size (samba-4.25.4.tar.gz) = 43657138 bytes
 SHA1 (patch-buildtools_wafsamba_samba__conftests.py) = d927db17124d2bb5b382885e70a41f84c3929926
 SHA1 (patch-buildtools_wafsamba_samba__install.py) = d801340617da325e3bb70a90350e45cc8e383c2d
 SHA1 (patch-buildtools_wafsamba_samba__pidl.py) = b9015694b80c0e6382d75c806fd6e0eb92e5f998
