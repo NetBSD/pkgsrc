@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:12:48 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 10:16:25 markd Exp $
 
-BLAKE2s (tex-changepage-15878/changepage.doc.tar.xz) = 2eb385d8cf6ad31a11118875158af8f315a55151595c5bd28e657e859f7c4eb4
-SHA512 (tex-changepage-15878/changepage.doc.tar.xz) = 9fb5bb30cf0deda61933b917ee0c0f10c826f9c4da0a26e7bcd1c40802fbc47ba32b953b167bd003d745b4391771ba1828aa21b435abd15741e27428a60c5ebb
-Size (tex-changepage-15878/changepage.doc.tar.xz) = 274712 bytes
+BLAKE2s (changepage.doc.r80279.tar.xz) = eb710262ee2a90c03e119230e77c3889776b54c3356224328fa0a0484baedbe7
+SHA512 (changepage.doc.r80279.tar.xz) = 4b864a391f2a2db4bcbd6b731db143346a30d1998aafbed350cfdf3a718b28889dc9d39552f6871f1d10e267fcfd00fb16ea823c79af1e32ef8891bffede2451
+Size (changepage.doc.r80279.tar.xz) = 147144 bytes
