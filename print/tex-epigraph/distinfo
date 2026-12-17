@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:12 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 22:02:41 markd Exp $
 
-BLAKE2s (epigraph.r54857.tar.xz) = eb1e70e0550cea703937dc826fa931bbe4ca5ed4b94a7aeee923de0de01965f1
-SHA512 (epigraph.r54857.tar.xz) = bfcc661316dadf02c8bc1c4378b04c588ef612f030c764af3119e5c9eb42df667f7da9ad71b90fc2b5dbe7adf4094b05d792ca2fb2292c96035384ce65578293
-Size (epigraph.r54857.tar.xz) = 2000 bytes
+BLAKE2s (epigraph.r81276.tar.xz) = 4c3b9bd56327c470abc8ee6ec33afd62fd4f214c6a9b43d7300dcdcd40ac3733
+SHA512 (epigraph.r81276.tar.xz) = 186b939ff4882a5e03b330b9324a06bd8f03d8276573f91595fca66e00578c8f8cb2c87081faea182e2c32fd23e5276883da8ad8f2f88b5a0e8eff3ccc9b7ed5
+Size (epigraph.r81276.tar.xz) = 2036 bytes
