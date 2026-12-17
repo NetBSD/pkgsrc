@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.42 2026/04/03 03:04:21 markd Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/17 04:17:04 markd Exp $
 
 DISTNAME=	collection-publishers
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78550
+TEXLIVE_REV=	81538
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -15,15 +15,17 @@ DEPENDS+=	texlive-collection-latex-[0-9]*:../../meta-pkgs/texlive-collection-lat
 # depend aastex
 # depend abnt
 DEPENDS+=	tex-abntex2-[0-9]*:../../print/tex-abntex2
+# depend abntex2-ufv
 # depend abntexto
 # depend abntexto-uece
+# depend abntexto-ufc
+# depend academic-paper-abnt
 # depend acmart
 DEPENDS+=	tex-acmconf-[0-9]*:../../print/tex-acmconf
 # depend active-conf
 # depend adfathesis
 # depend aeskwadraat
 # depend afthesis
-# depend aguplus
 # depend aiaa
 # depend amnestyreport
 # depend anonymous-acm
@@ -44,10 +46,12 @@ DEPENDS+=	tex-arsclassica-[0-9]*:../../print/tex-arsclassica
 # depend bangorexam
 # depend bath-bst
 # depend beamer-fuberlin
+# depend beamer-lzu
 # depend beamer-verona
 # depend beilstein
 # depend bfh-ci
 # depend bgteubner
+# depend bibleref-sbl
 # depend bjfuthesis
 # depend bmstu
 # depend bmstu-iu8
@@ -55,18 +59,21 @@ DEPENDS+=	tex-arsclassica-[0-9]*:../../print/tex-arsclassica
 # depend brandeis-dissertation
 # depend brandeis-problemset
 # depend brandeis-thesis
+# depend brandstyler
 # depend buctthesis
 # depend cascadilla
 # depend cesenaexam
 # depend chem-journal
 # depend chifoot
 # depend chs-physics-report
+# depend ciad-beamertheme
 # depend cidarticle
 # depend cje
 DEPENDS+=	tex-cjs-rcs-article-[0-9]*:../../print/tex-cjs-rcs-article
 DEPENDS+=	tex-classicthesis-[0-9]*:../../print/tex-classicthesis
 # depend cleanthesis
 # depend cmpj
+# depend comicdesign
 # depend confproc
 # depend contract
 # depend cqjtuthesis
@@ -74,10 +81,12 @@ DEPENDS+=	tex-classicthesis-[0-9]*:../../print/tex-classicthesis
 # depend dccpaper
 # depend delvierre
 # depend deutschesmuseum
+# depend dfg-crc
 # depend dithesis
 # depend dlrg-templates
 # depend ebook
 # depend ebsthesis
+# depend ecnuthesis
 # depend ecothesis
 # depend edmaths
 # depend ejpecp
@@ -88,6 +97,8 @@ DEPENDS+=	tex-elsarticle-[0-9]*:../../print/tex-elsarticle
 # depend elteiktdk
 # depend elteikthesis
 # depend emisa
+# depend enslyonreview
+# depend enslyonstage
 # depend erdc
 # depend estcpmm
 # depend etsvthor
@@ -102,24 +113,30 @@ DEPENDS+=	tex-elsarticle-[0-9]*:../../print/tex-elsarticle
 # depend gammas
 # depend geradwp
 # depend gfdl
+# depend gia-handout
+# depend gmap-ufrgs
 # depend gradstudentresume
 # depend grant
+# depend graphicnovel
 # depend gsemthesis
 # depend gzt
 # depend h2020proposal
 # depend hagenberg-thesis
 # depend har2nat
+# depend hauthesis
 # depend hduthesis
 # depend hecthese
 # depend hep-paper
 # depend heria
 # depend hfutexam
 # depend hfutthesis
+# depend hicite
 # depend hithesis
 # depend hitszbeamer
 # depend hitszthesis
 # depend hobete
 # depend hu-berlin-bundle
+# depend hust-beamer
 # depend hustthesis
 # depend hustvisual
 # depend iacrj
@@ -134,7 +151,9 @@ DEPENDS+=	tex-ieeetran-[0-9]*:../../print/tex-IEEEtran
 # depend imac
 # depend imtekda
 # depend inkpaper
+# depend instituto-federal-logomaker
 # depend iodhbwm
+# depend iptconf
 # depend iscram
 # depend jacow
 # depend jmlr
@@ -150,6 +169,7 @@ DEPENDS+=	tex-ieeetran-[0-9]*:../../print/tex-IEEEtran
 # depend kdpcover
 # depend kfupm-math-exam
 # depend kluwer
+# depend kpi-thesis
 # depend ksp-thesis
 # depend ku-template
 # depend langsci
@@ -183,6 +203,7 @@ DEPENDS+=	tex-ieeetran-[0-9]*:../../print/tex-IEEEtran
 # depend nddiss
 # depend ndsu-thesis
 # depend ndsu-thesis-2022
+# depend nehgs-register
 # depend nih
 # depend nihbiosketch
 # depend njustthesis
@@ -192,6 +213,7 @@ DEPENDS+=	tex-ieeetran-[0-9]*:../../print/tex-IEEEtran
 # depend novel
 # depend nrc
 # depend nstc-proposal
+# depend nwafupaper
 # depend nwafuthesis
 # depend nwejm
 # depend nxtlatex
@@ -205,6 +227,7 @@ DEPENDS+=	tex-ieeetran-[0-9]*:../../print/tex-IEEEtran
 # depend oup-authoring-template
 # depend pats-resume
 # depend philosophersimprint
+# depend philphys
 # depend phimisci
 # depend pittetd
 # depend pkuthss
@@ -212,11 +235,13 @@ DEPENDS+=	tex-ieeetran-[0-9]*:../../print/tex-IEEEtran
 # depend powerdot-tuliplab
 # depend pracjourn
 # depend prociagssymp
+# depend promec-ufrgs
 # depend proposal
 # depend prtec
 # depend ptptex
 # depend qrbill
 # depend quantumarticle
+# depend rasti-journal
 # depend rebuttal
 # depend regulatory
 # depend resphilosophica
@@ -225,6 +250,7 @@ DEPENDS+=	tex-ieeetran-[0-9]*:../../print/tex-IEEEtran
 DEPENDS+=	tex-revtex-[0-9]*:../../print/tex-revtex
 DEPENDS+=	tex-revtex4-[0-9]*:../../print/tex-revtex4
 # depend revtex4-1
+# depend rhode-island-thesis
 # depend rub-kunstgeschichte
 # depend rutitlepage
 # depend rwth-ci
@@ -232,8 +258,14 @@ DEPENDS+=	tex-revtex4-[0-9]*:../../print/tex-revtex4
 # depend ryethesis
 # depend sageep
 # depend sapthesis
+# depend sblarticle
+# depend sblbook
+# depend sblfonts
+# depend sblidx
+# depend sblreport
 # depend schule
 # depend scientific-thesis-cover
+# depend screenwriter
 # depend scripture
 # depend scrjrnl
 # depend sduthesis
@@ -243,20 +275,23 @@ DEPENDS+=	tex-revtex4-[0-9]*:../../print/tex-revtex4
 # depend seuthesix
 # depend sfee
 # depend shortmathj
-# depend shtthesis
+# depend siicusp-abstracts
 # depend smflatex
 # depend soton
 # depend sphdthesis
 # depend spie
+# depend spim-phdthesisthemes
 # depend sr-vorl
 # depend srdp-mathematik
 # depend sshrc-insight
 # depend stellenbosch
 # depend stellenbosch-2
+# depend suai-report
 # depend suftesi
 # depend sugconf
 # depend sysuthesis
 # depend tabriz-thesis
+# depend tamu-talk
 # depend technion-thesis-template
 # depend texilikechaps
 # depend texilikecover
@@ -270,8 +305,10 @@ DEPENDS+=	tex-revtex4-[0-9]*:../../print/tex-revtex4
 # depend thuthesis
 # depend tidyres
 # depend tiet-question-paper
+# depend tietreport
 # depend timbreicmc
 # depend tlc-article
+# depend tongjithesis
 # depend topletter
 DEPENDS+=	tex-toptesi-[0-9]*:../../print/tex-toptesi
 # depend tuda-ci
@@ -280,6 +317,8 @@ DEPENDS+=	tex-toptesi-[0-9]*:../../print/tex-toptesi
 # depend tugboat-plain
 # depend tui
 # depend turabian
+# depend tvthesis
+# depend ua-jecon
 # depend uaclasses
 # depend uafthesis
 # depend ualberta
@@ -295,6 +334,7 @@ DEPENDS+=	tex-toptesi-[0-9]*:../../print/tex-toptesi
 # depend udiss
 # depend uestcthesis
 # depend ufrgscca
+# depend ugentdocs
 # depend uhhassignment
 # depend uiucredborder
 # depend uiucthesis
@@ -320,14 +360,17 @@ DEPENDS+=	tex-toptesi-[0-9]*:../../print/tex-toptesi
 # depend urcls
 # depend uspatent
 # depend ut-thesis
+# depend utbmciad-report
 # depend utexasthesis
 # depend uvaletter
+# depend uvlhighlight
 # depend uwa-colours
 # depend uwa-letterhead
 # depend uwa-pcf
 # depend uwa-pif
 # depend uwthesis
 # depend vancouver
+# depend westlakethesis
 # depend wsemclassic
 # depend xduthesis
 # depend xduts
