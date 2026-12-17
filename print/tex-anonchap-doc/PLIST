@@ -1,3 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1.1.1 2010/04/11 06:06:10 minskim Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/17 09:26:43 markd Exp $
+share/texmf-dist/doc/latex/anonchap/README.md
 share/texmf-dist/doc/latex/anonchap/anonchap.pdf
 share/texmf-dist/doc/latex/anonchap/anonchap.tex
