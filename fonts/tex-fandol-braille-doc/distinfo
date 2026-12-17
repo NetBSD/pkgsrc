@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/17 22:15:12 markd Exp $
+
+BLAKE2s (fandol-braille.doc.r81238.tar.xz) = 2ea059a36de97fda97b6f34ea00059bcff565f501b0211ac2470a1a49e5cae86
+SHA512 (fandol-braille.doc.r81238.tar.xz) = 368c5364ee0f8e04517e4878bb05d3108cf96d06f1b0ce51d9b2c9f220d6e0a73137c469fa07d67af8eaf9e499fdfdbb831c8b6438dffb7e355f5a0877d6aeb8
+Size (fandol-braille.doc.r81238.tar.xz) = 33876 bytes

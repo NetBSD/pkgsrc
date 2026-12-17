@@ -1,0 +1,5 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/17 22:15:12 markd Exp $
+share/texmf-dist/doc/fonts/fandol-braille/COPYING
+share/texmf-dist/doc/fonts/fandol-braille/README
+share/texmf-dist/doc/fonts/fandol-braille/specimen-fandol-braille.pdf
+share/texmf-dist/doc/fonts/fandol-braille/specimen-fandol-braille.tex

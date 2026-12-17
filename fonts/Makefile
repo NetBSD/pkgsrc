@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.461 2026/09/26 10:25:32 wiz Exp $
+# $NetBSD: Makefile,v 1.462 2026/12/17 22:15:12 markd Exp $
 #
 
 COMMENT=	Fonts
@@ -546,6 +546,8 @@ SUBDIR+=	tex-euxm
 SUBDIR+=	tex-evangelion-jfm
 SUBDIR+=	tex-evangelion-jfm-doc
 SUBDIR+=	tex-fandol
+SUBDIR+=	tex-fandol-braille
+SUBDIR+=	tex-fandol-braille-doc
 SUBDIR+=	tex-fandol-doc
 SUBDIR+=	tex-fbb
 SUBDIR+=	tex-fbb-doc
