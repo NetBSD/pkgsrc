@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.42 2026/12/05 06:17:02 taca Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/17 16:00:56 taca Exp $
 
-DISTNAME=	css_parser-3.5.0
+DISTNAME=	css_parser-3.6.0
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	www
 

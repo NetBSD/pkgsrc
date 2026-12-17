@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.44 2026/12/05 06:17:02 taca Exp $
+$NetBSD: distinfo,v 1.45 2026/12/17 16:00:56 taca Exp $
 
-BLAKE2s (css_parser-3.5.0.gem) = abafe246b218fac5c404b166e4190b26d8ad8ca817c6d6c180dcd033b7735280
-SHA512 (css_parser-3.5.0.gem) = cd611781c9d2f2c2d3192c0a6d49a1ad83ae349a6982fdb91fd8451d019f712d3488fe6353caab443f1fdc625a716121701cd62bf6f462912b8787fd80f4c430
-Size (css_parser-3.5.0.gem) = 25600 bytes
+BLAKE2s (css_parser-3.6.0.gem) = 7b1b1e761c879a6b004e075bf99d4d6f99ed5687a7da985cf0115cfbbf4cf09b
+SHA512 (css_parser-3.6.0.gem) = 5ab594c8cd53855ff0794cc9e5abd87eb93c3a059db941ac18e3a68025e54a9ba9a4b46efff22d2298ebcff4c489fb0b3980b98129be47a9c587437be5c9bb6c
+Size (css_parser-3.6.0.gem) = 25600 bytes
