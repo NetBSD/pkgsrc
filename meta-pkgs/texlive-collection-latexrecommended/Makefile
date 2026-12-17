@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.26 2026/04/03 02:55:24 markd Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/17 08:38:47 markd Exp $
 
 DISTNAME=	collection-latexrecommended
-PKGNAME=	texlive-${DISTNAME}-2026
+PKGNAME=	texlive-${DISTNAME}-2026.81477
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78568
+TEXLIVE_REV=	81477
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -85,6 +85,7 @@ DEPENDS+=	tex-xcolor-[0-9]*:../../print/tex-xcolor
 DEPENDS+=	tex-xfrac-[0-9]*:../../print/tex-xfrac
 DEPENDS+=	tex-xkeyval-[0-9]*:../../print/tex-xkeyval
 DEPENDS+=	tex-xltxtra-[0-9]*:../../print/tex-xltxtra
+DEPENDS+=	tex-xpatch-[0-9]*:../../print/tex-xpatch
 DEPENDS+=	tex-xunicode-[0-9]*:../../print/tex-xunicode
 
 .include "../../mk/bsd.pkg.mk"
