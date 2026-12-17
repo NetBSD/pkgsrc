@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.27 2026/04/04 05:39:28 markd Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/17 03:34:55 markd Exp $
 
 DISTNAME=	collection-langjapanese
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	76651
+TEXLIVE_REV=	81115
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -32,6 +32,7 @@ DEPENDS+=	tex-convbkmk-[0-9]*:../../print/tex-convbkmk
 DEPENDS+=	tex-endnotesj-[0-9]*:../../print/tex-endnotesj
 DEPENDS+=	tex-gckanbun-[0-9]*:../../print/tex-gckanbun
 DEPENDS+=	tex-gentombow-[0-9]*:../../print/tex-gentombow
+# depend gyoudori
 DEPENDS+=	tex-haranoaji-[0-9]*:../../fonts/tex-haranoaji
 DEPENDS+=	tex-haranoaji-extra-[0-9]*:../../fonts/tex-haranoaji-extra
 DEPENDS+=	tex-ieejtran-[0-9]*:../../print/tex-ieejtran
@@ -47,6 +48,7 @@ DEPENDS+=	tex-jpneduenumerate-[0-9]*:../../math/tex-jpneduenumerate
 DEPENDS+=	tex-jpnedumathsymbols-[0-9]*:../../math/tex-jpnedumathsymbols
 DEPENDS+=	tex-jsclasses-[0-9]*:../../print/tex-jsclasses
 DEPENDS+=	tex-kanbun-[0-9]*:../../print/tex-kanbun
+# depend kanruby
 # lshort-japanese is documentation only
 DEPENDS+=	tex-luatexja-[0-9]*:../../print/tex-luatexja
 # depend luwa-ul
@@ -70,8 +72,10 @@ DEPENDS+=	tex-pxchfon-[0-9]*:../../fonts/tex-pxchfon
 DEPENDS+=	tex-pxcjkcat-[0-9]*:../../print/tex-pxcjkcat
 DEPENDS+=	tex-pxjahyper-[0-9]*:../../print/tex-pxjahyper
 DEPENDS+=	tex-pxjodel-[0-9]*:../../fonts/tex-pxjodel
+# depend pxpgftate
 DEPENDS+=	tex-pxrubrica-[0-9]*:../../print/tex-pxrubrica
 DEPENDS+=	tex-pxufont-[0-9]*:../../fonts/tex-pxufont
+# depend showhanmengrid
 # texlive-ja is documentation only
 DEPENDS+=	tex-uplatex-[0-9]*:../../print/tex-uplatex
 DEPENDS+=	tex-uptex-[0-9]*:../../print/tex-uptex
