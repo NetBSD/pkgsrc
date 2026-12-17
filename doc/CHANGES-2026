@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9197 2026/12/17 18:39:08 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9198 2026/12/17 18:40:44 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13558,3 +13558,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/zxing-cpp to 3.2.2 [wiz 2026-12-17]
 	Updated devel/p5-Clone to 0.53 [wiz 2026-12-17]
 	Updated sysutils/mirador to 1.24.0 [pin 2026-12-17]
+	Updated sysutils/onefetch to 3.4.0 [pin 2026-12-17]
