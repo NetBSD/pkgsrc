@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.40 2026/10/24 09:33:53 adam Exp $
+$NetBSD: distinfo,v 1.41 2026/12/17 06:39:26 adam Exp $
 
-BLAKE2s (asgiref-3.13.0.tar.gz) = f7e3fdfc653fea97be6f1207087da94f4b8818393e4654c8e9f31b9793bdc907
-SHA512 (asgiref-3.13.0.tar.gz) = 37255014c341719fbab4bd0fb25c141558921b82497d34829b0c2cdfd7b80e4d191a37a426dd5ea6801e26caf14c449a20926e742f513f36ef3f8156a87e81fe
-Size (asgiref-3.13.0.tar.gz) = 52941 bytes
+BLAKE2s (asgiref-3.14.0.tar.gz) = 6feb51186dce0536f8f6813d30c9b2f5ac579faa2c6cdac7fc5b3404004b4ed9
+SHA512 (asgiref-3.14.0.tar.gz) = ea6e7a4404b5b02d78fc701e99939919b4046f625a84ea026442e0f6805651959355ed11a0812580dec4abafb0c9b954588bba34af826b74fec9c403c51a6359
+Size (asgiref-3.14.0.tar.gz) = 57231 bytes
