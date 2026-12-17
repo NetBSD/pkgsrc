@@ -1,4 +1,4 @@
-# $NetBSD: Makefile.common,v 1.2 2026/12/04 11:27:14 wiz Exp $
+# $NetBSD: Makefile.common,v 1.3 2026/12/17 21:29:57 wiz Exp $
 #
 # used by misc/llama.cpp/Makefile
 # used by wip/py-llama-cpp-scripts/Makefile
@@ -9,6 +9,6 @@ GITHUB_PROJECT=	llama.cpp
 GITHUB_TAG=	v${PKGVERSION_NOREV}
 
 # embedded in version string in binary, and used for downloading UI assets
-LLAMA_VERSION=		1.1.1
-LLAMA_BUILD_NUMBER=	12977
-LLAMA_BUILD_COMMIT=	1579b02545274244eb159d204218d8dfab37baf0
+LLAMA_VERSION=		1.2.0
+LLAMA_BUILD_NUMBER=	13368
+LLAMA_BUILD_COMMIT=	7b923e60af99239b876f33c192b736623ab573cf
