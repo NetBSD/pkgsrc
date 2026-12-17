@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:27:51 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 01:40:04 markd Exp $
 
-BLAKE2s (tex-ecc-15878/ecc.doc.tar.xz) = 7f7cc0eaa058601b9b3c9393e05542820d47b36810a023b4ce08aca9819d7d52
-SHA512 (tex-ecc-15878/ecc.doc.tar.xz) = 03b8e32e4e82885c44b333c722b3a8aa1344149b11b14d4c47a5a152abe1ac60a43e88e76b3bcd797e8e2c1a81a8dcfdbe5367b9d95deda7c25ca3714a0d1ba1
-Size (tex-ecc-15878/ecc.doc.tar.xz) = 2952 bytes
+BLAKE2s (ecc.doc.r79618.tar.xz) = 03c2ebe82ae8abd02802e565a2e1304d789c08d73c0a629ddc946350173fe676
+SHA512 (ecc.doc.r79618.tar.xz) = 1c63a0948ce26763c035b7d247c89c5b1b495786e989fe2bd93386939b3c60a6c77893ce1a40160b9eff2cb8e589aa9fc1047d4ef0583bbcf12d454642800fe5
+Size (ecc.doc.r79618.tar.xz) = 2948 bytes
