@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.15 2026/11/02 07:01:45 taca Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/17 15:12:14 taca Exp $
 
-DISTNAME=	version_gem-1.1.17
+DISTNAME=	version_gem-1.1.19
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
-HOMEPAGE=	https://gitlab.com/oauth-xx/version_gem/
+HOMEPAGE=	https://github.com/ruby-oauth/version_gem
 COMMENT=	Sugar for Version modules
 LICENSE=	mit
 
