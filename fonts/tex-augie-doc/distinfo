@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2022/04/07 05:10:38 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 02:31:16 markd Exp $
 
-BLAKE2s (augie.doc.r61719.tar.xz) = 493b04c90965c7c1f65a6f797c273dbcd2d645586b0809ec89a3d7e460b88150
-SHA512 (augie.doc.r61719.tar.xz) = 434c1d88522ae41e8a41fbeda6685a059fafb8f6cdec26d8737b5f6a6ddcf1e4f2a443ffdffa6b62a74f4abd2ed2e947176f59e64bf5691debeb62d9d54e719b
-Size (augie.doc.r61719.tar.xz) = 3324 bytes
+BLAKE2s (augie.doc.r79618.tar.xz) = 748af800d15463ad342dd71e15bfa568577eaa1d0f0741d02e7bb218717ee5e2
+SHA512 (augie.doc.r79618.tar.xz) = 7e746125853ef655b3286cb97ebe1799f029fa700156866015147cd1c40a922823b01e5198efece13dcb301b79d843410bf1d8d194b592dceffc46c422da03ce
+Size (augie.doc.r79618.tar.xz) = 3328 bytes

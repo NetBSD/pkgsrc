@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:27:29 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:31:16 markd Exp $
 
-BLAKE2s (tex-ascii-font-29989/ascii-font.tar.xz) = d3c7d9d1f3e9cadafaa01a5fb7900543df897087b9019f15145dd4011cfa3179
-SHA512 (tex-ascii-font-29989/ascii-font.tar.xz) = 0257b5a76871d3bd188777210b8c5612919c83d826c5137ccdb6f7ffac5e963272bdc0e262321b4028bf4c2b849ec77a1717ad91b90ab20fc11af84c07407486
-Size (tex-ascii-font-29989/ascii-font.tar.xz) = 48984 bytes
+BLAKE2s (ascii-font.r79618.tar.xz) = d503e5a61899fdea2b91001c667e54f86e0052f4231a836d461e5f8643467aab
+SHA512 (ascii-font.r79618.tar.xz) = 06fc68220d36befba0f117665b72d7bbb445ff49dda28a662da405ec649227995c7afcfa9a0fc2cd4fd0942dd1aa66f5b10ea62b0c75f9e7903b9866ec773ec7
+Size (ascii-font.r79618.tar.xz) = 48996 bytes
