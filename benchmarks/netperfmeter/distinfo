@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/17 21:03:16 drixter Exp $
+
+BLAKE2s (netperfmeter-3.0.0.tar.xz) = 7957db4057df9c4585e55c187f304253b55b5ee2a07968d6b1f417beed8acf78
+SHA512 (netperfmeter-3.0.0.tar.xz) = 08ec44dc70effa1c7fcec5dc115217e010f5278a55b4852a61bd01dba265dc779ad591fa65ac4019551eeaf40d5c0da2cdd086d57fbfff9b327ff73dd13efe36
+Size (netperfmeter-3.0.0.tar.xz) = 2457788 bytes

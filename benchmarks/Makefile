@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.65 2024/12/08 14:16:26 taca Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 21:03:16 drixter Exp $
 #
 
 COMMENT=	Benchmarking tools
@@ -40,6 +40,7 @@ SUBDIR+=	lmbench
 SUBDIR+=	nbench
 SUBDIR+=	netio
 SUBDIR+=	netperf
+SUBDIR+=	netperfmeter
 SUBDIR+=	netpipe
 SUBDIR+=	nettest
 SUBDIR+=	nsieve
