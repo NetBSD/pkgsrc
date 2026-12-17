@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 10:46:59 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/17 02:10:01 markd Exp $
 
-BLAKE2s (tex-contour-18950/contour.doc.tar.xz) = 1b9efe7650d07df1cccaebb20c2e30ce80392c3d08018569f593e9a2654c3ece
-SHA512 (tex-contour-18950/contour.doc.tar.xz) = af1c649d2e5666ee3973395babce4802da2154ba95fa7fc08e378c261a8ea1c5be44053c40c5cc1bd0c74e2c54b659470c3d45063fbbd4330cdc5e664f19bff0
-Size (tex-contour-18950/contour.doc.tar.xz) = 153180 bytes
+BLAKE2s (contour.doc.r79618.tar.xz) = 7ff8adeb17f5a8f2b87f7240639c028fd736dd435fbf1b4e35e61298fede8533
+SHA512 (contour.doc.r79618.tar.xz) = 267bdbc44fe270a282f42e5c3517dd765dea4298bc47de60ae9fc33e2e5cda44c53d9c7d529b7821f9aa64255e21bd67fe5f04ac01638240209d99c6896d3397
+Size (contour.doc.r79618.tar.xz) = 153176 bytes
