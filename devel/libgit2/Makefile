@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.107 2026/11/11 11:52:44 wiz Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/17 16:00:50 adam Exp $
 
-DISTNAME=	libgit2-1.9.7
-PKGREVISION=	4
+DISTNAME=	libgit2-1.9.8
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=libgit2/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

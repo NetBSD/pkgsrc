@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.49 2026/08/14 07:22:25 adam Exp $
+$NetBSD: distinfo,v 1.50 2026/12/17 16:00:50 adam Exp $
 
-BLAKE2s (libgit2-1.9.7.tar.gz) = f08131c03bd363be40b91f0fac3dd4b9a225c42bb982a1fc974307c2ceb68da7
-SHA512 (libgit2-1.9.7.tar.gz) = 96924a4fd87669ad91d40669946cd249b646f3ce85380fc12b553b6c20338ff3c1df5faa6f168b2ca12ed20c8309116a05021f9710ee7ff61e5b8a249172b0ba
-Size (libgit2-1.9.7.tar.gz) = 7769162 bytes
+BLAKE2s (libgit2-1.9.8.tar.gz) = 41fee095a16bc40700294d069d94f843a81576c7d968dfd8ea6000cea514b917
+SHA512 (libgit2-1.9.8.tar.gz) = 126f117ba5d360654cb8128e8c56ef3c2157b1731d7ca5f5ff077dbb0543446741fb8879c8c3c65a71f6669d6ea8b845de3c9d8c446681d0adf054bf3502b9a6
+Size (libgit2-1.9.8.tar.gz) = 7806923 bytes
