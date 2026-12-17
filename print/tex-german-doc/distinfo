@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:13:27 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 01:03:28 markd Exp $
 
-BLAKE2s (tex-german-17039/german.doc.tar.xz) = 507e7cc36a15a0ac7a86a01e5683940bacf749ae05faa9d185863419e2b094da
-SHA512 (tex-german-17039/german.doc.tar.xz) = f2b474e03fe41c75266cc1be319396eb855f30f7bd3a64fc980a16e4c36ab128f25b9cfeddfd392bf1691db627fe39933d0a0fa95f23bc0bc42eedb92d07f231
-Size (tex-german-17039/german.doc.tar.xz) = 193616 bytes
+BLAKE2s (german.doc.r79618.tar.xz) = 8de4ff945b2e996ae6e0f66bae8a63bce814b3fd83e1826a4f347c37d067fbed
+SHA512 (german.doc.r79618.tar.xz) = 332d88dddcda797dfbb3dc3728b5b00c8588c7fff4ab0e7d4994d1385726a59a4445d709325ffd4189e06af082e4e11bbd09bcc028df02d5887e4569652bee72
+Size (german.doc.r79618.tar.xz) = 193596 bytes

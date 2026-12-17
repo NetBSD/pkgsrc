@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.6 2019/12/06 20:21:30 markd Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/17 01:03:28 markd Exp $
 
 DISTNAME=	german
 PKGNAME=	tex-${DISTNAME}-2.5e
-TEXLIVE_REV=	17039
+TEXLIVE_REV=	79618
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
-COMMENT=	LaTeX styles for German typography
-LICENSE=	lppl-1.3c
+HOMEPAGE=	https://ctan.org/pkg/german
+COMMENT=	Support for German typography
+LICENSE=	lppl-1.0
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"
