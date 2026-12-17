@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.34 2026/04/04 05:24:05 markd Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/17 02:45:05 markd Exp $
 
 DISTNAME=	collection-bibtexextra
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	75480
+TEXLIVE_REV=	81019
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -36,12 +36,16 @@ DEPENDS+=	p5-biblatex-biber-[0-9]*:../../print/p5-biblatex-biber
 # depend bibhtml
 DEPENDS+=	tex-biblatex-[0-9]*:../../print/tex-biblatex
 # depend biblatex-abnt
+# depend biblatex-abs-annote
 # depend biblatex-ajc2020unofficial
+# depend biblatex-ams
 # depend biblatex-anonymous
 DEPENDS+=	tex-biblatex-apa-[0-9]*:../../print/tex-biblatex-apa
+# depend biblatex-apa-zh
 # depend biblatex-apa6
 # depend biblatex-archaeology
 # depend biblatex-arthistory-bonn
+# depend biblatex-asa
 # depend biblatex-bath
 # depend biblatex-bookinarticle
 # depend biblatex-bookinother
@@ -59,6 +63,7 @@ DEPENDS+=	tex-biblatex-apa-[0-9]*:../../print/tex-biblatex-apa
 # depend biblatex-gb7714-2015
 # depend biblatex-german-legal
 # depend biblatex-gost
+# depend biblatex-greifswald
 # depend biblatex-historian
 DEPENDS+=	tex-biblatex-ieee-[0-9]*:../../print/tex-biblatex-ieee
 # depend biblatex-ijsra
@@ -105,6 +110,7 @@ DEPENDS+=	tex-biblatex-nature-[0-9]*:../../print/tex-biblatex-nature
 DEPENDS+=	tex-bibtopic-[0-9]*:../../print/tex-bibtopic
 # depend bibtopicprefix
 DEPENDS+=	tex-bibunits-[0-9]*:../../print/tex-bibunits
+# depend bibupdate
 # depend biolett-bst
 # depend bookdb
 DEPENDS+=	tex-breakcites-[0-9]*:../../print/tex-breakcites
@@ -143,6 +149,7 @@ DEPENDS+=	tex-harvard-[0-9]*:../../print/tex-harvard
 # depend icite
 # depend ietfbibs
 # depend ijqc
+# depend import-citation-cff
 # depend inlinebib
 # depend iopart-num
 # depend is-bst
