@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.13 2026/11/19 15:00:18 taca Exp $
+$NetBSD: distinfo,v 1.14 2026/12/17 14:55:02 taca Exp $
 
-BLAKE2s (php-8.5.13.tar.xz) = 23a821b6549dcf2b0fba903ba236e7b5fb3b1b0100657751b4058da5fa9921f9
-SHA512 (php-8.5.13.tar.xz) = 00b5d0fc0a60fb071d060c0964fb3a9b833e1703d6c11aa765596f271cae1a9d8838ddc410af340e9bb62d125ff912e48a06ef630fdd15333c99d61ff50b61d5
-Size (php-8.5.13.tar.xz) = 14600508 bytes
+BLAKE2s (php-8.5.14.tar.xz) = e519d555b4738fa208ad59e966992b6319e739f29db9a4c6130f3a5373eb8345
+SHA512 (php-8.5.14.tar.xz) = 07c543044334287a29c7c85477422e6a02447eca49bd7852ed270796c6cf347930d95888dc0fa517bc4d24a331e55753b08cb99f802f697f41ef9f3c308a0c41
+Size (php-8.5.14.tar.xz) = 14680344 bytes
 SHA1 (patch-build_Makefile.global) = 570d813a05626f633e2ce380ab6668fdc7e8f030
 SHA1 (patch-build_php.m4) = bb72e38ab391ad587962940ba85e8d4de8633dca
 SHA1 (patch-configure.ac) = 20c95915d5e4aa622d04ee923c626789c44fef11
