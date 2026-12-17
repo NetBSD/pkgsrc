@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.4 2026/03/29 03:35:09 markd Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/17 22:25:30 markd Exp $
 
 DISTNAME=	flowfram.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.1
-TEXLIVE_REV=	78101
+PKGNAME=	tex-${DISTNAME:S/./-/}-2.3
+TEXLIVE_REV=	79423
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/flowfram

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/03/29 03:35:09 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 22:25:30 markd Exp $
 
-BLAKE2s (flowfram.doc.r78101.tar.xz) = 314bf67ed223d2fe1894390cbf942b5f038e79ef7b7dd8785f03578c08778850
-SHA512 (flowfram.doc.r78101.tar.xz) = 0067f88f712e795abec32efb288aa0a35dbcd5ba9f97e94ae83b2ab58c5992e457e0f71e91690178ab2e31311ea02be4b27d2123d243b421389b3b655bf93a3a
-Size (flowfram.doc.r78101.tar.xz) = 4755368 bytes
+BLAKE2s (flowfram.doc.r79423.tar.xz) = 28312fde9f9ae4ccb080ce5399f98df14492687e51dd05ead0cc775c0a0c0f48
+SHA512 (flowfram.doc.r79423.tar.xz) = e27cc465e419887275db46a18a1a87cb07533ffa99be6ef2e65e4a8a6b65eb3813d5e886f2d1f10d95c6cda0ed4ed7af7ddaa977f48a0ff7739397a5f2db7d85
+Size (flowfram.doc.r79423.tar.xz) = 4826448 bytes
