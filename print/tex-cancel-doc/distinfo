@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:12:45 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/17 09:46:47 markd Exp $
 
-BLAKE2s (tex-cancel-32508/cancel.doc.tar.xz) = 9864e7880130a65004524ef476c1ed1f8c365928eddadff2b812b3f7a755ce16
-SHA512 (tex-cancel-32508/cancel.doc.tar.xz) = d853f991a9ab26bc122f92be657992d3e3fd495638a043b190b59d6e6195ded174c3d3962552047bc0c366118fca533bd590342d375b136a404f527a1043f9bb
-Size (tex-cancel-32508/cancel.doc.tar.xz) = 261248 bytes
+BLAKE2s (cancel.doc.r81450.tar.xz) = 7d1561f28e78479b5968b5c4c3b6480d2e7b467da3571f9047fde9e20c8f7829
+SHA512 (cancel.doc.r81450.tar.xz) = 9d8629f3d37a6e83a619669a050399a82f33468d7109f399fc58d06a2d1b9688bdc5b063fa22d10e9b9fda51449d68812b8a704eef0e38187e3b91bb0fa2f805
+Size (cancel.doc.r81450.tar.xz) = 262128 bytes
