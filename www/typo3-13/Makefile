@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.21 2026/11/25 17:16:37 wiz Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/17 15:52:28 taca Exp $
 
 DISTNAME=	typo3_src-${VER}
 PKGNAME=	${PHP_PKG_PREFIX}-typo3-${VER}
@@ -25,7 +25,7 @@ REPLACE_PHP+=	vendor/symfony/yaml/Resources/bin/yaml-lint
 REPLACE_PHP+=	vendor/typo3/cms-cli/typo3
 REPLACE_PHP+=	vendor/typo3fluid/fluid/bin/fluid
 
-VER=		13.4.40
+VER=		13.4.42
 
 NO_BUILD=	YES
 TYPO3DIR=	share/typo3
