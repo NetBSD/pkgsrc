@@ -1,6 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2022/04/16 01:37:30 markd Exp $
-share/texmf-dist/fonts/opentype/public/fandol/FandolBraille-Display.otf
-share/texmf-dist/fonts/opentype/public/fandol/FandolBraille-Regular.otf
+@comment $NetBSD: PLIST,v 1.2 2026/12/17 22:06:22 markd Exp $
 share/texmf-dist/fonts/opentype/public/fandol/FandolFang-Regular.otf
 share/texmf-dist/fonts/opentype/public/fandol/FandolHei-Bold.otf
 share/texmf-dist/fonts/opentype/public/fandol/FandolHei-Regular.otf

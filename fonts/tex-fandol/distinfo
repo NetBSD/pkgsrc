@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2022/04/16 01:37:30 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/17 22:06:22 markd Exp $
 
-BLAKE2s (fandol.r37889.tar.xz) = a0f7191dade7fae37a7ddaa164407b36e4b416275f0f639138c1053fdd4e255d
-SHA512 (fandol.r37889.tar.xz) = 309b19d6bff9d3e009610d698a73ba191da70cabd57157f274dfca7583a9e9b31fc30ea52b2b2ab3386be7290a680f8eb47dc92381c3da8251b01d8c6a65c3ff
-Size (fandol.r37889.tar.xz) = 21582588 bytes
+BLAKE2s (fandol.r81295.tar.xz) = ae2774730b59731071d7cf9fc0cb05e520f05e1551c15d0d06b9b2d49122f4e8
+SHA512 (fandol.r81295.tar.xz) = 400285c3593be1d280167d53a42e5d0cce24413943debfffc352b14757e4ec885a3ef10ab76c80f810f90a390b3753334a94cd8616bc9f0dc653d4e48dd23e28
+Size (fandol.r81295.tar.xz) = 21574196 bytes
