@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.19 2026/04/04 05:45:52 markd Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/17 03:55:50 markd Exp $
 
 DISTNAME=	collection-music
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	76267
+TEXLIVE_REV=	80083
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -33,6 +33,7 @@ DEPENDS+=	tex-bagpipe-[0-9]*:../../print/tex-bagpipe
 # depend lilyglyphs
 # depend lyluatex
 # depend m-tx
+# depend mousik
 # depend musical
 # depend musicography
 # depend musixguit
