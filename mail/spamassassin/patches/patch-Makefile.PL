@@ -1,11 +1,11 @@
-$NetBSD: patch-Makefile.PL,v 1.9 2025/08/30 19:30:50 gdt Exp $
+$NetBSD: patch-Makefile.PL,v 1.10 2026/12/17 19:35:19 gdt Exp $
 
   - enable build of qmail-spamc
   - some files (local.cf, *.pre) are managed by pkgsrc, disable
     their installation.
   - pkgsrc creates B_DATADIR, so there is no need to re-set permissions
 
---- Makefile.PL.orig	2025-08-27 13:17:51.000000000 +0000
+--- Makefile.PL.orig	2026-12-14 09:13:08.000000000 +0000
 +++ Makefile.PL
 @@ -71,6 +71,7 @@ my %makefile = (
        'spamassassin.raw' => 'spamassassin',
@@ -15,7 +15,7 @@ $NetBSD: patch-Makefile.PL,v 1.9 2025/08/30 19:30:50 gdt Exp $
        'sa-compile.raw'   => 'sa-compile',
        'sa-awl.raw'       => 'sa-awl',
        'sa-check_spamd.raw' => 'sa-check_spamd',
-@@ -1086,25 +1087,27 @@ qmail/qmail-spamc$(EXE_EXT): spamc/qmail
+@@ -1118,26 +1119,28 @@ qmail/qmail-spamc$(EXE_EXT): spamc/qmail
  
  conf__install:
  	-$(MKPATH) $(B_CONFDIR)
@@ -32,6 +32,7 @@ $NetBSD: patch-Makefile.PL,v 1.9 2025/08/30 19:30:50 gdt Exp $
 -	$(PERL) -MFile::Copy -e "copy(q[rules/v400.pre], q[$(B_CONFDIR)/v400.pre]) unless -f q[$(B_CONFDIR)/v400.pre]"
 -	$(PERL) -MFile::Copy -e "copy(q[rules/v401.pre], q[$(B_CONFDIR)/v401.pre]) unless -f q[$(B_CONFDIR)/v401.pre]"
 -	$(PERL) -MFile::Copy -e "copy(q[rules/v402.pre], q[$(B_CONFDIR)/v402.pre]) unless -f q[$(B_CONFDIR)/v402.pre]"
+-	$(PERL) -MFile::Copy -e "copy(q[rules/v403.pre], q[$(B_CONFDIR)/v403.pre]) unless -f q[$(B_CONFDIR)/v403.pre]"
 +	# manage local.cf and *.pre through pkgsrc .mk files
 +	# $(PERL) -MFile::Copy -e "copy(q[rules/local.cf], q[$(B_CONFDIR)/local.cf]) unless -f q[$(B_CONFDIR)/local.cf]"
 +	# $(PERL) -MFile::Copy -e "copy(q[rules/init.pre], q[$(B_CONFDIR)/init.pre]) unless -f q[$(B_CONFDIR)/init.pre]"
@@ -46,6 +47,7 @@ $NetBSD: patch-Makefile.PL,v 1.9 2025/08/30 19:30:50 gdt Exp $
 +	# $(PERL) -MFile::Copy -e "copy(q[rules/v400.pre], q[$(B_CONFDIR)/v400.pre]) unless -f q[$(B_CONFDIR)/v400.pre]"
 +	# $(PERL) -MFile::Copy -e "copy(q[rules/v401.pre], q[$(B_CONFDIR)/v401.pre]) unless -f q[$(B_CONFDIR)/v401.pre]"
 +	# $(PERL) -MFile::Copy -e "copy(q[rules/v402.pre], q[$(B_CONFDIR)/v402.pre]) unless -f q[$(B_CONFDIR)/v402.pre]"
++	# $(PERL) -MFile::Copy -e "copy(q[rules/v403.pre], q[$(B_CONFDIR)/v403.pre]) unless -f q[$(B_CONFDIR)/v403.pre]"
  
  data__install:
  	-$(MKPATH) $(B_DATADIR)
@@ -53,7 +55,7 @@ $NetBSD: patch-Makefile.PL,v 1.9 2025/08/30 19:30:50 gdt Exp $
  	$(PREPROCESS) $(FIXVARS) -m$(PERM_RW) -Irules -O$(B_DATADIR) $(DATAFILES)
 -	$(CHMOD) $(PERM_RWX) $(B_DATADIR)
 +	# Do not chmod a directorry created by pkgsrc.
-+	#$(CHMOD) $(PERM_RWX) $(B_DATADIR)
++	# $(CHMOD) $(PERM_RWX) $(B_DATADIR)
  
- text_html_doc: made-doc-stamp
- 	$(NOOP)
+ docs__install:
+ 	-$(MKPATH) $(B_DOCSDIR)
