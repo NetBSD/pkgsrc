@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2026/11/15 21:56:56 wiz Exp $
+$NetBSD: distinfo,v 1.24 2026/12/17 08:35:37 adam Exp $
 
-BLAKE2s (josepy-2.3.0.tar.gz) = dc80994be397f01977aaeee99f494bd8fd30bea092ae7c800607c4567cc3c11a
-SHA512 (josepy-2.3.0.tar.gz) = 95130fc80188610d0df6c09c8db071c3c939cfaf8944c020a20e927c098a0ada68a21858e503c2a2e5d0dd8ad751535c86d23e23efcfc958840072f9ee8979fb
-Size (josepy-2.3.0.tar.gz) = 56516 bytes
+BLAKE2s (josepy-2.4.0.tar.gz) = 1302777b7bf60c33ab1dd954447ab70de529f5c70a8e8b2ef1b3409b01690070
+SHA512 (josepy-2.4.0.tar.gz) = 1724801905af93e847aa18a7440419c233e5c2dd741ed9fbb219458af3284066994cec2210b2a4ff4ab02439805a2e598418f6eec57607a7a926bdf776930f27
+Size (josepy-2.4.0.tar.gz) = 59114 bytes
