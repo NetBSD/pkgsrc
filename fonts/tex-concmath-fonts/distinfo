@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:27:44 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:09:31 markd Exp $
 
-BLAKE2s (tex-concmath-fonts-17218/concmath-fonts.tar.xz) = fe5686016fad3e4971d896d0ef182f9d9ba6bfbd10d57001b38a291a1141c002
-SHA512 (tex-concmath-fonts-17218/concmath-fonts.tar.xz) = 494e4ae1cac55a6618b811e420520aad4d7e5e3840e8bd092952bb9b750de9ee5d8917c570b992da989b83b8926b15b835c40b6f10b133d1d0ee38281c08790f
-Size (tex-concmath-fonts-17218/concmath-fonts.tar.xz) = 15160 bytes
+BLAKE2s (concmath-fonts.r79618.tar.xz) = c372a47261f3bd9082e3b9ce4d9b9d2e22bd076cb85e3fdd86c9469c4da9dbe9
+SHA512 (concmath-fonts.r79618.tar.xz) = 23abee755deb5672e0efc9a3132a8255dd06dd9eded07a070c249a1551364705865aa203df65220d7ea9be1f05d81ea0b10b25a6c95617ead96114b08197e85c
+Size (concmath-fonts.r79618.tar.xz) = 15148 bytes

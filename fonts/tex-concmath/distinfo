@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:27:44 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:09:31 markd Exp $
 
-BLAKE2s (tex-concmath-17219/concmath.tar.xz) = 4cabf1a2c47628a8ab27161e03a2282228695862479dcac3db1bea2c78a16308
-SHA512 (tex-concmath-17219/concmath.tar.xz) = f4d9e21b9b21d18ca7380371f769485c16b53945ca5d9a44420f0ac402a5be593c100e7d2a9a90c5abf661676aa431220190c9743c645c22da19f69bea0f2647
-Size (tex-concmath-17219/concmath.tar.xz) = 2160 bytes
+BLAKE2s (concmath.r79618.tar.xz) = 407065d5bb587dc93db338062dd096a8644fb6ee762dd19024edfd6379cbaf79
+SHA512 (concmath.r79618.tar.xz) = 25212270998b5a608a8843a539140200a8135c546180bac5bd3e53700cd3c8fd021bac11192e520f413727482911a99af293a4c47779354c59d5421198180d4a
+Size (concmath.r79618.tar.xz) = 2156 bytes

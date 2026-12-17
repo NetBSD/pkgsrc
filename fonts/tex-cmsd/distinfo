@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:27:43 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:09:31 markd Exp $
 
-BLAKE2s (tex-cmsd-18787/cmsd.tar.xz) = 86c2858ea11d8ac62398729b2521d68a478d06e1aec8c9de43190baf91730130
-SHA512 (tex-cmsd-18787/cmsd.tar.xz) = ed9467b9d4c0ec7cef147627c758009096a9c388bded4fccd40b11579233908e76f99d7666cfb01883a30a22ddd44e3bcbe3e93c46006d691da74f0b0580e958
-Size (tex-cmsd-18787/cmsd.tar.xz) = 1228 bytes
+BLAKE2s (cmsd.r79618.tar.xz) = 3b4ca67cad66780ba68afb88860feaf166f2b2378c8e28b5097decf3f53b6cf5
+SHA512 (cmsd.r79618.tar.xz) = 6fec6ec0900f6dd30a0fa3100267be2faf610997fc559a31399dc5e0069e34a8f3b34919021b6ea050057260694c9cf11da39f96ea82aaffd8cd7f20117e792e
+Size (cmsd.r79618.tar.xz) = 1224 bytes
