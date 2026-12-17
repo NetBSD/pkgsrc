@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 10:27:35 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 02:19:57 markd Exp $
 
-BLAKE2s (tex-boondox-43344/boondox.tar.xz) = ec9ec1ab57d1c0b08e80e2016abadfff00e5e7a99d11a7740da5eec8d492d17b
-SHA512 (tex-boondox-43344/boondox.tar.xz) = f926883df8d882a5fa5b10bc391ea5aa23a4ef234c195c7ca1b2eb496dc706c8ce69dd6db94e49a78e62646a18d8985af097291bae90e372a7f260cba5b186c3
-Size (tex-boondox-43344/boondox.tar.xz) = 204648 bytes
+BLAKE2s (boondox.r79618.tar.xz) = df1968217f98495129ab8658217d77ed7067a29d8b93b27d4342a954efd73a40
+SHA512 (boondox.r79618.tar.xz) = f0161b800894265134a5ca3724a72b0a7f611fc82cd08a20081ef46168cb391d27c8a99ceac8450f950507b5c02e1d9fe23210f8f06bcb714f9bd63f1860d893
+Size (boondox.r79618.tar.xz) = 204704 bytes
