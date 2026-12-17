@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/12/17 04:32:22 markd Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/17 22:18:57 markd Exp $
 
 DISTNAME=	collection-langchinese
-PKGNAME=	texlive-${DISTNAME}-2026pre2
+PKGNAME=	texlive-${DISTNAME}-2026pre3
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
 TEXLIVE_REV=	81295
@@ -20,7 +20,7 @@ DEPENDS+=	tex-arphic-ttf-[0-9]*:../../fonts/tex-arphic-ttf
 DEPENDS+=	tex-cmsd-[0-9]*:../../fonts/tex-cmsd
 # depend exam-zh
 DEPENDS+=	tex-fandol-[0-9]*:../../fonts/tex-fandol
-# depend fandol-braille
+DEPENDS+=	tex-fandol-braille-[0-9]*:../../fonts/tex-fandol-braille
 # depend fduthesis
 # depend gbt9704
 # depend hanzibox
