@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:12:21 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 09:17:49 markd Exp $
 
-BLAKE2s (tex-abstract-15878/abstract.doc.tar.xz) = 9607155780a283bea1a89f008727cbe2f56170eec37b49bb69a368866de125ad
-SHA512 (tex-abstract-15878/abstract.doc.tar.xz) = 3ef1bd908df1218c34c757fb29e67de14d4ed5dd47a47beb50a060bdd4add42f96fddbb4814ae45478ce30478abfdfb1f4a34113543297e5e818992f3d3c740d
-Size (tex-abstract-15878/abstract.doc.tar.xz) = 146720 bytes
+BLAKE2s (abstract.doc.r81076.tar.xz) = 8cf995c435a2e9125ca7be531a1b8f7cf3a22f74cd2694febf0432f1f7a4cea9
+SHA512 (abstract.doc.r81076.tar.xz) = a6b61f69e65d647287c7a50395142d5ab92668987e83ac7ea8a500781c8636b4bae6ef8531c8fd292f2dfe459f7678be92be75553b5c94b03285c638dc308471
+Size (abstract.doc.r81076.tar.xz) = 232424 bytes
