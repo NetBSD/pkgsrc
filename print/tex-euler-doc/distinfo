@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:16 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 01:41:03 markd Exp $
 
-BLAKE2s (tex-euler-17261/euler.doc.tar.xz) = 76cbdb564adb2e614b5a890d7e4188f90e6a45d7d516a2c8432eecfbd413ab0f
-SHA512 (tex-euler-17261/euler.doc.tar.xz) = 4721e114543775fb9d2516a172b4c56e0b72b6c5ea074ef715a92703a3942d92ca58a241140af1b76d80194de3838f5bd7d0d193fee59fb53eeefff0a781e147
-Size (tex-euler-17261/euler.doc.tar.xz) = 236752 bytes
+BLAKE2s (euler.doc.r79618.tar.xz) = 45624dde2e88b69159633607afa45a0ed31387a137b3800f8d18c87b46333634
+SHA512 (euler.doc.r79618.tar.xz) = 8b9198b20f49e89d6faae756bab5f416c192e4462a78c08ce68f2ec3b52f34c413705f258bf2d239ab2a840e03da0988f6a917ec45c050b14b3d5695bc6fee7d
+Size (euler.doc.r79618.tar.xz) = 236756 bytes
