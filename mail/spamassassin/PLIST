@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.26 2026/12/17 20:48:21 gdt Exp $
+@comment $NetBSD: PLIST,v 1.27 2026/12/17 20:50:08 gdt Exp $
 share/doc/spamassassin/HOWTO.Bayes-Redis/Redis-server/RH-redis-server.init
 share/doc/spamassassin/HOWTO.Bayes-Redis/Redis-server/redis.conf
 share/doc/spamassassin/HOWTO.Bayes-Redis/SA-rule/bayes_redis.cf
@@ -12,3 +12,5 @@ share/spamassassin/Mail-SpamAssassin-rules-4.0.0.r1905950.tgz.asc
 share/spamassassin/languages
 share/spamassassin/sa-update-pubkey.txt
 share/spamassassin/user_prefs.template
+share/spamassassin/${RULESARCHIVE}
+share/spamassassin/${RULESARCHIVE}.asc
