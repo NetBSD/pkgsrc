@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9180 2026/12/17 15:43:50 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9181 2026/12/17 15:48:14 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13539,3 +13539,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/ruby-term-ansicolor to 1.13.0 [taca 2026-12-17]
 	Updated security/ruby-metasploit-payloads to 2.0.262 [taca 2026-12-17]
 	Updated www/drupal11 to 11.4.15 [taca 2026-12-17]
+	Updated net/tailscale to 1.106.7 [ktnb 2026-12-17]
