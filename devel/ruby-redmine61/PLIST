@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2026/11/30 16:33:37 taca Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/17 16:23:57 taca Exp $
 bin/redmine61_generate_secret_token${RUBY_SUFFIX}.sh
 bin/redmine61_load_default_data${RUBY_SUFFIX}.sh
 bin/redmine61_migrate_db${RUBY_SUFFIX}.sh
@@ -1721,6 +1721,7 @@ ${RM_DIR}/test/fixtures/files/import_issues_no_data_row.csv
 ${RM_DIR}/test/fixtures/files/import_issues_single_quotation.csv
 ${RM_DIR}/test/fixtures/files/import_issues_utf8_with_bom.csv
 ${RM_DIR}/test/fixtures/files/import_issues_with_relation_and_invalid_issues.csv
+${RM_DIR}/test/fixtures/files/import_issues_with_relations_by_id.csv
 ${RM_DIR}/test/fixtures/files/import_subtasks.csv
 ${RM_DIR}/test/fixtures/files/import_subtasks_with_relations.csv
 ${RM_DIR}/test/fixtures/files/import_subtasks_with_unique_id.csv
