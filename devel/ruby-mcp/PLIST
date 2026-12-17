@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2026/12/05 02:44:11 taca Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/17 15:29:49 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/LICENSE
 ${GEM_LIBDIR}/README.md
@@ -72,6 +72,14 @@ ${GEM_LIBDIR}/lib/mcp/server/pagination.rb
 ${GEM_LIBDIR}/lib/mcp/server/pending_response.rb
 ${GEM_LIBDIR}/lib/mcp/server/request_state_security.rb
 ${GEM_LIBDIR}/lib/mcp/server/subscription_bus.rb
+${GEM_LIBDIR}/lib/mcp/server/task.rb
+${GEM_LIBDIR}/lib/mcp/server/task_executor.rb
+${GEM_LIBDIR}/lib/mcp/server/task_executor/synchronous.rb
+${GEM_LIBDIR}/lib/mcp/server/task_executor/thread.rb
+${GEM_LIBDIR}/lib/mcp/server/task_manager.rb
+${GEM_LIBDIR}/lib/mcp/server/task_record.rb
+${GEM_LIBDIR}/lib/mcp/server/task_registry.rb
+${GEM_LIBDIR}/lib/mcp/server/task_registry/in_memory.rb
 ${GEM_LIBDIR}/lib/mcp/server/transports.rb
 ${GEM_LIBDIR}/lib/mcp/server/transports/event_store.rb
 ${GEM_LIBDIR}/lib/mcp/server/transports/stdio_transport.rb
@@ -84,6 +92,7 @@ ${GEM_LIBDIR}/lib/mcp/skill/frontmatter.rb
 ${GEM_LIBDIR}/lib/mcp/skill/resource_entry.rb
 ${GEM_LIBDIR}/lib/mcp/string_utils.rb
 ${GEM_LIBDIR}/lib/mcp/subscriptions.rb
+${GEM_LIBDIR}/lib/mcp/tasks.rb
 ${GEM_LIBDIR}/lib/mcp/tool.rb
 ${GEM_LIBDIR}/lib/mcp/tool/annotations.rb
 ${GEM_LIBDIR}/lib/mcp/tool/input_schema.rb
