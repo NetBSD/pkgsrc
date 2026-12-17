@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9190 2026/12/17 16:24:07 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9191 2026/12/17 16:30:20 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13550,3 +13550,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/p5-Crypt-OpenPGP to 1.24 [wiz 2026-12-17]
 	Updated devel/ruby-redmine60 to 6.0.13 [taca 2026-12-17]
 	Updated devel/ruby-redmine61 to 6.1.7 [taca 2026-12-17]
+	Updated www/ruby-faraday to 2.16.0 [taca 2026-12-17]
