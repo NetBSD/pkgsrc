@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9206 2026/12/17 22:21:34 schwarz Exp $
+$NetBSD: CHANGES-2026,v 1.9207 2026/12/17 22:34:23 markd Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13570,3 +13570,14 @@ Changes to the packages collection and infrastructure in 2026:
 	Added benchmarks/netperfmeter version 3.0.0 [drixter 2026-12-17]
 	Updated misc/llama.cpp to 1.2.0 [wiz 2026-12-17]
 	Updated editors/nano to 9.4 [schwarz 2027-12-17]
+	Updated print/tex-epigraph to 1.5h [markd 2026-12-17]
+	Updated print/tex-epigraph-doc to 1.5h [markd 2026-12-17]
+	Updated fonts/tex-fandol to 0.4 [markd 2026-12-17]
+	Updated fonts/tex-fandol-doc to 0.4 [markd 2026-12-17]
+	Added fonts/tex-fandol-braille version 0.4 [markd 2026-12-17]
+	Added fonts/tex-fandol-braille-doc version 0.4 [markd 2026-12-17]
+	Updated print/tex-flowfram to 2.3 [markd 2026-12-17]
+	Updated print/tex-flowfram-doc to 2.3 [markd 2026-12-17]
+	Updated print/tex-fontaxes to 2.0.2nb1 [markd 2026-12-17]
+	Updated print/tex-fundus-calligra to 1.11 [markd 2026-12-17]
+	Updated print/tex-fundus-calligra-doc to 1.11 [markd 2026-12-17]
