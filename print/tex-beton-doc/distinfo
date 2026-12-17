@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:12:38 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:19:17 markd Exp $
 
-BLAKE2s (tex-beton-15878/beton.doc.tar.xz) = 58cabd6fda1f7e86aaf444a506d90f2f74eb692be7fdc553d17f6ba43e897622
-SHA512 (tex-beton-15878/beton.doc.tar.xz) = d69cf8e922d467f2fabd84e0a0ed900929e47ef7ecb1c4b130ba915f68520265af1b82c0d1ad855821861fc17f2116104ecb6dfb6ce61c103fdf92a12b7d30dc
-Size (tex-beton-15878/beton.doc.tar.xz) = 59196 bytes
+BLAKE2s (beton.doc.r79618.tar.xz) = f468f427f31748044a30feab35e5afc2aff1ce4adb21c31fc3cd3b88bbfecb03
+SHA512 (beton.doc.r79618.tar.xz) = 1d2cf44f44ee6ac7a65d09e12ccaada04d3493d59413985288df7ce968ac1c35febb1d85bd5abddc4600657caa010b319b3186ec7d1134c052b41832aa5b7ed8
+Size (beton.doc.r79618.tar.xz) = 59196 bytes

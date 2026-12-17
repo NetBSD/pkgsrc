@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.3 2019/12/06 20:18:59 markd Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/17 02:19:17 markd Exp $
 
 DISTNAME=	beton.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2010
-TEXLIVE_REV=	15878
+PKGNAME=	tex-${DISTNAME:S/./-/}-2026
+TEXLIVE_REV=	79618
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/beton
 COMMENT=	Documentation for tex-beton
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.2
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"

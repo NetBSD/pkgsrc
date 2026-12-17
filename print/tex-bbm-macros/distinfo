@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:12:36 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:19:16 markd Exp $
 
-BLAKE2s (tex-bbm-macros-17224/bbm-macros.tar.xz) = 01b5a835d9f11f11d17cbc10e803816748a896245d2b89d37cf5080145ccce8c
-SHA512 (tex-bbm-macros-17224/bbm-macros.tar.xz) = 3adf6e276ca9436dd79746547e241706a54b6f618beb58332b2033a4b17bdc4bccfd8d06f92e805bd680c69fe0572064d055d1f6a9f2ff81de38ad7c55717674
-Size (tex-bbm-macros-17224/bbm-macros.tar.xz) = 1692 bytes
+BLAKE2s (bbm-macros.r79618.tar.xz) = 86216e0fbe0ba6294e28fd2a742e42dffb223e3977ba2b5b5b4a6bb39f3035bd
+SHA512 (bbm-macros.r79618.tar.xz) = ffddddbb0913d04ad63411f84c052affdc46751b70f3d0365479e102ad8cd3884b7112799bf7311fce817ca90caad909b8d003e05693098f50d58836c944a305
+Size (bbm-macros.r79618.tar.xz) = 1688 bytes
