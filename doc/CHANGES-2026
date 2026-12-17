@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9167 2026/12/17 14:45:21 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.9168 2026/12/17 14:52:42 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13526,3 +13526,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/py-infinity to 2.0 [adam 2026-12-17]
 	Updated textproc/py-jsonschema-rs to 0.66.1 [adam 2026-12-17]
 	Updated audio/kew to 4.4.5 [ktnb 2026-12-17]
+	Updated lang/php82 to 8.2.37 [taca 2026-12-17]
