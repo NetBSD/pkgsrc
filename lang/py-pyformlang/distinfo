@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/04/13 06:38:39 adam Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 06:41:14 adam Exp $
 
-BLAKE2s (pyformlang-1.0.11.tar.gz) = 052d259f317b9837f575b85ed39c34bdc8b73b965399238bd0be91f45ab1f29a
-SHA512 (pyformlang-1.0.11.tar.gz) = 5d979ae9e62de9840f90126bda8a5fe4ff64147a135d3bf0f280b77e92b63d430355ee3e524fa5acaa51843d86bf7d0df25c57b7535fdb7233aeb1af33bde6eb
-Size (pyformlang-1.0.11.tar.gz) = 97188 bytes
+BLAKE2s (pyformlang-1.0.13.tar.gz) = a5e22a3c358a327e62f138f2d1fe7171d71b74789ad72fb249f4d122faf7bdd5
+SHA512 (pyformlang-1.0.13.tar.gz) = d0f2fd3b3d8aa1e3ac7b176791f607dc61f1efb4e4caa26aa229950db06982425099cb9c9b00a69156fdb51c707d32ab2c479e2642ce45a1da61b343f4a642b8
+Size (pyformlang-1.0.13.tar.gz) = 113440 bytes
