@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.44 2026/03/14 19:55:58 wiz Exp $
+$NetBSD: distinfo,v 1.45 2026/12/17 11:24:36 wiz Exp $
 
-BLAKE2s (libpciaccess-0.19.tar.xz) = 95a3276054c8f1b352cab371a22f34bf413ecca318bbaa4d4cc0c7b653a3769c
-SHA512 (libpciaccess-0.19.tar.xz) = a20ea0ef3d650e2cdc18423ea4770780ce273c35115eece85dbbb59e5f2e24bdbaf88e53b1648f2c5d4fa34b015a3fe8318721bf5655a86a835db323e6ecd4f7
-Size (libpciaccess-0.19.tar.xz) = 64732 bytes
+BLAKE2s (libpciaccess-0.19.1.tar.xz) = d7d43666d6c77451f1d538de02f93fff43586396ce47129b920dae4f908747ba
+SHA512 (libpciaccess-0.19.1.tar.xz) = 24d86b191327a2d4c6dd3b7eceb80e5bbc92da0eaa269285089049c15d6ca7039308303f2a0f8e64262ad6c3950dc147cf887f9f29584c8625997369b225c8e8
+Size (libpciaccess-0.19.1.tar.xz) = 64728 bytes
 SHA1 (patch-src_netbsd__pci.c) = 6f7ac3a3cad128756aed8e823af57e8737157d1b
 SHA1 (patch-src_solx__devfs.c) = 18bfd9899da30061199232ae2ebc5ead8d4d7a47

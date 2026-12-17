@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.37 2026/03/14 19:55:58 wiz Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/17 11:24:36 wiz Exp $
 
-DISTNAME=	libpciaccess-0.19
+DISTNAME=	libpciaccess-0.19.1
 CATEGORIES=	sysutils x11
 MASTER_SITES=	${MASTER_SITE_XORG:=lib/}
 EXTRACT_SUFX=	.tar.xz
