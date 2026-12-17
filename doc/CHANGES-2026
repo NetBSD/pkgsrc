@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9166 2026/12/17 13:45:05 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9167 2026/12/17 14:45:21 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13525,3 +13525,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added devel/cargo-instruments version 0.4.18 [adam 2026-12-17]
 	Updated math/py-infinity to 2.0 [adam 2026-12-17]
 	Updated textproc/py-jsonschema-rs to 0.66.1 [adam 2026-12-17]
+	Updated audio/kew to 4.4.5 [ktnb 2026-12-17]
