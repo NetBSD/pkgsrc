@@ -1,4 +1,4 @@
-# $NetBSD: options.mk,v 1.2 2026/11/03 09:48:26 wiz Exp $
+# $NetBSD: options.mk,v 1.3 2026/12/17 20:20:35 adam Exp $
 
 PKG_OPTIONS_VAR=	PKG_OPTIONS.ggml
 PKG_SUPPORTED_OPTIONS=	cuda vulkan
@@ -18,7 +18,7 @@ CMAKE_CONFIGURE_ARGS+=	-DCMAKE_CUDA_COMPILER=/usr/local/cuda/bin/nvcc
 .endif
 
 .if !empty(PKG_OPTIONS:Mvulkan)
-DEPENDS+=		shaderc-[0-9]*:../../graphics/shaderc
+DEPENDS+=		shaderc>=0:../../graphics/shaderc
 CMAKE_CONFIGURE_ARGS+=	-DGGML_VULKAN=ON
 PLIST.vulkan=		yes
 .include "../../graphics/vulkan-headers/buildlink3.mk"
