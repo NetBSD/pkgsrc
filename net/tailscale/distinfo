@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.22 2026/12/12 20:03:56 ktnb Exp $
+$NetBSD: distinfo,v 1.23 2026/12/17 15:47:46 ktnb Exp $
 
 BLAKE2s (4d63.com_gocheckcompilerdirectives_@v_v1.4.0.mod) = 6f0b2cbc1dc9440d6fbe1b8a8ded2014f5ac024d61362f95e77c8dd0d8f787a0
 SHA512 (4d63.com_gocheckcompilerdirectives_@v_v1.4.0.mod) = 79a983a219b98631a6a0c3b8b48311ffb5a078ec02cb6f8bda872e2ca92ab6e1198e566cc2eafde81f1577f32c52a9db2e129c4499a8073d9bdc9f53d0db1efc
@@ -780,12 +780,12 @@ Size (github.com_creachadair_taskgroup_@v_v0.14.4.mod) = 363 bytes
 BLAKE2s (github.com_creachadair_taskgroup_@v_v0.14.4.zip) = 0079878b9f53e93b4f69d843d78d1316de2782c0a94ff989960fa658f1b43e76
 SHA512 (github.com_creachadair_taskgroup_@v_v0.14.4.zip) = 85cafef7c4a9e0c039943615213e703925130dfcc47d28e3dfb5fe4624354164394ff8bf5c54a8a94654991a2bd9246fe25a24b32860fa151cf6e0248afc411b
 Size (github.com_creachadair_taskgroup_@v_v0.14.4.zip) = 20990 bytes
-BLAKE2s (github.com_creack_pty_@v_v1.1.24.mod) = 2fc15d9b0ccbfe0fcc12cdfbac84a8aa13448af9752eff151b99bedee2754cd2
-SHA512 (github.com_creack_pty_@v_v1.1.24.mod) = 6aa0da5daae2fb3eb26ac9a6bbf5f9c7feb289b62c00f4707184dba576247bacf63dfb9b1b81c52918eb6c6619ab23d657107387a5b89f76f433e1776315fed5
-Size (github.com_creack_pty_@v_v1.1.24.mod) = 38 bytes
-BLAKE2s (github.com_creack_pty_@v_v1.1.24.zip) = a329832e0f3858866ebb1c1558e75b62483221acff5660b51c6ee827af247caa
-SHA512 (github.com_creack_pty_@v_v1.1.24.zip) = dd497a10bb6be220bc20bf69f3b8cd55d8bb5e0c033a09ab1cc705707e84002aa3c808aa42074b3a704438c4f6d5e98c74abc6660c1aa6a735d7be7f4132cd6c
-Size (github.com_creack_pty_@v_v1.1.24.zip) = 40880 bytes
+BLAKE2s (github.com_creack_pty_@v_v1.1.25-0.20260601142114-9246436fffe8.mod) = 2fc15d9b0ccbfe0fcc12cdfbac84a8aa13448af9752eff151b99bedee2754cd2
+SHA512 (github.com_creack_pty_@v_v1.1.25-0.20260601142114-9246436fffe8.mod) = 6aa0da5daae2fb3eb26ac9a6bbf5f9c7feb289b62c00f4707184dba576247bacf63dfb9b1b81c52918eb6c6619ab23d657107387a5b89f76f433e1776315fed5
+Size (github.com_creack_pty_@v_v1.1.25-0.20260601142114-9246436fffe8.mod) = 38 bytes
+BLAKE2s (github.com_creack_pty_@v_v1.1.25-0.20260601142114-9246436fffe8.zip) = 07630e77d4fa29604f61976ef49c15470f87b79cdf3374670210ba222d798935
+SHA512 (github.com_creack_pty_@v_v1.1.25-0.20260601142114-9246436fffe8.zip) = 267cef3439d122d48ca51d893bbca0c5b6b89b4a21dd89525f0ad6913c3169b123c28ddac4d244af3104ef728b252b1ff79159414bd0fd28c8a1bae130f2fae6
+Size (github.com_creack_pty_@v_v1.1.25-0.20260601142114-9246436fffe8.zip) = 44692 bytes
 BLAKE2s (github.com_creack_pty_@v_v1.1.7.mod) = c52c3969a6b932a86856f34443e04a6def04524a24ae2d8d991c7d3eb2b0af2f
 SHA512 (github.com_creack_pty_@v_v1.1.7.mod) = a41a722efe7f634eebd689a9793f9ee3a89924e6c7917008c6661761c8829d6a897dc71c496f761068c36c590a800f06bbefa4ac59f7761cc0ee2cc68ac5c14c
 Size (github.com_creack_pty_@v_v1.1.7.mod) = 29 bytes
@@ -4011,9 +4011,9 @@ Size (software.sslmate.com_src_go-pkcs12_@v_v0.7.3.mod) = 100 bytes
 BLAKE2s (software.sslmate.com_src_go-pkcs12_@v_v0.7.3.zip) = 0f26205579fba902735fff979d3ba4f41eef8d5b6e1f15c0671b51876ac04149
 SHA512 (software.sslmate.com_src_go-pkcs12_@v_v0.7.3.zip) = 5ed6376bc4c49043156fcd1cd8ece4088d36f160892e84f9c2347fa32c4ede67ddc1c24d010200b35c4f1ff06f2c8819470794d60978ca34997cfabcebef9381
 Size (software.sslmate.com_src_go-pkcs12_@v_v0.7.3.zip) = 70575 bytes
-BLAKE2s (tailscale-a203066cf36480fadbae3c4beca558bb2267ecfd.tar.gz) = 91108368d69a268c399483409b51bcfc9a37faf16c883ca7b7135a84be9628fc
-SHA512 (tailscale-a203066cf36480fadbae3c4beca558bb2267ecfd.tar.gz) = 0e8aa0a9ef0edd584c98a8012741b4ce0eff43c925074f7e273728f471b5f23bcafe96128bd9321cad396aa036d7bf1d914af1d09fd77ba90502650892486fd8
-Size (tailscale-a203066cf36480fadbae3c4beca558bb2267ecfd.tar.gz) = 6268050 bytes
+BLAKE2s (tailscale-41a756844cabf74f2a889514682e1297e8b4486e.tar.gz) = 83f4b43378beaebfc1accf32ee1b6775870062fd79e711e586fe055e80ae4bb5
+SHA512 (tailscale-41a756844cabf74f2a889514682e1297e8b4486e.tar.gz) = 5cab30689159818a6bdb698c53e8c8eeef493f9b6fbe3a47f33b1d78a1eda0a9d39f66ebc3187e67d67ee3b23a1e42e2c206b05e9d9b81bdf6a4217f4996d4b7
+Size (tailscale-41a756844cabf74f2a889514682e1297e8b4486e.tar.gz) = 6266980 bytes
 BLAKE2s (tailscale.com_client_tailscale_v2_@v_v2.10.1.mod) = b1d0294e5bda7181a77ce77868e0d6b09cdf51f2f0a896c2d187432f1f81dcae
 SHA512 (tailscale.com_client_tailscale_v2_@v_v2.10.1.mod) = cb40ef264651843145bf639dbe1a42da0357dd75d646c8a860801e96acdeb26f21d3eec3e8f8ee044af3aa8a80a511b5a3130ea5cc244721c5e5d292314498fa
 Size (tailscale.com_client_tailscale_v2_@v_v2.10.1.mod) = 342 bytes

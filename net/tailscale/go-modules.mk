@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.11 2026/12/04 14:36:52 ktnb Exp $
+# $NetBSD: go-modules.mk,v 1.12 2026/12/17 15:47:46 ktnb Exp $
 
 GO_MODULE_FILES+=	4d63.com/gocheckcompilerdirectives/@v/v1.4.0.mod
 GO_MODULE_FILES+=	4d63.com/gocheckcompilerdirectives/@v/v1.4.0.zip
@@ -260,8 +260,8 @@ GO_MODULE_FILES+=	github.com/creachadair/msync/@v/v0.10.1.mod
 GO_MODULE_FILES+=	github.com/creachadair/msync/@v/v0.10.1.zip
 GO_MODULE_FILES+=	github.com/creachadair/taskgroup/@v/v0.14.4.mod
 GO_MODULE_FILES+=	github.com/creachadair/taskgroup/@v/v0.14.4.zip
-GO_MODULE_FILES+=	github.com/creack/pty/@v/v1.1.24.mod
-GO_MODULE_FILES+=	github.com/creack/pty/@v/v1.1.24.zip
+GO_MODULE_FILES+=	github.com/creack/pty/@v/v1.1.25-0.20260601142114-9246436fffe8.mod
+GO_MODULE_FILES+=	github.com/creack/pty/@v/v1.1.25-0.20260601142114-9246436fffe8.zip
 GO_MODULE_FILES+=	github.com/creack/pty/@v/v1.1.7.mod
 GO_MODULE_FILES+=	github.com/creack/pty/@v/v1.1.9.mod
 GO_MODULE_FILES+=	github.com/curioswitch/go-reassign/@v/v0.3.0.mod
