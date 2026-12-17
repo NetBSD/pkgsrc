@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9196 2026/12/17 18:04:38 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9197 2026/12/17 18:39:08 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13557,3 +13557,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/subnetcalc to 3.0.2nb1 [drixter 2026-12-17]
 	Updated graphics/zxing-cpp to 3.2.2 [wiz 2026-12-17]
 	Updated devel/p5-Clone to 0.53 [wiz 2026-12-17]
+	Updated sysutils/mirador to 1.24.0 [pin 2026-12-17]
