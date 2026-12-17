@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.108 2026/11/11 11:53:20 wiz Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/17 15:55:17 wiz Exp $
 
 DISTNAME=	kajongg-${KAPPSVER}
 PKGREVISION=	4
@@ -22,8 +22,6 @@ REPLACE_PYTHON+=	src/kajongg.py
 REPLACE_PYTHON+=	src/kajonggserver.py
 
 PLIST_SUBST+=	PYPKGVER=${PYPKGPREFIX:S/py//}
-
-PYTHON_VERSIONS_INCOMPATIBLE+=	315 # py-qt6
 
 .include "../../devel/kf6-ki18n/buildlink3.mk"
 .include "../../games/libkmahjongg/buildlink3.mk"

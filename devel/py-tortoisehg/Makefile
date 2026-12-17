@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.113 2026/10/16 19:43:53 adam Exp $
+# $NetBSD: Makefile,v 1.114 2026/12/17 15:55:17 wiz Exp $
 
 DISTNAME=	tortoisehg-7.2.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -36,7 +36,6 @@ INSTALLATION_DIRS+=	share/doc/tortoisehg
 PYTHON_SELF_CONFLICT=	yes
 
 PYTHON_VERSIONS_INCOMPATIBLE=	311 # py-sphinx
-PYTHON_VERSIONS_INCOMPATIBLE+=	315 # py-qt6
 
 pre-build:
 	${RUN} cd ${WRKSRC}/doc && ${MAKE_PROGRAM} SPHINXBUILD=sphinx-build-${PYVERSSUFFIX} html
