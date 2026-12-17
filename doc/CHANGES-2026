@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9159 2026/12/17 06:34:01 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9160 2026/12/17 06:41:34 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13481,3 +13481,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/bind920 to 9.20.32 [taca 2026-12-17]
 	Updated devel/py-uv to 0.13.17 [adam 2026-12-17]
 	Updated devel/py-uv-build to 0.13.17 [adam 2026-12-17]
+	Updated www/py-asgiref to 3.14.0 [adam 2026-12-17]
+	Updated lang/py-pyformlang to 1.0.13 [adam 2026-12-17]
