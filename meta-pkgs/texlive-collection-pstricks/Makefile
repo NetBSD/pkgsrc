@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.22 2026/04/04 05:46:55 markd Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 04:01:44 markd Exp $
 
 DISTNAME=	collection-pstricks
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	77232
+TEXLIVE_REV=	79501
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -28,6 +28,7 @@ DEPENDS+=	tex-pst-3dplot-[0-9]*:../../graphics/tex-pst-3dplot
 # depend pst-am
 # depend pst-antiprism
 # depend pst-arrow
+# depend pst-art
 # depend pst-asr
 # depend pst-bar
 DEPENDS+=	tex-pst-barcode-[0-9]*:../../graphics/tex-pst-barcode
@@ -36,6 +37,7 @@ DEPENDS+=	tex-pst-blur-[0-9]*:../../graphics/tex-pst-blur
 # depend pst-bspline
 # depend pst-calculate
 # depend pst-calendar
+# depend pst-chladni
 # depend pst-cie
 DEPENDS+=	tex-pst-circ-[0-9]*:../../graphics/tex-pst-circ
 DEPENDS+=	tex-pst-coil-[0-9]*:../../graphics/tex-pst-coil
@@ -45,7 +47,10 @@ DEPENDS+=	tex-pst-coil-[0-9]*:../../graphics/tex-pst-coil
 # depend pst-dbicons
 # depend pst-diffraction
 # depend pst-electricfield
+# depend pst-electrolysis
+# depend pst-ellipsoid
 DEPENDS+=	tex-pst-eps-[0-9]*:../../graphics/tex-pst-eps
+# depend pst-eqhz
 # depend pst-eucl
 # depend pst-exa
 # depend pst-feyn
@@ -64,7 +69,10 @@ DEPENDS+=	tex-pst-geo-[0-9]*:../../geography/tex-pst-geo
 DEPENDS+=	tex-pst-gr3d-[0-9]*:../../graphics/tex-pst-gr3d
 DEPENDS+=	tex-pst-grad-[0-9]*:../../graphics/tex-pst-grad
 # depend pst-graphicx
+# depend pst-hertz
 DEPENDS+=	tex-pst-hsb-[0-9]*:../../graphics/tex-pst-hsb
+# depend pst-hyperboloid
+# depend pst-hypertiling
 # depend pst-infixplot
 # depend pst-intersect
 # depend pst-jtree
@@ -108,12 +116,14 @@ DEPENDS+=	tex-pst-slpe-[0-9]*:../../graphics/tex-pst-slpe
 # depend pst-solides3d
 # depend pst-soroban
 # depend pst-spectra
+# depend pst-spectrum
 # depend pst-sphericaltrochoid
 # depend pst-spinner
 # depend pst-stru
 # depend pst-support
 DEPENDS+=	tex-pst-text-[0-9]*:../../graphics/tex-pst-text
 # depend pst-thick
+# depend pst-titration
 DEPENDS+=	tex-pst-tools-[0-9]*:../../graphics/tex-pst-tools
 DEPENDS+=	tex-pst-tree-[0-9]*:../../graphics/tex-pst-tree
 # depend pst-turtle
