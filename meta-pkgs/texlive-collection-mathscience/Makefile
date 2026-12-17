@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.37 2026/04/03 23:43:53 markd Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/17 08:23:11 markd Exp $
 
 DISTNAME=	collection-mathscience
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78574
+TEXLIVE_REV=	81506
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -20,6 +20,7 @@ DEPENDS+=	tex-accents-[0-9]*:../../print/tex-accents
 # depend algobox
 DEPENDS+=	tex-algorithm2e-[0-9]*:../../print/tex-algorithm2e
 DEPENDS+=	tex-algorithmicx-[0-9]*:../../print/tex-algorithmicx
+# depend algorithmlite
 DEPENDS+=	tex-algorithms-[0-9]*:../../print/tex-algorithms
 # depend algpseudocodex
 # depend algxpar
@@ -30,6 +31,7 @@ DEPENDS+=	tex-amstex-[0-9]*:../../print/tex-amstex
 # depend apxproof
 # depend aspen
 # depend atableau
+# depend atomicreactions
 # depend autobreak
 # depend axodraw2
 # depend backnaur
@@ -40,6 +42,7 @@ DEPENDS+=	tex-amstex-[0-9]*:../../print/tex-amstex
 # depend bodeplot
 # depend bohr
 # depend boldtensors
+# depend boolalg
 # depend bosisio
 # depend bpchem
 # depend bracealign
@@ -52,6 +55,7 @@ DEPENDS+=	tex-bussproofs-[0-9]*:../../print/tex-bussproofs
 # depend calculation
 # depend cartonaugh
 # depend cascade
+# depend causalmodels
 # depend causets
 DEPENDS+=	tex-ccfonts-[0-9]*:../../fonts/tex-ccfonts
 # depend ccool
@@ -62,6 +66,7 @@ DEPENDS+=	tex-chemarrow-[0-9]*:../../print/tex-chemarrow
 # depend chemformula
 # depend chemformula-ru
 DEPENDS+=	tex-chemgreek-[0-9]*:../../print/tex-chemgreek
+# depend chemidentifier
 # depend chemmacros
 # depend chemnum
 # depend chemobabel
@@ -95,7 +100,6 @@ DEPENDS+=	tex-concrete-[0-9]*:../../fonts/tex-concrete
 # depend delimset
 # depend derivative
 # depend diffcoeff
-# depend digiconfigs
 # depend dijkstra
 # depend dnsrecord
 # depend domaincoloring
@@ -120,11 +124,14 @@ DEPENDS+=	tex-ebproof-[0-9]*:../../print/tex-ebproof
 # depend extpfeil
 # depend faktor
 # depend fascicules
+# depend fddiagram
 # depend fitch
+# depend fits-astro
 # depend fixdif
 # depend fixmath
 # depend fnspe
 # depend fodot
+# depend folarrow
 # depend formal-grammar
 # depend fouridx
 # depend freealign
@@ -134,8 +141,10 @@ DEPENDS+=	tex-ebproof-[0-9]*:../../print/tex-ebproof
 # depend gastex
 # depend gene-logic
 # depend ghsystem
+# depend glmatrix
 # depend glosmathtools
 # depend gotoh
+# depend graph-theory-symbol
 # depend grundgesetze
 # depend gu
 # depend helmholtz-ellis-ji-notation
@@ -146,9 +155,11 @@ DEPENDS+=	tex-ebproof-[0-9]*:../../print/tex-ebproof
 # depend hepparticles
 # depend hepthesis
 # depend hepunits
+# depend hexdumptikz
 # depend hideproofs
 # depend ibrackets
 # depend includernw
+# depend inspirehep
 # depend interval
 # depend intexgral
 # depend ionumbers
@@ -159,11 +170,16 @@ DEPENDS+=	tex-ebproof-[0-9]*:../../print/tex-ebproof
 # depend karnaugh
 # depend karnaugh-map
 # depend karnaughmap
+# depend kbordermatrix
 # depend keytheorems
+# depend kleinbottle
 # depend kvmap
+# depend lc-visualizer
+# depend leanify
 # depend letterswitharrows
 # depend lie-hasse
 # depend linearregression
+# depend linesys
 # depend linkedthm
 # depend logicproof
 # depend logictools
@@ -171,31 +187,44 @@ DEPENDS+=	tex-ebproof-[0-9]*:../../print/tex-ebproof
 # depend lpform
 # depend lplfitch
 # depend lstbayes
+# depend lt3matrix
 # depend lua-regression
+# depend luacoolprop
 # depend luanumint
+# depend matchedsplit
 # depend math-operator
+# depend math-shorthandz
 # depend mathcommand
 DEPENDS+=	tex-mathcomp-[0-9]*:../../print/tex-mathcomp
+# depend mathdraw
 # depend mathfixs
+# depend mathformule
 # depend mathlig
 DEPENDS+=	tex-mathpartir-[0-9]*:../../math/tex-mathpartir
 # depend mathpunctspace
 # depend mathsemantics
+# depend mathwrap
 # depend matlab-prettifier
 # depend matrix-skeleton
+# depend matrixdiagrams
 # depend mattens
 # depend mecaso
 # depend medmath
 # depend membranecomputing
 # depend memorygraphs
+# depend mermin-equations
 # depend messagepassing
 # depend mgltex
 DEPENDS+=	tex-mhchem-[0-9]*:../../print/tex-mhchem
 # depend mhequ
 # depend miller
 # depend mismath
+# depend moeptikz
+# depend mohelper
 # depend moremath
+# depend mpformulation
 # depend multiobjective
+# depend mystyletau
 # depend naive-ebnf
 # depend namedtensor
 # depend natded
@@ -208,20 +237,26 @@ DEPENDS+=	tex-mhchem-[0-9]*:../../print/tex-mhchem
 # depend numerica
 # depend numerica-plus
 # depend numerica-tables
+# depend numodel-bundle
 # depend objectz
+# depend oddsmath
 # depend odesandpdes
 # depend oplotsymbl
+# depend orbitals
 # depend ot-tableau
 DEPENDS+=	tex-oubraces-[0-9]*:../../print/tex-oubraces
 # depend overarrows
 # depend pascaltriangle
+# depend pdfmathaccents
 # depend perfectcut
 # depend pfdicons
+# depend phtitration
 # depend physconst
 DEPENDS+=	tex-physics-[0-9]*:../../math/tex-physics
 # depend physics-patch
 # depend physics2
 # depend physics3
+# depend physketch
 # depend physunits
 # depend pinoutikz
 # depend pm-isomath
@@ -231,7 +266,9 @@ DEPENDS+=	tex-physics-[0-9]*:../../math/tex-physics
 # depend principia
 # depend proba
 # depend proof-at-the-end
+# depend proofgraph
 # depend prooftrees
+# depend propositions
 # depend pseudo
 # depend pseudocode
 # depend pythonhighlight
@@ -239,6 +276,7 @@ DEPENDS+=	tex-physics-[0-9]*:../../math/tex-physics
 # depend quantikz
 # depend quantum-chemistry-bonn
 # depend quantumcubemodel
+# depend query-astro
 # depend quickderivs
 # depend quickreaction
 # depend quiver
@@ -246,6 +284,7 @@ DEPENDS+=	tex-physics-[0-9]*:../../math/tex-physics
 # depend rank-2-roots
 # depend rbt-mathnotes
 # depend rec-thy
+# depend register-transfer-level
 # depend reptheorem
 # depend resolsysteme
 # depend rest-api
@@ -260,6 +299,7 @@ DEPENDS+=	tex-physics-[0-9]*:../../math/tex-physics
 # depend scratchx
 # depend seqcalc
 # depend sesamanuel
+# depend setbuilder
 # depend sfg
 # depend shuffle
 # depend simplebnf
@@ -285,6 +325,7 @@ DEPENDS+=	tex-stmaryrd-[0-9]*:../../fonts/tex-stmaryrd
 # depend structmech
 # depend struktex
 # depend substances
+# depend substnote
 # depend subsupscripts
 # depend subtext
 # depend susy
@@ -297,17 +338,24 @@ DEPENDS+=	tex-stmaryrd-[0-9]*:../../fonts/tex-stmaryrd
 DEPENDS+=	tex-tensind-[0-9]*:../../print/tex-tensind
 # depend tensor
 # depend tensormatrix
+# depend tensorstyles
 # depend tex-ewd
 # depend textgreek
 # depend textopo
 # depend thermodynamics
 # depend thmbox
 DEPENDS+=	tex-thmtools-[0-9]*:../../print/tex-thmtools
+# depend tikz-chemlab
+# depend tikz-tensor-networks
+# depend tikzphysics
 # depend tiscreen
 # depend tkz-interval
+# depend transition-metals
 DEPENDS+=	tex-turnstile-[0-9]*:../../print/tex-turnstile
 # depend ulqda
+# depend unicodehat
 # depend unitsdef
+# depend uprightsubs
 # depend venn
 # depend witharrows
 # depend xymtex
