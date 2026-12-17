@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:12:51 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/17 10:23:57 markd Exp $
 
-BLAKE2s (tex-chngcntr-47577/chngcntr.doc.tar.xz) = 13480e0eb4968659d3422ac473223bb64e30aa88eaf9789915bdcd38232fe3a1
-SHA512 (tex-chngcntr-47577/chngcntr.doc.tar.xz) = 671e6032ff720f7febe20b2aea8977d57f108f3c80aab5d7a6376c79cb53b4ff88a9e5ebd31883b3a3adbb5321912677c023329f623c6dfef83b227ff5ebd0d9
-Size (tex-chngcntr-47577/chngcntr.doc.tar.xz) = 234200 bytes
+BLAKE2s (chngcntr.doc.r81071.tar.xz) = 046f6c625d3d8d8d1e3dcb2002ef8af30fece475558d0a3fb4e8168f6bd0c90e
+SHA512 (chngcntr.doc.r81071.tar.xz) = 1704cffc4876b6736261fba4433daa0c008a92bdad27f26e0def8c79b7d072c930d8606b3cbda5a223df40a957b4875d005d33900f9971171983fedc87a4c335
+Size (chngcntr.doc.r81071.tar.xz) = 1824 bytes
