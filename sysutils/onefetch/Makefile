@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.47 2026/12/05 09:09:47 pin Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/17 18:40:23 pin Exp $
 
-DISTNAME=	onefetch-3.3.0
+DISTNAME=	onefetch-3.4.0
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=o2sh/}
 
@@ -14,7 +14,7 @@ TOOL_DEPENDS+=	cmake-[0-9]*:../../devel/cmake
 .include "cargo-depends.mk"
 
 USE_TOOLS+=		pkg-config
-RUST_REQ=		1.88
+RUST_REQ=		1.95
 
 INSTALLATION_DIRS=	bin ${PKGMANDIR}/man1
 
