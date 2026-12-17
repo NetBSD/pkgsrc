@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2025/09/15 15:26:51 taca Exp $
+@comment $NetBSD: PLIST,v 1.10 2026/12/17 15:34:46 taca Exp $
 bin/term_cdiff${RUBY_SUFFIX}
 bin/term_colortab${RUBY_SUFFIX}
 bin/term_decolor${RUBY_SUFFIX}
@@ -7,6 +7,8 @@ bin/term_mandel${RUBY_SUFFIX}
 bin/term_plasma${RUBY_SUFFIX}
 bin/term_snow${RUBY_SUFFIX}
 ${GEM_HOME}/cache/${GEM_NAME}.gem
+${GEM_LIBDIR}/.envrc
+${GEM_LIBDIR}/.github/workflows/static.yml
 ${GEM_LIBDIR}/CHANGES.md
 ${GEM_LIBDIR}/Gemfile
 ${GEM_LIBDIR}/LICENSE
@@ -31,20 +33,25 @@ ${GEM_LIBDIR}/lib/term/ansicolor/attribute/color8.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/attribute/intense_color8.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/attribute/text.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/attribute/underline.rb
+${GEM_LIBDIR}/lib/term/ansicolor/common.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/hsl_triple.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/hyperlink.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/movement.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/ppm_reader.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/rgb_color_metrics.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/rgb_triple.rb
+${GEM_LIBDIR}/lib/term/ansicolor/terminal_modes.rb
 ${GEM_LIBDIR}/lib/term/ansicolor/version.rb
 ${GEM_LIBDIR}/term-ansicolor.gemspec
 ${GEM_LIBDIR}/tests/ansicolor_test.rb
 ${GEM_LIBDIR}/tests/attribute_test.rb
 ${GEM_LIBDIR}/tests/hsl_triple_test.rb
 ${GEM_LIBDIR}/tests/hyperlink_test.rb
+${GEM_LIBDIR}/tests/movement_test.rb
 ${GEM_LIBDIR}/tests/ppm_reader_test.rb
 ${GEM_LIBDIR}/tests/rgb_color_metrics_test.rb
 ${GEM_LIBDIR}/tests/rgb_triple_test.rb
+${GEM_LIBDIR}/tests/terminal_modes_test.rb
 ${GEM_LIBDIR}/tests/test_helper.rb
+${GEM_LIBDIR}/tests/underline_test.rb
 ${GEM_HOME}/specifications/${GEM_NAME}.gemspec
