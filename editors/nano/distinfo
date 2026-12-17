@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.90 2026/11/28 07:57:15 schwarz Exp $
+$NetBSD: distinfo,v 1.91 2026/12/17 22:21:34 schwarz Exp $
 
-BLAKE2s (nano-9.3.tar.xz) = b9b50476cabe0d05e1fef096325057953f6df66811024aecd0a58a14e1231666
-SHA512 (nano-9.3.tar.xz) = b4a03717da6a3b9762eba83c6357a8d37adbc5ade14bd0241cb3157718f0d15f8743ad0d8f57041ddc3d6a8b21a1dff7457c64f5a7f77582c01533057e14d20b
-Size (nano-9.3.tar.xz) = 1776496 bytes
+BLAKE2s (nano-9.4.tar.xz) = 5c8afdb17f53e9b64106a423a594bbe121796ea1b3d7d44fc5c257339aa1c00e
+SHA512 (nano-9.4.tar.xz) = c237a76f6c905a6798cecbae226ec6afb926f68a50955674fa87f42e085a29dcf0e7450d50be71c568cd5d0f5d3c620d43ac7e718e937522e9de7a6edb500522
+Size (nano-9.4.tar.xz) = 1800468 bytes
 SHA1 (patch-configure) = 42a773dd8a7942a9066086aa8577bfd6f34405e4
 SHA1 (patch-doc_nano.1) = 2a59300e85b2f7a9449319e208504b1b23aa9021
 SHA1 (patch-doc_nanorc.5) = a41c55008f91b0f580d2c9c12bcb1d472cc5d023
