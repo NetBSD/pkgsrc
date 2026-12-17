@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.13 2026/12/14 08:46:21 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.14 2026/12/17 18:38:48 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aho-corasick-1.1.5
@@ -75,9 +75,9 @@ CARGO_CRATE_DEPENDS+=	indoc-2.0.7
 CARGO_CRATE_DEPENDS+=	instability-0.3.13
 CARGO_CRATE_DEPENDS+=	itertools-0.14.0
 CARGO_CRATE_DEPENDS+=	itoa-1.0.18
-CARGO_CRATE_DEPENDS+=	jiff-1.1.0
-CARGO_CRATE_DEPENDS+=	jiff-core-1.1.0
-CARGO_CRATE_DEPENDS+=	jiff-static-1.1.0
+CARGO_CRATE_DEPENDS+=	jiff-1.1.1
+CARGO_CRATE_DEPENDS+=	jiff-core-1.1.1
+CARGO_CRATE_DEPENDS+=	jiff-static-1.1.1
 CARGO_CRATE_DEPENDS+=	jiff-tzdb-1.0.0
 CARGO_CRATE_DEPENDS+=	jiff-tzdb-platform-1.0.0
 CARGO_CRATE_DEPENDS+=	js-sys-0.3.105
@@ -161,7 +161,7 @@ CARGO_CRATE_DEPENDS+=	regex-syntax-0.8.11
 CARGO_CRATE_DEPENDS+=	ring-0.17.14
 CARGO_CRATE_DEPENDS+=	rustc_version-0.4.1
 CARGO_CRATE_DEPENDS+=	rustix-1.1.4
-CARGO_CRATE_DEPENDS+=	rustls-0.23.46
+CARGO_CRATE_DEPENDS+=	rustls-0.23.49
 CARGO_CRATE_DEPENDS+=	rustls-pki-types-1.15.1
 CARGO_CRATE_DEPENDS+=	rustls-webpki-0.103.16
 CARGO_CRATE_DEPENDS+=	rustversion-1.0.23
@@ -210,13 +210,13 @@ CARGO_CRATE_DEPENDS+=	toml_writer-1.2.0+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	typenum-1.20.1
 CARGO_CRATE_DEPENDS+=	ucd-trie-0.1.7
 CARGO_CRATE_DEPENDS+=	unicode-ident-1.0.24
-CARGO_CRATE_DEPENDS+=	unicode-segmentation-1.13.3
+CARGO_CRATE_DEPENDS+=	unicode-segmentation-1.14.0
 CARGO_CRATE_DEPENDS+=	unicode-truncate-2.0.1
 CARGO_CRATE_DEPENDS+=	unicode-width-0.2.2
 CARGO_CRATE_DEPENDS+=	untrusted-0.9.0
 CARGO_CRATE_DEPENDS+=	uom-0.38.0
-CARGO_CRATE_DEPENDS+=	ureq-3.5.2
-CARGO_CRATE_DEPENDS+=	ureq-proto-0.7.1
+CARGO_CRATE_DEPENDS+=	ureq-3.6.0
+CARGO_CRATE_DEPENDS+=	ureq-proto-0.7.2
 CARGO_CRATE_DEPENDS+=	utf8-zero-0.8.1
 CARGO_CRATE_DEPENDS+=	utf8parse-0.2.2
 CARGO_CRATE_DEPENDS+=	uuid-1.26.1
