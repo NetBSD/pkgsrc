@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.17 2026/04/04 05:30:23 markd Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/17 03:03:06 markd Exp $
 
 DISTNAME=	collection-humanities
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78303
+TEXLIVE_REV=	81219
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -43,6 +43,7 @@ DEPENDS+=	tex-edmac-[0-9]*:../../print/tex-edmac
 # depend lexref
 # depend ling-macros
 # depend linguex
+# depend linguexx
 # depend linguistix
 # depend liturg
 # depend liturgy-cw
@@ -72,6 +73,7 @@ DEPENDS+=	tex-qtree-[0-9]*:../../print/tex-qtree
 # depend theatre
 # depend tree-dvips
 DEPENDS+=	tex-verse-[0-9]*:../../print/tex-verse
+# depend vowelchart
 # depend xyling
 
 META_PACKAGE=	yes
