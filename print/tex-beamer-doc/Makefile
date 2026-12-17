@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.22 2026/03/29 00:06:56 markd Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 09:35:13 markd Exp $
 
 DISTNAME=	beamer.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-3.77
-TEXLIVE_REV=	78101
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.78
+TEXLIVE_REV=	80053
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/beamer

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2026/03/29 00:06:56 markd Exp $
+$NetBSD: distinfo,v 1.24 2026/12/17 09:35:13 markd Exp $
 
-BLAKE2s (beamer.doc.r78101.tar.xz) = 283828122a2cc90d7d4efe51b87619ebf164faf2ec889a63a9dc85f724364bd7
-SHA512 (beamer.doc.r78101.tar.xz) = 0dc41bdd0d7e8e4bbb946b24dc1dede593bcd297b86f5b82569bc155d90ef3e1a8e99c154cd10d58c02ef1a90034ecbf26aed4821af0ed9dac48797d62bc6f31
-Size (beamer.doc.r78101.tar.xz) = 2498136 bytes
+BLAKE2s (beamer.doc.r80053.tar.xz) = 1603a26cc6abbeec75f80c86d45f3163c753ad2d956460a7a684fa41855128b9
+SHA512 (beamer.doc.r80053.tar.xz) = f08df016a3c174cf927b0feb87aa8781330ad66d1d72ee0cca69ff7e34b14e522f4a9aec3cb7ccdbcf8c9e2904071d782924f9da26f8c2b1b2642691e69d6daf
+Size (beamer.doc.r80053.tar.xz) = 2495428 bytes
