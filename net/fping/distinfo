@@ -1,7 +1,5 @@
-$NetBSD: distinfo,v 1.24 2026/01/01 09:24:15 adam Exp $
+$NetBSD: distinfo,v 1.25 2026/12/17 20:24:06 adam Exp $
 
-BLAKE2s (fping-5.5.tar.gz) = 21d05aa8b14587e9824243fed17e627c23781a2833a3d05f4fb95fd7b258afe2
-SHA512 (fping-5.5.tar.gz) = 80fddfb9462b4ed7231d96d21340e75a42a4c481b78fd70f4889422eab86405b1e4b2ee25162478f4c35f273d4a6b1ff81309af9f09121c574509bfd73b1afde
-Size (fping-5.5.tar.gz) = 215522 bytes
-SHA1 (patch-configure) = 444ef5b9335cd88378890c8f2fff14fc9faedf4d
-SHA1 (patch-src_fping.c) = b96b02f0e0f056aaa1adb090c652b520a0501fc3
+BLAKE2s (fping-5.6.tar.gz) = 2a3292add58e4ba0578708f4bb37b95340b13972c10987fc0f88bc2bdf1c41c8
+SHA512 (fping-5.6.tar.gz) = bf4071df971ee5cfbca49ef1c45e3a4978ba424605a78a8bd2bdc77c0a60c6e9f674be19bd8face2011e873135c48d14f1b3574c66b89c9091416caec67995b3
+Size (fping-5.6.tar.gz) = 240438 bytes

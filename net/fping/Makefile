@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.28 2026/01/01 09:24:15 adam Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/17 20:24:06 adam Exp $
 
-DISTNAME=	fping-5.5
+DISTNAME=	fping-5.6
 CATEGORIES=	net
 MASTER_SITES=	http://fping.org/dist/
 
