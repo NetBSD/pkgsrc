@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.14 2026/04/04 05:38:40 markd Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/17 03:29:21 markd Exp $
 
 DISTNAME=	collection-langitalian
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	72943
+TEXLIVE_REV=	79075
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -16,6 +16,7 @@ DEPENDS+=	texlive-collection-basic-[0-9]*:../../meta-pkgs/texlive-collection-bas
 # amsmath-it is documentation only
 # amsthdoc-it is documentation only
 # depend antanilipsum
+# depend attinormativi
 DEPENDS+=	tex-babel-italian-[0-9]*:../../print/tex-babel-italian
 # depend biblatex-accursius
 # depend codicefiscaleitaliano
