@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.33 2026/09/09 10:56:12 markd Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/17 03:51:57 markd Exp $
 
 DISTNAME=	collection-luatex
 PKGNAME=	texlive-${DISTNAME}-2026pre2
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78393
+TEXLIVE_REV=	81518
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -14,6 +14,7 @@ DEPENDS+=	texlive-collection-basic-[0-9]*:../../meta-pkgs/texlive-collection-bas
 
 # depend addliga
 # depend addtoluatexpath
+# depend animategif
 # depend auto-pst-pdf-lua
 # depend barracuda
 # depend bezierplot
@@ -24,11 +25,16 @@ DEPENDS+=	texlive-collection-basic-[0-9]*:../../meta-pkgs/texlive-collection-bas
 # depend chinese-jfm
 # depend cloze
 # depend combofont
+# depend countwords
 # depend cstypo
 DEPENDS+=	tex-ctablestack-[0-9]*:../../print/tex-ctablestack
+# depend deckblatt
+# depend dichromacy
+# depend docref
 # depend ekdosis
 # depend emoji
 # depend emojicite
+# depend emojinames
 # depend enigma
 # depend fancymag
 # depend farbe
@@ -45,6 +51,9 @@ DEPENDS+=	tex-ctablestack-[0-9]*:../../print/tex-ctablestack
 # depend longmath
 # depend lparse
 # depend lt3luabridge
+# depend lua-calendrica
+# depend lua-font-config
+# depend lua-list-hyphen
 DEPENDS+=	tex-lt3luabridge-[0-9]*:../../devel/tex-lt3luabridge
 # depend lua-placeholders
 DEPENDS+=	tex-lua-tinyyaml-[0-9]*:../../devel/tex-lua-tinyyaml
@@ -54,6 +63,8 @@ DEPENDS+=	tex-lua-ul-[0-9]*:../../print/tex-lua-ul
 # depend lua-visual-debug
 # depend lua-widow-control
 # depend luaaddplot
+# depend luaalignstate
+# depend luabreakurl
 # depend luacas
 # depend luacensor
 DEPENDS+=	tex-luacode-[0-9]*:../../print/tex-luacode
@@ -73,11 +84,13 @@ DEPENDS+=	tex-lualatex-math-[0-9]*:../../math/tex-lualatex-math
 DEPENDS+=	tex-lualibs-[0-9]*:../../devel/tex-lualibs
 # depend lualinalg
 # depend lualineno
+# depend luamathaccents
 # depend luamathalign
 # depend luamaths
 # depend luamml
 # depend luamodulartables
 # depend luamplib
+# depend luanumbers
 # depend luaoptions
 DEPENDS+=	tex-luaotfload-[0-9]*:../../fonts/tex-luaotfload
 # depend luapackageloader
@@ -85,6 +98,8 @@ DEPENDS+=	tex-luaotfload-[0-9]*:../../fonts/tex-luaotfload
 # depend luaprogtable
 # depend luaquotes
 # depend luaset
+# depend luastats
+# depend luatagging
 # depend luatbls
 # depend luatex-type-definitions
 # depend luarandom
@@ -94,6 +109,7 @@ DEPENDS+=	tex-luatexbase-[0-9]*:../../devel/tex-luatexbase
 # depend luatextra
 # depend luatikz
 # depend luatruthtable
+# depend luatufte
 # depend luavlna
 DEPENDS+=	tex-luaxml-[0-9]*:../../print/tex-luaxml
 # depend lutabulartools
@@ -103,6 +119,7 @@ DEPENDS+=	tex-luaxml-[0-9]*:../../print/tex-luaxml
 # depend minim-mp
 # depend minim-pdf
 # depend minim-xmp
+# depend monoref
 # depend newpax
 # depend nodetree
 # depend odsfile
@@ -110,12 +127,14 @@ DEPENDS+=	tex-luaxml-[0-9]*:../../print/tex-luaxml
 # depend parstat
 # depend pdfarticle
 # depend pdfextra
+# depend pdfua-letter
 # depend penlight
 # depend penlightplus
 # depend piton
 # depend placeat
 # depend plantuml
 # depend pyluatex
+# depend scholatex
 # depend scikgtex
 DEPENDS+=	tex-seatingchart-[0-9]*:../../graphics/tex-seatingchart
 # depend selnolig
