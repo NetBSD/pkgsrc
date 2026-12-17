@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.48 2026/11/07 16:02:35 taca Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/17 16:30:11 taca Exp $
 
-DISTNAME=	faraday-2.15.0
+DISTNAME=	faraday-2.16.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

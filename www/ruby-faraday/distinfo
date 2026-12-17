@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.45 2026/11/07 16:02:35 taca Exp $
+$NetBSD: distinfo,v 1.46 2026/12/17 16:30:11 taca Exp $
 
-BLAKE2s (faraday-2.15.0.gem) = 353fbb7d9b93a6e54bc57cb56197b00faf380471decdfc2e6b1cdae069633d0a
-SHA512 (faraday-2.15.0.gem) = 6d9975eb05a42d206f8e3cc232b0f536164d7d90d0b5c2d01f8c8cd02915ceee5bc7148f5a705e22f6232bc57f1262e3db58208f1ecd6a4378e1116267a17c3a
-Size (faraday-2.15.0.gem) = 77312 bytes
+BLAKE2s (faraday-2.16.0.gem) = 41676c817a104eb96baa384ff35dd56d6e8687fbc6637c7e2891495dbf181068
+SHA512 (faraday-2.16.0.gem) = e7a926ebee3afaf51b0a05260e5cafe5302083c5d91bbbf85063cb2217bd37959931e3286aff3d987220bcfa5a3f9fde18601f394f932e00c64aa3bc37a7e0a8
+Size (faraday-2.16.0.gem) = 61952 bytes
