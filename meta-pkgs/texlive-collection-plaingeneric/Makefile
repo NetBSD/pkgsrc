@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.30 2026/04/03 03:06:12 markd Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/17 03:58:00 markd Exp $
 
 DISTNAME=	collection-plaingeneric
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78552
+TEXLIVE_REV=	79318
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -26,6 +26,7 @@ DEPENDS+=	tex-apnum>=1.1:../../math/tex-apnum
 # depend chronosys
 # depend collargs
 # depend colorsep
+# depend comment2tex
 DEPENDS+=	tex-compare-[0-9]*:../../print/tex-compare
 # depend crossrefenum
 # depend cweb-old
@@ -91,6 +92,7 @@ DEPENDS+=	tex-path>=3.05:../../print/tex-path
 # depend pdftoolbox
 DEPENDS+=	tex-pitex-[0-9]*:../../print/tex-pitex
 DEPENDS+=	tex-placeins-plain-[0-9]*:../../print/tex-placeins-plain
+# depend plain-grid
 # depend plain-widow
 # depend plainpkg
 DEPENDS+=	tex-plipsum-[0-9]*:../../print/tex-plipsum
