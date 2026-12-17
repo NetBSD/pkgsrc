@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.25 2026/04/04 05:35:04 markd Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/17 04:51:03 markd Exp $
 
 DISTNAME=	collection-langenglish
 PKGNAME=	texlive-${DISTNAME}-2026
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	74022
+TEXLIVE_REV=	79965
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -73,7 +73,6 @@ DEPENDS+=	tex-quran-en-[0-9]*:../../print/tex-quran-en
 # tex-overview is documentation only
 # tex-vpat is documentation only
 # texbytopic is documentation only
-# texonly is documentation only
 # titlepages is documentation only
 # tlc2 is documentation only
 # tlc3-examples is documentation only
@@ -83,7 +82,6 @@ DEPENDS+=	tex-quran-en-[0-9]*:../../print/tex-quran-en
 # visualfaq is documentation only
 # webguide is documentation only
 # wrapstuff-doc-en is documentation only
-# xetexref is documentation only
 # yet-another-guide-latex2e is documentation only
 
 META_PACKAGE=	yes
