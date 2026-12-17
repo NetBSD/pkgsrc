@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/11/02 07:10:59 taca Exp $
+$NetBSD: distinfo,v 1.3 2026/12/17 15:23:17 taca Exp $
 
-BLAKE2s (auth-sanitizer-0.2.5.gem) = d5d64d3209b7f9ea613394cf668d639403523f853f8421cba5d045e8ecc8e463
-SHA512 (auth-sanitizer-0.2.5.gem) = 48a7b7985fa43afd89ab9130bd84c71bbe7c48f2444e20300665fe2d912a0a1b1c094d435dd318d7f07b9ece1fca05db0abd3ca959d3f16a1d3dba6bbc3b4e0e
-Size (auth-sanitizer-0.2.5.gem) = 33792 bytes
+BLAKE2s (auth-sanitizer-0.2.7.gem) = 76d82eee2b6d51ce572dbca96c76ed9bdaa0d9110c84f321cb76a6f65a67e599
+SHA512 (auth-sanitizer-0.2.7.gem) = 10d224548f585be7100bc177db881523b16d0bd2af78d94062b81a347ee9779853993b976df0b66d33ba134a8d6a319f963bee1a88747b53c12c5a3603c29fe1
+Size (auth-sanitizer-0.2.7.gem) = 37888 bytes
