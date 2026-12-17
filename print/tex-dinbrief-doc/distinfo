@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:07 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 01:51:16 markd Exp $
 
-BLAKE2s (tex-dinbrief-15878/dinbrief.doc.tar.xz) = 47927618990c48b7bdd205ee6e6a9bd64d9327d1aaeea1d975e87a2edbaf0cfe
-SHA512 (tex-dinbrief-15878/dinbrief.doc.tar.xz) = bbab411ba8413ad963f2f438db168a62f3e3e36505eef7b7a7c674e7f8410fbbc5ab291439f598e6d82fce82f9b17f16c0af1fd815854fba2d7c28700aca204c
-Size (tex-dinbrief-15878/dinbrief.doc.tar.xz) = 436604 bytes
+BLAKE2s (dinbrief.doc.r79618.tar.xz) = 888bc0dd04ee308db5cc4dfc354dd425e2c852e8decd63460d119aa6fa0bbdb2
+SHA512 (dinbrief.doc.r79618.tar.xz) = 69e43dd19df6f1fbfeafe50eadfb8b3f4e75e4883889e957643ae423caf19828299cd160fb33eed76d1bacd23970cbdd6275869f7d1b75078b93b1b1005bb400
+Size (dinbrief.doc.r79618.tar.xz) = 436580 bytes
