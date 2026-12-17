@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2026/11/19 15:33:16 taca Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/17 15:56:36 taca Exp $
 share/examples/typo3/typo3.conf
 share/typo3/AGENTS.md
 share/typo3/CLAUDE.md
@@ -53,7 +53,6 @@ share/typo3/typo3/sysext/adminpanel/Classes/Modules/InfoModule.php
 share/typo3/typo3/sysext/adminpanel/Classes/Modules/PreviewModule.php
 share/typo3/typo3/sysext/adminpanel/Classes/Modules/TsDebug/TypoScriptWaterfall.php
 share/typo3/typo3/sysext/adminpanel/Classes/Modules/TsDebugModule.php
-share/typo3/typo3/sysext/adminpanel/Classes/Repositories/FrontendGroupsRepository.php
 share/typo3/typo3/sysext/adminpanel/Classes/Service/ConfigurationService.php
 share/typo3/typo3/sysext/adminpanel/Classes/Service/EventDispatcher.php
 share/typo3/typo3/sysext/adminpanel/Classes/Service/ModuleLoader.php
@@ -334,6 +333,7 @@ share/typo3/typo3/sysext/backend/Classes/Form/Behavior/OnFieldChangeTrait.php
 share/typo3/typo3/sysext/backend/Classes/Form/Behavior/ReloadOnFieldChange.php
 share/typo3/typo3/sysext/backend/Classes/Form/Behavior/UpdateBitmaskOnFieldChange.php
 share/typo3/typo3/sysext/backend/Classes/Form/Behavior/UpdateValueOnFieldChange.php
+share/typo3/typo3/sysext/backend/Classes/Form/ColumnsOnlyResolver.php
 share/typo3/typo3/sysext/backend/Classes/Form/Container/AbstractContainer.php
 share/typo3/typo3/sysext/backend/Classes/Form/Container/FileReferenceContainer.php
 share/typo3/typo3/sysext/backend/Classes/Form/Container/FilesControlContainer.php
@@ -1239,6 +1239,7 @@ share/typo3/typo3/sysext/backend/Resources/Public/JavaScript/new-content-element
 share/typo3/typo3/sysext/backend/Resources/Public/JavaScript/new-multiple-pages.js
 share/typo3/typo3/sysext/backend/Resources/Public/JavaScript/new-record-wizard.js
 share/typo3/typo3/sysext/backend/Resources/Public/JavaScript/notification.js
+share/typo3/typo3/sysext/backend/Resources/Public/JavaScript/number-input-wheel-guard.js
 share/typo3/typo3/sysext/backend/Resources/Public/JavaScript/offset.js
 share/typo3/typo3/sysext/backend/Resources/Public/JavaScript/online-media.js
 share/typo3/typo3/sysext/backend/Resources/Public/JavaScript/page-link-handler.js
@@ -1451,6 +1452,7 @@ share/typo3/typo3/sysext/core/Classes/Authentication/Event/LoginAttemptFailedEve
 share/typo3/typo3/sysext/core/Classes/Authentication/Event/MfaVerificationFailedEvent.php
 share/typo3/typo3/sysext/core/Classes/Authentication/Exception/InvalidPageRecordException.php
 share/typo3/typo3/sysext/core/Classes/Authentication/Exception/UserSettingsNotFoundException.php
+share/typo3/typo3/sysext/core/Classes/Authentication/FrontendUserGroup.php
 share/typo3/typo3/sysext/core/Classes/Authentication/GroupResolver.php
 share/typo3/typo3/sysext/core/Classes/Authentication/IpLocker.php
 share/typo3/typo3/sysext/core/Classes/Authentication/JsConfirmation.php
@@ -1467,6 +1469,7 @@ share/typo3/typo3/sysext/core/Classes/Authentication/Mfa/Provider/RecoveryCodesP
 share/typo3/typo3/sysext/core/Classes/Authentication/Mfa/Provider/Totp.php
 share/typo3/typo3/sysext/core/Classes/Authentication/Mfa/Provider/TotpProvider.php
 share/typo3/typo3/sysext/core/Classes/Authentication/MimicServiceInterface.php
+share/typo3/typo3/sysext/core/Classes/Authentication/SimulatableFrontendUserGroupsResolver.php
 share/typo3/typo3/sysext/core/Classes/Authentication/UserSettings.php
 share/typo3/typo3/sysext/core/Classes/Authentication/UserSettingsFactory.php
 share/typo3/typo3/sysext/core/Classes/Authentication/UserSettingsSchema.php
@@ -1661,6 +1664,7 @@ share/typo3/typo3/sysext/core/Classes/DataHandling/ItemsProcessorInterface.php
 share/typo3/typo3/sysext/core/Classes/DataHandling/Localization/DataMapItem.php
 share/typo3/typo3/sysext/core/Classes/DataHandling/Localization/DataMapProcessor.php
 share/typo3/typo3/sysext/core/Classes/DataHandling/Localization/State.php
+share/typo3/typo3/sysext/core/Classes/DataHandling/Localization/SynchronizedTranslationField.php
 share/typo3/typo3/sysext/core/Classes/DataHandling/Localization/VersionToLiveIdMap.php
 share/typo3/typo3/sysext/core/Classes/DataHandling/Model/CorrelationId.php
 share/typo3/typo3/sysext/core/Classes/DataHandling/Model/EntityContext.php
@@ -1803,8 +1807,9 @@ share/typo3/typo3/sysext/core/Classes/Database/Schema/Parser/Parser.php
 share/typo3/typo3/sysext/core/Classes/Database/Schema/Parser/TableBuilder.php
 share/typo3/typo3/sysext/core/Classes/Database/Schema/SchemaDiff.php
 share/typo3/typo3/sysext/core/Classes/Database/Schema/SchemaInformation.php
-share/typo3/typo3/sysext/core/Classes/Database/Schema/SchemaManager/ColumnTypeCommentMethodsTrait.php
+share/typo3/typo3/sysext/core/Classes/Database/Schema/SchemaManager/ColumnTypeCommentTrait.php
 share/typo3/typo3/sysext/core/Classes/Database/Schema/SchemaManager/CoreSchemaManagerFactory.php
+share/typo3/typo3/sysext/core/Classes/Database/Schema/SchemaManager/IntrospectedTablePostProcessingTrait.php
 share/typo3/typo3/sysext/core/Classes/Database/Schema/SchemaManager/MySQLSchemaManager.php
 share/typo3/typo3/sysext/core/Classes/Database/Schema/SchemaManager/PostgreSQLSchemaManager.php
 share/typo3/typo3/sysext/core/Classes/Database/Schema/SchemaManager/SQLiteSchemaManager.php
@@ -1870,8 +1875,11 @@ share/typo3/typo3/sysext/core/Classes/Domain/Record/VersionInfo.php
 share/typo3/typo3/sysext/core/Classes/Domain/RecordFactory.php
 share/typo3/typo3/sysext/core/Classes/Domain/RecordInterface.php
 share/typo3/typo3/sysext/core/Classes/Domain/RecordPropertyClosure.php
+share/typo3/typo3/sysext/core/Classes/Domain/Repository/PageDescendantsRepository.php
 share/typo3/typo3/sysext/core/Classes/Domain/Repository/PageRepository.php
+share/typo3/typo3/sysext/core/Classes/Domain/Repository/RecordDescendantsRepository.php
 share/typo3/typo3/sysext/core/Classes/Error/AbstractExceptionHandler.php
+share/typo3/typo3/sysext/core/Classes/Error/AnonymizeTokenTrait.php
 share/typo3/typo3/sysext/core/Classes/Error/DebugExceptionHandler.php
 share/typo3/typo3/sysext/core/Classes/Error/ErrorHandler.php
 share/typo3/typo3/sysext/core/Classes/Error/ErrorHandlerInterface.php
@@ -2434,6 +2442,7 @@ share/typo3/typo3/sysext/core/Classes/Resource/Security/SvgSanitizer.php
 share/typo3/typo3/sysext/core/Classes/Resource/Security/SvgTypeCheck.php
 share/typo3/typo3/sysext/core/Classes/Resource/Service/ConfigurationService.php
 share/typo3/typo3/sysext/core/Classes/Resource/Service/ExtractorService.php
+share/typo3/typo3/sysext/core/Classes/Resource/Service/FileDumpService.php
 share/typo3/typo3/sysext/core/Classes/Resource/Service/FileProcessingService.php
 share/typo3/typo3/sysext/core/Classes/Resource/Service/ImageProcessingService.php
 share/typo3/typo3/sysext/core/Classes/Resource/Service/ResourceConsistencyService.php
@@ -2545,6 +2554,8 @@ share/typo3/typo3/sysext/core/Classes/Schema/FlexFormSchema.php
 share/typo3/typo3/sysext/core/Classes/Schema/FlexFormSchemaFactory.php
 share/typo3/typo3/sysext/core/Classes/Schema/LanguageMarker.php
 share/typo3/typo3/sysext/core/Classes/Schema/PassiveRelation.php
+share/typo3/typo3/sysext/core/Classes/Schema/RecordFieldResolver.php
+share/typo3/typo3/sysext/core/Classes/Schema/RecordTypeResolver.php
 share/typo3/typo3/sysext/core/Classes/Schema/RelationMap.php
 share/typo3/typo3/sysext/core/Classes/Schema/RelationMapBuilder.php
 share/typo3/typo3/sysext/core/Classes/Schema/RelationshipType.php
@@ -2707,6 +2718,7 @@ share/typo3/typo3/sysext/core/Classes/Site/Set/SetError.php
 share/typo3/typo3/sysext/core/Classes/Site/Set/SetRegistry.php
 share/typo3/typo3/sysext/core/Classes/Site/Set/YamlSetDefinitionProvider.php
 share/typo3/typo3/sysext/core/Classes/Site/SiteAwareInterface.php
+share/typo3/typo3/sysext/core/Classes/Site/SiteBaseValidator.php
 share/typo3/typo3/sysext/core/Classes/Site/SiteFinder.php
 share/typo3/typo3/sysext/core/Classes/Site/SiteLanguageAwareInterface.php
 share/typo3/typo3/sysext/core/Classes/Site/SiteLanguageAwareTrait.php
@@ -2715,6 +2727,7 @@ share/typo3/typo3/sysext/core/Classes/Site/SiteSettingsFactory.php
 share/typo3/typo3/sysext/core/Classes/Site/SiteSettingsProvider.php
 share/typo3/typo3/sysext/core/Classes/Site/SiteSettingsService.php
 share/typo3/typo3/sysext/core/Classes/Site/TcaSiteSetCollector.php
+share/typo3/typo3/sysext/core/Classes/Site/WebMountSiteFinder.php
 share/typo3/typo3/sysext/core/Classes/Slug/SlugNormalizer.php
 share/typo3/typo3/sysext/core/Classes/SysLog/Action.php
 share/typo3/typo3/sysext/core/Classes/SysLog/Action/Cache.php
@@ -4583,6 +4596,11 @@ share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-108604-Mi
 share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-109872-RaiseSymfony7xPackagesTo74.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-110422-IndexDefinitionsCheckedAgainstTable.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-110454-TranslationSourceIndexCoversTranslationLookups.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-110695-EmptyAllowedMimeTypesRefusesFileUploads.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-110955-NewIsInstallingSystemSetting.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-111411-PageTranslationsInheritUsergroupAccessRights.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-111614-ExtbaseIgnoresTemplatePathsAndPersistenceInFlexForms.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-111656-FinisherOptionPlaceholdersAreResolvedSafely.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Important-92187-EvaluationOfIncomingHTTPHeaderX-Forwarded-Proto.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/13.4.x/Index.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/13.4/Deprecation-105076-PluginContentElementAndPluginSubTypes.rst
@@ -5013,16 +5031,21 @@ share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-100465-Di
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-100638-ExtbaseIgnoreEnableFieldsAppliesToTranslations.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-101562-HoneypotNameIsStoredInTheFormState.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-101699-MessengerWildcardRoutesActAsFallback.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-103201-ReplaceImageProcessorParameterLists.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-103970-InlineChildrenFollowTheLanguageOfTheirParent.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-106077-NoLiveEditingOfWorkspaceAwareTablesInWorkspaces.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-106764-PublicAccessToNumberOfItemsOfPaginators.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-106903-FormElementValueResolutionInFinishers.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-107032-MessageHandlerFromTransportIsHonoured.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-107420-RelativeUrlsInInlineCssOfFAssetCssAreRewritten.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-108013-TranslationDomainLabelsInExtbaseValidatorMessages.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-108236-FormSelectViewHelperAcceptsPHPEnumsAsOptions.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-108813-IconForRecordSupportsRecordObjects.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-109312-IncludeFAIRCompatibleEndpointAdapterInExtensionManager.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-109379-DarkModeForCaminoTheme.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-109493-AboutModuleMessagesRespectSeverity.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-109582-ExtensionBrowsingAsksTerDirectly.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-109628-FluidSchemaDirectory.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-109672-AllowDomainSyntaxInResourceOverrides.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-109731-ModalApiSizeConfiguration.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-109787-AddFilesToLivesearchResults.rst
@@ -5030,23 +5053,34 @@ share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110233-Se
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110307-NewEditRecordViewHelperArgumentForContextualEditing.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110358-SiteConfigurationCachesResolvedSiteData.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110385-LanguagePackStateNowStoredInJSONFile.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110471-AllowRestrictingRequestHostsOfRssDashboardWidgets.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110591-CustomColumnsInTheWorkspacesModule.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110592-RecursiveContentRespectsContentFromPid.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110629-ExtensionManagerDownloadsZipArchives.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110653-CopyUnidirectionalMmRelationsOnLocalization.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110684-FileStorageSelectFieldsNoLongerReferenceSysFileStorage.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110820-ExtensionScannerReportsNonNullConstants.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-110913-BrokenSiteConfigurationsAreSkippedAndReported.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-111069-SynchronizedInlineChildrenFollowTheirOriginal.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-111272-KeepUnsignedOnDecimalAndFloatColumns.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-111280-HoneypotRendersFluidAdditionalAttributes.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-111287-OfficeDocumentsDetectedAsContainerFormatAreAccepted.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-111339-ConsiderOneToOneManyToOneInWorkspacePublishing.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-111343-ProvideMoreContextInIsReferenceConsideredForDependencyEvent.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-111610-ExtbaseAuthorizationAndRateLimitRunBeforeFileHandling.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-111757-QueryParametersKeepTheirBytesWhenOneIsChanged.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-59007-IndexedSearchIndexesFilesOfNonPublicStorages.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-77862-CountJoinedRecordsForSelectTotal.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-79571-SelectFieldsBoundToACollectionSubmitAList.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-81619-StdWrapOverrideAppliesTheValueZero.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-83788-DiacriticInsensitiveSelectFilter.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-85099-DeletingARecordRemovesItsTranslationsAndVersions.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-87675-TranslationBehaviorOfOverriddenFormFinisherOptionsChanged.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-88597-IndexedSearchHonorsBlindFreeIndexUid.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-88886-ExtbasePersistenceRespectsLanguageOverlayType.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-89325-IntegrityCheckReportsShadowedRedirects.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-92694-BackendActionButtonsRenderAsButtonElements.rst
+share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-93409-ConsistentDetectionOfURLsInPlainText.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-94407-CustomActionsInTheWorkspacesModule.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Important-95714-NullAttributesAreOmittedInMediaRendering.rst
 share/typo3/typo3/sysext/core/Documentation/Changelog/14.3.x/Index.rst
@@ -6883,6 +6917,7 @@ share/typo3/typo3/sysext/core/README.rst
 share/typo3/typo3/sysext/core/Resources/PHP/GlobalDebugFunctions.php
 share/typo3/typo3/sysext/core/Resources/Private/Font/README.txt
 share/typo3/typo3/sysext/core/Resources/Private/Font/nimbus.ttf
+share/typo3/typo3/sysext/core/Resources/Private/Language/Components/clipboard.xlf
 share/typo3/typo3/sysext/core/Resources/Private/Language/Form/locallang_tabs.xlf
 share/typo3/typo3/sysext/core/Resources/Private/Language/Form/palettes.xlf
 share/typo3/typo3/sysext/core/Resources/Private/Language/Iso/af.countries.xlf
@@ -7034,6 +7069,7 @@ share/typo3/typo3/sysext/core/Resources/Private/Language/locallang_password_poli
 share/typo3/typo3/sysext/core/Resources/Private/Language/locallang_tca.xlf
 share/typo3/typo3/sysext/core/Resources/Private/Language/locallang_tsfe.xlf
 share/typo3/typo3/sysext/core/Resources/Private/Language/locallang_wizards.xlf
+share/typo3/typo3/sysext/core/Resources/Private/Language/mail.xlf
 share/typo3/typo3/sysext/core/Resources/Private/Language/resources/folder.xlf
 share/typo3/typo3/sysext/core/Resources/Private/Language/wizard.xlf
 share/typo3/typo3/sysext/core/Resources/Private/Layouts/SystemEmail.fluid.html
@@ -7054,6 +7090,7 @@ share/typo3/typo3/sysext/core/Resources/Private/Templates/Email/Default.fluid.tx
 share/typo3/typo3/sysext/core/Resources/Private/Templates/ErrorPage/Error.fluid.html
 share/typo3/typo3/sysext/core/Resources/Private/Templates/PageRenderer.html
 share/typo3/typo3/sysext/core/Resources/Public/Icons/Extension.svg
+share/typo3/typo3/sysext/core/Resources/Public/Icons/Flags/LICENSE.txt
 share/typo3/typo3/sysext/core/Resources/Public/Icons/Flags/ad.webp
 share/typo3/typo3/sysext/core/Resources/Public/Icons/Flags/ae.webp
 share/typo3/typo3/sysext/core/Resources/Public/Icons/Flags/af.webp
@@ -8474,6 +8511,8 @@ share/typo3/typo3/sysext/dashboard/Classes/Dto/Dashboard.php
 share/typo3/typo3/sysext/dashboard/Classes/Dto/WidgetConfiguration.php
 share/typo3/typo3/sysext/dashboard/Classes/Dto/WidgetData.php
 share/typo3/typo3/sysext/dashboard/Classes/Dto/WidgetPosition.php
+share/typo3/typo3/sysext/dashboard/Classes/Exception/DisallowedRssFeedHostException.php
+share/typo3/typo3/sysext/dashboard/Classes/Exception/DisallowedRssFeedSchemeException.php
 share/typo3/typo3/sysext/dashboard/Classes/Exception/InvalidRssFeedException.php
 share/typo3/typo3/sysext/dashboard/Classes/Factory/WidgetSettingsFactory.php
 share/typo3/typo3/sysext/dashboard/Classes/Persistence/DashboardCreationEnricher.php
@@ -8584,6 +8623,8 @@ share/typo3/typo3/sysext/dashboard/Resources/Private/Language/locallang_widget_b
 share/typo3/typo3/sysext/dashboard/Resources/Private/Language/locallang_widget_rss.xlf
 share/typo3/typo3/sysext/dashboard/Resources/Private/Language/module.xlf
 share/typo3/typo3/sysext/dashboard/Resources/Private/Layouts/Widget/Widget.fluid.html
+share/typo3/typo3/sysext/dashboard/Resources/Private/Layouts/Widget/WidgetCover.fluid.html
+share/typo3/typo3/sysext/dashboard/Resources/Private/Layouts/Widget/WidgetScrollable.fluid.html
 share/typo3/typo3/sysext/dashboard/Resources/Private/Partials/Widget/Button.fluid.html
 share/typo3/typo3/sysext/dashboard/Resources/Private/Templates/Dashboard/Main.fluid.html
 share/typo3/typo3/sysext/dashboard/Resources/Private/Templates/Widget/BookmarksWidget.fluid.html
@@ -8933,6 +8974,7 @@ share/typo3/typo3/sysext/extensionmanager/Classes/Domain/TerExtensionCatalogue.p
 share/typo3/typo3/sysext/extensionmanager/Classes/Enum/ExtensionCategory.php
 share/typo3/typo3/sysext/extensionmanager/Classes/Enum/ExtensionState.php
 share/typo3/typo3/sysext/extensionmanager/Classes/Enum/ExtensionType.php
+share/typo3/typo3/sysext/extensionmanager/Classes/Enum/UnrecognizedExtensionFolderReason.php
 share/typo3/typo3/sysext/extensionmanager/Classes/Event/AvailableActionsForExtensionEvent.php
 share/typo3/typo3/sysext/extensionmanager/Classes/EventListener/ExcludeExtensionTableFromReferenceIndexEventListener.php
 share/typo3/typo3/sysext/extensionmanager/Classes/Exception.php
@@ -8973,6 +9015,7 @@ share/typo3/typo3/sysext/extensionmanager/Classes/Report/ExtensionComposerStatus
 share/typo3/typo3/sysext/extensionmanager/Classes/Report/ExtensionStatus.php
 share/typo3/typo3/sysext/extensionmanager/Classes/Service/ComposerManifestProposalGenerator.php
 share/typo3/typo3/sysext/extensionmanager/Classes/Service/ExtensionManagementService.php
+share/typo3/typo3/sysext/extensionmanager/Classes/Service/UnrecognizedExtensionFolderFinder.php
 share/typo3/typo3/sysext/extensionmanager/Classes/Task/UpdateExtensionListTask.php
 share/typo3/typo3/sysext/extensionmanager/Classes/Updates/AbstractDownloadExtensionUpdate.php
 share/typo3/typo3/sysext/extensionmanager/Classes/Updates/ExtensionModel.php
@@ -9003,6 +9046,7 @@ share/typo3/typo3/sysext/extensionmanager/Resources/Private/Partials/List/Distri
 share/typo3/typo3/sysext/extensionmanager/Resources/Private/Partials/List/TerPagination.fluid.html
 share/typo3/typo3/sysext/extensionmanager/Resources/Private/Partials/List/TerShowVersionsTable.fluid.html
 share/typo3/typo3/sysext/extensionmanager/Resources/Private/Partials/List/TerTable.fluid.html
+share/typo3/typo3/sysext/extensionmanager/Resources/Private/Partials/List/UnrecognizedExtensionFolders.fluid.html
 share/typo3/typo3/sysext/extensionmanager/Resources/Private/Partials/List/UnresolvedDependencies.fluid.html
 share/typo3/typo3/sysext/extensionmanager/Resources/Private/Partials/List/UnresolvedDependencies.fluid.json
 share/typo3/typo3/sysext/extensionmanager/Resources/Private/Partials/List/UnresolvedDependenciesMessage.fluid.html
@@ -9048,6 +9092,7 @@ share/typo3/typo3/sysext/felogin/Classes/Event/ModifyRedirectUrlValidationResult
 share/typo3/typo3/sysext/felogin/Classes/Event/PasswordChangeEvent.php
 share/typo3/typo3/sysext/felogin/Classes/Event/ProcessRequestTokenListener.php
 share/typo3/typo3/sysext/felogin/Classes/Event/SendRecoveryEmailEvent.php
+share/typo3/typo3/sysext/felogin/Classes/EventListener/RemoveMailConfigurationFromFlexForm.php
 share/typo3/typo3/sysext/felogin/Classes/Redirect/RedirectHandler.php
 share/typo3/typo3/sysext/felogin/Classes/Redirect/RedirectMode.php
 share/typo3/typo3/sysext/felogin/Classes/Redirect/RedirectModeHandler.php
@@ -9696,6 +9741,7 @@ share/typo3/typo3/sysext/form/Classes/Service/FormEditorEnrichmentService.php
 share/typo3/typo3/sysext/form/Classes/Service/FormTransferResult.php
 share/typo3/typo3/sysext/form/Classes/Service/FormTransferService.php
 share/typo3/typo3/sysext/form/Classes/Service/FormValueResolver.php
+share/typo3/typo3/sysext/form/Classes/Service/PlaceholderPropertyPathResolver.php
 share/typo3/typo3/sysext/form/Classes/Service/RichTextConfigurationService.php
 share/typo3/typo3/sysext/form/Classes/Service/TranslationService.php
 share/typo3/typo3/sysext/form/Classes/Slot/FilePersistenceSlot.php
@@ -9706,6 +9752,7 @@ share/typo3/typo3/sysext/form/Classes/Storage/AbstractFileStorageAdapter.php
 share/typo3/typo3/sysext/form/Classes/Storage/DatabaseStorageAdapter.php
 share/typo3/typo3/sysext/form/Classes/Storage/ExtensionStorageAdapter.php
 share/typo3/typo3/sysext/form/Classes/Storage/FileMountStorageAdapter.php
+share/typo3/typo3/sysext/form/Classes/Storage/FormDefinitionMetadataExtractor.php
 share/typo3/typo3/sysext/form/Classes/Storage/JsonObjectKeyOrderPreserver.php
 share/typo3/typo3/sysext/form/Classes/Storage/Permission/DatabasePermissionChecker.php
 share/typo3/typo3/sysext/form/Classes/Storage/Security/FormDefinitionPersistenceCommand.php
@@ -9714,6 +9761,7 @@ share/typo3/typo3/sysext/form/Classes/Storage/StorageAdapterFactory.php
 share/typo3/typo3/sysext/form/Classes/Storage/StorageAdapterInterface.php
 share/typo3/typo3/sysext/form/Classes/Type/FormDefinitionArray.php
 share/typo3/typo3/sysext/form/Classes/Upgrades/FileFormsToDatabaseUpgradeWizard.php
+share/typo3/typo3/sysext/form/Classes/Upgrades/FinisherTranslationLanguageUpgradeWizard.php
 share/typo3/typo3/sysext/form/Classes/Utility/DateRangeValidatorPatterns.php
 share/typo3/typo3/sysext/form/Classes/ViewHelpers/Be/MaximumFileSizeViewHelper.php
 share/typo3/typo3/sysext/form/Classes/ViewHelpers/Be/RenderContentElementPreviewViewHelper.php
@@ -10007,6 +10055,7 @@ share/typo3/typo3/sysext/form/Documentation/I/Concepts/Finishers/ReadyToUseFinis
 share/typo3/typo3/sysext/form/Documentation/I/Concepts/Finishers/ReadyToUseFinishers/SaveToDatabaseFinisher/_codesnippets/_form.yaml
 share/typo3/typo3/sysext/form/Documentation/I/Concepts/FormConfigurationFormDefinition/Index.rst
 share/typo3/typo3/sysext/form/Documentation/I/Concepts/FormEditor/Index.rst
+share/typo3/typo3/sysext/form/Documentation/I/Concepts/FormElements/Index.rst
 share/typo3/typo3/sysext/form/Documentation/I/Concepts/FormFileStorages/Index.rst
 share/typo3/typo3/sysext/form/Documentation/I/Concepts/FormManager/Index.rst
 share/typo3/typo3/sysext/form/Documentation/I/Concepts/FormPlugin/Index.rst
@@ -10472,6 +10521,7 @@ share/typo3/typo3/sysext/form/Documentation/I/Config/proto/formElements/formElem
 share/typo3/typo3/sysext/form/Documentation/I/Config/proto/formElements/formElementTypes/Honeypot/properties/containerClassAttribute.rst.txt
 share/typo3/typo3/sysext/form/Documentation/I/Config/proto/formElements/formElementTypes/Honeypot/properties/elementClassAttribute.rst.txt
 share/typo3/typo3/sysext/form/Documentation/I/Config/proto/formElements/formElementTypes/Honeypot/properties/elementErrorClassAttribute.rst.txt
+share/typo3/typo3/sysext/form/Documentation/I/Config/proto/formElements/formElementTypes/Honeypot/properties/fluidAdditionalAttributes.rst.txt
 share/typo3/typo3/sysext/form/Documentation/I/Config/proto/formElements/formElementTypes/Honeypot/properties/renderAsHiddenField.rst.txt
 share/typo3/typo3/sysext/form/Documentation/I/Config/proto/formElements/formElementTypes/Honeypot/properties/styleAttribute.rst.txt
 share/typo3/typo3/sysext/form/Documentation/I/Config/proto/formElements/formElementTypes/ImageUpload.rst
@@ -11201,6 +11251,7 @@ share/typo3/typo3/sysext/frontend/Classes/Page/PageInformation.php
 share/typo3/typo3/sysext/frontend/Classes/Page/PageInformationCreationFailedException.php
 share/typo3/typo3/sysext/frontend/Classes/Page/PageInformationFactory.php
 share/typo3/typo3/sysext/frontend/Classes/Page/PageParts.php
+share/typo3/typo3/sysext/frontend/Classes/Preview/PreviewSimulatorCalculator.php
 share/typo3/typo3/sysext/frontend/Classes/Resource/FileCollector.php
 share/typo3/typo3/sysext/frontend/Classes/Resource/FilePathSanitizer.php
 share/typo3/typo3/sysext/frontend/Classes/Resource/PublicUrlPrefixer.php
@@ -12393,6 +12444,7 @@ share/typo3/typo3/sysext/reports/Classes/ExtendedStatusProviderInterface.php
 share/typo3/typo3/sysext/reports/Classes/Integrity/DatabaseIntegrityCheck.php
 share/typo3/typo3/sysext/reports/Classes/Registry/StatusRegistry.php
 share/typo3/typo3/sysext/reports/Classes/Report/Status/ConfigurationStatus.php
+share/typo3/typo3/sysext/reports/Classes/Report/Status/DeclaredCollations.php
 share/typo3/typo3/sysext/reports/Classes/Report/Status/FalStatus.php
 share/typo3/typo3/sysext/reports/Classes/Report/Status/ImageProcessingStatus.php
 share/typo3/typo3/sysext/reports/Classes/Report/Status/SecurityStatus.php
@@ -12478,6 +12530,7 @@ share/typo3/typo3/sysext/rte_ckeditor/Documentation/Configuration/Reference.rst
 share/typo3/typo3/sysext/rte_ckeditor/Documentation/Configuration/_Examples/_AllowDataAttributes.yaml
 share/typo3/typo3/sysext/rte_ckeditor/Documentation/Configuration/_Examples/_AllowSpecificTag.yaml
 share/typo3/typo3/sysext/rte_ckeditor/Documentation/Configuration/_Examples/_CustomizeToolbar.yaml
+share/typo3/typo3/sysext/rte_ckeditor/Documentation/Configuration/_Examples/_EmojiPlugin.yaml
 share/typo3/typo3/sysext/rte_ckeditor/Documentation/Configuration/_Examples/_FontPlugin.yaml
 share/typo3/typo3/sysext/rte_ckeditor/Documentation/Configuration/_Examples/_FullscreenPlugin.yaml
 share/typo3/typo3/sysext/rte_ckeditor/Documentation/Configuration/_Examples/_GroupingToolbarItems.yaml
@@ -12514,6 +12567,7 @@ share/typo3/typo3/sysext/rte_ckeditor/Resources/Public/Contrib/@ckeditor/ckedito
 share/typo3/typo3/sysext/rte_ckeditor/Resources/Public/Contrib/@ckeditor/ckeditor5-editor-classic.js
 share/typo3/typo3/sysext/rte_ckeditor/Resources/Public/Contrib/@ckeditor/ckeditor5-editor-decoupled.js
 share/typo3/typo3/sysext/rte_ckeditor/Resources/Public/Contrib/@ckeditor/ckeditor5-editor-multi-root.js
+share/typo3/typo3/sysext/rte_ckeditor/Resources/Public/Contrib/@ckeditor/ckeditor5-emoji.js
 share/typo3/typo3/sysext/rte_ckeditor/Resources/Public/Contrib/@ckeditor/ckeditor5-engine.js
 share/typo3/typo3/sysext/rte_ckeditor/Resources/Public/Contrib/@ckeditor/ckeditor5-enter.js
 share/typo3/typo3/sysext/rte_ckeditor/Resources/Public/Contrib/@ckeditor/ckeditor5-essentials.js
@@ -13020,12 +13074,14 @@ share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/ChevronDoubleRight.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/ChevronLeft.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/ChevronRight.fluid.html
+share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/CircleHalf.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Close.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Download.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Globe.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Launch.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Mail.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Menu.fluid.html
+share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Moon.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Phone.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Play.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Search.fluid.html
@@ -13036,9 +13092,11 @@ share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/SocialX.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/SocialXing.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/SocialYoutube.fluid.html
+share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Sun.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Icons/Zoom.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/LinkIcon.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Logo/Logo.fluid.html
+share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Pages/ColorModeToggle.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Pages/Footer.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Pages/Header.fluid.html
 share/typo3/typo3/sysext/theme_camino/Resources/Private/Templates/Partials/Pages/LanguageNavigation.fluid.html
@@ -13051,12 +13109,15 @@ share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_author.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_base.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_button-wrapper.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_button.css
+share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_color-mode-toggle.css
+share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_color-mode.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_component.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_css-variables.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_felogin-form.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_figure.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_fonts.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_footer.css
+share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_form.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_header.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_headline.css
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Css/_hero.css
@@ -13092,6 +13153,7 @@ share/typo3/typo3/sysext/theme_camino/Resources/Public/Icons/record-listitem.svg
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Images/BackendLayouts/CaminoContentpage.svg
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Images/BackendLayouts/CaminoContentpageSidebar.svg
 share/typo3/typo3/sysext/theme_camino/Resources/Public/Images/BackendLayouts/CaminoStartpage.svg
+share/typo3/typo3/sysext/theme_camino/Resources/Public/JavaScript/color-mode.js
 share/typo3/typo3/sysext/theme_camino/Resources/Public/JavaScript/main.js
 share/typo3/typo3/sysext/theme_camino/composer.json
 share/typo3/typo3/sysext/theme_camino/ext_localconf.php
@@ -13129,6 +13191,7 @@ share/typo3/typo3/sysext/tstemplate/Resources/Private/Partials/AnalyzerTree.flui
 share/typo3/typo3/sysext/tstemplate/Resources/Private/Partials/AnalyzerTreePanel.fluid.html
 share/typo3/typo3/sysext/tstemplate/Resources/Private/Partials/ConstantEditorFields.fluid.html
 share/typo3/typo3/sysext/tstemplate/Resources/Private/Partials/ConstantEditorOptions.fluid.html
+share/typo3/typo3/sysext/tstemplate/Resources/Private/Partials/InactiveTemplateRecord.fluid.html
 share/typo3/typo3/sysext/tstemplate/Resources/Private/Partials/NoRecordFound.fluid.html
 share/typo3/typo3/sysext/tstemplate/Resources/Private/Templates/ActiveEdit.fluid.html
 share/typo3/typo3/sysext/tstemplate/Resources/Private/Templates/ActiveMain.fluid.html
@@ -13216,6 +13279,7 @@ share/typo3/typo3/sysext/workspaces/Classes/Controller/PreviewController.php
 share/typo3/typo3/sysext/workspaces/Classes/Controller/ReviewController.php
 share/typo3/typo3/sysext/workspaces/Classes/Controller/WorkspacesAjaxController.php
 share/typo3/typo3/sysext/workspaces/Classes/DataHandler/CommandMap.php
+share/typo3/typo3/sysext/workspaces/Classes/DataHandler/DeletedPageMoveResolver.php
 share/typo3/typo3/sysext/workspaces/Classes/Dependency/DependencyCollectionAction.php
 share/typo3/typo3/sysext/workspaces/Classes/Dependency/DependencyEntityFactory.php
 share/typo3/typo3/sysext/workspaces/Classes/Dependency/DependencyLookupDirection.php
@@ -13944,6 +14008,7 @@ share/typo3/vendor/doctrine/instantiator/src/Doctrine/Instantiator/Instantiator.
 share/typo3/vendor/doctrine/instantiator/src/Doctrine/Instantiator/InstantiatorInterface.php
 share/typo3/vendor/doctrine/lexer/LICENSE
 share/typo3/vendor/doctrine/lexer/README.md
+share/typo3/vendor/doctrine/lexer/SECURITY.md
 share/typo3/vendor/doctrine/lexer/UPGRADE.md
 share/typo3/vendor/doctrine/lexer/composer.json
 share/typo3/vendor/doctrine/lexer/src/AbstractLexer.php
@@ -14114,6 +14179,7 @@ share/typo3/vendor/guzzlehttp/guzzle/src/Handler/CurlMultiHandler.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/CurlShareHandleState.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/CurlVersion.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/DeadlineSourceStream.php
+share/typo3/vendor/guzzlehttp/guzzle/src/Handler/DebugResource.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/DeclaredLengthStream.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/EasyHandle.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/EncodedBodyStream.php
@@ -14121,6 +14187,7 @@ share/typo3/vendor/guzzlehttp/guzzle/src/Handler/HeaderProcessor.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/HostValidator.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/InflateBodyStream.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/MockHandler.php
+share/typo3/vendor/guzzlehttp/guzzle/src/Handler/Protocols.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/Proxy.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/ProxyEnv.php
 share/typo3/vendor/guzzlehttp/guzzle/src/Handler/RequestFraming.php
@@ -14186,11 +14253,13 @@ share/typo3/vendor/guzzlehttp/psr7/src/BufferStream.php
 share/typo3/vendor/guzzlehttp/psr7/src/CachingStream.php
 share/typo3/vendor/guzzlehttp/psr7/src/DiagnosticValue.php
 share/typo3/vendor/guzzlehttp/psr7/src/DroppingStream.php
+share/typo3/vendor/guzzlehttp/psr7/src/ErrorScope.php
 share/typo3/vendor/guzzlehttp/psr7/src/Exception/MalformedUriException.php
 share/typo3/vendor/guzzlehttp/psr7/src/Exception/TimeoutException.php
 share/typo3/vendor/guzzlehttp/psr7/src/FnStream.php
 share/typo3/vendor/guzzlehttp/psr7/src/Header.php
 share/typo3/vendor/guzzlehttp/psr7/src/HttpFactory.php
+share/typo3/vendor/guzzlehttp/psr7/src/Idna.php
 share/typo3/vendor/guzzlehttp/psr7/src/InflateStream.php
 share/typo3/vendor/guzzlehttp/psr7/src/Integers.php
 share/typo3/vendor/guzzlehttp/psr7/src/LazyOpenStream.php
@@ -14222,6 +14291,7 @@ share/typo3/vendor/guzzlehttp/psr7/src/Uri.php
 share/typo3/vendor/guzzlehttp/psr7/src/UriComparator.php
 share/typo3/vendor/guzzlehttp/psr7/src/UriNormalizer.php
 share/typo3/vendor/guzzlehttp/psr7/src/UriParser.php
+share/typo3/vendor/guzzlehttp/psr7/src/UriRedactor.php
 share/typo3/vendor/guzzlehttp/psr7/src/UriResolver.php
 share/typo3/vendor/guzzlehttp/psr7/src/Utils.php
 share/typo3/vendor/lolli42/finediff/LICENSE
@@ -14939,6 +15009,8 @@ share/typo3/vendor/symfony/cache/Exception/BadMethodCallException.php
 share/typo3/vendor/symfony/cache/Exception/CacheException.php
 share/typo3/vendor/symfony/cache/Exception/InvalidArgumentException.php
 share/typo3/vendor/symfony/cache/Exception/LogicException.php
+share/typo3/vendor/symfony/cache/Internal/ChainAdapterCallback.php
+share/typo3/vendor/symfony/cache/Internal/TraceableAdapterCallback.php
 share/typo3/vendor/symfony/cache/LICENSE
 share/typo3/vendor/symfony/cache/LockRegistry.php
 share/typo3/vendor/symfony/cache/Marshaller/DefaultMarshaller.php
@@ -14949,6 +15021,7 @@ share/typo3/vendor/symfony/cache/Marshaller/TagAwareMarshaller.php
 share/typo3/vendor/symfony/cache/Messenger/EarlyExpirationDispatcher.php
 share/typo3/vendor/symfony/cache/Messenger/EarlyExpirationHandler.php
 share/typo3/vendor/symfony/cache/Messenger/EarlyExpirationMessage.php
+share/typo3/vendor/symfony/cache/Messenger/EarlyExpirationResult.php
 share/typo3/vendor/symfony/cache/PruneableInterface.php
 share/typo3/vendor/symfony/cache/Psr16Cache.php
 share/typo3/vendor/symfony/cache/README.md
@@ -14981,12 +15054,16 @@ share/typo3/vendor/symfony/cache/Traits/Relay/Relay30Trait.php
 share/typo3/vendor/symfony/cache/Traits/Relay/Relay40Trait.php
 share/typo3/vendor/symfony/cache/Traits/Relay/Relay502Trait.php
 share/typo3/vendor/symfony/cache/Traits/Relay/Relay50Trait.php
+share/typo3/vendor/symfony/cache/Traits/Relay/Relay61Trait.php
+share/typo3/vendor/symfony/cache/Traits/Relay/Relay62Trait.php
 share/typo3/vendor/symfony/cache/Traits/Relay/RelayCluster20Trait.php
 share/typo3/vendor/symfony/cache/Traits/Relay/RelayCluster21Trait.php
 share/typo3/vendor/symfony/cache/Traits/Relay/RelayCluster30Trait.php
 share/typo3/vendor/symfony/cache/Traits/Relay/RelayCluster40Trait.php
 share/typo3/vendor/symfony/cache/Traits/Relay/RelayCluster502Trait.php
 share/typo3/vendor/symfony/cache/Traits/Relay/RelayCluster50Trait.php
+share/typo3/vendor/symfony/cache/Traits/Relay/RelayCluster61Trait.php
+share/typo3/vendor/symfony/cache/Traits/Relay/RelayCluster62Trait.php
 share/typo3/vendor/symfony/cache/Traits/RelayClusterProxy.php
 share/typo3/vendor/symfony/cache/Traits/RelayProxy.php
 share/typo3/vendor/symfony/cache/Traits/ValueWrapper.php
@@ -15461,6 +15538,7 @@ share/typo3/vendor/symfony/event-dispatcher-contracts/CHANGELOG.md
 share/typo3/vendor/symfony/event-dispatcher-contracts/Event.php
 share/typo3/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php
 share/typo3/vendor/symfony/event-dispatcher-contracts/LICENSE
+share/typo3/vendor/symfony/event-dispatcher-contracts/ListenerIntrospectionInterface.php
 share/typo3/vendor/symfony/event-dispatcher-contracts/README.md
 share/typo3/vendor/symfony/event-dispatcher-contracts/composer.json
 share/typo3/vendor/symfony/event-dispatcher/Attribute/AsEventListener.php
@@ -16173,6 +16251,7 @@ share/typo3/vendor/symfony/routing/Loader/Configurator/RouteConfigurator.php
 share/typo3/vendor/symfony/routing/Loader/Configurator/RoutesReference.php
 share/typo3/vendor/symfony/routing/Loader/Configurator/RoutingConfigurator.php
 share/typo3/vendor/symfony/routing/Loader/Configurator/Traits/AddTrait.php
+share/typo3/vendor/symfony/routing/Loader/Configurator/Traits/GlobResourceTrait.php
 share/typo3/vendor/symfony/routing/Loader/Configurator/Traits/HostTrait.php
 share/typo3/vendor/symfony/routing/Loader/Configurator/Traits/LocalizedRouteTrait.php
 share/typo3/vendor/symfony/routing/Loader/Configurator/Traits/PrefixTrait.php
