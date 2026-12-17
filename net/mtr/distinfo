@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.56 2026/06/14 08:53:08 drixter Exp $
+$NetBSD: distinfo,v 1.57 2026/12/17 20:54:25 drixter Exp $
 
-BLAKE2s (mtr-0.96.tar.gz) = 80528c544f9b99a3d74a51b687858d29984c7f65a0c6019b0e988947931595ea
-SHA512 (mtr-0.96.tar.gz) = 1a5643036acf572a8055527e1dc92529b61e65ee6cd6ad317f9e48db720852029387730bbba1009a494d78397fc95724311302af13b6e7cf33a7e00b8911f8ca
-Size (mtr-0.96.tar.gz) = 301374 bytes
+BLAKE2s (mtr-0.97.tar.gz) = fe69ddce0911289680cd6a46bff21616910626c2146169bdb5f8a25803ed0781
+SHA512 (mtr-0.97.tar.gz) = e4aba7637c3580a7d137e183bacedae1d7715560f18adfc7329008d71dbfc0c2bab2c77b86d2dab9daf822d091aa106d1da26ace49bdef04b4bcbb27ea1fa2df
+Size (mtr-0.97.tar.gz) = 327511 bytes

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.137 2026/12/17 17:11:24 adam Exp $
+# $NetBSD: Makefile,v 1.138 2026/12/17 20:54:25 drixter Exp $
 
-DISTNAME=	mtr-0.96
-PKGREVISION=	4
+DISTNAME=	mtr-0.97
 CATEGORIES=	net
 MASTER_SITES=	https://www.bitwizard.nl/mtr/files/
 MASTER_SITES+=	https://www.aydogan.net/distfiles/net/
