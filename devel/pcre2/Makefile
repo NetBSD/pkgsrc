@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.36 2026/09/29 05:55:04 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 15:48:41 adam Exp $
 #
 # NOTE: basically every update will require a recursive bump,
 # otherwise you'll see errors like:
 # /usr/lib/libpcre2-8.so.0: version PCRE2_10.47 required by /usr/lib/libglib-2.0.so.0 not defined
 
-DISTNAME=	pcre2-10.49
+DISTNAME=	pcre2-10.50
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=PhilipHazel/}
 GITHUB_RELEASE=	${DISTNAME}

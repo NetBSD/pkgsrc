@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.32 2026/09/29 05:55:04 wiz Exp $
+$NetBSD: distinfo,v 1.33 2026/12/17 15:48:41 adam Exp $
 
-BLAKE2s (pcre2-10.49.tar.gz) = d00d7ef4d076667d90150fc2e4e8cb419d893b4d61d5aac73a9b326db7143c65
-SHA512 (pcre2-10.49.tar.gz) = 6cfd9f824837078bea959ea89c1494950987892ec9b8546691b1aa94fde37c60429c4711c55f9a629c8a6a86bb6ebae738b3a0ebf6e42c70ab008ec6c394aca0
-Size (pcre2-10.49.tar.gz) = 2880625 bytes
+BLAKE2s (pcre2-10.50.tar.gz) = dd32cf949657bda453578027c6772bebe75babe1233a636e7e00fbd33ac70447
+SHA512 (pcre2-10.50.tar.gz) = b2b6035a3bc0b26ed0b9c85fce7aaaebf0bc7b507d2f075532ff113c7831e48442c4ee11579ee28df0f166af34351bba1125a7ce98f3f5421f8d82f606182e1d
+Size (pcre2-10.50.tar.gz) = 3440958 bytes
 SHA1 (patch-configure) = 9069921c895a57ad072f7c1564f34b173a144d63
