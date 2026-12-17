@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.25 2026/04/04 05:29:37 markd Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/17 03:01:14 markd Exp $
 
 DISTNAME=	collection-games
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78456
+TEXLIVE_REV=	81407
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -13,16 +13,21 @@ COMMENT=	Games typesetting TeX packages
 DEPENDS+=	texlive-collection-latex-[0-9]*:../../meta-pkgs/texlive-collection-latex
 
 DEPENDS+=	tex-bartel-chess-fonts-[0-9]*:../../fonts/tex-bartel-chess-fonts
+# depend cardgame
+# depend carom-billiards
 DEPENDS+=	tex-chess-[0-9]*:../../print/tex-chess
 DEPENDS+=	tex-chess-problem-diagrams-[0-9]*:../../print/tex-chess-problem-diagrams
 DEPENDS+=	tex-chessboard-[0-9]*:../../print/tex-chessboard
 DEPENDS+=	tex-chessfss-[0-9]*:../../print/tex-chessfss
 # depend chinesechess
+# depend combgames-tikz
 # depend crossword
 # depend crosswrd
+# depend cubedraw
 # depend customdice
 # depend egameps
 # depend eigo
+# depend game-icons
 # depend gamebook
 # depend gamebooklib
 DEPENDS+=	tex-go-[0-9]*:../../print/tex-go
@@ -32,12 +37,14 @@ DEPENDS+=	tex-go-[0-9]*:../../print/tex-go
 # depend hexgame
 # depend hmtrump
 # depend horoscop
+# depend integramme
 # depend jeuxcartes
 # depend jigsaw
 # depend labyrinth
 # depend logicpuzzle
 # depend magicthegathering
 # depend mahjong
+# depend mahjonggame
 # depend mathador
 # depend maze
 # depend multi-sudoku
@@ -67,6 +74,7 @@ DEPENDS+=	tex-skaknew-[0-9]*:../../print/tex-skaknew
 # depend tangramtikz
 # depend thematicpuzzle
 # depend tictactoe
+# depend tikz-catan
 # depend tikz-triminos
 # depend trivialpursuit
 # depend twoxtwogame
