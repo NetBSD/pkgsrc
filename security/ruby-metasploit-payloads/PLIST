@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.10 2025/11/03 04:52:59 taca Exp $
+@comment $NetBSD: PLIST,v 1.11 2026/12/17 15:38:00 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_LIBDIR}/.gitignore
 ${GEM_LIBDIR}/.rspec
@@ -132,6 +132,8 @@ ${GEM_LIBDIR}/data/meterpreter/screenshot.x64.dll
 ${GEM_LIBDIR}/data/meterpreter/screenshot.x86.debug.dll
 ${GEM_LIBDIR}/data/meterpreter/screenshot.x86.dll
 ${GEM_LIBDIR}/data/meterpreter/tests/test_ext_server_stdapi.py
+${GEM_LIBDIR}/data/meterpreter/tests/test_meterpreter_tcp_get_packet.py
+${GEM_LIBDIR}/data/meterpreter/tests/test_meterpreter_tcp_transport.py
 ${GEM_LIBDIR}/lib/metasploit-payloads.rb
 ${GEM_LIBDIR}/lib/metasploit-payloads/crypto.rb
 ${GEM_LIBDIR}/lib/metasploit-payloads/error.rb

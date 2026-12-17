@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.69 2026/12/13 15:14:54 taca Exp $
+$NetBSD: distinfo,v 1.70 2026/12/17 15:38:00 taca Exp $
 
-BLAKE2s (metasploit-payloads-2.0.260.gem) = c90f34bb02ed4f37c236021bf9fceaed2bbc8e9bc89c59b59bfd622358751fe2
-SHA512 (metasploit-payloads-2.0.260.gem) = 97209dac8060ae0f3c26a6e43ae3fca0f1bf05b753c361054a3c432be7337905a593f11c6acaf9dc39f0d6668b633517dcfcb4d77ef554cb4cd6ee820ab109e0
-Size (metasploit-payloads-2.0.260.gem) = 57055232 bytes
+BLAKE2s (metasploit-payloads-2.0.262.gem) = 34ae1e2a57330645b0eabe7e24b53d754e6db9eae54c8846a65a25e4c84fbeff
+SHA512 (metasploit-payloads-2.0.262.gem) = 85d204f68029198c183c011ebb54c8ce6eb2a6e18d51dadc555e755bf7553c6b9db85215ded7d26cf49490312acac98e83cf67515923948be0e9a1d197146851
+Size (metasploit-payloads-2.0.262.gem) = 57065984 bytes
