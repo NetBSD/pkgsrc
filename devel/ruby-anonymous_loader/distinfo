@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/11/02 06:57:37 taca Exp $
+$NetBSD: distinfo,v 1.3 2026/12/17 15:17:06 taca Exp $
 
-BLAKE2s (anonymous_loader-0.1.5.gem) = 8cdc721b719b98a91e2193c3d50051642ed4593827587b271d8d877cf621bdda
-SHA512 (anonymous_loader-0.1.5.gem) = 1b58281c6378d5593e5f17e52fe5fe7e673300a380a14b6a5f8e61b8591a6a3aacfa706754aa98352767ec489a8762a4f6bed96f51270b6dd2a851c23c77d3b6
-Size (anonymous_loader-0.1.5.gem) = 25088 bytes
+BLAKE2s (anonymous_loader-0.1.7.gem) = 8ce7bcfb215d4ced7518773ae53f3586815e13d93e70f0b2bd547e75ef62abbd
+SHA512 (anonymous_loader-0.1.7.gem) = 0d43038a035fddca69311735f0fa9536517c3bb6537fab3399494b6c9f1222a869b8ca2a3994eef727d98b714300552d74d705a8876834f744bc6a430a632e23
+Size (anonymous_loader-0.1.7.gem) = 29184 bytes
