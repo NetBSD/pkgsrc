@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.82 2026/12/10 19:05:38 adam Exp $
+$NetBSD: distinfo,v 1.83 2026/12/17 10:12:28 adam Exp $
 
-BLAKE2s (certbot_apache-5.11.0.tar.gz) = 8359efb618ccea8923ede86b8197b22ee57937acedb2a7c527c49ec75ee079b1
-SHA512 (certbot_apache-5.11.0.tar.gz) = 4e22cbc7cbb4621a74607009e83b19fd88b9b3af925d5f001c16021e3a3c56d0bb99ade0dff848c70e7c2859c45a439454e5f86bcfd6018571a592f12479f4ab
-Size (certbot_apache-5.11.0.tar.gz) = 6013 bytes
+BLAKE2s (certbot_apache-5.12.0.tar.gz) = 1d564affc6089fd6f364d294bcca3459024e7dd810374993dff4a255c323dc0c
+SHA512 (certbot_apache-5.12.0.tar.gz) = 5c61180ffedc9852d2bc2891a03e367b840317e0ef559924701c7ba061abcfedd9382cddc71c84ecd50eee0b75f4b9603ad68315d1c1e195e798a071d5ac36ca
+Size (certbot_apache-5.12.0.tar.gz) = 5996 bytes

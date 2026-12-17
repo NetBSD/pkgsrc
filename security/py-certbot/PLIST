@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.42 2026/04/13 12:44:45 adam Exp $
+@comment $NetBSD: PLIST,v 1.43 2026/12/17 10:12:28 adam Exp $
 bin/certbot-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -167,6 +167,7 @@ ${PYSITELIB}/certbot/_internal/plugins/apache/parsernode_util.py
 ${PYSITELIB}/certbot/_internal/plugins/apache/parsernode_util.pyc
 ${PYSITELIB}/certbot/_internal/plugins/apache/parsernode_util.pyo
 ${PYSITELIB}/certbot/_internal/plugins/apache/tls_configs/current-options-ssl-apache.conf
+${PYSITELIB}/certbot/_internal/plugins/apache/tls_configs/no-mlkem-options-ssl-apache.conf
 ${PYSITELIB}/certbot/_internal/plugins/apache/tls_configs/old-options-ssl-apache.conf
 ${PYSITELIB}/certbot/_internal/plugins/disco.py
 ${PYSITELIB}/certbot/_internal/plugins/disco.pyc

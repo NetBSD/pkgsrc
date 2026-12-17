@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.55 2026/09/02 09:13:20 adam Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/17 10:12:28 adam Exp $
 
 .include "../../security/py-certbot/Makefile.common"
 
@@ -12,7 +12,7 @@ DEPENDS+=	${PYPKGPREFIX}-configargparse>=1.5.3:../../devel/py-configargparse
 DEPENDS+=	${PYPKGPREFIX}-configobj>=5.0.6:../../devel/py-configobj
 DEPENDS+=	${PYPKGPREFIX}-cryptography>=47.0.0:../../security/py-cryptography
 DEPENDS+=	${PYPKGPREFIX}-distro>=1.7.0:../../devel/py-distro
-DEPENDS+=	${PYPKGPREFIX}-josepy>=2.0.0:../../security/py-josepy
+DEPENDS+=	${PYPKGPREFIX}-josepy>=2.4.0:../../security/py-josepy
 DEPENDS+=	${PYPKGPREFIX}-parsedatetime>=2.6:../../time/py-parsedatetime
 DEPENDS+=	${PYPKGPREFIX}-rfc3339>=0:../../time/py-rfc3339
 TEST_DEPENDS+=	${PYPKGPREFIX}-test-cov>=4.1.0:../../devel/py-test-cov

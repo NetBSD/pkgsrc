@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.77 2026/12/10 19:05:38 adam Exp $
+$NetBSD: distinfo,v 1.78 2026/12/17 10:12:29 adam Exp $
 
-BLAKE2s (certbot_dns_google-5.11.0.tar.gz) = 6938ebf4fd989b72f984d156f661a44943240b0c3b07ae163d0e717675ed027e
-SHA512 (certbot_dns_google-5.11.0.tar.gz) = f89a4abceebbb552e52afd39df5b558beff791f511d6988ec546ea40b5105247312712c70ee179998f65652565966397013ddd87e267954f4e76e2ff5ff93b4c
-Size (certbot_dns_google-5.11.0.tar.gz) = 25214 bytes
+BLAKE2s (certbot_dns_google-5.12.0.tar.gz) = b011088e217fa1ab1f271bc883ea5a65cb8656b94d9bd6ce9a04e0186ffe82a5
+SHA512 (certbot_dns_google-5.12.0.tar.gz) = b29d05ae4ca29a1476dcb17466a73ca007d0454fb0d8687521f63578fcd26c298dc00210ed09a84c845a69d36afa1306467f5e3485303035b3d3868a529ee8e5
+Size (certbot_dns_google-5.12.0.tar.gz) = 25120 bytes
