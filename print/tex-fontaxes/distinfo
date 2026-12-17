@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/03/29 03:43:11 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 22:28:21 markd Exp $
 
-BLAKE2s (fontaxes.r77682.tar.xz) = 0944a1ec3c0e17651fa87e0193f2282f4e6481da5935cfb4dc3c599894cc6cb0
-SHA512 (fontaxes.r77682.tar.xz) = 54970390d95e0e510bfc25e258d28b31b61094c7f43b28a574372688041f0be02d5e9f5faba87f730949e07d6e8f40d26a772afb20266f4a366a3f198ac3ae8b
-Size (fontaxes.r77682.tar.xz) = 4092 bytes
+BLAKE2s (fontaxes.r80942.tar.xz) = b420e6016584afab3e7284d67be2b6286a893414cad07bd14dc19fe01d2f9916
+SHA512 (fontaxes.r80942.tar.xz) = 711914d142bc50c04cdb35294c8ba3d3802a337b436d97a6ab924a1e6b7e027d5307396320668b37e77df0491f0ab806326a1524d5c3c83ee8c0d0dc1eb356fb
+Size (fontaxes.r80942.tar.xz) = 4104 bytes
