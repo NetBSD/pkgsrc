@@ -1,9 +1,9 @@
-$NetBSD: distinfo,v 1.36 2026/11/10 00:12:07 ktnb Exp $
+$NetBSD: distinfo,v 1.37 2026/12/17 14:45:05 ktnb Exp $
 
 BLAKE2s (artists-8f0c30b.db) = 70c5be04465795fefab0c25773c8b34a3dadca3bf2eaabd3d7d226dd2f551545
 SHA512 (artists-8f0c30b.db) = 14f3fcf7ccee702cd010de06ab373bd8bfa0716a3dfefc19bd7dd9a01aa45c2628fccc84807c103b6d3166ae926ca669ae94fe9ecbd0102e5ef915b0c8dd2902
 Size (artists-8f0c30b.db) = 9998556 bytes
-BLAKE2s (kew-4.4.3.tar.gz) = bafd73fee4ccb1b00fa97d170affa802ca39fcdf7d1e21fe8d5ca8679a8f325b
-SHA512 (kew-4.4.3.tar.gz) = 03067ebb994af1bcc2d9d0263696b7190847719150ee4228038dc003db83c929cdfb60db13e004c13f60f8ba668f0547306cc1231a5a91ad3c64c9ec901f7761
-Size (kew-4.4.3.tar.gz) = 1469705 bytes
+BLAKE2s (kew-4.4.5.tar.gz) = 546b10cb1b34c77e8e0d6e1a6308a7908d154023d9440028002acec2c8d8356c
+SHA512 (kew-4.4.5.tar.gz) = a4a298928dead93ac58ffb5dda7beec17d0f7ccf85c2c460164e653d2b5adc23ee3acf14384502746d32e73801adb9258515d8b557ccc1cd8637743e1e62d8a4
+Size (kew-4.4.5.tar.gz) = 1472106 bytes
 SHA1 (patch-Makefile) = a7a3a86242974637b2d37f9223791861d2471d0c

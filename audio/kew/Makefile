@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.42 2026/11/22 01:59:27 ktnb Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/17 14:45:05 ktnb Exp $
 
-DISTNAME=	kew-4.4.3
+DISTNAME=	kew-4.4.5
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ravachol/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
