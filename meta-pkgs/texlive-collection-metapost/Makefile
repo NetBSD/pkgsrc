@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.20 2026/04/04 05:45:08 markd Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 03:53:53 markd Exp $
 
 DISTNAME=	collection-metapost
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	73627
+TEXLIVE_REV=	78867
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -43,6 +43,7 @@ DEPENDS+=	tex-metauml-[0-9]*:../../graphics/tex-metauml
 DEPENDS+=	tex-mfpic-[0-9]*:../../graphics/tex-mfpic
 DEPENDS+=	tex-mfpic4ode-[0-9]*:../../graphics/tex-mfpic4ode
 DEPENDS+=	tex-minim-hatching-[0-9]*:../../graphics/tex-minim-hatching
+# depend mp-gears
 # depend mp-geom2d
 # depend mp-neuralnetwork
 DEPENDS+=	tex-mp3d-[0-9]*:../../graphics/tex-mp3d
