@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.64 2026/12/13 15:08:08 taca Exp $
+$NetBSD: distinfo,v 1.65 2026/12/17 15:02:20 taca Exp $
 
-BLAKE2s (mime-types-data-3.2026.1209.gem) = 9691b47d6b979f37c11cbcb3c0b1d279c415c4ddec45a0ae6160ed003d33966f
-SHA512 (mime-types-data-3.2026.1209.gem) = 883a0f577577d3c7f8058c0cb76fd4a1901091758040399733e2c0a96c462cae0caa7247ada04c56288b5251818cf9507c583f0b230198502e38f0fb5e839e6a
-Size (mime-types-data-3.2026.1209.gem) = 190976 bytes
+BLAKE2s (mime-types-data-3.2026.1216.gem) = e0b28fd8c41dc03a0accf23ebebc5cca8d3b1d17942f5ff43d40344e28695c39
+SHA512 (mime-types-data-3.2026.1216.gem) = aebb9cd5517be990604ea240c89bceb3f5091686607b0b98e582d3954468189ced88da35daddfc92c971a41d3e69384322073c9e20b292ccc772ce38a2634ab4
+Size (mime-types-data-3.2026.1216.gem) = 191488 bytes
