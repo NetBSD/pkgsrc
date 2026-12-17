@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2026/11/08 14:10:04 taca Exp $
+$NetBSD: distinfo,v 1.23 2026/12/17 16:05:34 taca Exp $
 
-BLAKE2s (patron-1.1.0.gem) = a78926b5cefa7f842f7bf17741699dc6610ff10b80bdb3521c1f9f21846049c3
-SHA512 (patron-1.1.0.gem) = f8f447a99c2477ff62bbd2da6897f4128dc6eff0f79d702c53b8f383fac2cb6ec6335e562c86d6a2a328fc47bb56582f89244ad9452976c3ee88fcfe2e1864da
-Size (patron-1.1.0.gem) = 59904 bytes
+BLAKE2s (patron-1.2.0.gem) = d29556b19f8683eec8e5e37824b939762ee3e1612117e73785054e8d75291fec
+SHA512 (patron-1.2.0.gem) = 574af5a855e4d5ea73b347fa58f53a53f98ead71c44c74a4eb1c46adb086c8d865b15d9fd07cad611e79d3b03f0b1d23c39f05aeda2fe31b354d9303b19a7795
+Size (patron-1.2.0.gem) = 81920 bytes

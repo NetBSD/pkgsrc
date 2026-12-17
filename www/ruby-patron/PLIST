@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.16 2026/11/08 14:10:04 taca Exp $
+@comment $NetBSD: PLIST,v 1.17 2026/12/17 16:05:34 taca Exp $
 ${GEM_HOME}/cache/${GEM_NAME}.gem
 ${GEM_EXTSDIR}/gem.build_complete
 ${GEM_EXTSDIR}/patron/session_ext.${RUBY_DLEXT}
@@ -11,6 +11,7 @@ ${GEM_LIBDIR}/lib/patron.rb
 ${GEM_LIBDIR}/lib/patron/compat.rb
 ${GEM_LIBDIR}/lib/patron/error.rb
 ${GEM_LIBDIR}/lib/patron/header_parser.rb
+${GEM_LIBDIR}/lib/patron/headers.rb
 ${GEM_LIBDIR}/lib/patron/request.rb
 ${GEM_LIBDIR}/lib/patron/response.rb
 ${GEM_LIBDIR}/lib/patron/response_decoding.rb
@@ -19,6 +20,7 @@ ${GEM_LIBDIR}/lib/patron/response_stream.rb
 ${GEM_LIBDIR}/lib/patron/session.rb
 ${GEM_LIBDIR}/lib/patron/session_ext.${RUBY_DLEXT}
 ${GEM_LIBDIR}/lib/patron/sse_client.rb
+${GEM_LIBDIR}/lib/patron/tls_checks.rb
 ${GEM_LIBDIR}/lib/patron/transfer_stats.rb
 ${GEM_LIBDIR}/lib/patron/util.rb
 ${GEM_LIBDIR}/lib/patron/version.rb

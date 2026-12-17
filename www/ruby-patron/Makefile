@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.65 2026/11/11 11:56:22 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 16:05:34 taca Exp $
 
-DISTNAME=	patron-1.1.0
-PKGREVISION=	1
+DISTNAME=	patron-1.2.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
