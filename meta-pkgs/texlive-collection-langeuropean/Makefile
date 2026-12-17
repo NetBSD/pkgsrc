@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.20 2026/04/04 05:35:42 markd Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 03:22:46 markd Exp $
 
 DISTNAME=	collection-langeuropean
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	73414
+TEXLIVE_REV=	81053
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -78,10 +78,13 @@ DEPENDS+=	tex-hyphen-welsh-[0-9]*:../../print/tex-hyphen-welsh
 # lshort-finnish is documentation only
 # lshort-slovenian is documentation only
 # lshort-turkish is documentation only
+# depend ltsaskaita
 # depend nevelok
 # depend rojud
 # depend swebib
+# depend turkce-sayi
 # depend turkmen
+# depend vardadieniai
 
 META_PACKAGE=	yes
 
