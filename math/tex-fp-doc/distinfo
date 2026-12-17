@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 10:56:09 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 01:21:26 markd Exp $
 
-BLAKE2s (tex-fp-49719/fp.doc.tar.xz) = 028392c930c35bc660efda46d3af2fe3006b0231eb6ae9d7b314c26fe03df818
-SHA512 (tex-fp-49719/fp.doc.tar.xz) = 8d41d11a282d47d77c0fd004650115a5dcb00f06a4387bc694cb15b30b852f2a66638f39c7f7cc72ce1d9e0cce9d840380f959a99a3fd73cff799d90ce420b57
-Size (tex-fp-49719/fp.doc.tar.xz) = 218960 bytes
+BLAKE2s (fp.doc.r79618.tar.xz) = 4d8d4c2e415ca618b6cfea59ffe98de2377811e708e55b8f1b3928a5044e60db
+SHA512 (fp.doc.r79618.tar.xz) = 3bca1a4917f6e564e1642267d9b9d68a1be4ac697955bf5ab18ff2ff11f143cc1740b85568c45c6dbefb24b7e3510da51841ca86c8889202fee5d2129b873896
+Size (fp.doc.r79618.tar.xz) = 218960 bytes
