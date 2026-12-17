@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:28:00 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 01:02:04 markd Exp $
 
-BLAKE2s (tex-genealogy-25112/genealogy.tar.xz) = 7e7234b8b5eee656f4dbf057c2a4057d35c50aecc79cf2c5df04fab45a51496e
-SHA512 (tex-genealogy-25112/genealogy.tar.xz) = ba12c17e29612e598c732deda4a8e8929afc7f0761777850b15178e7a481263bc8c5e9a1151b99cebf410dc9117da986f8da27c8bcb98f9295a292a7dd4eeb21
-Size (tex-genealogy-25112/genealogy.tar.xz) = 2532 bytes
+BLAKE2s (genealogy.r79618.tar.xz) = acf9531322ddb4d9578ad99e44ed0b3f6590c5ffcb697def9b337e6e4e232c16
+SHA512 (genealogy.r79618.tar.xz) = da05fdd50fd5189f8da77a7de3730f68004955912dc74ad0aaedc1d5dc3ca914a42dbdec8180c4ec78a56b636c5ef2905c4467d88050e19586faa1c61b9e700f
+Size (genealogy.r79618.tar.xz) = 2540 bytes
