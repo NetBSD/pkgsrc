@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4756 2026/12/15 21:13:59 ktnb Exp $
+# $NetBSD: Makefile,v 1.4757 2026/12/17 03:57:13 jnemeth Exp $
 #
 
 COMMENT=	Development utilities
@@ -3339,8 +3339,8 @@ SUBDIR+=	pystring
 SUBDIR+=	pythontidy
 SUBDIR+=	qconf
 SUBDIR+=	qcoro
-SUBDIR+=	qlot
 SUBDIR+=	qjson
+SUBDIR+=	qlot
 SUBDIR+=	qore-magic-module
 SUBDIR+=	qore-msgpack-module
 SUBDIR+=	qore-process-module
