@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9157 2026/12/16 21:47:20 alnsn Exp $
+$NetBSD: CHANGES-2026,v 1.9158 2026/12/17 02:38:52 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13478,3 +13478,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/bsdfetch to 1.2 [vins 2026-12-16]
 	Updated math/gecode to 6.6.3 [alnsn 2026-12-16]
 	Updated math/minizinc to 2.11.1 [alnsn 2026-12-16]
+	Updated net/bind920 to 9.20.32 [taca 2026-12-17]
