@@ -1,4 +1,4 @@
-A package providing commands for 'continuation captions',
+A package providing commands for continuation captions,
 unnumbered captions, and also a non-specific legend heading for
 any environment. Methods are also provided to define captions
 for use outside float (e.g., figure and table) environments,

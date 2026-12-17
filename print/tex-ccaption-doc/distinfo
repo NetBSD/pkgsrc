@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:12:47 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 10:08:21 markd Exp $
 
-BLAKE2s (tex-ccaption-23443/ccaption.doc.tar.xz) = a9b02fe9ee6ac10575d6cac21ff8002d92bd20df9d54f710f4c762f98dafafb4
-SHA512 (tex-ccaption-23443/ccaption.doc.tar.xz) = c41ee8780d31172e6239ebaa114ce9de236d3f6b284e97fa4d144bb81e116659a53b3dc0ac1b02b46522cf946fe83812bd54472959512c25b818a0de861321cf
-Size (tex-ccaption-23443/ccaption.doc.tar.xz) = 468272 bytes
+BLAKE2s (ccaption.doc.r81072.tar.xz) = 91e45bb8ec1c8ef04b49eef354a43b9266e48e7d25d4a20277afebdf97700732
+SHA512 (ccaption.doc.r81072.tar.xz) = 6a462e581105efbe4e1838bdaa9a7dc7de05303b0846493084490f128f0b1d2c35f513446293a9d814f1bb8dbe4a732a7755b1d07edd69ea624a1d2ea495a3e8
+Size (ccaption.doc.r81072.tar.xz) = 410228 bytes
