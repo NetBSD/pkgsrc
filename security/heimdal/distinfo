@@ -1,9 +1,33 @@
-$NetBSD: distinfo,v 1.59 2026/08/10 14:05:14 adam Exp $
+$NetBSD: distinfo,v 1.60 2026/12/17 06:09:28 riastradh Exp $
 
 BLAKE2s (heimdal-7.8.0.tar.gz) = 3f2654141605a1f54611c887ec8a7f55e45b00696983207d5779ad830e485cb8
 SHA512 (heimdal-7.8.0.tar.gz) = 0167345aca77d65b7a1113874eee5b65ec6e1fec1f196d57e571265409fa35ef95a673a4fd4aafbb0ab5fb5b246b97412353a68d6613a8aff6393a9f1e72999e
 Size (heimdal-7.8.0.tar.gz) = 10024936 bytes
+SHA1 (patch-aclocal.m4) = e84db12a9756e32deb929b0db40a09e4a7883621
+SHA1 (patch-appl_gssmask_common.c) = 23b2d9d6248c68c7d7214b77ef01de273a7d557e
+SHA1 (patch-appl_gssmask_common.h) = 97895eb7ef337812dda343cc42cbd43becec852a
+SHA1 (patch-appl_gssmask_gssmaestro.c) = f67bd0a626211515c705923630e9ee3251f5a78c
+SHA1 (patch-appl_gssmask_gssmask.c) = f8389a8934178668fe7a380ef546a043fdba27a6
+SHA1 (patch-cf_check-getpwuid__r-posix.m4) = 34008b5d78c1c389419ed4aebb6600d1df3e3fbc
+SHA1 (patch-configure.ac) = 8023f8bea84f1cf7c35a40cf96a8df1d67e675d0
+SHA1 (patch-kcm_cache.c) = d363bc0b00a7559b2ec560d88777ff2e763e0210
+SHA1 (patch-kcm_client.c) = dea82a9a3b459c3dd1a4a0f32a0a8f713906f1f3
+SHA1 (patch-kcm_config.c) = fe87cac91e6e32af98f05f5f1620b5e5dee60b65
+SHA1 (patch-kcm_glue.c) = c5a525b2ea5f3d97a1b3345c895e95c3cf4a71f0
+SHA1 (patch-kdc_connect.c) = 10b4a8bad5d06af30cccbb3a319be4c81dea906e
+SHA1 (patch-kuser_kinit.c) = 1679a1b954eca418f635a3dc083244ae5c021442
 SHA1 (patch-lib_gssapi_krb5_arcfour.c) = 7d70da6a8dfffd7f71eae70f1a6fa6fc18d0df3c
+SHA1 (patch-lib_gssapi_mech_gss__pname__to__uid.c) = 364bc7d76fa8fb3d58a463775d192573250040ba
+SHA1 (patch-lib_hcrypto_evp-openssl.c) = f1c466237edd7583cd8b8c1a9c4280d09e19bc1b
+SHA1 (patch-lib_hcrypto_evp.c) = a747846b2f32a755ed61aa15dcc3976a4bd020ba
+SHA1 (patch-lib_hcrypto_libtommath_bn__mp__read__radix.c) = e40e22680ed1f9f648e4528e8edfb95e7c682bc5
+SHA1 (patch-lib_hx509_softp11.c) = 3e66e902452bf117b49dfe36231cdaa1087d58dd
+SHA1 (patch-lib_krb5_config__file.c) = 141c1e5fb0864c2d5bb37fab4de27ae7dbb7bf78
+SHA1 (patch-lib_krb5_get__default__principal.c) = ceffa0e80f33aaeeccee379644424c6302af9d41
+SHA1 (patch-lib_krb5_kuserok.c) = 9d54336426c305de9fe0b12dc101aa16531282e1
+SHA1 (patch-lib_krb5_principal.c) = 8557a8c9407f12c5285f5c7e580110fc1ec8e8e6
 SHA1 (patch-lib_krb5_store-int.c) = ba539b1cce3ac5a1e7e436dfcdcf632aa61e41e3
-SHA1 (patch-lib_roken_version-script.map) = 4b9ae266222d732459ee44f4604b0276f54d892f
+SHA1 (patch-lib_roken_getxxyyy.c) = 9d51f079e1d44a3ae185e880340f0fd5179979ab
+SHA1 (patch-lib_roken_roken.h.in) = eb1d39987dd172ac0a67b24e33255926fcec2ec1
+SHA1 (patch-lib_roken_version-script.map) = e35993264e42517d866f0dd5494179e01213c2b4
 SHA1 (patch-lib_roken_write__pid.c) = 2abd3fb3d10cb92b04401ade70a607cc90050472

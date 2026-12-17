@@ -1,0 +1,15 @@
+$NetBSD: patch-configure.ac,v 1.1 2026/12/17 06:09:28 riastradh Exp $
+
+Use getpwuid_r instead of getpwuid if available for thread-safety.
+https://mail-index.netbsd.org/source-changes/2017/09/08/msg088079.html
+
+--- configure.ac.orig	2022-11-15 18:56:25.000000000 +0000
++++ configure.ac
+@@ -513,6 +513,7 @@ KRB_CAPABILITIES
+ rk_DLADDR
+ 
+ AC_CHECK_GETPWNAM_R_POSIX
++AC_CHECK_GETPWUID_R_POSIX
+ 
+ dnl detect doors on solaris
+ if test "$enable_pthread_support" != no; then

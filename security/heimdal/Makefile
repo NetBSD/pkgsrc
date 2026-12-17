@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.173 2026/11/11 11:55:26 wiz Exp $
+# $NetBSD: Makefile,v 1.174 2026/12/17 06:09:28 riastradh Exp $
 
 DISTNAME=	heimdal-7.8.0
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=heimdal/}
 GITHUB_RELEASE=	${DISTNAME}
@@ -19,7 +19,7 @@ CONFLICTS+=	gss-[0-9]*
 CONFLICTS+=	kth-krb4-[0-9]*
 
 USE_LIBTOOL=		yes
-USE_TOOLS+=		bison flex:run perl
+USE_TOOLS+=		autoconf automake bison flex:run perl
 PKGCONFIG_OVERRIDE+=	tools/heimdal-gssapi.pc.in
 MAKE_ENV+=		INSTALL_CATPAGES=no
 
@@ -82,10 +82,17 @@ INFO_FILES=		yes
 TEST_TARGET=		check
 
 # remove manpages conficting with OpenSSL keeping only the important ones
-pre-configure:
-	cd ${WRKSRC}/doc/doxyout/hcrypto && \
+pre-configure: pre-configure-man-conflicts
+pre-configure-man-conflicts: .PHONY
+	@${STEP_MSG} Removing OpenSSL man page conflicts
+	${RUN}cd ${WRKSRC}/doc/doxyout/hcrypto && \
 	${GREP} -e /hcrypto_ -e /page_ manpages > manpages.new && \
 	mv manpages.new manpages
+
+pre-configure: pre-configure-autoreconf
+pre-configure-autoreconf: .PHONY
+	@${STEP_MSG} Regenerating configure and Makefile.in
+	${RUN}cd ${WRKSRC} && autoreconf -fiv
 
 .include "../../databases/sqlite3/buildlink3.mk"
 
