@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/12/06 09:36:48 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/17 08:37:39 adam Exp $
 
-DISTNAME=	jwcrypto-1.6.3
+DISTNAME=	jwcrypto-1.6.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=j/jwcrypto/}
