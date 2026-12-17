@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2026/11/28 04:30:22 taca Exp $
+@comment $NetBSD: PLIST,v 1.10 2026/12/17 15:43:39 taca Exp $
 share/drupal/.csslintrc
 share/drupal/.editorconfig
 share/drupal/.eslintignore
@@ -21250,9 +21250,11 @@ share/drupal/vendor/composer/autoload_static.php
 share/drupal/vendor/composer/include_paths.php
 share/drupal/vendor/composer/installed.json
 share/drupal/vendor/composer/installed.php
+share/drupal/vendor/composer/installers/.github/dependabot.yml
 share/drupal/vendor/composer/installers/.github/workflows/continuous-integration.yml
 share/drupal/vendor/composer/installers/.github/workflows/lint.yml
 share/drupal/vendor/composer/installers/.github/workflows/phpstan.yml
+share/drupal/vendor/composer/installers/.github/workflows/zizmor.yml
 share/drupal/vendor/composer/installers/LICENSE
 share/drupal/vendor/composer/installers/composer.json
 share/drupal/vendor/composer/installers/src/Composer/Installers/AglInstaller.php
@@ -21260,6 +21262,7 @@ share/drupal/vendor/composer/installers/src/Composer/Installers/AkauntingInstall
 share/drupal/vendor/composer/installers/src/Composer/Installers/AnnotateCmsInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/AsgardInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/AttogramInstaller.php
+share/drupal/vendor/composer/installers/src/Composer/Installers/BackdropInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/BaseInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/BitrixInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/BonefishInstaller.php
@@ -21330,8 +21333,6 @@ share/drupal/vendor/composer/installers/src/Composer/Installers/PuppetInstaller.
 share/drupal/vendor/composer/installers/src/Composer/Installers/PxcmsInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/RadPHPInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/ReIndexInstaller.php
-share/drupal/vendor/composer/installers/src/Composer/Installers/Redaxo5Installer.php
-share/drupal/vendor/composer/installers/src/Composer/Installers/RedaxoInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/RoundcubeInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/SMFInstaller.php
 share/drupal/vendor/composer/installers/src/Composer/Installers/ShopwareInstaller.php
@@ -22639,6 +22640,7 @@ share/drupal/vendor/symfony/event-dispatcher-contracts/CHANGELOG.md
 share/drupal/vendor/symfony/event-dispatcher-contracts/Event.php
 share/drupal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php
 share/drupal/vendor/symfony/event-dispatcher-contracts/LICENSE
+share/drupal/vendor/symfony/event-dispatcher-contracts/ListenerIntrospectionInterface.php
 share/drupal/vendor/symfony/event-dispatcher-contracts/README.md
 share/drupal/vendor/symfony/event-dispatcher-contracts/composer.json
 share/drupal/vendor/symfony/event-dispatcher/Attribute/AsEventListener.php
@@ -23610,6 +23612,7 @@ share/drupal/vendor/symfony/service-contracts/ServiceMethodsSubscriberTrait.php
 share/drupal/vendor/symfony/service-contracts/ServiceProviderInterface.php
 share/drupal/vendor/symfony/service-contracts/ServiceSubscriberInterface.php
 share/drupal/vendor/symfony/service-contracts/ServiceSubscriberTrait.php
+share/drupal/vendor/symfony/service-contracts/ShutdownInterface.php
 share/drupal/vendor/symfony/service-contracts/Test/ServiceLocatorTest.php
 share/drupal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php
 share/drupal/vendor/symfony/service-contracts/composer.json
@@ -23681,6 +23684,7 @@ share/drupal/vendor/symfony/validator/Constraints/Cidr.php
 share/drupal/vendor/symfony/validator/Constraints/CidrValidator.php
 share/drupal/vendor/symfony/validator/Constraints/Collection.php
 share/drupal/vendor/symfony/validator/Constraints/CollectionValidator.php
+share/drupal/vendor/symfony/validator/Constraints/ComparableValuesTrait.php
 share/drupal/vendor/symfony/validator/Constraints/Composite.php
 share/drupal/vendor/symfony/validator/Constraints/Compound.php
 share/drupal/vendor/symfony/validator/Constraints/CompoundValidator.php

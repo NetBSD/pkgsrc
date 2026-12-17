@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/11/28 04:30:22 taca Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/17 15:43:39 taca Exp $
 
-DISTNAME=	drupal-11.4.14
+DISTNAME=	drupal-11.4.15
 PKGNAME=	${PHP_PKG_PREFIX}-${DISTNAME}
 CATEGORIES=	www
 MASTER_SITES=	https://ftp-origin.drupal.org/files/projects/
