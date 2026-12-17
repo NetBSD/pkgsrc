@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.20 2026/04/04 05:33:37 markd Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 03:18:53 markd Exp $
 
 DISTNAME=	collection-langcyrillic
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78069
+TEXLIVE_REV=	80631
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -15,10 +15,12 @@ DEPENDS+=	texlive-collection-latex-[0-9]*:../../meta-pkgs/texlive-collection-lat
 
 DEPENDS+=	tex-babel-belarusian-[0-9]*:../../print/tex-babel-belarusian
 DEPENDS+=	tex-babel-bulgarian-[0-9]*:../../print/tex-babel-bulgarian
+# depend babel-kazakh
 DEPENDS+=	tex-babel-russian-[0-9]*:../../print/tex-babel-russian
 DEPENDS+=	tex-babel-serbian-[0-9]*:../../print/tex-babel-serbian
 DEPENDS+=	tex-babel-serbianc-[0-9]*:../../print/tex-babel-serbianc
 DEPENDS+=	tex-babel-ukrainian-[0-9]*:../../print/tex-babel-ukrainian
+# depend bibstyles-ru
 # depend churchslavonic
 DEPENDS+=	tex-cmcyr-[0-9]*:../../fonts/tex-cmcyr
 DEPENDS+=	tex-cyrillic-[0-9]*:../../print/tex-cyrillic
