@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 10:26:13 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 01:32:19 markd Exp $
 
-BLAKE2s (tex-euro-22191/euro.tar.xz) = d4de3e649dc01778cdc8f77e12f49f9ad56d1dcba460829a50ead995cf4931e5
-SHA512 (tex-euro-22191/euro.tar.xz) = 572e2f780d9f6b620fe47b5bf4cded7d865213c849c703922d2fe758128473b2fd92e6cd33f2b1ab47fdd4485c1a604daf5753b9fa5b6bf4cf886a0cdb903b5c
-Size (tex-euro-22191/euro.tar.xz) = 2552 bytes
+BLAKE2s (euro.r79618.tar.xz) = 5ea7d769c87a2bac05c9dcc0add29804f908f86ae13296906a5f33aaef94f7bb
+SHA512 (euro.r79618.tar.xz) = 85856a01371756d026e9cb16360a8e80f7c576f32621d5da00ced7bedf13ea2f60d47bca75690e259d4f917a3f5d7b9f31a206ff3f1d92b356c138f46274231e
+Size (euro.r79618.tar.xz) = 2544 bytes
