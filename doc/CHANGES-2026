@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9181 2026/12/17 15:48:14 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.9182 2026/12/17 15:49:38 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13540,3 +13540,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/ruby-metasploit-payloads to 2.0.262 [taca 2026-12-17]
 	Updated www/drupal11 to 11.4.15 [taca 2026-12-17]
 	Updated net/tailscale to 1.106.7 [ktnb 2026-12-17]
+	Updated net/wireshark to 5.0.1 [adam 2026-12-17]
+	Updated devel/pcre2 to 10.50 [adam 2026-12-17]
