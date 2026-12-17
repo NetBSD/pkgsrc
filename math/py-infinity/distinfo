@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 10:56:01 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/17 13:10:58 adam Exp $
 
-BLAKE2s (infinity-1.5.tar.gz) = da3d6e516612991525e2057b297c37b109e76368eacacd9b6afd56e97d1ec715
-SHA512 (infinity-1.5.tar.gz) = d61c16fe08749dab050ffb17f8cb392b22ef0c409d736625820419859a0533e067d04a3244e937cf968b40eb02d6bcecb0f80525797dc372eba7205836bad9cb
-Size (infinity-1.5.tar.gz) = 5378 bytes
+BLAKE2s (infinity-2.0.tar.gz) = 1b55a6d0bc2c396aec6fee21f9e047fbb54ded05c5841e2a98709f1ac01c3bf6
+SHA512 (infinity-2.0.tar.gz) = 3dde4d5e463e181c3f386b698d28d0bd1ee9f0584b8c8a39f02d52781de43487d8ced9fb5e027d4b69b7be3daf17efa0374d0edb189c099af5385c1fa3e85da4
+Size (infinity-2.0.tar.gz) = 14339 bytes
