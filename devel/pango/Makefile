@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.285 2026/09/29 06:04:39 wiz Exp $
+# $NetBSD: Makefile,v 1.286 2026/12/17 12:59:07 adam Exp $
 
-DISTNAME=	pango-1.58.2
-PKGREVISION=	3
+DISTNAME=	pango-1.58.3
 CATEGORIES=	devel fonts
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/pango/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz
