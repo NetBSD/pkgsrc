@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/05/09 23:13:31 markd Exp $
+$NetBSD: distinfo,v 1.8 2026/12/17 02:07:51 markd Exp $
 
-BLAKE2s (chessboard.doc.r72795.tar.xz) = 99207dbe4f4859eb10b05ebdb8ac982cbc1e3edffe72f184ee3ed3b373d88c2e
-SHA512 (chessboard.doc.r72795.tar.xz) = c5ae4db442e578293ed9e09f44d4c392291cb3b7c20c15bf1b08e216e948c8897a8201c6fc1dfbd1671dc3f8a21c6a78a12a5f81ca0d79ab260c8c2ad58d1f82
-Size (chessboard.doc.r72795.tar.xz) = 723416 bytes
+BLAKE2s (chessboard.doc.r79618.tar.xz) = 89c0420852164743a479f018c5b0cc967d89ab6af9ab87c29d84fe989a5ca572
+SHA512 (chessboard.doc.r79618.tar.xz) = 8ba6906864bb6c84e6875555ae0a59976614a7175613af573b86119249b863d46ca262c2d02c1a727d4c1a8536858a74156664d7d1593944ddeb85ff77e2e821
+Size (chessboard.doc.r79618.tar.xz) = 723412 bytes

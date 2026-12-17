@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:04 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:07:51 markd Exp $
 
-BLAKE2s (tex-custom-bib-24729/custom-bib.doc.tar.xz) = b2499093901ac1ac128b107c4506a1078c46e3d8696814eef8dcdc0e2f61b6cf
-SHA512 (tex-custom-bib-24729/custom-bib.doc.tar.xz) = 37ba05b4cc925103ba2de7829ef84c97d60ddf51a80d1bfe6f2c8aac8b498997a47e5aad5e0bbf9993913cdd85b7177a9c2909fb4cc82e4655e06946eddd4261
-Size (tex-custom-bib-24729/custom-bib.doc.tar.xz) = 667864 bytes
+BLAKE2s (custom-bib.doc.r79618.tar.xz) = a40faa86c1bcac1f36f566a0a62f6261a5eba251403f119fb5b82b6522b86492
+SHA512 (custom-bib.doc.r79618.tar.xz) = 823921652305692c86d870cbc997614e0ea5fb4d0c6bfae2cd9d026e090af113d4904084974c542b4f218e46f2d8d8f5dc407616d08f5a8534e5caf0cde6d516
+Size (custom-bib.doc.r79618.tar.xz) = 667860 bytes

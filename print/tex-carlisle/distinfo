@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2022/04/08 05:06:49 markd Exp $
+$NetBSD: distinfo,v 1.11 2026/12/17 02:07:50 markd Exp $
 
-BLAKE2s (carlisle.r59577.tar.xz) = bf13cf858dcd791439e7b6a6d9e7c2f7373ead0debb5f9e2d921d83a6aefb827
-SHA512 (carlisle.r59577.tar.xz) = 345c61b7eb6637e73a66b5f9183ec39188d4e2ffdd418f12d8ae70394f447eaf8a5d8c62e1adfa515ab7879e1afac4163957ae0b6facafd9ae6ad6f300acbe03
-Size (carlisle.r59577.tar.xz) = 8688 bytes
+BLAKE2s (carlisle.r79618.tar.xz) = 72f7b9e7d5227ff4c067e5d36f458cfdebecbc114add2788624e832a2f9267b8
+SHA512 (carlisle.r79618.tar.xz) = d3ae69795c55ddfc5c5e61da322fcb9f33ab54315a32bc8c774a84301a7f78fabb2192d2774039e648843169b3403e322aba6b34a14e0e77a5117e9880ed332a
+Size (carlisle.r79618.tar.xz) = 8692 bytes

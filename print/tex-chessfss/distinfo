@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:12:50 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:07:51 markd Exp $
 
-BLAKE2s (tex-chessfss-19440/chessfss.tar.xz) = cad7ecbc0bf88216b9aa5dd5ade7d7d8c3a62df7621baf5aa306407e1135526e
-SHA512 (tex-chessfss-19440/chessfss.tar.xz) = b2adda5f97158c06b81a39739ccb886169202c493e4559e40fe160d6f2a81bc7e6f5f76bddce446804cdc7dd7f8bc89ce1a517799b3dcc7278fc702e9e0c25fc
-Size (tex-chessfss-19440/chessfss.tar.xz) = 10948 bytes
+BLAKE2s (chessfss.r79618.tar.xz) = 0a03c7462d00b56f04c918d2858363539bcaa76ba6a316b15a2e735d2dbd256b
+SHA512 (chessfss.r79618.tar.xz) = c0b140fec796b9b0460e5ee1d4aaeea424c16ff8e0bdc3689b3ae3ab56509966bc3d245dc8da748d3762924cb2525684a24077e74ac36f5a235722ce3641795c
+Size (chessfss.r79618.tar.xz) = 10968 bytes

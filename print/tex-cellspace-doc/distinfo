@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2026/03/29 01:33:46 markd Exp $
+$NetBSD: distinfo,v 1.9 2026/12/17 02:07:50 markd Exp $
 
-BLAKE2s (cellspace.doc.r77682.tar.xz) = 0b000ecde4ab2c5fc8bf44d9622b4609b3679b50416aa0f9f221df9c09a7f045
-SHA512 (cellspace.doc.r77682.tar.xz) = e5427dd3b7676f32da24d1aea9b3bfb75935556aa909d90e35330576ac762e7d4df4f37155f839a78e14c873b9dbcb6d001dd8c7ad388d61afca1fc6b5a7bd56
-Size (cellspace.doc.r77682.tar.xz) = 356072 bytes
+BLAKE2s (cellspace.doc.r79618.tar.xz) = 8a49331f0b9d4b92f9e2497622f36a932afaa00f2c83adadd7a446ce7a5e00ca
+SHA512 (cellspace.doc.r79618.tar.xz) = c06f31671c912e7df58f96d467f308c06147e337db8df0a537f8ae7a09333a0ca2d8dedc4983b2a0bd07802b47aab8a0c8bf0c84f91cfb9609c18d64a7772bec
+Size (cellspace.doc.r79618.tar.xz) = 356072 bytes

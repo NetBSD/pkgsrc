@@ -7,5 +7,5 @@ just colour graphics on a colour laser printer and the rest on
 a cheap mono laser printer. A page info line contains the time
 and a new cropmarks index and is printed at the top of the
 page. A configuration command is provided for the info line
-font. Options for better collaboration with dvips, pdftex and
+font. Options for better collaboration with dvips, pdfTeX and
 vtex are provided.

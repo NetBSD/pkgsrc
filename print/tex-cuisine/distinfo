@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:03 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:07:51 markd Exp $
 
-BLAKE2s (tex-cuisine-34453/cuisine.tar.xz) = 38b0aa5ef2e747fff99f26b2a1d19177ee34acc213c3f2df303af02efe2ad551
-SHA512 (tex-cuisine-34453/cuisine.tar.xz) = 9ea0cec4a506cc3100a12b8ab1752a87f730c831d1371692d969d70ee22f502211cd320c4ba194baf2237b9822c04c16bfb5096287073a3598d482f42a7db680
-Size (tex-cuisine-34453/cuisine.tar.xz) = 2988 bytes
+BLAKE2s (cuisine.r79618.tar.xz) = e08834b2b606bfb1bcf16231572af676425989130b5eb694dda03b8739b44419
+SHA512 (cuisine.r79618.tar.xz) = c97670bfc6bd69240fe975310d8beb9266b41bf2d1ddfaa6365e1a2f043818deda535ecf41f4ed6cdc3117502c6d2f5ecef411755fed6d61532c6c6afb938828
+Size (cuisine.r79618.tar.xz) = 2980 bytes
