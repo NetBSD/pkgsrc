@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.21 2026/04/04 05:40:52 markd Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/17 04:55:51 markd Exp $
 
 DISTNAME=	collection-langother
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78421
+TEXLIVE_REV=	81499
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -22,6 +22,7 @@ DEPENDS+=	tex-babel-georgian-[0-9]*:../../print/tex-babel-georgian
 DEPENDS+=	tex-babel-hebrew-[0-9]*:../../print/tex-babel-hebrew
 # depend babel-indonesian
 DEPENDS+=	tex-babel-interlingua-[0-9]*:../../print/tex-babel-interlingua
+# depend babel-malagasy
 # depend babel-malay
 DEPENDS+=	tex-babel-sorbian-[0-9]*:../../print/tex-babel-sorbian
 DEPENDS+=	tex-babel-thai-[0-9]*:../../print/tex-babel-thai
@@ -29,6 +30,7 @@ DEPENDS+=	tex-babel-vietnamese-[0-9]*:../../print/tex-babel-vietnamese
 # depend bangla
 # depend bangtex
 # depend bengali
+# depend bookbangla
 # depend burmese
 # depend chhaya
 DEPENDS+=	tex-cjhebrew-[0-9]*:../../fonts/tex-cjhebrew
@@ -61,6 +63,8 @@ DEPENDS+=	tex-hyphen-vietnamese-[0-9]*:../../print/tex-hyphen-vietnamese
 # depend latino-sine-flexione
 # lshort-thai is documentation only
 # lshort-vietnamese is documentation only
+# depend luasinhala
+# depend malagasy-numberwords
 # depend marathi
 # ntheorem-vn is documentation only
 # depend quran-bn
@@ -76,7 +80,6 @@ DEPENDS+=	tex-hyphen-vietnamese-[0-9]*:../../print/tex-hyphen-vietnamese
 DEPENDS+=	tex-vntex-[0-9]*:../../print/tex-vntex
 # depend wnri
 # depend wnri-latex
-# depend xetex-devanagari
 
 META_PACKAGE=	yes
 
