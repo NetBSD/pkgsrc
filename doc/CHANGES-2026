@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9175 2026/12/17 15:23:30 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9176 2026/12/17 15:26:51 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13534,3 +13534,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/ruby-version_gem to 1.1.19 [taca 2026-12-17]
 	Updated devel/ruby-anonymous_loader to 0.1.7 [taca 2026-12-17]
 	Updated security/ruby-auth-sanitizer to 0.2.7 [taca 2026-12-17]
+	Updated security/ruby-snaky_hash to 2.0.11 [taca 2026-12-17]
