@@ -1,14 +1,13 @@
-# $NetBSD: Makefile,v 1.6 2019/12/06 20:21:25 markd Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/17 01:20:17 markd Exp $
 
 DISTNAME=	float
 PKGNAME=	tex-${DISTNAME}-1.3d
-TEXLIVE_REV=	15878
-DIST_SUBDIR=	${PKGBASE}-${TEXLIVE_REV}.2010
+TEXLIVE_REV=	79618
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/float
 COMMENT=	Improved interface for floating objects
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.0
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"

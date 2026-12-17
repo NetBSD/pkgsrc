@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:13:22 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 01:20:18 markd Exp $
 
-BLAKE2s (fncylab.r52090.tar.xz) = 75031758e733bebc71d4cd2ef049400047e595c74f955abfd1a9204763580666
-SHA512 (fncylab.r52090.tar.xz) = 47aafab923d6455da7e63eb24e0fefa8b869efa5a04bb301000cb2eb658893927dd9f9aeb8e6919ea29e0caeca235b1883106228f6acddc667117a3ba1136974
-Size (fncylab.r52090.tar.xz) = 1812 bytes
+BLAKE2s (fncylab.r79618.tar.xz) = b03195535d87cec5dc6496f2b50e79b8630afd1c61023f3d7b6847ad8c63bbde
+SHA512 (fncylab.r79618.tar.xz) = e01028437537256cc9ded25c8b4cda59f32e76b0e66f9c2e19e62d77249e58528f87a55677c7bd0ea5952af3dd8e302a5471fc514c62d8a4d3ba95adb83bc882
+Size (fncylab.r79618.tar.xz) = 1812 bytes

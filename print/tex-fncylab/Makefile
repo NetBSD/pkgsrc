@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.4 2020/05/01 02:30:50 markd Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/17 01:20:18 markd Exp $
 
 DISTNAME=	fncylab
 PKGNAME=	tex-${DISTNAME}-1.1
-TEXLIVE_REV=	52090
+TEXLIVE_REV=	79618
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/fncylab
-COMMENT=	LaTeX package to alter the format of \label references
-LICENSE=	lppl-1.3c
+COMMENT=	Alter the format of \label references
+LICENSE=	lppl-1.2
 
 CONFLICTS+=	tex-ltxmisc<2009
 

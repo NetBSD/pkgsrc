@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:24 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 01:20:18 markd Exp $
 
-BLAKE2s (tex-footbib-17115/footbib.tar.xz) = dd46257c153197a56e343771a53fe40e9e538793a517edd162d4a47577bd74e0
-SHA512 (tex-footbib-17115/footbib.tar.xz) = e95ea93c55c4312d73ca765f75375a03bc5f2d2fcce9f1916dbcac123dada2a03fe8f765b39d09043873183bbf1c2e457e156b87048111bffa4824fd1b497142
-Size (tex-footbib-17115/footbib.tar.xz) = 6672 bytes
+BLAKE2s (footbib.r79618.tar.xz) = 2183b3ffb963f3cf5d4fc7807c169e64356a4b3f7ff330dd88aba9c23001d2c0
+SHA512 (footbib.r79618.tar.xz) = fbf30beb01f5658b45ec45bcba7ce06f48f15509335b8a37984b560cd87f548d59767302ef97380d819311f6879b0079864433e474da0116ecc83993d4873a0b
+Size (footbib.r79618.tar.xz) = 6672 bytes

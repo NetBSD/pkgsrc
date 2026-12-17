@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:13:21 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/17 01:20:18 markd Exp $
 
-BLAKE2s (tex-float-15878.2010/float.doc.tar.xz) = f8c81e8ef591b773a4360867f0a66a67da688f7c96ffbe22e864b2a2864e4388
-SHA512 (tex-float-15878.2010/float.doc.tar.xz) = 4e95eb5b88db1d57344ed8643b945509155a37b168f5379c12862fa1011892b065ce922337d3c26ddfaa7133876256b789c17c49f6821ee3be61b5f07e974101
-Size (tex-float-15878.2010/float.doc.tar.xz) = 112628 bytes
+BLAKE2s (float.doc.r79618.tar.xz) = 4902f41ddf39068fa0937c2a39dc41929725c53afc706bc31f0ae95db71abe3c
+SHA512 (float.doc.r79618.tar.xz) = 6cd9f0e27a2e6868cb4069f3864e9aef74769b25816f470440b7c989b83556691258a2da97e5d479ac4ed08db01912eec3c370da15abcad4d55e8701fd243521
+Size (float.doc.r79618.tar.xz) = 112620 bytes
