@@ -1,4 +1,4 @@
-# $NetBSD: check-relro-elf.awk,v 1.4 2022/08/18 00:20:58 joerg Exp $
+# $NetBSD: check-relro-elf.awk,v 1.5 2026/12/17 18:12:41 wiz Exp $
 #
 # Copyright (c) 2007 Joerg Sonnenberger <joerg@NetBSD.org>.
 # Copyright (c) 2017 Pierre Pronchery <khorben@NetBSD.org>.
@@ -69,7 +69,7 @@ function shquote(IN, out) {
 	return out;
 }
 
-function checkrelro(ELF, got_relro, found) {
+function checkrelro(ELF, got_relro, found, dynamic) {
 	cmd = readelf " -Wl " shquote(ELF) " 2> /dev/null"
 	while ((cmd | getline) > 0) {
 		found = 1
