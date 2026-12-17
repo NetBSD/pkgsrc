@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/12/13 15:47:34 taca Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 16:33:35 taca Exp $
 
-DISTNAME=	sass-embedded-1.109.0
+DISTNAME=	sass-embedded-2.1.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
