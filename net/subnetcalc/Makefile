@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.1 2026/12/16 20:35:15 drixter Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/17 17:23:08 drixter Exp $
 
 DISTNAME=	subnetcalc-3.0.2
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	https://www.nntb.no/~dreibh/subnetcalc/download/
 EXTRACT_SUFX=	.tar.xz
@@ -15,6 +16,8 @@ USE_CXX_FEATURES+=	c++20 charconv filesystem
 # C++20 <format> (std::format) requires GCC 13+; target GCC 14
 GCC_REQD+=		14
 TEST_TARGET=		test
+
+MAKEFLAGS+=	PKGLOCALEDIR=share
 
 .include "../../mk/bsd.prefs.mk"
 
