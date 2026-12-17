@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2024/03/20 09:54:30 markd Exp $
+$NetBSD: distinfo,v 1.13 2026/12/17 10:31:39 markd Exp $
 
-BLAKE2s (cjk-ko.r70300.tar.xz) = e198bed4ece54013a82e50d58c80304f4999e1d7ee3a22507e9df027551d2c37
-SHA512 (cjk-ko.r70300.tar.xz) = 5b1b4a5a72b1c6be632e52586c42e9761476fba7f8e365bfe4433c640ac139ce53044eda22e1110f2bff9ea0d1299fa265485d500fa9f9c0949dd37b8baecde8
-Size (cjk-ko.r70300.tar.xz) = 8732 bytes
+BLAKE2s (cjk-ko.r80916.tar.xz) = 3c0d082a9a7bffdf75c391e6c28ce0aafa03c7d4a37c1b7b288cd3111e824aa8
+SHA512 (cjk-ko.r80916.tar.xz) = e250a16fe08425e920d3d6803a3530ced2afb8d34a9b97b4146f28b92ed1dd75c82d02c529352fc7b55c1557715a57a514b4d8295cf6aee9ef4fb0667231388a
+Size (cjk-ko.r80916.tar.xz) = 8912 bytes
