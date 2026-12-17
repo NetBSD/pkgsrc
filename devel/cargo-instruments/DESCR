@@ -1,0 +1,3 @@
+cargo-instruments is the glue between Cargo and Xcode's bundled profiling
+suite. It allows you to easily profile any binary in your crate, generating
+files that can be viewed in the Instruments app.

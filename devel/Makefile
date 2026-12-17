@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4757 2026/12/17 03:57:13 jnemeth Exp $
+# $NetBSD: Makefile,v 1.4758 2026/12/17 13:00:54 adam Exp $
 #
 
 COMMENT=	Development utilities
@@ -245,6 +245,7 @@ SUBDIR+=	cargo-bundle-licenses
 SUBDIR+=	cargo-c
 SUBDIR+=	cargo-edit
 SUBDIR+=	cargo-flamegraph
+SUBDIR+=	cargo-instruments
 SUBDIR+=	cargo-licenses
 SUBDIR+=	cargo-modules
 SUBDIR+=	cargo-nextest
