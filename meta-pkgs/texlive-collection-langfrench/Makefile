@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.21 2026/04/04 05:36:24 markd Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/17 03:25:12 markd Exp $
 
 DISTNAME=	collection-langfrench
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	72499
+TEXLIVE_REV=	80704
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -51,6 +51,7 @@ DEPENDS+=	tex-hyphen-french-[0-9]*:../../print/tex-hyphen-french
 # depend proflabo
 # depend proflycee
 # depend profsio
+# depend programmes-cpge
 # depend tabvar
 # depend tdsfrmath
 # texlive-fr is documentation only
