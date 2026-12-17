@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 11:13:25 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/17 22:32:07 markd Exp $
 
-BLAKE2s (tex-fundus-calligra-26018/fundus-calligra.tar.xz) = 0559293a5585ece263a467a1eb7c5e0a6db84ca28ffaef2115ea2aeae9c4b0f0
-SHA512 (tex-fundus-calligra-26018/fundus-calligra.tar.xz) = 4e4af075b48df0727dd46b3c7d00f690e2100e3c341437313dd2e5183db2c0173e705a72964bfe0aed2b9ae50e74a1338a7ec3ebb85f07ed2204d93d506b21a5
-Size (tex-fundus-calligra-26018/fundus-calligra.tar.xz) = 1548 bytes
+BLAKE2s (fundus-calligra.r79063.tar.xz) = 479ce934266f4ab49181e59f44fe6e18f28263688acba9e2001667f8956ab142
+SHA512 (fundus-calligra.r79063.tar.xz) = 7e60245a3f189287781554d0da56293cc985cd1ee93a329609bbe560f73f699a0e10a06b4f126a21beb3177f9e5a991127f42a4999ab27d5d03d453f14afb67e
+Size (fundus-calligra.r79063.tar.xz) = 1588 bytes

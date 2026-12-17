@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.2 2019/12/06 20:21:29 markd Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/17 22:32:07 markd Exp $
 
 DISTNAME=	fundus-calligra.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.2
-TEXLIVE_REV=	26018
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.11
+TEXLIVE_REV=	79063
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/fundus-calligra
 COMMENT=	Documentation for tex-fundus-calligra
 LICENSE=	lppl-1.3c
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"
