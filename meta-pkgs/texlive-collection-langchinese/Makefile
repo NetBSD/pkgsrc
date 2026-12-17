@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.27 2026/04/04 05:32:02 markd Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/17 04:32:22 markd Exp $
 
 DISTNAME=	collection-langchinese
-PKGNAME=	texlive-${DISTNAME}-2026pre1
+PKGNAME=	texlive-${DISTNAME}-2026pre2
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	77432
+TEXLIVE_REV=	81295
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -18,11 +18,11 @@ DEPENDS+=	tex-arphic-ttf-[0-9]*:../../fonts/tex-arphic-ttf
 # asymptote-faq-zh-cn is documentation only
 # asymptote-manual-zh-cn is documentation only
 DEPENDS+=	tex-cmsd-[0-9]*:../../fonts/tex-cmsd
-DEPENDS+=	tex-ctex-[0-9]*:../../print/tex-ctex
-# ctex-faq is documentation only
 # depend exam-zh
 DEPENDS+=	tex-fandol-[0-9]*:../../fonts/tex-fandol
+# depend fandol-braille
 # depend fduthesis
+# depend gbt9704
 # depend hanzibox
 DEPENDS+=	tex-hyphen-chinese-[0-9]*:../../print/tex-hyphen-chinese
 # install-latex-guide-zh-cn is documentation only
@@ -33,6 +33,7 @@ DEPENDS+=	tex-hyphen-chinese-[0-9]*:../../print/tex-hyphen-chinese
 # depend lxgw-fonts
 # depend nanicolle
 # depend njurepo
+# depend openglyph
 # depend pgfornament-han
 # depend qyxf-book
 DEPENDS+=	tex-sjtutex-[0-9]*:../../print/tex-sjtutex
@@ -41,6 +42,7 @@ DEPENDS+=	tex-sjtutex-[0-9]*:../../print/tex-sjtutex
 # texproposal is documentation only
 # tlmgr-intro-zh-cn is documentation only
 # depend upzhkinsoku
+# depend xjyutping
 DEPENDS+=	tex-xpinyin-[0-9]*:../../print/tex-xpinyin
 # depend xtuthesis
 # depend zhlineskip
