@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.40 2026/04/04 05:26:12 markd Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/17 02:57:48 markd Exp $
 
 DISTNAME=	collection-fontsextra
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78246
+TEXLIVE_REV=	81528
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -93,6 +93,7 @@ DEPENDS+=	tex-cm-unicode-[0-9]*:../../fonts/tex-cm-unicode
 # depend cmathbb
 DEPENDS+=	tex-cmbright-[0-9]*:../../fonts/tex-cmbright
 DEPENDS+=	tex-cmexb-[0-9]*:../../fonts/tex-cmexb
+# depend cmgraded
 DEPENDS+=	tex-cmll-[0-9]*:../../fonts/tex-cmll
 DEPENDS+=	tex-cmpica-[0-9]*:../../fonts/tex-cmpica
 # depend cmsrb
@@ -100,6 +101,7 @@ DEPENDS+=	tex-cmtiup-[0-9]*:../../fonts/tex-cmtiup
 # depend cmupint
 # depend cochineal
 # depend coelacanth
+# depend combgames-symbols
 DEPENDS+=	tex-comfortaa-[0-9]*:../../fonts/tex-comfortaa
 DEPENDS+=	tex-comicneue-[0-9]*:../../fonts/tex-comicneue
 DEPENDS+=	tex-concmath-fonts-[0-9]*:../../fonts/tex-concmath-fonts
@@ -120,6 +122,7 @@ DEPENDS+=	tex-dancers-[0-9]*:../../fonts/tex-dancers
 DEPENDS+=	tex-dantelogo-[0-9]*:../../fonts/tex-dantelogo
 DEPENDS+=	tex-dejavu-[0-9]*:../../fonts/tex-dejavu
 # depend dejavu-otf
+# depend devicon
 DEPENDS+=	tex-dice-[0-9]*:../../fonts/tex-dice
 DEPENDS+=	tex-dictsym-[0-9]*:../../fonts/tex-dictsym
 DEPENDS+=	tex-dingbat-[0-9]*:../../fonts/tex-dingbat
@@ -155,6 +158,7 @@ DEPENDS+=	tex-esvect-[0-9]*:../../fonts/tex-esvect
 # depend euler-math
 DEPENDS+=	tex-eulervm-[0-9]*:../../fonts/tex-eulervm
 DEPENDS+=	tex-euxm-[0-9]*:../../fonts/tex-euxm
+# depend fantasquesansmono-otf
 DEPENDS+=	tex-fbb-[0-9]*:../../fonts/tex-fbb
 DEPENDS+=	tex-fdsymbol-[0-9]*:../../fonts/tex-fdsymbol
 DEPENDS+=	tex-fetamont-[0-9]*:../../fonts/tex-fetamont
@@ -181,6 +185,7 @@ DEPENDS+=	tex-frcursive-[0-9]*:../../fonts/tex-frcursive
 # depend frimurer
 DEPENDS+=	tex-garamond-libre-[0-9]*:../../fonts/tex-garamond-libre
 DEPENDS+=	tex-garamond-math-[0-9]*:../../fonts/tex-garamond-math
+# depend geist-font
 # depend gelasio
 # depend gelasiomath
 DEPENDS+=	tex-genealogy-[0-9]*:../../fonts/tex-genealogy
@@ -251,8 +256,10 @@ DEPENDS+=	tex-librecaslon-[0-9]*:../../fonts/tex-librecaslon
 DEPENDS+=	tex-libris-[0-9]*:../../fonts/tex-libris
 DEPENDS+=	tex-lineara-[0-9]*:../../fonts/tex-linearA
 # depend linguisticspro
+# depend lisnoti
 DEPENDS+=	tex-lobster2-[0-9]*:../../fonts/tex-lobster2
 # depend logix
+# depend lora
 # depend luciole
 # depend luwiantype
 DEPENDS+=	tex-lxfonts-[0-9]*:../../fonts/tex-lxfonts
@@ -260,8 +267,10 @@ DEPENDS+=	tex-ly1-[0-9]*:../../fonts/tex-ly1
 # depend lydtype
 # depend magra
 # depend marcellus
+# depend margazhi
 DEPENDS+=	tex-mathabx-[0-9]*:../../fonts/tex-mathabx
 DEPENDS+=	tex-mathabx-type1-[0-9]*:../../fonts/tex-mathabx-type1
+# depend mathbb-one
 DEPENDS+=	tex-mathdesign-[0-9]*:../../fonts/tex-mathdesign
 DEPENDS+=	tex-mdputu-[0-9]*:../../fonts/tex-mdputu
 DEPENDS+=	tex-mdsymbol-[0-9]*:../../fonts/tex-mdsymbol
@@ -269,6 +278,7 @@ DEPENDS+=	tex-merriweather-[0-9]*:../../fonts/tex-merriweather
 # depend metsymb
 # depend mfb-oldstyle
 # depend miama
+# depend micfong-sans-math
 DEPENDS+=	tex-mintspirit-[0-9]*:../../fonts/tex-mintspirit
 # depend missaali
 # depend mlmodern
@@ -289,6 +299,7 @@ DEPENDS+=	tex-noto-[0-9]*:../../fonts/tex-noto
 DEPENDS+=	tex-noto-emoji-[0-9]*:../../fonts/tex-noto-emoji
 DEPENDS+=	tex-notomath-[0-9]*:../../fonts/tex-notomath
 # depend nunito
+# depend nycbullets
 DEPENDS+=	tex-obnov-[0-9]*:../../fonts/tex-obnov
 DEPENDS+=	tex-ocherokee-[0-9]*:../../fonts/tex-ocherokee
 DEPENDS+=	tex-ocr-b-[0-9]*:../../fonts/tex-ocr-b
@@ -308,7 +319,9 @@ DEPENDS+=	tex-paratype-[0-9]*:../../fonts/tex-paratype
 # depend pennstander-otf
 DEPENDS+=	tex-phaistos-[0-9]*:../../fonts/tex-phaistos
 DEPENDS+=	tex-phonetic-[0-9]*:../../fonts/tex-phonetic
+# depend phosphoricons
 DEPENDS+=	tex-pigpen-[0-9]*:../../fonts/tex-pigpen
+# depend pl46-fonts
 DEPENDS+=	tex-playfair-[0-9]*:../../fonts/tex-playfair
 DEPENDS+=	tex-plex-[0-9]*:../../fonts/tex-plex
 # depend plex-otf
@@ -327,6 +340,7 @@ DEPENDS+=	tex-recycle-[0-9]*:../../fonts/tex-recycle
 DEPENDS+=	tex-roboto-[0-9]*:../../fonts/tex-roboto
 DEPENDS+=	tex-romandeadf-[0-9]*:../../fonts/tex-romandeadf
 # depend rosario
+# depend rosmaryn-esoteric
 DEPENDS+=	tex-rsfso-[0-9]*:../../fonts/tex-rsfso
 # depend ruscap
 DEPENDS+=	tex-sansmathaccent-[0-9]*:../../fonts/tex-sansmathaccent
@@ -377,7 +391,9 @@ DEPENDS+=	tex-universa-[0-9]*:../../fonts/tex-universa
 DEPENDS+=	tex-universalis-[0-9]*:../../fonts/tex-universalis
 # depend uppunctlm
 DEPENDS+=	tex-urwchancal-[0-9]*:../../fonts/tex-urwchancal
+# depend vazirmatn
 DEPENDS+=	tex-venturisadf-[0-9]*:../../fonts/tex-venturisadf
+# depend vicentino
 DEPENDS+=	tex-wsuipa-[0-9]*:../../fonts/tex-wsuipa
 DEPENDS+=	tex-xcharter-[0-9]*:../../fonts/tex-xcharter
 # depend xcharter-math
