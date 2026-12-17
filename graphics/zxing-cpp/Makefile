@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.20 2026/08/03 18:02:48 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 17:59:33 wiz Exp $
 
-DISTNAME=	zxing-cpp-3.1.1
+DISTNAME=	zxing-cpp-3.2.2
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nu-book/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
