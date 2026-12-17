@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.19 2021/10/26 11:06:56 nia Exp $
+$NetBSD: distinfo,v 1.20 2026/12/17 17:08:30 bouyer Exp $
 
 BLAKE2s (smokeping-2.7.3.tar.gz) = 92044229c8120f3d799d6214f20ae3e8a07c343b8ab1eac37d60b8035db1f3a5
 SHA512 (smokeping-2.7.3.tar.gz) = d46d61539ffdd9cac41391aa813364260f90f84443c328b1c9233ab6ba3a0c157861694614e6c33e18b153f6a6afc0769c5fc7752b3ab52f114d984e53232830
@@ -12,3 +12,5 @@ SHA1 (patch-ae) = 9529ab685db10d7a4b19d4ccd0f10d0621d2cccf
 SHA1 (patch-af) = 95541f07c1e4bb77c58a9a215d6deae849523fec
 SHA1 (patch-ag) = cacfb3403115cbef3bb211a918482d5ed112fc9a
 SHA1 (patch-bin_Makefile.in) = 434300b628a1db9a583eb61a4389ad79428f98b3
+SHA1 (patch-lib_Smokeping.pm) = 74d4474b032f658b9d64eaccd71e01f8ae1b55a1
+SHA1 (patch-lib_Smokeping_Graphs.pm) = 31c86b7ffdc007cf371e50d91814e1050551b8de
