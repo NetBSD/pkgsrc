@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:12:46 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 09:56:51 markd Exp $
 
-BLAKE2s (tex-captdef-2009/captdef.tar.xz) = eaf8b6d1882092b0e022606870210becb8c6db0e983ac535e2e22957458d86e0
-SHA512 (tex-captdef-2009/captdef.tar.xz) = ee1edf7dd36044e160a3a3a2547c3abf6bf934728eedcfb12b896dc64964672779495ea88361437844b1074f3184bc154d52e678b5f4a06e8f414881e12180f5
-Size (tex-captdef-2009/captdef.tar.xz) = 1072 bytes
+BLAKE2s (captdef.r80828.tar.xz) = bbc331b95c4da9e4e03b81c484e3ed4487b210dc8c88cf60f27e0f0af29a41ac
+SHA512 (captdef.r80828.tar.xz) = 699a9e78aec748c169a5a86435336560ae591abcdd0d4ccb76595b6affa3198dea76636656a6deb999816857967b225b9e9d418a098f708c969d53efd36e1c76
+Size (captdef.r80828.tar.xz) = 1156 bytes

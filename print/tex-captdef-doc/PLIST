@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1.1.1 2010/04/15 20:54:22 minskim Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/17 09:56:51 markd Exp $
+share/texmf-dist/doc/latex/captdef/README.md
 share/texmf-dist/doc/latex/captdef/captdef.pdf
 share/texmf-dist/doc/latex/captdef/captdef.tex
-share/texmf-dist/doc/latex/captdef/miscdoc.sty
