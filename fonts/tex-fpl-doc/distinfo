@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 10:28:00 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 01:20:57 markd Exp $
 
-BLAKE2s (tex-fpl-49603/fpl.doc.tar.xz) = b80432ad52dc2e6698173dc5bd22e096982efa555920080124a1b7b0446f568a
-SHA512 (tex-fpl-49603/fpl.doc.tar.xz) = 31e37d3d7469736f3b3300711e507e16a9ae399ac922ee2bc5ba7328c5c993a21db4bb88e8470515e55c30b649ba07754e7f0a995e8cd75898b3a4ee69b667be
-Size (tex-fpl-49603/fpl.doc.tar.xz) = 7968 bytes
+BLAKE2s (fpl.doc.r79618.tar.xz) = 7e39f7f04224fbc6943439cc9c060fab6f9ac52ac8ec0be720e53a36ce19d232
+SHA512 (fpl.doc.r79618.tar.xz) = 627a3e2cd88f1b899dff9ad046acaf37f5327a05dd8e6f50cfac4d9bb117643d01529ec4e0b23dcf8186236ef004ef153c5bb02eb12b11e88baa045b31fbd44a
+Size (fpl.doc.r79618.tar.xz) = 7976 bytes
