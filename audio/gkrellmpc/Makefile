@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.35 2026/11/11 11:51:47 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/17 17:08:20 adam Exp $
 DISTNAME=	gkrellmpc-0.1_beta10
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=simark/}
 GITHUB_PROJECT=	gkrellm-gkrellmpc

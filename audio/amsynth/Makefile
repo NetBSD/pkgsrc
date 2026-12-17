@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.36 2026/09/29 06:03:40 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:08:16 adam Exp $
 
 DISTNAME=	amsynth-1.12.2
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=amsynth/}
 GITHUB_PROJECT=	amsynth

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/11/11 11:51:48 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 17:08:21 adam Exp $
 
 DISTNAME=	gmpc-lyrics-11.8.16
-PKGREVISION=	45
+PKGREVISION=	46
 CATEGORIES=	audio
 MASTER_SITES=	https://download.sarine.nl/Programs/gmpc/11.8/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/11/11 11:51:48 wiz Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/17 17:08:21 adam Exp $
 
 DISTNAME=	gmpc-magnatune-11.8.16
-PKGREVISION=	60
+PKGREVISION=	61
 CATEGORIES=	audio
 MASTER_SITES=	https://download.sarine.nl/Programs/gmpc/11.8/
 

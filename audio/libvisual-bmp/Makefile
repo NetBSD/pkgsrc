@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.73 2026/11/25 14:42:00 wiz Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/17 17:08:27 adam Exp $
 #
 
 DISTNAME=		libvisual-bmp-0.2.0
-PKGREVISION=		57
+PKGREVISION=		58
 CATEGORIES=		audio
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=libvisual/}
 

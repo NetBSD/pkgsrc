@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.115 2026/11/11 11:51:44 wiz Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/17 17:08:17 adam Exp $
 #
 
 DISTNAME=	bmp-0.9.7.1
-PKGREVISION=	83
+PKGREVISION=	84
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=beepmp/}
 

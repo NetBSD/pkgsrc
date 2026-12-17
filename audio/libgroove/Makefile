@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.52 2026/11/11 11:51:49 wiz Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/17 17:08:26 adam Exp $
 
 DISTNAME=	libgroove-4.3.0
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=andrewrk/}
 

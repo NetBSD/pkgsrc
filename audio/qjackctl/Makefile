@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.103 2026/11/11 11:51:53 wiz Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/17 17:08:30 adam Exp $
 #
 
 DISTNAME=	qjackctl-0.4.2
-PKGREVISION=	65
+PKGREVISION=	66
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=qjackctl/}
 EXTRACT_USING=	bsdtar

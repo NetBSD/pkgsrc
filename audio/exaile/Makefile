@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.102 2026/11/13 14:37:34 nia Exp $
+# $NetBSD: Makefile,v 1.103 2026/12/17 17:08:19 adam Exp $
 
 DISTNAME=	exaile-4.1.3
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=exaile/}
 GITHUB_PROJECT=	exaile

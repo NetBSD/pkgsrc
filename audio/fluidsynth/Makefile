@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.109 2026/12/13 19:07:12 adam Exp $
+# $NetBSD: Makefile,v 1.110 2026/12/17 17:08:19 adam Exp $
 
 DISTNAME=	fluidsynth-2.6.4
+PKGREVISION=	1
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=FluidSynth/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

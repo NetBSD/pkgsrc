@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/11/11 11:51:48 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/17 17:08:22 adam Exp $
 
 DISTNAME=	grip-4.2.4
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=grip/}
 

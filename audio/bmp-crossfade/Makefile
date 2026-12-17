@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.47 2026/09/29 06:03:41 wiz Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/17 17:08:17 adam Exp $
 
 DISTNAME=		xmms-crossfade-0.3.11
 PKGNAME=		bmp-crossfade-0.3.11
-PKGREVISION=		38
+PKGREVISION=		39
 CATEGORIES=		audio
 MASTER_SITES=		https://www.eisenlohr.org/xmms-crossfade/
 

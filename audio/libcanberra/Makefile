@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.76 2026/11/11 11:51:49 wiz Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/17 17:08:26 adam Exp $
 
 DISTNAME=	libcanberra-0.30
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	audio
 MASTER_SITES=	http://0pointer.de/lennart/projects/libcanberra/
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.6 2026/09/29 06:03:53 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/17 17:08:29 adam Exp $
 
 DISTNAME=	openal-soft-1.19.1
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	audio
 MASTER_SITES=	https://openal-soft.org/openal-releases/
 EXTRACT_SUFX=	.tar.bz2

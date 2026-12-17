@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/11/11 11:51:48 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/17 17:08:21 adam Exp $
 
 DISTNAME=	gmpc-tagedit-11.8.16
-PKGREVISION=	47
+PKGREVISION=	48
 CATEGORIES=	audio
 MASTER_SITES=	https://download.sarine.nl/Programs/gmpc/11.8/
 

@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.94 2026/12/05 09:00:51 pin Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/17 17:08:29 adam Exp $
 
 DISTNAME=	ncspot-1.5.1
+PKGREVISION=	1
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hrkfdn/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.64 2026/11/11 11:51:41 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:08:15 adam Exp $
 
 DISTNAME=	karchive-${KF5VER}
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	archivers
 
 HOMEPAGE=	https://community.kde.org/Frameworks

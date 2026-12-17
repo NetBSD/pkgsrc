@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/11/11 11:51:48 wiz Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/17 17:08:23 adam Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-bad/-fluidsynth/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	audio gnome
 
 COMMENT=	Open source multimedia framework - MIDI plugin

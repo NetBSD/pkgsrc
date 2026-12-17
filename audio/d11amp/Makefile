@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.32 2026/11/11 11:51:45 wiz Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/17 17:08:18 adam Exp $
 
 DISTNAME=		d11amp_0.61
 PKGNAME=		${DISTNAME:S/_/-/}
-PKGREVISION=		29
+PKGREVISION=		30
 CATEGORIES=		audio
 MASTER_SITES=		https://www.dettus.net/d11amp/
 EXTRACT_SUFX=		.tar.bz2

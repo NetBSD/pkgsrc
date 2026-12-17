@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.176 2026/11/26 07:04:32 adam Exp $
+# $NetBSD: Makefile,v 1.177 2026/12/17 17:08:14 adam Exp $
 
 DISTNAME=	file-roller-44.8
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
+PKGREVISION=	1
 CATEGORIES=	archivers gnome
 EXTRACT_SUFX=	.tar.xz
 

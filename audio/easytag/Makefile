@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.144 2026/11/11 11:51:45 wiz Exp $
+# $NetBSD: Makefile,v 1.145 2026/12/17 17:08:19 adam Exp $
 
 DISTNAME=	easytag-2.4.3
-PKGREVISION=	32
+PKGREVISION=	33
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/easytag/2.4/}
 EXTRACT_SUFX=	.tar.xz

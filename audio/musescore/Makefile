@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.78 2026/11/11 11:51:51 wiz Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/17 17:08:28 adam Exp $
 
 DISTNAME=	musescore-4.6.5
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=musescore/}
 GITHUB_PROJECT=	MuseScore

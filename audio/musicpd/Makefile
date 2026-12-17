@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.350 2026/12/09 08:06:28 wiz Exp $
+# $NetBSD: Makefile,v 1.351 2026/12/17 17:08:28 adam Exp $
 
 DISTNAME=	mpd-0.24.12
 PKGNAME=	${DISTNAME:S/mpd/musicpd/}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	audio
 MASTER_SITES=	https://www.musicpd.org/download/mpd/${PKGVERSION_NOREV:R}/
 EXTRACT_SUFX=	.tar.xz

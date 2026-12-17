@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.60 2026/10/16 19:43:39 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/17 17:08:28 adam Exp $
 
 DISTNAME=	ncmpc-0.46
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	audio
 MASTER_SITES=	https://musicpd.org/download/ncmpc/0/
 EXTRACT_SUFX=	.tar.xz

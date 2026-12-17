@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.25 2026/11/11 11:51:43 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/17 17:08:16 adam Exp $
 
 DISTNAME=	alure-1.2
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	audio
 #MASTER_SITES=	http://kcat.strangesoft.net/alure-releases/
 

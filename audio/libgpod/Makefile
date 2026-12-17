@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.105 2026/11/11 11:51:49 wiz Exp $
+# $NetBSD: Makefile,v 1.106 2026/12/17 17:08:26 adam Exp $
 
 DISTNAME=	libgpod-0.8.3
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gtkpod/}
 EXTRACT_SUFX=	.tar.bz2

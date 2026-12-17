@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.167 2026/12/14 11:45:03 fox Exp $
+# $NetBSD: Makefile,v 1.168 2026/12/17 17:08:19 adam Exp $
 
 DISTNAME=	fasttracker2-2.31
+PKGREVISION=	1
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=8bitbubsy/}
 GITHUB_PROJECT=	ft2-clone

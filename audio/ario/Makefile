@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.143 2026/11/11 11:51:44 wiz Exp $
+# $NetBSD: Makefile,v 1.144 2026/12/17 17:08:17 adam Exp $
 
 DISTNAME=	ario-1.6
-PKGREVISION=	54
+PKGREVISION=	55
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=ario-player/1.6/}
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.118 2026/11/11 11:51:52 wiz Exp $
+# $NetBSD: Makefile,v 1.119 2026/12/17 17:08:29 adam Exp $
 #
 
 DISTNAME=	pavucontrol-6.1
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	audio
 MASTER_SITES=	https://freedesktop.org/software/pulseaudio/pavucontrol/
 EXTRACT_SUFX=	.tar.xz

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.39 2026/09/29 06:03:50 wiz Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/17 17:08:26 adam Exp $
 
-PKGREVISION= 18
+PKGREVISION= 19
 .include "../../audio/libao/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/libao/libao-pulse/}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.51 2026/11/11 11:51:45 wiz Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/17 17:08:19 adam Exp $
 
 DISTNAME=	Mixer-0.4.1
 PKGNAME=	deforaos-mixer-0.4.1
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	audio
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Mixer/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.81 2026/11/11 11:51:53 wiz Exp $
+# $NetBSD: Makefile,v 1.82 2026/12/17 17:08:30 adam Exp $
 
 DISTNAME=	qmmp-1.7.11
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	audio
 MASTER_SITES=	https://qmmp.ylsoftware.com/files/qmmp/${PKGVERSION_NOREV:R}/
 EXTRACT_SUFX=	.tar.bz2

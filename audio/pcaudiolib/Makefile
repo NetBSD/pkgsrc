@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/09/29 06:03:54 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:08:29 adam Exp $
 
 DISTNAME=	pcaudiolib-1.3
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=espeak-ng/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

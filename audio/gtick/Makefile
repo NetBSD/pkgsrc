@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.89 2026/09/29 06:03:49 wiz Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/17 17:08:25 adam Exp $
 #
 
 DISTNAME=	gtick-0.5.5
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	audio
 MASTER_SITES=	https://www.antcom.de/gtick/download/
 

@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.11 2026/09/30 18:51:19 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/17 17:08:22 adam Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-base/-alsa/}
+PKGREVISION=	1
 CATEGORIES=	audio gnome
 
 COMMENT=	Open source multimedia framework - ALSA (Linux audio) plugin

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.104 2026/11/11 11:51:44 wiz Exp $
+# $NetBSD: Makefile,v 1.105 2026/12/17 17:08:17 adam Exp $
 
 DISTNAME=	audacious-4.1
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	audio
 MASTER_SITES=	https://distfiles.audacious-media-player.org/
 EXTRACT_SUFX=	.tar.bz2
