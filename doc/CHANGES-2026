@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9162 2026/12/17 10:13:19 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9163 2026/12/17 10:34:13 markd Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13502,3 +13502,21 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/py-certbot-dns-route53 to 5.12.0 [adam 2026-12-17]
 	Updated security/py-certbot-dns-sakuracloud to 5.12.0 [adam 2026-12-17]
 	Updated security/py-certbot-nginx to 5.12.0 [adam 2026-12-17]
+	Updated print/tex-abstract to 1.2b [markd 2026-12-17]
+	Updated print/tex-abstract-doc to 1.2b [markd 2026-12-17]
+	Updated print/tex-anonchap to 1.2c [markd 2026-12-17]
+	Updated print/tex-anonchap-doc to 1.2c [markd 2026-12-17]
+	Updated print/tex-beamer to 3.78 [markd 2026-12-17]
+	Updated print/tex-beamer-doc to 3.78 [markd 2026-12-17]
+	Updated print/tex-cancel to 2.5 [markd 2026-12-17]
+	Updated print/tex-cancel-doc to 2.5 [markd 2026-12-17]
+	Updated print/tex-captdef to 20261026 [markd 2026-12-17]
+	Updated print/tex-captdef-doc to 20261026 [markd 2026-12-17]
+	Updated print/tex-ccaption to 3.2d [markd 2026-12-17]
+	Updated print/tex-ccaption-doc to 3.2d [markd 2026-12-17]
+	Updated print/tex-changepage to 2.0b [markd 2026-12-17]
+	Updated print/tex-changepage-doc to 2.0b [markd 2026-12-17]
+	Updated print/tex-chngcntr to 1.1b [markd 2026-12-17]
+	Updated print/tex-chngcntr-doc to 1.1b [markd 2026-12-17]
+	Updated print/tex-cjk-ko to 2.7 [markd 2026-12-17]
+	Updated print/tex-cjk-ko-doc to 2.7 [markd 2026-12-17]
