@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.98 2026/10/12 21:57:51 wiz Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/17 17:10:18 adam Exp $
 
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py//}
+PKGREVISION=	1
 
 COMMENT=	Python bindings for cairo
 

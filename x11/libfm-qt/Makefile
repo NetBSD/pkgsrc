@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.66 2026/11/15 02:15:12 gutteridge Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/17 17:12:35 adam Exp $
 
+PKGREVISION= 1
 .include "../../meta-pkgs/lxqt/Makefile.common"
 
 DISTNAME=	libfm-qt-2.5.0

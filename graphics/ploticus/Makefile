@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.73 2026/09/29 06:05:54 wiz Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/17 17:10:18 adam Exp $
 
 DISTNAME=	ploticus242_src
 PKGNAME=	ploticus-2.42
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=ploticus/}
 

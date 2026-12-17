@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.20 2026/09/29 06:03:57 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 17:08:33 adam Exp $
 
 DISTNAME=	streamripper-1.64.6
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=streamripper/}
 

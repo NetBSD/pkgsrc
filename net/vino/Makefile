@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.162 2026/11/11 11:55:13 wiz Exp $
+# $NetBSD: Makefile,v 1.163 2026/12/17 17:11:28 adam Exp $
 
 DISTNAME=	vino-2.32.2
-PKGREVISION=	92
+PKGREVISION=	93
 CATEGORIES=	net gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/vino/2.32/}
 EXTRACT_SUFX=	.tar.bz2

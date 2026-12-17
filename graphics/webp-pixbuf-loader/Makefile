@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.12 2026/09/29 06:06:01 wiz Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/17 17:10:24 adam Exp $
 
 DISTNAME=	webp-pixbuf-loader-0.2.7
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=aruiz/}
 GITHUB_PROJECT=	${DISTNAME:S/-${PKGVERSION_NOREV}//}

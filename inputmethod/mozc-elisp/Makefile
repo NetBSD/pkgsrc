@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.103 2026/12/07 10:01:03 wiz Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/17 17:10:33 adam Exp $
 
 PKGNAME=	${EMACS_PKGNAME_PREFIX}${DISTNAME:S/mozc-/mozc-elisp-/}
-PKGREVISION=	19
+PKGREVISION=	20
 
 #   !! File error (("Cannot open load file" "cl-lib"))
 EMACS_VERSIONS_INCOMPATIBLE=	emacs20 xemacs214 xemacs215 xemacs214nox xemacs215nox

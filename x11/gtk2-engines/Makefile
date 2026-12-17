@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.116 2026/09/29 06:08:15 wiz Exp $
+# $NetBSD: Makefile,v 1.117 2026/12/17 17:12:28 adam Exp $
 
 DISTNAME=		gtk-engines-2.20.2
 PKGNAME=		${DISTNAME:S/gtk/gtk2/}
-PKGREVISION=		46
+PKGREVISION=		47
 CATEGORIES=		x11
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/gtk-engines/2.20/}
 EXTRACT_SUFX=		.tar.bz2

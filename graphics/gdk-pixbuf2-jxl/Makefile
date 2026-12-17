@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/09/29 06:05:38 wiz Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/17 17:10:03 adam Exp $
 
-PKGREVISION= 3
+PKGREVISION= 4
 .include "../../graphics/libjxl/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/lib/gdk-pixbuf2-/g}

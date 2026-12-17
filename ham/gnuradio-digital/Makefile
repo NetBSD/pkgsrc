@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.92 2026/11/11 11:54:00 wiz Exp $
+# $NetBSD: Makefile,v 1.93 2026/12/17 17:10:26 adam Exp $
 
 PKGNAME=	gnuradio-digital-${VERSION}
-PKGREVISION=	17
+PKGREVISION=	18
 COMMENT=	Digital related algorithms for GNU Radio
 
 .include "../../ham/gnuradio-core/Makefile.common"

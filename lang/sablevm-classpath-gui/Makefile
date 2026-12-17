@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.67 2026/09/29 06:06:18 wiz Exp $
+# $NetBSD: Makefile,v 1.68 2026/12/17 17:10:40 adam Exp $
 #
 
 .include "../../lang/sablevm-classpath/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/classpath/classpath-gui/}
-PKGREVISION=	51
+PKGREVISION=	52
 COMMENT+=	(GUI libraries)
 
 DEPENDS+=	sablevm-classpath>=1.13nb1:../../lang/sablevm-classpath

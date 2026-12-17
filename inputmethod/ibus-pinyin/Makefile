@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.69 2026/12/05 17:15:15 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:10:32 adam Exp $
 #
 
 DISTNAME=	ibus-pinyin-1.5.0
-PKGREVISION=	43
+PKGREVISION=	44
 CATEGORIES=	inputmethod chinese
 MASTER_SITES=	http://ibus.googlecode.com/files/
 

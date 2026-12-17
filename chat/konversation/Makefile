@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.156 2026/11/11 11:52:00 wiz Exp $
+# $NetBSD: Makefile,v 1.157 2026/12/17 17:08:39 adam Exp $
 
 DISTNAME=	konversation-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	chat
 
 HOMEPAGE=	https://konversation.kde.org/

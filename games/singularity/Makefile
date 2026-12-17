@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.47 2026/11/11 11:53:31 wiz Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/17 17:09:51 adam Exp $
 
 DISTNAME=		singularity-0.30c-src
 PKGNAME=		${DISTNAME:S/-src//}
-PKGREVISION=		19
+PKGREVISION=		20
 CATEGORIES=		games
 MASTER_SITES=		http://endgame-singularity.googlecode.com/files/
 

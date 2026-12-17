@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2026/09/29 06:04:34 wiz Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/17 17:09:06 adam Exp $
 
 DISTNAME=	libgusb-0.4.9
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hughsie/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

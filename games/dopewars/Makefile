@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.115 2026/12/09 17:23:39 wiz Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/17 17:09:36 adam Exp $
 
 DISTNAME=	dopewars-1.6.2
-PKGREVISION=	31
+PKGREVISION=	32
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=dopewars/}
 

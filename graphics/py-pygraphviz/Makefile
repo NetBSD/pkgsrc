@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/10/26 12:28:16 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:10:19 adam Exp $
 
 DISTNAME=	pygraphviz-2.0.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
+PKGREVISION=	1
 CATEGORIES=	graphics python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pygraphviz/}
 

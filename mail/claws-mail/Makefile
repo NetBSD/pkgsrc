@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.158 2026/11/11 11:54:20 wiz Exp $
+# $NetBSD: Makefile,v 1.159 2026/12/17 17:10:41 adam Exp $
 
 INSTALLATION_DIRS+=	${EGDIR}
 INSTALLATION_DIRS+=	share/claws-mail
 
-PKGREVISION= 39
+PKGREVISION= 40
 .include "Makefile.common"
 
 PKGNAME=	claws-mail-${CLAWS_VERSION}

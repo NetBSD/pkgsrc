@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.25 2026/09/29 06:06:58 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/17 17:11:17 adam Exp $
 #
 
 DISTNAME=	giFTcurs-0.6.2
 PKGNAME=	${DISTNAME:S/FT/ft/}
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	net
 MASTER_SITES=	http://savannah.nongnu.org/download/giftcurs/
 

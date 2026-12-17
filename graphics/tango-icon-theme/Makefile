@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.99 2026/11/11 11:53:58 wiz Exp $
+# $NetBSD: Makefile,v 1.100 2026/12/17 17:10:23 adam Exp $
 
 DISTNAME=	tango-icon-theme-0.8.90
-PKGREVISION=	93
+PKGREVISION=	94
 CATEGORIES=	graphics
 MASTER_SITES=	http://tango.freedesktop.org/releases/
 

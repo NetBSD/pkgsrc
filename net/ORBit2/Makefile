@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.93 2026/09/29 06:06:55 wiz Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/17 17:11:15 adam Exp $
 
 DISTNAME=		ORBit2-2.14.19
-PKGREVISION=		10
+PKGREVISION=		11
 CATEGORIES=		net gnome
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/ORBit2/2.14/}
 EXTRACT_SUFX=		.tar.bz2

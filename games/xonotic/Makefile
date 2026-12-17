@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.28 2026/11/11 11:53:33 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/17 17:09:53 adam Exp $
 
-PKGREVISION= 8
+PKGREVISION= 9
 .include "Makefile.common"
 
 CONFLICTS+=	xonotic-dedicated-[0-9]*

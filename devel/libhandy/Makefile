@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/11/11 11:52:45 wiz Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/17 17:09:06 adam Exp $
 
 DISTNAME=	libhandy-1.8.0
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libhandy/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

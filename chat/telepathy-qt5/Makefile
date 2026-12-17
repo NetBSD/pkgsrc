@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.37 2026/11/11 11:52:04 wiz Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/17 17:08:42 adam Exp $
 
 DISTNAME=	telepathy-qt-0.9.8
 PKGNAME=	${DISTNAME:S/qt/qt5/g}
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	chat
 MASTER_SITES=	https://telepathy.freedesktop.org/releases/telepathy-qt/
 

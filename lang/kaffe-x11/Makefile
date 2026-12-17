@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.76 2026/09/29 06:06:16 wiz Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/17 17:10:38 adam Exp $
 #
 
 .include "../../lang/kaffe/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/kaffe/kaffe-x11/}
-PKGREVISION=	59
+PKGREVISION=	60
 
 COMMENT+=	(AWT support through X11)
 

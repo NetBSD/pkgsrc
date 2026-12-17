@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.18 2026/11/11 11:53:39 wiz Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/17 17:09:57 adam Exp $
 
 DISTNAME=	SDL2_gfx-1.0.4
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	graphics
 MASTER_SITES=	https://www.ferzkopp.net/Software/SDL2_gfx/
 

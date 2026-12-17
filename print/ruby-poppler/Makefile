@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.66 2026/11/29 12:15:55 tsutsui Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/17 17:11:35 adam Exp $
 
 DISTNAME=	poppler-${VERSION}
 COMMENT=	Ruby binding of poppler-glib
+PKGREVISION=	1
 CATEGORIES=	print
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

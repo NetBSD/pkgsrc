@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.115 2026/12/09 08:36:43 bsiegert Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/17 17:12:34 adam Exp $
 
 DISTNAME=	kitty-0.51.1
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kovidgoyal/}
 GITHUB_PROJECT=	kitty

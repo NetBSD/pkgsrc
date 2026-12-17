@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.178 2026/11/11 11:56:19 wiz Exp $
+# $NetBSD: Makefile,v 1.179 2026/12/17 17:12:21 adam Exp $
 
 DISTNAME=	midori-v9.0
 PKGNAME=	${DISTNAME:S/v//}
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=midori-browser/}
 GITHUB_PROJECT=	core

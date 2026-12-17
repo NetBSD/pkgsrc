@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.50 2026/11/11 11:53:01 wiz Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/17 17:09:22 adam Exp $
 
 DISTNAME=	free42-nologo-3.3.11
 PKGNAME=	${DISTNAME:S/-nologo//}
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	emulators
 MASTER_SITES=	https://thomasokken.com/free42/upstream/
 EXTRACT_SUFX=	.tgz

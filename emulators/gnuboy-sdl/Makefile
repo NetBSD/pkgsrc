@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.26 2026/11/11 11:53:02 wiz Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/17 17:09:23 adam Exp $
 
-PKGREVISION= 9
+PKGREVISION= 10
 .include "../../emulators/gnuboy/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/-/-sdl-/}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.64 2026/11/11 11:52:05 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:08:43 adam Exp $
 
 DISTNAME=	Phone-0.6.0
 PKGNAME=	deforaos-phone-0.6.0
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	comms net
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Phone/
 

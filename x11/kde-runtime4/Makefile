@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.194 2026/11/11 11:56:31 wiz Exp $
+# $NetBSD: Makefile,v 1.195 2026/12/17 17:12:31 adam Exp $
 
 DISTNAME=	kde-runtime-15.12.0
 PKGNAME=	${DISTNAME:S/-1/4-1/}
-PKGREVISION=	124
+PKGREVISION=	125
 CATEGORIES=	x11
 COMMENT=	Runtime requirements for the KDE integrated X11 desktop
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/15.12.0/src/}

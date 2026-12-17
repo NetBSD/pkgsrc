@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.69 2026/11/12 16:28:45 adam Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:11:27 adam Exp $
 
 DISTNAME=	tcpflow-1.7.0
+PKGREVISION=	1
 CATEGORIES=	net security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=simsong/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

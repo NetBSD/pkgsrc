@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.133 2026/11/11 11:52:04 wiz Exp $
+# $NetBSD: Makefile,v 1.134 2026/12/17 17:08:42 adam Exp $
 #
 # NOTE: when updating this package, there are two places that sound
 #       tarballs need to be checked; look in ${WRKSRC}/sounds/Makefile
 #       to find out the current sound file versions
 
 DISTNAME=	asterisk-16.29.1
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	comms net audio
 MASTER_SITES=	https://downloads.asterisk.org/pub/telephony/asterisk/
 MASTER_SITES+=	https://downloads.asterisk.org/pub/telephony/asterisk/old-releases/

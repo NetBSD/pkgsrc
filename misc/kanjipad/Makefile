@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.82 2026/09/29 06:06:33 wiz Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/17 17:10:54 adam Exp $
 
 DISTNAME=		kanjipad-2.0.0
-PKGREVISION=		63
+PKGREVISION=		64
 CATEGORIES=		misc
 MASTER_SITES=		https://fishsoup.net/software/kanjipad/
 

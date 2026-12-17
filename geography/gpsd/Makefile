@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.101 2026/12/07 00:20:57 gdt Exp $
+# $NetBSD: Makefile,v 1.102 2026/12/17 17:09:54 adam Exp $
 
 DISTNAME=	gpsd-3.28
+PKGREVISION=	1
 CATEGORIES=	geography
 MASTER_SITES=	http://download-mirror.savannah.gnu.org/releases/gpsd/
 

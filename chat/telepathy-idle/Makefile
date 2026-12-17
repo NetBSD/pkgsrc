@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/11/11 11:52:03 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/17 17:08:42 adam Exp $
 
 DISTNAME=	telepathy-idle-0.1.8
-PKGREVISION=	37
+PKGREVISION=	38
 CATEGORIES=	chat
 MASTER_SITES=	https://telepathy.freedesktop.org/releases/telepathy-idle/
 

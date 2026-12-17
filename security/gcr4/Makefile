@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2026/11/11 11:55:25 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:11:38 adam Exp $
 
 DISTNAME=	gcr-4.4.1
 PKGNAME=	${DISTNAME:S/gcr/gcr4/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gcr/4.4/}
 EXTRACT_SUFX=	.tar.xz

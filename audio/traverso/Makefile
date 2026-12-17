@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.55 2026/11/11 11:51:55 wiz Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/17 17:08:33 adam Exp $
 
 DISTNAME=	traverso-0.49.6
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	audio
 MASTER_SITES=	#
 

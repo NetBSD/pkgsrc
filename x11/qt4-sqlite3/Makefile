@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.88 2026/11/11 11:56:44 wiz Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/17 17:12:45 adam Exp $
 
-PKGREVISION= 41
+PKGREVISION= 42
 .include "../../x11/qt4-libs/Makefile.common"
 
 PKGNAME=	qt4-sqlite3-${QTVERSION}

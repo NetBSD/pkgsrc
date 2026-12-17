@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.64 2026/09/29 06:06:24 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:46 adam Exp $
 #
 
 DISTNAME=		netbiff-0.9.18
-PKGREVISION=		56
+PKGREVISION=		57
 CATEGORIES=		mail
 #MASTER_SITES=		http://www.cs.virginia.edu/~jrk3g/netbiff/
 

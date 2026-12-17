@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.127 2026/11/11 11:54:49 wiz Exp $
+# $NetBSD: Makefile,v 1.128 2026/12/17 17:11:10 adam Exp $
 
 DISTNAME=	kmix-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	multimedia
 
 HOMEPAGE=	https://kde.org/applications/multimedia/kmix/

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.52 2026/11/11 11:53:46 wiz Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/17 17:10:09 adam Exp $
 
 DISTNAME=	ipe-7.2.7-src
 PKGNAME=	${DISTNAME:S/-src//}
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	graphics
 MASTER_SITES=	https://dl.bintray.com/otfried/generic/ipe/7.2/
 

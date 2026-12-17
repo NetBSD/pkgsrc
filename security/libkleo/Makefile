@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/11/11 11:55:28 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/17 17:11:40 adam Exp $
 
 DISTNAME=	libkleo-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	security
 
 HOMEPAGE=	https://kontact.kde.org/

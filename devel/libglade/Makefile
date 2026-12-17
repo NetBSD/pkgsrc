@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.139 2026/11/11 11:52:45 wiz Exp $
+# $NetBSD: Makefile,v 1.140 2026/12/17 17:09:05 adam Exp $
 
 DISTNAME=		libglade-2.6.4
-PKGREVISION=		65
+PKGREVISION=		66
 CATEGORIES=		devel gnome
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/libglade/2.6/}
 EXTRACT_SUFX=		.tar.bz2

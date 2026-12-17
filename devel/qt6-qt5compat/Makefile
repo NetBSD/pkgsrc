@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.37 2026/11/11 11:52:51 wiz Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/17 17:09:11 adam Exp $
 
 DISTNAME=	qt5compat-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qt5compat-${QTVERSION}
-PKGREVISION=	2
+PKGREVISION=	3
 COMMENT=	Qt6 module for Qt5 portability
 CATEGORIES=	devel x11
 

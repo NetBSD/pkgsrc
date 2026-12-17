@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.16 2026/11/11 11:56:12 wiz Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/17 17:12:17 adam Exp $
 # This package is mostly derived from www/palemoon since they use the
 # same backend.  However, several key things are different.
 
 PKGNAME=	basilisk-2026.11.01
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	www
 
 DIST_SUBDIR=	basilisk-${PKGVERSION_NOREV}

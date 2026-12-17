@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/09/29 06:04:41 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/17 17:09:11 adam Exp $
 
 DISTNAME=	qjson-0.8.1
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=qjson/}
 EXTRACT_SUFX=	.tar.bz2

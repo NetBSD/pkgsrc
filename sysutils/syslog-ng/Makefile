@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.52 2026/11/27 11:01:43 adam Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/17 17:11:59 adam Exp $
 
+PKGREVISION= 1
 .include "../../sysutils/syslog-ng/Makefile.common"
 
 CONFIGURE_ARGS+=	--enable-stomp

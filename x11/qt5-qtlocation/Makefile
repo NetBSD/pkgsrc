@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.86 2026/11/11 11:56:46 wiz Exp $
+# $NetBSD: Makefile,v 1.87 2026/12/17 17:12:46 adam Exp $
 
 DISTNAME=	qtlocation-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtlocation-${QTVERSION}
-PKGREVISION=	4
+PKGREVISION=	5
 COMMENT=	Qt5 module for qtlocation
 
 BUILD_TARGET=		sub-src

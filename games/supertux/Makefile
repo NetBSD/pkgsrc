@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.80 2026/11/25 14:42:10 wiz Exp $
+# $NetBSD: Makefile,v 1.81 2026/12/17 17:09:51 adam Exp $
 
 PKGNAME=	supertux-0.7.0.1
+PKGREVISION=	1
 DISTNAME=	SuperTux-v${PKGVERSION_NOREV}-Source
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=SuperTux/}

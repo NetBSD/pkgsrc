@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.49 2026/09/29 06:08:33 wiz Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/17 17:12:44 adam Exp $
 
 PKGNAME=	qt4-docs-${QTVERSION}
-PKGREVISION=	14
+PKGREVISION=	15
 COMMENT=	Documentation for the QT C++ X GUI toolkit
 
 .include "../../x11/qt4-libs/Makefile.common"

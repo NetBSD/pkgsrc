@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.91 2026/09/29 06:06:58 wiz Exp $
+# $NetBSD: Makefile,v 1.92 2026/12/17 17:11:17 adam Exp $
 #
 
 DISTNAME=	gkrellm_snmp-1.1
 PKGNAME=	${DISTNAME:S/_/-/}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	net
 MASTER_SITES=	http://triq.net/files/
 

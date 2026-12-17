@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.65 2026/09/29 06:04:38 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 17:09:09 adam Exp $
 #
 
 DISTNAME=	Pango-1.227
 PKGNAME=	p5-${DISTNAME:tl}
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=../../authors/id/X/XA/XAOC/}
 

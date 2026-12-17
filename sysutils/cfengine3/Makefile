@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.58 2026/11/11 11:55:36 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/17 17:11:47 adam Exp $
 
 DISTNAME=	cfengine-community-3.24.1
 PKGNAME=	${DISTNAME:S/-community//}
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	sysutils
 MASTER_SITES=	https://cfengine-package-repos.s3.amazonaws.com/tarballs/
 

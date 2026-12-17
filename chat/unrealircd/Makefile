@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.104 2026/11/23 10:58:38 wiz Exp $
+# $NetBSD: Makefile,v 1.105 2026/12/17 17:08:42 adam Exp $
 
 DISTNAME=	unrealircd-6.2.7.1
+PKGREVISION=	1
 CATEGORIES=	chat
 MASTER_SITES=	https://www.unrealircd.org/downloads/
 

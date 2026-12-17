@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.41 2026/11/11 11:54:49 wiz Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/17 17:11:10 adam Exp $
 #
 
 DISTNAME=		libassetml-1.2.1
-PKGREVISION=		27
+PKGREVISION=		28
 CATEGORIES=		multimedia devel
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=ofset/}
 

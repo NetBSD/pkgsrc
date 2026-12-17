@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.81 2026/09/29 06:06:12 wiz Exp $
+# $NetBSD: Makefile,v 1.82 2026/12/17 17:10:34 adam Exp $
 #
 
 DISTNAME=		nabi-0.99.9
-PKGREVISION=		43
+PKGREVISION=		44
 CATEGORIES=		korean inputmethod
 MASTER_SITES=		http://kldp.net/frs/download.php/5926/
 

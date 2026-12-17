@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.34 2026/11/11 11:53:16 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/17 17:09:37 adam Exp $
 
 EL_VER=		1.9.6.1
 PKGNAME=	eternal-lands-${EL_VER}
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	games
 
 # latest versions of everything available...

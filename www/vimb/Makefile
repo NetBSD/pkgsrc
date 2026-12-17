@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.78 2026/11/11 11:56:24 wiz Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/17 17:12:23 adam Exp $
 
 DISTNAME=	vimb-3.6.0
-PKGREVISION=	43
+PKGREVISION=	44
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fanglingsu/}
 

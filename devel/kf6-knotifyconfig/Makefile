@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/11/11 11:52:39 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/17 17:09:00 adam Exp $
 
 DISTNAME=	knotifyconfig-${KF6VER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel
 
 HOMEPAGE=	https://community.kde.org/Frameworks

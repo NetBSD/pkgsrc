@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.25 2026/11/11 11:53:25 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/17 17:09:45 adam Exp $
 
 DISTNAME=	love-11.5-linux-src
 PKGNAME=	${DISTNAME:S/-linux-src//:S/love/love11/}
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	games lua
 MASTER_SITES=	${MASTER_SITE_GITHUB:=love2d/}
 GITHUB_PROJECT=	love

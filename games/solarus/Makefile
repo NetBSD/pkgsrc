@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.88 2026/11/11 11:53:31 wiz Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/17 17:09:51 adam Exp $
 
 VERSION=	1.6.5
 DISTNAME=	solarus-${VERSION}-src
 PKGNAME=	${DISTNAME:S/-src//1}
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITLAB:=solarus-games/}
 GITLAB_PROJECT=	solarus

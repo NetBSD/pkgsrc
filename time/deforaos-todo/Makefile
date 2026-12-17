@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.50 2026/11/11 11:56:03 wiz Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/17 17:12:08 adam Exp $
 
 DISTNAME=	Todo-0.3.0
 PKGNAME=	deforaos-todo-0.3.0
-PKGREVISION=	24
+PKGREVISION=	25
 CATEGORIES=	time
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Todo/
 

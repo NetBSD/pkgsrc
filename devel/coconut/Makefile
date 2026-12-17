@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.109 2026/11/11 11:52:30 wiz Exp $
+# $NetBSD: Makefile,v 1.110 2026/12/17 17:08:53 adam Exp $
 #
 
 DISTNAME=	coconut-0.3.0
-PKGREVISION=	83
+PKGREVISION=	84
 CATEGORIES=	devel
 MASTER_SITES=	# ${MASTER_SITE_SOURCEFORGE:=coconut-lib/}
 

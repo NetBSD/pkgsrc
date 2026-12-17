@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.58 2026/11/11 11:54:39 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/17 17:10:58 adam Exp $
 
 DISTNAME=	kunitconversion-${KF5VER}
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	misc
 
 HOMEPAGE=	https://community.kde.org/Frameworks

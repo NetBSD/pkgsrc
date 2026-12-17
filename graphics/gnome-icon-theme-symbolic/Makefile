@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.52 2026/11/11 11:53:44 wiz Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/17 17:10:05 adam Exp $
 
 DISTNAME=		gnome-icon-theme-symbolic-3.12.0
-PKGREVISION=		41
+PKGREVISION=		42
 CATEGORIES=		graphics gnome
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/gnome-icon-theme-symbolic/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=		.tar.xz

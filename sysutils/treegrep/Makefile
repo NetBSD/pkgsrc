@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.14 2026/09/29 06:07:44 wiz Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/17 17:11:59 adam Exp $
 
 DISTNAME=	treegrep-2.2.0
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=4imothy/}
 

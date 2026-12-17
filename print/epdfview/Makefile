@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.159 2026/11/11 11:55:18 wiz Exp $
+# $NetBSD: Makefile,v 1.160 2026/12/17 17:11:31 adam Exp $
 
 DISTNAME=	epdfview-0.1.8
-PKGREVISION=	134
+PKGREVISION=	135
 CATEGORIES=	print
 MASTER_SITES=	http://anduin.linuxfromscratch.org/BLFS/epdfview/
 EXTRACT_SUFX=	.tar.bz2

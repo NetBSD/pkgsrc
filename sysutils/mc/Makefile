@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.139 2026/09/29 06:07:39 wiz Exp $
+# $NetBSD: Makefile,v 1.140 2026/12/17 17:11:55 adam Exp $
 
 DISTNAME=	mc-4.8.33
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	sysutils
 # Supports HTTPS, but cert is invalid...
 MASTER_SITES=	http://ftp.midnight-commander.org/

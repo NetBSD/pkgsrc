@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.11 2026/09/29 06:05:55 wiz Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/17 17:10:18 adam Exp $
 
 DISTNAME=		pycairo-1.18.2
 PKGNAME=		${PYPKGPREFIX}-${DISTNAME:S/py//}
-PKGREVISION=		11
+PKGREVISION=		12
 CATEGORIES=		graphics
 MASTER_SITES=		${MASTER_SITE_GITHUB:=pygobject/}
 GITHUB_PROJECT=		pycairo

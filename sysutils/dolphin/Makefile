@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.51 2026/11/11 11:55:38 wiz Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/17 17:11:48 adam Exp $
 
 DISTNAME=	dolphin-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	sysutils
 
 HOMEPAGE=	https://apps.kde.org/dolphin/

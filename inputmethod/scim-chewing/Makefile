@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/11/11 11:54:09 wiz Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/17 17:10:35 adam Exp $
 
 DISTNAME=		scim-chewing-0.3.5
-PKGREVISION=		64
+PKGREVISION=		65
 CATEGORIES=		inputmethod
 #MASTER_SITES=		http://chewing.googlecode.com/files/
 EXTRACT_SUFX=		.tar.bz2

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.49 2026/11/11 11:54:13 wiz Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/17 17:10:38 adam Exp $
 
 DISTNAME=	gjs-1.82.3
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gjs/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

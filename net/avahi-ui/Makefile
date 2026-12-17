@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.23 2026/11/11 11:54:55 wiz Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/17 17:11:15 adam Exp $
 
-PKGREVISION= 21
+PKGREVISION= 22
 .include "../../net/avahi/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/avahi-/avahi-ui-/g}

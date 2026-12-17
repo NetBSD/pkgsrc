@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.72 2026/09/29 06:03:58 wiz Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/17 17:08:34 adam Exp $
 
 DISTNAME=	WSoundPrefs-1.1.1
 PKGNAME=	wsoundprefs-1.1.1
-PKGREVISION=	40
+PKGREVISION=	41
 CATEGORIES=	audio wm windowmaker
 MASTER_SITES=	# ftp://shadowmere.student.utwente.nl/pub/WindowMaker/
 

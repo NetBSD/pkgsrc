@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.63 2026/11/11 11:56:39 wiz Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/17 17:12:40 adam Exp $
 
-PKGREVISION= 24
+PKGREVISION= 25
 .include "../../meta-pkgs/mate/Makefile.common"
 
 DISTNAME=	mate-screensaver-${VERSION:R}.2

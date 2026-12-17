@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/11/11 11:53:56 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:10:20 adam Exp $
 
 DISTNAME=	qtshadertools-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtshadertools-${QTVERSION}
-PKGREVISION=	2
+PKGREVISION=	3
 COMMENT=	Qt6 shadertools
 CATEGORIES=	graphics
 LICENSE=	gnu-gpl-v3

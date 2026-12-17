@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2024/08/19 09:29:56 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:10:42 adam Exp $
 
+PKGREVISION= 1
 .include "../../mail/dovecot2/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/dovecot/dovecot-ldap/}

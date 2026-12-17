@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/11/11 11:55:57 wiz Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/17 17:12:06 adam Exp $
 
 DISTNAME=	ots-0.5.0
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	textproc
 MASTER_SITES=	http://downloads.sf.net/project/libots/libots/${DISTNAME}/
 

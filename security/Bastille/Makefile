@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/11/11 11:55:23 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:11:36 adam Exp $
 #
 
 DISTNAME=	Bastille-3.0.9
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=bastille-linux/}
 EXTRACT_SUFX=	.tar.bz2

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.48 2026/09/29 06:07:29 wiz Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/17 17:11:45 adam Exp $
 #
 
 PKGNAME=		amanda-plot-${AMANDA_VERSION}
-PKGREVISION=		8
+PKGREVISION=		9
 
 COMMENT=		Visualizes the behavior of Amanda, a network backup system
 

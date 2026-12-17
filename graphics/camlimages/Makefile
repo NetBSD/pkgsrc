@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.176 2026/11/11 11:53:40 wiz Exp $
+# $NetBSD: Makefile,v 1.177 2026/12/17 17:09:59 adam Exp $
 
 VERSION=		4.0.1
 PKGNAME=		camlimages-${VERSION}
-PKGREVISION=		132
+PKGREVISION=		133
 CATEGORIES=		graphics
 MASTER_SITES=		https://bitbucket.org/camlspotter/camlimages/get/
 DISTNAME=		v${VERSION}

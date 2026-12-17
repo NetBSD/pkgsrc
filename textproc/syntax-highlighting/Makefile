@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.79 2026/11/11 11:56:01 wiz Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/17 17:12:07 adam Exp $
 
 DISTNAME=	syntax-highlighting-${KF5VER}
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	textproc
 
 HOMEPAGE=	https://community.kde.org/Frameworks

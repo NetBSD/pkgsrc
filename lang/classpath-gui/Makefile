@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.67 2026/09/29 06:06:16 wiz Exp $
+# $NetBSD: Makefile,v 1.68 2026/12/17 17:10:38 adam Exp $
 
 .include "../../lang/classpath/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/classpath/classpath-gui/}
-PKGREVISION=	51
+PKGREVISION=	52
 COMMENT+=	(GUI libraries)
 
 DEPENDS+=	classpath>=0.93:../../lang/classpath

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.56 2026/11/11 11:53:27 wiz Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/17 17:09:47 adam Exp $
 
 DISTNAME=	neverball-1.6.0
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	games
 MASTER_SITES=	http://neverball.org/
 

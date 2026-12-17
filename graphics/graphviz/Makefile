@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.321 2026/11/11 11:53:45 wiz Exp $
+# $NetBSD: Makefile,v 1.322 2026/12/17 17:10:07 adam Exp $
 
 DISTNAME=	graphviz-16.1.0
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITLAB:=api/v4/projects/4207231/packages/generic/graphviz-releases/${PKGVERSION_NOREV}/}
 EXTRACT_SUFX=	.tar.xz

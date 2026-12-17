@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.25 2026/11/25 14:42:07 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/17 17:09:29 adam Exp $
 
 DISTNAME=	xroar-1.4.2
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	emulators
 MASTER_SITES=	https://www.6809.org.uk/xroar/dl/
 

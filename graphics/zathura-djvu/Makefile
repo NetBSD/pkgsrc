@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.46 2026/11/11 11:53:59 wiz Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/17 17:10:25 adam Exp $
 
 DISTNAME=	zathura-djvu-2026.02.03
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	graphics
 MASTER_SITES=	https://pwmt.org/projects/zathura-djvu/download/
 EXTRACT_SUFX=	.tar.xz

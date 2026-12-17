@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.96 2026/11/11 11:54:53 wiz Exp $
+# $NetBSD: Makefile,v 1.97 2026/12/17 17:11:13 adam Exp $
 
 DISTNAME=	pitivi-0.999
-PKGREVISION=	32
+PKGREVISION=	33
 CATEGORIES=	multimedia
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/pitivi/0.999/}
 EXTRACT_SUFX=	.tar.xz

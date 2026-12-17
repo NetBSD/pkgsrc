@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.39 2026/11/11 11:54:04 wiz Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/17 17:10:29 adam Exp $
 
 DISTNAME=	fcitx5-gtk-5.1.6
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	inputmethod
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fcitx/}
 

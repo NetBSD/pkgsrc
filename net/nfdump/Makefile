@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.68 2026/11/11 11:55:08 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/17 17:11:25 adam Exp $
 #
 
 DISTNAME=	nfdump-1.6.12
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=nfdump/}
 

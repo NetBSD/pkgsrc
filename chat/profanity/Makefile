@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.57 2026/11/19 15:32:32 ktnb Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/17 17:08:41 adam Exp $
 
 DISTNAME=	profanity-0.20.0
+PKGREVISION=	1
 CATEGORIES=	chat
 MASTER_SITES=	https://profanity-im.github.io/tarballs/
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.93 2026/11/11 11:54:29 wiz Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/17 17:10:49 adam Exp $
 
 DISTNAME=		gnome-calculator-45.0.2
-PKGREVISION=		26
+PKGREVISION=		27
 CATEGORIES=		math gnome
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/gnome-calculator/${PKGVERSION_NOREV:R:R}/}
 EXTRACT_SUFX=		.tar.xz

@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.64 2026/11/29 12:15:54 tsutsui Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:22 adam Exp $
 #
 
 DISTNAME=		clutter-gtk-${VERSION}
 COMMENT=		Ruby binding of Clutter-GTK
+PKGREVISION=		1
 CATEGORIES=		graphics
 
 MAINTAINER=		pkgsrc-users@NetBSD.org

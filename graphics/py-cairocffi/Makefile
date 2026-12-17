@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.42 2026/10/16 19:43:57 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/17 17:10:19 adam Exp $
 
 DISTNAME=	cairocffi-1.7.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	graphics python
 MASTER_SITES=	${MASTER_SITE_PYPI:=c/cairocffi/}
 

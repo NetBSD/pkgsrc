@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.219 2026/11/29 11:32:21 tsutsui Exp $
+# $NetBSD: Makefile,v 1.220 2026/12/17 17:12:40 adam Exp $
 
 DISTNAME=	mlterm-3.9.6
+PKGREVISION=	1
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=arakiken/}
 GITHUB_PROJECT=	${PKGBASE}

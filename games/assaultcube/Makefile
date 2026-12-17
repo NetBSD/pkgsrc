@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.45 2026/11/25 14:42:07 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/17 17:09:33 adam Exp $
 
-PKGREVISION=	21
+PKGREVISION=	22
 
 COMMENT=	Cube-based FPS with realistic environments
 

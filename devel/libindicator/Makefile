@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/11/11 11:52:46 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/17 17:09:06 adam Exp $
 
 DISTNAME=	libindicator-12.10.1
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	devel
 MASTER_SITES=	https://launchpad.net/libindicator/12.10/${PKGVERSION_NOREV}/+download/
 

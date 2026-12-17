@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.149 2026/11/11 11:53:42 wiz Exp $
+# $NetBSD: Makefile,v 1.150 2026/12/17 17:10:02 adam Exp $
 
 DISTNAME=	eog-40.3
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	graphics gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/eog/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

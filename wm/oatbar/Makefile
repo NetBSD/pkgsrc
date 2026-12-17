@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.16 2026/11/11 11:56:09 wiz Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/17 17:12:14 adam Exp $
 
 DISTNAME=	oatbar-0.3.1
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	wm
 MASTER_SITES=	${MASTER_SITE_GITHUB:=igor-petruk/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

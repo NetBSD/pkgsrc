@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.82 2026/11/11 11:52:41 wiz Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/17 17:09:02 adam Exp $
 
 DISTNAME=	kitemmodels-${KF5VER}
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	devel
 
 HOMEPAGE=	https://community.kde.org/Frameworks

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.68 2026/11/11 11:55:54 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/17 17:12:04 adam Exp $
 
-PKGREVISION= 4
+PKGREVISION= 5
 .include "../../textproc/libhighlight/Makefile.common"
 
 MANCOMPRESSED=		yes

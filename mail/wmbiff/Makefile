@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.99 2026/11/11 11:54:27 wiz Exp $
+# $NetBSD: Makefile,v 1.100 2026/12/17 17:10:47 adam Exp $
 
 DISTNAME=	wmbiff-0.4.26
-PKGREVISION=	64
+PKGREVISION=	65
 CATEGORIES=	mail x11 windowmaker
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=wmbiff/}
 

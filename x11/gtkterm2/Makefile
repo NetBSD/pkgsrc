@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/09/29 06:08:17 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 17:12:30 adam Exp $
 
 DISTNAME=	gtkterm2-0.2.3
-PKGREVISION=	55
+PKGREVISION=	56
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gtkterm/}
 

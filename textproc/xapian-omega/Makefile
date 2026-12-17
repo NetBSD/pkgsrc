@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.54 2026/09/29 06:07:53 wiz Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/17 17:12:08 adam Exp $
 
-PKGREVISION= 3
+PKGREVISION= 4
 .include "../../textproc/xapian/Makefile.common"
 
 DISTNAME=		xapian-omega-${VERSION}

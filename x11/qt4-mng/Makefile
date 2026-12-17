@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.47 2026/09/29 06:08:33 wiz Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/17 17:12:44 adam Exp $
 
 PKGNAME=	qt4-mng-${QTVERSION}
-PKGREVISION=	16
+PKGREVISION=	17
 COMMENT=	QT MNG image format plugin
 
 .include "../../x11/qt4-libs/Makefile.common"

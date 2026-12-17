@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/11/11 11:56:25 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/17 17:12:24 adam Exp $
 
 DISTNAME=		xaos-4.2.1
-PKGREVISION=		32
+PKGREVISION=		33
 CATEGORIES=		x11
 MASTER_SITES=		${MASTER_SITE_GITHUB:=xaos-project/}
 GITHUB_PROJECT=		XaoS

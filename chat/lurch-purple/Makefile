@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.31 2026/11/11 11:52:00 wiz Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/17 17:08:39 adam Exp $
 
 VERSION=	0.7.0
 DISTNAME=	lurch-${VERSION}-src
 PKGNAME=	lurch-purple-${VERSION}
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	chat security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gkdr/lurch/releases/download/v${VERSION}/}
 

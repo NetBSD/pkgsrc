@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.101 2026/11/11 11:53:14 wiz Exp $
+# $NetBSD: Makefile,v 1.102 2026/12/17 17:09:34 adam Exp $
 
 DISTNAME=	ccgo-0.3.6.5
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	games
 MASTER_SITES=	https://ccdw.org/~cjj/prog/ccgo/src/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.87 2026/11/11 11:54:43 wiz Exp $
+# $NetBSD: Makefile,v 1.88 2026/12/17 17:11:02 adam Exp $
 
 DISTNAME=	sweeper-16.12.0
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	misc sysutils
 COMMENT=	KDE system cleaner
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/16.12.0/src/}

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.111 2026/09/29 06:08:10 wiz Exp $
+# $NetBSD: Makefile,v 1.112 2026/12/17 17:12:23 adam Exp $
 
-PKGREVISION=	5
+PKGREVISION=	6
 
 COMMENT=	Multilingualized version of a pager/text-based browser w3m
 

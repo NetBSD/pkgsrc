@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.62 2026/11/11 11:54:46 wiz Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/17 17:11:04 adam Exp $
 
 PKGNAME=	${DISTNAME:S/ffmpeg/ffmpeg5/}
-PKGREVISION=	6
+PKGREVISION=	7
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ffmpeg.org/
 COMMENT=	Decoding, encoding and streaming software (v5.x)

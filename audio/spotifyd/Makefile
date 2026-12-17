@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.15 2026/09/29 06:03:57 wiz Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/17 17:08:32 adam Exp $
 
 DISTNAME=	spotifyd-0.4.2
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Spotifyd/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

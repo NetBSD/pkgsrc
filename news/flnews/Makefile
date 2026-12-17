@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.30 2026/10/26 09:58:12 micha Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/17 17:11:29 adam Exp $
 
 FLNEWS_VERSION=	1.4.0
 
 DISTNAME=	flnews-${FLNEWS_VERSION}
+PKGREVISION=	1
 CATEGORIES=	news
 MASTER_SITES=	http://micha.freeshell.org/flnews/src/
 MASTER_SITES+=	http://www.ybtra.de/flnews-mirror/src/

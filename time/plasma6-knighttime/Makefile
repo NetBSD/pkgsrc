@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.11 2026/11/11 11:56:05 wiz Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/17 17:12:10 adam Exp $
 
 DISTNAME=	knighttime-${PLASMAVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	time
 
 HOMEPAGE=	https://kde.org/plasma-desktop/

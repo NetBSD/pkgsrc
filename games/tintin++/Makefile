@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.1 2026/11/18 02:18:29 ktnb Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/17 17:09:52 adam Exp $
 
 DISTNAME=	tintin-2.02.61
+PKGREVISION=	1
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=scandum/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

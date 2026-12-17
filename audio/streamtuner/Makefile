@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.146 2026/11/11 11:51:55 wiz Exp $
+# $NetBSD: Makefile,v 1.147 2026/12/17 17:08:33 adam Exp $
 
 DISTNAME=	streamtuner-0.99.99
-PKGREVISION=	105
+PKGREVISION=	106
 CATEGORIES=	audio www
 MASTER_SITES=	http://savannah.nongnu.org/download/streamtuner/
 

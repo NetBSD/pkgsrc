@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.13 2026/09/29 06:04:17 wiz Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/17 17:08:50 adam Exp $
 
 R_PKGNAME=	gert
 R_PKGVER=	2.3.1
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

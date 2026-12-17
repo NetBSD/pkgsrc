@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/09/29 06:06:41 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/17 17:11:01 adam Exp $
 
 DISTNAME=	starplot-0.95.5
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	misc x11
 #MASTER_SITES=	http://starplot.org/downloads/
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2026/09/29 06:05:02 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:09:30 adam Exp $
 
 R_PKGNAME=	textshaping
 R_PKGVER=	1.0.0
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	fonts
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

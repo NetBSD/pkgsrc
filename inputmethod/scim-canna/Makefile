@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.61 2026/11/11 11:54:09 wiz Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/17 17:10:35 adam Exp $
 
 DISTNAME=		scim-canna-1.0.1
-PKGREVISION=		55
+PKGREVISION=		56
 CATEGORIES=		inputmethod
 MASTER_SITES=		${MASTER_SITE_OSDN:=scim-imengine/29155/}
 

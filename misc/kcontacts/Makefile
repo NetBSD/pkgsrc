@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.39 2026/11/11 11:54:35 wiz Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/17 17:10:54 adam Exp $
 
 DISTNAME=	kcontacts-${KF5VER}
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	misc
 
 HOMEPAGE=	https://community.kde.org/Frameworks

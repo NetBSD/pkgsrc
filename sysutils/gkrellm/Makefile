@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.141 2026/11/11 11:55:39 wiz Exp $
+# $NetBSD: Makefile,v 1.142 2026/12/17 17:11:50 adam Exp $
 
-PKGREVISION= 10
+PKGREVISION= 11
 .include "Makefile.common"
 
 GKRELLM_PKGBASE=	gkrellm

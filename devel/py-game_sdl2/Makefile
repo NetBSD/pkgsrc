@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.22 2026/11/11 11:52:50 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:09:10 adam Exp $
 
 DISTNAME=	pygame_sdl2-renpy-8.5.3.26051504
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/pygame_sdl2-renpy-/game_sdl2-2.1.0./}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel games python
 MASTER_SITES=	${MASTER_SITE_GITHUB:=renpy/}
 GITHUB_PROJECT=	pygame_sdl2

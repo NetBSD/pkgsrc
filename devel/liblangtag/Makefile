@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.40 2026/11/11 11:52:46 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/17 17:09:06 adam Exp $
 
 DISTNAME=	liblangtag-0.6.8
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	devel
 MASTER_SITES=	https://gitlab.com/tagoh/liblangtag/-/releases/${PKGVERSION_NOREV}/downloads/
 EXTRACT_SUFX=	.tar.bz2

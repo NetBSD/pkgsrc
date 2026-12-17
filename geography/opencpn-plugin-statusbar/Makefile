@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.38 2026/11/11 11:53:37 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/17 17:09:56 adam Exp $
 
 VERSION=	20180405
-PKGREVISION=	31
+PKGREVISION=	32
 DISTNAME=	statusbar_pi-${VERSION}
 PKGNAME=	opencpn-plugin-statusbar-${VERSION}
 CATEGORIES=	geography

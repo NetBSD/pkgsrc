@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.85 2026/09/29 06:06:31 wiz Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/17 17:10:52 adam Exp $
 #
 
 DISTNAME=	gkrellflynn-0.9
 PKGNAME=	${DISTNAME:S/gkrell/gkrellm-/}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	misc
 MASTER_SITES=	http://bax.comlab.uni-rostock.de/fileadmin/downloads/
 

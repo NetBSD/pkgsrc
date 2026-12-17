@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.42 2026/11/11 11:55:39 wiz Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/17 17:11:50 adam Exp $
 
 DISTNAME=	gnome-characters-3.34.0
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
-PKGREVISION=	37
+PKGREVISION=	38
 CATEGORIES=	sysutils gnome
 EXTRACT_SUFX=	.tar.xz
 

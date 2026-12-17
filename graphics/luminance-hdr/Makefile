@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.129 2026/11/11 11:53:51 wiz Exp $
+# $NetBSD: Makefile,v 1.130 2026/12/17 17:10:14 adam Exp $
 
 DISTNAME=	luminance-hdr-2.6.1.1
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=qtpfsgui/}
 EXTRACT_SUFX=	.tar.bz2

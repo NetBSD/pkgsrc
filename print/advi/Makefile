@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.161 2026/09/29 06:07:12 wiz Exp $
+# $NetBSD: Makefile,v 1.162 2026/12/17 17:11:29 adam Exp $
 
 DISTNAME=		advi-1.10.2
-PKGREVISION=		75
+PKGREVISION=		76
 CATEGORIES=		print
 MASTER_SITES=		http://gallium.inria.fr/advi/
 

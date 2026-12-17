@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.99 2026/11/11 11:55:26 wiz Exp $
+# $NetBSD: Makefile,v 1.100 2026/12/17 17:11:38 adam Exp $
 #
 
 DISTNAME=	honeyd-1.5c
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	security net
 MASTER_SITES=	https://www.honeyd.org/uploads/
 

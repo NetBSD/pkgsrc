@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.20 2026/11/11 11:55:55 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 17:12:05 adam Exp $
 
 DISTNAME=	sonnet-${KF6VER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	textproc
 
 HOMEPAGE=	https://community.kde.org/Frameworks

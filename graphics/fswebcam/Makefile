@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.16 2026/09/29 06:05:38 wiz Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/17 17:10:03 adam Exp $
 
 DISTNAME=	fswebcam-20200725
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	graphics
 MASTER_SITES=	https://www.sanslogic.co.uk/fswebcam/files/
 

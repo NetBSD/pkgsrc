@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.30 2026/11/11 11:54:26 wiz Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/17 17:10:46 adam Exp $
 
 DISTNAME=	pim-sieve-editor-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	mail
 
 HOMEPAGE=	https://kontact.kde.org/

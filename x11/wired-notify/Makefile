@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.22 2026/10/24 17:24:12 pin Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:12:52 adam Exp $
 
 DISTNAME=	wired-notify-0.10.7
+PKGREVISION=	1
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Toqozz/}
 

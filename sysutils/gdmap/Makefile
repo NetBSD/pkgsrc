@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.53 2026/11/11 11:55:38 wiz Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/17 17:11:49 adam Exp $
 #
 
 DISTNAME=		gdmap-0.8.1
-PKGREVISION=		48
+PKGREVISION=		49
 CATEGORIES=		sysutils
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=gdmap/}
 

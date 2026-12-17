@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.59 2026/11/11 11:54:23 wiz Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/17 17:10:44 adam Exp $
 
 DISTNAME=	ksmtp-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	mail
 
 HOMEPAGE=	https://community.kde.org/KDE_PIM

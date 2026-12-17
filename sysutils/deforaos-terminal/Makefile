@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.51 2026/11/11 11:55:37 wiz Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/17 17:11:48 adam Exp $
 
 DISTNAME=	Terminal-0.2.0
 PKGNAME=	deforaos-terminal-0.2.0
-PKGREVISION=	24
+PKGREVISION=	25
 CATEGORIES=	sysutils
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Terminal/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.107 2026/11/11 11:53:24 wiz Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/17 17:09:45 adam Exp $
 
 DISTNAME=		kye-1.0
-PKGREVISION=		67
+PKGREVISION=		68
 CATEGORIES=		games
 MASTER_SITES=		http://games.moria.org.uk/kye/download/
 

@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.95 2026/12/10 07:10:24 adam Exp $
+# $NetBSD: Makefile,v 1.96 2026/12/17 17:10:16 adam Exp $
 
+PKGREVISION= 1
 .include "../../graphics/GraphicsMagick/Makefile.common"
 
 PKGNAME=	p5-GraphicsMagick-${DISTVERSION}

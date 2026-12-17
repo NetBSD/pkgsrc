@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.58 2026/09/29 06:05:34 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/17 17:10:00 adam Exp $
 #
 
 DISTNAME=	clutter-box2d-0.10.0
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	graphics
 MASTER_SITES=	http://source.clutter-project.org/sources/clutter-box2d/0.10/
 

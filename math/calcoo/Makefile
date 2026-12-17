@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.63 2026/09/29 06:06:26 wiz Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/17 17:10:48 adam Exp $
 #
 
 DISTNAME=		calcoo-1.3.18
-PKGREVISION=		49
+PKGREVISION=		50
 CATEGORIES=		math
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=calcoo/}
 

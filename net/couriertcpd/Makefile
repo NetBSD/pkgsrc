@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.37 2026/09/29 06:06:56 wiz Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/17 17:11:15 adam Exp $
 
 DISTNAME=	courier-${COURIER_VERSION}
 PKGNAME=	${DISTNAME:S/-/tcpd-/}
-PKGREVISION=	4
+PKGREVISION=	5
 PKGREVISION=	
 CATEGORIES=	net
 

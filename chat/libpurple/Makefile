@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.146 2026/11/11 11:52:00 wiz Exp $
+# $NetBSD: Makefile,v 1.147 2026/12/17 17:08:39 adam Exp $
 
 PKGNAME=	libpurple-${PIDGIN_VERSION}
-PKGREVISION=	13
+PKGREVISION=	14
 
 COMMENT=	Plugin-based multi-protocol instant messaging library
 

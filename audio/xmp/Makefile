@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.75 2026/09/29 06:03:59 wiz Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/17 17:08:34 adam Exp $
 
 DISTNAME=	xmp-4.3.0
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=xmp/}
 

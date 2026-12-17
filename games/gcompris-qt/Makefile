@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.24 2026/11/11 11:53:18 wiz Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/17 17:09:38 adam Exp $
 
 DISTNAME=	gcompris-qt-3.1
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_KDE:=gcompris/qt/src/}
 EXTRACT_SUFX=	.tar.xz

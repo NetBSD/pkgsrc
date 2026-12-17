@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.138 2026/11/11 11:52:32 wiz Exp $
+# $NetBSD: Makefile,v 1.139 2026/12/17 17:08:55 adam Exp $
 
 DISTNAME=	frama-c-25.0-Manganese
 PKGNAME=	${DISTNAME:S/-Manganese//}
-PKGREVISION=	32
+PKGREVISION=	33
 CATEGORIES=	devel
 MASTER_SITES=	https://frama-c.com/download/
 

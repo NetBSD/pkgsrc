@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.125 2026/11/11 11:52:25 wiz Exp $
+# $NetBSD: Makefile,v 1.126 2026/12/17 17:08:50 adam Exp $
 
-PKGREVISION= 7
+PKGREVISION= 8
 .include "../../devel/GConf/Makefile.common"
 
 CONFIGURE_ARGS+=	--disable-gtk

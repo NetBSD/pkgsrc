@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.40 2026/09/29 06:04:11 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/17 17:08:45 adam Exp $
 
 DISTNAME=	gbase-0.5
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	converters math
 #MASTER_SITES=	http://www.fluxcode.net/
 

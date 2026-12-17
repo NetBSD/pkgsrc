@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.62 2026/09/29 06:08:15 wiz Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/17 17:12:28 adam Exp $
 #
 
 DISTNAME=	gtk+extra-2.1.2
 PKGNAME=	${DISTNAME:S/gtk/gtk2/}
-PKGREVISION=	48
+PKGREVISION=	49
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gtkextra/}
 

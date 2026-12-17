@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.45 2026/11/11 11:55:33 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/17 17:11:44 adam Exp $
 
 DISTNAME=	qtkeychain-0.15.0
 PKGNAME=	qt5-${DISTNAME}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=frankosterfeld/}
 GITHUB_PROJECT=	qtkeychain

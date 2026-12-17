@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.38 2026/11/11 11:53:11 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/17 17:09:32 adam Exp $
 DISTNAME=		REminiscence-0.5.2
-PKGREVISION=		7
+PKGREVISION=		8
 CATEGORIES=		games
 MASTER_SITES=		http://cyxdown.free.fr/reminiscence/
 DIST_SUBDIR=		${PKGNAME_NOREV}

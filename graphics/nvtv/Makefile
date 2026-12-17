@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/09/29 06:05:51 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 17:10:15 adam Exp $
 
 DISTNAME=	nvtv-0.4.7
-PKGREVISION=	56
+PKGREVISION=	57
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=nv-tv-out/}
 

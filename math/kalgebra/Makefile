@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.104 2026/11/11 11:54:30 wiz Exp $
+# $NetBSD: Makefile,v 1.105 2026/12/17 17:10:49 adam Exp $
 
 DISTNAME=	kalgebra-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	math
 
 HOMEPAGE=	https://kde.org/applications/education/kalgebra/

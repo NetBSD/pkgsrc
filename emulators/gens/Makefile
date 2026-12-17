@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.70 2026/09/29 06:04:54 wiz Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/17 17:09:23 adam Exp $
 
 DISTNAME=		gens-rc3
 PKGNAME=		gens-2.12rc3
-PKGREVISION=		59
+PKGREVISION=		60
 CATEGORIES=		emulators
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=gens/}
 

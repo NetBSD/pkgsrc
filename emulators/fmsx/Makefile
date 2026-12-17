@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.54 2026/09/29 06:04:53 wiz Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/17 17:09:22 adam Exp $
 
 DISTNAME=	fMSX54
 PKGNAME=	fmsx-5.4
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	emulators x11
 MASTER_SITES=	https://fms.komkon.org/fMSX/
 EXTRACT_SUFX=	.zip

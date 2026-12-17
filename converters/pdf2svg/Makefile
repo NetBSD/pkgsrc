@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.69 2026/11/11 11:52:08 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:08:45 adam Exp $
 
 DISTNAME=	pdf2svg-0.2.4
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	converters
 MASTER_SITES=	${MASTER_SITE_GITHUB:=dawbarton/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

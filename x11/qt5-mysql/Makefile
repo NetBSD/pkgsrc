@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.84 2026/11/11 11:56:45 wiz Exp $
+# $NetBSD: Makefile,v 1.85 2026/12/17 17:12:45 adam Exp $
 
 DISTNAME=	qtbase-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-mysql-${QTVERSION}
-PKGREVISION=	4
+PKGREVISION=	5
 COMMENT=	Qt5 MySQL plugin
 
 CFLAGS+=		-I${BUILDLINK_PREFIX.mysql-client}/include/mysql

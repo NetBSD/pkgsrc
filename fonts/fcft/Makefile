@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2026/09/29 06:05:02 wiz Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/17 17:09:31 adam Exp $
 
 DISTNAME=	fcft-3.3.3
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	fonts
 MASTER_SITES=	https://codeberg.org/dnkl/fcft/releases/download/${PKGVERSION_NOREV}/
 

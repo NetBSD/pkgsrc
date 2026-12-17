@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.36 2026/11/11 11:55:46 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:11:58 adam Exp $
 
 DISTNAME=	ripdrag-0.4.12
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	sysutils
 MASTER_SITES=	https://static.crates.io/crates/ripdrag/
 EXTRACT_SUFX=	.crate

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.108 2026/11/11 11:54:34 wiz Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/17 17:10:54 adam Exp $
 
 DISTNAME=	kalzium-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/education/kalzium/

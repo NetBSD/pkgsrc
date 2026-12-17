@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.57 2026/11/11 11:55:25 wiz Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/17 17:11:38 adam Exp $
 
 DISTNAME=	gcr-3.41.2
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

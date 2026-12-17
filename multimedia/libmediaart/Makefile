@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.12 2026/09/29 06:06:51 wiz Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/17 17:11:10 adam Exp $
 
 DISTNAME=	libmediaart-1.9.4
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	multimedia
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libmediaart/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

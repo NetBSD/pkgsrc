@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.89 2026/11/11 11:53:51 wiz Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/17 17:10:13 adam Exp $
 
 DISTNAME=		libsixel-1.8.7-r2
 PKGNAME=		${DISTNAME:S/-r/r/}
-PKGREVISION=		5
+PKGREVISION=		6
 CATEGORIES=		graphics
 MASTER_SITES=		${MASTER_SITE_GITHUB:=saitoha/}
 GITHUB_PROJECT=		libsixel

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.69 2026/11/11 11:54:00 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:10:25 adam Exp $
 
 DISTNAME=	zbar-0.23.93
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	graphics
 MASTER_SITES=	https://linuxtv.org/downloads/zbar/
 EXTRACT_SUFX=	.tar.bz2

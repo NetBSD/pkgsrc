@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.285 2026/11/25 14:42:06 wiz Exp $
+# $NetBSD: Makefile,v 1.286 2026/12/17 17:09:28 adam Exp $
 
 DISTNAME=	wine-9.0
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	emulators
 MASTER_SITES=	https://dl.winehq.org/wine/source/${PKGVERSION_NOREV}/
 MASTER_SITES+=	http://mirrors.ibiblio.org/wine/source/${PKGVERSION_NOREV}/

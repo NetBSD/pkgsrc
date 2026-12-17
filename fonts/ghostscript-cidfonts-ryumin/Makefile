@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.72 2026/12/14 10:11:57 adam Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/17 17:09:31 adam Exp $
 
 DISTNAME=	ghostscript-cidfonts-ryumin-${GS_VERSION}
 DISTFILES=	# empty
+PKGREVISION=	1
 CATEGORIES=	fonts
 
 MAINTAINER=	makoto@ki.nu

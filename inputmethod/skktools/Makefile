@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.17 2026/09/29 06:06:14 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/17 17:10:36 adam Exp $
 #
 
 DISTNAME=	skktools-1.3.1
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	japanese inputmethod
 MASTER_SITES=	http://openlab.ring.gr.jp/skk/tools/
 

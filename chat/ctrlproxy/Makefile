@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.40 2026/11/11 11:51:59 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/17 17:08:38 adam Exp $
 #
 
 DISTNAME=		ctrlproxy-3.0.8
-PKGREVISION=		34
+PKGREVISION=		35
 CATEGORIES=		chat
 MASTER_SITES=		http://www.ctrlproxy.org/releases/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.73 2026/11/11 11:52:07 wiz Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/17 17:08:45 adam Exp $
 
 DISTNAME=	libe-book-0.1.3
-PKGREVISION=	44
+PKGREVISION=	45
 CATEGORIES=	converters
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libebook/}
 EXTRACT_SUFX=	.tar.bz2

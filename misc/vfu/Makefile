@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/11/14 21:17:46 drixter Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 17:11:02 adam Exp $
 
 DISTNAME=	vfu-5.09
+PKGREVISION=	1
 CATEGORIES=	misc
 MASTER_SITES=	https://cade.noxrun.com/projects/vfu/
 

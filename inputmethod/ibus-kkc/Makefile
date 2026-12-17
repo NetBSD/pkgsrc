@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.40 2026/11/11 11:54:06 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/17 17:10:31 adam Exp $
 
 DISTNAME=	ibus-kkc-1.5.21
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	inputmethod japanese
 #MASTER_SITES=	https://bitbucket.org/libkkc/ibus-kkc/downloads/
 

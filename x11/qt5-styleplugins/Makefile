@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/11/11 11:56:49 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/17 17:12:49 adam Exp $
 
 DISTNAME=	qt5-styleplugins-5.0.0.20170112
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=qt/}
 GITHUB_PROJECT=	qtstyleplugins

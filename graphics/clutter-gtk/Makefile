@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/11/11 11:53:41 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/17 17:10:00 adam Exp $
 
 DISTNAME=	clutter-gtk-1.8.4
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	graphics gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/clutter-gtk/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

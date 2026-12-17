@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.28 2026/11/11 11:52:46 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/17 17:09:06 adam Exp $
 
 DISTNAME=	njs-0.9.1
 PKGNAME=	lib${DISTNAME}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	devel www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nginx/}
 GITHUB_PROJECT=	njs

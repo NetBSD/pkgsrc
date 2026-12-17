@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/11/25 14:42:07 wiz Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/17 17:09:35 adam Exp $
 
 DISTNAME=		chromium-bsu-0.9.16.1
-PKGREVISION=		18
+PKGREVISION=		19
 CATEGORIES=		games
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=chromium-bsu/}
 

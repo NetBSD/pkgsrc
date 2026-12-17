@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.26 2026/11/11 11:53:27 wiz Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/17 17:09:47 adam Exp $
 
 DISTNAME=	openclonk-8.1-src
 PKGNAME=	${DISTNAME:S/-src//}
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	games
 MASTER_SITES=	https://www.openclonk.org/builds/release/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.bz2

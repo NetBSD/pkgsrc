@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.48 2026/11/11 11:56:48 wiz Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/17 17:12:48 adam Exp $
 
 DISTNAME=	qtvirtualkeyboard-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtvirtualkeyboard-${QTVERSION}
-PKGREVISION=	4
+PKGREVISION=	5
 
 BUILD_TARGET=		sub-src
 INSTALL_ENV+=		INSTALL_ROOT=${DESTDIR}

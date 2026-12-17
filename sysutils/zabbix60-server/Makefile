@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.27 2026/11/11 11:55:52 wiz Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/17 17:12:02 adam Exp $
 # used by sysutils/zabbix60-proxy/Makefile
 # used by sysutils/zabbix60-agent/Makefile
 #
 
-PKGREVISION= 17
+PKGREVISION= 18
 .include "Makefile.common"
 
 PKGNAME=	${DISTNAME:S/-/-server-${ZABBIX_DB_TYPE}-/}

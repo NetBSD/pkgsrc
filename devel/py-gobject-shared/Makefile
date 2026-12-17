@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.57 2026/09/29 06:04:41 wiz Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/17 17:09:11 adam Exp $
 
 PKGNAME=	py-${DISTNAME:S/^py//:S/-/-shared-/1}
-PKGREVISION=	17
+PKGREVISION=	18
 
 .include "../../devel/py-gobject/Makefile.common"
 

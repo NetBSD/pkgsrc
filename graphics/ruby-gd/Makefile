@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.64 2026/09/29 06:05:58 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:22 adam Exp $
 
 DISTNAME=	ruby-gd-0.8.0
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/ruby-//}
-PKGREVISION=	32
+PKGREVISION=	33
 CATEGORIES=	graphics
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

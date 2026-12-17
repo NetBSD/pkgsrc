@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.46 2026/11/11 11:54:31 wiz Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/17 17:10:50 adam Exp $
 
 .include "../../math/xylib/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/lib/convert/g}
-PKGREVISION=	27
+PKGREVISION=	28
 COMMENT=	Converter for x-y (powder diffraction) data files
 BUILD_TARGET=	gui/xyconvert
 

@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.73 2026/09/29 06:08:15 wiz Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/17 17:12:28 adam Exp $
 #
 
 DISTNAME=		gtk-chtheme-0.3.1
 PKGNAME=		gtk2-chtheme-0.3.1
-PKGREVISION=		62
+PKGREVISION=		63
 CATEGORIES=		x11
 MASTER_SITES=		http://plasmasturm.org/code/gtk-chtheme/
 EXTRACT_SUFX=		.tar.bz2

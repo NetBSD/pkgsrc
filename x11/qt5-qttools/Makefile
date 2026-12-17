@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.124 2026/11/11 11:56:48 wiz Exp $
+# $NetBSD: Makefile,v 1.125 2026/12/17 17:12:48 adam Exp $
 
 DISTNAME=	qttools-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qttools-${QTVERSION}
-PKGREVISION=	6
+PKGREVISION=	7
 COMMENT=	Qt5 tools
 
 DEPENDS+=	xdg-utils-[0-9]*:../../misc/xdg-utils

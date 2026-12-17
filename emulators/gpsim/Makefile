@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.80 2026/09/29 06:04:54 wiz Exp $
+# $NetBSD: Makefile,v 1.81 2026/12/17 17:09:23 adam Exp $
 #
 
 DISTNAME=	gpsim-0.26.1
-PKGREVISION=	32
+PKGREVISION=	33
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gpsim/}
 

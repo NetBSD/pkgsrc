@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.160 2026/09/29 06:06:02 wiz Exp $
+# $NetBSD: Makefile,v 1.161 2026/12/17 17:10:25 adam Exp $
 
 DISTNAME=	fldigi-4.1.01
-PKGREVISION=	44
+PKGREVISION=	45
 CATEGORIES=	ham
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=fldigi/}
 

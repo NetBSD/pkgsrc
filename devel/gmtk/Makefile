@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/11/11 11:52:34 wiz Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/17 17:08:56 adam Exp $
 
 DISTNAME=	gmtk-1.0.9
-PKGREVISION=	62
+PKGREVISION=	63
 CATEGORIES=	devel
 MASTER_SITES=	http://gmtk.googlecode.com/svn/packages/
 

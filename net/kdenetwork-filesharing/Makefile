@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.66 2026/11/11 11:55:02 wiz Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/17 17:11:20 adam Exp $
 
 DISTNAME=	kdenetwork-filesharing-${_KDE_VERSION}
-PKGREVISION=	57
+PKGREVISION=	58
 CATEGORIES=	net
 COMMENT=	Properties dialog plugin to share directory with local network
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.90 2026/11/11 11:56:08 wiz Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/17 17:12:13 adam Exp $
 
 DISTNAME=		e16menuedit2-0.0.3
-PKGREVISION=		67
+PKGREVISION=		68
 CATEGORIES=		wm x11
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=enlightenment/}
 

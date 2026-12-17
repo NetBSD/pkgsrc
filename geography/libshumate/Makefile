@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/12/15 11:47:39 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:09:55 adam Exp $
 
 DISTNAME=	libshumate-1.6.2
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	geography
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libshumate/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

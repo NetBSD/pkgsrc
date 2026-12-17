@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.40 2026/09/29 06:06:10 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/17 17:10:33 adam Exp $
 #
 
 DISTNAME=	kimera-2.11
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	inputmethod japanese
 MASTER_SITES=	${MASTER_SITE_OSDN:=kimera/37271/}
 

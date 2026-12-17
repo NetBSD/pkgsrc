@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.77 2026/11/11 11:54:07 wiz Exp $
+# $NetBSD: Makefile,v 1.78 2026/12/17 17:10:33 adam Exp $
 #
 
 .include "Makefile.common"
 
-PKGREVISION=	50
+PKGREVISION=	51
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	On-screen Input Pad to Send Characters with Mouse
 

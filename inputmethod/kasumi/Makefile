@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.59 2026/09/29 06:06:10 wiz Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/17 17:10:33 adam Exp $
 
 DISTNAME=	kasumi-2.5
-PKGREVISION=	48
+PKGREVISION=	49
 CATEGORIES=	inputmethod japanese
 MASTER_SITES=	${MASTER_SITE_OSDN:=kasumi/41436/}
 

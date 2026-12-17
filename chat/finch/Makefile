@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.108 2026/11/11 11:51:59 wiz Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/17 17:08:38 adam Exp $
 
 PKGNAME=	finch-${PIDGIN_VERSION}
-PKGREVISION=	7
+PKGREVISION=	8
 #PKGREVISION=	0
 
 COMMENT=	Multi-protocol console instant messaging client

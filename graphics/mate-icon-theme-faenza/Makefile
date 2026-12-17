@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.38 2026/11/11 11:53:51 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/17 17:10:14 adam Exp $
 
 .include "../../meta-pkgs/mate/Makefile.common"
 
-PKGREVISION=	30
+PKGREVISION=	31
 DISTNAME=	mate-icon-theme-faenza-1.20.0
 CATEGORIES=	graphics
 MASTER_SITES+=	http://pub.mate-desktop.org/releases/1.20/

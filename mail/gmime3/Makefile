@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.27 2026/12/06 13:54:11 wiz Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/17 17:10:43 adam Exp $
 
 DISTNAME=	gmime-3.2.16
 PKGNAME=	${DISTNAME:S/gmime/gmime3/}
+PKGREVISION=	1
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jstedfast/}
 GITHUB_PROJECT=	gmime

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.188 2026/11/11 11:56:55 wiz Exp $
+# $NetBSD: Makefile,v 1.189 2026/12/17 17:12:55 adam Exp $
 
 DISTNAME=		xscreensaver-6.17
-PKGREVISION=		1
+PKGREVISION=		2
 CATEGORIES=		x11
 MASTER_SITES=		https://www.jwz.org/xscreensaver/
 

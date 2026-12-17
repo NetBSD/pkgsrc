@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.90 2026/09/29 06:05:21 wiz Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/17 17:09:48 adam Exp $
 
 DISTNAME=	puzzles-20220127
 GIT_COMMIT=	c43a34fbfe430d235bafc379595761880a19ed9f
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	games
 MASTER_SITES=	-https://git.tartarus.org/?p=simon/puzzles.git;a=snapshot;h=${GIT_COMMIT};sf=tgz
 

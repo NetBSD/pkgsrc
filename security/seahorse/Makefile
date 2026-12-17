@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.212 2026/11/11 11:55:33 wiz Exp $
+# $NetBSD: Makefile,v 1.213 2026/12/17 17:11:44 adam Exp $
 
 DISTNAME=	seahorse-47.0.1
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R:R}/}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	security gnome
 EXTRACT_SUFX=	.tar.xz
 

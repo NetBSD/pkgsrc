@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.88 2026/11/11 11:53:55 wiz Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/17 17:10:19 adam Exp $
 
 DISTNAME=	qiv-3.0.1
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	graphics x11
 MASTER_SITES=	https://spiegl.de/qiv/download/
 EXTRACT_SUFX=	.tgz

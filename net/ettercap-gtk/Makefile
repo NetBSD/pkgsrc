@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.43 2026/11/16 15:40:08 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/17 17:11:16 adam Exp $
 
+PKGREVISION= 1
 .include "../../net/ettercap/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/ettercap-/ettercap-gtk-/1}

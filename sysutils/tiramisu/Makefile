@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.16 2026/09/29 06:07:44 wiz Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/17 17:11:59 adam Exp $
 
 DISTNAME=	tiramisu-2.0.20240610
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Sweets/}
 

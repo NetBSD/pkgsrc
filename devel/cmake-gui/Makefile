@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.75 2026/11/16 16:53:19 adam Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/17 17:08:53 adam Exp $
 
 # BUILD_DIRS
 CMAKE_GENERATORS_INCOMPATIBLE=	ninja
 
+PKGREVISION= 1
 .include "../../devel/cmake/Makefile.common"
 
 PKGNAME=	cmake-gui-${CMAKE_VERSION}

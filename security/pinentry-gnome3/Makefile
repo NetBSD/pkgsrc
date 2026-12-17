@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.32 2026/11/11 11:55:31 wiz Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/17 17:11:41 adam Exp $
 
 PKGNAME=	${DISTNAME:S/pinentry-/pinentry-gnome3-/}
-PKGREVISION=	4
+PKGREVISION=	5
 COMMENT=	Applications for entering PINs or Passphrases, GNOME 3 enabled
 
 .include "../../security/pinentry/Makefile.common"

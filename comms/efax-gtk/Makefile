@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.108 2026/11/11 11:52:05 wiz Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/17 17:08:43 adam Exp $
 
 DISTNAME=	efax-gtk-3.2.15.src
 PKGNAME=	${DISTNAME:S/.src//}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	comms
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=efax-gtk/}
 EXTRACT_SUFX=	.tgz

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.10 2026/11/11 11:56:05 wiz Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/17 17:12:10 adam Exp $
 
 DISTNAME=	libical-4.0.5
 PKGNAME=	${DISTNAME:S/libical/libical4/}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	time
 MASTER_SITES=	${MASTER_SITE_GITHUB:=libical/}
 GITHUB_PROJECT=	libical

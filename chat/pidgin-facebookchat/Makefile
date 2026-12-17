@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.60 2026/11/11 11:52:01 wiz Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/17 17:08:40 adam Exp $
 
 DISTNAME=	pidgin-facebookchat-source-1.69
 PKGNAME=	${DISTNAME:S/-source-/-/}
-PKGREVISION=	40
+PKGREVISION=	41
 CATEGORIES=	chat
 MASTER_SITES=	http://pidgin-facebookchat.googlecode.com/files/
 EXTRACT_SUFX=	.tar.bz2

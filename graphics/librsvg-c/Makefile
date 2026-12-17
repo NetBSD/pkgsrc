@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.40 2026/11/11 11:53:50 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/17 17:10:13 adam Exp $
 
 DISTNAME=	librsvg-2.40.21
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	graphics gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/librsvg/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

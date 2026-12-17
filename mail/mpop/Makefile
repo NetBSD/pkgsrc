@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.59 2026/11/11 11:54:25 wiz Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/17 17:10:45 adam Exp $
 
 DISTNAME=		mpop-1.4.21
-PKGREVISION=		10
+PKGREVISION=		11
 CATEGORIES=		mail
 MASTER_SITES=		${HOMEPAGE}releases/
 EXTRACT_SUFX=		.tar.xz

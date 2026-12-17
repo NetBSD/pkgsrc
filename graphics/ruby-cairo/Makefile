@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/09/29 06:05:58 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/17 17:10:21 adam Exp $
 
 DISTNAME=		cairo-1.18.5
-PKGREVISION=		3
+PKGREVISION=		4
 CATEGORIES=		graphics
 
 MAINTAINER=		tsutsui@NetBSD.org

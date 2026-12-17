@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.10 2026/11/11 11:55:44 wiz Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/17 17:11:56 adam Exp $
 
 DISTNAME=	libksysguard-${PLASMAVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	sysutils
 
 HOMEPAGE=	https://userbase.kde.org/KSysGuard

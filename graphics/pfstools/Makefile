@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.131 2026/11/11 11:53:54 wiz Exp $
+# $NetBSD: Makefile,v 1.132 2026/12/17 17:10:17 adam Exp $
 
 DISTNAME=	pfstools-2.2.0
-PKGREVISION=	31
+PKGREVISION=	32
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=pfstools/}
 EXTRACT_SUFX=	.tgz

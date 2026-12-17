@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.95 2026/09/29 06:04:00 wiz Exp $
+# $NetBSD: Makefile,v 1.96 2026/12/17 17:08:36 adam Exp $
 
 DISTNAME=	gerbv-2.6.2
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	cad
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gerbv/}
 

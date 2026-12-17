@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.258 2026/11/11 11:53:40 wiz Exp $
+# $NetBSD: Makefile,v 1.259 2026/12/17 17:09:58 adam Exp $
 
 DISTNAME=	blender-4.2.16
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	graphics
 MASTER_SITES=	https://download.blender.org/source/
 EXTRACT_SUFX=	.tar.xz

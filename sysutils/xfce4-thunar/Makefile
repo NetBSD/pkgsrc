@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.122 2026/11/11 11:55:51 wiz Exp $
+# $NetBSD: Makefile,v 1.123 2026/12/17 17:12:02 adam Exp $
 
-PKGREVISION= 4
+PKGREVISION= 5
 .include "../../meta-pkgs/xfce4/Makefile.common"
 
 DISTNAME=	thunar-4.20.9

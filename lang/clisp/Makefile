@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.125 2026/09/29 06:06:16 wiz Exp $
+# $NetBSD: Makefile,v 1.126 2026/12/17 17:10:38 adam Exp $
 
 DISTNAME=		clisp-2.49
-PKGREVISION=		32
+PKGREVISION=		33
 CATEGORIES=		lang
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=clisp/}
 #EXTRACT_SUFX=		.tar.bz2

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.35 2026/11/11 11:53:34 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/17 17:09:54 adam Exp $
 
 R_PKGNAME=	terra
 R_PKGVER=	1.9-34
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	geography
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

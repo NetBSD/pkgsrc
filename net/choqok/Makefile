@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.94 2026/11/11 11:54:56 wiz Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/17 17:11:15 adam Exp $
 #
 
 DISTNAME=	choqok-1.7.0
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_KDE:=choqok/1.7/src/}
 

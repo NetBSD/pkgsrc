@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.84 2026/11/11 11:52:24 wiz Exp $
+# $NetBSD: Makefile,v 1.85 2026/12/17 17:08:50 adam Exp $
 
 DISTNAME=	sqlitebrowser-3.13.1
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	databases x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=sqlitebrowser/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

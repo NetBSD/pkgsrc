@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.161 2026/11/11 11:52:48 wiz Exp $
+# $NetBSD: Makefile,v 1.162 2026/12/17 17:09:08 adam Exp $
 
 DISTNAME=		meld-3.22.2
-PKGREVISION=		24
+PKGREVISION=		25
 CATEGORIES=		devel
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/meld/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=		.tar.xz

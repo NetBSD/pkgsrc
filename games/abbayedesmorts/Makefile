@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.18 2026/11/11 11:53:11 wiz Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/17 17:09:32 adam Exp $
 
 DISTNAME=	abbayedesmorts-gpl-2.0.2
 PKGNAME=	${DISTNAME:S/-gpl//1}
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nevat/}
 GITHUB_PROJECT=	abbayedesmorts-gpl

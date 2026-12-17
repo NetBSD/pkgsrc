@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.102 2026/11/11 11:53:58 wiz Exp $
+# $NetBSD: Makefile,v 1.103 2026/12/17 17:10:23 adam Exp $
 
 DISTNAME=	svgpart-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://kde.org/applications/graphics/

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/11/11 11:53:27 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/17 17:09:47 adam Exp $
 
 PKGNAME=	nxengine-evo-2.6.5.1
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	games
 DIST_SUBDIR=	${PKGNAME_NOREV}
 DISTFILES+=	nxengine-evo.tar.gz

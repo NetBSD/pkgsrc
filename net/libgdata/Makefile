@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.98 2026/11/11 11:55:04 wiz Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/17 17:11:22 adam Exp $
 
 DISTNAME=	libgdata-0.18.1
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	net www
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libgdata/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

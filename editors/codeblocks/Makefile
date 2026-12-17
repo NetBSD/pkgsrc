@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.42 2026/11/11 11:52:55 wiz Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/17 17:09:15 adam Exp $
 #
 
 DISTNAME=	codeblocks-20.03
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	editors x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=codeblocks/}
 EXTRACT_SUFX=	.tar.xz

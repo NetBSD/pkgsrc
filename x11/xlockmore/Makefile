@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.218 2026/11/25 14:42:22 wiz Exp $
+# $NetBSD: Makefile,v 1.219 2026/12/17 17:12:55 adam Exp $
 
-PKGREVISION= 7
+PKGREVISION= 8
 .include "Makefile.common"
 
 COMMENT=	Like the XLock session-locker/screensaver, but with more

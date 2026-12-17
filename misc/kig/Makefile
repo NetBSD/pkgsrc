@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.106 2026/11/11 11:54:38 wiz Exp $
+# $NetBSD: Makefile,v 1.107 2026/12/17 17:10:57 adam Exp $
 
 DISTNAME=	kig-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/education/kig/

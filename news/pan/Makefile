@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.173 2026/11/11 11:55:15 wiz Exp $
+# $NetBSD: Makefile,v 1.174 2026/12/17 17:11:29 adam Exp $
 
 PKGNAME=		pan-0.165
-PKGREVISION=		7
+PKGREVISION=		8
 CATEGORIES=		news
 TAG=			${PKGNAME_NOREV:S/pan-/v/} # e.g. v0.151
 MASTER_SITES=		https://gitlab.gnome.org/GNOME/pan/-/archive/${TAG}/

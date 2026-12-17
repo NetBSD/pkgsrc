@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.21 2026/11/11 11:53:30 wiz Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/17 17:09:50 adam Exp $
 
 BUILD_TARGET=	client master server
 
 .include "Makefile.common"
 
-PKGREVISION=	15
+PKGREVISION=	16
 
 COMMENT=	First-person shooter game based on Cube 2
 

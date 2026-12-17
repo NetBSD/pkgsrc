@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.64 2026/09/29 06:05:55 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:19 adam Exp $
 
 DISTNAME=	gdchart-py-0.6
 PKGNAME=	${PYPKGPREFIX}-gdchart-0.6
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	graphics python
 MASTER_SITES=	http://www.nullcube.com/software/pygdchart.html
 

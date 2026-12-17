@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.94 2026/11/11 11:56:30 wiz Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/17 17:12:31 adam Exp $
 
 DISTNAME=	kactivities-4.13.3
-PKGREVISION=	58
+PKGREVISION=	59
 CATEGORIES=	x11
 COMMENT=	KDE Activity Manager
 MASTER_SITES=	${MASTER_SITE_KDE:=4.13.3/src/}

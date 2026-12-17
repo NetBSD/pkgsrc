@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.97 2026/11/11 11:55:42 wiz Exp $
+# $NetBSD: Makefile,v 1.98 2026/12/17 17:11:54 adam Exp $
 
 DISTNAME=	libnotify-0.8.4
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	sysutils gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

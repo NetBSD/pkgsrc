@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.49 2026/11/11 11:56:19 wiz Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/17 17:12:20 adam Exp $
 
 DISTNAME=	luakit-2.3.3
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	www lua
 MASTER_SITES=	${MASTER_SITE_GITHUB:=luakit/}
 

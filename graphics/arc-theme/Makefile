@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.38 2026/11/11 11:53:39 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/17 17:09:58 adam Exp $
 
 DISTNAME=	arc-theme
 PKGNAME=	arc-theme-20170302
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=horst3180/}
 

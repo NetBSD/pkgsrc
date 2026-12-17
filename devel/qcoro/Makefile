@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.9 2026/11/11 11:52:51 wiz Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/17 17:09:11 adam Exp $
 
 DISTNAME=	qcoro-0.12.0
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=danvratil/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

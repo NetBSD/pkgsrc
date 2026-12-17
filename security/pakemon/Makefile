@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.40 2026/09/29 06:07:24 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/17 17:11:41 adam Exp $
 
 DISTNAME=	pakemon-0.3.1
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	security
 MASTER_SITES=	http://www.binarii.com/files/security/
 MAINTAINER=	pkgsrc-users@NetBSD.org

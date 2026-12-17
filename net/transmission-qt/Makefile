@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.108 2026/11/11 11:55:13 wiz Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/17 17:11:27 adam Exp $
 
 PKGNAME=	transmission-qt-${VERSION}
-PKGREVISION=	7
+PKGREVISION=	8
 COMMENT=	Free, lightweight BitTorrent client (QT version)
 
 DEPENDS+=	transmission-common>=${VERSION}:../../net/transmission-common

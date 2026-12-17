@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.40 2026/11/11 11:52:11 wiz Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/17 17:08:46 adam Exp $
 
 LIBGDA_PROVIDER=	mysql
 
-PKGREVISION= 23
+PKGREVISION= 24
 .include "../../databases/libgda/Makefile.common"
 
 CONFIGURE_ARGS+=	--with-mysql=${BUILDLINK_PREFIX.mysql-client}

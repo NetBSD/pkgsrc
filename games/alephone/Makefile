@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.54 2026/11/11 11:53:11 wiz Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/17 17:09:32 adam Exp $
 
 DISTNAME=	AlephOne-20250829
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	games
 MASTER_SITES+=	${MASTER_SITE_GITHUB:=Aleph-One-Marathon/}
 GITHUB_PROJECT=	alephone

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.15 2026/11/11 11:54:37 wiz Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/17 17:10:56 adam Exp $
 
 DISTNAME=	kstatusnotifieritem-${KF6VER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	misc
 
 HOMEPAGE=	https://community.kde.org/Frameworks

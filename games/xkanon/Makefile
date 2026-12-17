@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.22 2026/09/29 06:05:26 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:09:53 adam Exp $
 #
 
 DISTNAME=	xkanon-gtk2-090830
 PKGNAME=	xkanon-090830
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	games
 #MASTER_SITES=	http://www.creator.club.ne.jp/~jagarl/
 MASTER_SITES=	https://www.ryoon.net/~ryoon/sfnet-distrib/

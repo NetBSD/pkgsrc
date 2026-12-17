@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.113 2026/11/19 02:48:57 taca Exp $
+# $NetBSD: Makefile,v 1.114 2026/12/17 17:11:36 adam Exp $
 
+PKGREVISION= 1
 .include "cargo-depends.mk"
 .include "Makefile.common"
 

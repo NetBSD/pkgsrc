@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.133 2026/11/29 11:17:41 tsutsui Exp $
+# $NetBSD: Makefile,v 1.134 2026/12/17 17:09:20 adam Exp $
 
 VERSION=		4.6.0
 DISTNAME=		PC6001VX_${VERSION}_src
 PKGNAME=		${DISTNAME:S/_src//:S/_/-/}
+PKGREVISION=		1
 CATEGORIES=		emulators
 MASTER_SITES=		https://eighttails.up.seesaa.net/bin/
 

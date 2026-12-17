@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.94 2026/11/11 11:53:24 wiz Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/17 17:09:44 adam Exp $
 
 DISTNAME=	ktuberling-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	games
 
 HOMEPAGE=	https://kde.org/applications/games/ktuberling/

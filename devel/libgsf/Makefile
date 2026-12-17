@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.135 2026/11/27 12:12:45 adam Exp $
+# $NetBSD: Makefile,v 1.136 2026/12/17 17:09:05 adam Exp $
 
 DISTNAME=	libgsf-1.14.61
+PKGREVISION=	1
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libgsf/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

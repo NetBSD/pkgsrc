@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.51 2026/11/11 11:52:03 wiz Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/17 17:08:42 adam Exp $
 
 DISTNAME=	telepathy-mission-control-5.7.9
 PKGNAME=	telepathy-mission-control5-5.7.9
-PKGREVISION=	32
+PKGREVISION=	33
 CATEGORIES=	chat
 MASTER_SITES=	https://telepathy.freedesktop.org/releases/telepathy-mission-control/
 

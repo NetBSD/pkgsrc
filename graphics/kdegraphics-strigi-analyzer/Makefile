@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.90 2026/11/11 11:53:47 wiz Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/17 17:10:10 adam Exp $
 
 DISTNAME=	kdegraphics-strigi-analyzer-16.04.0
-PKGREVISION=	56
+PKGREVISION=	57
 CATEGORIES=	graphics
 COMMENT=	Graphics file format plugins for Strigi Desktop Search
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/16.04.0/src/}

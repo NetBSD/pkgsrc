@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.10 2026/11/25 14:42:13 wiz Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/17 17:10:07 adam Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-base/-gl/}
+PKGREVISION=	1
 CATEGORIES=	graphics gnome
 
 COMMENT=	Open source multimedia framework - GL plugin

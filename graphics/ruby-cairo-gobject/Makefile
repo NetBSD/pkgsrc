@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.23 2026/11/29 12:15:54 tsutsui Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/17 17:10:21 adam Exp $
 #
 
 DISTNAME=		cairo-gobject-${VERSION}
 COMMENT=		Ruby binding of cairo-gobject
+PKGREVISION=		1
 CATEGORIES=		graphics gnome
 
 MAINTAINER=		tsutsui@NetBSD.org

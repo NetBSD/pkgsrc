@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.48 2026/11/11 11:55:31 wiz Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/17 17:11:42 adam Exp $
 
 DISTNAME=	polkit-qt-1-0.200.0
 PKGNAME=	${DISTNAME:S/-qt-1-/-qt5-/}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	security
 MASTER_SITES=	https://invent.kde.org/libraries/polkit-qt-1/-/archive/v${PKGVERSION_NOREV}/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.110 2026/09/29 06:06:30 wiz Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/17 17:10:52 adam Exp $
 
 DISTNAME=	celestia-1.6.1
-PKGREVISION=	52
+PKGREVISION=	53
 CATEGORIES=	misc x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=celestia/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.106 2026/11/11 11:53:59 wiz Exp $
+# $NetBSD: Makefile,v 1.107 2026/12/17 17:10:23 adam Exp $
 
 DISTNAME=		veusz-3.5.3
-PKGREVISION=		21
+PKGREVISION=		22
 CATEGORIES=		graphics
 MASTER_SITES=		${MASTER_SITE_GITHUB:=veusz/}
 GITHUB_RELEASE=		${DISTNAME}

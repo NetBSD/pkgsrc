@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.73 2026/11/11 11:52:59 wiz Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/17 17:09:20 adam Exp $
 
 DISTNAME=	zim-0.77.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	editors
 MASTER_SITES=	https://zim-wiki.org/downloads/
 

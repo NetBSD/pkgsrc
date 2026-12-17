@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.127 2026/11/11 11:55:26 wiz Exp $
+# $NetBSD: Makefile,v 1.128 2026/12/17 17:11:38 adam Exp $
 
 DISTNAME=	hydra-7.5
-PKGREVISION=	70
+PKGREVISION=	71
 CATEGORIES=	security
 MASTER_SITES=	http://freeworld.thc.org/releases/
 

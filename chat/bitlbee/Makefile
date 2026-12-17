@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.110 2026/11/11 11:51:58 wiz Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/17 17:08:37 adam Exp $
 
 DISTNAME=		bitlbee-3.6
-PKGREVISION=		28
+PKGREVISION=		29
 CATEGORIES=		chat
 MASTER_SITES=		https://get.bitlbee.org/src/
 

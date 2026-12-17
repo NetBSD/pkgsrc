@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.51 2026/11/11 11:54:03 wiz Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/17 17:10:28 adam Exp $
 
 DISTNAME=	xnec2c-4.2.3
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	ham
 MASTER_SITES=	https://www.qsl.net/5b4az/pkg/nec2/xnec2c/
 EXTRACT_SUFX=	.tar.bz2

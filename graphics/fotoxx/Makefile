@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/11/11 11:53:43 wiz Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/17 17:10:03 adam Exp $
 
 DISTNAME=	fotoxx-16.02.1
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	graphics
 #MASTER_SITES=	http://www.kornelix.com/downloads/tarballs/
 

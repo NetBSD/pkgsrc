@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.72 2026/09/29 06:06:57 wiz Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/17 17:11:16 adam Exp $
 #
 
 PKGNAME=		dhcpcd-gtk-${DHCPCD_UI_VERSION}
-PKGREVISION=		3
+PKGREVISION=		4
 CATEGORIES=		net
 
 COMMENT=		GTK+ system tray monitor for dhcpcd

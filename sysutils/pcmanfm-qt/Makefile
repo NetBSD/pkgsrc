@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.64 2026/11/15 02:22:41 gutteridge Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:11:56 adam Exp $
 
+PKGREVISION= 1
 .include "../../meta-pkgs/lxqt/Makefile.common"
 
 DISTNAME=	pcmanfm-qt-2.5.0

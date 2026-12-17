@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/11/11 11:52:02 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/17 17:08:41 adam Exp $
 
 .include "../../chat/quassel/Makefile.common"
 
-PKGREVISION=	5
+PKGREVISION=	6
 
 PKGNAME=	${DISTNAME:S/quassel/quassel-core/}
 COMMENT=	Modern, cross-platform, distributed IRC client - core only

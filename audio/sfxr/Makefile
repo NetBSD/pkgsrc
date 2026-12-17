@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.58 2026/11/11 11:51:54 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/17 17:08:31 adam Exp $
 
 DISTNAME=	sfxr-sdl-1.2.1
 PKGNAME=	${DISTNAME:S/-sdl//}
-PKGREVISION=	46
+PKGREVISION=	47
 CATEGORIES=	audio
 MASTER_SITES=	http://www.drpetter.se/files/
 

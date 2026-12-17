@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.25 2026/11/25 14:42:09 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/17 17:09:46 adam Exp $
 
 DISTNAME=	lugaru-${VERSION}
 VERSION=	1.2
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	games
 MASTER_SITES=	https://bitbucket.org/osslugaru/lugaru/downloads/
 EXTRACT_SUFX=	.tar.xz

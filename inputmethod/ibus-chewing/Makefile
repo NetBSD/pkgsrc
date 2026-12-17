@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.102 2026/11/11 11:54:05 wiz Exp $
+# $NetBSD: Makefile,v 1.103 2026/12/17 17:10:30 adam Exp $
 
 GITHUB_PROJECT=	ibus-chewing
 GITHUB_RELEASE=	${PKGVERSION_NOREV}
 DISTNAME=	ibus-chewing-1.5.1-Source
 PKGNAME=	${DISTNAME:S/-Source//}
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	inputmethod chinese
 MASTER_SITES=	${MASTER_SITE_GITHUB:=definite/}
 

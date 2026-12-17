@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.96 2026/11/11 11:53:27 wiz Exp $
+# $NetBSD: Makefile,v 1.97 2026/12/17 17:09:47 adam Exp $
 
 PKGNAME=	openrct2-0.4.31
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	games
 
 DIST_SUBDIR=	openrct2-${PKGVERSION_NOREV}

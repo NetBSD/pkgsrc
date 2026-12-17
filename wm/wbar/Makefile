@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.68 2026/11/11 11:56:10 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/17 17:12:16 adam Exp $
 #
 
 DISTNAME=	wbar-2.2.2
-PKGREVISION=	60
+PKGREVISION=	61
 CATEGORIES=	wm
 MASTER_SITES=	http://wbar.googlecode.com/files/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.55 2026/10/16 19:44:32 adam Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/17 17:12:23 adam Exp $
 
 DISTNAME=	varnish-7.7.1
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	www
 MASTER_SITES=	https://varnish-cache.org/_downloads/
 EXTRACT_SUFX=	.tgz

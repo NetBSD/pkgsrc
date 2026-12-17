@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.18 2026/10/15 15:24:23 bouyer Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/17 17:12:00 adam Exp $
 #
 # VERSION is set in version.mk as it is shared with other packages
 #PKGREVISION=        1
+PKGREVISION=        1
 .include        "version.mk"
 PKGNAME=		xentools418-${VERSION:S/-//g}
 

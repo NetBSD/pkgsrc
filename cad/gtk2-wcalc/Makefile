@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.56 2026/09/29 06:04:00 wiz Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/17 17:08:36 adam Exp $
 #
 
 .include "../../cad/wcalc/Makefile.common"
 PKGNAME=	gtk2-${DISTNAME}
-PKGREVISION=	52
+PKGREVISION=	53
 
 COMMENT=	GTK2 Based Transmission Line Analysis/Synthesis Calculator
 

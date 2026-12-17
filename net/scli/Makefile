@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.56 2026/11/11 11:55:11 wiz Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/17 17:11:27 adam Exp $
 
 DISTNAME=		scli-0.3.1
-PKGREVISION=		28
+PKGREVISION=		29
 CATEGORIES=		net
 #MASTER_SITES=		ftp://ftp.ibr.cs.tu-bs.de/local/scli/
 

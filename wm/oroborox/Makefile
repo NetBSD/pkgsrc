@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.82 2026/09/29 06:08:01 wiz Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/17 17:12:15 adam Exp $
 #
 
 DISTNAME=	OroboROX-0.9.8
 PKGNAME=	oroborox-0.9.8
-PKGREVISION=	59
+PKGREVISION=	60
 CATEGORIES=	wm
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=rox/}
 EXTRACT_SUFX=	.tar.bz2

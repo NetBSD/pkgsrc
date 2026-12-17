@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.103 2026/09/29 06:05:48 wiz Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/17 17:10:13 adam Exp $
 
 DISTNAME=	libgdiplus-6.1
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	graphics
 MASTER_SITES=	https://download.mono-project.com/sources/libgdiplus/
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.80 2026/11/11 11:54:10 wiz Exp $
+# $NetBSD: Makefile,v 1.81 2026/12/17 17:10:36 adam Exp $
 #
 
 DISTNAME=		scim-m17n-0.2.3
-PKGREVISION=		76
+PKGREVISION=		77
 CATEGORIES=		inputmethod
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=scim/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/09/29 06:04:51 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/17 17:09:20 adam Exp $
 
 DISTNAME=	BasiliskII-20190405
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=cebix/}
 GITHUB_PROJECT=	macemu

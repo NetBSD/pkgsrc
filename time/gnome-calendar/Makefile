@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.48 2026/11/11 11:56:03 wiz Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/17 17:12:09 adam Exp $
 
 DISTNAME=	gnome-calendar-40.0
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	time gnome
 EXTRACT_SUFX=	.tar.xz
 

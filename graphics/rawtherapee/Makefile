@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.56 2026/11/11 11:53:57 wiz Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/17 17:10:21 adam Exp $
 
 DISTNAME=	rawtherapee-5.11
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	graphics
 MASTER_SITES=	http://rawtherapee.com/shared/source/
 EXTRACT_SUFX=	.tar.xz

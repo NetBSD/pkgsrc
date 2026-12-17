@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.110 2026/11/11 11:55:53 wiz Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/17 17:12:04 adam Exp $
 
 DISTNAME=	gtk-doc-1.36.1
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	textproc gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gtk-doc/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

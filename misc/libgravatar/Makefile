@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/11/11 11:54:40 wiz Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/17 17:10:59 adam Exp $
 
 DISTNAME=	libgravatar-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kontact.kde.org/

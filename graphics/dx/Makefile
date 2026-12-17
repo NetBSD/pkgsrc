@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.173 2026/11/25 14:42:11 wiz Exp $
+# $NetBSD: Makefile,v 1.174 2026/12/17 17:10:02 adam Exp $
 
 DISTNAME=	dx-4.4.4
-PKGREVISION=	119
+PKGREVISION=	120
 CATEGORIES=	graphics
 #MASTER_SITES=	http://opendx.npaci.edu/source/
 

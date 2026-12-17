@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.98 2026/11/11 11:52:03 wiz Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/17 17:08:42 adam Exp $
 
 DISTNAME=	telepathy-glib-0.24.1
-PKGREVISION=	45
+PKGREVISION=	46
 CATEGORIES=	chat
 MASTER_SITES=	https://telepathy.freedesktop.org/releases/telepathy-glib/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.56 2026/11/11 11:55:23 wiz Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/17 17:11:35 adam Exp $
 
 DISTNAME=	xpdf-4.06
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	print
 MASTER_SITES=	https://dl.xpdfreader.com/
 

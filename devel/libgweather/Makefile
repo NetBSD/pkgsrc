@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.130 2026/11/11 11:52:45 wiz Exp $
+# $NetBSD: Makefile,v 1.131 2026/12/17 17:09:06 adam Exp $
 
 DISTNAME=	libgweather-40.0
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

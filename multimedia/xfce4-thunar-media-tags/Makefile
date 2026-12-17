@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.43 2026/11/11 11:54:54 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/17 17:11:14 adam Exp $
 
-PKGREVISION= 32
+PKGREVISION= 33
 .include "../../meta-pkgs/xfce4/Makefile.common"
 
 DISTNAME=	thunar-media-tags-plugin-0.3.0

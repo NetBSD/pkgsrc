@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.22 2026/09/29 06:07:07 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:11:25 adam Exp $
 
 DISTNAME=	ortp-0.16.1
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	net
 MASTER_SITES=	http://download.savannah.nongnu.org/releases/linphone/ortp/sources/
 

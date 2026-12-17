@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.67 2026/11/11 11:56:55 wiz Exp $
+# $NetBSD: Makefile,v 1.68 2026/12/17 17:12:55 adam Exp $
 
 DISTNAME=	xsnow-3.2.2
-PKGREVISION=	32
+PKGREVISION=	33
 CATEGORIES=	x11
 MASTER_SITES=	https://www.ratrabbit.nl/downloads/xsnow/
 

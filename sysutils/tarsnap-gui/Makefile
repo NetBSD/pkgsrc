@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.70 2026/11/11 11:55:49 wiz Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/17 17:11:59 adam Exp $
 
 DISTNAME=	tarsnap-gui-1.0.2
-PKGREVISION=	45
+PKGREVISION=	46
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Tarsnap/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

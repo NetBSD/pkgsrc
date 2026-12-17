@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/09/29 06:05:43 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 17:10:08 adam Exp $
 
 DISTNAME=	gtkimageview-1.6.4
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	graphics
 #MASTER_SITES=	http://trac.bjourne.webfactional.com/chrome/common/releases/
 

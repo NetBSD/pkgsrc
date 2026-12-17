@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/11/11 11:53:43 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/17 17:10:03 adam Exp $
 
 DISTNAME=		frameworks-0.3.7
-PKGREVISION=		65
+PKGREVISION=		66
 CATEGORIES=		graphics
 MASTER_SITES=		http://frameworks.polycrystal.org/release/
 SITES.frameworks.png=	http://frameworks.polycrystal.org/images/

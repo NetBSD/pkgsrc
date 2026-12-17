@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.122 2026/11/25 14:42:18 wiz Exp $
+# $NetBSD: Makefile,v 1.123 2026/12/17 17:12:12 adam Exp $
 
 DISTNAME=	AfterStep-2.2.12
 PKGNAME=	${DISTNAME:S/AfterStep/afterstep/}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	wm
 MASTER_SITES=	ftp://ftp.afterstep.org/stable/
 EXTRACT_SUFX=	.tar.bz2

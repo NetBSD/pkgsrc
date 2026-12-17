@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.66 2026/11/11 11:52:49 wiz Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/17 17:09:08 adam Exp $
 
 DISTNAME=	okteta-0.26.13
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_KDE:=okteta/0.26.13/src/}
 

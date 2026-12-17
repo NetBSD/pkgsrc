@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.55 2026/11/15 17:46:35 wiz Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/17 17:12:00 adam Exp $
 
 DISTNAME=	virt-viewer-8.0
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	sysutils
 MASTER_SITES=	https://releases.pagure.org/virt-viewer/
 

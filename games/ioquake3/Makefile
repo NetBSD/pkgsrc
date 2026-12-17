@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.52 2026/11/11 11:53:19 wiz Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/17 17:09:40 adam Exp $
 #
 
 DISTNAME=	ioquake3-1.36.20200125
-PKGREVISION=	40
+PKGREVISION=	41
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ioquake/}
 GITHUB_PROJECT=	ioq3

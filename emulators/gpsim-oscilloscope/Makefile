@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.62 2026/09/29 06:04:54 wiz Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/17 17:09:24 adam Exp $
 #
 
 DISTNAME=	oscilloscope-0.1.2
 PKGNAME=	gpsim-${DISTNAME}
-PKGREVISION=	52
+PKGREVISION=	53
 CATEGORIES=	emulators
 MASTER_SITES=	https://largo.lip6.fr/~bouyer/pic/
 

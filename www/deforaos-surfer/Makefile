@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.97 2026/11/11 11:56:13 wiz Exp $
+# $NetBSD: Makefile,v 1.98 2026/12/17 17:12:18 adam Exp $
 
 DISTNAME=	Surfer-0.3.1
 PKGNAME=	deforaos-surfer-0.3.1
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	www
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Surfer/
 

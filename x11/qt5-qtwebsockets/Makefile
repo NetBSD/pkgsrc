@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.77 2026/11/11 11:56:49 wiz Exp $
+# $NetBSD: Makefile,v 1.78 2026/12/17 17:12:49 adam Exp $
 
 DISTNAME=	qtwebsockets-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtwebsockets-${QTVERSION}
-PKGREVISION=	4
+PKGREVISION=	5
 COMMENT=	Qt5 module for websockets
 
 MAKE_ENV+=		QTDIR=${QTDIR}

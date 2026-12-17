@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.57 2026/09/29 06:08:34 wiz Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/17 17:12:45 adam Exp $
 
-PKGREVISION= 16
+PKGREVISION= 17
 .include "../../x11/qt4-libs/Makefile.common"
 
 PKGNAME=	qt4-qdbus-${QTVERSION}

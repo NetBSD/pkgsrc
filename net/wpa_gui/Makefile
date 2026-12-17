@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.76 2026/11/11 11:55:14 wiz Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/17 17:11:28 adam Exp $
 
 DISTNAME=	wpa_supplicant-2.6
 PKGNAME=	${DISTNAME:S/supplicant/gui/}
-PKGREVISION=	47
+PKGREVISION=	48
 CATEGORIES=	net
 MASTER_SITES=	http://hostap.epitest.fi/releases/
 

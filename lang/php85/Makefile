@@ -1,9 +1,10 @@
-# $NetBSD: Makefile,v 1.9 2026/11/19 15:00:18 taca Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/17 17:10:39 adam Exp $
 
 #
 # We can't omit PKGNAME here to handle PKG_OPTIONS.
 #
 PKGNAME=		${PHP_PKG_PREFIX}-${PHP_VERSION}
+PKGREVISION=		1
 CATEGORIES=		lang
 
 COMMENT=		PHP Hypertext Preprocessor version 8.5

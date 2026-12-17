@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/11/11 11:53:29 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/17 17:09:49 adam Exp $
 
 DISTNAME=	quakespasm-0.96.3
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=quakespasm/}
 

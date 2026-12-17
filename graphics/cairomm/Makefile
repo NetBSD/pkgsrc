@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.64 2026/09/29 06:05:33 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:09:59 adam Exp $
 
 DISTNAME=	cairomm-1.14.6
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	graphics
 MASTER_SITES=	https://cairographics.org/releases/
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.58 2026/11/11 11:52:02 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/17 17:08:41 adam Exp $
 
 .include "Makefile.common"
-PKGREVISION=	33
+PKGREVISION=	34
 COMMENT=	Modern, cross-platform, distributed IRC client
 
 USE_TOOLS+=	bash perl

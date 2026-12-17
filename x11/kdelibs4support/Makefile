@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.96 2026/11/11 11:56:31 wiz Exp $
+# $NetBSD: Makefile,v 1.97 2026/12/17 17:12:32 adam Exp $
 
 DISTNAME=	kdelibs4support-${KF5VER}
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	devel
 
 HOMEPAGE=	https://community.kde.org/Frameworks

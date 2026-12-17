@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.44 2026/09/29 06:07:15 wiz Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/17 17:11:32 adam Exp $
 #
 
 DISTNAME=	libgxps-0.2.2
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	print
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libgxps/0.2/}
 EXTRACT_SUFX=	.tar.xz

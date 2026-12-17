@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.93 2026/11/11 11:54:45 wiz Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/17 17:11:04 adam Exp $
 
 DISTNAME=	dragon-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	multimedia
 
 HOMEPAGE=	https://apps.kde.org/dragonplayer/

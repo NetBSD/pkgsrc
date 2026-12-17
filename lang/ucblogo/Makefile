@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/11/11 11:54:18 wiz Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/17 17:10:40 adam Exp $
 
 DISTNAME=	ucblogo-6.2.1
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jrincayc/}
 GITHUB_PROJECT=	ucblogo-code

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.20 2026/11/11 11:54:00 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 17:10:25 adam Exp $
 
 DISTNAME=	zint-2.16.0-src
 PKGNAME=	${DISTNAME:S/-src//}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=zint/}
 

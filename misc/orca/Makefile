@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.86 2026/11/11 11:54:41 wiz Exp $
+# $NetBSD: Makefile,v 1.87 2026/12/17 17:11:00 adam Exp $
 
 DISTNAME=	orca-46.2
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	misc gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/orca/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

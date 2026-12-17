@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.76 2026/09/29 06:05:38 wiz Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/17 17:10:03 adam Exp $
 
 DISTNAME=		g2-0.50
-PKGREVISION=		45
+PKGREVISION=		46
 CATEGORIES=		graphics
 #MASTER_SITES=		http://g2.sourceforge.net/pub/
 

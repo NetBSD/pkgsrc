@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.22 2026/11/11 11:55:31 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:11:42 adam Exp $
 
 PKGNAME=	${DISTNAME:S/pinentry-/pinentry-qt6-/}
-PKGREVISION=	5
+PKGREVISION=	6
 COMMENT=	Applications for entering PINs or Passphrases, Qt6 enabled
 CONFLICTS=	pinentry-qt4-[0-9]*
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/11/11 11:54:06 wiz Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/17 17:10:31 adam Exp $
 
 DISTNAME=	ibus-libthai-0.1.4
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	inputmethod
 MASTER_SITES=	http://linux.thai.net/pub/thailinux/software/libthai/
 EXTRACT_SUFX=	.tar.xz

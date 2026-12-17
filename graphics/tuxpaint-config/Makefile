@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.36 2026/09/29 06:06:00 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:10:23 adam Exp $
 
 DISTNAME=		tuxpaint-config-0.0.25
-PKGREVISION=		7
+PKGREVISION=		8
 CATEGORIES=		graphics
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=tuxpaint/}
 

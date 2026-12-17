@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.69 2026/09/29 06:07:33 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:11:49 adam Exp $
 
 DISTNAME=	FSViewer.app-0.2.5
 PKGNAME=	FSViewer-0.2.5
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	sysutils x11 windowmaker
 #MASTER_SITES=	#http://www.bayernline.de/~gscholz/linux/fsviewer/
 

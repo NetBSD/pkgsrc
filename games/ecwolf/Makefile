@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.24 2026/11/11 11:53:16 wiz Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/17 17:09:36 adam Exp $
 
 DISTNAME=	1.4.1
 PKGNAME=	ecwolf-${DISTNAME}
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	games
 MASTER_SITES=	https://bitbucket.org/ecwolf/ecwolf/get/
 DIST_SUBDIR=	ecwolf

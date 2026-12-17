@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/11/11 11:51:59 wiz Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/17 17:08:38 adam Exp $
 
 DISTNAME=	farstream-0.2.9
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	chat multimedia
 MASTER_SITES=	https://freedesktop.org/software/farstream/releases/farstream/
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.183 2026/11/25 14:42:18 wiz Exp $
+# $NetBSD: Makefile,v 1.184 2026/12/17 17:12:13 adam Exp $
 
 PKGVER=		0.8.8
 DISTNAME=	compiz-${PKGVER}
-PKGREVISION=	109
+PKGREVISION=	110
 CATEGORIES=	wm x11
 MASTER_SITES=	#
 

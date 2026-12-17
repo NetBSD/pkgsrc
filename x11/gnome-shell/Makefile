@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.64 2026/11/11 11:56:28 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:12:27 adam Exp $
 
 DISTNAME=	gnome-shell-40.2
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	x11 gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.29 2026/11/11 11:55:37 wiz Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/17 17:11:47 adam Exp $
 
 COLLECTD_PACKAGE=	virt
 
 COMMENT=		Statistics collection daemon - virt plugin
-PKGREVISION=		26
+PKGREVISION=		27
 
 .include "../../sysutils/libvirt/buildlink3.mk"
 COLLECTD_LIB.virt=	${BUILDLINK_PREFIX.libvirt}

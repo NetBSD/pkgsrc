@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/11/11 11:56:55 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/17 17:12:55 adam Exp $
 
 DISTNAME=	xvidcap-1.1.7
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=xvidcap/}
 

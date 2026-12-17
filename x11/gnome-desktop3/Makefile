@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.76 2026/11/11 11:56:27 wiz Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/17 17:12:27 adam Exp $
 
 DISTNAME=	gnome-desktop-41.0
 PKGNAME=	${DISTNAME:S/desktop/desktop3/}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	x11 gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gnome-desktop/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

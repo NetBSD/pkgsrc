@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/11/11 11:56:30 wiz Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/17 17:12:31 adam Exp $
 
 DISTNAME=	i3lock-2.16
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	x11
 MASTER_SITES=	https://i3wm.org/i3lock/
 EXTRACT_SUFX=	.tar.xz

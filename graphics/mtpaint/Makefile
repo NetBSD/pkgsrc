@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.14 2026/11/11 11:53:52 wiz Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/17 17:10:15 adam Exp $
 
 # mtpaint's maintainer uses commits as releases.
 DISTNAME=	mtpaint-3.50.11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=wjaguar/}
 GITHUB_TAG=	f37cf09c02b0ebd81d29c67be9741f54d76a9171
 WRKSRC=		${WRKDIR}/mtPaint-${GITHUB_TAG}
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	graphics
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.54 2026/09/29 06:04:43 wiz Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/17 17:09:13 adam Exp $
 #
 
 DISTNAME=	scintilla339
 PKGNAME=	scintilla-3.3.9
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=scintilla/}
 EXTRACT_SUFX=	.tgz

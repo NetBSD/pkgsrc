@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/09/29 06:04:53 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/17 17:09:23 adam Exp $
 
 DISTNAME=	qemu-uae-3.8.6
 PKGNAME=	fs-uae-${DISTNAME}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=FrodeSolheim/}
 GITHUB_PROJECT=	qemu-uae

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.32 2026/11/11 11:55:17 wiz Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/17 17:11:30 adam Exp $
 
 DISTNAME=		brlaser-6.2.8
-PKGREVISION=		8
+PKGREVISION=		9
 CATEGORIES=		print
 MASTER_SITES=		${MASTER_SITE_GITHUB:=Owl-Maintain/}
 GITHUB_TAG=		refs/tags/v${PKGVERSION_NOREV}

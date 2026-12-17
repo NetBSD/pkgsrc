@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.47 2026/09/29 06:06:30 wiz Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/17 17:10:51 adam Exp $
 
 DISTNAME=	attica-0.4.2
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_KDE:=attica/}
 EXTRACT_SUFX=	.tar.bz2

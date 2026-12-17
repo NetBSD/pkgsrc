@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.63 2026/11/11 11:54:07 wiz Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/17 17:10:32 adam Exp $
 #
 
 DISTNAME=	ibus-unikey-0.6.1
-PKGREVISION=	46
+PKGREVISION=	47
 CATEGORIES=	inputmethod
 MASTER_SITES=	http://ibus-unikey.googlecode.com/files/
 

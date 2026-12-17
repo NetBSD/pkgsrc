@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.69 2026/09/29 06:07:40 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:11:56 adam Exp $
 
 DISTNAME=	pcmanfm-1.3.2
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=pcmanfm/}
 EXTRACT_SUFX=	.tar.xz

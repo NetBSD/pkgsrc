@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.29 2026/09/29 06:08:41 wiz Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/17 17:12:51 adam Exp $
 
 DISTNAME=	slim-1.4.0
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=slim-fork/}
 

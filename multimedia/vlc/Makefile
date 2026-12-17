@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.332 2026/12/15 11:47:41 adam Exp $
+# $NetBSD: Makefile,v 1.333 2026/12/17 17:11:14 adam Exp $
 
 DISTNAME=		vlc-3.0.24
-PKGREVISION=		5
+PKGREVISION=		6
 CATEGORIES=		multimedia
 MASTER_SITES=		https://download.videolan.org/pub/videolan/vlc/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=		.tar.xz

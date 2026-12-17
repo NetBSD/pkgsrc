@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.101 2026/11/11 11:56:55 wiz Exp $
+# $NetBSD: Makefile,v 1.102 2026/12/17 17:12:55 adam Exp $
 
 DISTNAME=	xpad-4.8.0
-PKGREVISION=	46
+PKGREVISION=	47
 CATEGORIES=	x11
 MASTER_SITES=	https://launchpad.net/xpad/trunk/${PKGVERSION_NOREV}/+download/
 EXTRACT_SUFX=	.tar.bz2

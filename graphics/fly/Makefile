@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.78 2026/09/29 06:05:37 wiz Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/17 17:10:02 adam Exp $
 
 DISTNAME=	fly-1.6.5
-PKGREVISION=	47
+PKGREVISION=	48
 CATEGORIES=	graphics www
 MASTER_SITES=	# ftp://www.unimelb.edu.au/pub/www/tools/unix/fly/
 

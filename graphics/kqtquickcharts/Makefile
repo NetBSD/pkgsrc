@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/11/11 11:53:49 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/17 17:10:11 adam Exp $
 
 DISTNAME=	kqtquickcharts-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://edu.kde.org/

@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/12/12 10:06:26 kikadf Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:12:12 adam Exp $
 
 DISTNAME=	wvkbd-0.21.1
+PKGREVISION=	1
 CATEGORIES=	wayland
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jjsullivan5196/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

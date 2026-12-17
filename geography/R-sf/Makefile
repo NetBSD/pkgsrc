@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.51 2026/11/11 11:53:34 wiz Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/17 17:09:54 adam Exp $
 
 R_PKGNAME=	sf
 R_PKGVER=	1.1-1
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	geography
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/09/29 06:05:10 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/17 17:09:38 adam Exp $
 
 DISTNAME=	gargoyle-2019.1
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=garglk/}
 GITHUB_PROJECT=	garglk

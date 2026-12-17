@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.104 2026/11/11 11:53:15 wiz Exp $
+# $NetBSD: Makefile,v 1.105 2026/12/17 17:09:35 adam Exp $
 
 DISTNAME=	crossfire-1.75.0
 PKGNAME=	${DISTNAME:S/crossfire-/crossfire-server-/1}
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=crossfire/}
 DISTFILES=	${DISTNAME}${EXTRACT_SUFX}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.52 2026/11/11 11:55:24 wiz Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/17 17:11:36 adam Exp $
 
 DISTNAME=	KeePass-2.59
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=keepass/}
 EXTRACT_SUFX=	.zip

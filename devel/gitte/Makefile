@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.7 2026/11/18 20:33:07 wiz Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/17 17:08:55 adam Exp $
 
 DISTNAME=	gitte-0.11.1
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	-https://codeberg.org/ckruse/Gitte/archive/${PKGVERSION_NOREV}.tar.gz
 

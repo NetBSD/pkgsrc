@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/09/29 06:05:41 wiz Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/17 17:10:06 adam Exp $
 
 DISTNAME=	gqview-2.1.5
-PKGREVISION=	51
+PKGREVISION=	52
 CATEGORIES=	graphics x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gqview/}
 

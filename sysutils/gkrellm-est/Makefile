@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.82 2026/09/29 06:07:34 wiz Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/17 17:11:50 adam Exp $
 
 DISTNAME=		gkrellm-est-20040710
-PKGREVISION=		69
+PKGREVISION=		70
 CATEGORIES=		sysutils
 #MASTER_SITES=		http://cubidou.nerim.net/gkrellm-est/
 

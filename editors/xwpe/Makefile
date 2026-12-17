@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.21 2026/12/05 16:08:40 wiz Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/17 17:09:20 adam Exp $
 
 DISTNAME=	xwpe-1.6.9
+PKGREVISION=	1
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_CODEBERG:=mendezr/xwpe/releases/download/v${PKGVERSION_NOREV}/}
 

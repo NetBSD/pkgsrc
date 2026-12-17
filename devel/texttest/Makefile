@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.50 2026/11/11 11:52:53 wiz Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/17 17:09:13 adam Exp $
 
 DISTNAME=		texttest-4.4.5
-PKGREVISION=		7
+PKGREVISION=		8
 CATEGORIES=		devel python
 MASTER_SITES=		${MASTER_SITE_PYPI:=t/texttest/}
 

@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.24 2026/09/30 18:51:24 adam Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/17 17:11:19 adam Exp $
 
+PKGREVISION= 1
 .include "../../multimedia/gstreamer1/version.mk"
 
 DISTNAME=	gst-rtsp-server-${GST_VERSION}

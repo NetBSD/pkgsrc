@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.95 2026/11/11 11:55:05 wiz Exp $
+# $NetBSD: Makefile,v 1.96 2026/12/17 17:11:23 adam Exp $
 
-PKGREVISION= 4
+PKGREVISION= 5
 .include "Makefile.common"
 
 TOOL_DEPENDS+=	glib2-introspection>=0:../../devel/glib2-introspection

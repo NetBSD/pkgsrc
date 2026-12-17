@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.14 2026/11/11 11:56:30 wiz Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/17 17:12:31 adam Exp $
 
 DISTNAME=	i3lock-color-2.13.c.5
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Raymo111/}
 

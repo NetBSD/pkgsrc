@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.46 2026/09/29 06:05:55 wiz Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/17 17:10:19 adam Exp $
 
 DISTNAME=	qimageblitz-0.0.6
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_KDE:=qimageblitz/}
 EXTRACT_SUFX=	.tar.bz2

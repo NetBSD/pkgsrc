@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.55 2026/09/29 06:05:02 wiz Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/17 17:09:31 adam Exp $
 
 DISTNAME=	gbdfed-1.6
-PKGREVISION=	36
+PKGREVISION=	37
 CATEGORIES=	fonts
 #MASTER_SITES=	http://www.math.nmsu.edu/~mleisher/Software/gbdfed/
 EXTRACT_SUFX=	.tbz2

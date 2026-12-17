@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.25 2026/11/11 11:53:01 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/17 17:09:22 adam Exp $
 
-PKGREVISION= 22
+PKGREVISION= 23
 .include "../../emulators/duckstation-qt/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/duckstation-/duckstation-qt-/g}

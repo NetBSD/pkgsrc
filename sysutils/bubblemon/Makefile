@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.56 2026/09/29 06:07:30 wiz Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/17 17:11:46 adam Exp $
 #
 
 DISTNAME=		bubblemon-dockapp-1.46
 PKGNAME=		${DISTNAME:S/-dockapp//}
-PKGREVISION=		51
+PKGREVISION=		52
 CATEGORIES=		sysutils
 MASTER_SITES=		http://www.ne.jp/asahi/linux/timecop/software/
 

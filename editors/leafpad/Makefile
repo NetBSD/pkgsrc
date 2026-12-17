@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.71 2026/09/29 06:04:48 wiz Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/17 17:09:17 adam Exp $
 
 DISTNAME=	leafpad-0.8.19
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	editors gnome
 MASTER_SITES=	http://savannah.nongnu.org/download/leafpad/
 

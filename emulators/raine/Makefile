@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/11/11 11:53:05 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 17:09:26 adam Exp $
 
 DISTNAME=	raine-0.96.7
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=zelurker/}
 

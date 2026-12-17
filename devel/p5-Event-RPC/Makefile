@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.38 2026/09/29 06:04:38 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/17 17:09:08 adam Exp $
 
 DISTNAME=	Event-RPC-1.10
 PKGNAME=	p5-${DISTNAME}
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	devel
 MASTER_SITES=	http://www.exit1.org/packages/Event-RPC/dist/
 

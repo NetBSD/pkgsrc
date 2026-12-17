@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.58 2026/09/29 06:07:58 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/17 17:12:13 adam Exp $
 
 DISTNAME=	bmpanel2-2.1pre1
-PKGREVISION=	43
+PKGREVISION=	44
 CATEGORIES=	wm sysutils
 MASTER_SITES=	http://bmpanel2.googlecode.com/files/
 

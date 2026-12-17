@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.58 2026/09/29 06:07:11 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/17 17:11:29 adam Exp $
 
 DISTNAME=		leafnode-1.12.0
-PKGREVISION=		4
+PKGREVISION=		5
 CATEGORIES=		news
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=leafnode/}
 

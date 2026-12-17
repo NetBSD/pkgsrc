@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.97 2026/11/11 11:56:05 wiz Exp $
+# $NetBSD: Makefile,v 1.98 2026/12/17 17:12:11 adam Exp $
 
 VERSION=	4.20.1
 DISTNAME=	orage-${VERSION}
 PKGNAME=	xfce4-orage-${VERSION}
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	time
 MASTER_SITES=	https://archive.xfce.org/src/apps/orage/${VERSION:R}/
 

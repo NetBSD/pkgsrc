@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/11/11 11:53:05 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/17 17:09:27 adam Exp $
 
 DISTNAME=	shoebill-0.0.5
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=pruten/}
 

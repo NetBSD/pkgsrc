@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2026/09/29 06:04:10 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:08:44 adam Exp $
 #
 
 DISTNAME=	libtifiles2-1.1.5
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	comms
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=tilp/}
 EXTRACT_SUFX=	.tar.bz2

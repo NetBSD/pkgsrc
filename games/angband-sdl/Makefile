@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2026/11/11 11:53:11 wiz Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/17 17:09:32 adam Exp $
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "../../games/angband/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/angband-/angband-sdl-/}

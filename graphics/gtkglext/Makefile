@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.102 2026/09/29 06:05:43 wiz Exp $
+# $NetBSD: Makefile,v 1.103 2026/12/17 17:10:08 adam Exp $
 
 DISTNAME=	gtkglext-1.2.0
-PKGREVISION=	63
+PKGREVISION=	64
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gtkglext/}
 EXTRACT_SUFX=	.tar.bz2

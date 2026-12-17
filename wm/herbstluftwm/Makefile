@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.22 2026/09/29 06:07:59 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:12:14 adam Exp $
 
 DISTNAME=	herbstluftwm-0.9.6
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	wm
 MASTER_SITES=	https://herbstluftwm.org/tarballs/
 

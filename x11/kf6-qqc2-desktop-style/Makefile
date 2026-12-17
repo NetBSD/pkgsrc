@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.21 2026/11/11 11:56:33 wiz Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/17 17:12:34 adam Exp $
 
 DISTNAME=	qqc2-desktop-style-${KF6VER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	x11
 
 HOMEPAGE=	https://community.kde.org/Frameworks

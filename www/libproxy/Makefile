@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.76 2026/11/11 11:56:18 wiz Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/17 17:12:20 adam Exp $
 
 DISTNAME=	libproxy-0.5.12
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	www gnome
 MASTER_SITES=	${MASTER_SITE_GITHUB:=libproxy/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

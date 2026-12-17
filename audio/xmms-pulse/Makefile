@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.42 2026/09/29 06:03:59 wiz Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/17 17:08:34 adam Exp $
 
 DISTNAME=	xmms-pulse-0.9.4
-PKGREVISION=	38
+PKGREVISION=	39
 CATEGORIES=	audio
 MASTER_SITES=	http://0pointer.de/lennart/projects/xmms-pulse/
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.133 2026/11/11 11:54:35 wiz Exp $
+# $NetBSD: Makefile,v 1.134 2026/12/17 17:10:55 adam Exp $
 
 DISTNAME=	kdeplasma-addons-${_KDE_VERSION}
 PKGNAME=	${DISTNAME:S/-4/4-4/}
-PKGREVISION=	70
+PKGREVISION=	71
 CATEGORIES=	misc
 COMMENT=	Plasmoids
 

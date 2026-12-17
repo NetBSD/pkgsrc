@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.84 2026/11/11 11:53:48 wiz Exp $
+# $NetBSD: Makefile,v 1.85 2026/12/17 17:10:11 adam Exp $
 
 DISTNAME=	kgamma-${_KDE_VERSION}
-PKGREVISION=	58
+PKGREVISION=	59
 CATEGORIES=	graphics
 COMMENT=	KDE screen gamma values kcontrol module
 

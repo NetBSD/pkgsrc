@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/09/29 06:08:25 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/17 17:12:37 adam Exp $
 
 DISTNAME=	lxlauncher-0.2.5
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=lxde/}
 EXTRACT_SUFX=	.tar.xz

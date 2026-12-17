@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.88 2026/11/11 11:53:52 wiz Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/17 17:10:15 adam Exp $
 
 DISTNAME=	mypaint-2.0.1
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mypaint/}
 EXTRACT_SUFX=	.tar.xz

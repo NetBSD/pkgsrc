@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/09/29 06:05:40 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:10:05 adam Exp $
 
 DISTNAME=	gkrellshoot-0.4.4
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	graphics sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gkrellshoot/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.115 2026/11/25 14:42:07 wiz Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/17 17:09:34 adam Exp $
 
 DISTNAME=	bzflag-2.4.22
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	games
 MASTER_SITES=	https://download.bzflag.org/bzflag/source/${PKGVERSION_NOREV}/
 

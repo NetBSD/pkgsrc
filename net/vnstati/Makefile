@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/09/29 06:07:10 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/17 17:11:28 adam Exp $
 # Version is in Makefile.common shared with net/vnstati
 # PKGREVISION should be bumped here
 
-PKGREVISION=	4
+PKGREVISION=	5
 
 PKGNAME=	${DISTNAME:S/-/i-/}
 

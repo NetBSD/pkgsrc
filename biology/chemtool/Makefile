@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.83 2026/09/29 06:03:59 wiz Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/17 17:08:35 adam Exp $
 
 DISTNAME=	chemtool-1.6.14
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	biology
 MASTER_SITES=	http://ruby.chemie.uni-freiburg.de/~martin/chemtool/
 

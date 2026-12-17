@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/11/11 11:54:35 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/17 17:10:55 adam Exp $
 
 DISTNAME=	kdeedu-data-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/education/

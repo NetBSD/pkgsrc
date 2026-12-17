@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.75 2026/11/11 11:55:44 wiz Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/17 17:11:55 adam Exp $
 
 DISTNAME=	notification-daemon-0.7.6
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	sysutils gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/notification-daemon/0.7/}
 EXTRACT_SUFX=	.tar.xz

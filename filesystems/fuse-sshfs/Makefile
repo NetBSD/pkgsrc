@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.19 2026/09/29 06:05:00 wiz Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/17 17:09:29 adam Exp $
 
 DISTNAME=		sshfs-3.7.5
 PKGNAME=		fuse-${DISTNAME}
-PKGREVISION=		4
+PKGREVISION=		5
 CATEGORIES=		filesystems
 MASTER_SITES=		${MASTER_SITE_GITHUB:=libfuse/}
 GITHUB_PROJECT=		sshfs

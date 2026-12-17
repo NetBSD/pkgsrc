@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.20 2026/09/29 06:04:39 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 17:09:09 adam Exp $
 
 DISTNAME=	pangomm-2.58.0
 PKGNAME=	${DISTNAME:S/pangomm/pangomm2.48/}
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/pangomm/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

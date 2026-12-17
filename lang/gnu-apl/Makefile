@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.3 2026/11/14 21:36:38 drixter Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/17 17:10:38 adam Exp $
 
 DISTNAME=		apl-2.0
 PKGNAME=		gnu-${DISTNAME}
-PKGREVISION=		1
+PKGREVISION=		2
 CATEGORIES=		lang
 MASTER_SITES=		${MASTER_SITE_GNU:=apl/}
 

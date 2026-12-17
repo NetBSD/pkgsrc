@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.63 2026/11/11 11:52:50 wiz Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/17 17:09:10 adam Exp $
 
 DISTNAME=	pygame-2.6.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py//}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	devel games python
 MASTER_SITES=	${MASTER_SITE_PYPI:=P/Pygame/}
 

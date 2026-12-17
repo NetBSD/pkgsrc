@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/11/11 11:54:43 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:11:01 adam Exp $
 
 DISTNAME=	stellarsolver-2.7
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rlancaste/}
 

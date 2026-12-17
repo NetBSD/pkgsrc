@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.59 2026/11/11 11:52:58 wiz Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/17 17:09:18 adam Exp $
 
 DISTNAME=	qt-creator-opensource-src-20.0.2
 PKGNAME=	${DISTNAME:S/qt-/qt/:S/-opensource-src//}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	editors
 MASTER_SITES=	http://download.qt.io/official_releases/${PKGBASE}/${PKGVERSION_NOREV:R}/${PKGVERSION_NOREV}/
 MASTER_SITES+=	http://download.qt.io/archive/${PKGBASE}/${PKGVERSION_NOREV:R}/${PKGVERSION_NOREV}/

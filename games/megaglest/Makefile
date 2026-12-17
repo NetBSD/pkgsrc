@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.63 2026/11/11 11:53:26 wiz Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/17 17:09:46 adam Exp $
 
 DISTNAME=	megaglest-3.13.0
-PKGREVISION=	59
+PKGREVISION=	60
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=MegaGlest/}
 GITHUB_PROJECT=	megaglest-source

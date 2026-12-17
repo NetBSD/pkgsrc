@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.29 2026/11/17 12:10:36 wiz Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/17 17:09:17 adam Exp $
 
 DISTNAME=	l3afpad-0.8.18.1.11
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_GITHUB:=stevenhoneyman/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

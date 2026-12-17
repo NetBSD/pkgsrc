@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.27 2026/11/11 11:54:56 wiz Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/17 17:11:15 adam Exp $
 
 DISTNAME=	0.9.0
 PKGNAME=	castor-0.9.0
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	net
 MASTER_SITES=	https://git.sr.ht/~julienxx/castor/archive/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.17 2026/09/29 06:07:53 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/17 17:12:07 adam Exp $
 
 DISTNAME=	sord-0.16.22
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	textproc
 MASTER_SITES=	https://download.drobilla.net/
 EXTRACT_SUFX=	.tar.xz

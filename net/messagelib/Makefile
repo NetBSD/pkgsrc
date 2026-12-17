@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.32 2026/11/11 11:55:06 wiz Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/17 17:11:24 adam Exp $
 
 DISTNAME=	messagelib-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	net
 
 HOMEPAGE=	https://kontact.kde.org/

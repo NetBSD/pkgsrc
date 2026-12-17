@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.96 2026/09/29 06:06:01 wiz Exp $
+# $NetBSD: Makefile,v 1.97 2026/12/17 17:10:24 adam Exp $
 
 DISTNAME=	xzgv-0.9.1
-PKGREVISION=	46
+PKGREVISION=	47
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=xzgv/}
 

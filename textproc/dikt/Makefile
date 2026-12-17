@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.87 2026/11/11 11:55:53 wiz Exp $
+# $NetBSD: Makefile,v 1.88 2026/12/17 17:12:03 adam Exp $
 
 DISTNAME=	dikt-2v
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	textproc x11
 MASTER_SITES=	${MASTER_SITE_GITLAB:=-/project/46530021/uploads/755d2ad7b4979d3206a3a5a49de78141/}
 EXTRACT_SUFX=	.txz

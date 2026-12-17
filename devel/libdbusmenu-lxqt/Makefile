@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/11/15 02:05:52 gutteridge Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:09:04 adam Exp $
 
+PKGREVISION= 1
 .include "../../meta-pkgs/lxqt/Makefile.common"
 
 DISTNAME=	libdbusmenu-lxqt-0.5.0

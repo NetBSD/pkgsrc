@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.79 2026/11/11 11:54:52 wiz Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/17 17:11:12 adam Exp $
 
 DISTNAME=	phonon-4.12.0
 PKGNAME=	${DISTNAME:S/-/-qt5-/}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	multimedia
 MASTER_SITES=	${MASTER_SITE_KDE:=phonon/4.12.0/}
 EXTRACT_SUFX=	.tar.xz

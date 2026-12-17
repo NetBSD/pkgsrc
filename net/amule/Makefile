@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.121 2026/11/11 11:54:55 wiz Exp $
+# $NetBSD: Makefile,v 1.122 2026/12/17 17:11:15 adam Exp $
 
 DISTNAME=	amule-3.0.0
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=amule-project/}
 

@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.125 2026/11/28 07:57:15 schwarz Exp $
+# $NetBSD: Makefile,v 1.126 2026/12/17 17:09:18 adam Exp $
 
 DISTNAME=	nano-9.3
+PKGREVISION=	1
 CATEGORIES=	editors
 MASTER_SITES=	https://www.nano-editor.org/dist/v${PKGVERSION_NOREV:C/\..*$//}/
 EXTRACT_SUFX=	.tar.xz

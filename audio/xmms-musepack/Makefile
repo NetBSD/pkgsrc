@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.34 2026/09/29 06:03:58 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/17 17:08:34 adam Exp $
 #
 
 DISTNAME=	xmms-musepack-1.1
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	audio
 MASTER_SITES=	http://musepack.imosnet.de/linux/plugins/
 EXTRACT_SUFX=	.tar.bz2

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.19 2026/09/29 06:04:00 wiz Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/17 17:08:35 adam Exp $
 
 DISTNAME=	adms-2.2.5
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	cad
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=mot-adms/}
 

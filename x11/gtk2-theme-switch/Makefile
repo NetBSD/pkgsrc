@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.71 2026/09/29 06:08:16 wiz Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/17 17:12:29 adam Exp $
 #
 
 DISTNAME=		gtk-theme-switch-2.0.0rc2
 PKGNAME=		${DISTNAME:S/gtk/gtk2/}
-PKGREVISION=		55
+PKGREVISION=		56
 CATEGORIES=		x11
 MASTER_SITES=		http://www.muhri.net/
 

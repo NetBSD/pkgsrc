@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.71 2026/11/11 11:54:31 wiz Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/17 17:10:50 adam Exp $
 
 PKGNAME=	mate-${VERSION}
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	meta-pkgs
 
 COMMENT=	Meta-package for MATE desktop environment

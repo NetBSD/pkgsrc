@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.35 2026/11/25 14:42:03 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/17 17:09:11 adam Exp $
 
 DISTNAME=	kivy-2.3.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
+PKGREVISION=	1
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=K/Kivy/}
 

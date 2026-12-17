@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.51 2026/12/09 08:36:22 bsiegert Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/17 17:10:41 adam Exp $
 
 DISTNAME=	0.22.1
 PKGNAME=	aerc-${DISTNAME}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	mail
 MASTER_SITES=	https://git.sr.ht/~rjarry/aerc/archive/
 DIST_SUBDIR=	aerc

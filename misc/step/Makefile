@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.115 2026/11/11 11:54:43 wiz Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/17 17:11:01 adam Exp $
 
 DISTNAME=	step-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/education/step/

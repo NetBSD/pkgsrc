@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.58 2026/09/29 06:08:12 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/17 17:12:25 adam Exp $
 #
 
 VERSION=	1.4.5
 DISTNAME=	deskmenu_${VERSION}
 PKGNAME=	deskmenu-${VERSION}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_DEBIAN:=pool/main/d/deskmenu/}
 

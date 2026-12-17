@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2026/11/29 16:08:29 ktnb Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/17 17:11:22 adam Exp $
 
 DISTNAME=	libdatachannel-0.25.0
+PKGREVISION=	1
 CATEGORIES=	net devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=paullouisageneau/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

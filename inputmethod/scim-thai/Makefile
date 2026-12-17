@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.64 2026/11/11 11:54:11 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:36 adam Exp $
 
 DISTNAME=	scim-thai-0.1.3
-PKGREVISION=	37
+PKGREVISION=	38
 CATEGORIES=	inputmethod
 MASTER_SITES=	http://linux.thai.net/pub/thailinux/software/libthai/
 

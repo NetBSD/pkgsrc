@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.69 2026/11/11 11:54:58 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:11:17 adam Exp $
 
 DISTNAME=	freerdp-2.11.7
 PKGNAME=	${DISTNAME:S/freerdp-/freerdp2-/1}
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	net
 MASTER_SITES=	https://pub.freerdp.com/releases/
 

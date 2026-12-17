@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/11/11 11:51:54 wiz Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/17 17:08:32 adam Exp $
 
 DISTNAME=	spek-0.8.5
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=alexkay/}
 EXTRACT_SUFX=	.tar.xz

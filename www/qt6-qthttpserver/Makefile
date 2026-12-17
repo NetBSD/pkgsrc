@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/11/11 11:56:21 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:12:22 adam Exp $
 
 DISTNAME=	qthttpserver-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qthttpserver-${QTVERSION}
-PKGREVISION=	2
+PKGREVISION=	3
 COMMENT=	Qt6 classes for creating http servers
 CATEGORIES=	www
 LICENSE=	gnu-gpl-v3

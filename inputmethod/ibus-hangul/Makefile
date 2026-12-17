@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/11/11 11:54:05 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/17 17:10:31 adam Exp $
 
 DISTNAME=	ibus-hangul-1.5.5
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	inputmethod korean
 MASTER_SITES=	${MASTER_SITE_GITHUB:=libhangul/}
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/09/29 06:05:41 wiz Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/17 17:10:06 adam Exp $
 
 DISTNAME=	gpicview-0.2.5
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=lxde/}
 EXTRACT_SUFX=	.tar.xz

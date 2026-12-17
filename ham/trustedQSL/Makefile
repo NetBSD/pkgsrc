@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.107 2026/11/24 19:07:59 gdt Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/17 17:10:27 adam Exp $
 
 DISTNAME=		tqsl-2.8.7
+PKGREVISION=		1
 CATEGORIES=		ham
 MASTER_SITES=		https://www.arrl.org/files/file/LoTW%20Instructions/
 

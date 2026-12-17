@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.97 2026/09/29 06:04:08 wiz Exp $
+# $NetBSD: Makefile,v 1.98 2026/12/17 17:08:43 adam Exp $
 
 DISTNAME=		jpilot-syncmal-0.80
-PKGREVISION=		51
+PKGREVISION=		52
 CATEGORIES=		comms
 MASTER_SITES=		https://www.aydogan.net/distfiles/comms/
 

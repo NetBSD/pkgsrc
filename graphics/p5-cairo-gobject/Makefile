@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/09/29 06:05:52 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:10:16 adam Exp $
 
 DISTNAME=	Cairo-GObject-1.005
 PKGNAME=	p5-${DISTNAME:tl}
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gtk2-perl/}
 

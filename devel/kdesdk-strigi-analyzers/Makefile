@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.69 2026/11/11 11:52:37 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:08:58 adam Exp $
 
 DISTNAME=	kdesdk-strigi-analyzers-16.04.0
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	devel
 COMMENT=	Strigi analyzers for various tools
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/16.04.0/src/}

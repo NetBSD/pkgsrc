@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.303 2026/11/25 14:42:19 wiz Exp $
+# $NetBSD: Makefile,v 1.304 2026/12/17 17:12:22 adam Exp $
 
 DISTNAME=	seamonkey-${SM_VER}.source
 PKGNAME=	seamonkey-${SM_VER:S/b/beta/}
-PKGREVISION=	4
+PKGREVISION=	5
 SM_VER=		2.53.24
 CATEGORIES=	www
 MASTER_SITES=	https://archive.seamonkey-project.org/releases/${SM_VER}/source/

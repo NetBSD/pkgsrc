@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.19 2026/09/29 06:08:25 wiz Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/17 17:12:37 adam Exp $
 
 DISTNAME=	lxhotkey-0.1.1
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=lxde/}
 EXTRACT_SUFX=	.tar.xz

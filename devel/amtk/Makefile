@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/11/11 11:52:27 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/17 17:08:51 adam Exp $
 
 DISTNAME=	amtk-5.0.2
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/amtk/5.0/}
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.49 2026/11/11 11:53:19 wiz Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/17 17:09:39 adam Exp $
 
 DISTNAME=	hitori-44.0
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	games gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/hitori/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

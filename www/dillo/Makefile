@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.103 2026/09/29 06:08:03 wiz Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/17 17:12:18 adam Exp $
 
 DISTNAME=	v3.3.0
 PKGNAME=	dillo-${DISTNAME:S/v//}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	www
 MASTER_SITES=	https://git.sr.ht/~dillo/dillo/archive/
 DIST_SUBDIR=	dillo

@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.3 2026/12/07 20:56:34 wiz Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/17 17:09:58 adam Exp $
 
 DISTNAME=		Aseprite-v1.3.18.6-Source
 PKGNAME=		${DISTNAME:S,-v,-,:S,-Source,,:S,A,a,}
+PKGREVISION=		1
 CATEGORIES=		graphics
 MASTER_SITES=		${MASTER_SITE_GITHUB:=aseprite/}
 GITHUB_PROJECT=		aseprite

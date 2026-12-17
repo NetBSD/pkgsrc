@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.93 2026/11/11 11:52:24 wiz Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/17 17:08:50 adam Exp $
 
 DISTNAME=	shared-mime-info-2.4
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	databases
 MASTER_SITES=	https://gitlab.freedesktop.org/xdg/shared-mime-info/-/archive/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.bz2

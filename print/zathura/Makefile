@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/11/11 11:55:23 wiz Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/17 17:11:36 adam Exp $
 
 DISTNAME=	zathura-2026.02.22
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	print
 MASTER_SITES=	https://pwmt.org/projects/zathura/download/
 EXTRACT_SUFX=	.tar.xz

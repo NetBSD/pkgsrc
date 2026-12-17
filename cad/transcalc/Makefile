@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.75 2026/09/29 06:04:02 wiz Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/17 17:08:37 adam Exp $
 #
 
 DISTNAME=	transcalc-0.14
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	cad
 MASTER_SITES=	https://transcalc.sourceforge.net/
 #MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=transcalc/}

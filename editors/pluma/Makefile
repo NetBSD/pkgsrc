@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.82 2026/11/11 11:52:57 wiz Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/17 17:09:18 adam Exp $
 
 PYTHON_VERSIONS_INCOMPATIBLE=	27
 
-PKGREVISION= 27
+PKGREVISION= 28
 .include "../../meta-pkgs/mate/Makefile.common"
 
 DISTNAME=	pluma-${VERSION:R}.1

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.119 2026/11/11 11:52:30 wiz Exp $
+# $NetBSD: Makefile,v 1.120 2026/12/17 17:08:53 adam Exp $
 
 DISTNAME=	cppcheck-2.8
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=cppcheck/}
 EXTRACT_SUFX=	.tar.bz2

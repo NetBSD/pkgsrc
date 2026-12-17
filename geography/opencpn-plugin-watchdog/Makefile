@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.48 2026/11/11 11:53:37 wiz Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/17 17:09:56 adam Exp $
 #
 
 VERSION=	2.4.6
 DISTNAME=	watchdog_pi-${VERSION}
 PKGNAME=	opencpn-plugin-watchdog-${VERSION}
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	geography
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rgleason/}
 GITHUB_PROJECT=	watchdog_pi

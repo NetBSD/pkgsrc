@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.149 2026/11/11 11:55:41 wiz Exp $
+# $NetBSD: Makefile,v 1.150 2026/12/17 17:11:53 adam Exp $
 
 DISTNAME=	kfilemetadata-${KF5VER}
 PKGNAME=	${DISTNAME:S/-/5-/}
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	sysutils
 
 HOMEPAGE=	https://community.kde.org/Frameworks

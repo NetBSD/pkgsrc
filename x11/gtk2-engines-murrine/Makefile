@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.58 2026/09/29 06:08:15 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/17 17:12:29 adam Exp $
 
 DISTNAME=	murrine-0.98.2
 PKGNAME=	${DISTNAME:S/^/gtk2-engines-/}
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	x11 gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/murrine/0.98/}
 EXTRACT_SUFX=	.tar.xz

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.73 2026/09/29 06:03:58 wiz Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/17 17:08:34 adam Exp $
 
-PKGREVISION= 23
+PKGREVISION= 24
 .include "../../multimedia/xine-lib/Makefile.common"
 
 PKGNAME=	${XINE_PKGNAME:S/lib/pulse/}

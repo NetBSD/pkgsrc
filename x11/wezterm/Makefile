@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.17 2026/11/11 11:56:52 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/17 17:12:52 adam Exp $
 
 # VERSION must match the output of:
 # git -c "core.abbrev=8" show -s "--format=%cd-%h" "--date=format:%Y%m%d-%H%M%S"
 DISTNAME=	wezterm-20260117.154428
 VERSION=	${PKGVERSION_NOREV:S/./-/}-${GITHUB_TAG:C/(........).*/\1/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=wezterm/}
 GITHUB_TAG=	05343b387085842b434d267f91b6b0ec157e4331

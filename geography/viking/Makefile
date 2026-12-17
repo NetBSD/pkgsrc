@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.173 2026/12/07 00:23:40 gdt Exp $
+# $NetBSD: Makefile,v 1.174 2026/12/17 17:09:57 adam Exp $
 
 VERSION=		1.11
 DISTNAME=		viking-${VERSION}
-PKGREVISION=		11
+PKGREVISION=		12
 CATEGORIES=		geography
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=viking/}${VERSION}/
 EXTRACT_SUFX=		.tar.bz2

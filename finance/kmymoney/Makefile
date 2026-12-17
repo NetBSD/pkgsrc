@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.13 2026/11/11 11:53:09 wiz Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/17 17:09:30 adam Exp $
 
 DISTNAME=	kmymoney-5.2.1
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	finance
 MASTER_SITES=	${MASTER_SITE_KDE:=kmymoney/${PKGVERSION_NOREV}/}
 

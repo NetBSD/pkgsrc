@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.121 2026/11/11 11:56:28 wiz Exp $
+# $NetBSD: Makefile,v 1.122 2026/12/17 17:12:27 adam Exp $
 
 DISTNAME=	gnome-terminal-3.36.2
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gnome-terminal/${PKGVERSION_NOREV:R}/}
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	x11 gnome
 EXTRACT_SUFX=	.tar.xz
 

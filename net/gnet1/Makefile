@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.34 2026/09/29 06:06:59 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/17 17:11:18 adam Exp $
 #
 
 DISTNAME=		gnet-1.1.8
 PKGNAME=		gnet1-1.1.8
-PKGREVISION=		14
+PKGREVISION=		15
 CATEGORIES=		net
 MASTER_SITES=		#
 

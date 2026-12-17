@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.83 2026/09/29 06:08:42 wiz Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/17 17:12:52 adam Exp $
 
 DISTNAME=		wdm-1.28
-PKGREVISION=		36
+PKGREVISION=		37
 CATEGORIES=		x11 windowmaker
 #MASTER_SITES=		http://voins.program.ru/wdm/
 

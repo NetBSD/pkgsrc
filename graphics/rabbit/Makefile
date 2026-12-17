@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.85 2026/11/11 11:53:56 wiz Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/17 17:10:21 adam Exp $
 #
 
 DISTNAME=	rabbit-3.0.3
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	graphics
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

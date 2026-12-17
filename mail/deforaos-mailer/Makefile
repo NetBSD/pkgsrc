@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.65 2026/11/11 11:54:21 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/17 17:10:42 adam Exp $
 
 DISTNAME=	Mailer-0.2.0
 PKGNAME=	deforaos-mailer-0.2.0
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	mail
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Mailer/
 

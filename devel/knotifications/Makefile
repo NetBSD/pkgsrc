@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.94 2026/11/11 11:52:42 wiz Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/17 17:09:02 adam Exp $
 
 DISTNAME=	knotifications-${KF5VER}
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	devel
 
 HOMEPAGE=	https://community.kde.org/Frameworks

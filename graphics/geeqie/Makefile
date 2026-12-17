@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.182 2026/12/15 15:10:16 wiz Exp $
+# $NetBSD: Makefile,v 1.183 2026/12/17 17:10:04 adam Exp $
 
 DISTNAME=	geeqie-3.6
+PKGREVISION=	1
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=BestImageViewer/}
 EXTRACT_SUFX=	.tar.xz

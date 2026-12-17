@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.10 2026/11/11 11:53:39 wiz Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/17 17:09:58 adam Exp $
 
 DISTNAME=	SDL3_image-3.4.0
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	graphics devel
 MASTER_SITES=	http://www.libsdl.org/projects/SDL_image/release/
 

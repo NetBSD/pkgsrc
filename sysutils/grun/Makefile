@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/09/29 06:07:35 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/17 17:11:51 adam Exp $
 
 DISTNAME=	grun-0.9.3
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	misc
 MASTER_SITES=	http://grun.googlecode.com/files/
 

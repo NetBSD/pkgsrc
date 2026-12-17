@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.83 2026/11/11 11:56:49 wiz Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/17 17:12:49 adam Exp $
 
 DISTNAME=	qtx11extras-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtx11extras-${QTVERSION}
-PKGREVISION=	4
+PKGREVISION=	5
 
 BUILD_TARGET=		sub-src
 INSTALL_ENV+=		INSTALL_ROOT=${DESTDIR}

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.23 2026/11/25 14:42:05 wiz Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/17 17:09:23 adam Exp $
 
-PKGREVISION= 14
+PKGREVISION= 15
 .include "Makefile.common"
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

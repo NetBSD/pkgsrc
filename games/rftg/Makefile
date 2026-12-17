@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.64 2026/09/29 06:05:22 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:09:49 adam Exp $
 
 DISTNAME=	rftg-0.9.5
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=bnordli/}
 EXTRACT_SUFX=	.zip

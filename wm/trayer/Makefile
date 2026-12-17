@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/09/29 06:08:01 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/17 17:12:15 adam Exp $
 
 DISTNAME=	trayer-1.1.8
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	wm x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=sargon/}
 GITHUB_PROJECT=	trayer-srg

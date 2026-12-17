@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.33 2026/09/29 06:07:52 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/17 17:12:07 adam Exp $
 #
 
 DISTNAME=	sary-ruby-1.2.0
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/-ruby-/-/}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	textproc ruby
 MASTER_SITES=	http://sary.sourceforge.net/
 

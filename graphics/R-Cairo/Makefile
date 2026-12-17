@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.20 2026/09/29 06:05:31 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 17:09:57 adam Exp $
 
 R_PKGNAME=	Cairo
 R_PKGVER=	1.7-0
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	graphics
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

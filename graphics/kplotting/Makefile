@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.70 2026/11/11 11:53:49 wiz Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/17 17:10:11 adam Exp $
 
 DISTNAME=	kplotting-${KF5VER}
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://community.kde.org/Frameworks

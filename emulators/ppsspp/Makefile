@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/11/11 11:53:04 wiz Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/17 17:09:26 adam Exp $
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "Makefile.common"
 
 HOMEPAGE=	https://www.ppsspp.org/

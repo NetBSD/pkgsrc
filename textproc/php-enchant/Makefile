@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.20 2026/09/29 06:07:52 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 17:12:06 adam Exp $
 
 MODNAME=		enchant
-PKGREVISION=		8
+PKGREVISION=		9
 CATEGORIES+=		textproc
 COMMENT=		PHP extension for ENCHANT (spelling) support
 

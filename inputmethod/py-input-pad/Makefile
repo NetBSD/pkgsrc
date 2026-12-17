@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.90 2026/11/11 11:54:09 wiz Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/17 17:10:34 adam Exp $
 
 .include "../../inputmethod/input-pad/Makefile.common"
 
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	49
+PKGREVISION=	50
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Python wrapper for Input Pad

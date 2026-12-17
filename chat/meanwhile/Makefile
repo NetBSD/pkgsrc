@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.21 2026/09/29 06:04:05 wiz Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/17 17:08:40 adam Exp $
 #
 
 DISTNAME=	meanwhile-1.0.2
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=meanwhile/}
 

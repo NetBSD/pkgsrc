@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.85 2026/11/11 11:55:37 wiz Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/17 17:11:47 adam Exp $
 #
 
 DISTNAME=	conky-1.9.0
-PKGREVISION=	77
+PKGREVISION=	78
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=conky/}
 EXTRACT_SUFX=	.tar.bz2

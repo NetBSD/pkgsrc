@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.73 2026/11/11 11:55:01 wiz Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/17 17:11:20 adam Exp $
 
 DISTNAME=	gupnp-igd-1.6.0
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	net devel
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gupnp-igd/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

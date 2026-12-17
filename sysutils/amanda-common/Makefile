@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.95 2026/09/29 06:07:28 wiz Exp $
+# $NetBSD: Makefile,v 1.96 2026/12/17 17:11:45 adam Exp $
 
 PKGNAME=		amanda-common-${AMANDA_VERSION}
-PKGREVISION=		18
+PKGREVISION=		19
 
 COMMENT=		Common libraries and binaries for Amanda
 

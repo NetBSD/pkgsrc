@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.14 2026/11/11 11:52:52 wiz Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/17 17:09:13 adam Exp $
 
 DISTNAME=	smooth-0.9.10
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=smooth/}
 

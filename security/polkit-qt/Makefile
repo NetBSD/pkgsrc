@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.49 2026/09/29 06:07:25 wiz Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/17 17:11:42 adam Exp $
 
 DISTNAME=	polkit-qt-1-0.112.0
 PKGNAME=	${DISTNAME:S/-qt-1-/-qt-/}
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_KDE:=apps/KDE4.x/admin/}
 EXTRACT_SUFX=	.tar.bz2

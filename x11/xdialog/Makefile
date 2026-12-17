@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.72 2026/09/29 06:08:43 wiz Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/17 17:12:53 adam Exp $
 #
 
 DISTNAME=		Xdialog-2.3.1
 PKGNAME=		${DISTNAME:S/^X/x/}
-PKGREVISION=		49
+PKGREVISION=		50
 CATEGORIES=		x11 misc
 MASTER_SITES=		http://xdialog.free.fr/
 EXTRACT_SUFX=		.tar.bz2

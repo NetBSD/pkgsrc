@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.13 2026/11/11 11:53:14 wiz Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/17 17:09:35 adam Exp $
 
 DISTNAME=	cosmosmash-1.5.0
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	games
 MASTER_SITES=	http://gvlsywt.cluster051.hosting.ovh.net/dev/
 

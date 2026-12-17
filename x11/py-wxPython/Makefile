@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.29 2026/11/11 11:56:44 wiz Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/17 17:12:44 adam Exp $
 
 DISTNAME=	wxpython-4.2.5
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/wxp/wxP/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	x11 python
 MASTER_SITES=	${MASTER_SITE_PYPI:=w/wxPython/}
 

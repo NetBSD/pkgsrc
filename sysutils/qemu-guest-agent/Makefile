@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/12/14 15:32:45 wiz Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/17 17:11:57 adam Exp $
 
+PKGREVISION= 1
 .include "../../emulators/qemu/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/qemu/qemu-guest-agent/}

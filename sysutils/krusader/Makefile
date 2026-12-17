@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.112 2026/11/11 11:55:41 wiz Exp $
+# $NetBSD: Makefile,v 1.113 2026/12/17 17:11:53 adam Exp $
 
 DISTNAME=	krusader-2.9.0
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_KDE:=krusader/${PKGVERSION_NOREV}/}
 LICENSE=	gnu-gpl-v2

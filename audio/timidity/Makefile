@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.139 2026/09/29 06:03:58 wiz Exp $
+# $NetBSD: Makefile,v 1.140 2026/12/17 17:08:33 adam Exp $
 
 DISTNAME=	TiMidity++-2.15.0
 PKGNAME=	${DISTNAME:S/TiMidity++/timidity/}
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=timidity/}
 EXTRACT_SUFX=	.tar.xz

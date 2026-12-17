@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.76 2026/11/11 11:56:26 wiz Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/17 17:12:25 adam Exp $
 
 DISTNAME=	Integration-0.1.1
 PKGNAME=	deforaos-integration-0.1.1
-PKGREVISION=	47
+PKGREVISION=	48
 CATEGORIES=	x11
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Integration/
 

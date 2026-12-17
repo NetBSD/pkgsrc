@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.66 2026/10/18 12:17:58 wiz Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/17 17:11:42 adam Exp $
 
 DISTNAME=	polkit-128
+PKGREVISION=	1
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=polkit-org/}
 

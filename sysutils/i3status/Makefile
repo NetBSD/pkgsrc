@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/09/29 06:07:36 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/17 17:11:52 adam Exp $
 
 DISTNAME=	i3status-2.15
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	sysutils
 MASTER_SITES=	https://i3wm.org/i3status/
 EXTRACT_SUFX=	.tar.xz

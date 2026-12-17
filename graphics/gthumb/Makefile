@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.141 2026/11/11 11:53:45 wiz Exp $
+# $NetBSD: Makefile,v 1.142 2026/12/17 17:10:08 adam Exp $
 
 DISTNAME=	gthumb-3.12.2
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gthumb/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

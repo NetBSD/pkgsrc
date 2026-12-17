@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.101 2026/11/11 11:54:45 wiz Exp $
+# $NetBSD: Makefile,v 1.102 2026/12/17 17:11:03 adam Exp $
 
 DISTNAME=	audiocd-kio-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	multimedia
 
 HOMEPAGE=	https://kde.org/applications/multimedia/

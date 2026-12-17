@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.66 2026/11/25 14:42:20 wiz Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/17 17:12:29 adam Exp $
 
 DISTNAME=	gtkglarea-2.1.0
 PKGNAME=	${DISTNAME:S/gtkglarea/gtkglarea2/}
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gtkglarea/2.1/}
 EXTRACT_SUFX=	.tar.xz

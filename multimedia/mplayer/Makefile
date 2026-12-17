@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.124 2026/11/25 14:42:16 wiz Exp $
+# $NetBSD: Makefile,v 1.125 2026/12/17 17:11:11 adam Exp $
 
 PKGNAME=	mplayer-${MPLAYER_VERSION}
-PKGREVISION=	4
+PKGREVISION=	5
 
 COMMENT=	Fast, cross-platform movie player
 

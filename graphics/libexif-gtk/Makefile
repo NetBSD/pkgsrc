@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.80 2026/09/29 06:05:48 wiz Exp $
+# $NetBSD: Makefile,v 1.81 2026/12/17 17:10:12 adam Exp $
 
 DISTNAME=	libexif-gtk-0.5.0
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=libexif/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

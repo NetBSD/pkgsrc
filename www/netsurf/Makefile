@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.137 2026/11/11 11:56:19 wiz Exp $
+# $NetBSD: Makefile,v 1.138 2026/12/17 17:12:21 adam Exp $
 
 DISTNAME=	netsurf-all-3.11
 PKGNAME=	${DISTNAME:S/-all//}
-PKGREVISION=	43
+PKGREVISION=	44
 CATEGORIES=	www
 MASTER_SITES=	https://download.netsurf-browser.org/netsurf/releases/source-full/
 

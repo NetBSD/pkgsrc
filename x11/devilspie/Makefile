@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.107 2026/11/11 11:56:26 wiz Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/17 17:12:26 adam Exp $
 
 DISTNAME=		devilspie-0.22
-PKGREVISION=		65
+PKGREVISION=		66
 CATEGORIES=		x11
 MASTER_SITES=		http://www.burtonini.com/computing/
 

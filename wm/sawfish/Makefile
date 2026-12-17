@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.123 2026/10/19 23:16:21 gutteridge Exp $
+# $NetBSD: Makefile,v 1.124 2026/12/17 17:12:15 adam Exp $
 
 DISTNAME=	sawfish_1.13.0
 PKGNAME=	${DISTNAME:S/_/-/}
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	wm x11
 MASTER_SITES=	https://www.aydogan.net/distfiles/wm/
 EXTRACT_SUFX=	.tar.xz

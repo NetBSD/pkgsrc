@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/11/11 11:53:56 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:10:20 adam Exp $
 
 DISTNAME=	qtlottie-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtlottie-${QTVERSION}
-PKGREVISION=	2
+PKGREVISION=	3
 COMMENT=	Qt6 module for lottie animations
 CATEGORIES=	graphics
 LICENSE=	gnu-gpl-v3

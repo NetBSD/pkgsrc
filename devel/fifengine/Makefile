@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.46 2026/11/25 14:42:03 wiz Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/17 17:08:55 adam Exp $
 
 DISTNAME=	fifengine-0.4.2
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fifengine/}
 

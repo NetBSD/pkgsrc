@@ -1,5 +1,6 @@
-# $NetBSD: Makefile,v 1.165 2026/10/01 06:45:20 adam Exp $
+# $NetBSD: Makefile,v 1.166 2026/12/17 17:09:31 adam Exp $
 
+PKGREVISION= 1
 .include "Makefile.common"
 
 COMMENT=	OpenType text shaping engine

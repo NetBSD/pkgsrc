@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.66 2026/11/11 11:56:37 wiz Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/17 17:12:37 adam Exp $
 
 DISTNAME=	libxklavier-5.4
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	x11
 MASTER_SITES=	http://pkgs.fedoraproject.org/repo/pkgs/libxklavier/libxklavier-5.4.tar.bz2/13af74dcb6011ecedf1e3ed122bd31fa/
 EXTRACT_SUFX=	.tar.bz2

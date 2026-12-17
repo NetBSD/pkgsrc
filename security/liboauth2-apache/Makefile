@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/11/25 17:16:33 wiz Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/17 17:11:40 adam Exp $
 
-PKGREVISION= 4
+PKGREVISION= 5
 .include "../../security/liboauth2/Makefile.common"
 
 PKGNAME=		${DISTNAME:S/-/-apache-/}

@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.107 2026/12/11 16:51:14 gdt Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/17 17:09:56 adam Exp $
 
 PYTHON_VERSIONS_INCOMPATIBLE=	311
 
+PKGREVISION= 1
 .include "../../geography/gdal-lib/Makefile.common"
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 #PKGREVISION=	0

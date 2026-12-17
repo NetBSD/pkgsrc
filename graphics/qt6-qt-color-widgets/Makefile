@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2026/11/11 11:53:55 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:10:19 adam Exp $
 
 DISTNAME=	Qt-Color-Widgets-3.0.0
 PKGNAME=	${DISTNAME:S/Qt-Color-Widgets/qt6-qt-color-widgets/}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITLAB:=mattbas/}
 GITLAB_PROJECT=	Qt-Color-Widgets

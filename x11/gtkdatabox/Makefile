@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.38 2026/11/11 11:56:29 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/17 17:12:29 adam Exp $
 
 DISTNAME=	gtkdatabox-1.0.0
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gtkdatabox/}
 

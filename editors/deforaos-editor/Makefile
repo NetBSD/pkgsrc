@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.50 2026/11/11 11:52:55 wiz Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/17 17:09:15 adam Exp $
 #
 
 DISTNAME=	Editor-0.4.1
 PKGNAME=	deforaos-editor-0.4.1
-PKGREVISION=	24
+PKGREVISION=	25
 CATEGORIES=	editors
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Editor/
 

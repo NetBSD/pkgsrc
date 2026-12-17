@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.22 2026/11/11 11:54:27 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:10:47 adam Exp $
 
 DISTNAME=	trojita-0.7
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=trojita/}
 EXTRACT_SUFX=	.tar.xz

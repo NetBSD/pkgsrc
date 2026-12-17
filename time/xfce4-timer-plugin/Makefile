@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.69 2026/11/11 11:56:05 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:12:11 adam Exp $
 
-PKGREVISION= 9
+PKGREVISION= 10
 .include "../../meta-pkgs/xfce4/Makefile.common"
 
 DISTNAME=	xfce4-timer-plugin-1.7.3

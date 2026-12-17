@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.61 2026/11/11 11:55:30 wiz Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/17 17:11:41 adam Exp $
 
 DISTNAME=	opensc-0.27.1
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=OpenSC/}
 GITHUB_PROJECT=	OpenSC

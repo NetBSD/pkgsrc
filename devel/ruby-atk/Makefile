@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.15 2026/11/29 12:15:53 tsutsui Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/17 17:09:12 adam Exp $
 
 DISTNAME=		atk-${VERSION}
 COMMENT=		Ruby binding of ATK-1.0.x or later
+PKGREVISION=		1
 CATEGORIES=		devel
 
 MAINTAINER=		tsutsui@NetBSD.org

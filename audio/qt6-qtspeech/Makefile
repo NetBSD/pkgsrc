@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.43 2026/11/11 11:51:53 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/17 17:08:31 adam Exp $
 
 DISTNAME=	qtspeech-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtspeech-${QTVERSION}
-PKGREVISION=	2
+PKGREVISION=	3
 COMMENT=	Qt6 module for text to speech
 CATEGORIES=	audio
 LICENSE=	gnu-gpl-v3

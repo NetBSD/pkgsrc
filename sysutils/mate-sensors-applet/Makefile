@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.46 2026/11/11 11:55:43 wiz Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/17 17:11:55 adam Exp $
 
-PKGREVISION= 19
+PKGREVISION= 20
 .include "../../meta-pkgs/mate/Makefile.common"
 
 DISTNAME=	mate-sensors-applet-${VERSION:R}.0

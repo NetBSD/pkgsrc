@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.202 2026/11/11 11:52:56 wiz Exp $
+# $NetBSD: Makefile,v 1.203 2026/12/17 17:09:16 adam Exp $
 
 DISTNAME=	gedit-3.36.2
-PKGREVISION=	43
+PKGREVISION=	44
 CATEGORIES=	editors gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gedit/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz
@@ -17,8 +17,7 @@ DEPENDS+=	${PYPKGPREFIX}-gobject3-[0-9]*:../../devel/py-gobject3
 
 PREV_PKGPATH=	editors/gedit3
 
-USE_TOOLS+=			gettext msgfmt perl pkg-config
-USE_TOOLS+=			itstool
+USE_TOOLS+=	gettext itstool msgfmt perl pkg-config
 
 PY_PATCHPLIST=			yes
 REPLACE_PYTHON+=		plugins/externaltools/data/send-to-fpaste.tool.in

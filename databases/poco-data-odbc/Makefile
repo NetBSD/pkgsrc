@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.17 2026/09/29 06:04:15 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/17 17:08:49 adam Exp $
 
 PKGNAME=	poco-data-odbc-${POCO_VERSION}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	databases
 
 COMMENT=	POCO C++ ODBC RDBMS Accessor libraries

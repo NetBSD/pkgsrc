@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/09/29 06:05:06 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/17 17:09:35 adam Exp $
 
 DISTNAME=	corewars-0.9.13
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=corewars/}
 

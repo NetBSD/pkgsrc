@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.38 2026/11/11 11:55:48 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/17 17:11:58 adam Exp $
 
 DISTNAME=	spice-gtk-0.42
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	sysutils
 MASTER_SITES=	https://www.spice-space.org/download/gtk/
 EXTRACT_SUFX=	.tar.xz

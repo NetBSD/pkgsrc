@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.64 2026/09/29 06:04:52 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:09:22 adam Exp $
 
 DISTNAME=	e-uae-0.8.29-WIP4
 PKGNAME=	e-uae-0.8.28.99.4
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	emulators
 MASTER_SITES=	http://www.rcdrummond.net/uae/${DISTNAME}/
 EXTRACT_SUFX=	.tar.bz2

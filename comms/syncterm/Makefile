@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.24 2026/11/28 18:19:04 vins Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/17 17:08:45 adam Exp $
 
 DISTNAME=	syncterm-1.9-src
 PKGNAME=	${DISTNAME:S/-src//}
+PKGREVISION=	1
 CATEGORIES=	comms
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=syncterm/}
 EXTRACT_SUFX=	.tgz

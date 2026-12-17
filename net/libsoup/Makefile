@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.91 2026/11/11 11:55:05 wiz Exp $
+# $NetBSD: Makefile,v 1.92 2026/12/17 17:11:23 adam Exp $
 
 DISTNAME=	libsoup-2.74.3
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	net gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libsoup/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

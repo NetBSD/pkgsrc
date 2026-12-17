@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.22 2026/11/10 22:07:02 gutteridge Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:09:07 adam Exp $
 
 DISTNAME=	lgi-${VERSION}
 PKGNAME=	${LUA_PKGPREFIX}-gi-${VERSION}
-PKGREVISION=	10
+PKGREVISION=	11
 VERSION=	0.9.2
 CATEGORIES=	devel lua
 MASTER_SITES=	${MASTER_SITE_GITHUB:=pavouk/}

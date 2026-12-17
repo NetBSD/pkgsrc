@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.66 2026/09/29 06:04:19 wiz Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/17 17:08:53 adam Exp $
 
 DISTNAME=		blib-1.0.2
-PKGREVISION=		55
+PKGREVISION=		56
 CATEGORIES=		devel graphics
 MASTER_SITES=		http://sven.gimp.org/blinkenlights/old/
 

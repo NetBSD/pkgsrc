@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.166 2026/11/11 11:53:46 wiz Exp $
+# $NetBSD: Makefile,v 1.167 2026/12/17 17:10:08 adam Exp $
 
 DISTNAME=	gwenview-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://kde.org/applications/graphics/org.kde.gwenview/

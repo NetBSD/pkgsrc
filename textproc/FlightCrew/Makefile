@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.86 2026/09/29 06:07:47 wiz Exp $
+# $NetBSD: Makefile,v 1.87 2026/12/17 17:12:02 adam Exp $
 
 DISTNAME=	FlightCrew-0.7.2-Code
 PKGNAME=	${DISTNAME:S/-Code//}
-PKGREVISION=	67
+PKGREVISION=	68
 CATEGORIES=	textproc
 MASTER_SITES=	http://flightcrew.googlecode.com/files/
 EXTRACT_SUFX=	.zip

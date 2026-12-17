@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.141 2026/11/11 11:54:44 wiz Exp $
+# $NetBSD: Makefile,v 1.142 2026/12/17 17:11:03 adam Exp $
 
 DISTNAME=		yelp-49.2
-PKGREVISION=		2
+PKGREVISION=		3
 CATEGORIES=		misc gnome
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/yelp/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=		.tar.xz

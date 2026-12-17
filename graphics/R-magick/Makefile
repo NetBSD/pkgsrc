@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.33 2026/11/11 11:53:39 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/17 17:09:57 adam Exp $
 
 R_PKGNAME=	magick
 R_PKGVER=	2.8.5
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	graphics
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

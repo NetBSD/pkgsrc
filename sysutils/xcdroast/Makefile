@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.107 2026/09/29 06:07:44 wiz Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/17 17:12:00 adam Exp $
 
 DISTNAME=	xcdroast-1.18
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=xcdroast/}
 

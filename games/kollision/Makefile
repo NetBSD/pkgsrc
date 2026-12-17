@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/11/11 11:53:23 wiz Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/17 17:09:43 adam Exp $
 
 DISTNAME=	kollision-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	games
 
 HOMEPAGE=	https://kde.org/applications/games/kollision/

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.46 2026/11/11 11:54:06 wiz Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/17 17:10:31 adam Exp $
 
 DISTNAME=	ibus-libpinyin-1.15.8
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	inputmethod chinese
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libpinyin/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.39 2026/11/25 14:42:04 wiz Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/17 17:09:21 adam Exp $
 
 DISTNAME=	cannonball-0.34
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=djyt/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

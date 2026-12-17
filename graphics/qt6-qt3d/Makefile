@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.48 2026/11/25 14:42:14 wiz Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/17 17:10:20 adam Exp $
 
 DISTNAME=	qt3d-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qt3d-${QTVERSION}
-PKGREVISION=	2
+PKGREVISION=	3
 COMMENT=	Qt6 3d
 CATEGORIES=	graphics
 LICENSE=	gnu-lgpl-v3 OR gnu-gpl-v2 OR gnu-gpl-v3

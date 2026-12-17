@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.74 2026/11/11 11:53:35 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/17 17:09:55 adam Exp $
 
 DISTNAME=	libchamplain-0.12.20
 PKGNAME=	${DISTNAME:S/ain/ain012/}
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	geography
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libchamplain/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

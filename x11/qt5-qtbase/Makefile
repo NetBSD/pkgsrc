@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.174 2026/12/05 21:36:14 wiz Exp $
+# $NetBSD: Makefile,v 1.175 2026/12/17 17:12:46 adam Exp $
 
 DISTNAME=	qtbase-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtbase-${QTVERSION}
-PKGREVISION=	5
+PKGREVISION=	6
 COMMENT=	C++ X GUI toolkit
 
 .include "../../x11/qt5-qtbase/Makefile.common"

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/11/11 11:55:53 wiz Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/17 17:12:03 adam Exp $
 
 DISTNAME=	gdome2-0.8.1
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	devel
 MASTER_SITES=	http://gdome2.cs.unibo.it/tarball/
 

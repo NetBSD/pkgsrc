@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.115 2026/11/11 11:53:12 wiz Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/17 17:09:33 adam Exp $
 
 DISTNAME=	asc-2.6.1.0
-PKGREVISION=	45
+PKGREVISION=	46
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=asc-hq/}
 EXTRACT_SUFX=	.tar.bz2

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.54 2026/11/11 11:53:29 wiz Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/17 17:09:49 adam Exp $
 
 DISTNAME=	renpy-8.5.3-source
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/-source//}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	games
 MASTER_SITES=	https://www.renpy.org/dl/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.bz2

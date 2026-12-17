@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.24 2026/11/11 11:55:45 wiz Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/17 17:11:58 adam Exp $
 
 DISTNAME=	recoll-1.40.3
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	sysutils
 MASTER_SITES=	https://www.recoll.org/
 

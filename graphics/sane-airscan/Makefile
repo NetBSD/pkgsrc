@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.36 2026/11/11 11:53:57 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:10:22 adam Exp $
 
 GITHUB_PROJECT=	sane-airscan
 GITHUB_TAG=	${PKGVERSION_NOREV}
 DISTNAME=	sane-airscan-0.99.36
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=alexpevzner/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/11/11 11:56:09 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/17 17:12:14 adam Exp $
 
 DISTNAME=	mutter-40.2
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	wm gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

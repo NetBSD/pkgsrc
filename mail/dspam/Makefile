@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.130 2026/11/11 11:54:22 wiz Exp $
+# $NetBSD: Makefile,v 1.131 2026/12/17 17:10:43 adam Exp $
 
 DISTNAME=	dspam-3.10.2
-PKGREVISION=	51
+PKGREVISION=	52
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=dspam/}
 

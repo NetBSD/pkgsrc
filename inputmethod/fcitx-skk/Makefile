@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.37 2026/11/11 11:54:03 wiz Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/17 17:10:29 adam Exp $
 
 DISTNAME=	fcitx-skk-0.1.4
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	inputmethod
 MASTER_SITES=	https://download.fcitx-im.org/fcitx-skk/
 EXTRACT_SUFX=	.tar.xz

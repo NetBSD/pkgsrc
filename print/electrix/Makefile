@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.124 2026/11/11 11:55:18 wiz Exp $
+# $NetBSD: Makefile,v 1.125 2026/12/17 17:11:31 adam Exp $
 
 DISTNAME=	electrix-0.2.0
-PKGREVISION=	118
+PKGREVISION=	119
 CATEGORIES=	print
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=electrix/}
 EXTRACT_SUFX=	.tar.bz2

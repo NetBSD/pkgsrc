@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.26 2026/11/11 11:54:31 wiz Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/17 17:10:50 adam Exp $
 
 DISTNAME=	wxMathPlot_0.2.0
 PKGNAME=	wxmathplot-0.2.0
-PKGREVISION=	24
+PKGREVISION=	25
 CATEGORIES=	math
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=wxmathplot/}
 EXTRACT_SUFX=	.zip

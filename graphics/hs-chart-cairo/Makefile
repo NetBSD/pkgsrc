@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2026/11/13 14:39:29 pho Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/17 17:10:09 adam Exp $
 
 DISTNAME=	Chart-cairo-1.9.4.1
 PKGNAME=	hs-${DISTNAME:tl}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	graphics
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

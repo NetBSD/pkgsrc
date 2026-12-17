@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/11/11 11:53:49 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/17 17:10:11 adam Exp $
 
 DISTNAME=	kimageformats-${KF5VER}
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://community.kde.org/Frameworks

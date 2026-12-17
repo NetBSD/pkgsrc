@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.20 2026/11/11 11:56:34 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 17:12:34 adam Exp $
 
 DISTNAME=	kirigami-addons-1.10.0
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_KDE:=kirigami-addons/}
 

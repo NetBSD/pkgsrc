@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.62 2026/11/11 11:56:24 wiz Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/17 17:12:23 adam Exp $
 
 DISTNAME=	uhttpmock-0.11.0
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	www devel
 MASTER_SITES=	https://tecnocode.co.uk/downloads/uhttpmock/
 EXTRACT_SUFX=	.tar.xz

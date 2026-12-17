@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.83 2026/11/11 11:52:42 wiz Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/17 17:09:03 adam Exp $
 
 DISTNAME=	kparts-${KF5VER}
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	devel
 
 HOMEPAGE=	https://community.kde.org/Frameworks

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.33 2026/09/29 06:08:25 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/17 17:12:37 adam Exp $
 
-PKGREVISION= 30
+PKGREVISION= 31
 .include "../../x11/keybinder/Makefile.common"
 
 PKGNAME=	${LUA_PKGPREFIX}-${DISTNAME}

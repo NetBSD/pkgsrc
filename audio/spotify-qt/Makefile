@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.50 2026/11/11 11:51:54 wiz Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/17 17:08:32 adam Exp $
 
 DISTNAME=	spotify-qt-4.0.4
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kraxarn/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.241 2026/11/11 11:53:53 wiz Exp $
+# $NetBSD: Makefile,v 1.242 2026/12/17 17:10:16 adam Exp $
 
-PKGREVISION= 11
+PKGREVISION= 12
 .include "../../graphics/ImageMagick/Makefile.common"
 
 PKGNAME=	p5-PerlMagick-${DISTVERSION}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.78 2026/11/11 11:54:05 wiz Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/17 17:10:31 adam Exp $
 #
 
 DISTNAME=	ibus-input-pad-1.4.2
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	inputmethod
 MASTER_SITES=	http://input-pad.googlecode.com/files/
 

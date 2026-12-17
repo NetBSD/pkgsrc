@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.76 2026/11/11 11:53:25 wiz Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/17 17:09:45 adam Exp $
 
 DISTNAME=	libkmahjongg-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	games
 
 HOMEPAGE=	https://www.kde.org/applications/games/

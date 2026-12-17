@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.64 2026/11/11 11:55:32 wiz Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/17 17:11:43 adam Exp $
 
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	6
+PKGREVISION=	7
 COMMENT=	Liberty Alliance Single Sign On binding for Python
 
 CONFIGURE_ARGS+=	--disable-php5

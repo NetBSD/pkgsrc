@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.99 2026/11/11 11:52:33 wiz Exp $
+# $NetBSD: Makefile,v 1.100 2026/12/17 17:08:55 adam Exp $
 
 DISTNAME=	geany-2.1
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	devel editors
 MASTER_SITES=	https://download.geany.org/
 EXTRACT_SUFX=	.tar.bz2

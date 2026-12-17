@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.129 2026/11/11 11:55:38 wiz Exp $
+# $NetBSD: Makefile,v 1.130 2026/12/17 17:11:49 adam Exp $
 
 DISTNAME=	filelight-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	sysutils
 
 HOMEPAGE=	https://kde.org/applications/utilities/org.kde.filelight/

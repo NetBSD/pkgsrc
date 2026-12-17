@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.69 2026/11/11 11:53:09 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/17 17:09:30 adam Exp $
 
 DISTNAME=	LibOFX%200.10.9
 PKGNAME=	${DISTNAME:S/LibOFX%20/libofx-/}
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	finance devel
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libofx/}
 

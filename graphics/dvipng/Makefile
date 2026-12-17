@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.46 2026/09/29 06:05:36 wiz Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/17 17:10:02 adam Exp $
 
 DISTNAME=	dvipng-1.15
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=dvipng/}
 MASTER_SITES+=	https://download.savannah.gnu.org/releases/dvipng/

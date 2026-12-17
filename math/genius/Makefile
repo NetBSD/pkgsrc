@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.117 2026/11/11 11:54:29 wiz Exp $
+# $NetBSD: Makefile,v 1.118 2026/12/17 17:10:49 adam Exp $
 
 DISTNAME=		genius-1.0.27
-PKGREVISION=		23
+PKGREVISION=		24
 CATEGORIES=		math
 MASTER_SITES=		http://ftp.5z.com/pub/genius/
 MASTER_SITES+=		${MASTER_SITE_GNOME:=sources/genius/1.0/}

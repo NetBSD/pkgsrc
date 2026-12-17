@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.51 2026/11/11 11:55:39 wiz Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/17 17:11:50 adam Exp $
 #
 
 DISTNAME=	gfm-1.06
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=tilp/}
 EXTRACT_SUFX=	.tar.bz2

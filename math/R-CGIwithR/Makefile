@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.62 2026/11/11 11:54:27 wiz Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/17 17:10:48 adam Exp $
 
 R_PKGNAME=	CGIwithR
 R_PKGVER=	0.73-0
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	math
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

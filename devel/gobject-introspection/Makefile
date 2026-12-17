@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.106 2026/10/13 13:22:54 gdt Exp $
+# $NetBSD: Makefile,v 1.107 2026/12/17 17:08:56 adam Exp $
 
 DISTNAME=	gobject-introspection-1.86.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gobject-introspection/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

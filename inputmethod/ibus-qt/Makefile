@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.88 2026/11/11 11:54:06 wiz Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/17 17:10:32 adam Exp $
 
 DISTNAME=	ibus-qt-1.3.3-Source
 PKGNAME=	${DISTNAME:S/-Source//}
-PKGREVISION=	42
+PKGREVISION=	43
 CATEGORIES=	inputmethod
 MASTER_SITES=	https://github.com/ibus/ibus-qt/releases/download/${PKGVERSION_NOREV}/
 

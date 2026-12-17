@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.70 2026/09/29 06:07:38 wiz Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/17 17:11:53 adam Exp $
 
 DISTNAME=		libgtop-2.28.4
-PKGREVISION=		25
+PKGREVISION=		26
 CATEGORIES=		sysutils gnome
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/libgtop/2.28/}
 EXTRACT_SUFX=		.tar.bz2

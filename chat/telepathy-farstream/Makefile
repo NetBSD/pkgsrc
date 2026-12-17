@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.11 2026/09/29 06:04:07 wiz Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/17 17:08:41 adam Exp $
 
 DISTNAME=	telepathy-farstream-0.6.2
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	chat
 MASTER_SITES=	https://telepathy.freedesktop.org/releases/telepathy-farstream/
 

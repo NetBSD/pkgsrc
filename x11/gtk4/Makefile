@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.82 2026/11/24 10:26:12 adam Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/17 17:12:29 adam Exp $
 
 DISTNAME=	gtk-4.24.2
 PKGNAME=	${DISTNAME:S/gtk/gtk4/}
+PKGREVISION=	1
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gtk/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

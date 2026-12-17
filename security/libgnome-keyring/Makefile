@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.24 2026/09/29 06:07:23 wiz Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/17 17:11:40 adam Exp $
 
 DISTNAME=	libgnome-keyring-3.12.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	security gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libgnome-keyring/3.12/}
 EXTRACT_SUFX=	.tar.xz

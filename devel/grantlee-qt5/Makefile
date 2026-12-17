@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.71 2026/11/11 11:52:34 wiz Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/17 17:08:57 adam Exp $
 
 DISTNAME=	grantlee-5.3.1
 PKGNAME=	${DISTNAME:S/-/-qt5-/}
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=steveire/}
 GITHUB_PROJECT=	grantlee

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.47 2026/11/11 11:51:58 wiz Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/17 17:08:37 adam Exp $
 #
 #
 # Both of these hashes need to be updated when the solvespace version
@@ -15,7 +15,7 @@ LIBDXF_HASH=		0b7b7b709d9299565db603f878214656ef5e9ddf
 SOLVESPACE_HASH=	70bde63cb32a7f049fa56cbdf924e2695fcb2916
 
 DISTNAME=		solvespace-3.1
-PKGREVISION=		10
+PKGREVISION=		11
 CATEGORIES=		cad
 MASTER_SITES=		${MASTER_SITE_GITHUB:=solvespace/solvespace/archive/}
 DIST_SUBDIR=		${PKGNAME_NOREV}

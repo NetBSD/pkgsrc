@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.36 2026/11/11 11:55:24 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/17 17:11:37 adam Exp $
 
 PKGNAME=	${DISTNAME:S/crudesaml-/cy2-saml-/}
-PKGREVISION=	23
+PKGREVISION=	24
 COMMENT=	Crude SAML assertion validator for bridging WebSSO and SASL
 
 PLUGINDIR=	${PREFIX}/lib/sasl2

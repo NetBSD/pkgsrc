@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.114 2026/11/11 11:54:35 wiz Exp $
+# $NetBSD: Makefile,v 1.115 2026/12/17 17:10:55 adam Exp $
 
 DISTNAME=	kdeartwork-15.08.3
 PKGNAME=	${DISTNAME:S/-1/4-1/}
-PKGREVISION=	62
+PKGREVISION=	63
 CATEGORIES=	misc
 COMMENT=	Artwork for the KDE integrated X11 desktop
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/15.08.3/src/}

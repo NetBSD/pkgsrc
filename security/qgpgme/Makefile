@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.52 2026/11/11 11:55:32 wiz Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/17 17:11:44 adam Exp $
 
 DISTNAME=	qgpgme-2.0.0
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	security
 MASTER_SITES=	https://www.gnupg.org/ftp/gcrypt/qgpgme/
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/11/11 11:56:04 wiz Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/17 17:12:10 adam Exp $
 
 DISTNAME=	kholidays-${KF6VER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	time
 
 HOMEPAGE=	https://community.kde.org/Frameworks

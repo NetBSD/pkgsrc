@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.54 2026/09/29 06:07:47 wiz Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/17 17:12:03 adam Exp $
 
 DISTNAME=	aiksaurus-1.2.1
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=aiksaurus/}
 

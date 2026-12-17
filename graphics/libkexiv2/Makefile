@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.120 2026/11/11 11:53:50 wiz Exp $
+# $NetBSD: Makefile,v 1.121 2026/12/17 17:10:13 adam Exp $
 
 DISTNAME=	libkexiv2-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://kde.org/applications/graphics/

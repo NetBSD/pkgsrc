@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.82 2026/11/11 11:55:14 wiz Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/17 17:11:28 adam Exp $
 
-PKGREVISION= 9
+PKGREVISION= 10
 .include "../../meta-pkgs/xfce4/Makefile.common"
 
 DISTNAME=	xfce4-wavelan-plugin-0.6.4

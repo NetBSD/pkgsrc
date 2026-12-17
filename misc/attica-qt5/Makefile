@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.60 2026/11/11 11:54:32 wiz Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/17 17:10:51 adam Exp $
 
 DISTNAME=	attica-${KF5VER}
 PKGNAME=	${DISTNAME:S/-/-qt5-/}
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	misc
 
 HOMEPAGE=	https://community.kde.org/Frameworks

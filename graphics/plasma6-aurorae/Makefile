@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.13 2026/11/11 11:53:54 wiz Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/17 17:10:17 adam Exp $
 
 DISTNAME=	aurorae-${PLASMAVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://kde.org/plasma-desktop/

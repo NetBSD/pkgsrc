@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.54 2026/11/11 11:52:30 wiz Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/17 17:08:54 adam Exp $
 
 DISTNAME=	Coder-0.3.0
 PKGNAME=	deforaos-coder-0.3.0
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	devel
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Coder/
 

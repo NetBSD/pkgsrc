@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.20 2026/11/11 11:56:50 wiz Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/17 17:12:49 adam Exp $
 
 DISTNAME=	qttranslations-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qttranslations-${QTVERSION}
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	x11
 COMMENT=	Qt6 translations
 LICENSE=	modified-bsd AND gnu-gpl-v3

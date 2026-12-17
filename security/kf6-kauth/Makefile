@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.21 2026/11/11 11:55:27 wiz Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/17 17:11:39 adam Exp $
 
 DISTNAME=	kauth-${KF6VER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	security
 
 HOMEPAGE=	https://community.kde.org/Frameworks

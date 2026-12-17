@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.103 2026/11/11 11:54:38 wiz Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/17 17:10:57 adam Exp $
 
 DISTNAME=	kmousetool-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/utilities/kmousetool/

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.155 2026/12/09 10:49:59 nia Exp $
+# $NetBSD: Makefile,v 1.156 2026/12/17 17:10:39 adam Exp $
 
 DISTNAME=	jdk8u-${GITHUB_TAG}
 PKGNAME=	openjdk8-1.8.${GITHUB_TAG:C/.*u([0-9]+).*/\1/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GITHUB:=battleblow/}
 MASTER_SITES+=	${MASTER_SITE_LOCAL:=openjdk7/}	# for bootstrap kits

@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.39 2026/11/14 01:38:27 js Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/17 17:11:22 adam Exp $
 
 DISTNAME=	lagrange-2.0.2
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	https://git.skyjake.fi/gemini/lagrange/releases/download/v${PKGVERSION_NOREV}/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.86 2026/12/09 08:36:25 bsiegert Exp $
+# $NetBSD: Makefile,v 1.87 2026/12/17 17:11:19 adam Exp $
 
 DISTNAME=	gunison-0.1.0
-PKGREVISION=	83
+PKGREVISION=	84
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=vfaronov/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

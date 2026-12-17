@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.38 2026/09/29 06:07:16 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/17 17:11:33 adam Exp $
 #
 
 DISTNAME=	paps-0.6.8
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	print
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=paps/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.98 2026/11/11 11:53:47 wiz Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/17 17:10:09 adam Exp $
 
 DISTNAME=	kcolorchooser-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://kde.org/applications/graphics/kcolorchooser/

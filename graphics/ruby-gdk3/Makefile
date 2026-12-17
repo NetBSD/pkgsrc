@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.41 2026/11/29 12:15:54 tsutsui Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/17 17:10:22 adam Exp $
 #
 
 DISTNAME=		gdk3-${VERSION}
 COMMENT=		Ruby binding of GDK3
+PKGREVISION=		1
 CATEGORIES=		graphics
 
 MAINTAINER=		tsutsui@NetBSD.org

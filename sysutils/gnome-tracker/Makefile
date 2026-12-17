@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.37 2026/11/11 11:55:40 wiz Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/17 17:11:51 adam Exp $
 
 DISTNAME=	tracker-3.0.1
 PKGNAME=	gnome-${DISTNAME}
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	sysutils gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/tracker/3.0/}
 EXTRACT_SUFX=	.tar.xz

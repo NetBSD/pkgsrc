@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.28 2026/11/29 12:15:54 tsutsui Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/17 17:09:12 adam Exp $
 #
 
 DISTNAME=		pango-${VERSION}
 COMMENT=		Ruby binding of pango-1.x
+PKGREVISION=		1
 CATEGORIES=		devel fonts
 
 MAINTAINER=		tsutsui@NetBSD.org

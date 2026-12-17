@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.44 2026/11/25 14:42:02 wiz Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/17 17:08:51 adam Exp $
 
 DISTNAME=	allegro-5.2.10.1
 PKGNAME=	${DISTNAME:S/allegro-/allegro5-/1}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=liballeg/}
 GITHUB_PROJECT=	allegro5

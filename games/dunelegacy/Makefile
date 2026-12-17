@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.22 2026/11/11 11:53:15 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/17 17:09:36 adam Exp $
 
 DISTNAME=		dunelegacy-0.96.4-src
 PKGNAME=		${DISTNAME:S/-src//}
-PKGREVISION=		17
+PKGREVISION=		18
 CATEGORIES=		games
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=dunelegacy/}
 EXTRACT_SUFX=		.tar.bz2

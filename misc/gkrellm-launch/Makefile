@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.84 2026/09/29 06:06:31 wiz Exp $
+# $NetBSD: Makefile,v 1.85 2026/12/17 17:10:52 adam Exp $
 #
 
 DISTNAME=	gkrellmlaunch-0.5
 PKGNAME=	${DISTNAME:S/gkrellm/gkrellm-/}
-PKGREVISION=	70
+PKGREVISION=	71
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gkrellmlaunch/}
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.16 2026/09/29 06:07:43 wiz Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/17 17:11:58 adam Exp $
 
 DISTNAME=	spice-0.15.2
 PKGNAME=	${DISTNAME:S/spice/spice-server/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	sysutils
 MASTER_SITES=	https://www.spice-space.org/download/releases/
 EXTRACT_SUFX=	.tar.bz2

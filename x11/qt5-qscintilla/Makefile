@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.38 2026/11/11 11:56:45 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/17 17:12:45 adam Exp $
 
-PKGREVISION= 13
+PKGREVISION= 14
 .include "../../x11/qt5-qscintilla/Makefile.common"
 
 PKGNAME=	qt5-${DISTNAME:S/_src//:tl}
