@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.15 2025/09/06 10:03:01 mef Exp $
+@comment $NetBSD: PLIST,v 1.16 2026/12/17 16:56:15 adam Exp $
 bin/evcd2vcd
 bin/fst2vcd
 bin/fstminer
@@ -35,16 +35,16 @@ man/man1/vztminer.1
 man/man1/xml2stems.1
 man/man5/gtkwaverc.5
 share/applications/gtkwave.desktop
-share/gtkwave/examples/des.fst
-share/gtkwave/examples/des.gtkw
-share/gtkwave/examples/des.tcl
-share/gtkwave/examples/des.v
-share/gtkwave/examples/gtkwaverc
-share/gtkwave/examples/sst_exclusion_example.rc
-share/gtkwave/examples/transaction.c
-share/gtkwave/examples/transaction.fst
-share/gtkwave/examples/transaction.gtkw
-share/gtkwave/gtkwave.odt
+share/gtkwave-gtk3/examples/des.fst
+share/gtkwave-gtk3/examples/des.gtkw
+share/gtkwave-gtk3/examples/des.tcl
+share/gtkwave-gtk3/examples/des.v
+share/gtkwave-gtk3/examples/gtkwaverc
+share/gtkwave-gtk3/examples/sst_exclusion_example.rc
+share/gtkwave-gtk3/examples/transaction.c
+share/gtkwave-gtk3/examples/transaction.fst
+share/gtkwave-gtk3/examples/transaction.gtkw
+share/gtkwave-gtk3/gtkwave.odt
 share/icons/gnome/16x16/mimetypes/gnome-mime-application-vnd.gtkwave-ae2.png
 share/icons/gnome/16x16/mimetypes/gnome-mime-application-vnd.gtkwave-aet.png
 share/icons/gnome/16x16/mimetypes/gnome-mime-application-vnd.gtkwave-evcd.png

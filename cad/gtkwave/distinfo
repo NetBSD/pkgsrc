@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.68 2025/09/06 10:03:01 mef Exp $
+$NetBSD: distinfo,v 1.69 2026/12/17 16:56:15 adam Exp $
 
-BLAKE2s (gtkwave-3.3.125.tar.gz) = 804a7555c272b7f01a0795e66a25e18f79141534b376a82d3d6eb875d019e99b
-SHA512 (gtkwave-3.3.125.tar.gz) = 154d0d0362b7568ebf8c430118b1659a3d1e3df980124ae0ca291b9e740de17251aa35d2e5482237478b9c782fbef70208c4b745eff5f74790a0a3f1da0772e5
-Size (gtkwave-3.3.125.tar.gz) = 3692825 bytes
+BLAKE2s (gtkwave-gtk3-3.3.128.tar.gz) = 7d70b374acb69d30d56659cb404c2d239dfddc7b00991f0f06001215264fca2e
+SHA512 (gtkwave-gtk3-3.3.128.tar.gz) = ee782e419be7b92f3cfe3332c4a4eced83ab1b5dc9c5423cb8119800ae76470ff88ea0652b488076d319a3103b4650a2faa3f0df361b8ff282bffcb7d1f435df
+Size (gtkwave-gtk3-3.3.128.tar.gz) = 3517524 bytes
 SHA1 (patch-aa) = b734be7195cfcddf15ddc7741a53e9d32b56b1f2
 SHA1 (patch-ab) = a1f6aca8fca90f8bc88a41bde275665b2ea098d1
 SHA1 (patch-contrib_bundle__for__osx_gtkwave__bin__launcher.sh) = ca5fcdf744a4f89d06385f3d80696732295f8760
