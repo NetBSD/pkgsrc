@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28602 2026/12/17 16:12:29 wiz Exp $
+$NetBSD: TODO,v 1.28603 2026/12/17 18:00:04 wiz Exp $
 
 Suggested new packages
 ======================
@@ -670,9 +670,11 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o gens-2.15.5
 	o gforth-1.0
 	o gfract-0.33
+	o ggml-1.3.0
 	o ghc-9.14.1
 	o gif2png-3.0.5
 	o git-cinnabar-0.7.5
+	o git-delta-0.24.0
 	o gitea-28.0
 	o gleam-1.19.0
 	o gli2-2.70.0
@@ -947,6 +949,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o motif-2.5.2 [https://github.com/thentenaar/motif]
 	o mserv-devel-0.41
 	o mtail-1.2.0
+	o mtr-0.97
 	o munge-0.5.18
 	o muse-0.9.2
 	o musescore-4.7.2 [needs json-schema-validator and mnxdom packages added]
@@ -1403,8 +1406,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o zls-0.17.0
 	o zookeeper-3.8.5
 	o zopeedit-0.8
-	o zxing-cpp-3.2.1 [wait for 3.2.2, see https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.1]
-	o zxing-cpp-3.2.2
 
 Licenses of packages
 ====================
