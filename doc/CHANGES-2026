@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9184 2026/12/17 15:56:50 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9185 2026/12/17 15:59:20 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13544,3 +13544,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/pcre2 to 10.50 [adam 2026-12-17]
 	Updated www/typo3-13 to 13.4.42 [taca 2026-12-17]
 	Updated www/typo3-14 to 14.3.14 [taca 2026-12-17]
+	Updated www/ruby-crass to 1.0.10 [taca 2026-12-17]
