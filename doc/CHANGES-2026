@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9203 2026/12/17 20:54:41 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9204 2026/12/17 21:03:38 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13567,3 +13567,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/talloc to 2.6.0 [adam 2026-12-17]
 	Updated net/samba4 to 4.25.4 [adam 2026-12-17]
 	Updated net/mtr to 0.97 [drixter 2026-12-17]
+	Added benchmarks/netperfmeter version 3.0.0 [drixter 2026-12-17]
