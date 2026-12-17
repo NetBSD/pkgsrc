@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/12/05 05:45:46 taca Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/17 15:59:09 taca Exp $
 
-DISTNAME=	crass-1.0.9
+DISTNAME=	crass-1.0.10
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
