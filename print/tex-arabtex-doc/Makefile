@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.6 2022/09/01 03:15:59 markd Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/17 02:30:15 markd Exp $
 
 DISTNAME=	arabtex.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-3.17.63519
-TEXLIVE_REV=	63519
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.17.79618
+TEXLIVE_REV=	79618
 
 MAINTAINER=	kamelderouiche@yahoo.com
 HOMEPAGE=	https://ctan.org/pkg/arabtex
 COMMENT=	Documentation for tex-arabtex
-LICENSE=	lppl-1.3c
+LICENSE=	lppl-1.2
 
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"

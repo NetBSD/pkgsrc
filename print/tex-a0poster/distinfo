@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:12:20 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/17 02:30:14 markd Exp $
 
-BLAKE2s (tex-a0poster-1.22b/a0poster.tar.xz) = c7fc306c67baae4bc834b3e83893e80b5c897ec9550d7b51b658fb86d3673e29
-SHA512 (tex-a0poster-1.22b/a0poster.tar.xz) = 36df8ebe4423b9d12b8811a37ed2ce40cfaa2860df604d8fb4e3070cc2e40bfa8c0fcc86b5b9d5cc2db23dd92673988ab28be1a4bb3c70409e5eacfcb6a28d4a
-Size (tex-a0poster-1.22b/a0poster.tar.xz) = 3320 bytes
+BLAKE2s (a0poster.r79618.tar.xz) = 8eef49228277c1b8c76fa0824e83aa7d92ad3ec299ed812ce2cf58ef6c64062e
+SHA512 (a0poster.r79618.tar.xz) = 7f799eb034d9a85845bc42b733bf8c33241c81c8eafc8876d43665dc48b61fe1579584ff433d9d75386f0f62c8c5e7cd71d1acddf736e13c9402ed091a09ca3a
+Size (a0poster.r79618.tar.xz) = 3308 bytes

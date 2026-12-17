@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:12:21 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/17 02:30:14 markd Exp $
 
-BLAKE2s (tex-acmconf-1.3/acmconf.tar.xz) = c31a434c647fcb5a664e06853bcc063cfd4ac8a19458d84d4dc16e0b7aa12dc7
-SHA512 (tex-acmconf-1.3/acmconf.tar.xz) = bf8c487df3a42a78494c89b8d56e222458d38ee6ab10d79c5ba45eb6d4659048b10274120ccb11a46d2c9f669eac8ae81465364fa659f16c834165a2e5853017
-Size (tex-acmconf-1.3/acmconf.tar.xz) = 4168 bytes
+BLAKE2s (acmconf.r79618.tar.xz) = 7c664f65f9b45f3818ce8dbc14982087abe8fcb350edb8c77ca61639471e0a0b
+SHA512 (acmconf.r79618.tar.xz) = 372e108c232c5cffb48a931bc6b88a75bbff0e65e46e01058ef69ef72ea4bce9b25a23a72443da653363f067c45da59829037ee3ed1d9d9edc60f8d24a681098
+Size (acmconf.r79618.tar.xz) = 4168 bytes

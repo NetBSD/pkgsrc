@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2022/09/01 03:15:59 markd Exp $
+$NetBSD: distinfo,v 1.8 2026/12/17 02:30:15 markd Exp $
 
-BLAKE2s (arabtex.r63519.tar.xz) = a1eaf4b254c6a42977d25d2eb6e6cc595011feda7b22a761ecdf3f6ba58f8bd4
-SHA512 (arabtex.r63519.tar.xz) = 0946e01dd2e0edb2d7d307d58cc7ff13d3a2686c724ed6f5032a3f1af20c7fff0ef65887aa18e0a9987b236049a466b3e08b734789be00cd751e6f2517a5858e
-Size (arabtex.r63519.tar.xz) = 221884 bytes
+BLAKE2s (arabtex.r79618.tar.xz) = 9f0cd9c3dbfbd0c59e6f326a081d30addbf6f531c9d5f51c9286ca6599f912ed
+SHA512 (arabtex.r79618.tar.xz) = a19cfe049b7768d3f240ac991a1d2dd7786c057d416a01867d185a86be0ad1dbd83c976080c5717aec6226912a6b1782d098fd42cd3f88dc42d94bb29ac23906
+Size (arabtex.r79618.tar.xz) = 221856 bytes
