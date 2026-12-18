@@ -1,0 +1,16 @@
+$NetBSD: patch-tools_coqdoc_dune,v 1.1 2026/12/18 21:41:27 alnsn Exp $
+
+Install the latex style file in the right place for us.
+(This used to be settable via configure, but no longer is)
+
+--- tools/coqdoc/dune.orig	2026-12-14 14:13:07.000000000 +0000
++++ tools/coqdoc/dune
+@@ -10,7 +10,7 @@
+  (section share_root)
+  (package rocq-runtime)
+  (files
+-  (coqdoc.sty as texmf/tex/latex/misc/coqdoc.sty)))
++  (coqdoc.sty as texmf-dist/tex/latex/coq/coqdoc.sty)))
+ 
+ (library
+  (name coqdoclib)
