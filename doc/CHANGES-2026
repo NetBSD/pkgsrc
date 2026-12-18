@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9219 2026/12/18 14:12:28 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9220 2026/12/18 15:38:59 kikadf Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13616,3 +13616,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/pnpm to 12.30.1 [adam 2026-12-18]
 	Updated textproc/py-lxml-html-clean to 0.4.8 [adam 2026-12-18]
 	Updated www/ruby-jekyll-sass-converter to 3.1.0nb1 [taca 2026-12-18]
+	Updated lang/typescript to 7.1.2 [kikadf 2026-12-18]
