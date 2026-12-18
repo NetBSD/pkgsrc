@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.32 2026/12/13 18:54:04 adam Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/18 09:24:36 adam Exp $
 
-DISTNAME=	atf-0.27.0
+DISTNAME=	atf-0.27.1
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=freebsd/}
 GITHUB_RELEASE=	${DISTNAME}
