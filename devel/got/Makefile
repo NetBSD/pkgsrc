@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.33 2026/12/18 20:19:58 vins Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 21:13:21 vins Exp $
 
 DISTNAME=	got-portable-0.133
 PKGNAME=	${DISTNAME:S/-portable//}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	devel
 MASTER_SITES=	https://gameoftrees.org/releases/portable/
 
