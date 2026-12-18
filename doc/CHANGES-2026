@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9210 2026/12/18 09:21:03 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9211 2026/12/18 09:28:49 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13604,3 +13604,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-rapidfuzz to 4.0.1 [adam 2026-12-18]
 	Updated textproc/py-Levenshtein to 0.28.0 [adam 2026-12-18]
 	Updated textproc/py-pdf to 7.4.1 [adam 2026-12-18]
+	Updated devel/atf to 0.27.1 [adam 2026-12-18]
+	Updated devel/kyua to 0.16.0 [adam 2026-12-18]
