@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/11/26 13:18:16 adam Exp $
+$NetBSD: distinfo,v 1.14 2026/12/18 12:47:50 adam Exp $
 
-BLAKE2s (lxml_html_clean-0.4.7.tar.gz) = 72ba286c9cf0bc74d6a7bf2ee9b4afaf2ba2923b760144a1157a6e8e999a2a13
-SHA512 (lxml_html_clean-0.4.7.tar.gz) = ec005efbd14f9949e55af5b5ebc5b05cc0d10013e1d53a32b0ff5bceb4a3e5442f8f6665440ebaa26e9c8dec1e1c4530289dff112fe70d1ed3617cf752a24362
-Size (lxml_html_clean-0.4.7.tar.gz) = 30484 bytes
+BLAKE2s (lxml_html_clean-0.4.8.tar.gz) = 5d12f353a12929e5c78770dad8cd306bd9d9232364eb47174ce64a7e8593a562
+SHA512 (lxml_html_clean-0.4.8.tar.gz) = 84adc4ecc4e5f7f7d0ccb77babff5b34e42b186461d0a4c0e5d7ffc903d71a6cc11be4f5252d1a8f4f31a2c37df5f755d4395f424b2f72e26216f1d7cd887ca2
+Size (lxml_html_clean-0.4.8.tar.gz) = 41007 bytes
