@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.184 2026/12/18 13:32:56 wiz Exp $
+# $NetBSD: Makefile,v 1.185 2026/12/18 21:56:02 alnsn Exp $
 
 DISTNAME=	coq-8.20.1
 PKGREVISION=	15
@@ -10,6 +10,8 @@ MAINTAINER=	dholland@NetBSD.org
 HOMEPAGE=	https://coq.inria.fr/
 COMMENT=	Theorem prover which extracts programs from proofs
 LICENSE=	gnu-lgpl-v2.1
+
+CONFLICTS+=	rocq-[0-9]*
 
 WRKSRC=		${WRKDIR}/${GITHUB_PROJECT}-${PKGVERSION_NOREV:S/+/-/}
 
@@ -97,7 +99,7 @@ post-install:
 
 # XXX this should be a TOOL_DEPENDS but things aren't set up that way
 # Docs say at least 3.6.1.
-BUILDLINK_API_DEPENDS.ocaml-dune+=	ocaml-dune>=3.6.1
+BUILDLINK_API_DEPENDS.ocaml-dune+=	ocaml-dune>=3.6.1<3.24.0
 
 # XXX this should be a TOOL_DEPENDS too
 # Docs say at least 1.8.1
