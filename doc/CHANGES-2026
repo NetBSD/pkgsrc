@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9226 2026/12/18 20:07:22 bsiegert Exp $
+$NetBSD: CHANGES-2026,v 1.9227 2026/12/18 21:43:57 alnsn Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13623,3 +13623,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/broot to 1.63.0 [pin 2026-12-18]
 	Updated devel/got to 0.133 [vins 2026-12-18]
 	Removed devel/golint [bsiegert 2026-12-18]
+	Added lang/rocq version 9.3.1 [alnsn 2026-12-18]
