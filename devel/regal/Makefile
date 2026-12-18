@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.64 2026/12/09 08:36:20 bsiegert Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/18 10:23:34 leot Exp $
 
-DISTNAME=	regal-0.43.0
-PKGREVISION=	4
+DISTNAME=	regal-0.45.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=open-policy-agent/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
