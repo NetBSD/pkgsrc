@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.42 2026/12/09 12:28:27 leot Exp $
+$NetBSD: distinfo,v 1.43 2026/12/18 10:08:21 leot Exp $
 
 BLAKE2s (github.com_agnivade_levenshtein_@v_v1.2.2.mod) = 81d2217602cc601452b8bcb4d82d0f384351b9d4eda024cbdf27a580912b3365
 SHA512 (github.com_agnivade_levenshtein_@v_v1.2.2.mod) = a442860c017809a11e1cdaa0165dc15d87490e0513f94e0ad47f7fe6decdb28b2db3d24973fc7214a570d9ffce419b74e4a6c3c25f7332b1c432a7c639d92f3b
@@ -654,12 +654,12 @@ Size (golang.org_x_net_@v_v0.18.0.mod) = 155 bytes
 BLAKE2s (golang.org_x_net_@v_v0.6.0.mod) = a13f1f12c71569aef2fc9edf06f32cd07cdcce1ae04b7ff3713c09cf27afaeea
 SHA512 (golang.org_x_net_@v_v0.6.0.mod) = 64bce90bd4ad6f8981f8c432ac55fe8e49596ab679bd6169299996a1a90ab99d8bf97d404c5e808b7849203b774ac3049884d0545dbcfe5b7d8131c3dada0483
 Size (golang.org_x_net_@v_v0.6.0.mod) = 123 bytes
-BLAKE2s (golang.org_x_net_@v_v0.62.0.mod) = f7bf70afc1a73a8c7a23ccd60cc71c985f2a20d5f647fa98b7a701350abf0e9a
-SHA512 (golang.org_x_net_@v_v0.62.0.mod) = c78603f44c798fca85f67eebd2fc99a9958ae91777cb5b5f5fea25d4b95549749f0ab94145c360aa5b59326a36fdca46a958b1667253b4b2a3aa19bb91bfc570
-Size (golang.org_x_net_@v_v0.62.0.mod) = 157 bytes
-BLAKE2s (golang.org_x_net_@v_v0.62.0.zip) = a195296bfb9c9dec40abcbfae9c27a200cc380210a081220844b50a6d065ceb5
-SHA512 (golang.org_x_net_@v_v0.62.0.zip) = 46ebb7021252558eee6df0902ad3cfbfcc0528d8d3615fc86b9dad75f73d1224efde898aa859c084367d869464ac5fd674eb1ab8edf589ecf03d7f679117b48d
-Size (golang.org_x_net_@v_v0.62.0.zip) = 1876204 bytes
+BLAKE2s (golang.org_x_net_@v_v0.64.0.mod) = 47a562a978f6b4593b7418e724c83435e3812314132136575eb326eec897bfe6
+SHA512 (golang.org_x_net_@v_v0.64.0.mod) = 7b5e3d25e2357fc41af7b67f4e8b842eb9d4df455a571a819d5b1d6672ee6a17a44567c3123f6b0926b5d7ea6502ce9464b5b5b7a8c56b0c4f39f930c325d6b6
+Size (golang.org_x_net_@v_v0.64.0.mod) = 157 bytes
+BLAKE2s (golang.org_x_net_@v_v0.64.0.zip) = a960fe7635a4935fee800c29a8e76fc6d1f0b084200fc5cb2a9edb6e9b1ae8a1
+SHA512 (golang.org_x_net_@v_v0.64.0.zip) = f629f83aeb50dfd7a0c6e14a28ce70b59629576c177769c1049454b6f19c749c392db9c70f65f5851764a3b57c9ef59ebdebc27b984e1e4792aff9927b727ae4
+Size (golang.org_x_net_@v_v0.64.0.zip) = 1876993 bytes
 BLAKE2s (golang.org_x_sync_@v_v0.0.0-20190423024810-112230192c58.mod) = 0524d428f3fcb8a923eb2717aacc5f3b26a68c2b9ac636b9505d1820d6b32ede
 SHA512 (golang.org_x_sync_@v_v0.0.0-20190423024810-112230192c58.mod) = a9dd073f69c5be1153aaab6e84dd3bb1610a0df8b9882ca4c486c6625d4b5201e5032f86e5014421358dff564d93c4e67f20e5fd1d21ed5e259ddfbc90af43c0
 Size (golang.org_x_sync_@v_v0.0.0-20190423024810-112230192c58.mod) = 25 bytes
@@ -870,9 +870,9 @@ Size (gopkg.in_yaml.v3_@v_v3.0.0-20200313102051-9f266ea9e77c.mod) = 95 bytes
 BLAKE2s (gopkg.in_yaml.v3_@v_v3.0.1.mod) = 17da54ba1894b4653d4c1ab1ae6e9fe03928a96c69cdc8db6b6ea9e34d673991
 SHA512 (gopkg.in_yaml.v3_@v_v3.0.1.mod) = 307ca9123efc577ca04828996ee9d8edbb51794ccb4b8d9f169ba689e7276aa5f6ae106a04b22b7fab853ffacfebcbf74468b64eaefd57445864c1fbc77fad9d
 Size (gopkg.in_yaml.v3_@v_v3.0.1.mod) = 95 bytes
-BLAKE2s (opa-1.23.1.tar.gz) = fd7de26807e6e8c521f87640212fa610a4579176bbf40c61dfe3160f4794d362
-SHA512 (opa-1.23.1.tar.gz) = e825baa714a0bd8558170c79119359f9e61413410b18afc5b95e062ac4872133f2aeb0290155768202044d660c20d148d1766e9ce90da6f1d8ab7437c712e7db
-Size (opa-1.23.1.tar.gz) = 41451948 bytes
+BLAKE2s (opa-1.23.3.tar.gz) = 0efb31cd7d787e4d5f01ba590aa5a773348e3c9407578716bfeb4d1da68c6b5d
+SHA512 (opa-1.23.3.tar.gz) = c88bdb5c29332642ca599d46380ae9bc87c3e647710fe39f0c61310adb35c9280cc1281ee80148578f7c339237790b4e673e7c2edc3238f0ca22fd38c9e75ba8
+Size (opa-1.23.3.tar.gz) = 41487156 bytes
 BLAKE2s (oras.land_oras-go_v2_@v_v2.7.0.mod) = 1910e4a3c640c94fcf7a660ce81ead109f98fb5501e2a79843440bb850f7fec0
 SHA512 (oras.land_oras-go_v2_@v_v2.7.0.mod) = 6eb76a76e9490703af8df93202e4eb247eca2b570af7795c33afb3c44601d416c6640190a15dedb111a27940bb9078239f281570fae45070b9526b451a41b7c1
 Size (oras.land_oras-go_v2_@v_v2.7.0.mod) = 168 bytes

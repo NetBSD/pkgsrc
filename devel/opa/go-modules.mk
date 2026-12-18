@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.42 2026/12/09 12:28:27 leot Exp $
+# $NetBSD: go-modules.mk,v 1.43 2026/12/18 10:08:21 leot Exp $
 
 GO_MODULE_FILES+=	github.com/agnivade/levenshtein/@v/v1.2.2.mod
 GO_MODULE_FILES+=	github.com/agnivade/levenshtein/@v/v1.2.2.zip
@@ -218,8 +218,8 @@ GO_MODULE_FILES+=	golang.org/x/net/@v/v0.15.0.mod
 GO_MODULE_FILES+=	golang.org/x/net/@v/v0.17.0.mod
 GO_MODULE_FILES+=	golang.org/x/net/@v/v0.18.0.mod
 GO_MODULE_FILES+=	golang.org/x/net/@v/v0.6.0.mod
-GO_MODULE_FILES+=	golang.org/x/net/@v/v0.62.0.mod
-GO_MODULE_FILES+=	golang.org/x/net/@v/v0.62.0.zip
+GO_MODULE_FILES+=	golang.org/x/net/@v/v0.64.0.mod
+GO_MODULE_FILES+=	golang.org/x/net/@v/v0.64.0.zip
 GO_MODULE_FILES+=	golang.org/x/sync/@v/v0.0.0-20190423024810-112230192c58.mod
 GO_MODULE_FILES+=	golang.org/x/sync/@v/v0.0.0-20220722155255-886fb9371eb4.mod
 GO_MODULE_FILES+=	golang.org/x/sync/@v/v0.1.0.mod

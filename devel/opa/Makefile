@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.95 2026/12/09 12:28:27 leot Exp $
+# $NetBSD: Makefile,v 1.96 2026/12/18 10:08:21 leot Exp $
 
-DISTNAME=	opa-1.23.1
+DISTNAME=	opa-1.23.3
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=open-policy-agent/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
