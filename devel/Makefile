@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4758 2026/12/17 13:00:54 adam Exp $
+# $NetBSD: Makefile,v 1.4759 2026/12/18 20:06:39 bsiegert Exp $
 #
 
 COMMENT=	Development utilities
@@ -521,7 +521,6 @@ SUBDIR+=	gob2
 SUBDIR+=	gobject-introspection
 SUBDIR+=	golangci-lint
 SUBDIR+=	golds
-SUBDIR+=	golint
 SUBDIR+=	gomodifytags
 SUBDIR+=	google-glog
 SUBDIR+=	googletest
