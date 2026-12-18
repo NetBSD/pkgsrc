@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.6 2026/12/13 18:59:37 adam Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/18 09:28:32 adam Exp $
 bin/kyua
 man/man1/kyua-about.1
 man/man1/kyua-config.1
@@ -27,7 +27,9 @@ share/kyua/misc/report.css
 share/kyua/misc/test_result.html
 share/kyua/store/migrate_v1_v2.sql
 share/kyua/store/migrate_v2_v3.sql
+share/kyua/store/migrate_v3_v4.sql
 share/kyua/store/schema_v3.sql
+share/kyua/store/schema_v4.sql
 ${PLIST.tests}tests/Kyuafile
 ${PLIST.tests}tests/kyua/Kyuafile
 ${PLIST.tests}tests/kyua/bootstrap/Kyuafile
@@ -121,6 +123,7 @@ ${PLIST.tests}tests/kyua/store/testdata_v3_1.sql
 ${PLIST.tests}tests/kyua/store/testdata_v3_2.sql
 ${PLIST.tests}tests/kyua/store/testdata_v3_3.sql
 ${PLIST.tests}tests/kyua/store/testdata_v3_4.sql
+${PLIST.tests}tests/kyua/store/testdata_v4.sql
 ${PLIST.tests}tests/kyua/store/transaction_test
 ${PLIST.tests}tests/kyua/store/write_backend_test
 ${PLIST.tests}tests/kyua/store/write_transaction_test

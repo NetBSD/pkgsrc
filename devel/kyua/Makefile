@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.39 2026/12/13 18:59:37 adam Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/18 09:28:32 adam Exp $
 
-DISTNAME=	kyua-0.15.2
+DISTNAME=	kyua-0.16.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=freebsd/}
 GITHUB_RELEASE=	${DISTNAME}
@@ -12,11 +12,10 @@ LICENSE=	modified-bsd
 
 CONFLICTS=	kyua-atf-compat-[0-9]* kyua-cli-[0-9]* kyua-testers-[0-9]*
 
-GNU_CONFIGURE=		yes
+USE_CXX_FEATURES=	c++11
 USE_LANGUAGES=		c c++
-USE_CXX_FEATURES+=	c++11
 USE_TOOLS=		gmake pkg-config
-
+GNU_CONFIGURE=		yes
 CONFIGURE_ARGS+=	KYUA_CONFSUBDIR=
 CONFIGURE_ARGS+=	--sysconfdir=${PKG_SYSCONFDIR}
 CONFIGURE_ARGS+=	--without-doxygen
