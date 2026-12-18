@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.32 2026/12/03 08:44:45 adam Exp $
+$NetBSD: distinfo,v 1.33 2026/12/18 09:17:59 adam Exp $
 
-BLAKE2s (rapidfuzz-3.14.7.tar.gz) = 8376d49c31c94e04aecb07f93fb6d76347494fbce27b4f2fe5348f0a6058df61
-SHA512 (rapidfuzz-3.14.7.tar.gz) = 2b42b29fb840e4e619e9e519345e24189c54b6b7f30cd03cc7e159b4657e0130087d62b1e1c91198d23d6ee3c73fa9eb83b27f01c8c2646b00071c1e92f14450
-Size (rapidfuzz-3.14.7.tar.gz) = 67704714 bytes
-SHA1 (patch-src_rapidfuzz_CMakeLists.txt) = fefb0dfdb883572ff2f8afcd5d529bbd859729e1
-SHA1 (patch-src_rapidfuzz_distance_CMakeLists.txt) = 6829b0bf44d8da40000ad3dc4e3ad75d21143a56
+BLAKE2s (rapidfuzz-4.0.1.tar.gz) = 5c8c311d9bff18d0c2e5a3177f91e3ed74fc717cddbdea73eca60d5525473be1
+SHA512 (rapidfuzz-4.0.1.tar.gz) = 6fcbd4fcc48e21e79df6b9603da1e015d81dd36ddb4d1fe170c373f72b7a0353a27989dbc8beefa98e05b0cbc66020d803d491677ec921e53de77d6b41f93e5a
+Size (rapidfuzz-4.0.1.tar.gz) = 1981827 bytes
+SHA1 (patch-src_rapidfuzz_CMakeLists.txt) = 00286d138b40aef834381678ed3bb5782f612311
+SHA1 (patch-src_rapidfuzz_distance_CMakeLists.txt) = 000f34c29b5f0ff70058ccac69bf2cb2db231d3b

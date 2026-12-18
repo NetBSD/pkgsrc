@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.50 2026/12/03 08:44:45 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/18 09:17:59 adam Exp $
 
-DISTNAME=	rapidfuzz-3.14.7
+DISTNAME=	rapidfuzz-4.0.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=r/rapidfuzz/}
@@ -10,11 +10,12 @@ HOMEPAGE=	https://github.com/maxbachmann/RapidFuzz
 COMMENT=	Rapid fuzzy string matching
 LICENSE=	mit
 
-TOOL_DEPENDS+=	cmake-[0-9]*:../../devel/cmake
+TOOL_DEPENDS+=	cmake>=0:../../devel/cmake
+TOOL_DEPENDS+=	${PYPKGPREFIX}-hatch-fancy-pypi-readme>=0:../../devel/py-hatch-fancy-pypi-readme
 TOOL_DEPENDS+=	${PYPKGPREFIX}-scikit-build-core>=0.11.0:../../devel/py-scikit-build-core
 # optional dependency, but not optional for testing
-TEST_DEPENDS+=	${PYPKGPREFIX}-numpy>0:../../math/py-numpy
-TEST_DEPENDS+=	${PYPKGPREFIX}-hypothesis>0:../../devel/py-hypothesis
+TEST_DEPENDS+=	${PYPKGPREFIX}-numpy>=0:../../math/py-numpy
+TEST_DEPENDS+=	${PYPKGPREFIX}-hypothesis>=0:../../devel/py-hypothesis
 
 PLIST_SUBST+=	PYTHON_VERSION=${_PYTHON_VERSION}
 PLIST_VARS+=	avx2
@@ -40,8 +41,7 @@ BUILDLINK_TRANSFORM.SunOS+=	rm:-fno-fat-lto-objects
 PYTHON_VERSIONS_INCOMPATIBLE=	311
 
 pre-configure:
-	cd ${WRKSRC} && \
-	${RM} src/rapidfuzz/*.orig \
+	cd ${WRKSRC} && ${RM} src/rapidfuzz/*.orig \
 	      src/rapidfuzz/distance/*.orig
 
 .include "../../lang/python/wheel.mk"
