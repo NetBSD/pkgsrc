@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9224 2026/12/18 16:36:26 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9225 2026/12/18 18:07:59 vins Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13621,3 +13621,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated chat/matrix-synapse to 1.167.1 [gdt 2026-12-18]
 	Updated news/eilmeldung to 2.0.0 [pin 2026-12-18]
 	Updated sysutils/broot to 1.63.0 [pin 2026-12-18]
+	Updated devel/got to 0.133 [vins 2026-12-18]
