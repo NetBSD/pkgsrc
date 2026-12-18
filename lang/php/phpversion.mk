@@ -1,4 +1,4 @@
-# $NetBSD: phpversion.mk,v 1.513.2.15 2026/12/18 13:09:18 bsiegert Exp $
+# $NetBSD: phpversion.mk,v 1.513.2.16 2026/12/18 13:48:16 bsiegert Exp $
 #
 # This file selects a PHP version, based on the user's preferences and
 # the installed packages. It does not add a dependency on the PHP
@@ -113,7 +113,7 @@ PHP74_VERSION=	7.4.33
 PHP82_VERSION=	8.2.37
 PHP83_VERSION=	8.3.38
 PHP84_VERSION=	8.4.29
-PHP85_VERSION=	8.5.13
+PHP85_VERSION=	8.5.14
 
 _VARGROUPS+=	php
 _USER_VARS.php=	PHP_VERSION_DEFAULT
