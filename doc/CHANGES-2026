@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9215 2026/12/18 10:21:38 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9216 2026/12/18 10:23:40 leot Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13611,3 +13611,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/opa to 1.23.3 [leot 2026-12-18]
 	Updated x11/gtksourceview5 to 5.22.1 [adam 2026-12-18]
 	Updated math/fast_float to 9.0.1 [adam 2026-12-18]
+	Updated devel/regal to 0.45.0 [leot 2026-12-18]
