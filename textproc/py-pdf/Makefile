@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.91 2026/12/15 18:49:25 wiz Exp $
+# $NetBSD: Makefile,v 1.92 2026/12/18 09:20:28 adam Exp $
 
-DISTNAME=	pypdf-7.4.0
+DISTNAME=	pypdf-7.4.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py//}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pypdf/}
