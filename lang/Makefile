@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.809 2026/10/16 17:08:34 adam Exp $
+# $NetBSD: Makefile,v 1.810 2026/12/18 21:42:05 alnsn Exp $
 #
 
 COMMENT=	Programming languages
@@ -323,6 +323,7 @@ SUBDIR+=	rakudo
 SUBDIR+=	rcfunge
 SUBDIR+=	rexx-imc
 SUBDIR+=	rexx-regina
+SUBDIR+=	rocq
 SUBDIR+=	ruby
 SUBDIR+=	ruby-coffee-script
 SUBDIR+=	ruby-coffee-script-source
