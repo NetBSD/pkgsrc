@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.20 2026/12/16 21:38:51 bsiegert Exp $
+$NetBSD: CHANGES-pkgsrc-2026Q3,v 1.1.2.21 2026/12/18 13:51:09 bsiegert Exp $
 
 Changes to packages and infrastructure on the pkgsrc-2026Q3 branch:
 
@@ -388,4 +388,16 @@ www/firefox153-l10n: Security fix
 
 Pullup ticket #7433 - requested by nia
 www/palemoon: security fix
+
+Pullup ticket #7435 - requested by taca
+lang/php82: security fix
+
+Pullup ticket #7436 - requested by taca
+lang/php83: security fix
+
+Pullup ticket #7437 - requested by taca
+lang/php84: security fix
+
+Pullup ticket #7438 - requested by taca
+lang/php85: security fix
 
