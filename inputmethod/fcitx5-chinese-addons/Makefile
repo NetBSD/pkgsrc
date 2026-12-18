@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.56 2026/12/17 17:10:29 adam Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/18 13:32:47 wiz Exp $
 
 DISTNAME=	fcitx5-chinese-addons-5.1.3
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	inputmethod
 MASTER_SITES=	https://download.fcitx-im.org/fcitx5/fcitx5-chinese-addons/
 EXTRACT_SUFX=	.tar.xz

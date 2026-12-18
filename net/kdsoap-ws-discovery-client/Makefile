@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.11 2026/12/17 17:11:21 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/18 13:33:39 wiz Exp $
 
 DISTNAME=	kdsoap-ws-discovery-client-0.4.0
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	net kde
 MASTER_SITES=	${MASTER_SITE_KDE:=kdsoap-ws-discovery-client/}
 EXTRACT_SUFX=	.tar.xz

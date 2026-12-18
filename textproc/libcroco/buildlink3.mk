@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.48 2026/11/11 11:55:56 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.49 2026/12/18 13:34:24 wiz Exp $
 
 BUILDLINK_TREE+=	libcroco
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libcroco
 LIBCROCO_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libcroco+=	libcroco>=0.6.0
-BUILDLINK_ABI_DEPENDS.libcroco+=	libcroco>=0.6.13nb20
+BUILDLINK_ABI_DEPENDS.libcroco+=	libcroco>=0.6.13nb22
 BUILDLINK_PKGSRCDIR.libcroco?=		../../textproc/libcroco
 
 .include "../../devel/glib2/buildlink3.mk"

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:08:45 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:31:02 wiz Exp $
 
 DISTNAME=	pyzy-0.1.0
-PKGREVISION=	36
+PKGREVISION=	37
 CATEGORIES=	converters chinese
 MASTER_SITES=	http://pyzy.googlecode.com/files/
 DISTFILES=	${DEFAULT_DISTFILES} ${DBTAR}

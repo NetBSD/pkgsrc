@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:12:20 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:34:38 wiz Exp $
 
 DISTNAME=	librest-0.10.2
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

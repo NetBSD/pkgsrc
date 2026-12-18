@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.100 2026/12/17 17:10:48 adam Exp $
+# $NetBSD: Makefile,v 1.101 2026/12/18 13:33:06 wiz Exp $
 
 DISTNAME=	analitza-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	math
 
 HOMEPAGE=	https://edu.kde.org/

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.21 2026/12/17 17:11:41 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/18 13:33:59 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/pinentry-/pinentry-fltk-/}
-PKGREVISION=	4
+PKGREVISION=	5
 COMMENT=	Applications for entering PINs or Passphrases, FLTK enabled
 
 .include "../../security/pinentry/Makefile.common"

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.18 2026/09/29 06:04:04 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.19 2026/12/18 13:30:56 wiz Exp $
 
 BUILDLINK_TREE+=	libfolks
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libfolks
 LIBFOLKS_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libfolks+=	libfolks>=0.14.0
-BUILDLINK_ABI_DEPENDS.libfolks+=	libfolks>=0.15.5nb20
+BUILDLINK_ABI_DEPENDS.libfolks+=	libfolks>=0.15.5nb23
 BUILDLINK_PKGSRCDIR.libfolks?=		../../chat/libfolks
 
 .include "../../devel/glib2/buildlink3.mk"

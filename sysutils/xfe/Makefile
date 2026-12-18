@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:12:02 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:34:20 wiz Exp $
 
 DISTNAME=	xfe-2.1.6
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=xfe/}
 EXTRACT_SUFX=	.tar.xz

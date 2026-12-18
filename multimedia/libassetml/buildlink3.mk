@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.32 2026/11/11 11:54:49 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.33 2026/12/18 13:33:28 wiz Exp $
 
 BUILDLINK_TREE+=	libassetml
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libassetml
 LIBASSETML_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libassetml+=	libassetml>=1.2.1
-BUILDLINK_ABI_DEPENDS.libassetml+=	libassetml>=1.2.1nb27
+BUILDLINK_ABI_DEPENDS.libassetml+=	libassetml>=1.2.1nb29
 BUILDLINK_PKGSRCDIR.libassetml?=	../../multimedia/libassetml
 
 .include "../../devel/glib2/buildlink3.mk"

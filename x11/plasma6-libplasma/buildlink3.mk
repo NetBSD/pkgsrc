@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.11 2026/11/11 11:56:42 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.12 2026/12/18 13:35:01 wiz Exp $
 
 BUILDLINK_TREE+=	plasma6-libplasma
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	plasma6-libplasma
 PLASMA6_LIBPLASMA_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.plasma6-libplasma+=	plasma6-libplasma>=6.5.2
-BUILDLINK_ABI_DEPENDS.plasma6-libplasma?=		plasma6-libplasma>=6.7.4nb4
+BUILDLINK_ABI_DEPENDS.plasma6-libplasma?=		plasma6-libplasma>=6.7.4nb6
 BUILDLINK_PKGSRCDIR.plasma6-libplasma?=		../../x11/plasma6-libplasma
 
 .include "../../devel/kf6-kconfig/buildlink3.mk"

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/12/17 17:10:51 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 13:33:09 wiz Exp $
 
 DISTNAME=	akonadi-search-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://community.kde.org/KDE_PIM

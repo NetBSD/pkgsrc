@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.52 2026/09/29 06:03:54 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.53 2026/12/18 13:30:46 wiz Exp $
 
 BUILDLINK_TREE+=	pulseaudio
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	pulseaudio
 PULSEAUDIO_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.pulseaudio+=	pulseaudio>=16.1
-BUILDLINK_ABI_DEPENDS.pulseaudio+=	pulseaudio>=17.0nb9
+BUILDLINK_ABI_DEPENDS.pulseaudio+=	pulseaudio>=17.0nb11
 BUILDLINK_PKGSRCDIR.pulseaudio?=	../../audio/pulseaudio
 
 .include "../../mk/bsd.fast.prefs.mk"

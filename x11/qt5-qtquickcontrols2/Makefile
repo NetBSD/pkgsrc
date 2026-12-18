@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:12:47 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:35:05 wiz Exp $
 
 DISTNAME=	qtquickcontrols2-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtquickcontrols2-${QTVERSION}
-PKGREVISION=	5
+PKGREVISION=	6
 COMMENT=	Next generation user interface controls based on Qt Quick
 
 BUILD_TARGET=		sub-src

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.67 2026/12/17 17:12:25 adam Exp $
+# $NetBSD: Makefile,v 1.68 2026/12/18 13:34:44 wiz Exp $
 
 DISTNAME=	Panel-0.4.3
 PKGNAME=	deforaos-panel-0.4.3
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	x11
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Panel/
 

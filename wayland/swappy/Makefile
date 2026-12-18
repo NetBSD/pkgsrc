@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/12/17 17:12:12 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/18 13:34:30 wiz Exp $
 
 DISTNAME=	swappy-1.8.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	wayland
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jtheoof/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

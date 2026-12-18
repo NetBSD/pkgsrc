@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.55 2026/11/11 11:54:33 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.56 2026/12/18 13:33:11 wiz Exp $
 
 BUILDLINK_TREE+=	goffice0.10
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	goffice0.10
 GOFFICE0.10_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.goffice0.10+=	goffice0.10>=0.10.0
-BUILDLINK_ABI_DEPENDS.goffice0.10+=	goffice0.10>=0.10.61nb5
+BUILDLINK_ABI_DEPENDS.goffice0.10+=	goffice0.10>=0.10.61nb7
 BUILDLINK_PKGSRCDIR.goffice0.10?=	../../misc/goffice0.10
 
 .include "../../devel/glib2/buildlink3.mk"

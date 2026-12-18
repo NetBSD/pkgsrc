@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.14 2026/09/29 06:04:15 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.15 2026/12/18 13:31:05 wiz Exp $
 
 BUILDLINK_TREE+=	poco-data-mysql
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	poco-data-mysql
 POCO_DATA_MYSQL_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.poco-data-mysql+=	poco-data-mysql>=1.6.1
-BUILDLINK_ABI_DEPENDS.poco-data-mysql+=	poco-data-mysql>=1.15.3nb3
+BUILDLINK_ABI_DEPENDS.poco-data-mysql+=	poco-data-mysql>=1.15.3nb5
 BUILDLINK_PKGSRCDIR.poco-data-mysql?=	../../databases/poco-data-mysql
 
 .include "../../databases/poco-data/buildlink3.mk"

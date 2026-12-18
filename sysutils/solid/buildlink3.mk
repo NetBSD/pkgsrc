@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.42 2026/11/11 11:55:48 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.43 2026/12/18 13:34:16 wiz Exp $
 
 BUILDLINK_TREE+=	solid
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	solid
 SOLID_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.solid+=	solid>=5.18.0
-BUILDLINK_ABI_DEPENDS.solid?=	solid>=5.116.0nb13
+BUILDLINK_ABI_DEPENDS.solid?=	solid>=5.116.0nb15
 BUILDLINK_PKGSRCDIR.solid?=	../../sysutils/solid
 
 .include "../../x11/qt5-qtdeclarative/buildlink3.mk"

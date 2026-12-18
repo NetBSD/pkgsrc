@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.48 2026/11/11 11:55:02 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.49 2026/12/18 13:33:39 wiz Exp $
 
 BUILDLINK_TREE+=	kdnssd
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kdnssd
 KDNSSD_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kdnssd+=	kdnssd>=5.19.0
-BUILDLINK_ABI_DEPENDS.kdnssd?=	kdnssd>=5.116.0nb13
+BUILDLINK_ABI_DEPENDS.kdnssd?=	kdnssd>=5.116.0nb15
 BUILDLINK_PKGSRCDIR.kdnssd?=	../../net/kdnssd
 
 .include "../../net/avahi/buildlink3.mk"

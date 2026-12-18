@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.69 2026/12/17 17:11:21 adam Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/18 13:33:39 wiz Exp $
 
 DISTNAME=	kdenetwork-strigi-analyzers-16.04.0
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	net
 COMMENT=	Strigi analyzers for various network protocols
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/16.04.0/src/}

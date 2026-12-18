@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.66 2026/12/17 17:09:11 adam Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/18 13:31:29 wiz Exp $
 
-PKGREVISION= 1
+PKGREVISION= 2
 .include "Makefile.common"
 
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/^py//:S/-/3-/}

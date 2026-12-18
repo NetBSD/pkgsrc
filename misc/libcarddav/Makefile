@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.58 2026/12/17 17:10:59 adam Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/18 13:33:17 wiz Exp $
 
 DISTNAME=	libcarddav_0.6.2-2debian2
 PKGNAME=	${DISTNAME:S/_/-/:S/-2debian2/.2.2/}
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	misc
 #MASTER_SITES=	https://quickbuild.pearsoncomputing.net/~trinity/+archive/trinity-builddeps/+files/
 

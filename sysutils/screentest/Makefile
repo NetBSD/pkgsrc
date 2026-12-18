@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.83 2026/12/17 17:11:58 adam Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/18 13:34:16 wiz Exp $
 
 DISTNAME=	screentest-2.0
-PKGREVISION=	64
+PKGREVISION=	65
 CATEGORIES=	sysutils x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=screentest/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.9 2026/12/17 17:12:11 adam Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/18 13:34:30 wiz Exp $
 
 DISTNAME=	labwc-tweaks-0.2.0
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	wayland
 MASTER_SITES=	${MASTER_SITE_GITHUB:=labwc/}
 

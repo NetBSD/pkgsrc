@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.27 2026/12/17 17:10:33 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/18 13:32:51 wiz Exp $
 
 DISTNAME=	libskk-1.0.5
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	inputmethod
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ueno/}
 GITHUB_PROJECT=	${PKGBASE}

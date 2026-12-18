@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.60 2026/12/17 17:10:35 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/18 13:32:54 wiz Exp $
 #
 
 DISTNAME=	scim-input-pad-0.1.3
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	inputmethod
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=scim/}
 

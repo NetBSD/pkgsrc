@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.42 2026/11/11 11:54:39 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.43 2026/12/18 13:33:16 wiz Exp $
 
 BUILDLINK_TREE+=	kunitconversion
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kunitconversion
 KUNITCONVERSION_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kunitconversion+=	kunitconversion>=5.19.0
-BUILDLINK_ABI_DEPENDS.kunitconversion?=	kunitconversion>=5.116.0nb11
+BUILDLINK_ABI_DEPENDS.kunitconversion?=	kunitconversion>=5.116.0nb13
 BUILDLINK_PKGSRCDIR.kunitconversion?=	../../misc/kunitconversion
 
 .include "../../devel/ki18n/buildlink3.mk"

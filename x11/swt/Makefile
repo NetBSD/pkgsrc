@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.22 2026/12/17 17:12:51 adam Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/18 13:35:10 wiz Exp $
 
 VERSION=	4.40
 DISTNAME=	swt-${VERSION}-gtk-linux-x86_64
 PKGNAME=	swt-${VERSION}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	x11 java graphics
 MASTER_SITES=	https://archive.eclipse.org/eclipse/downloads/drops4/R-${VERSION}-202606010713/
 EXTRACT_SUFX=	.zip

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.116 2026/12/17 17:09:17 adam Exp $
+# $NetBSD: Makefile,v 1.117 2026/12/18 13:31:35 wiz Exp $
 
 DISTNAME=	kate-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	editors
 
 HOMEPAGE=	https://apps.kde.org/kate/

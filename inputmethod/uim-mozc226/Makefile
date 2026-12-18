@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.24 2026/12/17 17:10:37 adam Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/18 13:32:55 wiz Exp $
 
 PKGNAME=	uim-${DISTNAME}
-PKGREVISION=	47
+PKGREVISION=	48
 
 CONFLICTS+=	ibus-mozc<=1.13.1651.102
 

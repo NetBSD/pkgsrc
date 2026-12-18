@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.42 2026/11/11 11:52:42 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.43 2026/12/18 13:31:20 wiz Exp $
 
 BUILDLINK_TREE+=	kpty
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kpty
 KPTY_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kpty+=	kpty>=5.19.0
-BUILDLINK_ABI_DEPENDS.kpty?=	kpty>=5.116.0nb11
+BUILDLINK_ABI_DEPENDS.kpty?=	kpty>=5.116.0nb13
 BUILDLINK_PKGSRCDIR.kpty?=	../../devel/kpty
 
 .include "../../devel/kcoreaddons/buildlink3.mk"

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.69 2026/12/17 17:12:51 adam Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/18 13:35:09 wiz Exp $
 
 DISTNAME=	sakura-3.8.9
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	x11
 MASTER_SITES=	https://launchpad.net/sakura/trunk/${PKGVERSION_NOREV}/+download/
 EXTRACT_SUFX=	.tar.bz2

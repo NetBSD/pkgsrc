@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.17 2026/12/17 17:10:12 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/18 13:32:31 wiz Exp $
 
 DISTNAME=	libavif-1.4.2
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=AOMediaCodec/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

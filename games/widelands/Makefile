@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.59 2026/12/17 17:09:53 adam Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/18 13:32:11 wiz Exp $
 
 # use file name generated when clicking on the 'Source code' download
 # link at https://www.widelands.org/wiki/Download/
 DISTNAME=	widelands-v1.3.1
 PKGNAME=	${DISTNAME:S/-v/-/}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	games
 # direct links time out
 #MASTER_SITES=	-https://codeberg.org/wl/widelands/archive/v1.3.1.tar.gz

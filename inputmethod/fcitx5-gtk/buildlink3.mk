@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.5 2026/09/29 06:06:06 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.6 2026/12/18 13:32:47 wiz Exp $
 
 BUILDLINK_TREE+=	fcitx5-gtk
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	fcitx5-gtk
 FCITX5_GTK_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.fcitx5-gtk+=	fcitx5-gtk>=5.1.0
-BUILDLINK_ABI_DEPENDS.fcitx5-gtk?=	fcitx5-gtk>=5.1.6nb4
+BUILDLINK_ABI_DEPENDS.fcitx5-gtk?=	fcitx5-gtk>=5.1.6nb7
 BUILDLINK_PKGSRCDIR.fcitx5-gtk?=	../../inputmethod/fcitx5-gtk
 
 .include "../../devel/glib2/buildlink3.mk"

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.85 2026/12/17 17:08:58 adam Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/18 13:31:15 wiz Exp $
 
 DISTNAME=	kdeclarative-${KF5VER}
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	devel
 
 HOMEPAGE=	https://community.kde.org/Frameworks

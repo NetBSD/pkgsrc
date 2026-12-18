@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.58 2026/09/29 06:04:54 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.59 2026/12/18 13:31:42 wiz Exp $
 
 BUILDLINK_TREE+=	gpsim
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	gpsim
 GPSIM_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.gpsim+=	gpsim>=20050905
-BUILDLINK_ABI_DEPENDS.gpsim+=	gpsim>=20050905nb56
+BUILDLINK_ABI_DEPENDS.gpsim+=	gpsim>=20050905nb58
 BUILDLINK_PKGSRCDIR.gpsim?=	../../emulators/gpsim-devel
 
 .include "../../x11/gtk2/buildlink3.mk"

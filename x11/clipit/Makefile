@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.50 2026/12/17 17:12:24 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/18 13:34:43 wiz Exp $
 
 DISTNAME=	clipit-1.4.5
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=CristianHenzel/}
 GITHUB_PROJECT=	ClipIt

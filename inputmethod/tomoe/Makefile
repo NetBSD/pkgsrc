@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.21 2026/12/17 17:10:37 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/18 13:32:55 wiz Exp $
 
 DISTNAME=	tomoe-0.6.0
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	inputmethod
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=tomoe/}
 

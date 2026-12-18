@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.37 2026/12/17 17:11:54 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/18 13:34:13 wiz Exp $
 
 DISTNAME=	lxtask-0.1.10
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=lxde/}
 EXTRACT_SUFX=	.tar.xz

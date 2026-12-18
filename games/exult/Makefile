@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.51 2026/12/17 17:09:37 adam Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/18 13:31:56 wiz Exp $
 
 DISTNAME=	exult-1.6
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=exult/exult-all-versions/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.27 2026/12/17 17:11:15 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/18 13:33:33 wiz Exp $
 
 DISTNAME=	SDL2_net-2.2.0
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	net
 MASTER_SITES=	http://www.libsdl.org/projects/SDL_net/release/
 

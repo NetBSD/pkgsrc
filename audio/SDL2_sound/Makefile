@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.16 2026/12/17 17:08:16 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/18 13:30:31 wiz Exp $
 
 DISTNAME=	SDL2_sound-2.0.4
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=icculus/}
 GITHUB_PROJECT=	SDL_sound

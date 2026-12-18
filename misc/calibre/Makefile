@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.327 2026/12/17 17:10:52 adam Exp $
+# $NetBSD: Makefile,v 1.328 2026/12/18 13:33:09 wiz Exp $
 
 # Needs update to 6.9.0
 DISTNAME=	calibre-5.44.0
-PKGREVISION=	45
+PKGREVISION=	46
 CATEGORIES=	misc
 MASTER_SITES=	https://download.calibre-ebook.com/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.xz

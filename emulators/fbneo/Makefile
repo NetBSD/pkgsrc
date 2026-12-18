@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.13 2026/12/17 17:09:22 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/18 13:31:40 wiz Exp $
 
 DISTNAME=	FBNeo-1.0.0.2
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=finalburnneo/}
 GITHUB_PROJECT=	fbneo

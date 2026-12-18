@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.100 2026/12/17 17:11:22 adam Exp $
+# $NetBSD: Makefile,v 1.101 2026/12/18 13:33:40 wiz Exp $
 
 DISTNAME=	krdc-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	net
 
 HOMEPAGE=	https://kde.org/applications/internet/krdc/

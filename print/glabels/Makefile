@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.153 2026/12/17 17:11:32 adam Exp $
+# $NetBSD: Makefile,v 1.154 2026/12/18 13:33:50 wiz Exp $
 
 DISTNAME=	glabels-3.4.1
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	print gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/glabels/3.4/}
 EXTRACT_SUFX=	.tar.xz

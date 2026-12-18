@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.88 2026/12/17 17:12:23 adam Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/18 13:34:42 wiz Exp $
 
 DISTNAME=	webalizer-2.23-08-src
 PKGNAME=	webalizer-2.23.8
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	www
 MASTER_SITES=	#
 EXTRACT_SUFX=	.tar.bz2

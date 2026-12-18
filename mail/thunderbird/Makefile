@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.378 2026/12/17 17:10:47 adam Exp $
+# $NetBSD: Makefile,v 1.379 2026/12/18 13:33:05 wiz Exp $
 
 DISTNAME=	thunderbird-${TB_VER}.source
 PKGNAME=	thunderbird-${TB_VER:S/esr//}
-PKGREVISION=	2
+PKGREVISION=	3
 TB_VER=		159.0
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_MOZILLA:=thunderbird/releases/${TB_VER}/source/}

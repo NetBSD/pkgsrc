@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.149 2026/12/17 17:11:33 adam Exp $
+# $NetBSD: Makefile,v 1.150 2026/12/18 13:33:51 wiz Exp $
 
 DISTNAME=	mupdf-1.28.5-source
 PKGNAME=	${DISTNAME:S/-source//}
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	print
 MASTER_SITES=	https://casper.mupdf.com/downloads/archive/
 

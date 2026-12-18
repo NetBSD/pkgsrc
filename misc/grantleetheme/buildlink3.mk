@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.24 2026/11/11 11:54:34 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.25 2026/12/18 13:33:11 wiz Exp $
 
 BUILDLINK_TREE+=	grantleetheme
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	grantleetheme
 GRANTLEETHEME_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.grantleetheme+=	grantleetheme>=25.08.2
-BUILDLINK_ABI_DEPENDS.grantleetheme?=	grantleetheme>=26.08.0nb4
+BUILDLINK_ABI_DEPENDS.grantleetheme?=	grantleetheme>=26.08.0nb6
 BUILDLINK_PKGSRCDIR.grantleetheme?=	../../misc/grantleetheme
 
 .include "../../net/kf6-knewstuff/buildlink3.mk"

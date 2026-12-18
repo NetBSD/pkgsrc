@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.21 2026/12/17 17:12:06 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/18 13:34:24 wiz Exp $
 
 DISTNAME=	libxml++-5.0.1
 PKGNAME=	${DISTNAME:S/libxml++/libxml++5.0/}
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libxml++/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

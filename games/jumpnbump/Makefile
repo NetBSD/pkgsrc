@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.19 2026/12/17 17:09:40 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/18 13:31:59 wiz Exp $
 
 DISTNAME=	jumpnbump-1.61
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	games
 MASTER_SITES=	https://gitlab.com/LibreGames/jumpnbump/uploads/95acdae2a232513f068e260977371dcf/
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.54 2026/12/17 17:09:36 adam Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/18 13:31:55 wiz Exp $
 
 DISTNAME=	easyrpg-player-0.7.0
-PKGREVISION=	31
+PKGREVISION=	32
 CATEGORIES=	games
 MASTER_SITES=	https://easyrpg.org/downloads/player/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.xz

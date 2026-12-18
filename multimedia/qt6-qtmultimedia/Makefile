@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.52 2026/12/17 17:11:13 adam Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/18 13:33:31 wiz Exp $
 
 DISTNAME=	qtmultimedia-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtmultimedia-${QTVERSION}
-PKGREVISION=	3
+PKGREVISION=	4
 COMMENT=	Qt6 module with multimedia
 CATEGORIES=	multimedia
 LICENSE=	gnu-lgpl-v3 OR gnu-gpl-v2 OR gnu-gpl-v3

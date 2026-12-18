@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.55 2026/11/11 11:52:46 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.56 2026/12/18 13:31:24 wiz Exp $
 
 BUILDLINK_TREE+=	libpeas
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libpeas
 LIBPEAS_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libpeas+=	libpeas>=1.4.0
-BUILDLINK_ABI_DEPENDS.libpeas+=	libpeas>=1.26.0nb26
+BUILDLINK_ABI_DEPENDS.libpeas+=	libpeas>=1.26.0nb28
 BUILDLINK_PKGSRCDIR.libpeas?=	../../devel/libpeas
 
 BUILDLINK_DEPMETHOD.gobject-introspection?=	build

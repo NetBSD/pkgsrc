@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.32 2026/12/17 17:08:46 adam Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/18 13:31:03 wiz Exp $
 
 DISTNAME=	gom-0.4
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	databases
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gom/0.4/}
 EXTRACT_SUFX=	.tar.xz

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.9 2026/12/17 17:08:44 adam Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/18 13:31:01 wiz Exp $
 #
 
 DISTNAME=	libticonv-1.1.3
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	comms
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=tilp/}
 EXTRACT_SUFX=	.tar.bz2

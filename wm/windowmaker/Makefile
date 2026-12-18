@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.155 2026/12/17 17:12:16 adam Exp $
+# $NetBSD: Makefile,v 1.156 2026/12/18 13:34:34 wiz Exp $
 
 DISTNAME=	WindowMaker-0.96.0
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	wm windowmaker
 MASTER_SITES=	${MASTER_SITE_GITHUB:=window-maker/}
 GITHUB_PROJECT=	wmaker

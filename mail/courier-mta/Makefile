@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.77 2026/12/17 17:10:42 adam Exp $
+# $NetBSD: Makefile,v 1.78 2026/12/18 13:33:00 wiz Exp $
 
 DISTNAME=	courier-${COURIER_VERSION}
 PKGNAME=	${DISTNAME:S/-/-mta-/}
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	mail
 
 CONFLICTS+=	esmtp>=1.2 postfix-[0-9]* qmail-[0-9]* sendmail-[0-9]*

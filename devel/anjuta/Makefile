@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.196 2026/12/17 17:08:52 adam Exp $
+# $NetBSD: Makefile,v 1.197 2026/12/18 13:31:09 wiz Exp $
 
 DISTNAME=	anjuta-3.34.0
-PKGREVISION=	47
+PKGREVISION=	48
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/anjuta/3.34/}
 EXTRACT_SUFX=	.tar.xz

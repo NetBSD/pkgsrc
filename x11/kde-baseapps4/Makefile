@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.97 2026/12/17 17:12:31 adam Exp $
+# $NetBSD: Makefile,v 1.98 2026/12/18 13:34:50 wiz Exp $
 
 DISTNAME=	kde-baseapps-15.12.0
 PKGNAME=	${DISTNAME:S/-1/4-1/}
-PKGREVISION=	62
+PKGREVISION=	63
 CATEGORIES=	x11
 COMMENT=	Base modules for the KDE 4 integrated X11 desktop
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/15.12.0/src/}

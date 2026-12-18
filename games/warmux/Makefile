@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.72 2026/12/17 17:09:52 adam Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/18 13:32:11 wiz Exp $
 
 DISTNAME=	warmux-11.04.1
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	games
 MASTER_SITES=	http://ftp.nluug.nl/ibiblio/distributions/slitaz/sources/packages-cooking/w/ \
 	http://mirror.clarkson.edu/slitaz/sources/packages/w/ \

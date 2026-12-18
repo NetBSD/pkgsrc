@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.128 2026/12/17 17:11:33 adam Exp $
+# $NetBSD: Makefile,v 1.129 2026/12/18 13:33:51 wiz Exp $
 
-PKGREVISION= 4
+PKGREVISION= 5
 .include "../../print/texlive/Makefile.common"
 
 PKGNAME=	luatex-1.24.0

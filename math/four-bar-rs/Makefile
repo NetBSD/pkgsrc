@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.36 2026/12/17 17:10:48 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/18 13:33:06 wiz Exp $
 
 DISTNAME=	four-bar-rs-7.0.5
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	math
 MASTER_SITES=	${MASTER_SITE_GITHUB:=KmolYuan/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

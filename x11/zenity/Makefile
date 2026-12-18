@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.139 2026/12/17 17:12:56 adam Exp $
+# $NetBSD: Makefile,v 1.140 2026/12/18 13:35:14 wiz Exp $
 
 DISTNAME=	zenity-4.0.1
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	x11 gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/zenity/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

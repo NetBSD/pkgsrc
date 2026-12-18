@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.6 2026/12/17 17:10:28 adam Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/18 13:32:46 wiz Exp $
 
 DISTNAME=	xnecview-1.37
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	ham
 MASTER_SITES=	https://www.pa3fwm.nl/software/xnecview/
 EXTRACT_SUFX=	.tgz

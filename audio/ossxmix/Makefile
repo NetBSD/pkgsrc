@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/12/17 17:08:29 adam Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/18 13:30:45 wiz Exp $
 
-PKGREVISION= 19
+PKGREVISION= 20
 .include "../../audio/ossinfo/Makefile.common"
 
 PKGNAME=	ossxmix-${OSS_CMD_VER}

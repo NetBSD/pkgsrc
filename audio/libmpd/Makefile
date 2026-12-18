@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.25 2026/12/17 17:08:26 adam Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/18 13:30:42 wiz Exp $
 #
 
 DISTNAME=		libmpd-11.8.17
-PKGREVISION=		7
+PKGREVISION=		8
 CATEGORIES=		audio
 MASTER_SITES=		http://download.sarine.nl/Programs/gmpc/11.8/
 MASTER_SITES+=		${MASTER_SITE_SOURCEFORGE:=musicpd/}

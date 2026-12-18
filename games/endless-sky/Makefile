@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.25 2026/12/17 17:09:37 adam Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/18 13:31:55 wiz Exp $
 
 DISTNAME=	endless-sky-0.9.14
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=endless-sky/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

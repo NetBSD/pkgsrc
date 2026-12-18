@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.165 2026/12/17 17:12:43 adam Exp $
+# $NetBSD: Makefile,v 1.166 2026/12/18 13:35:01 wiz Exp $
 
 DISTNAME=	pygtk-2.24.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/pygtk/gtk2/}
-PKGREVISION=	66
+PKGREVISION=	67
 CATEGORIES=	x11 python
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/pygtk/2.24/}
 EXTRACT_SUFX=	.tar.bz2

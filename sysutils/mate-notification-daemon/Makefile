@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.56 2026/12/17 17:11:54 adam Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/18 13:34:13 wiz Exp $
 
-PKGREVISION= 25
+PKGREVISION= 26
 .include "../../meta-pkgs/mate/Makefile.common"
 
 DISTNAME=	mate-notification-daemon-${VERSION:R}.1

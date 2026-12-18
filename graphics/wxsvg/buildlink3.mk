@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.69 2026/11/11 11:53:59 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.70 2026/12/18 13:32:42 wiz Exp $
 
 BUILDLINK_TREE+=	wxsvg
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	wxsvg
 WXSVG_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.wxsvg+=	wxsvg>=1.0beta5
-BUILDLINK_ABI_DEPENDS.wxsvg+=	wxsvg>=1.5.22nb26
+BUILDLINK_ABI_DEPENDS.wxsvg+=	wxsvg>=1.5.22nb28
 BUILDLINK_PKGSRCDIR.wxsvg?=	../../graphics/wxsvg
 
 .include "../../devel/pango/buildlink3.mk"

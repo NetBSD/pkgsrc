@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.14 2026/12/17 17:08:22 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/18 13:30:37 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-ugly/-a52/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	audio gnome
 
 COMMENT=	Open source multimedia framework - Dolby AC-3 audio plugin

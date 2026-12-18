@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.194 2026/12/17 17:11:55 adam Exp $
+# $NetBSD: Makefile,v 1.195 2026/12/18 13:34:13 wiz Exp $
 
 DISTNAME=	nautilus-3.38.1
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
-PKGREVISION=	42
+PKGREVISION=	43
 CATEGORIES=	sysutils gnome
 EXTRACT_SUFX=	.tar.xz
 

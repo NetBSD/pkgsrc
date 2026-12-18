@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.116 2026/12/17 17:12:20 adam Exp $
+# $NetBSD: Makefile,v 1.117 2026/12/18 13:34:38 wiz Exp $
 #
 
 DISTNAME=	libgtkhtml-2.6.3
-PKGREVISION=	76
+PKGREVISION=	77
 CATEGORIES=	www devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libgtkhtml/2.6/}
 EXTRACT_SUFX=	.tar.bz2

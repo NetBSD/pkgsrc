@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.15 2026/11/11 11:56:42 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.16 2026/12/18 13:35:00 wiz Exp $
 
 BUILDLINK_TREE+=	plasma6-layer-shell-qt
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	plasma6-layer-shell-qt
 PLASMA6_LAYER_SHELL_QT_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.plasma6-layer-shell-qt+=	plasma6-layer-shell-qt>=6.0.5
-BUILDLINK_ABI_DEPENDS.plasma6-layer-shell-qt?=	plasma6-layer-shell-qt>=6.7.4nb4
+BUILDLINK_ABI_DEPENDS.plasma6-layer-shell-qt?=	plasma6-layer-shell-qt>=6.7.4nb6
 BUILDLINK_PKGSRCDIR.plasma6-layer-shell-qt?=	../../x11/plasma6-layer-shell-qt
 
 .include "../../devel/wayland-protocols/buildlink3.mk"

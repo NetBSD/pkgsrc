@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.106 2026/12/17 17:11:54 adam Exp $
+# $NetBSD: Makefile,v 1.107 2026/12/18 13:34:12 wiz Exp $
 
 DISTNAME=		libvirt-1.2.9
-PKGREVISION=		67
+PKGREVISION=		68
 CATEGORIES=		sysutils
 MASTER_SITES=		http://libvirt.org/sources/
 

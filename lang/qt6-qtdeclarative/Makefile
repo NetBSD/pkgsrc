@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:10:40 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:32:58 wiz Exp $
 
 DISTNAME=	qtdeclarative-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtdeclarative-${QTVERSION}
-PKGREVISION=	3
+PKGREVISION=	4
 COMMENT=	Qt6 module for the QML language
 CATEGORIES=	lang x11
 

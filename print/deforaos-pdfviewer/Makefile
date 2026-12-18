@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.115 2026/12/17 17:11:31 adam Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/18 13:33:49 wiz Exp $
 
 DISTNAME=	PDFViewer-0.1.0
 PKGNAME=	deforaos-pdfviewer-0.1.0
-PKGREVISION=	52
+PKGREVISION=	53
 CATEGORIES=	print
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/PDFViewer/
 

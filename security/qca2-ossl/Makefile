@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/12/17 17:11:43 adam Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/18 13:34:01 wiz Exp $
 
 PKGNAME=	qca2-ossl-${DISTNAME:C/.*-//}
-PKGREVISION=	13
+PKGREVISION=	14
 
 COMMENT=	Cross-platform crypto API for QT - OpenSSL plugin
 

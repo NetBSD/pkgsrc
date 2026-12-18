@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.37 2026/12/17 17:12:50 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/18 13:35:08 wiz Exp $
 
-PKGREVISION= 1
+PKGREVISION= 2
 .include "../../meta-pkgs/lxqt/Makefile.common"
 
 DISTNAME=	qtxdg-tools-4.5.0

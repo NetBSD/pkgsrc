@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.108 2026/12/17 17:11:23 adam Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/18 13:33:41 wiz Exp $
 
 DISTNAME=	libktorrent-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	net
 
 HOMEPAGE=	https://apps.kde.org/ktorrent/

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.64 2026/12/17 17:11:29 adam Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/18 13:33:48 wiz Exp $
 
 DISTNAME=	abcm2ps-8.13.12
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	print
 MASTER_SITES=	http://moinejf.free.fr/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.128 2026/12/17 17:09:21 adam Exp $
+# $NetBSD: Makefile,v 1.129 2026/12/18 13:31:39 wiz Exp $
 
 DISTNAME=		bochs-2.7
-PKGREVISION=		18
+PKGREVISION=		19
 CATEGORIES=		emulators
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=bochs/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.146 2026/12/17 17:09:50 adam Exp $
+# $NetBSD: Makefile,v 1.147 2026/12/18 13:32:08 wiz Exp $
 
 DISTNAME=	scummvm-2026.4.0
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	games
 MASTER_SITES=	https://www.scummvm.org/frs/scummvm/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.xz

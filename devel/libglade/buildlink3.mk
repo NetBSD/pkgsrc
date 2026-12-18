@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.78 2026/11/11 11:52:45 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.79 2026/12/18 13:31:23 wiz Exp $
 
 BUILDLINK_TREE+=	libglade
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libglade
 LIBGLADE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libglade+=	libglade>=2.3.6
-BUILDLINK_ABI_DEPENDS.libglade+=	libglade>=2.6.4nb65
+BUILDLINK_ABI_DEPENDS.libglade+=	libglade>=2.6.4nb67
 BUILDLINK_PKGSRCDIR.libglade?=		../../devel/libglade
 
 .include "../../textproc/libxml2/buildlink3.mk"

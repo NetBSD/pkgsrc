@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.21 2026/12/17 17:08:32 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/18 13:30:48 wiz Exp $
 #
 
 DISTNAME=	sound-theme-freedesktop-0.8
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	audio
 MASTER_SITES=	http://cgit.freedesktop.org/sound-theme-freedesktop/snapshot/
 EXTRACT_SUFX=	.tar.bz2

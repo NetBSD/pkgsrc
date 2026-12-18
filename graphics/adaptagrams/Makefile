@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.20 2026/12/17 17:09:58 adam Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/18 13:32:16 wiz Exp $
 
 # Date of the latest git commit
 DISTNAME=	adaptagrams-0.20231102
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mjwybrow/}
 GITHUB_TAG=	d00ce5936c12ec80e2070e894d9124fdc5ccd506

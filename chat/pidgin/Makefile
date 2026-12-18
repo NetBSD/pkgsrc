@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.130 2026/12/17 17:08:40 adam Exp $
+# $NetBSD: Makefile,v 1.131 2026/12/18 13:30:57 wiz Exp $
 
 COMMENT=		Multi-protocol GTK instant messaging client
-PKGREVISION=		11
+PKGREVISION=		12
 #PKGREVISION=		0
 
 .include		"../../chat/libpurple/Makefile.common"

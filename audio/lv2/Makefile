@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.57 2026/12/17 17:08:27 adam Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/18 13:30:43 wiz Exp $
 
 DISTNAME=	lv2-1.18.10
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	audio
 MASTER_SITES=	https://lv2plug.in/spec/
 EXTRACT_SUFX=	.tar.xz

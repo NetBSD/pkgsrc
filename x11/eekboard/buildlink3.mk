@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.72 2026/11/11 11:56:27 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.73 2026/12/18 13:34:44 wiz Exp $
 #
 
 BUILDLINK_TREE+=	eekboard
@@ -7,7 +7,7 @@ BUILDLINK_TREE+=	eekboard
 EEKBOARD_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.eekboard+=	eekboard>=1.0.6
-BUILDLINK_ABI_DEPENDS.eekboard?=	eekboard>=1.0.8nb69
+BUILDLINK_ABI_DEPENDS.eekboard?=	eekboard>=1.0.8nb71
 BUILDLINK_PKGSRCDIR.eekboard?=		../../x11/eekboard
 
 .include "../../devel/glib2/buildlink3.mk"

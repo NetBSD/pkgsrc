@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.9 2026/11/11 11:54:52 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.10 2026/12/18 13:33:30 wiz Exp $
 
 BUILDLINK_TREE+=	phonon-qt6
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	phonon-qt6
 PHONON_QT6_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.phonon-qt6+=	phonon-qt6>=4.12.0
-BUILDLINK_ABI_DEPENDS.phonon-qt6?=	phonon-qt6>=4.12.0nb9
+BUILDLINK_ABI_DEPENDS.phonon-qt6?=	phonon-qt6>=4.12.0nb11
 BUILDLINK_PKGSRCDIR.phonon-qt6?=	../../multimedia/phonon-qt6
 
 .include "../../devel/qt6-qttools/buildlink3.mk"

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.63 2026/12/17 17:12:25 adam Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/18 13:34:43 wiz Exp $
 
 DISTNAME=	libDesktop-0.4.1
 PKGNAME=	deforaos-libdesktop-0.4.1
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	x11
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/libDesktop/
 

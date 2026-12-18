@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.22 2026/11/11 11:52:39 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.23 2026/12/18 13:31:18 wiz Exp $
 
 BUILDLINK_TREE+=	kf6-knotifyconfig
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kf6-knotifyconfig
 KF6_KNOTIFYCONFIG_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kf6-knotifyconfig+=	kf6-knotifyconfig>=6.2.0
-BUILDLINK_ABI_DEPENDS.kf6-knotifyconfig?=		kf6-knotifyconfig>=6.29.0nb4
+BUILDLINK_ABI_DEPENDS.kf6-knotifyconfig?=		kf6-knotifyconfig>=6.29.0nb6
 BUILDLINK_PKGSRCDIR.kf6-knotifyconfig?=		../../devel/kf6-knotifyconfig
 
 .include "../../devel/kf6-kconfig/buildlink3.mk"

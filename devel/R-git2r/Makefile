@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.14 2026/12/17 17:08:50 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/18 13:31:07 wiz Exp $
 
 R_PKGNAME=	git2r
 R_PKGVER=	0.36.2
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

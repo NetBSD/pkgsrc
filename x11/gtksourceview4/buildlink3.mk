@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.43 2026/11/11 11:56:30 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.44 2026/12/18 13:34:48 wiz Exp $
 
 BUILDLINK_TREE+=	gtksourceview4
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	gtksourceview4
 GTKSOURCEVIEW4_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.gtksourceview4+=	gtksourceview4>=4.0.0
-BUILDLINK_ABI_DEPENDS.gtksourceview4+=	gtksourceview4>=4.8.4nb25
+BUILDLINK_ABI_DEPENDS.gtksourceview4+=	gtksourceview4>=4.8.4nb27
 BUILDLINK_PKGSRCDIR.gtksourceview4?=	../../x11/gtksourceview4
 
 .include "../../textproc/libxml2/buildlink3.mk"

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.50 2026/12/17 17:12:04 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/18 13:34:23 wiz Exp $
 
 DISTNAME=	json-glib-1.10.6
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	textproc gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

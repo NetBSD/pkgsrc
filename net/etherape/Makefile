@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.134 2026/12/17 17:11:16 adam Exp $
+# $NetBSD: Makefile,v 1.135 2026/12/18 13:33:34 wiz Exp $
 
 DISTNAME=	etherape-0.9.20
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=etherape/}
 

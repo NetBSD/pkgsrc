@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.38 2026/12/17 17:09:28 adam Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/18 13:31:46 wiz Exp $
 
 DISTNAME=	visualboyadvance-m-2.1.4
-PKGREVISION=	32
+PKGREVISION=	33
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=visualboyadvance-m/}
 GITHUB_PROJECT=	visualboyadvance-m

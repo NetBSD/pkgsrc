@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:11:34 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:33:53 wiz Exp $
 
 DISTNAME=	weasyprint-70.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	print python
 MASTER_SITES=	${MASTER_SITE_PYPI:=w/weasyprint/}
 

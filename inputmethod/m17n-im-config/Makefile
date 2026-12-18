@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.79 2026/12/17 17:10:33 adam Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/18 13:32:51 wiz Exp $
 
 DISTNAME=	m17n-im-config-0.9.0
-PKGREVISION=	73
+PKGREVISION=	74
 CATEGORIES=	inputmethod devel
 #MASTER_SITES=	http://www.m17n.org/m17n-lib-download/
 

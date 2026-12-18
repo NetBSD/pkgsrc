@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.139 2026/12/17 17:09:31 adam Exp $
+# $NetBSD: Makefile,v 1.140 2026/12/18 13:31:50 wiz Exp $
 
 DISTNAME=	gucharmap-15.1.2
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	fonts gnome
 MASTER_SITES=	https://gitlab.gnome.org/GNOME/gucharmap/-/archive/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.bz2

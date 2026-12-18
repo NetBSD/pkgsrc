@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.131 2026/12/17 17:11:58 adam Exp $
+# $NetBSD: Makefile,v 1.132 2026/12/18 13:34:16 wiz Exp $
 #
 
 DISTNAME=	rox-filer-2.11
 PKGNAME=	rox-2.11
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=rox/}
 EXTRACT_SUFX=	.tar.bz2

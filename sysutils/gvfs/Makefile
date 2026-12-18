@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.154 2026/12/17 17:11:51 adam Exp $
+# $NetBSD: Makefile,v 1.155 2026/12/18 13:34:10 wiz Exp $
 
 DISTNAME=	gvfs-1.60.0
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES?=	sysutils
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gvfs/${PKGVERSION_NOREV:S/./ /g:[1..2]:ts.}/}
 EXTRACT_SUFX=	.tar.xz

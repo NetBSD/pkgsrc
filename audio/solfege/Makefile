@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.112 2026/12/17 17:08:32 adam Exp $
+# $NetBSD: Makefile,v 1.113 2026/12/18 13:30:48 wiz Exp $
 
 DISTNAME=		solfege-3.23.4
-PKGREVISION=		22
+PKGREVISION=		23
 CATEGORIES=		audio
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=solfege/}
 

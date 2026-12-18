@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.40 2026/12/17 17:09:25 adam Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/18 13:31:43 wiz Exp $
 
-PKGREVISION= 13
+PKGREVISION= 14
 .include "${.CURDIR}/../../emulators/mgba/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/mgba-/mgba-qt-/g}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.78 2026/12/17 17:09:49 adam Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/18 13:32:08 wiz Exp $
 
 DISTNAME=	quarry-0.2.0
-PKGREVISION=	67
+PKGREVISION=	68
 CATEGORIES=	games
 #MASTER_SITES=	http://download.gna.org/quarry/
 

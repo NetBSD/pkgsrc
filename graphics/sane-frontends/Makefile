@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.119 2026/12/17 17:10:22 adam Exp $
+# $NetBSD: Makefile,v 1.120 2026/12/18 13:32:41 wiz Exp $
 
 .include "../../graphics/sane-backends/Makefile.common"
 MASTER_SITES=	https://gitlab.com/sane-project/frontends/uploads/14e5c5a9205b10bd3df04501852eab28/
@@ -6,7 +6,7 @@ MASTER_SITES=	https://gitlab.com/sane-project/frontends/uploads/14e5c5a9205b10bd
 DISTNAME=	sane-frontends-${SANE_VERSION}
 SANE_MINOR=	0
 SANE_MICRO=	14
-PKGREVISION=	80
+PKGREVISION=	81
 
 COMMENT=	Frontends for access to scanners, digital cameras, frame grabbers etc
 

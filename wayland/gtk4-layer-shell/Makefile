@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.7 2026/12/17 17:12:11 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/18 13:34:29 wiz Exp $
 
 DISTNAME=	gtk4-layer-shell-1.3.0
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	wayland
 MASTER_SITES=	${MASTER_SITE_GITHUB:=wmww/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

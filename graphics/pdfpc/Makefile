@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.60 2026/12/17 17:10:17 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/18 13:32:35 wiz Exp $
 
 DISTNAME=	pdfpc-4.7.0
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=pdfpc/}
 GITHUB_PROJECT=	pdfpc

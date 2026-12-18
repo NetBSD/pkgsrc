@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.199 2026/12/17 17:11:16 adam Exp $
+# $NetBSD: Makefile,v 1.200 2026/12/18 13:33:34 wiz Exp $
 
 VERSION=	3.72.1
 DISTNAME=	FileZilla_${VERSION}_src
 PKGNAME=	filezilla-${VERSION}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	net x11
 # must be manually downloaded
 #MASTER_SITES=	https://download.filezilla-project.org/client/

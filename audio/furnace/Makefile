@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.11 2026/12/17 17:08:20 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/18 13:30:35 wiz Exp $
 
 DISTNAME=	furnace-0.6.7
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tildearrow/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

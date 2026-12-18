@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/12/17 17:09:51 adam Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/18 13:32:09 wiz Exp $
 
 PKGNAME=	srb2-2.2.4
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	games
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

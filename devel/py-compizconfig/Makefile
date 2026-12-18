@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.123 2026/12/17 17:09:10 adam Exp $
+# $NetBSD: Makefile,v 1.124 2026/12/18 13:31:28 wiz Exp $
 
 PKGVER=			0.8.4
 DISTNAME=		compizconfig-python-${PKGVER}
 PKGNAME=		${PYPKGPREFIX}-compizconfig-${PKGVER}
-PKGREVISION=		102
+PKGREVISION=		103
 CATEGORIES=		devel gnome
 MASTER_SITES=		#
 

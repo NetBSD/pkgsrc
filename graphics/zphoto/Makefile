@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.132 2026/12/17 17:10:25 adam Exp $
+# $NetBSD: Makefile,v 1.133 2026/12/18 13:32:43 wiz Exp $
 
 DISTNAME=	zphoto-1.2
-PKGREVISION=	122
+PKGREVISION=	123
 CATEGORIES=	graphics
 MASTER_SITES=	http://0xcc.net/zphoto/
 

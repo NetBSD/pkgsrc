@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.66 2026/12/17 17:12:07 adam Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/18 13:34:25 wiz Exp $
 
 DISTNAME=	raptor2-2.0.16
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	textproc
 #MASTER_SITES=	http://download.librdf.org/source/
 

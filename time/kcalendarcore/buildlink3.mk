@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.29 2026/11/11 11:56:03 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.30 2026/12/18 13:34:27 wiz Exp $
 
 BUILDLINK_TREE+=	kcalendarcore
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kcalendarcore
 KCALENDARCORE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kcalendarcore+=	kcalendarcore>=5.64.0
-BUILDLINK_ABI_DEPENDS.kcalendarcore?=	kcalendarcore>=5.116.0nb11
+BUILDLINK_ABI_DEPENDS.kcalendarcore?=	kcalendarcore>=5.116.0nb13
 BUILDLINK_PKGSRCDIR.kcalendarcore?=	../../time/kcalendarcore
 
 .include "../../x11/qt5-qtbase/buildlink3.mk"

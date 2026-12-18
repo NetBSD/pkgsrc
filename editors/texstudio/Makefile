@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.122 2026/12/17 17:09:19 adam Exp $
+# $NetBSD: Makefile,v 1.123 2026/12/18 13:31:37 wiz Exp $
 
 DISTNAME=	texstudio-4.9.7
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_GITHUB:=texstudio-org/}
 

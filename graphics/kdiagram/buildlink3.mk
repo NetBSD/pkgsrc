@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.21 2026/11/11 11:53:47 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.22 2026/12/18 13:32:28 wiz Exp $
 
 BUILDLINK_TREE+=	kdiagram
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kdiagram
 KDIAGRAM_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kdiagram+=	kdiagram>=2.8.0
-BUILDLINK_ABI_DEPENDS.kdiagram?=	kdiagram>=3.0.1nb8
+BUILDLINK_ABI_DEPENDS.kdiagram?=	kdiagram>=3.0.1nb10
 BUILDLINK_PKGSRCDIR.kdiagram?=		../../graphics/kdiagram
 
 .include "../../graphics/qt6-qtsvg/buildlink3.mk"

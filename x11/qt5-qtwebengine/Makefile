@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.110 2026/12/17 17:12:48 adam Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/18 13:35:07 wiz Exp $
 # FIXME: build fails when protobuf and abseil packages are installed.
 
 DISTNAME=	qtwebengine-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtwebengine-${QTVERSION}
-PKGREVISION=	7
+PKGREVISION=	8
 COMMENT=	Chromium-based web engine for Qt5
 
 MAKE_ENV+=		QTDIR=${QTDIR}

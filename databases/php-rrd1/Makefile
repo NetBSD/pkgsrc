@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.16 2026/12/17 17:08:48 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/18 13:31:05 wiz Exp $
 
 MODNAME=	rrd
 PECL_VERSION=	1.1.3
-PKGREVISION=	36
+PKGREVISION=	37
 CATEGORIES=	databases
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

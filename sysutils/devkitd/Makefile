@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.16 2026/12/17 17:11:48 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/18 13:34:06 wiz Exp $
 #
 
 DISTNAME=	devkitd-jmcneill-003
 PKGNAME=	${DISTNAME:S/-jmcneill//}
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	sysutils
 #MASTER_SITES=	http://www.invisible.ca/~jmcneill/devkitd/
 

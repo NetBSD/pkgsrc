@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.42 2026/12/17 17:09:12 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/18 13:31:30 wiz Exp $
 
 DISTNAME=	rugged-1.9.6
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.55 2026/12/17 17:12:50 adam Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/18 13:35:09 wiz Exp $
 
 DISTNAME=	rofi-2.0.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=davatorium/}
 # We need to specify this way to get submodules fetched

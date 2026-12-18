@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.26 2026/12/17 17:11:53 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/18 13:34:11 wiz Exp $
 
 DISTNAME=	libfm-1.3.0.2
 PKGNAME=	libfm-extra-1.3.0.2
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=pcmanfm/}
 EXTRACT_SUFX=	.tar.xz

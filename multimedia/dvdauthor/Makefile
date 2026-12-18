@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.117 2026/12/17 17:11:04 adam Exp $
+# $NetBSD: Makefile,v 1.118 2026/12/18 13:33:22 wiz Exp $
 
 DISTNAME=		dvdauthor-0.7.2
-PKGREVISION=		74
+PKGREVISION=		75
 CATEGORIES=		multimedia
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=dvdauthor/}
 

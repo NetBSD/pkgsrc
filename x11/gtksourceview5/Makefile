@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.26 2026/12/18 10:15:28 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/18 13:34:48 wiz Exp $
 
 DISTNAME=	gtksourceview-5.22.1
 PKGNAME=	${DISTNAME:S/gtksourceview/gtksourceview5/}
+PKGREVISION=	1
 CATEGORIES=	x11 gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gtksourceview/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

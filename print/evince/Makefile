@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.208 2026/12/17 17:11:31 adam Exp $
+# $NetBSD: Makefile,v 1.209 2026/12/18 13:33:49 wiz Exp $
 
 DISTNAME=	evince-48.4
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	print gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/evince/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

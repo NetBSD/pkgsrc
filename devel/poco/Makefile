@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.20 2026/12/17 17:09:10 adam Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/18 13:31:27 wiz Exp $
 
 PKGNAME=	poco-${POCO_VERSION}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel
 
 COMMENT=	POCO C++ Foundation libraries

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.45 2026/12/17 17:09:04 adam Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/18 13:31:21 wiz Exp $
 
 DISTNAME=	libadwaita-1.10.0
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

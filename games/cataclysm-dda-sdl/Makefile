@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.27 2026/12/17 17:09:34 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/18 13:31:53 wiz Exp $
 
-PKGREVISION= 19
+PKGREVISION= 20
 .include "../../games/cataclysm-dda/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/-dda/-dda-sdl/}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:12:10 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:34:29 wiz Exp $
 
 DISTNAME=	GooCalendar-0.8.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:tl}
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	time python
 MASTER_SITES=	${MASTER_SITE_PYPI:=G/GooCalendar/}
 

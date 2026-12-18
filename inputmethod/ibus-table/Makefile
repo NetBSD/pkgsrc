@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.38 2026/12/17 17:10:32 adam Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/18 13:32:51 wiz Exp $
 
 DISTNAME=	ibus-table-1.17.5
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	inputmethod
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kaio/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

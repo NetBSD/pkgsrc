@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.63 2026/12/17 17:09:54 adam Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/18 13:32:13 wiz Exp $
 
 DISTNAME=	geoclue-2.5.7
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	geography
 MASTER_SITES=	https://gitlab.freedesktop.org/geoclue/geoclue/-/archive/${PKGVERSION_NOREV}/
 

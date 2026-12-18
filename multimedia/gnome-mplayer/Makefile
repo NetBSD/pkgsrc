@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.126 2026/12/17 17:11:06 adam Exp $
+# $NetBSD: Makefile,v 1.127 2026/12/18 13:33:24 wiz Exp $
 
 DISTNAME=	gnome-mplayer-1.0.9
-PKGREVISION=	84
+PKGREVISION=	85
 CATEGORIES=	multimedia
 MASTER_SITES=	http://gnome-mplayer.googlecode.com/svn/packages/
 

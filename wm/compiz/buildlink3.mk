@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.90 2026/11/25 14:42:18 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.91 2026/12/18 13:34:31 wiz Exp $
 
 BUILDLINK_TREE+=	compiz
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	compiz
 COMPIZ_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.compiz+=	compiz>=0.6.2
-BUILDLINK_ABI_DEPENDS.compiz+=	compiz>=0.8.8nb109
+BUILDLINK_ABI_DEPENDS.compiz+=	compiz>=0.8.8nb111
 BUILDLINK_PKGSRCDIR.compiz?=	../../wm/compiz
 
 pkgbase := compiz

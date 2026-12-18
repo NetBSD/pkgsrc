@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.50 2026/12/17 17:09:21 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/18 13:31:39 wiz Exp $
 
 DISTNAME=	bsnes-115
-PKGREVISION=	45
+PKGREVISION=	46
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=bsnes-emu/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/12/17 17:08:25 adam Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/18 13:30:41 wiz Exp $
 
 DISTNAME=	jack-keyboard-2.7.2
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=jack-keyboard/}
 

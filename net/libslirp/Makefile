@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.13 2026/12/17 17:11:23 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/18 13:33:41 wiz Exp $
 
 DISTNAME=	libslirp-4.9.3
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	net
 MASTER_SITES=	https://gitlab.freedesktop.org/-/project/2767/uploads/bdcbb727b502f93d312e631cc0980055/
 EXTRACT_SUFX=	.tar.xz

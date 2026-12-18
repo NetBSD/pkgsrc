@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.72 2026/12/17 17:09:24 adam Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/18 13:31:42 wiz Exp $
 
 DISTNAME=	libspectrum-1.9.0
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=fuse-emulator/}
 

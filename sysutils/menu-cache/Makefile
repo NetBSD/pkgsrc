@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.15 2026/12/17 17:11:55 adam Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/18 13:34:13 wiz Exp $
 #
 
 DISTNAME=	menu-cache-1.1.0
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=lxde/}
 EXTRACT_SUFX=	.tar.xz

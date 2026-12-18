@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.71 2026/12/17 17:09:07 adam Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/18 13:31:25 wiz Exp $
 
-PKGREVISION= 3
+PKGREVISION= 4
 .include "../../lang/llvm/version.mk"
 
 PKGNAME=	lldb-${LLVM_VERSION}

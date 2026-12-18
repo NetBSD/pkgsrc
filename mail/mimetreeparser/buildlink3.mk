@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.13 2026/11/11 11:54:25 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.14 2026/12/18 13:33:03 wiz Exp $
 
 BUILDLINK_TREE+=	mimetreeparser
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	mimetreeparser
 MIMETREEPARSER_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.mimetreeparser+=	mimetreeparser>=25.08.3
-BUILDLINK_ABI_DEPENDS.mimetreeparser?=	mimetreeparser>=26.08.0nb4
+BUILDLINK_ABI_DEPENDS.mimetreeparser?=	mimetreeparser>=26.08.0nb6
 BUILDLINK_PKGSRCDIR.mimetreeparser?=	../../mail/mimetreeparser
 
 .include "../../devel/kf6-ki18n/buildlink3.mk"

@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.46 2026/12/17 17:11:47 adam Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/18 13:34:05 wiz Exp $
 
 COLLECTD_PACKAGE=	rrdtool
 COLLECTD_PLUGINS=	rrdtool rrdcached
 
 COMMENT=		Statistics collection daemon - rrdtool plugins
-PKGREVISION=		24
+PKGREVISION=		25
 
 .include "../../databases/rrdtool/buildlink3.mk"
 COLLECTD_LIB.rrd=	${BUILDLINK_PREFIX.rrdtool}

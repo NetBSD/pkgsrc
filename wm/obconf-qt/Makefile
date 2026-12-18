@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.56 2026/12/17 17:12:15 adam Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/18 13:34:33 wiz Exp $
 
 .include "../../meta-pkgs/lxqt/Makefile.common"
 
 DISTNAME=	obconf-qt-0.16.6
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	wm
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

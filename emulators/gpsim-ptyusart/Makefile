@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:09:24 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:31:42 wiz Exp $
 #
 
 DISTNAME=	ptyusart-0.3.2
 PKGNAME=	gpsim-${DISTNAME}
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	emulators
 MASTER_SITES=	https://largo.lip6.fr/~bouyer/pic/
 

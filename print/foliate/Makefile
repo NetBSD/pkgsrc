@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.62 2026/12/17 17:11:31 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/18 13:33:49 wiz Exp $
 
 DISTNAME=	foliate-3.3.0
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	print
 MASTER_SITES=	${MASTER_SITE_GITHUB:=johnfactotum/}
 EXTRACT_USING=	bsdtar

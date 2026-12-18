@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.63 2026/12/17 17:11:20 adam Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/18 13:33:38 wiz Exp $
 
 DISTNAME=	gupnp-dlna-0.12.0
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gupnp-dlna/${PKGVERSION_NOREV:R}//}
 EXTRACT_SUFX=	.tar.xz

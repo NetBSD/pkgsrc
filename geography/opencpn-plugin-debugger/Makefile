@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.41 2026/12/17 17:09:55 adam Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/18 13:32:14 wiz Exp $
 
 VERSION=	20170414
 DISTNAME=	ocpndebugger_pi-${VERSION}
 PKGNAME=	opencpn-plugin-debugger-${VERSION}
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	geography
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nohal/}
 GITHUB_PROJECT=	ocpndebugger_pi

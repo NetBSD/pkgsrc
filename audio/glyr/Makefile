@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.70 2026/12/17 17:08:20 adam Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/18 13:30:36 wiz Exp $
 
 DISTNAME=	glyr-1.0.10
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=sahib/}
 

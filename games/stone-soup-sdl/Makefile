@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.54 2026/12/17 17:09:51 adam Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/18 13:32:09 wiz Exp $
 
-PKGREVISION= 13
+PKGREVISION= 14
 .include "../../games/stone-soup/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/_/-/:S/-soup/-soup-sdl/:S/-nodeps//1}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.113 2026/12/17 17:10:31 adam Exp $
+# $NetBSD: Makefile,v 1.114 2026/12/18 13:32:50 wiz Exp $
 
 PKGNAME=	ibus-${DISTNAME}
-PKGREVISION=	20
+PKGREVISION=	21
 
 INSTALLATION_DIRS+=	libexec share/ibus share/ibus/component \
 			share/ibus-mozc

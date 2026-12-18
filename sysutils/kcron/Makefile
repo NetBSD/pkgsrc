@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.71 2026/12/17 17:11:52 adam Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/18 13:34:10 wiz Exp $
 
 DISTNAME=	kcron-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	sysutils
 
 HOMEPAGE=	https://apps.kde.org/en-gb/kcron/

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.33 2026/12/17 17:12:32 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 13:34:50 wiz Exp $
 
-PKGREVISION= 31
+PKGREVISION= 32
 .include "Makefile.common"
 
 CATEGORIES=	x11

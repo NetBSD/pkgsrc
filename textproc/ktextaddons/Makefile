@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:12:05 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:34:24 wiz Exp $
 
 DISTNAME=	ktextaddons-2.1.2
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_KDE:=ktextaddons/}
 

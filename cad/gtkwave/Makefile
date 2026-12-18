@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.155 2026/12/17 16:56:15 adam Exp $
+# $NetBSD: Makefile,v 1.156 2026/12/18 13:30:52 wiz Exp $
 
 DISTNAME=	gtkwave-gtk3-3.3.128
 PKGNAME=	${DISTNAME:S/-gtk3//}
+PKGREVISION=	1
 CATEGORIES=	cad
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gtkwave/}
 #MASTER_SITES=	http://home.nc.rr.com/gtkwave/

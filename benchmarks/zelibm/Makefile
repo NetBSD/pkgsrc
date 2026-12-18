@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.41 2026/12/17 17:08:35 adam Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/18 13:30:51 wiz Exp $
 #
 
 DISTNAME=		zelibm
 PKGNAME=		zelibm-0
-PKGREVISION=		33
+PKGREVISION=		34
 CATEGORIES=		benchmarks
 MASTER_SITES=		https://akkadia.org/drepper/libm/
 

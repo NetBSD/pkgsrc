@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.19 2026/12/17 17:08:45 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/18 13:31:02 wiz Exp $
 
 GITHUB_PROJECT=	libkkc
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}
 DISTNAME=	libkkc-0.3.5
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	converters textproc japanese inputmethod
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ueno/}
 

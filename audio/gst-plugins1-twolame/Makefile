@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/12/17 17:08:25 adam Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/18 13:30:40 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-good/-twolame/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	audio gnome
 
 COMMENT=	Open source multimedia framework - MP2 encoder plugin

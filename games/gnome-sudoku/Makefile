@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:09:39 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:31:58 wiz Exp $
 
 DISTNAME=	gnome-sudoku-40.2
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	games gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gnome-sudoku/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

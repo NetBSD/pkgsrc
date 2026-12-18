@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.81 2026/12/17 17:10:31 adam Exp $
+# $NetBSD: Makefile,v 1.82 2026/12/18 13:32:50 wiz Exp $
 #
 
 DISTNAME=	ibus-m17n-1.3.4
-PKGREVISION=	64
+PKGREVISION=	65
 CATEGORIES=	inputmethod
 MASTER_SITES=	http://ibus.googlecode.com/files/
 

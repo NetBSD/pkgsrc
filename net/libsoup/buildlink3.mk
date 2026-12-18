@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.56 2026/11/11 11:55:05 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.57 2026/12/18 13:33:41 wiz Exp $
 
 BUILDLINK_TREE+=	libsoup
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libsoup
 LIBSOUP_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libsoup+=	libsoup>=2.50.0
-BUILDLINK_ABI_DEPENDS.libsoup+=	libsoup>=2.74.3nb17
+BUILDLINK_ABI_DEPENDS.libsoup+=	libsoup>=2.74.3nb19
 
 BUILDLINK_PKGSRCDIR.libsoup?=	../../net/libsoup
 

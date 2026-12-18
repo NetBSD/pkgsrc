@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.124 2026/12/17 17:11:09 adam Exp $
+# $NetBSD: Makefile,v 1.125 2026/12/18 13:33:27 wiz Exp $
 
 DISTNAME=	kdenlive-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	multimedia
 
 HOMEPAGE=	https://www.kdenlive.org/

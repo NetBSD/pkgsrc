@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.10 2026/12/17 17:09:14 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/18 13:31:32 wiz Exp $
 
 DISTNAME=	zix-0.8.2
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel
 MASTER_SITES=	https://download.drobilla.net/
 EXTRACT_SUFX=	.tar.xz

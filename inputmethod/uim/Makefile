@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.211 2026/12/17 17:10:37 adam Exp $
+# $NetBSD: Makefile,v 1.212 2026/12/18 13:32:55 wiz Exp $
 
-PKGREVISION= 12
+PKGREVISION= 13
 .include "../../inputmethod/uim/Makefile.common"
 
 COMMENT=	Multilingual input method library

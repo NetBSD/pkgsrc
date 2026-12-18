@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.78 2026/12/17 17:10:05 adam Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/18 13:32:24 wiz Exp $
 #
 
 DISTNAME=	libmng-1.0.10
 PKGNAME=	${DISTNAME:S/libmng/gmngview/}
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libmng/}
 

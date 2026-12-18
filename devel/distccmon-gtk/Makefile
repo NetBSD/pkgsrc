@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:08:54 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:31:11 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/-/-gtk-/}
-PKGREVISION=	21
+PKGREVISION=	22
 COMMENT=	Graphical monitor for distcc, the distributed C/C++ compiler
 
 .include "../../devel/distcc/Makefile.common"

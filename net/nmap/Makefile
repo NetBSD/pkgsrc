@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.158 2026/12/17 17:11:25 adam Exp $
+# $NetBSD: Makefile,v 1.159 2026/12/18 13:33:43 wiz Exp $
 
-PKGREVISION= 1
+PKGREVISION= 2
 .include "Makefile.common"
 
 COMMENT=	Network/port scanner with OS detection

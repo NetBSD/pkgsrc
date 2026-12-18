@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:10:01 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:32:20 wiz Exp $
 
 DISTNAME=	dmtx-utils-0.7.6
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=dmtx/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

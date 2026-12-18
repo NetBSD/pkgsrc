@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:10:04 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:32:22 wiz Exp $
 
 DISTNAME=	gdk-pixbuf-xlib-2.40.2
 # historical reasons
 PKGNAME=	${DISTNAME:S/pixbuf/pixbuf2/}
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gdk-pixbuf-xlib/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

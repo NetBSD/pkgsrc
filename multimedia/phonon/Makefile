@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.88 2026/12/17 17:11:12 adam Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/18 13:33:30 wiz Exp $
 
 DISTNAME=	phonon-4.10.3
 
 COMMENT=	Multimedia API for KDE and QT
-PKGREVISION=	26
+PKGREVISION=	27
 
 .include "Makefile.common"
 

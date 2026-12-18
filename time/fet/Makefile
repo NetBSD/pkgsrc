@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.82 2026/12/17 17:12:08 adam Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/18 13:34:27 wiz Exp $
 
 DISTNAME=	fet-5.25.0
-PKGREVISION=	73
+PKGREVISION=	74
 CATEGORIES=	time
 MASTER_SITES=	https://lalescu.ro/liviu/fet/download/
 EXTRACT_SUFX=	.tar.bz2

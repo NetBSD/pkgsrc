@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/12/17 17:10:00 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/18 13:32:18 wiz Exp $
 
 DISTNAME=	chafa-1.18.3
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hpjansson/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

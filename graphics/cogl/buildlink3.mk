@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/11/25 14:42:11 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/18 13:32:19 wiz Exp $
 #
 
 BUILDLINK_TREE+=	cogl
@@ -7,7 +7,7 @@ BUILDLINK_TREE+=	cogl
 COGL_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.cogl+=	cogl>=1.14.0
-BUILDLINK_ABI_DEPENDS.cogl+=	cogl>=1.22.0nb27
+BUILDLINK_ABI_DEPENDS.cogl+=	cogl>=1.22.0nb29
 BUILDLINK_PKGSRCDIR.cogl?=	../../graphics/cogl
 
 .include "../../devel/glib2/buildlink3.mk"

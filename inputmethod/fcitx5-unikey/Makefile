@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.32 2026/12/17 17:10:30 adam Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/18 13:32:48 wiz Exp $
 
 DISTNAME=	fcitx5-unikey-5.1.2
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	inputmethod
 MASTER_SITES=	https://download.fcitx-im.org/fcitx5/fcitx5-unikey/
 EXTRACT_SUFX=	.tar.xz

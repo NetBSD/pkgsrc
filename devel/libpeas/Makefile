@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.78 2026/12/17 17:09:06 adam Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/18 13:31:24 wiz Exp $
 
 DISTNAME=	libpeas-1.26.0
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libpeas/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

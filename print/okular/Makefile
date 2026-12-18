@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.184 2026/12/17 17:11:33 adam Exp $
+# $NetBSD: Makefile,v 1.185 2026/12/18 13:33:51 wiz Exp $
 
 DISTNAME=	okular-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	print
 
 HOMEPAGE=	https://kde.org/applications/graphics/okular/

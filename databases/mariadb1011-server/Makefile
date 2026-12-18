@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:08:47 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:31:04 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/-/-server-/}
-PKGREVISION=	6
+PKGREVISION=	7
 COMMENT=	MariaDB 10.11, a free MySQL compatible database (server)
 
 CONFLICTS=	mysql-server-[0-9]*

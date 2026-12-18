@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.49 2026/12/17 17:12:17 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/18 13:34:35 wiz Exp $
 
 DISTNAME=	badwolf-1.4.0
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	www
 MASTER_SITES=	https://distfiles.hacktivis.me/releases/badwolf/
 

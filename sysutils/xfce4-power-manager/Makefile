@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.50 2026/12/17 17:12:01 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/18 13:34:19 wiz Exp $
 
-PKGREVISION=	14
+PKGREVISION=	15
 .include "../../meta-pkgs/xfce4/Makefile.common"
 
 DISTNAME=	xfce4-power-manager-4.20.0

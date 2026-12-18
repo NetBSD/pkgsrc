@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.23 2026/12/17 17:12:43 adam Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/18 13:35:01 wiz Exp $
 
 DISTNAME=	pyotherside-1.6.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/py//}
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	x11 lang
 MASTER_SITES=	${MASTER_SITE_GITHUB:=thp/}
 GITHUB_PROJECT=	pyotherside

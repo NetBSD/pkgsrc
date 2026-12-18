@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.50 2026/12/17 17:09:55 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/18 13:32:14 wiz Exp $
 #
 
 VERSION=	1.6.8
 DISTNAME=	ocpn_draw_pi-${VERSION}
 PKGNAME=	opencpn-plugin-draw-${VERSION}
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	geography
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jongough/}
 GITHUB_PROJECT=	ocpn_draw_pi

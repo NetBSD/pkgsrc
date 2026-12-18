@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.151 2026/12/17 17:10:41 adam Exp $
+# $NetBSD: Makefile,v 1.152 2026/12/18 13:32:59 wiz Exp $
 
 DISTNAME=	akonadi-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	mail
 
 HOMEPAGE=	https://community.kde.org/KDE_PIM/Akonadi

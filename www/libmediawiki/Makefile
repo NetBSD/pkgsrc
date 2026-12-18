@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/12/17 17:12:20 adam Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/18 13:34:38 wiz Exp $
 
 DISTNAME=	libmediawiki-5.37.0
-PKGREVISION=	32
+PKGREVISION=	33
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_KDE:=libmediawiki/}
 

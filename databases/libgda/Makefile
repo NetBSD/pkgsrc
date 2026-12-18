@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.64 2026/12/17 17:08:46 adam Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/18 13:31:03 wiz Exp $
 
-PKGREVISION= 23
+PKGREVISION= 24
 .include "Makefile.common"
 .include "options.mk"
 

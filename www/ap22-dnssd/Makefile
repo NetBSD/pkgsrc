@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.60 2026/12/17 17:12:17 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/18 13:34:35 wiz Exp $
 
 DISTNAME=	mod_dnssd-0.6
 PKGNAME=	ap24-${DISTNAME:S/mod_//}
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	www
 MASTER_SITES=	http://0pointer.de/lennart/projects/mod_dnssd/
 

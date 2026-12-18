@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.66 2026/12/17 17:11:49 adam Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/18 13:34:07 wiz Exp $
 
 DISTNAME=	dvdisaster-0.79.5
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	sysutils
 MASTER_SITES=	https://dvdisaster.jcea.es/downloads/
 EXTRACT_SUFX=	.tar.bz2

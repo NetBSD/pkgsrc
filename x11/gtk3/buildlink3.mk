@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.68 2026/11/11 11:56:29 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.69 2026/12/18 13:34:47 wiz Exp $
 
 BUILDLINK_TREE+=	gtk3
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	gtk3
 GTK3_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.gtk3+=	gtk3+>=3.0.0
-BUILDLINK_ABI_DEPENDS.gtk3+=	gtk3+>=3.24.52nb6
+BUILDLINK_ABI_DEPENDS.gtk3+=	gtk3+>=3.24.52nb8
 BUILDLINK_PKGSRCDIR.gtk3?=	../../x11/gtk3
 
 .include "../../mk/bsd.fast.prefs.mk"

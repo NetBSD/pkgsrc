@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.77 2026/12/17 17:12:22 adam Exp $
+# $NetBSD: Makefile,v 1.78 2026/12/18 13:34:40 wiz Exp $
 
 DISTNAME=	${PKGNAME_NOREV}-stable-src
 PKGNAME=	privoxy-4.2.0
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	www
 MASTER_SITES=	https://www.privoxy.org/sf-download-mirror/Sources/${PKGVERSION_NOREV}%20(stable)/
 

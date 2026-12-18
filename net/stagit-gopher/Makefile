@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.12 2026/12/17 17:11:27 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/18 13:33:45 wiz Exp $
 
 DISTNAME=	stagit-gopher-1.2
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	net
 MASTER_SITES=	https://codemadness.org/releases/stagit-gopher/
 

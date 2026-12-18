@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.95 2026/12/17 17:12:04 adam Exp $
+# $NetBSD: Makefile,v 1.96 2026/12/18 13:34:22 wiz Exp $
 
 DISTNAME=	gtkspell-2.0.16
-PKGREVISION=	52
+PKGREVISION=	53
 CATEGORIES=	textproc devel
 MASTER_SITES=	http://gtkspell.sourceforge.net/download/
 

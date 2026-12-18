@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.5 2026/11/11 11:54:22 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.6 2026/12/18 13:33:01 wiz Exp $
 
 BUILDLINK_TREE+=	kf6-kmime
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kf6-kmime
 KF6_KMIME_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kf6-kmime+=	kf6-kmime>=6.29.0
-BUILDLINK_ABI_DEPENDS.kf6-kmime?=		kf6-kmime>=6.29.0nb4
+BUILDLINK_ABI_DEPENDS.kf6-kmime?=		kf6-kmime>=6.29.0nb6
 BUILDLINK_PKGSRCDIR.kf6-kmime?=		../../mail/kf6-kmime
 
 .include "../../devel/kf6-ki18n/buildlink3.mk"

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.61 2026/12/17 17:08:39 adam Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/18 13:30:56 wiz Exp $
 
 DISTNAME=	loudmouth-1.5.4
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	chat
 MASTER_SITES=	https://mcabber.com/files/loudmouth/
 EXTRACT_SUFX=	.tar.bz2

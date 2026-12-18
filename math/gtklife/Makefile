@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:49 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:33:07 wiz Exp $
 
 DISTNAME=	gtklife-5.1
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	math
 #MASTER_SITES=	http://ironphoenix.org/tril/gtklife/
 

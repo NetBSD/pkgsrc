@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.62 2026/12/17 17:09:39 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/18 13:31:58 wiz Exp $
 
 DISTNAME=		Level9_4.0_Source
 PKGNAME=		gtklevel9-4.0
-PKGREVISION=		53
+PKGREVISION=		54
 CATEGORIES=		games
 MASTER_SITES=		http://www.ifarchive.org/if-archive/level9/interpreters/level9/
 EXTRACT_SUFX=		.zip

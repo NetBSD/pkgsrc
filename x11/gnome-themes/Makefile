@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.129 2026/12/17 17:12:27 adam Exp $
+# $NetBSD: Makefile,v 1.130 2026/12/18 13:34:45 wiz Exp $
 #
 
 DISTNAME=		gnome-themes-2.32.1
-PKGREVISION=		46
+PKGREVISION=		47
 CATEGORIES=		x11
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/gnome-themes/2.32/}
 EXTRACT_SUFX=		.tar.bz2

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.99 2026/12/17 17:10:53 adam Exp $
+# $NetBSD: Makefile,v 1.100 2026/12/18 13:33:11 wiz Exp $
 
 DISTNAME=		gperiodic-2.0.10
-PKGREVISION=		47
+PKGREVISION=		48
 CATEGORIES=		misc x11
 #MASTER_SITES=		http://www.frantz.fi/software/
 

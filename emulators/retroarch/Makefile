@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.89 2026/12/17 17:09:26 adam Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/18 13:31:45 wiz Exp $
 
-PKGREVISION= 42
+PKGREVISION= 43
 .include "version.mk"
 
 PKGNAME=	retroarch-${RETROARCH_VERSION}

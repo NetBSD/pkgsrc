@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.109 2026/12/17 17:10:18 adam Exp $
+# $NetBSD: Makefile,v 1.110 2026/12/18 13:32:37 wiz Exp $
 
 DISTNAME=	pillow-13.0.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/^p/P/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	graphics python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pillow/}
 

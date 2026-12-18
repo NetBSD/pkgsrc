@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.109 2026/12/17 17:11:39 adam Exp $
+# $NetBSD: Makefile,v 1.110 2026/12/18 13:33:57 wiz Exp $
 
 DISTNAME=	kwallet-${KF5VER}
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	security
 
 HOMEPAGE=	https://community.kde.org/Frameworks

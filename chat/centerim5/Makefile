@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.37 2026/12/17 17:08:38 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/18 13:30:54 wiz Exp $
 
 DISTNAME=	centerim5-5.0.1
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	chat
 #MASTER_SITES=	http://www.centerim.org/download/cim5/
 

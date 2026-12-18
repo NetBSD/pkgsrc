@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.110 2026/12/17 17:09:29 adam Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/18 13:31:47 wiz Exp $
 
 DISTNAME=	yabause-0.9.15
-PKGREVISION=	56
+PKGREVISION=	57
 CATEGORIES=	emulators
 MASTER_SITES=	https://www.aydogan.net/distfiles/emulators/
 

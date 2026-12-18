@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.52 2026/12/17 17:11:34 adam Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/18 13:33:53 wiz Exp $
 
 DISTNAME=	psutils-3.3.18
 # renamed from pspdfutils to psutils in 3.3.7
 # TODO: follow suit
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/ps/pspdf/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	print python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/psutils/}
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.26 2026/12/17 17:09:56 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/18 13:32:14 wiz Exp $
 #
 
 VERSION=	2.2.12
-PKGREVISION=	23
+PKGREVISION=	24
 DISTNAME=	ocpn_plots_pi-${VERSION}
 PKGNAME=	opencpn-plugin-plots-${VERSION}
 CATEGORIES=	geography

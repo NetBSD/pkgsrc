@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.78 2026/12/17 17:12:05 adam Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/18 13:34:24 wiz Exp $
 
 DISTNAME=	libcroco-0.6.13
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libcroco/0.6/}
 EXTRACT_SUFX=	.tar.xz

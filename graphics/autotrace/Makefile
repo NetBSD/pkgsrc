@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.139 2026/12/17 17:09:58 adam Exp $
+# $NetBSD: Makefile,v 1.140 2026/12/18 13:32:17 wiz Exp $
 
 DISTNAME=	autotrace-0.31.10
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	graphics cad
 MASTER_SITES=	${MASTER_SITE_GITHUB:=autotrace/}
 GITHUB_PROJECT=	autotrace

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.91 2026/12/17 17:09:41 adam Exp $
+# $NetBSD: Makefile,v 1.92 2026/12/18 13:32:00 wiz Exp $
 
 DISTNAME=	kblocks-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	games
 
 HOMEPAGE=	https://kde.org/applications/games/kblocks/

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.38 2026/12/17 17:12:29 adam Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/18 13:34:47 wiz Exp $
 
 DISTNAME=	unico-1.0.2
 PKGNAME=	gtk3-engines-${DISTNAME}
-PKGREVISION=	36
+PKGREVISION=	37
 CATEGORIES=	x11
 MASTER_SITES=	https://launchpad.net/unico/1.0/1.0.2/+download/
 

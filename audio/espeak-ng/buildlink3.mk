@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.7 2026/09/29 06:03:42 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.8 2026/12/18 13:30:34 wiz Exp $
 
 BUILDLINK_TREE+=	espeak-ng
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	espeak-ng
 ESPEAK_NG_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.espeak-ng+=	espeak-ng>=1.51
-BUILDLINK_ABI_DEPENDS.espeak-ng+=	espeak-ng>=1.52.0nb6
+BUILDLINK_ABI_DEPENDS.espeak-ng+=	espeak-ng>=1.52.0nb8
 BUILDLINK_PKGSRCDIR.espeak-ng?=		../../audio/espeak-ng
 BUILDLINK_INCDIRS.espeak-ng?=		include/espeak-ng
 

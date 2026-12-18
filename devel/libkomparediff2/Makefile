@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.77 2026/12/17 17:09:06 adam Exp $
+# $NetBSD: Makefile,v 1.78 2026/12/18 13:31:24 wiz Exp $
 
 DISTNAME=	libkomparediff2-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	devel
 
 HOMEPAGE=	https://kde.org/applications/development/kompare/

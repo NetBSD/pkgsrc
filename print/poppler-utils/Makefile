@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.95 2026/12/17 17:11:34 adam Exp $
+# $NetBSD: Makefile,v 1.96 2026/12/18 13:33:52 wiz Exp $
 
 PKGNAME=	poppler-utils-${POPPLER_VERS}
-PKGREVISION=	6
+PKGREVISION=	7
 COMMENT=	PDF utilities (from poppler)
 
 CONFLICTS+=	poppler-0.5.1{,nb*}

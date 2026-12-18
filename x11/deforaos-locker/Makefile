@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.57 2026/12/17 17:12:25 adam Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/18 13:34:44 wiz Exp $
 
 DISTNAME=	Locker-0.4.2
 PKGNAME=	deforaos-locker-0.4.2
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	x11
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Locker/
 

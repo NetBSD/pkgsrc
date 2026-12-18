@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.13 2026/12/17 17:10:56 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/18 13:33:14 wiz Exp $
 
 DISTNAME=	kuserfeedback-${KF6VER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://community.kde.org/Frameworks

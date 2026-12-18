@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/12/17 17:09:19 adam Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/18 13:31:37 wiz Exp $
 
 PKGNAME=	vim-gtk3-${VIM_VERSION}.${VIM_PATCHLEVEL}
-PKGREVISION=	1
+PKGREVISION=	2
 
 COMMENT=	Vim editor (vi clone) with X11 GTK3 GUI
 

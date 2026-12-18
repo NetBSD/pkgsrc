@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.37 2026/12/17 17:10:30 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/18 13:32:49 wiz Exp $
 
 DISTNAME=	ibus-anthy-1.5.15
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	inputmethod japanese
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ibus/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

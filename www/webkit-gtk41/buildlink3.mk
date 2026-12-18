@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.7 2026/11/11 11:56:24 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.8 2026/12/18 13:34:42 wiz Exp $
 
 BUILDLINK_TREE+=	webkit-gtk41
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	webkit-gtk41
 WEBKIT_GTK41_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.webkit-gtk41+=	webkit-gtk41>=2.52.6
-BUILDLINK_ABI_DEPENDS.webkit-gtk41?=	webkit-gtk41>=2.54.2nb1
+BUILDLINK_ABI_DEPENDS.webkit-gtk41?=	webkit-gtk41>=2.54.5nb2
 BUILDLINK_PKGSRCDIR.webkit-gtk41?=	../../www/webkit-gtk41
 
 USE_CXX_FEATURES=	c++23

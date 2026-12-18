@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.147 2026/12/17 17:12:48 adam Exp $
+# $NetBSD: Makefile,v 1.148 2026/12/18 13:35:07 wiz Exp $
 
 QTWKVERSION=	5.212.0-alpha4
 DISTNAME=	qtwebkit-${QTWKVERSION}
 PKGNAME=	qt5-qtwebkit-${QTWKVERSION:S/-/./}
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	x11 www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=qtwebkit/}
 GITHUB_PROJECT=	qtwebkit

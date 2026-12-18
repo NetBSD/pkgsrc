@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.61 2026/12/17 17:09:29 adam Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/18 13:31:47 wiz Exp $
 #
 
 DISTNAME=	curlftpfs-0.9.2
 PKGNAME=	fuse-${DISTNAME}
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	filesystems
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=curlftpfs/}
 

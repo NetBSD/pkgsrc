@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.102 2026/12/17 17:11:38 adam Exp $
+# $NetBSD: Makefile,v 1.103 2026/12/18 13:33:57 wiz Exp $
 
 DISTNAME=	keepassxc-2.8.0-src
 PKGNAME=	${DISTNAME:S/-src//}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=keepassxreboot/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

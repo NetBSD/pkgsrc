@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.20 2026/11/11 11:56:29 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.21 2026/12/18 13:34:48 wiz Exp $
 
 BUILDLINK_TREE+=	gtkmm4
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	gtkmm4
 GTKMM4_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.gtkmm4+=	gtkmm4>=4.2.0
-BUILDLINK_ABI_DEPENDS.gtkmm4+=	gtkmm4>=4.24.0nb3
+BUILDLINK_ABI_DEPENDS.gtkmm4+=	gtkmm4>=4.24.0nb5
 BUILDLINK_PKGSRCDIR.gtkmm4?=	../../x11/gtkmm4
 
 .include "../../x11/gtk4/buildlink3.mk"

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:09:04 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:31:22 wiz Exp $
 
-PKGREVISION= 7
+PKGREVISION= 8
 .include "../../meta-pkgs/libdbusmenu/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/-/-glib-/}

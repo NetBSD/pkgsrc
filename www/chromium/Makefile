@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.111 2026/12/17 17:12:17 adam Exp $
+# $NetBSD: Makefile,v 1.112 2026/12/18 13:34:36 wiz Exp $
 
 DISTNAME=			chromium-${VERSION}
 VERSION=			159.0.8154.58
-PKGREVISION=			1
+PKGREVISION=			2
 CATEGORIES=			www
 MASTER_SITES=			https://commondatastorage.googleapis.com/chromium-browser-official/
 #MASTER_SITES=			${MASTER_SITE_GITHUB:=chromium-linux-tarballs/}chromium-tarballs/releases/download/${VERSION}/

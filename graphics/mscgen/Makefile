@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:10:15 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:32:33 wiz Exp $
 #
 
 DISTNAME=		mscgen-src-0.20
 PKGNAME=		${DISTNAME:S/-src-/-/}
-PKGREVISION=		25
+PKGREVISION=		26
 CATEGORIES=		devel graphics
 MASTER_SITES=		http://www.mcternan.me.uk/mscgen/software/
 

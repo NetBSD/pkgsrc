@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.19 2026/12/17 17:12:42 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/18 13:35:00 wiz Exp $
 
 DISTNAME=	layer-shell-qt-${PLASMAVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	x11
 
 HOMEPAGE=	https://invent.kde.org/plasma/layer-shell-qt

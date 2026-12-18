@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.92 2026/12/17 17:10:05 adam Exp $
+# $NetBSD: Makefile,v 1.93 2026/12/18 13:32:24 wiz Exp $
 
 DISTNAME=	gmic_3.2.3
 PKGNAME=	${DISTNAME:S/_/-/}
-PKGREVISION=	51
+PKGREVISION=	52
 CATEGORIES=	graphics
 MASTER_SITES=	https://gmic.eu/files/source/
 

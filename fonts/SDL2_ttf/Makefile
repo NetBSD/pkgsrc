@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.37 2026/12/17 17:09:30 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/18 13:31:49 wiz Exp $
 
 DISTNAME=	SDL2_ttf-2.24.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	fonts devel
 MASTER_SITES=	https://www.libsdl.org/projects/SDL_ttf/release/
 

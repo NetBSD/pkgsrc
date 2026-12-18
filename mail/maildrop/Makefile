@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.83 2026/12/17 17:10:45 adam Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/18 13:33:02 wiz Exp $
 
 DISTNAME=	maildrop-3.1.6
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	mail
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.110 2026/12/17 17:08:55 adam Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/18 13:31:12 wiz Exp $
 
 DISTNAME=	gdl-3.34.0
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gdl/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

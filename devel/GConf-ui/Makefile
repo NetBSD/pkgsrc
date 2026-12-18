@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.82 2026/12/17 17:08:50 adam Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/18 13:31:07 wiz Exp $
 
-PKGREVISION= 11
+PKGREVISION= 12
 .include "../../devel/GConf/Makefile.common"
 
 PKGNAME=	GConf-ui-${GCONF_VERSION}

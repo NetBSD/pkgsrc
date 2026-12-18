@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.57 2026/12/17 17:08:52 adam Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/18 13:31:09 wiz Exp $
 
 DISTNAME=	appdata_tools-0.1.7
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hughsie/}
 GITHUB_PROJECT=	appdata-tools

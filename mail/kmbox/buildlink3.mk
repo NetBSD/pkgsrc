@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.34 2026/11/11 11:54:23 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.35 2026/12/18 13:33:02 wiz Exp $
 
 BUILDLINK_TREE+=	kmbox
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kmbox
 KMBOX_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kmbox+=	kmbox>=25.08.2
-BUILDLINK_ABI_DEPENDS.kmbox?=	kmbox>=26.08.0nb4
+BUILDLINK_ABI_DEPENDS.kmbox?=	kmbox>=26.08.0nb6
 BUILDLINK_PKGSRCDIR.kmbox?=	../../mail/kmbox
 
 .include "../../mail/kf6-kmime/buildlink3.mk"

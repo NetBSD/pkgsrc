@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.28 2026/11/29 12:15:53 tsutsui Exp $
+# $NetBSD: buildlink3.mk,v 1.29 2026/12/18 13:31:30 wiz Exp $
 
 BUILDLINK_TREE+=	ruby-gobject-introspection
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	ruby-gobject-introspection
 RUBY_GOBJECT_INTROSPECTION_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.ruby-gobject-introspection+=	${RUBY_PKGPREFIX}-gobject-introspection>=4.4.0
-BUILDLINK_ABI_DEPENDS.ruby-gobject-introspection+=	${RUBY_PKGPREFIX}-gobject-introspection>=4.4.0
+BUILDLINK_ABI_DEPENDS.ruby-gobject-introspection+=	${RUBY_PKGPREFIX}-gobject-introspection>=4.4.0nb2
 BUILDLINK_PKGSRCDIR.ruby-gobject-introspection?=	../../devel/ruby-gobject-introspection
 
 .include "../../devel/gobject-introspection/buildlink3.mk"

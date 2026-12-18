@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.27 2026/12/17 17:10:06 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/18 13:32:24 wiz Exp $
 
 DISTNAME=	gnome-screenshot-3.38.0
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
-PKGREVISION=	24
+PKGREVISION=	25
 CATEGORIES=	graphics gnome
 EXTRACT_SUFX=	.tar.xz
 

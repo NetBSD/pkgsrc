@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.34 2026/12/17 17:10:32 adam Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/18 13:32:50 wiz Exp $
 
 GITHUB_PROJECT=	ibus-rime
 $GITHUB_TAG=	${PKGVERSION_NOREV}
 DISTNAME=	ibus-rime-1.5.0
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	inputmethod chinese
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rime/}
 

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.92 2026/12/17 17:10:17 adam Exp $
+# $NetBSD: Makefile,v 1.93 2026/12/18 13:32:36 wiz Exp $
 
 MODNAME=		imagick
 PECL_VERSION=		3.8.1
@@ -7,7 +7,7 @@ CATEGORIES+=		graphics
 MAINTAINER=		pkgsrc-users@NetBSD.org
 HOMEPAGE=		https://pecl.php.net/package/imagick
 COMMENT=		PHP extension for ImageMagick graphics library
-PKGREVISION=		13
+PKGREVISION=		14
 LICENSE=		php
 
 CONFIGURE_ARGS+=	--with-imagick=${BUILDLINK_PREFIX.ImageMagick}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.60 2026/12/17 17:08:17 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/18 13:30:33 wiz Exp $
 #
 
 DISTNAME=	bmp-mac-0.1.1
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	audio
 MASTER_SITES=	https://www.aydogan.net/distfiles/audio/
 

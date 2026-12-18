@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.61 2026/12/17 17:11:16 adam Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/18 13:33:34 wiz Exp $
 
 DISTNAME=	VNCViewer-0.1.0
 PKGNAME=	deforaos-vncviewer-0.1.0
-PKGREVISION=	44
+PKGREVISION=	45
 CATEGORIES=	net
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/VNCViewer/
 

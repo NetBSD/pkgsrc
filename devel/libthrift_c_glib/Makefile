@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/12/17 17:09:07 adam Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/18 13:31:24 wiz Exp $
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "../../devel/thrift/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/thrift/libthrift_c_glib/}

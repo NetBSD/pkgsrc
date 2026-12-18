@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.32 2026/11/11 11:56:48 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.33 2026/12/18 13:35:06 wiz Exp $
 
 BUILDLINK_TREE+=	qt5-qtvirtualkeyboard
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	qt5-qtvirtualkeyboard
 QT5_QTVIRTUALKEYBOARD_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.qt5-qtvirtualkeyboard+=	qt5-qtvirtualkeyboard>=5.13.2
-BUILDLINK_ABI_DEPENDS.qt5-qtvirtualkeyboard?=	qt5-qtvirtualkeyboard>=5.15.19nb4
+BUILDLINK_ABI_DEPENDS.qt5-qtvirtualkeyboard?=	qt5-qtvirtualkeyboard>=5.15.19nb6
 BUILDLINK_PKGSRCDIR.qt5-qtvirtualkeyboard?=	../../x11/qt5-qtvirtualkeyboard
 
 .include "../../x11/qt5-qtdeclarative/buildlink3.mk"

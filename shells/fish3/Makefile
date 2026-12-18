@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2026/12/17 17:11:45 adam Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/18 13:34:03 wiz Exp $
 
 DISTNAME=		fish-3.7.1
-PKGREVISION=		4
+PKGREVISION=		5
 CATEGORIES=		shells
 MASTER_SITES=		${MASTER_SITE_GITHUB:=fish-shell/}
 GITHUB_PROJECT=		fish-shell

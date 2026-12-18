@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.112 2026/12/17 17:11:24 adam Exp $
+# $NetBSD: Makefile,v 1.113 2026/12/18 13:33:42 wiz Exp $
 
 DISTNAME=		nagios-4.4.10
 PKGNAME=		${DISTNAME:S/-/-base-/}
-PKGREVISION=		21
+PKGREVISION=		22
 CATEGORIES=		net sysutils
 DISTFILES=		${DISTNAME}${EXTRACT_SUFX}
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=nagios/}

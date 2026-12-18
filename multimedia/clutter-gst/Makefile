@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.72 2026/12/17 17:11:03 adam Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/18 13:33:21 wiz Exp $
 
 DISTNAME=	clutter-gst-3.0.26
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	multimedia gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/clutter-gst/3.0/}
 EXTRACT_SUFX=	.tar.xz

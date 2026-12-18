@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.70 2026/11/11 11:54:07 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.71 2026/12/18 13:32:51 wiz Exp $
 #
 
 BUILDLINK_TREE+=	input-pad
@@ -7,7 +7,7 @@ BUILDLINK_TREE+=	input-pad
 INPUT_PAD_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.input-pad+=	input-pad>=1.0.2
-BUILDLINK_ABI_DEPENDS.input-pad?=	input-pad>=1.0.3nb50
+BUILDLINK_ABI_DEPENDS.input-pad?=	input-pad>=1.0.3nb52
 BUILDLINK_PKGSRCDIR.input-pad?=		../../inputmethod/input-pad
 
 .include "../../devel/gettext-lib/buildlink3.mk"

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.31 2026/12/17 17:12:04 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/18 13:34:22 wiz Exp $
 
 DISTNAME=	hfstospell-0.5.4
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hfst/}
 GITHUB_PROJECT=	hfst-ospell

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.79 2026/12/17 17:12:24 adam Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/18 13:34:42 wiz Exp $
 #
 
 DISTNAME=	aterm-1.0.1
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=aterm/}
 EXTRACT_SUFX=	.tar.bz2

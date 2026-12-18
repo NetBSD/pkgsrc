@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/12/17 17:10:12 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 13:32:30 wiz Exp $
 
 DISTNAME=	ksanecore-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://kde.org/applications/graphics/

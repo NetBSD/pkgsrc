@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/12/17 17:10:15 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/18 13:32:34 wiz Exp $
 
 DISTNAME=	numix-gtk-theme-2.6.7
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=numixproject/}
 

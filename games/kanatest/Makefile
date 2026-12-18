@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.69 2026/12/17 17:09:41 adam Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/18 13:31:59 wiz Exp $
 
 DISTNAME=	kanatest-0.4.8
-PKGREVISION=	64
+PKGREVISION=	65
 CATEGORIES=	games
 MASTER_SITES=	#
 LICENSE=	gnu-gpl-v2

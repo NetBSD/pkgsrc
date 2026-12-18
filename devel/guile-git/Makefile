@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.19 2026/12/17 17:08:57 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/18 13:31:14 wiz Exp $
 
 DISTNAME=	guile-git-0.10.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITLAB:=guile-git/}
 GITLAB_PROJECT=	guile-git

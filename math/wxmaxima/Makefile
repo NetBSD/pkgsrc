@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/12/17 17:10:50 adam Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/18 13:33:08 wiz Exp $
 
 DISTNAME=	wxmaxima-23.12.0
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	math
 MASTER_SITES=	${MASTER_SITE_GITHUB:=wxMaxima-developers/}
 GITHUB_TAG=	Version-${PKGVERSION_NOREV}

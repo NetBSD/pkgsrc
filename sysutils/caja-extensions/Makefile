@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.71 2026/12/17 17:11:47 adam Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/18 13:34:05 wiz Exp $
 
-PKGREVISION= 31
+PKGREVISION= 32
 .include "../../meta-pkgs/mate/Makefile.common"
 
 DISTNAME=	caja-extensions-${VERSION:R}.1

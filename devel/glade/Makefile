@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.143 2026/12/17 17:08:56 adam Exp $
+# $NetBSD: Makefile,v 1.144 2026/12/18 13:31:13 wiz Exp $
 
 DISTNAME=		glade-3.40.0
-PKGREVISION=		30
+PKGREVISION=		31
 CATEGORIES=		devel
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/glade/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=		.tar.xz

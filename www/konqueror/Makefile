@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/12/17 17:12:20 adam Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/18 13:34:38 wiz Exp $
 
 DISTNAME=	konqueror-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	www
 
 HOMEPAGE=	https://konqueror.org/

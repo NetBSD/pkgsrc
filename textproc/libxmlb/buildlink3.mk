@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.5 2026/09/29 06:07:51 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.6 2026/12/18 13:34:24 wiz Exp $
 
 BUILDLINK_TREE+=	libxmlb
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libxmlb
 LIBXMLB_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libxmlb+=	libxmlb>=0.3.14
-BUILDLINK_ABI_DEPENDS.libxmlb?=	libxmlb>=0.3.29nb3
+BUILDLINK_ABI_DEPENDS.libxmlb?=	libxmlb>=0.3.30nb2
 BUILDLINK_PKGSRCDIR.libxmlb?=	../../textproc/libxmlb
 
 .include "../../devel/glib2/buildlink3.mk"

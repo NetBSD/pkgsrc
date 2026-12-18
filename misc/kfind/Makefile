@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.30 2026/12/17 17:10:56 adam Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/18 13:33:14 wiz Exp $
 
 DISTNAME=	kfind-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://www.kde.org/applications/utilities/kfind/

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.49 2026/12/17 17:08:39 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/18 13:30:56 wiz Exp $
 
 DISTNAME=	folks-0.15.5
 PKGNAME=	lib${DISTNAME}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/folks/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

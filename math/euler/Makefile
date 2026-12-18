@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.73 2026/12/17 17:10:48 adam Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/18 13:33:06 wiz Exp $
 
 DISTNAME=		euler-1.61.0
 PKGNAME=		euler-1.61
 EXTRACT_SUFX=		.tgz
-PKGREVISION=		50
+PKGREVISION=		51
 CATEGORIES=		math
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=euler/}
 

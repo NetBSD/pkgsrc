@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.25 2026/11/11 11:51:53 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.26 2026/12/18 13:30:47 wiz Exp $
 
 BUILDLINK_TREE+=	qt6-qtspeech
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	qt6-qtspeech
 QT6_QTSPEECH_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.qt6-qtspeech+=	qt6-qtspeech>=6.4.1
-BUILDLINK_ABI_DEPENDS.qt6-qtspeech+=	qt6-qtspeech>=6.11.3nb2
+BUILDLINK_ABI_DEPENDS.qt6-qtspeech+=	qt6-qtspeech>=6.11.3nb4
 BUILDLINK_PKGSRCDIR.qt6-qtspeech?=	../../audio/qt6-qtspeech
 
 .include "../../lang/qt6-qtdeclarative/buildlink3.mk"

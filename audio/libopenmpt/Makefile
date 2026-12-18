@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.84 2026/12/17 17:08:27 adam Exp $
+# $NetBSD: Makefile,v 1.85 2026/12/18 13:30:42 wiz Exp $
 
 DISTNAME=	libopenmpt-0.7.2+release.autotools
 PKGNAME=	${DISTNAME:C/\+.*//}
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	audio
 MASTER_SITES=	https://lib.openmpt.org/files/libopenmpt/src/
 

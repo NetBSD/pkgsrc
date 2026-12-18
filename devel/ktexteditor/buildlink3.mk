@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.65 2026/11/11 11:52:43 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.66 2026/12/18 13:31:21 wiz Exp $
 
 BUILDLINK_TREE+=	ktexteditor
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	ktexteditor
 KTEXTEDITOR_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.ktexteditor+=	ktexteditor>=5.21.0
-BUILDLINK_ABI_DEPENDS.ktexteditor?=	ktexteditor>=5.116.0nb14
+BUILDLINK_ABI_DEPENDS.ktexteditor?=	ktexteditor>=5.116.0nb16
 BUILDLINK_PKGSRCDIR.ktexteditor?=	../../devel/ktexteditor
 
 .include "../../devel/kparts/buildlink3.mk"

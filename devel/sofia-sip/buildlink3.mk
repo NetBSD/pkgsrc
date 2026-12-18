@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.12 2026/09/29 06:04:43 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.13 2026/12/18 13:31:31 wiz Exp $
 
 BUILDLINK_TREE+=	sofia-sip
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	sofia-sip
 SOFIA_SIP_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.sofia-sip+=	sofia-sip>=1.12.10
-BUILDLINK_ABI_DEPENDS.sofia-sip?=	sofia-sip>=1.12.11nb11
+BUILDLINK_ABI_DEPENDS.sofia-sip?=	sofia-sip>=1.12.11nb13
 BUILDLINK_PKGSRCDIR.sofia-sip?=		../../devel/sofia-sip
 
 .include "../../devel/glib2/buildlink3.mk"

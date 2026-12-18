@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.63 2026/12/17 17:12:39 adam Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/18 13:34:57 wiz Exp $
 #
 
 DISTNAME=	matchbox-panel-manager-0.1
-PKGREVISION=	54
+PKGREVISION=	55
 CATEGORIES=	x11
 MASTER_SITES=	http://matchbox-project.org/sources/matchbox-panel-manager/0.1/
 EXTRACT_SUFX=	.tar.bz2

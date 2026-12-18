@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/12/17 17:08:14 adam Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/18 13:30:30 wiz Exp $
 
 DISTNAME=	gnome-autoar-0.4.4
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	archivers gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

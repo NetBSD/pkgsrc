@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.168 2026/12/17 17:11:11 adam Exp $
+# $NetBSD: Makefile,v 1.169 2026/12/18 13:33:29 wiz Exp $
 
 DISTNAME=	mlt-7.40.0
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	multimedia
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mltframework/}
 GITHUB_PROJECT=	mlt

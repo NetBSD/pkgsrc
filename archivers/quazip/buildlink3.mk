@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.26 2026/11/11 11:51:42 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.27 2026/12/18 13:30:30 wiz Exp $
 
 BUILDLINK_TREE+=	quazip
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	quazip
 QUAZIP_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.quazip+=	quazip>=0.9
-BUILDLINK_ABI_DEPENDS.quazip?=	quazip>=0.9nb27
+BUILDLINK_ABI_DEPENDS.quazip?=	quazip>=0.9nb29
 BUILDLINK_PKGSRCDIR.quazip?=	../../archivers/quazip
 
 .include "../../x11/qt5-qtbase/buildlink3.mk"

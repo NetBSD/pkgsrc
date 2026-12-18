@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/12/17 17:12:49 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/18 13:35:08 wiz Exp $
 
 DISTNAME=	qtserialport-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtserialport-${QTVERSION}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	x11 comms
 COMMENT=	Qt6 module for Serial Port
 LICENSE=	gnu-lgpl-v3 OR gnu-gpl-v2 OR gnu-gpl-v3

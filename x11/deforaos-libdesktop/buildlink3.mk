@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.46 2026/11/11 11:56:26 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.47 2026/12/18 13:34:43 wiz Exp $
 #
 
 BUILDLINK_TREE+=	deforaos-libdesktop
@@ -7,7 +7,7 @@ BUILDLINK_TREE+=	deforaos-libdesktop
 DEFORAOS_LIBDESKTOP_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.deforaos-libdesktop+=	deforaos-libdesktop>=0.4.0
-BUILDLINK_ABI_DEPENDS.deforaos-libdesktop?=	deforaos-libdesktop>=0.4.1nb21
+BUILDLINK_ABI_DEPENDS.deforaos-libdesktop?=	deforaos-libdesktop>=0.4.1nb23
 BUILDLINK_PKGSRCDIR.deforaos-libdesktop?=	../../x11/deforaos-libdesktop
 
 .include "../../devel/deforaos-libsystem/buildlink3.mk"

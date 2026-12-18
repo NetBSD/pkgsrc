@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.117 2026/12/17 17:11:11 adam Exp $
+# $NetBSD: Makefile,v 1.118 2026/12/18 13:33:29 wiz Exp $
 
-PKGREVISION= 10
+PKGREVISION= 11
 .include "Makefile.common"
 
 PKGNAME=	mplayer-share-${MPLAYER_VERSION}

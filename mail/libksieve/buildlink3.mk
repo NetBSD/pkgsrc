@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.26 2026/11/11 11:54:24 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.27 2026/12/18 13:33:02 wiz Exp $
 
 BUILDLINK_TREE+=	libksieve
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libksieve
 LIBKSIEVE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libksieve+=	libksieve>=25.08.3
-BUILDLINK_ABI_DEPENDS.libksieve?=	libksieve>=26.08.0nb4
+BUILDLINK_ABI_DEPENDS.libksieve?=	libksieve>=26.08.0nb6
 BUILDLINK_PKGSRCDIR.libksieve?=		../../mail/libksieve
 
 .include "../../mail/kmailtransport/buildlink3.mk"

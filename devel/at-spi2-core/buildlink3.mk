@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.18 2026/09/29 06:04:19 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.19 2026/12/18 13:31:09 wiz Exp $
 
 BUILDLINK_TREE+=	at-spi2-core
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	at-spi2-core
 AT_SPI2_CORE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.at-spi2-core+=	at-spi2-core>=2.3.2
-BUILDLINK_ABI_DEPENDS.at-spi2-core+=	at-spi2-core>=2.60.6nb3
+BUILDLINK_ABI_DEPENDS.at-spi2-core+=	at-spi2-core>=2.62.1nb3
 BUILDLINK_PKGSRCDIR.at-spi2-core?=	../../devel/at-spi2-core
 
 pkgbase:= at-spi2-core

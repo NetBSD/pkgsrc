@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.66 2026/12/17 17:11:30 adam Exp $
+# $NetBSD: Makefile,v 1.67 2026/12/18 13:33:48 wiz Exp $
 #
 
 DISTNAME=	5440DL_lin64bit_1_2_1
 PKGNAME=	cups-drivers-Magicolor5440DL-1.2.1
-PKGREVISION=	56
+PKGREVISION=	57
 CATEGORIES=	print
 MASTER_SITES=	#
 EXTRACT_SUFX=	.zip

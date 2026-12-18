@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.12 2026/12/17 17:10:21 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/18 13:32:39 wiz Exp $
 
 DISTNAME=	raqm-0.11.0
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=HOST-Oman/}
 GITHUB_PROJECT=	libraqm

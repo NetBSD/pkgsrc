@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.180 2026/12/17 17:10:09 adam Exp $
+# $NetBSD: Makefile,v 1.181 2026/12/18 13:32:27 wiz Exp $
 
 DISTNAME=	hugin-2026.0.0
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=hugin/}
 EXTRACT_SUFX=	.tar.bz2

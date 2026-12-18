@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.103 2026/12/17 17:12:35 adam Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/18 13:34:53 wiz Exp $
 
 DISTNAME=	konsole-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	x11
 
 HOMEPAGE=	https://apps.kde.org/konsole/

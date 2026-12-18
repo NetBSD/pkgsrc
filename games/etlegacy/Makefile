@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.67 2026/12/17 17:09:37 adam Exp $
+# $NetBSD: Makefile,v 1.68 2026/12/18 13:31:55 wiz Exp $
 
-PKGREVISION= 20
+PKGREVISION= 21
 .include "Makefile.common"
 
 PKGNAME=	etlegacy-${ETL_VERSION}

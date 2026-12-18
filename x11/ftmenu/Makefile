@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.61 2026/12/17 17:12:26 adam Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/18 13:34:45 wiz Exp $
 #
 
 DISTNAME=	ftmenu-0.3
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=ftmenu/}
 

@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.47 2026/12/17 17:10:09 adam Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/18 13:32:27 wiz Exp $
 
 DISTNAME=	v4.5.0
 DIST_SUBDIR=	imv
 PKGNAME=	imv-${DISTNAME:S/^v//g}
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	graphics
 MASTER_SITES=	https://git.sr.ht/~exec64/imv/archive/
 

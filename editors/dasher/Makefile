@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.132 2026/12/17 17:09:15 adam Exp $
+# $NetBSD: Makefile,v 1.133 2026/12/18 13:31:33 wiz Exp $
 
 DISTNAME=	dasher-5.0.0.b20200225
-PKGREVISION=	24
+PKGREVISION=	25
 CATEGORIES=	editors gnome
 MASTER_SITES=	${MASTER_SITE_GITHUB:=dasher-project/}
 GITHUB_TAG=	e03b0dbf1f1132e83645ff78c92efd63fca5a812

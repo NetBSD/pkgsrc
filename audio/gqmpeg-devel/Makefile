@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.81 2026/12/17 17:08:21 adam Exp $
+# $NetBSD: Makefile,v 1.82 2026/12/18 13:30:37 wiz Exp $
 
 DISTNAME=		gqmpeg-0.91.1
-PKGREVISION=		57
+PKGREVISION=		58
 CATEGORIES=		audio
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=gqmpeg/}
 

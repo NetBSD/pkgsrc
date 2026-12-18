@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.78 2026/12/17 17:11:19 adam Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/18 13:33:37 wiz Exp $
 
 PKGNAME=	gst-plugins1-${DISTNAME}
-PKGREVISION=	2
+PKGREVISION=	3
 COMMENT+=	(gstreamer plugin)
 
 INSTALL_DIRS=	# disable meson install

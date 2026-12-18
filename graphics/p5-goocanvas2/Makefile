@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.28 2026/12/17 17:10:16 adam Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/18 13:32:35 wiz Exp $
 
 DISTNAME=	GooCanvas2-0.06
 PKGNAME=	p5-${DISTNAME:S/GooCanvas/goocanvas/}
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	graphics perl5
 MASTER_SITES=	https://cpan.metacpan.org/authors/id/P/PE/PERLMAX/
 

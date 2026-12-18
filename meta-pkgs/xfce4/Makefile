@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.177 2026/12/17 17:10:51 adam Exp $
+# $NetBSD: Makefile,v 1.178 2026/12/18 13:33:08 wiz Exp $
 
 META_PACKAGE=	yes
 
 .include "Makefile.common"
 
 DISTNAME=	xfce4-${XFCE4_VERSION}
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	meta-pkgs
 COMMENT=	Meta-package for the Xfce desktop environment
 

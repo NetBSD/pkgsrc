@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.50 2026/12/17 17:11:20 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/18 13:33:38 wiz Exp $
 
 DISTNAME=	icinga-1.9.4
 PKGNAME=	${DISTNAME:S/-/-base-/}
-PKGREVISION=	40
+PKGREVISION=	41
 CATEGORIES=	net sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=icinga/}
 

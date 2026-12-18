@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.21 2026/12/17 17:08:35 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/18 13:30:52 wiz Exp $
 #
 
 #
@@ -8,7 +8,7 @@
 #
 
 DISTNAME=	gcad3d-2.46.24
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	cad editors
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gcad3d/}
 GITHUB_PROJECT=	gcad3d

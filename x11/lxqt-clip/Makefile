@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.4 2026/12/17 17:12:37 adam Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/18 13:34:56 wiz Exp $
 
 .include "../../meta-pkgs/lxqt/Makefile.common"
 
 DISTNAME=	lxqt-clip-2.5.0
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	x11
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

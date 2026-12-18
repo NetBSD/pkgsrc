@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.28 2026/11/11 11:53:55 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.29 2026/12/18 13:32:38 wiz Exp $
 
 BUILDLINK_TREE+=	qt6-qt3d
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	qt6-qt3d
 QT6_QT3D_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.qt6-qt3d+=	qt6-qt3d>=6.4.1
-BUILDLINK_ABI_DEPENDS.qt6-qt3d+=	qt6-qt3d>=6.11.3nb2
+BUILDLINK_ABI_DEPENDS.qt6-qt3d+=	qt6-qt3d>=6.11.3nb4
 BUILDLINK_PKGSRCDIR.qt6-qt3d?=		../../graphics/qt6-qt3d
 
 .include "../../lang/qt6-qtdeclarative/buildlink3.mk"

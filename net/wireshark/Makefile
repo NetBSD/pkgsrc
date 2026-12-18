@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.362 2026/12/17 15:43:33 adam Exp $
+# $NetBSD: Makefile,v 1.363 2026/12/18 13:33:46 wiz Exp $
 
 DISTNAME=	wireshark-5.0.1
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	https://www.wireshark.org/download/src/
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:08:52 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:31:09 wiz Exp $
 
 DISTNAME=	atkmm-2.28.5
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/atkmm/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

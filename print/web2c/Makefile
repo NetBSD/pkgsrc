@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.125 2026/12/17 17:11:35 adam Exp $
+# $NetBSD: Makefile,v 1.126 2026/12/18 13:33:53 wiz Exp $
 
-PKGREVISION= 4
+PKGREVISION= 5
 .include "../../print/texlive/Makefile.common"
 
 PKGNAME=	web2c-2026

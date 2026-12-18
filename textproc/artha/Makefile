@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.36 2026/12/17 17:12:03 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/18 13:34:21 wiz Exp $
 
 DISTNAME=	artha-1.0.5
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=artha/}
 EXTRACT_SUFX=	.tar.bz2

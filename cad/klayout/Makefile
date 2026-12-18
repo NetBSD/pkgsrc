@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.114 2026/12/17 17:08:36 adam Exp $
+# $NetBSD: Makefile,v 1.115 2026/12/18 13:30:53 wiz Exp $
 
 DISTNAME=	klayout-0.30.12
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	cad
 MASTER_SITES=	https://www.klayout.org/downloads/source/
 

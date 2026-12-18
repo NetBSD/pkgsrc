@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.22 2026/09/29 06:05:38 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.23 2026/12/18 13:32:22 wiz Exp $
 
 BUILDLINK_TREE+=	gdk-pixbuf2
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	gdk-pixbuf2
 GDK_PIXBUF2_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.gdk-pixbuf2+=	gdk-pixbuf2>=2.22.0
-BUILDLINK_ABI_DEPENDS.gdk-pixbuf2+=	gdk-pixbuf2>=2.44.8nb3
+BUILDLINK_ABI_DEPENDS.gdk-pixbuf2+=	gdk-pixbuf2>=2.44.8nb5
 BUILDLINK_PKGSRCDIR.gdk-pixbuf2?=	../../graphics/gdk-pixbuf2
 
 .include "../../databases/shared-mime-info/buildlink3.mk"

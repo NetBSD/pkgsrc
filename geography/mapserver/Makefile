@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.158 2026/12/17 17:09:55 adam Exp $
+# $NetBSD: Makefile,v 1.159 2026/12/18 13:32:13 wiz Exp $
 
 DISTNAME=	mapserver-8.6.7
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	geography www
 MASTER_SITES=	http://download.osgeo.org/mapserver/
 

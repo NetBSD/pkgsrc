@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.136 2026/12/17 17:11:34 adam Exp $
+# $NetBSD: Makefile,v 1.137 2026/12/18 13:33:52 wiz Exp $
 
 COMMENT=	PDF rendering library
-PKGREVISION=	7
+PKGREVISION=	8
 
 SUPERSEDES+=	poppler-glib-[0-9]*
 

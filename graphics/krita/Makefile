@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.179 2026/12/17 17:10:11 adam Exp $
+# $NetBSD: Makefile,v 1.180 2026/12/18 13:32:30 wiz Exp $
 
 DISTNAME=	krita-6.0.3
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_KDE:=krita/${PKGVERSION_NOREV}/}
 

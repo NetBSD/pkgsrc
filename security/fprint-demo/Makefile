@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.56 2026/12/17 17:11:37 adam Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/18 13:33:56 wiz Exp $
 
 DISTNAME=	fprint_demo-0.4
 PKGNAME=	${DISTNAME:S/_/-/}
-PKGREVISION=	52
+PKGREVISION=	53
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=fprint/}
 EXTRACT_SUFX=	.tar.bz2

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.33 2026/12/17 17:08:44 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 13:31:00 wiz Exp $
 #
 
 DISTNAME=	libsyncml-0.4.5
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	comms
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libsyncml/}
 EXTRACT_SUFX=	.tar.bz2

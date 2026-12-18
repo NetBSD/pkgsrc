@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.72 2026/12/17 17:12:14 adam Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/18 13:34:32 wiz Exp $
 
 DISTNAME=	i3-4.25.1
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	wm
 MASTER_SITES=	https://i3wm.org/downloads/
 EXTRACT_SUFX=	.tar.xz

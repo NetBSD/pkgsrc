@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.203 2026/12/17 17:09:16 adam Exp $
+# $NetBSD: Makefile,v 1.204 2026/12/18 13:31:34 wiz Exp $
 
 DISTNAME=	gedit-3.36.2
-PKGREVISION=	44
+PKGREVISION=	45
 CATEGORIES=	editors gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gedit/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

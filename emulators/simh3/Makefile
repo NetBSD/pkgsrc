@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.20 2026/12/17 17:09:27 adam Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/18 13:31:45 wiz Exp $
 
 DISTNAME=	simhv312-5
 PKGNAME=	simh3-3.12.5
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	emulators
 MASTER_SITES=	http://simh.trailing-edge.com/sources/
 DIST_SUBDIR=	${PKGNAME_NOREV}nb1

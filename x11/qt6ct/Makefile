@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/12/17 17:12:50 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 13:35:08 wiz Exp $
 
 DISTNAME=	qt6ct-0.11
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	x11
 MASTER_SITES=	https://www.opencode.net/trialuser/qt6ct/-/archive/${PKGVERSION_NOREV}/
 

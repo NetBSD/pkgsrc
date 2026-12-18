@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.75 2026/12/17 17:11:45 adam Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/18 13:34:03 wiz Exp $
 
 PKGNAME=		amanda-server-${AMANDA_VERSION}
-PKGREVISION=		11
+PKGREVISION=		12
 
 COMMENT=		Server part of Amanda, a network backup system
 

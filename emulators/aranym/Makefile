@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.63 2026/12/17 17:09:20 adam Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/18 13:31:39 wiz Exp $
 
 DISTNAME=	aranym_1.1.0.orig
 PKGNAME=	${DISTNAME:S/_/-/:S/.orig//}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=aranym/}
 GITHUB_PROJECT=	aranym

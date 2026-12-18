@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.448 2026/12/17 17:10:04 adam Exp $
+# $NetBSD: Makefile,v 1.449 2026/12/18 13:32:23 wiz Exp $
 
 DISTNAME=	gimp-3.2.8
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	graphics
 MASTER_SITES=	https://download.gimp.org/pub/gimp/v${PKGVERSION_NOREV:R}/
 EXTRACT_SUFX=	.tar.xz

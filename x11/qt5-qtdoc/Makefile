@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.112 2026/12/17 17:12:46 adam Exp $
+# $NetBSD: Makefile,v 1.113 2026/12/18 13:35:04 wiz Exp $
 
 DISTNAME=	qtdoc-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtdoc-${QTVERSION}
-PKGREVISION=	6
+PKGREVISION=	7
 
 MAKE_ENV+=		QTDIR=${QTDIR}
 

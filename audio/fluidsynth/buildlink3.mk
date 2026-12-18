@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.35 2026/11/11 11:51:46 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.36 2026/12/18 13:30:35 wiz Exp $
 
 BUILDLINK_TREE+=	fluidsynth
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	fluidsynth
 FLUIDSYNTH_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.fluidsynth+=	fluidsynth>=1.0.5
-BUILDLINK_ABI_DEPENDS.fluidsynth+=	fluidsynth>=2.6.2nb1
+BUILDLINK_ABI_DEPENDS.fluidsynth+=	fluidsynth>=2.6.4nb2
 BUILDLINK_PKGSRCDIR.fluidsynth?=	../../audio/fluidsynth
 
 BUILDLINK_FILES.fluidsynth+=		bin/fluidsynth

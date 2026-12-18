@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:12:36 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:34:54 wiz Exp $
 
 DISTNAME=	libunique-1.1.6
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libunique/1.1/}
 

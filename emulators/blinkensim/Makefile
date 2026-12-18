@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.62 2026/12/17 17:09:21 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/18 13:31:39 wiz Exp $
 #
 
 DISTNAME=	blinkensim-2.2
-PKGREVISION=	55
+PKGREVISION=	56
 CATEGORIES=	emulators graphics
 MASTER_SITES=	http://sven.gimp.org/blinkenlights/old/
 

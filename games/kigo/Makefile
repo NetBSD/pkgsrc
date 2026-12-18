@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.93 2026/12/17 17:09:42 adam Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/18 13:32:01 wiz Exp $
 
 DISTNAME=	kigo-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	games
 
 HOMEPAGE=	https://kde.org/applications/games/kigo/

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:17 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:32:35 wiz Exp $
 
 MODNAME=		gd
-PKGREVISION=		17
+PKGREVISION=		18
 CATEGORIES+=		graphics
 COMMENT=		PHP extension for GD graphics library
 LICENSE=		php

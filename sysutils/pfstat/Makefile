@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.47 2026/12/17 17:11:56 adam Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/18 13:34:14 wiz Exp $
 
 DISTNAME=	pfstat-2.5
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	sysutils net
 MASTER_SITES=	#
 

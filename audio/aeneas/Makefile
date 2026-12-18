@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.39 2026/12/17 17:08:16 adam Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/18 13:30:31 wiz Exp $
 
 DISTNAME=	aeneas-1.7.3
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=readbeyond/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

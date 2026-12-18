@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.9 2026/12/17 17:12:17 adam Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/18 13:34:35 wiz Exp $
 
 DISTNAME=	mod_qos-11.76
 PKGNAME=	ap24-${DISTNAME:S/mod_//}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=mod-qos/}
 

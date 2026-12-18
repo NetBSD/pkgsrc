@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.8 2026/09/29 06:07:04 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.9 2026/12/18 13:33:41 wiz Exp $
 
 BUILDLINK_TREE+=	libslirp
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libslirp
 LIBSLIRP_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libslirp+=	libslirp>=4.3.1
-BUILDLINK_ABI_DEPENDS.libslirp?=	libslirp>=4.9.3nb3
+BUILDLINK_ABI_DEPENDS.libslirp?=	libslirp>=4.9.3nb5
 BUILDLINK_PKGSRCDIR.libslirp?=		../../net/libslirp
 
 .include "../../devel/glib2/buildlink3.mk"

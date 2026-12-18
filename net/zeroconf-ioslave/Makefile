@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.59 2026/12/17 17:11:29 adam Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/18 13:33:47 wiz Exp $
 
 DISTNAME=	zeroconf-ioslave-${_KDE_VERSION}
-PKGREVISION=	58
+PKGREVISION=	59
 CATEGORIES=	net
 COMMENT=	Monitors the network for DNS-SD services (Zeroconf)
 

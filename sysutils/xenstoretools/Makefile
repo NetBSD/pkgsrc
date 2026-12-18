@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.36 2026/12/17 17:12:00 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/18 13:34:18 wiz Exp $
 #
 
 # VERSION is set in xentool420/version.mk
 #PKGREVISION=		1
-PKGREVISION=		4
+PKGREVISION=		5
 .include		"../../sysutils/xentools420/version.mk"
 
 PKGNAME=		xenstoretools-4.20_${VERSION}

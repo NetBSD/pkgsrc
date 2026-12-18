@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.12 2026/12/17 17:08:19 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/18 13:30:34 wiz Exp $
 
 DISTNAME=	espeak-ng-1.52.0
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=espeak-ng/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

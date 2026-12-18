@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.49 2026/12/17 17:11:34 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/18 13:33:52 wiz Exp $
 
 PKGNAME=	poppler-qt6-${POPPLER_VERS}
-PKGREVISION=	7
+PKGREVISION=	8
 COMMENT=	PDF rendering library (Qt6 wrapper)
 
 CMAKE_CONFIGURE_ARGS+=	-DBUILD_GTK_TESTS=OFF

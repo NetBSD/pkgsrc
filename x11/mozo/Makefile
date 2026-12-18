@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.51 2026/12/17 17:12:40 adam Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/18 13:34:58 wiz Exp $
 
 PYTHON_VERSIONS_INCOMPATIBLE=	27
-PKGREVISION= 21
+PKGREVISION= 22
 .include "../../meta-pkgs/mate/Makefile.common"
 
 DISTNAME=	mozo-${VERSION:R}.2

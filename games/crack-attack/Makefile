@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.75 2026/12/17 17:09:35 adam Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/18 13:31:54 wiz Exp $
 
 DISTNAME=	crack-attack-1.1.14
-PKGREVISION=	58
+PKGREVISION=	59
 CATEGORIES=	games
 MASTER_SITES=	http://savannah.nongnu.org/download/crack-attack/
 

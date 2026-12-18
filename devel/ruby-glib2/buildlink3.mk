@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.27 2026/11/29 12:15:53 tsutsui Exp $
+# $NetBSD: buildlink3.mk,v 1.28 2026/12/18 13:31:30 wiz Exp $
 
 BUILDLINK_TREE+=	ruby-glib2
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	ruby-glib2
 RUBY_GLIB2_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.ruby-glib2+=	${RUBY_PKGPREFIX}-glib2>=4.4.0
-BUILDLINK_ABI_DEPENDS.ruby-glib2+=	${RUBY_PKGPREFIX}-glib2>=4.4.0
+BUILDLINK_ABI_DEPENDS.ruby-glib2+=	${RUBY_PKGPREFIX}-glib2>=4.4.0nb2
 BUILDLINK_PKGSRCDIR.ruby-glib2?=	../../devel/ruby-glib2
 
 .include "../../devel/glib2/buildlink3.mk"

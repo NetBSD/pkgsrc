@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.215 2026/12/17 17:10:06 adam Exp $
+# $NetBSD: Makefile,v 1.216 2026/12/18 13:32:24 wiz Exp $
 
 DISTNAME=	gnuplot-6.0.5
 CATEGORIES+=	graphics
@@ -7,7 +7,7 @@ MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gnuplot/}
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://gnuplot.sourceforge.net/
 COMMENT=	Portable interactive, function plotting utility
-PKGREVISION=	6
+PKGREVISION=	7
 #LICENSE=	gnuplot + BSD
 
 API_VERSION=	${PKGVERSION_NOREV:C/([0-9])\.([0-9])\.([0-9])+/\1.\2/}

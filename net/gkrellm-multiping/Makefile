@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.85 2026/12/17 17:11:17 adam Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/18 13:33:35 wiz Exp $
 #
 
 DISTNAME=	gkrellm-multiping-2.0.15
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jmakovicka/}
 GITHUB_TAG=	refs/tags/${PKGVERSION_NOREV}

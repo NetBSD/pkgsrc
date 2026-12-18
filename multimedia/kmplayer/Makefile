@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.189 2026/12/17 17:11:10 adam Exp $
+# $NetBSD: Makefile,v 1.190 2026/12/18 13:33:28 wiz Exp $
 #
 
 DISTNAME=	kmplayer-0.12.0b
-PKGREVISION=	44
+PKGREVISION=	45
 CATEGORIES=	multimedia kde
 MASTER_SITES=	${MASTER_SITE_KDE:=kmplayer/0.12/}
 EXTRACT_SUFX=	.tar.bz2

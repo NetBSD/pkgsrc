@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.14 2026/12/17 17:10:07 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/18 13:32:25 wiz Exp $
 
 DISTNAME=	graphene-1.10.8
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ebassi/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

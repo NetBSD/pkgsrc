@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.31 2026/12/17 17:09:46 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/18 13:32:05 wiz Exp $
 
 DISTNAME=	MoonlightSrc-4.3.1
 PKGNAME=	moonlight-qt-4.3.1
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=moonlight-stream/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

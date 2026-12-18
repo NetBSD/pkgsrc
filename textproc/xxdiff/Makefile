@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2026/12/17 17:12:08 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/18 13:34:26 wiz Exp $
 
-PKGREVISION= 15
+PKGREVISION= 16
 .include "../../textproc/xxdiff/Makefile.common"
 
 COMMENT=	Graphical file comparator and merge tool

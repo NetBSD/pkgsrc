@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.39 2026/12/17 17:12:30 adam Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/18 13:34:49 wiz Exp $
 
 DISTNAME=	gxmessage-2.20.0
-PKGREVISION=	37
+PKGREVISION=	38
 CATEGORIES=	x11
 #MASTER_SITES=	http://homepages.ihug.co.nz/~trmusson/stuff/
 MASTER_SITES+=	${MASTER_SITE_GNU:=gxmessage/}

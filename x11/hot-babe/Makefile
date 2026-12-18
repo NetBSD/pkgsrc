@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.76 2026/12/17 17:12:30 adam Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/18 13:34:49 wiz Exp $
 
 DISTNAME=	hot-babe-0.2.2
-PKGREVISION=	52
+PKGREVISION=	53
 CATEGORIES=	x11
 #MASTER_SITES=	http://dindinx.net/hotbabe/downloads/
 

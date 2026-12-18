@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.25 2026/11/11 11:56:09 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.26 2026/12/18 13:34:32 wiz Exp $
 
 BUILDLINK_TREE+=	mutter
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	mutter
 MUTTER_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.mutter+=	mutter>=40.0
-BUILDLINK_ABI_DEPENDS.mutter?=	mutter>=40.2nb22
+BUILDLINK_ABI_DEPENDS.mutter?=	mutter>=40.2nb24
 BUILDLINK_PKGSRCDIR.mutter?=	../../wm/mutter
 
 .include "../../graphics/graphene/buildlink3.mk"

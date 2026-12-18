@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.82 2026/11/11 11:51:44 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.83 2026/12/18 13:30:32 wiz Exp $
 
 BUILDLINK_TREE+=	audacious
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	audacious
 AUDACIOUS_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.audacious+=	audacious>=3.10.1
-BUILDLINK_ABI_DEPENDS.audacious+=	audacious>=4.1nb33
+BUILDLINK_ABI_DEPENDS.audacious+=	audacious>=4.1nb35
 BUILDLINK_PKGSRCDIR.audacious?=		../../audio/audacious
 
 .include "../../mk/bsd.fast.prefs.mk"

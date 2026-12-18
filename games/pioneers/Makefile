@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.105 2026/12/17 17:09:48 adam Exp $
+# $NetBSD: Makefile,v 1.106 2026/12/18 13:32:07 wiz Exp $
 
 DISTNAME=	pioneers-15.6
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	games gnome
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=pio/}
 

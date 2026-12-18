@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.138 2026/12/17 17:12:51 adam Exp $
+# $NetBSD: Makefile,v 1.139 2026/12/18 13:35:10 wiz Exp $
 
 DISTNAME=	vte-0.28.1
-PKGREVISION=	46
+PKGREVISION=	47
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/vte/0.28/}
 EXTRACT_SUFX=	.tar.bz2

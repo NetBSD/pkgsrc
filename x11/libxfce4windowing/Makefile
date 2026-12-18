@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.27 2026/12/17 17:12:36 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/18 13:34:55 wiz Exp $
 
-PKGREVISION= 6
+PKGREVISION= 7
 .include "../../meta-pkgs/xfce4/Makefile.common"
 
 DISTNAME=	libxfce4windowing-4.20.6

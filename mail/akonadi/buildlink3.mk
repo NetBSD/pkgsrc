@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.63 2026/11/11 11:54:19 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.64 2026/12/18 13:32:59 wiz Exp $
 
 BUILDLINK_TREE+=	akonadi
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	akonadi
 AKONADI_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.akonadi+=	akonadi>=25.08.2
-BUILDLINK_ABI_DEPENDS.akonadi?=	akonadi>=26.08.0nb4
+BUILDLINK_ABI_DEPENDS.akonadi?=	akonadi>=26.08.0nb6
 BUILDLINK_PKGSRCDIR.akonadi?=	../../mail/akonadi
 
 BUILDLINK_FILES.akonadi+=	share/dbus-1/interfaces/org.freedesktop.Akonadi.*.xml

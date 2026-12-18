@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.98 2026/12/17 17:11:28 adam Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/18 13:33:46 wiz Exp $
 #
 
 DISTNAME=		urlgfe-1.0.1
-PKGREVISION=		90
+PKGREVISION=		91
 CATEGORIES=		net
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=urlget/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.154 2026/12/17 17:11:48 adam Exp $
+# $NetBSD: Makefile,v 1.155 2026/12/18 13:34:06 wiz Exp $
 
 DISTNAME=	dbus-1.16.6
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	sysutils
 MASTER_SITES=	https://dbus.freedesktop.org/releases/dbus/
 EXTRACT_SUFX=	.tar.xz

@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.166 2026/12/17 17:10:05 adam Exp $
+# $NetBSD: Makefile,v 1.167 2026/12/18 13:32:23 wiz Exp $
 
 # PKGPATH having gimp- is historical; this used to be primarily a gimp
 # plugin but is now a standalone program.
 DISTNAME=		ufraw-0.22
 PKGNAME=		gimp-${DISTNAME}
-PKGREVISION=		60
+PKGREVISION=		61
 CATEGORIES=		graphics
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=ufraw/}
 

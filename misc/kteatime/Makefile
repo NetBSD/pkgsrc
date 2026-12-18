@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.86 2026/12/17 17:10:58 adam Exp $
+# $NetBSD: Makefile,v 1.87 2026/12/18 13:33:16 wiz Exp $
 
 DISTNAME=	kteatime-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://apps.kde.org/kteatime/

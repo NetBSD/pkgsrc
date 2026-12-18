@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.15 2026/09/29 06:05:58 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.16 2026/12/18 13:32:40 wiz Exp $
 
 BUILDLINK_TREE+=	ruby-cairo
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	ruby-cairo
 RUBY_CAIRO_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.ruby-cairo+=	${RUBY_PKGPREFIX}-cairo>=1.6.0
-BUILDLINK_ABI_DEPENDS.ruby-cairo+=	${RUBY_PKGPREFIX}-cairo>=1.18.5nb3
+BUILDLINK_ABI_DEPENDS.ruby-cairo+=	${RUBY_PKGPREFIX}-cairo>=1.18.5nb5
 BUILDLINK_PKGSRCDIR.ruby-cairo?=	../../graphics/ruby-cairo
 
 .include "../../graphics/cairo/buildlink3.mk"

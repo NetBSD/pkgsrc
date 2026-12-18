@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.104 2026/12/17 17:09:28 adam Exp $
+# $NetBSD: Makefile,v 1.105 2026/12/18 13:31:46 wiz Exp $
 
 DISTNAME=	uae-0.8.25
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	emulators
 MASTER_SITES=	http://www.freiburg.linux.de/~uae/bin/sources/develop/
 

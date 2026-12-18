@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.103 2026/12/17 17:11:43 adam Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/18 13:34:01 wiz Exp $
 
 DISTNAME=	putty-0.85
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	security
 MASTER_SITES=	http://the.earth.li/~sgtatham/putty/${PKGVERSION_NOREV}/
 

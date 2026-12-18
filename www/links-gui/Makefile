@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.132 2026/12/17 17:12:20 adam Exp $
+# $NetBSD: Makefile,v 1.133 2026/12/18 13:34:39 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/links/&-gui/}
-PKGREVISION=	16
+PKGREVISION=	17
 COMMENT=	Lynx-like text and graphics WWW browser
 
 USE_TOOLS+=		pkg-config

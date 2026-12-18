@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:11:50 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:34:09 wiz Exp $
 
 DISTNAME=	gnome-font-viewer-3.34.0
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	sysutils gnome
 EXTRACT_SUFX=	.tar.xz
 

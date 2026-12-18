@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:08:19 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:30:35 wiz Exp $
 
 DISTNAME=	forked-daapd-27.4
-PKGREVISION=	60
+PKGREVISION=	61
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ejurgensen/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

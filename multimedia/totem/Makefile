@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.161 2026/12/17 17:11:14 adam Exp $
+# $NetBSD: Makefile,v 1.162 2026/12/18 13:33:32 wiz Exp $
 
 DISTNAME=	totem-3.34.1
-PKGREVISION=	51
+PKGREVISION=	52
 CATEGORIES=	multimedia gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/totem/3.34/}
 EXTRACT_SUFX=	.tar.xz

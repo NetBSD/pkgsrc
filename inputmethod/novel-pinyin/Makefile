@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.67 2026/12/17 17:10:34 adam Exp $
+# $NetBSD: Makefile,v 1.68 2026/12/18 13:32:53 wiz Exp $
 
 DISTNAME=	novel-pinyin-0.2.5
-PKGREVISION=	58
+PKGREVISION=	59
 CATEGORIES=	inputmethod
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=novel-pinyin/}
 

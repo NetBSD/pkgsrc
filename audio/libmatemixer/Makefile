@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.47 2026/12/17 17:08:26 adam Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/18 13:30:42 wiz Exp $
 
-PKGREVISION= 18
+PKGREVISION= 19
 .include "../../meta-pkgs/mate/Makefile.common"
 
 DISTNAME=	libmatemixer-${VERSION:R}.1

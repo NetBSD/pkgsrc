@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.45 2026/11/11 11:51:53 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/18 13:30:47 wiz Exp $
 
 DISTNAME=	quodlibet-4.6.0
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=quodlibet/}
 GITHUB_PROJECT=	quodlibet

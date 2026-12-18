@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.108 2026/12/17 17:11:35 adam Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/18 13:33:54 wiz Exp $
 
 DISTNAME=	xpp-1.5
-PKGREVISION=	62
+PKGREVISION=	63
 CATEGORIES=	print x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=cups/}
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:11:16 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:33:34 wiz Exp $
 #
 
 PKGNAME=		dhcpcd-qt-${DHCPCD_UI_VERSION}
-PKGREVISION=		5
+PKGREVISION=		6
 CATEGORIES=		net
 
 COMMENT=		Qt system tray monitor for dhcpcd

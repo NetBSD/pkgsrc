@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.31 2026/12/17 17:11:44 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/18 13:34:02 wiz Exp $
 #
 
 PKGNAME=	qoauth-1.0.1
 DISTNAME=	${PKGNAME_NOREV}-src
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	security
 #MASTER_SITES=	http://files.ayoy.net/qoauth/release/1.0.1/src/
 EXTRACT_SUFX=	.tar.bz2

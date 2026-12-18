@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.2 2026/12/17 17:08:30 adam Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/18 13:30:46 wiz Exp $
 
 DISTNAME=	pulseaudio-module-sndio-13.0
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	audio
 MASTER_SITES=	ftp://ftp.NetBSD.org/pub/NetBSD/misc/vins/dists/
 

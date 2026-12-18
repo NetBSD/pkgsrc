@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.7 2026/09/29 06:05:57 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.8 2026/12/18 13:32:39 wiz Exp $
 
 BUILDLINK_TREE+=	raqm
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	raqm
 RAQM_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.raqm+=	raqm>=0.10.1
-BUILDLINK_ABI_DEPENDS.raqm+=	raqm>=0.11.0nb3
+BUILDLINK_ABI_DEPENDS.raqm+=	raqm>=0.11.0nb5
 BUILDLINK_PKGSRCDIR.raqm?=	../../graphics/raqm
 
 .include "../../converters/fribidi/buildlink3.mk"

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.38 2026/12/17 17:11:59 adam Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/18 13:34:18 wiz Exp $
 
 DISTNAME=	upower-v1.91.2
 PKGNAME=	${DISTNAME:S/v//}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	sysutils
 MASTER_SITES=	https://gitlab.freedesktop.org/upower/upower/-/archive/v${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.bz2

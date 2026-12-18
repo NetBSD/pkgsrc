@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.36 2026/11/11 11:56:18 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.37 2026/12/18 13:34:38 wiz Exp $
 
 BUILDLINK_TREE+=	librest
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	librest
 LIBREST_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.librest+=	librest>=0.10
-BUILDLINK_ABI_DEPENDS.librest+=	librest>=0.10.2nb5
+BUILDLINK_ABI_DEPENDS.librest+=	librest>=0.10.2nb7
 BUILDLINK_PKGSRCDIR.librest?=	../../www/librest
 
 BUILDLINK_INCDIRS.librest?=	include/rest-1.0/rest \

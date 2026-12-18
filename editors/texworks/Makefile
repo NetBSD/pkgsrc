@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.152 2026/12/17 17:09:19 adam Exp $
+# $NetBSD: Makefile,v 1.153 2026/12/18 13:31:37 wiz Exp $
 
 DISTNAME=	texworks-0.6.11
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_GITHUB:=TeXworks/}
 GITHUB_PROJECT=	texworks

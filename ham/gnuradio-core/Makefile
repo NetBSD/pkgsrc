@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.156 2026/12/17 17:10:25 adam Exp $
+# $NetBSD: Makefile,v 1.157 2026/12/18 13:32:44 wiz Exp $
 
 PKGNAME=	gnuradio-core-${VERSION}
-PKGREVISION=	20
+PKGREVISION=	21
 COMMENT=	Core part of GNU Radio, all others need this
 
 .include	"Makefile.common"

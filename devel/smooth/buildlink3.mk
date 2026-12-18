@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.13 2026/11/11 11:52:52 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.14 2026/12/18 13:31:31 wiz Exp $
 
 BUILDLINK_TREE+=	smooth
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	smooth
 SMOOTH_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.smooth+=	smooth>=0.9.10
-BUILDLINK_ABI_DEPENDS.smooth?=	smooth>=0.9.10nb12
+BUILDLINK_ABI_DEPENDS.smooth?=	smooth>=0.9.10nb14
 BUILDLINK_PKGSRCDIR.smooth?=	../../devel/smooth
 
 .include "../../archivers/bzip2/buildlink3.mk"

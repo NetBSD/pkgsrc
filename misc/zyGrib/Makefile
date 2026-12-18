@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.114 2026/12/17 17:11:03 adam Exp $
+# $NetBSD: Makefile,v 1.115 2026/12/18 13:33:21 wiz Exp $
 #
 
 DISTNAME=	zyGrib-8.0.1
-PKGREVISION=	57
+PKGREVISION=	58
 CATEGORIES=	misc
 MASTER_SITES=	#https://www.zygrib.org/getfile.php?file=
 EXTRACT_SUFX=	.tgz

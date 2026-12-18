@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/12/17 17:10:43 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/18 13:33:01 wiz Exp $
 
 DISTNAME=	fdm-2.2
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nicm/}
 

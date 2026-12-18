@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.28 2026/12/17 17:09:55 adam Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/18 13:32:13 wiz Exp $
 
 DISTNAME=	memphis-0.2.3
 PKGNAME=	libmemphis02-0.2.3
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	geography
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jiuka/}
 GITHUB_PROJECT=	memphis

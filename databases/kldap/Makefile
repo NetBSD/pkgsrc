@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.63 2026/12/17 17:08:46 adam Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/18 13:31:03 wiz Exp $
 
 DISTNAME=	kldap-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	databases
 
 HOMEPAGE=	https://community.kde.org/KDE_PIM

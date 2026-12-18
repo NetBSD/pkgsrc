@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.109 2026/12/17 17:10:51 adam Exp $
+# $NetBSD: Makefile,v 1.110 2026/12/18 13:33:09 wiz Exp $
 
 DISTNAME=		bibletime-3.0.3
-PKGREVISION=		40
+PKGREVISION=		41
 CATEGORIES=		misc
 MASTER_SITES=		${MASTER_SITE_GITHUB:=bibletime/}
 GITHUB_RELEASE=		v${PKGVERSION_NOREV}

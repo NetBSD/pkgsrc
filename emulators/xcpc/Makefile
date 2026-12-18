@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.10 2026/12/17 17:09:28 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/18 13:31:47 wiz Exp $
 
 DISTNAME=	xcpc-20070122
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	emulators
 MASTER_SITES=	https://bitbucket.org/ponceto/xcpc/get/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:10:01 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:32:19 wiz Exp $
 
 DISTNAME=	colord-gtk-0.3.1
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hughsie/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.160 2026/12/17 17:08:32 adam Exp $
+# $NetBSD: Makefile,v 1.161 2026/12/18 13:30:48 wiz Exp $
 
 DISTNAME=	sound-juicer-3.24.0
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	audio gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/sound-juicer/3.24/}
 EXTRACT_SUFX=	.tar.xz

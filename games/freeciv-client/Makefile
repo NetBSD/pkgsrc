@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.155 2026/12/17 17:09:38 adam Exp $
+# $NetBSD: Makefile,v 1.156 2026/12/18 13:31:57 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/-/-client-/}
-PKGREVISION=	39
+PKGREVISION=	40
 COMMENT=	Freeciv client
 
 DEPENDS+=	freeciv-share>=${FC_VERS}:../../games/freeciv-share

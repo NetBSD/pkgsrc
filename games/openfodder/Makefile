@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.9 2026/12/17 17:09:47 adam Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/18 13:32:06 wiz Exp $
 
 DISTNAME=	openfodder-1.9.2
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=openfodder/}
 

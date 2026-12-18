@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.163 2026/12/17 17:08:51 adam Exp $
+# $NetBSD: Makefile,v 1.164 2026/12/18 13:31:08 wiz Exp $
 
 DISTNAME=	SDL-1.2.15
-PKGREVISION=	52
+PKGREVISION=	53
 CATEGORIES=	devel games
 MASTER_SITES=	http://www.libsdl.org/release/
 

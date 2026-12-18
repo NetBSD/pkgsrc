@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.30 2026/12/17 17:12:43 adam Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/18 13:35:02 wiz Exp $
 
 DISTNAME=	PyQtWebEngine-${PKGVERSION_NOREV}
 PKGNAME=	${PYPKGPREFIX}-qt5-webengine-5.15.7
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	x11 python
 MASTER_SITES=	${MASTER_SITE_PYPI:=P/PyQtWebEngine/}
 

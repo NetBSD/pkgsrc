@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.45 2026/12/17 17:10:26 adam Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/18 13:32:45 wiz Exp $
 
 PKGNAME=	gnuradio-pdu-${VERSION}
-PKGREVISION=	18
+PKGREVISION=	19
 COMMENT=	Protocol Data Units for GNU Radio
 
 .include "../../ham/gnuradio-core/Makefile.common"

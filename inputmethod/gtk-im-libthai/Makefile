@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:30 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:32:48 wiz Exp $
 
 DISTNAME=	gtk-im-libthai-0.2.1
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	inputmethod
 MASTER_SITES=	http://linux.thai.net/pub/thailinux/software/libthai/
 

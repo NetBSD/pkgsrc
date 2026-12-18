@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.183 2026/12/17 17:11:06 adam Exp $
+# $NetBSD: Makefile,v 1.184 2026/12/18 13:33:24 wiz Exp $
 #
 # NOTE: if you are updating both mplayer and gmplayer, you must ensure
 # that *both* distinfo files contain the correct, up-to-date files and
@@ -8,7 +8,7 @@
 #
 
 PKGNAME=	gmplayer-${MPLAYER_VERSION}
-PKGREVISION=	6
+PKGREVISION=	7
 
 SKIN_SITES=	http://www.mplayerhq.hu/MPlayer/skins/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.87 2026/12/17 17:11:38 adam Exp $
+# $NetBSD: Makefile,v 1.88 2026/12/18 13:33:56 wiz Exp $
 
 DISTNAME=	gpa-0.11.1
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	security x11
 MASTER_SITES=	${MASTER_SITE_GNUPG:=gpa/}
 EXTRACT_SUFX=	.tar.bz2

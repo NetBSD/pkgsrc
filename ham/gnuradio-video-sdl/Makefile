@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.109 2026/12/17 17:10:27 adam Exp $
+# $NetBSD: Makefile,v 1.110 2026/12/18 13:32:45 wiz Exp $
 
 PKGNAME=	gnuradio-video-sdl-${VERSION}
-PKGREVISION=	18
+PKGREVISION=	19
 COMMENT=	SDL (Simple DirectMedia Layer) bindings for GNU Radio
 
 .include "../../ham/gnuradio-core/Makefile.common"

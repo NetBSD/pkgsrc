@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.34 2026/12/17 17:09:25 adam Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/18 13:31:44 wiz Exp $
 
 DISTNAME=	open-simh-4.1.0
 PKGNAME=	open-simh-4.1.0.20260715
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=open-simh/}
 GITHUB_PROJECT=	simh

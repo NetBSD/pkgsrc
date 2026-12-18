@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.81 2026/12/17 17:08:32 adam Exp $
+# $NetBSD: Makefile,v 1.82 2026/12/18 13:30:48 wiz Exp $
 
 DISTNAME=	spotify-player-0.25.2
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=aome510/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

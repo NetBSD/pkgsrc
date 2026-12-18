@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.12 2026/12/17 17:09:32 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/18 13:31:50 wiz Exp $
 
 DISTNAME=	afternoonstalker-1.2.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	games
 MASTER_SITES=	http://gvlsywt.cluster051.hosting.ovh.net/dev/
 

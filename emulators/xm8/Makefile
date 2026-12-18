@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.22 2026/12/17 17:09:28 adam Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/18 13:31:47 wiz Exp $
 
 VERSION=		1.70
 DISTNAME=		xm8_${VERSION:S/.//}
 PKGNAME=		xm8-${VERSION}
-PKGREVISION=		19
+PKGREVISION=		20
 CATEGORIES=		emulators
 MASTER_SITES=		http://retropc.net/pi/
 EXTRACT_SUFX=		.zip

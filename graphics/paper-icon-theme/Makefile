@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.41 2026/12/17 17:10:17 adam Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/18 13:32:35 wiz Exp $
 
 DISTNAME=	paper-icon-theme-1.5.0
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=snwh/}
 GITHUB_TAG=	v.${PKGVERSION_NOREV}

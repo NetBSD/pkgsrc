@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/12/17 17:09:32 adam Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/18 13:31:51 wiz Exp $
 
 DISTNAME=	amnesia-tdd-0.3.3
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=shamazmazum/}
 GITHUB_PROJECT=	AmnesiaTheDarkDescent

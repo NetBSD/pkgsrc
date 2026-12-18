@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.15 2026/12/17 17:11:06 adam Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/18 13:33:24 wiz Exp $
 
 DISTNAME=	gnome-video-effects-0.5.0
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	multimedia gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gnome-video-effects/0.5/}
 EXTRACT_SUFX=	.tar.xz

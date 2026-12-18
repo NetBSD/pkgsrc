@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.317 2026/12/17 17:11:26 adam Exp $
+# $NetBSD: Makefile,v 1.318 2026/12/18 13:33:44 wiz Exp $
 
 DISTNAME=	samba-${VERSION}
 CATEGORIES=	net
@@ -10,7 +10,7 @@ COMMENT=	SMB/CIFS protocol server suite
 LICENSE=	gnu-gpl-v3
 
 VERSION=	3.6.25
-PKGREVISION=	57
+PKGREVISION=	58
 
 CONFLICTS+=	ja-samba-[0-9]* pam-smbpass-[0-9]* winbind-[0-9]*
 

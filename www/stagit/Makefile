@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.16 2026/12/17 17:12:22 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/18 13:34:41 wiz Exp $
 
 DISTNAME=	stagit-1.2
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	www
 MASTER_SITES=	https://codemadness.org/releases/stagit/
 

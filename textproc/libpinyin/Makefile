@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.16 2026/12/17 17:12:06 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/18 13:34:24 wiz Exp $
 
 DISTNAME=	libpinyin-2.8.1
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	textproc chinese
 MASTER_SITES=	${MASTER_SITE_GITHUB:=libpinyin/}
 GITHUB_PROJECT=	libpinyin

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/12/17 17:10:53 adam Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/18 13:33:11 wiz Exp $
 
 DISTNAME=	grantleetheme-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kontact.kde.org/

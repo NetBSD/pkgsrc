@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.9 2026/11/11 11:56:43 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.10 2026/12/18 13:35:01 wiz Exp $
 
 BUILDLINK_TREE+=	plasma6-plasma-workspace
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	plasma6-plasma-workspace
 PLASMA6_PLASMA_WORKSPACE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.plasma6-plasma-workspace+=	plasma6-plasma-workspace>=6.5.2
-BUILDLINK_ABI_DEPENDS.plasma6-plasma-workspace?=		plasma6-plasma-workspace>=6.7.4nb4
+BUILDLINK_ABI_DEPENDS.plasma6-plasma-workspace?=		plasma6-plasma-workspace>=6.7.4nb6
 BUILDLINK_PKGSRCDIR.plasma6-plasma-workspace?=		../../x11/plasma6-plasma-workspace
 
 .include "../../archivers/kf6-karchive/buildlink3.mk"

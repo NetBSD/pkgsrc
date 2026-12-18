@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/12/17 17:11:55 adam Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/18 13:34:13 wiz Exp $
 
 DISTNAME=	mc-4.6.1
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	sysutils
 MASTER_SITES=	http://www.ibiblio.org/pub/Linux/utils/file/managers/mc/
 MASTER_SITES+=	${MASTER_SITE_SUNSITE:=utils/file/managers/mc/}

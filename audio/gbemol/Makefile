@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.102 2026/12/17 17:08:20 adam Exp $
+# $NetBSD: Makefile,v 1.103 2026/12/18 13:30:35 wiz Exp $
 #
 
 DISTNAME=	gbemol-0.3.2
-PKGREVISION=	94
+PKGREVISION=	95
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gbemol/}
 

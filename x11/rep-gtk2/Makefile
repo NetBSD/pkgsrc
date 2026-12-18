@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:12:50 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:35:09 wiz Exp $
 
 DISTNAME=	rep-gtk_0.90.8.3
 PKGNAME=	${DISTNAME:S/gtk_/gtk2-/}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	x11 lang
 MASTER_SITES=	https://www.aydogan.net/distfiles/x11/
 EXTRACT_SUFX=	.tar.xz

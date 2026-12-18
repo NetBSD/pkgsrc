@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.100 2026/12/17 17:08:30 adam Exp $
+# $NetBSD: Makefile,v 1.101 2026/12/18 13:30:46 wiz Exp $
 
 DISTNAME=	qsynth-0.6.3
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=qsynth/}
-PKGREVISION=	34
+PKGREVISION=	35
 CATEGORIES=	audio
 
 MAINTAINER=	adam@NetBSD.org

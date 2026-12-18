@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.19 2026/12/17 17:10:13 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/18 13:32:31 wiz Exp $
 
 DISTNAME=	liblqr-1-0.4.3
 PKGNAME=	${DISTNAME:S/-1-/-/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	graphics
 MASTER_SITES=	http://liblqr.wikidot.com/local--files/en:download-page/
 EXTRACT_SUFX=	.tar.bz2

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.79 2026/12/17 17:08:54 adam Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/18 13:31:11 wiz Exp $
 
 DISTNAME=	dconf-0.40.0
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/dconf/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

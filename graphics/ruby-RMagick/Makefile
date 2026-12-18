@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.220 2026/12/17 17:10:21 adam Exp $
+# $NetBSD: Makefile,v 1.221 2026/12/18 13:32:39 wiz Exp $
 
 DISTNAME=	rmagick-7.3.1
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME:S/rmagick/RMagick/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	graphics
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

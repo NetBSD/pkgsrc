@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.54 2026/12/17 17:12:36 adam Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/18 13:34:55 wiz Exp $
 #
 
 DISTNAME=	libunique-3.0.2
 PKGNAME=	${DISTNAME:S/libunique/libunique3/}
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libunique/3.0/}
 EXTRACT_SUFX=	.tar.bz2

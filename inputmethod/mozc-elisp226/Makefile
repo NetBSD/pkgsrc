@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.30 2026/12/17 17:10:33 adam Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/18 13:32:52 wiz Exp $
 
 PKGNAME=	${EMACS_PKGNAME_PREFIX}${DISTNAME:S/mozc-/mozc-elisp-/}
-PKGREVISION=	51
+PKGREVISION=	52
 CATEGORIES=	inputmethod editors
 
 EMACS_MODULES=	base leim

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.18 2026/11/15 02:05:52 gutteridge Exp $
+# $NetBSD: buildlink3.mk,v 1.19 2026/12/18 13:31:22 wiz Exp $
 
 BUILDLINK_TREE+=	libdbusmenu-lxqt
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libdbusmenu-lxqt
 LIBDBUSMENU_LXQT_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libdbusmenu-lxqt+=	libdbusmenu-lxqt>=0.2.0
-BUILDLINK_ABI_DEPENDS.libdbusmenu-lxqt?=	libdbusmenu-lxqt>=0.4.0nb6
+BUILDLINK_ABI_DEPENDS.libdbusmenu-lxqt?=	libdbusmenu-lxqt>=0.5.0nb2
 BUILDLINK_PKGSRCDIR.libdbusmenu-lxqt?=		../../devel/libdbusmenu-lxqt
 
 .include "../../x11/qt6-qtbase/buildlink3.mk"

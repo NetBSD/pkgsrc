@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.7 2026/12/17 17:09:26 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/18 13:31:44 wiz Exp $
 
 ORICUTRON_VER=	1.2.14
 
 PKGNAME=	oricutron-${ORICUTRON_VER}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	emulators
 
 DIST_SUBDIR=	${PKGNAME_NOREV}

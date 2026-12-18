@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.23 2026/11/11 11:54:40 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.24 2026/12/18 13:33:17 wiz Exp $
 
 BUILDLINK_TREE+=	libgravatar
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libgravatar
 LIBGRAVATAR_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libgravatar+=	libgravatar>=25.08.3
-BUILDLINK_ABI_DEPENDS.libgravatar?=	libgravatar>=26.08.0nb4
+BUILDLINK_ABI_DEPENDS.libgravatar?=	libgravatar>=26.08.0nb6
 BUILDLINK_PKGSRCDIR.libgravatar?=	../../misc/libgravatar
 
 .include "../../devel/kf6-ki18n/buildlink3.mk"

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.93 2026/12/17 17:11:06 adam Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/18 13:33:24 wiz Exp $
 #
 
 DISTNAME=		gopchop-1.1.8
-PKGREVISION=		67
+PKGREVISION=		68
 CATEGORIES=		multimedia
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=gopchop/}
 MASTER_SITES+=		http://outflux.net/unix/software/GOPchop/download/

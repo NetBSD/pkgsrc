@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.49 2026/12/17 17:11:24 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/18 13:33:42 wiz Exp $
 
 DISTNAME=	megatools-1.11.4.20250411
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	net
 MASTER_SITES=	https://xff.cz/megatools/builds/
 

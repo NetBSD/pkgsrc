@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.302 2026/12/17 17:10:43 adam Exp $
+# $NetBSD: Makefile,v 1.303 2026/12/18 13:33:01 wiz Exp $
 
 DISTNAME=	evolution-3.44.4
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	mail gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/evolution/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

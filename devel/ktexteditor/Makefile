@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.100 2026/12/17 17:09:03 adam Exp $
+# $NetBSD: Makefile,v 1.101 2026/12/18 13:31:21 wiz Exp $
 
 DISTNAME=	ktexteditor-${KF5VER}
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	devel
 
 HOMEPAGE=	https://community.kde.org/Frameworks

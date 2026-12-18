@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.84 2026/12/17 17:09:16 adam Exp $
+# $NetBSD: Makefile,v 1.85 2026/12/18 13:31:34 wiz Exp $
 #
 
 DISTNAME=		gice-0.6.2
-PKGREVISION=		53
+PKGREVISION=		54
 CATEGORIES=		editors
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=gice/}
 EXTRACT_SUFX=		.tgz

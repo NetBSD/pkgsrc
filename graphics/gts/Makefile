@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.16 2026/12/17 17:10:08 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/18 13:32:26 wiz Exp $
 
 DISTNAME=	gts-0.7.6
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gts/}
 

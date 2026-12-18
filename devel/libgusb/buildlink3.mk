@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.5 2026/09/29 06:04:34 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.6 2026/12/18 13:31:23 wiz Exp $
 
 BUILDLINK_TREE+=	libgusb
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libgusb
 LIBGUSB_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libgusb+=	libgusb>=0.4.9
-BUILDLINK_ABI_DEPENDS.libgusb?=	libgusb>=0.4.9nb3
+BUILDLINK_ABI_DEPENDS.libgusb?=	libgusb>=0.4.9nb5
 BUILDLINK_PKGSRCDIR.libgusb?=	../../devel/libgusb
 
 .include "../../devel/glib2/buildlink3.mk"

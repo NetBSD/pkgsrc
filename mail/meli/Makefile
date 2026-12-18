@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:10:45 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:33:03 wiz Exp $
 
 DISTNAME=	v0.9.0
 PKGNAME=	${DISTNAME:S|^v|meli-|}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	mail news
 DIST_SUBDIR=	${PKGNAME_NOREV}
 MASTER_SITES=	https://git.meli-email.org/meli/meli/archive/

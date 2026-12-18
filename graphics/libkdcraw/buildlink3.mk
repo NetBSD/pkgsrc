@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.86 2026/11/11 11:53:50 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.87 2026/12/18 13:32:31 wiz Exp $
 
 BUILDLINK_TREE+=	libkdcraw
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libkdcraw
 LIBKDCRAW_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libkdcraw+=	libkdcraw>=25.08.2
-BUILDLINK_ABI_DEPENDS.libkdcraw?=	libkdcraw>=26.08.0nb4
+BUILDLINK_ABI_DEPENDS.libkdcraw?=	libkdcraw>=26.08.0nb6
 BUILDLINK_PKGSRCDIR.libkdcraw?=		../../graphics/libkdcraw
 
 .include "../../x11/qt6-qtbase/buildlink3.mk"

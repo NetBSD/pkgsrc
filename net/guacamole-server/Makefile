@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.75 2026/12/17 17:11:19 adam Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/18 13:33:37 wiz Exp $
 
 DISTNAME=	guacamole-server-1.0.0
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_APACHE:=guacamole/${PKGVERSION_NOREV}/source/}
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.52 2026/12/17 17:08:47 adam Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/18 13:31:03 wiz Exp $
 
 LIBGDA_PROVIDER=	postgres
 
-PKGREVISION= 23
+PKGREVISION= 24
 .include "../../databases/libgda/Makefile.common"
 
 CONFIGURE_ARGS+=	--with-postgres=${PGSQL_PREFIX:Q}

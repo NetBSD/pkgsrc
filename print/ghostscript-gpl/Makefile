@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.92 2026/12/17 17:11:32 adam Exp $
+# $NetBSD: Makefile,v 1.93 2026/12/18 13:33:50 wiz Exp $
 
 DISTNAME=	ghostscript-${GS_VERSION}
 PKGNAME=	${DISTNAME:S/ghostscript/ghostscript-gpl/}
-PKGREVISION=	69
+PKGREVISION=	70
 CATEGORIES=	print
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=ghostscript/}
 MASTER_SITES+=	https://ghostscript.com/releases/

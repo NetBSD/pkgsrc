@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.60 2026/12/17 17:09:05 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/18 13:31:22 wiz Exp $
 
 DISTNAME=	libgee-0.20.8
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libgee/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

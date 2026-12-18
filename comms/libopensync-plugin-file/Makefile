@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.50 2026/12/17 17:08:43 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/18 13:31:00 wiz Exp $
 #
 
 DISTNAME=	libopensync-plugin-file-0.22
-PKGREVISION=	45
+PKGREVISION=	46
 CATEGORIES=	comms
 ##MASTER_SITES=	http://www.opensync.org/download/releases/0.22/
 EXTRACT_SUFX=	.tar.bz2

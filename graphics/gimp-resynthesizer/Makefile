@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.78 2026/12/17 17:10:05 adam Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/18 13:32:23 wiz Exp $
 
 DISTNAME=	resynthesizer-3.0.0
 PKGNAME=	gimp-${DISTNAME}
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=bootchk/}
 GITHUB_PROJECT=	resynthesizer

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.158 2026/12/17 17:10:40 adam Exp $
+# $NetBSD: Makefile,v 1.159 2026/12/18 13:32:59 wiz Exp $
 
 DISTNAME=	smalltalk-3.2.5
-PKGREVISION=	54
+PKGREVISION=	55
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GNU:=smalltalk/}
 

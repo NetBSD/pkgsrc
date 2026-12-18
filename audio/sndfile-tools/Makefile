@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.21 2026/12/17 17:08:31 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/18 13:30:48 wiz Exp $
 
 DISTNAME=	sndfile-tools-1.5
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=libsndfile/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

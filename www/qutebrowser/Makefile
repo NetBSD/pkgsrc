@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:12:22 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:34:40 wiz Exp $
 
 DISTNAME=	qutebrowser-1.13.1
-PKGREVISION=	36
+PKGREVISION=	37
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=qutebrowser/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

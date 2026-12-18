@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.9 2026/12/17 17:08:15 adam Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/18 13:30:31 wiz Exp $
 
 DISTNAME=	SDL2_mixer-2.0.1
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	audio devel
 MASTER_SITES=	https://www.libsdl.org/projects/SDL_mixer/release/
 

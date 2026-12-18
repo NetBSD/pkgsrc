@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.107 2026/12/17 17:12:51 adam Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/18 13:35:10 wiz Exp $
 
 # The 0.80 branch is tracked currently because the newer stable branch
 # requires C++23 for seemingly little that would benefit pkgsrc's
 # present state.
 DISTNAME=	vte-0.80.5
 PKGNAME=	${DISTNAME:S/vte/vte3/}
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=GNOME/}
 GITHUB_PROJECT=	vte

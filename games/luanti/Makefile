@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:09:46 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:32:04 wiz Exp $
 
 DISTNAME=	luanti-5.18.1
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=luanti-org/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.11 2026/12/17 17:09:30 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/18 13:31:48 wiz Exp $
 
 DISTNAME=	alkimia-8.2.1
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	finance
 MASTER_SITES=	${MASTER_SITE_KDE:=alkimia/${PKGVERSION_NOREV}/}
 

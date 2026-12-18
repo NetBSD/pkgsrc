@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.90 2026/12/17 17:12:46 adam Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/18 13:35:05 wiz Exp $
 
 DISTNAME=	qtimageformats-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtimageformats-${QTVERSION}
-PKGREVISION=	5
+PKGREVISION=	6
 COMMENT=	Qt5 module for Image formats
 
 BUILD_TARGET=		sub-src

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.116 2026/12/17 17:11:20 adam Exp $
+# $NetBSD: Makefile,v 1.117 2026/12/18 13:33:38 wiz Exp $
 
 DISTNAME=		jigdo-0.8.2
-PKGREVISION=		9
+PKGREVISION=		10
 CATEGORIES=		net
 MASTER_SITES=		https://www.einval.com/~steve/software/jigdo/download/
 EXTRACT_SUFX=		.tar.xz

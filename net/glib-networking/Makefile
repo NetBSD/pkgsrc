@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.90 2026/12/17 17:11:17 adam Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/18 13:33:35 wiz Exp $
 
 DISTNAME=	glib-networking-2.90.1
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	net gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/glib-networking/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

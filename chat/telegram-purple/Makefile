@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.33 2026/12/17 17:08:41 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 13:30:58 wiz Exp $
 
 DISTNAME=	telegram-purple_1.3.1.orig
 PKGNAME=	telegram-purple-1.3.1
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GITHUB:=majn/}
 GITHUB_PROJECT=	telegram-purple

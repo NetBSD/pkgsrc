@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.337 2026/12/17 17:10:09 adam Exp $
+# $NetBSD: Makefile,v 1.338 2026/12/18 13:32:27 wiz Exp $
 
 DISTNAME=	inkscape-1.4.4
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	graphics
 MASTER_SITES=	https://media.inkscape.org/dl/resources/file/
 EXTRACT_SUFX=	.tar.xz

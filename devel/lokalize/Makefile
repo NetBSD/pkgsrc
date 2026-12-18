@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.93 2026/12/17 17:09:07 adam Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/18 13:31:25 wiz Exp $
 
 DISTNAME=	lokalize-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	devel
 
 HOMEPAGE=	https://kde.org/applications/development/lokalize/

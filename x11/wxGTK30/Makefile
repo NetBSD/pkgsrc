@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.75 2026/12/17 17:12:52 adam Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/18 13:35:11 wiz Exp $
 
 DISTNAME=	wxWidgets-3.0.5.1
 PKGNAME=	${DISTNAME:S/wxWidgets/wxGTK30/}
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GITHUB:=wxWidgets/}
 GITHUB_PROJECT=	wxWidgets

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.16 2026/09/29 06:05:27 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.17 2026/12/18 13:32:13 wiz Exp $
 
 BUILDLINK_TREE+=	geoclue
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	geoclue
 GEOCLUE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.geoclue+=	geoclue>=0.12.0
-BUILDLINK_ABI_DEPENDS.geoclue+=	geoclue>=2.5.7nb23
+BUILDLINK_ABI_DEPENDS.geoclue+=	geoclue>=2.5.7nb26
 BUILDLINK_PKGSRCDIR.geoclue?=	../../geography/geoclue
 
 .include "../../devel/glib2/buildlink3.mk"

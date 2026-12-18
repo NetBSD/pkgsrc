@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.239 2026/12/17 17:09:24 adam Exp $
+# $NetBSD: Makefile,v 1.240 2026/12/18 13:31:43 wiz Exp $
 
 DISTNAME=	mame-0.289
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mamedev/}
 GITHUB_TAG=	${DISTNAME:S/-//S/.//}

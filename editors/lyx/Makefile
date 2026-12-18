@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.143 2026/12/17 17:09:17 adam Exp $
+# $NetBSD: Makefile,v 1.144 2026/12/18 13:31:35 wiz Exp $
 
 DISTNAME=		lyx-2.5.1
-PKGREVISION=		7
+PKGREVISION=		8
 CATEGORIES=		editors
 MASTER_SITES=		ftp://ftp.lyx.org/pub/lyx/stable/2.5.x/
 MASTER_SITES+=		ftp://ftp.sdsc.edu/pub/other/lyx/stable/2.5.x/

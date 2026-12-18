@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.152 2026/12/17 17:11:31 adam Exp $
+# $NetBSD: Makefile,v 1.153 2026/12/18 13:33:49 wiz Exp $
 #
 
 # XXX The version number is the last one before the agpl change.
 DISTNAME=	ghostscript-9.05
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	print meta-pkgs
 MASTER_SITES=	# empty
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.17 2026/12/17 17:12:26 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/18 13:34:44 wiz Exp $
 #
 
 DISTNAME=	docker-1.5
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	x11
 MASTER_SITES=	http://offload1.icculus.org/openbox/2/docker/
 

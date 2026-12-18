@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.85 2026/12/17 17:08:40 adam Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/18 13:30:57 wiz Exp $
 
 DISTNAME=	pidgin-icb-20070505
-PKGREVISION=	81
+PKGREVISION=	82
 CATEGORIES=	chat
 MASTER_SITES=	http://nic.com.pl/~alek/pidgin-icb/
 

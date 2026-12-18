@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.82 2026/12/17 17:09:17 adam Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/18 13:31:35 wiz Exp $
 
 DISTNAME=	medit-1.2.0
-PKGREVISION=	48
+PKGREVISION=	49
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=mooedit/}
 EXTRACT_SUFX=	.tar.bz2

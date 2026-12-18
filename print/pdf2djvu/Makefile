@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.142 2026/12/17 17:11:34 adam Exp $
+# $NetBSD: Makefile,v 1.143 2026/12/18 13:33:52 wiz Exp $
 
 DISTNAME=	pdf2djvu-0.9.19
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	print
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jwilk/}
 GITHUB_PROJECT=	pdf2djvu

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:11:40 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:33:58 wiz Exp $
 
 DISTNAME=	libsecret-0.20.5
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	security gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libsecret/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

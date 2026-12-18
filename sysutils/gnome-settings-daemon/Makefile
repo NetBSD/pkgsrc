@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.136 2026/12/17 17:11:51 adam Exp $
+# $NetBSD: Makefile,v 1.137 2026/12/18 13:34:09 wiz Exp $
 
 DISTNAME=	gnome-settings-daemon-3.38.1
-PKGREVISION=	59
+PKGREVISION=	60
 CATEGORIES=	sysutils gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:10:17 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:32:35 wiz Exp $
 
 DISTNAME=	pcl-1.15.1
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=PointCloudLibrary/}
 GITHUB_TAG=	pcl-${PKGVERSION_NOREV}

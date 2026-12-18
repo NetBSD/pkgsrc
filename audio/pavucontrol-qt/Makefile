@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:08:29 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:30:45 wiz Exp $
 
-PKGREVISION= 1
+PKGREVISION= 2
 .include "../../meta-pkgs/lxqt/Makefile.common"
 
 DISTNAME=	pavucontrol-qt-2.5.1

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.120 2026/12/17 17:11:25 adam Exp $
+# $NetBSD: Makefile,v 1.121 2026/12/18 13:33:43 wiz Exp $
 
 DISTNAME=	ocamlnet-4.1.9
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	net
 MASTER_SITES=	http://download.camlcity.org/download/
 

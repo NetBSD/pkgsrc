@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/12/17 17:08:51 adam Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/18 13:31:08 wiz Exp $
 
 DISTNAME=	accerciser-3.38.0
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/accerciser/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

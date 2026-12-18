@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.76 2026/12/17 17:11:34 adam Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/18 13:33:52 wiz Exp $
 
 DISTNAME=	pycups-2.0.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/^py//}
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	print python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pycups/}
 #EXTRACT_SUFX=	.tar.bz2

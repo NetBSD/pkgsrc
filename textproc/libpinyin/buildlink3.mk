@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.8 2026/09/29 06:07:51 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.9 2026/12/18 13:34:24 wiz Exp $
 #
 
 BUILDLINK_TREE+=	libpinyin
@@ -7,7 +7,7 @@ BUILDLINK_TREE+=	libpinyin
 LIBPINYIN_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libpinyin+=	libpinyin>=2.6.0
-BUILDLINK_ABI_DEPENDS.libpinyin?=	libpinyin>=2.8.1nb4
+BUILDLINK_ABI_DEPENDS.libpinyin?=	libpinyin>=2.8.1nb6
 BUILDLINK_PKGSRCDIR.libpinyin?=		../../textproc/libpinyin
 
 .include "../../devel/glib2/buildlink3.mk"

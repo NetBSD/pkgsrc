@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.18 2026/09/29 06:07:04 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.19 2026/12/18 13:33:41 wiz Exp $
 
 BUILDLINK_TREE+=	libnids
 
@@ -7,7 +7,7 @@ LIBNIDS_BUILDLINK3_MK:=
 
 
 BUILDLINK_API_DEPENDS.libnids+=	libnids>=1.24
-BUILDLINK_ABI_DEPENDS.libnids?=	libnids>=1.24nb6
+BUILDLINK_ABI_DEPENDS.libnids?=	libnids>=1.24nb8
 BUILDLINK_PKGSRCDIR.libnids?=	../../net/libnids
 BUILDLINK_DEPMETHOD.libnids?=	build
 

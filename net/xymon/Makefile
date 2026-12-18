@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.94 2026/12/17 17:11:29 adam Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/18 13:33:47 wiz Exp $
 
 DISTNAME=		xymon-4.3.30
-PKGREVISION=		28
+PKGREVISION=		29
 CATEGORIES=		net
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=xymon/}
 

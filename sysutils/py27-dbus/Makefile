@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.9 2026/12/17 17:11:57 adam Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/18 13:34:15 wiz Exp $
 
 DISTNAME=	dbus-python-1.2.18
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/-python//}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	sysutils
 MASTER_SITES=	https://dbus.freedesktop.org/releases/dbus-python/
 

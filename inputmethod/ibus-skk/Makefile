@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:10:32 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:32:50 wiz Exp $
 #
 
 DISTNAME=	ibus-skk-1.4.3
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	inputmethod japanese
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ueno/}
 GITHUB_PROJECT=	${PKGBASE}

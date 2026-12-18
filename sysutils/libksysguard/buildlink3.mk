@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.20 2026/11/11 11:55:42 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.21 2026/12/18 13:34:12 wiz Exp $
 
 BUILDLINK_TREE+=	libksysguard
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libksysguard
 LIBKSYSGUARD_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libksysguard+=	libksysguard>=5.6.3
-BUILDLINK_ABI_DEPENDS.libksysguard?=	libksysguard>=5.27.10nb16
+BUILDLINK_ABI_DEPENDS.libksysguard?=	libksysguard>=5.27.10nb18
 BUILDLINK_PKGSRCDIR.libksysguard?=	../../sysutils/libksysguard
 
 .include "../../x11/plasma-framework/buildlink3.mk"

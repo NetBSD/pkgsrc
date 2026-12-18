@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:09:39 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:31:57 wiz Exp $
 
 DISTNAME=	gnome-mastermind-0.4.0
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fargiolas/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

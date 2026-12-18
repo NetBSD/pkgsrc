@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.45 2026/12/17 17:12:19 adam Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/18 13:34:37 wiz Exp $
 
 DISTNAME=	goaccess-1.12
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	www
 MASTER_SITES=	https://tar.goaccess.io/
 

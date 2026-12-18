@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.94 2026/12/17 17:10:47 adam Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/18 13:33:04 wiz Exp $
 
 DISTNAME=	sqwebmail-6.2.5
 PKGREVISION=	
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	mail www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

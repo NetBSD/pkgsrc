@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.213 2026/12/17 17:08:54 adam Exp $
+# $NetBSD: Makefile,v 1.214 2026/12/18 13:31:11 wiz Exp $
 
 DISTNAME=	doxygen-1.18.0.src
 PKGNAME=	${DISTNAME:S/.src//}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	devel
 MASTER_SITES=	https://doxygen.nl/files/
 

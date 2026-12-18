@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.44 2026/11/11 11:52:25 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.45 2026/12/18 13:31:07 wiz Exp $
 
 BUILDLINK_TREE+=	GConf
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	GConf
 GCONF_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.GConf+=	GConf>=2.8.0.1
-BUILDLINK_ABI_DEPENDS.GConf+=	GConf>=3.2.5nb7
+BUILDLINK_ABI_DEPENDS.GConf+=	GConf>=3.2.5nb9
 BUILDLINK_PKGSRCDIR.GConf?=	../../devel/GConf
 
 .include "../../devel/gettext-lib/buildlink3.mk"

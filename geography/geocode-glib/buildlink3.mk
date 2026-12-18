@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.7 2026/09/29 06:05:27 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.8 2026/12/18 13:32:13 wiz Exp $
 
 BUILDLINK_TREE+=	geocode-glib
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	geocode-glib
 GEOCODE_GLIB_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.geocode-glib+=	geocode-glib>=3.26.2
-BUILDLINK_ABI_DEPENDS.geocode-glib?=	geocode-glib>=3.26.2nb21
+BUILDLINK_ABI_DEPENDS.geocode-glib?=	geocode-glib>=3.26.2nb24
 BUILDLINK_PKGSRCDIR.geocode-glib?=	../../geography/geocode-glib
 
 .include "../../devel/glib2/buildlink3.mk"

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.17 2026/12/17 17:08:49 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/18 13:31:06 wiz Exp $
 
 DISTNAME=	pgroonga-2.3.6
 PKGNAME=	postgresql${PGSQL_VERSION}-${DISTNAME}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	databases
 MASTER_SITES=	https://packages.groonga.org/source/pgroonga/
 

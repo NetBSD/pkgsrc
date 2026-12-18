@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.96 2026/12/17 17:12:06 adam Exp $
+# $NetBSD: Makefile,v 1.97 2026/12/18 13:34:25 wiz Exp $
 
 DISTNAME=	pdfgrep-2.1.2
-PKGREVISION=	50
+PKGREVISION=	51
 CATEGORIES=	textproc
 MASTER_SITES=	https://pdfgrep.org/download/
 

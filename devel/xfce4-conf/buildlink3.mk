@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/09/29 06:04:44 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/18 13:31:32 wiz Exp $
 
 BUILDLINK_TREE+=	xfce4-conf
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	xfce4-conf
 XFCE4_CONF_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.xfce4-conf+=	xfce4-conf>=4.20.0
-BUILDLINK_ABI_DEPENDS.xfce4-conf?=	xfce4-conf>=4.20.0nb9
+BUILDLINK_ABI_DEPENDS.xfce4-conf?=	xfce4-conf>=4.20.0nb12
 BUILDLINK_PKGSRCDIR.xfce4-conf?=	../../devel/xfce4-conf
 
 .include "../../sysutils/dbus/buildlink3.mk"

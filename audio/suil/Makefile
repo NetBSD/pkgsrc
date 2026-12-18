@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.52 2026/12/17 17:08:33 adam Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/18 13:30:49 wiz Exp $
 
 DISTNAME=	suil-0.10.26
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	audio
 MASTER_SITES=	https://download.drobilla.net/
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.24 2026/12/17 17:08:40 adam Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/18 13:30:56 wiz Exp $
 
 DISTNAME=	mcabber-1.1.2
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	chat
 MASTER_SITES=	https://www.lilotux.net/~mikael/mcabber/files/
 EXTRACT_SUFX=	.tar.bz2

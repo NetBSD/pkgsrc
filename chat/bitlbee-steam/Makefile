@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/12/17 17:08:38 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/18 13:30:54 wiz Exp $
 
 DISTNAME=	bitlbee-steam-1.4.2
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GITHUB:=bitlbee/}
 GITHUB_PROJECT=	bitlbee-steam

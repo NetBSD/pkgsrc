@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.61 2026/12/17 17:10:30 adam Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/18 13:32:49 wiz Exp $
 
 DISTNAME=	ibus-array-0.3.0
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	inputmethod chinese
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lexical/}
 GITHUB_TAG=	release-${PKGVERSION_NOREV}

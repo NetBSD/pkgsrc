@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/12/17 17:10:34 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/18 13:32:52 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/mozc-/mozc-tool-/}
-PKGREVISION=	49
+PKGREVISION=	50
 
 INSTALLATION_DIRS+=	libexec
 

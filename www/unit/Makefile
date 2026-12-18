@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.33 2026/12/17 17:12:23 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 13:34:41 wiz Exp $
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "../../www/unit/version.mk"
 
 DISTNAME=	unit-${UNIT_VERSION}

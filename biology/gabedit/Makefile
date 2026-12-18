@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.36 2026/12/17 17:08:35 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/18 13:30:51 wiz Exp $
 
 PKGNAME=	gabedit-2.4.8
-PKGREVISION=	29
+PKGREVISION=	30
 DISTNAME=	GabeditSrc248
 CATEGORIES=	biology
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gabedit/}

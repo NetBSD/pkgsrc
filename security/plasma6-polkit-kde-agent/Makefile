@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.13 2026/12/17 17:11:42 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/18 13:34:00 wiz Exp $
 
 DISTNAME=	polkit-kde-agent-1-${PLASMAVER}
 PKGNAME=	plasma6-polkit-kde-agent-${PLASMAVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	x11
 
 HOMEPAGE=	https://kde.org/plasma-desktop/

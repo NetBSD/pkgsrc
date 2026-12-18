@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.83 2026/12/17 17:12:04 adam Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/18 13:34:22 wiz Exp $
 
 DISTNAME=	groonga-14.0.6
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	textproc
 MASTER_SITES=	http://packages.groonga.org/source/groonga/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:45 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:33:03 wiz Exp $
 
 DISTNAME=	milter-manager-${VERSION}
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GITHUB:=milter-manager/}
 GITHUB_RELEASE=	${VERSION}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:08:32 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:30:48 wiz Exp $
 
 DISTNAME=	speech-dispatcher-0.12.1
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=brailcom/}
 GITHUB_PROJECT=	speechd

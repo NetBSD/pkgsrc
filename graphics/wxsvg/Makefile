@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.97 2026/12/17 17:10:24 adam Exp $
+# $NetBSD: Makefile,v 1.98 2026/12/18 13:32:42 wiz Exp $
 
 DISTNAME=	wxsvg-1.5.22
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=wxsvg/}
 EXTRACT_SUFX=	.tar.bz2

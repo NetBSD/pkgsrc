@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.104 2026/12/17 17:12:31 adam Exp $
+# $NetBSD: Makefile,v 1.105 2026/12/18 13:34:49 wiz Exp $
 
 DISTNAME=	kactivities-${KF5VER}
 PKGNAME=	kactivities5-${KF5VER}
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	x11
 
 HOMEPAGE=	https://community.kde.org/Frameworks

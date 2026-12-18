@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.13 2026/12/17 17:12:55 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/18 13:35:14 wiz Exp $
 
 DISTNAME=	1e158fb20108
 PKGNAME=	xss-lock-0.3.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	x11
 MASTER_SITES=	https://bitbucket.org/raymonad/xss-lock/get/
 DIST_SUBDIR=	${PKGNAME_NOREV}

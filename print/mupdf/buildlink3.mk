@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.75 2026/11/25 14:42:17 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.76 2026/12/18 13:33:51 wiz Exp $
 
 BUILDLINK_TREE+=	mupdf
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	mupdf
 MUPDF_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.mupdf+=	mupdf>=1.14.0
-BUILDLINK_ABI_DEPENDS.mupdf+=	mupdf>=1.28.5nb1
+BUILDLINK_ABI_DEPENDS.mupdf+=	mupdf>=1.28.5nb3
 BUILDLINK_PKGSRCDIR.mupdf?=	../../print/mupdf
 
 BUILDLINK_DEPMETHOD.mupdf?=	build

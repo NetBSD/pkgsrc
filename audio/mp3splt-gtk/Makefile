@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.75 2026/12/17 17:08:28 adam Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/18 13:30:44 wiz Exp $
 #
 
 DISTNAME=	mp3splt-gtk-0.9.2
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=mp3splt/}
 

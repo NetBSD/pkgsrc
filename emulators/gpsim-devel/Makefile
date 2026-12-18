@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.74 2026/12/17 17:09:23 adam Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/18 13:31:42 wiz Exp $
 #
 
 DISTNAME=	gpsim-20050905
-PKGREVISION=	57
+PKGREVISION=	58
 CATEGORIES=	emulators
 MASTER_SITES=	https://largo.lip6.fr/~bouyer/pic/
 

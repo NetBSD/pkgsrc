@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.63 2026/12/17 17:12:34 adam Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/18 13:34:52 wiz Exp $
 
 DISTNAME=	kguiaddons-${KF5VER}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	x11
 
 HOMEPAGE=	https://community.kde.org/Frameworks

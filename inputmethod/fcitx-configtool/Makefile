@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.31 2026/12/17 17:10:28 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/18 13:32:47 wiz Exp $
 
 DISTNAME=	fcitx-configtool-0.4.9
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	inputmethod
 MASTER_SITES=	https://download.fcitx-im.org/fcitx-configtool/
 EXTRACT_SUFX=	.tar.xz

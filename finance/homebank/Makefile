@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:09:30 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:31:48 wiz Exp $
 
 DISTNAME=	homebank-5.10.2
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	finance
 MASTER_SITES=	https://www.gethomebank.org/public/sources/
 

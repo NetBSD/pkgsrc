@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.77 2026/12/17 17:10:28 adam Exp $
+# $NetBSD: Makefile,v 1.78 2026/12/18 13:32:46 wiz Exp $
 #
 
 DISTNAME=	xdx-2.5.0
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	ham
 MASTER_SITES=	https://sourceforge.net/projects/xdxclusterclient/files/latest/download
 

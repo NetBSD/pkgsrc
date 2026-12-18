@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.15 2026/12/17 17:09:52 adam Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/18 13:32:11 wiz Exp $
 
 WARSOW_VER=	2.1.2
 WARSOW_SDK=	warsow_21_sdk
 DISTFILES=	${WARSOW_SDK}.tar.gz
 DISTFILES+=	warsow-${WARSOW_VER}.tar.gz
 PKGNAME=	warsow-${WARSOW_VER}
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	games
 MASTER_SITES=	http://warsow.net/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.52 2026/12/17 17:11:31 adam Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/18 13:33:49 wiz Exp $
 
 DISTNAME=		cups-pdf-3.0.1
-PKGREVISION=		31
+PKGREVISION=		32
 CATEGORIES=		print
 MASTER_SITES=		${HOMEPAGE}src/
 DISTFILES=		${DISTNAME:S/pdf-/pdf_/}.tar.gz

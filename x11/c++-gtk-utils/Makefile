@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.45 2026/12/17 17:12:24 adam Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/18 13:34:43 wiz Exp $
 
 DISTNAME=	c++-gtk-utils-2.2.19
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=cxx-gtk-utils/}
 

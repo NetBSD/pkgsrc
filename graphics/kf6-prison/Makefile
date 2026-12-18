@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.25 2026/12/17 17:10:10 adam Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/18 13:32:29 wiz Exp $
 
 DISTNAME=	prison-${KF6VER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://community.kde.org/Frameworks

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.37 2026/12/17 17:08:27 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/18 13:30:43 wiz Exp $
 
 DISTNAME=	milkytracker-1.04.00
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=milkytracker/}
 GITHUB_PROJECT=	MilkyTracker

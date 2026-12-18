@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.14 2026/09/29 06:05:39 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.15 2026/12/18 13:32:22 wiz Exp $
 
 BUILDLINK_TREE+=	gexiv2
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	gexiv2
 GEXIV2_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.gexiv2+=	gexiv2>=0.12.0<0.16
-BUILDLINK_ABI_DEPENDS.gexiv2+=	gexiv2>=0.14.3nb5
+BUILDLINK_ABI_DEPENDS.gexiv2+=	gexiv2>=0.14.3nb7
 BUILDLINK_PKGSRCDIR.gexiv2?=	../../graphics/gexiv2
 
 .include "../../devel/glib2/buildlink3.mk"

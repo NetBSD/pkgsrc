@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.29 2026/11/11 11:52:45 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.30 2026/12/18 13:31:23 wiz Exp $
 
 BUILDLINK_TREE+=	libhandy
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libhandy
 LIBHANDY_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libhandy+=	libhandy>=0.0.13
-BUILDLINK_ABI_DEPENDS.libhandy?=	libhandy>=1.8.0nb22
+BUILDLINK_ABI_DEPENDS.libhandy?=	libhandy>=1.8.0nb24
 BUILDLINK_PKGSRCDIR.libhandy?=		../../devel/libhandy
 BUILDLINK_INCDIRS.libhandy+=		include/libhandy-0.0
 

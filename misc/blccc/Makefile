@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.67 2026/12/17 17:10:51 adam Exp $
+# $NetBSD: Makefile,v 1.68 2026/12/18 13:33:09 wiz Exp $
 #
 
 DISTNAME=		blccc-1.99
-PKGREVISION=		55
+PKGREVISION=		56
 CATEGORIES=		misc
 MASTER_SITES=		http://sven.gimp.org/blinkenlights/
 

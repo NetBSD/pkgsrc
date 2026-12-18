@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.76 2026/12/17 17:10:49 adam Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/18 13:33:07 wiz Exp $
 
 DISTNAME=	grpn_1.3.3-1
 PKGNAME=	grpn-1.3.3
-PKGREVISION=	44
+PKGREVISION=	45
 CATEGORIES=	math
 #MASTER_SITES=	http://lashwhip.com/grpn/
 

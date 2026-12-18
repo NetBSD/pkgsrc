@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.46 2026/12/17 17:11:43 adam Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/18 13:34:01 wiz Exp $
 
 PKGNAME=	qca2-qt5-${DISTNAME:C/.*-//}
-PKGREVISION=	4
+PKGREVISION=	5
 
 COMMENT=	Cross-platform crypto API for Qt5
 

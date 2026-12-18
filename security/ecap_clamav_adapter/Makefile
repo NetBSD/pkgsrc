@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:11:37 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:33:56 wiz Exp $
 
 DISTNAME=	ecap_clamav_adapter-2.0.0
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	security
 MASTER_SITES=	http://www.measurement-factory.com/tmp/ecap/
 

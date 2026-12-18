@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.42 2026/12/17 17:12:09 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/18 13:34:27 wiz Exp $
 
 DISTNAME=	gnome-pomodoro-0.17.0
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	time
 MASTER_SITES=	${MASTER_SITE_GITHUB:=codito/}
 GITHUB_PROJECT=	gnome-pomodoro

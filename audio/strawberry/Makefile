@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.112 2026/12/17 17:08:32 adam Exp $
+# $NetBSD: Makefile,v 1.113 2026/12/18 13:30:49 wiz Exp $
 
 DISTNAME=	strawberry-1.2.31
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=strawberrymusicplayer/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

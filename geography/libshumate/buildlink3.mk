@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.8 2026/12/15 11:47:39 adam Exp $
+# $NetBSD: buildlink3.mk,v 1.9 2026/12/18 13:32:13 wiz Exp $
 
 BUILDLINK_TREE+=	libshumate
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libshumate
 LIBSHUMATE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libshumate+=	libshumate>=1.6.2
-BUILDLINK_ABI_DEPENDS.libshumate?=	libshumate>=1.6.2nb7
+BUILDLINK_ABI_DEPENDS.libshumate?=	libshumate>=1.6.2nb9
 BUILDLINK_PKGSRCDIR.libshumate?=	../../geography/libshumate
 
 .include "../../databases/sqlite3/buildlink3.mk"

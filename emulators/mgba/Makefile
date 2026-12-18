@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:09:25 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:31:43 wiz Exp $
 
-PKGREVISION= 11
+PKGREVISION= 12
 .include "Makefile.common"
 
 COMMENT=	Emulator for running Game Boy Advance games (CLI version)

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.90 2026/12/17 17:09:39 adam Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/18 13:31:58 wiz Exp $
 
 DISTNAME=	granatier-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	games
 
 HOMEPAGE=	https://kde.org/applications/games/granatier/

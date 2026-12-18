@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.18 2026/12/17 17:09:20 adam Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/18 13:31:39 wiz Exp $
 
 DISTNAME=	advancemame-4.0
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=amadvance/}
 GITHUB_PROJECT=	advancemame

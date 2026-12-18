@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/12/17 17:09:09 adam Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/18 13:31:27 wiz Exp $
 
 DISTNAME=	pangox-compat-0.0.2
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	devel fonts
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/pangox-compat/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.180 2026/12/17 17:08:50 adam Exp $
+# $NetBSD: Makefile,v 1.181 2026/12/18 13:31:06 wiz Exp $
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "Makefile.common"
 
 DEPENDS+=		dejavu-ttf>=2.26:../../fonts/dejavu-ttf

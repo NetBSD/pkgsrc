@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/12/17 17:11:55 adam Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/18 13:34:14 wiz Exp $
 
 DISTNAME=	ndesk-dbus-glib-0.4.1
-PKGREVISION=	48
+PKGREVISION=	49
 CATEGORIES=	sysutils
 MASTER_SITES=	http://www.ndesk.org/archive/ndesk-dbus/
 

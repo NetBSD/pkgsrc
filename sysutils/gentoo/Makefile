@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.60 2026/12/17 17:11:50 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/18 13:34:08 wiz Exp $
 
 DISTNAME=	gentoo-0.20.7
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gentoo/}
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.84 2026/12/17 17:10:53 adam Exp $
+# $NetBSD: Makefile,v 1.85 2026/12/18 13:33:11 wiz Exp $
 
 DISTNAME=	goffice-0.10.61
 PKGNAME=	${DISTNAME:S/goffice/goffice0.10/}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/goffice/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

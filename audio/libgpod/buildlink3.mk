@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.67 2026/11/11 11:51:49 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.68 2026/12/18 13:30:42 wiz Exp $
 
 BUILDLINK_TREE+=	libgpod
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libgpod
 LIBGPOD_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libgpod+=	libgpod>=0.3.2
-BUILDLINK_ABI_DEPENDS.libgpod+=	libgpod>=0.8.3nb30
+BUILDLINK_ABI_DEPENDS.libgpod+=	libgpod>=0.8.3nb32
 BUILDLINK_PKGSRCDIR.libgpod?=	../../audio/libgpod
 
 .include "../../devel/glib2/buildlink3.mk"

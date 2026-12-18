@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.30 2026/12/17 17:10:46 adam Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/18 13:33:04 wiz Exp $
 
 DISTNAME=		libpst-0.6.76
 PKGNAME=		${DISTNAME:S/libpst/pst-utils/}
-PKGREVISION=		25
+PKGREVISION=		26
 CATEGORIES=		mail
 MASTER_SITES=		https://www.five-ten-sg.com/libpst/packages/
 

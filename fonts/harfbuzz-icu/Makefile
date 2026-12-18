@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.42 2026/12/17 17:09:32 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/18 13:31:50 wiz Exp $
 
 # XXX: hack to override meson installation
 INSTALL_DIRS=
 
-PKGREVISION= 1
+PKGREVISION= 2
 .include "../../fonts/harfbuzz/Makefile.common"
 
 PKGNAME=	${DISTNAME:S/^harfbuzz-/harfbuzz-icu-/1}

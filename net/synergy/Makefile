@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.107 2026/12/17 17:11:27 adam Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/18 13:33:45 wiz Exp $
 
 DISTNAME=		synergy-core-1.14.6.19
 PKGNAME=		${DISTNAME:S/-core//}
-PKGREVISION=		22
+PKGREVISION=		23
 CATEGORIES=		net x11
 MASTER_SITES=		${MASTER_SITE_GITHUB:=symless/}
 GITHUB_PROJECT=		synergy-core

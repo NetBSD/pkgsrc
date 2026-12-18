@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.110 2026/12/17 17:09:20 adam Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/18 13:31:38 wiz Exp $
 
 DISTNAME=	xournalpp-1.3.8
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_GITHUB:=xournalpp/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

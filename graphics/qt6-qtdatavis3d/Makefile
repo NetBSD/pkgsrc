@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.41 2026/12/17 17:10:20 adam Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/18 13:32:38 wiz Exp $
 
 DISTNAME=	qtdatavis3d-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtdatavis3d-${QTVERSION}
-PKGREVISION=	3
+PKGREVISION=	4
 COMMENT=	Qt6 module for data visualization
 CATEGORIES=	graphics
 

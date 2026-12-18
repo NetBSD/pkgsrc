@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.14 2026/12/17 17:10:45 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/18 13:33:03 wiz Exp $
 
 DISTNAME=	mimetreeparser-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	mail
 
 HOMEPAGE=	https://community.kde.org/KDE_PIM

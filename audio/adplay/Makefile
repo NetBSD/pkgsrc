@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/12/17 17:08:16 adam Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/18 13:30:31 wiz Exp $
 
 DISTNAME=	adplay-1.8.1
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=adplug/}
 GITHUB_PROJECT=	adplay-unix

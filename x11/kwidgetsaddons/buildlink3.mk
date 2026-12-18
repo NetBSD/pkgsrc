@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.42 2026/11/11 11:56:35 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.43 2026/12/18 13:34:53 wiz Exp $
 
 BUILDLINK_TREE+=	kwidgetsaddons
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kwidgetsaddons
 KWIDGETSADDONS_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kwidgetsaddons+=	kwidgetsaddons>=5.18.0
-BUILDLINK_ABI_DEPENDS.kwidgetsaddons?=	kwidgetsaddons>=5.116.0nb13
+BUILDLINK_ABI_DEPENDS.kwidgetsaddons?=	kwidgetsaddons>=5.116.0nb15
 BUILDLINK_PKGSRCDIR.kwidgetsaddons?=	../../x11/kwidgetsaddons
 
 .include "../../x11/qt5-qtbase/buildlink3.mk"

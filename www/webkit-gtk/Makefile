@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.290 2026/12/17 17:12:23 adam Exp $
+# $NetBSD: Makefile,v 1.291 2026/12/18 13:34:42 wiz Exp $
 
 DISTNAME=	webkitgtk-2.36.8
-PKGREVISION=	37
+PKGREVISION=	38
 PKGNAME=	${DISTNAME:S/webkitgtk/webkit-gtk/}
 CATEGORIES=	www
 MASTER_SITES=	https://www.webkitgtk.org/releases/

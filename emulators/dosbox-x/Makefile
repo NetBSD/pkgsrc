@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.62 2026/12/17 17:09:22 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/18 13:31:40 wiz Exp $
 
 DISTNAME=	dosbox-x-0.84.3
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=joncampbell123/}
 GITHUB_TAG=	dosbox-x-v${PKGVERSION_NOREV}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.106 2026/12/17 17:11:39 adam Exp $
+# $NetBSD: Makefile,v 1.107 2026/12/18 13:33:57 wiz Exp $
 
 DISTNAME=	kgpg-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	security
 
 HOMEPAGE=	https://kde.org/applications/utilities/kgpg/

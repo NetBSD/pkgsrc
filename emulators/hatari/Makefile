@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.83 2026/12/17 17:09:24 adam Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/18 13:31:42 wiz Exp $
 
 DISTNAME=	hatari-v2.6.1
 PKGNAME=	${DISTNAME:S/-v/-/}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	emulators
 MASTER_SITES=	https://framagit.org/hatari/hatari/-/archive/v${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.bz2

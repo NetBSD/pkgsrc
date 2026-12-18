@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.32 2026/12/17 17:10:53 adam Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/18 13:33:11 wiz Exp $
 DISTNAME=	gkrellsun-1.0.0
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gkrellsun/}
 

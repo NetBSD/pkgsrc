@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.53 2026/09/29 06:06:56 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.54 2026/12/18 13:33:33 wiz Exp $
 
 BUILDLINK_TREE+=	avahi
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	avahi
 AVAHI_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.avahi+=	avahi>=0.6.23
-BUILDLINK_ABI_DEPENDS.avahi+=	avahi>=0.8nb11
+BUILDLINK_ABI_DEPENDS.avahi+=	avahi>=0.8nb13
 BUILDLINK_PKGSRCDIR.avahi?=	../../net/avahi
 
 .include "../../devel/gettext-lib/buildlink3.mk"

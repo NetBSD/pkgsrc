@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:09:29 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:31:47 wiz Exp $
 
 DISTNAME=		xnp2-0.86
-PKGREVISION=		40
+PKGREVISION=		41
 CATEGORIES=		emulators
 #MASTER_SITES=		https://www.nonakap.org/np2/release/
 EXTRACT_SUFX=		.tar.bz2

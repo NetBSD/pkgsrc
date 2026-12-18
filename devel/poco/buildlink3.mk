@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.13 2026/09/29 06:04:39 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.14 2026/12/18 13:31:27 wiz Exp $
 
 BUILDLINK_TREE+=	poco
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	poco
 POCO_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.poco+=	poco>=1.6.1
-BUILDLINK_ABI_DEPENDS.poco+=	poco>=1.15.3nb3
+BUILDLINK_ABI_DEPENDS.poco+=	poco>=1.15.3nb5
 BUILDLINK_PKGSRCDIR.poco?=	../../devel/poco
 
 .include "../../converters/utf8proc/buildlink3.mk"

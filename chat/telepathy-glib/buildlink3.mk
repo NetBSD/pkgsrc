@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.15 2026/09/29 06:04:07 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.16 2026/12/18 13:30:58 wiz Exp $
 
 BUILDLINK_TREE+=	telepathy-glib
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	telepathy-glib
 TELEPATHY_GLIB_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.telepathy-glib+=	telepathy-glib>=0.7.18
-BUILDLINK_ABI_DEPENDS.telepathy-glib+=	telepathy-glib>=0.24.1nb44
+BUILDLINK_ABI_DEPENDS.telepathy-glib+=	telepathy-glib>=0.24.1nb47
 BUILDLINK_PKGSRCDIR.telepathy-glib?=	../../chat/telepathy-glib
 
 .include "../../devel/glib2/buildlink3.mk"

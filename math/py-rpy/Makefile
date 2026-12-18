@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:10:50 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:33:08 wiz Exp $
 
 DISTNAME=	rpy2-3.4.5
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/rpy2/rpy/}
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	math python
 MASTER_SITES=	${MASTER_SITE_PYPI:=r/rpy2/}
 

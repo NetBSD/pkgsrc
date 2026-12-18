@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:12:00 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:34:18 wiz Exp $
 
 VERSION=	0.7.2
 DISTNAME=	xfburn-${VERSION}
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	sysutils
 MASTER_SITES=	https://archive.xfce.org/src/apps/xfburn/${VERSION:R}/
 EXTRACT_SUFX=	.tar.bz2

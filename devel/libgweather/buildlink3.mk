@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.98 2026/11/11 11:52:45 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.99 2026/12/18 13:31:23 wiz Exp $
 
 BUILDLINK_TREE+=	libgweather
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libgweather
 LIBGWEATHER_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libgweather+=	libgweather>=2.22.0
-BUILDLINK_ABI_DEPENDS.libgweather+=	libgweather>=40.0nb41
+BUILDLINK_ABI_DEPENDS.libgweather+=	libgweather>=40.0nb43
 BUILDLINK_PKGSRCDIR.libgweather?=	../../devel/libgweather
 
 .include "../../geography/geocode-glib/buildlink3.mk"

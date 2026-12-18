@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.194 2026/12/17 17:08:30 adam Exp $
+# $NetBSD: Makefile,v 1.195 2026/12/18 13:30:46 wiz Exp $
 
 DISTNAME=	pulseaudio-17.0
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	audio
 MASTER_SITES=	https://freedesktop.org/software/pulseaudio/releases/
 EXTRACT_SUFX=	.tar.xz

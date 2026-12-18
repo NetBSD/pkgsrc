@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.50 2026/12/17 17:12:25 adam Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/18 13:34:43 wiz Exp $
 #
 
 DISTNAME=	Keyboard-0.4.0
 PKGNAME=	deforaos-keyboard-0.4.0
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	x11
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Keyboard/
 

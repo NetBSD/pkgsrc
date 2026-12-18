@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.45 2026/12/17 17:10:02 adam Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/18 13:32:20 wiz Exp $
 
 DISTNAME=	Drawpile-2.1.17
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=drawpile/}
 

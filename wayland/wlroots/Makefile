@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.10 2026/12/17 17:12:12 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/18 13:34:31 wiz Exp $
 
 DISTNAME=		wlroots-0.20.2
-PKGREVISION=		5
+PKGREVISION=		6
 CATEGORIES=		wayland
 MASTER_SITE_GITLAB=	https://gitlab.freedesktop.org/
 MASTER_SITES=		${MASTER_SITE_GITLAB:=wlroots/}

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.37 2026/11/11 11:56:09 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.38 2026/12/18 13:34:32 wiz Exp $
 
 BUILDLINK_TREE+=	marco
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	marco
 MARCO_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.marco+=	marco>=1.26.2nb12
-BUILDLINK_ABI_DEPENDS.marco?=	marco>=1.26.2nb18
+BUILDLINK_ABI_DEPENDS.marco?=	marco>=1.26.2nb20
 BUILDLINK_PKGSRCDIR.marco?=	../../wm/marco
 
 .include "../../audio/libcanberra/buildlink3.mk"

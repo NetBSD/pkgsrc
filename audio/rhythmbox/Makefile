@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.231 2026/12/17 17:08:31 adam Exp $
+# $NetBSD: Makefile,v 1.232 2026/12/18 13:30:47 wiz Exp $
 
 DISTNAME=	rhythmbox-3.4.6
-PKGREVISION=	36
+PKGREVISION=	37
 CATEGORIES=	audio gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/rhythmbox/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

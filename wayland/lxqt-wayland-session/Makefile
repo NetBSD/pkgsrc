@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/12/17 17:12:11 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/18 13:34:30 wiz Exp $
 
-PKGREVISION= 1
+PKGREVISION= 2
 .include "../../meta-pkgs/lxqt/Makefile.common"
 
 DISTNAME=	lxqt-wayland-session-0.5.0

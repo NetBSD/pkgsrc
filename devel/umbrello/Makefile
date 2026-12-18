@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.111 2026/12/17 17:09:13 adam Exp $
+# $NetBSD: Makefile,v 1.112 2026/12/18 13:31:31 wiz Exp $
 
 DISTNAME=	umbrello-${KAPPSVER}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	devel
 
 HOMEPAGE=	https://kde.org/applications/development/umbrello/

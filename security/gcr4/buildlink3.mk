@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.7 2026/11/11 11:55:25 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.8 2026/12/18 13:33:56 wiz Exp $
 
 BUILDLINK_TREE+=	gcr4
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	gcr4
 GCR4_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.gcr4+=	gcr4>=4.4.0
-BUILDLINK_ABI_DEPENDS.gcr4?=	gcr4>=4.4.1nb1
+BUILDLINK_ABI_DEPENDS.gcr4?=	gcr4>=4.4.1nb3
 BUILDLINK_PKGSRCDIR.gcr4?=	../../security/gcr4
 
 .include "../../devel/glib2/buildlink3.mk"

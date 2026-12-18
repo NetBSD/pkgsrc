@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.71 2026/12/17 17:12:28 adam Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/18 13:34:47 wiz Exp $
 #
 
 DISTNAME=	GTK2-Wonderland-Engine-1.0
 PKGNAME=	gtk2-engines-bluecurve-1.0
-PKGREVISION=	56
+PKGREVISION=	57
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GNOME:=teams/art.gnome.org/themes/gtk2/}
 EXTRACT_SUFX=	.tar.bz2

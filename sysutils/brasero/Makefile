@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.132 2026/12/17 17:11:46 adam Exp $
+# $NetBSD: Makefile,v 1.133 2026/12/18 13:34:04 wiz Exp $
 
 DISTNAME=	brasero-3.12.3
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	sysutils gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/brasero/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

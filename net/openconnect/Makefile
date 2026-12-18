@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.47 2026/12/17 17:11:25 adam Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/18 13:33:43 wiz Exp $
 
 DISTNAME=		openconnect-9.12
-PKGREVISION=		16
+PKGREVISION=		17
 CATEGORIES=		net security
 MASTER_SITES=		https://www.infradead.org/openconnect/download/ \
 			ftp://ftp.infradead.org/pub/openconnect/

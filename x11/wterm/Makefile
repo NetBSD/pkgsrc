@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.80 2026/12/17 17:12:52 adam Exp $
+# $NetBSD: Makefile,v 1.81 2026/12/18 13:35:10 wiz Exp $
 
 DISTNAME=	wterm-6.2.9
-PKGREVISION=	42
+PKGREVISION=	43
 CATEGORIES=	x11 windowmaker
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=wterm/}
 

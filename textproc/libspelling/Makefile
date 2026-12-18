@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.7 2026/12/17 17:12:06 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/18 13:34:24 wiz Exp $
 
 DISTNAME=	libspelling-0.4.11
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libspelling/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

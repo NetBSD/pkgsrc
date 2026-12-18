@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/12/17 17:09:26 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/18 13:31:44 wiz Exp $
 
-PKGREVISION= 6
+PKGREVISION= 7
 .include "../../emulators/ppsspp/Makefile.common"
 
 PKGNAME=	${DISTNAME:S,ppsspp,ppsspp-qt,1}

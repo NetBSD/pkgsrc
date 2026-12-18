@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.8 2026/09/29 06:04:02 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.9 2026/12/18 13:30:54 wiz Exp $
 
 BUILDLINK_TREE+=	bitlbee
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	bitlbee
 BITLBEE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.bitlbee+=	bitlbee>=3.6nb1
-BUILDLINK_ABI_DEPENDS.bitlbee?=	bitlbee>=3.6nb27
+BUILDLINK_ABI_DEPENDS.bitlbee?=	bitlbee>=3.6nb30
 BUILDLINK_PKGSRCDIR.bitlbee?=	../../chat/bitlbee
 
 .include "../../devel/glib2/buildlink3.mk"

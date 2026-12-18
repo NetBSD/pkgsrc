@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.101 2026/11/11 11:51:55 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.102 2026/12/18 13:30:49 wiz Exp $
 
 BUILDLINK_TREE+=	streamtuner
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	streamtuner
 STREAMTUNER_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.streamtuner+=	streamtuner>=0.99
-BUILDLINK_ABI_DEPENDS.streamtuner+=	streamtuner>=0.99.99nb105
+BUILDLINK_ABI_DEPENDS.streamtuner+=	streamtuner>=0.99.99nb107
 BUILDLINK_PKGSRCDIR.streamtuner?=	../../audio/streamtuner
 
 .include "../../www/curl/buildlink3.mk"

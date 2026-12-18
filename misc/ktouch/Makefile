@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.103 2026/12/17 17:10:58 adam Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/18 13:33:16 wiz Exp $
 
 DISTNAME=	ktouch-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/education/ktouch/

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.25 2026/12/17 17:11:19 adam Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/18 13:33:36 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-good/-adaptivedemux2/}
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	net gnome
 
 COMMENT=	Open source multimedia framework - adaptive format (HLS/DASH) plugin

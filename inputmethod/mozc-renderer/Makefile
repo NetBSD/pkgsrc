@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.94 2026/12/17 17:10:33 adam Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/18 13:32:52 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/mozc-/mozc-renderer-/}
-PKGREVISION=	20
+PKGREVISION=	21
 
 CONFLICTS+=	ibus-mozc<=1.13.1651.102
 

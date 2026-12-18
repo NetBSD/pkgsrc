@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.57 2026/12/17 17:10:43 adam Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/18 13:33:01 wiz Exp $
 
 DISTNAME=	imapfilter-2.8.5
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lefcha/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

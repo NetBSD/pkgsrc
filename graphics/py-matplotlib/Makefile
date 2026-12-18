@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.122 2026/12/17 17:10:19 adam Exp $
+# $NetBSD: Makefile,v 1.123 2026/12/18 13:32:37 wiz Exp $
 
 DISTNAME=	matplotlib-3.11.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	graphics python
 MASTER_SITES=	${MASTER_SITE_PYPI:=m/matplotlib/}
 

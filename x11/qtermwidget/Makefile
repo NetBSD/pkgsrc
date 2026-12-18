@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.55 2026/12/17 17:12:50 adam Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/18 13:35:08 wiz Exp $
 
-PKGREVISION= 1
+PKGREVISION= 2
 .include "../../meta-pkgs/lxqt/Makefile.common"
 
 DISTNAME=	qtermwidget-2.5.0

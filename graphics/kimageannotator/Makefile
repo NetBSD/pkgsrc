@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.31 2026/12/17 17:10:11 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/18 13:32:29 wiz Exp $
 
 DISTNAME=	kimageannotator-0.7.1
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ksnip/}
 GITHUB_PROJECT=	kImageAnnotator

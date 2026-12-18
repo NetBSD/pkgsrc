@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.33 2026/12/17 17:11:26 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 13:33:44 wiz Exp $
 #
 
 DISTNAME=	scamper-cvs-20260331
 PKGNAME=	${DISTNAME:S/-cvs//}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	net
 MASTER_SITES=	http://www.caida.org/catalog/software/scamper/code/
 

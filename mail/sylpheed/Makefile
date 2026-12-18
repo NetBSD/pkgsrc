@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.203 2026/12/17 17:10:47 adam Exp $
+# $NetBSD: Makefile,v 1.204 2026/12/18 13:33:05 wiz Exp $
 
 DISTNAME=	sylpheed-3.7.0
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	mail news x11
 MASTER_SITES=	http://sylpheed.sraoss.jp/sylpheed/v3.7/
 EXTRACT_SUFX=	.tar.bz2

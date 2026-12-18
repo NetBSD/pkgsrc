@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.72 2026/12/17 17:09:15 adam Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/18 13:31:33 wiz Exp $
 
 DISTNAME=	beaver-0.4.1
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=beaver-editor/}
 EXTRACT_SUFX=	.tar.bz2

@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.32 2026/12/17 17:11:12 adam Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/18 13:33:30 wiz Exp $
 #
 
 DISTNAME=		${PKGNAME_NOREV}-src
 PKGNAME=		openquicktime-1.0
-PKGREVISION=		20
+PKGREVISION=		21
 CATEGORIES=		multimedia
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=openquicktime/}
 EXTRACT_SUFX=		.tgz

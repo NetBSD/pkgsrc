@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.61 2026/12/17 17:10:30 adam Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/18 13:32:48 wiz Exp $
 #
 
 DISTNAME=		gcin-1.1.7
-PKGREVISION=		47
+PKGREVISION=		48
 CATEGORIES=		inputmethod
 #MASTER_SITES=		http://www.csie.nctu.edu.tw/~cp76/gcin/download/
 MASTER_SITES=		http://cle.linux.org.tw/gcin/download/gcin-old/gcin-1.1.x/

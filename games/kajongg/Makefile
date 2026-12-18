@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.110 2026/12/17 17:09:40 adam Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/18 13:31:59 wiz Exp $
 
 DISTNAME=	kajongg-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	games
 
 HOMEPAGE=	https://kde.org/applications/games/kajongg/

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:12:41 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:34:59 wiz Exp $
 
 DISTNAME=	Gtk3-0.038
 PKGNAME=	p5-${DISTNAME:S/Gtk/gtk/}
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	x11 perl5
 MASTER_SITES=	https://cpan.metacpan.org/authors/id/X/XA/XAOC/
 

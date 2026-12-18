@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/12/17 17:12:04 adam Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/18 13:34:22 wiz Exp $
 
 DISTNAME=	gtkspell3-3.0.10
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	textproc devel
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gtkspell/}
 EXTRACT_SUFX=	.tar.xz

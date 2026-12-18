@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.42 2026/11/11 11:56:34 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.43 2026/12/18 13:34:53 wiz Exp $
 
 BUILDLINK_TREE+=	kitemviews
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kitemviews
 KITEMVIEWS_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kitemviews+=	kitemviews>=5.18.0
-BUILDLINK_ABI_DEPENDS.kitemviews?=	kitemviews>=5.116.0nb13
+BUILDLINK_ABI_DEPENDS.kitemviews?=	kitemviews>=5.116.0nb15
 BUILDLINK_PKGSRCDIR.kitemviews?=	../../x11/kitemviews
 
 .include "../../x11/qt5-qtbase/buildlink3.mk"

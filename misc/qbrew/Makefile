@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.46 2026/12/17 17:11:01 adam Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/18 13:33:19 wiz Exp $
 
 DISTNAME=	qbrew-0.4.1
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	misc
 #MASTER_SITES=	http://www.usermode.org/code/
 

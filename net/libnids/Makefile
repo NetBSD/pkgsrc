@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:11:23 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:33:41 wiz Exp $
 #
 
 DISTNAME=	libnids-1.24
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	net security
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libnids/}
 

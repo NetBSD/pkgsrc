@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.34 2026/11/15 17:44:46 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.35 2026/12/18 13:34:16 wiz Exp $
 
 BUILDLINK_TREE+=	spice-gtk
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	spice-gtk
 SPICE_GTK_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.spice-gtk+=	spice-gtk>=0.39
-BUILDLINK_ABI_DEPENDS.spice-gtk+=	spice-gtk>=0.42nb9
+BUILDLINK_ABI_DEPENDS.spice-gtk+=	spice-gtk>=0.42nb11
 BUILDLINK_PKGSRCDIR.spice-gtk?=		../../sysutils/spice-gtk
 
 .include "../../audio/libopus/buildlink3.mk"

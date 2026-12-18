@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.7 2026/09/29 06:03:54 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.8 2026/12/18 13:30:45 wiz Exp $
 
 BUILDLINK_TREE+=	pcaudiolib
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	pcaudiolib
 PCAUDIOLIB_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.pcaudiolib+=	pcaudiolib>=1.2
-BUILDLINK_ABI_DEPENDS.pcaudiolib+=	pcaudiolib>=1.3nb6
+BUILDLINK_ABI_DEPENDS.pcaudiolib+=	pcaudiolib>=1.3nb8
 BUILDLINK_PKGSRCDIR.pcaudiolib?=	../../audio/pcaudiolib
 BUILDLINK_INCDIRS.pcaudiolib?=		include/pcaudiolib
 

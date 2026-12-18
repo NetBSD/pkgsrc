@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.58 2026/12/17 17:10:03 adam Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/18 13:32:22 wiz Exp $
 
 DISTNAME=	gdchart0.11.5dev
 PKGNAME=	gdchart-0.11.5
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	graphics
 MASTER_SITES=	http://www.fred.net/brv/chart/
 

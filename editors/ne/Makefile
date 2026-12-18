@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:09:18 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:31:36 wiz Exp $
 
 DISTNAME=	ne-3.18
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	editors
 #MASTER_SITES=	ftp://ftp.csx.cam.ac.uk/pub/software/wordprocessing/unix/ne/
 

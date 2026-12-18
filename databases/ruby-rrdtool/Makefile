@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.60 2026/12/17 17:08:50 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/18 13:31:07 wiz Exp $
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "../../databases/rrdtool/Makefile.common"
 
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.49 2026/12/17 17:08:35 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/18 13:30:51 wiz Exp $
 
 DISTNAME=	Molsketch-0.8.4-src
 PKGNAME=	${DISTNAME:S/-src//:tl}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	biology
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=molsketch/}
 

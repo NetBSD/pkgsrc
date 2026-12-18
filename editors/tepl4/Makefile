@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/12/17 17:09:19 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/18 13:31:37 wiz Exp $
 
 DISTNAME=	tepl-4.4.0
 PKGNAME=	${DISTNAME:S/tepl-/tepl4-/1}
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	editors gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/tepl/4.4/}
 EXTRACT_SUFX=	.tar.xz

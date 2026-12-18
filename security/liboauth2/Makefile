@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/12/17 17:11:40 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/18 13:33:58 wiz Exp $
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "Makefile.common"
 
 COMMENT=		OAuth 2.x and OpenID Connect C library

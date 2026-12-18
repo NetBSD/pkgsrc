@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/12/17 17:10:06 adam Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/18 13:32:24 wiz Exp $
 
 DISTNAME=	gource-0.56
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=acaudwell/}
 GITHUB_PROJECT=	Gource

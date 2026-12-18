@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.116 2026/12/17 17:11:31 adam Exp $
+# $NetBSD: Makefile,v 1.117 2026/12/18 13:33:50 wiz Exp $
 
 DISTNAME=	ghostscript-${GS_VERSION}
 PKGNAME=	${DISTNAME:S/ghostscript/ghostscript-agpl/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	print
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ArtifexSoftware/}
 GITHUB_PROJECT=	ghostpdl-downloads

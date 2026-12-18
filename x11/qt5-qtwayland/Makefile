@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.55 2026/12/17 17:12:48 adam Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/18 13:35:07 wiz Exp $
 
 DISTNAME=	qtwayland-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtwayland-${QTVERSION}
-PKGREVISION=	5
+PKGREVISION=	6
 
 .include "../../devel/wayland/platform.mk"
 

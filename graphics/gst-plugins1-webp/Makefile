@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/12/17 17:10:07 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/18 13:32:26 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-bad/-webp/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	graphics gnome
 
 COMMENT=	Open source multimedia framework - WebP image plugin

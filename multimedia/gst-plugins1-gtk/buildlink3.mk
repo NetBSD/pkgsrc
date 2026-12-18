@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.29 2026/11/11 11:54:48 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.30 2026/12/18 13:33:25 wiz Exp $
 
 BUILDLINK_TREE+=	gst-plugins1-gtk
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	gst-plugins1-gtk
 GST_PLUGINS1_GTK_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.gst-plugins1-gtk+=	gst-plugins1-gtk>=1.16.0
-BUILDLINK_ABI_DEPENDS.gst-plugins1-gtk+=	gst-plugins1-gtk>=1.28.9nb1
+BUILDLINK_ABI_DEPENDS.gst-plugins1-gtk+=	gst-plugins1-gtk>=1.28.9nb3
 BUILDLINK_PKGSRCDIR.gst-plugins1-gtk?=		../../multimedia/gst-plugins1-gtk
 
 .include "../../multimedia/gst-plugins1-base/buildlink3.mk"

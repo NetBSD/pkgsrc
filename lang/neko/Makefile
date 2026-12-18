@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:10:38 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:32:57 wiz Exp $
 
 DISTNAME=	neko-2.3.0
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GITHUB:=HaxeFoundation/}
 GITHUB_TAG=	v${PKGVERSION_NOREV:S/./-/g}

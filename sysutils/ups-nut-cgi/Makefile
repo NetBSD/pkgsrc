@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.89 2026/12/17 17:11:59 adam Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/18 13:34:18 wiz Exp $
 
-PKGREVISION= 4
+PKGREVISION= 5
 .include "../../sysutils/ups-nut/Makefile.common"
 
 PKGNAME=		${DISTNAME:S/nut/ups-nut-cgi/}

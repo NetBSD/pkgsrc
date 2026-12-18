@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.13 2026/09/29 06:04:18 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.14 2026/12/18 13:31:09 wiz Exp $
 
 BUILDLINK_TREE+=	appstream-glib
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	appstream-glib
 APPSTREAM_GLIB_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.appstream-glib+=	appstream-glib>=0.7.17
-BUILDLINK_ABI_DEPENDS.appstream-glib?=	appstream-glib>=0.8.3nb21
+BUILDLINK_ABI_DEPENDS.appstream-glib?=	appstream-glib>=0.8.3nb24
 BUILDLINK_PKGSRCDIR.appstream-glib?=	../../devel/appstream-glib
 
 .include "../../archivers/libarchive/buildlink3.mk"

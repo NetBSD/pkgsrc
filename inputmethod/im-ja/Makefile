@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.109 2026/12/17 17:10:32 adam Exp $
+# $NetBSD: Makefile,v 1.110 2026/12/18 13:32:51 wiz Exp $
 #
 
 DISTNAME=	im-ja-1.5
-PKGREVISION=	103
+PKGREVISION=	104
 CATEGORIES=	inputmethod japanese
 MASTER_SITES=	http://im-ja.sourceforge.net/
 

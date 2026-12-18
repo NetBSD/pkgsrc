@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.81 2026/12/17 17:10:48 adam Exp $
+# $NetBSD: Makefile,v 1.82 2026/12/18 13:33:06 wiz Exp $
 #
 
 DISTNAME=		galculator-2.1.4
-PKGREVISION=		30
+PKGREVISION=		31
 CATEGORIES=		math
 MASTER_SITES=		http://galculator.mnim.org/downloads/
 

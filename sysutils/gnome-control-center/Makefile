@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.70 2026/12/17 17:11:50 adam Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/18 13:34:08 wiz Exp $
 
 DISTNAME=	gnome-control-center-40.0
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
-PKGREVISION=	58
+PKGREVISION=	59
 CATEGORIES=	sysutils gnome
 EXTRACT_SUFX=	.tar.xz
 

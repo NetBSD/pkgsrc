@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.44 2026/11/11 11:53:59 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.45 2026/12/18 13:32:42 wiz Exp $
 
 BUILDLINK_TREE+=	vtk
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	vtk
 VTK_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.vtk+=	vtk>=9.0.1
-BUILDLINK_ABI_DEPENDS.vtk+=	vtk>=9.5.2nb8
+BUILDLINK_ABI_DEPENDS.vtk+=	vtk>=9.5.2nb10
 BUILDLINK_PKGSRCDIR.vtk?=	../../graphics/vtk
 
 .include "../../archivers/lz4/buildlink3.mk"

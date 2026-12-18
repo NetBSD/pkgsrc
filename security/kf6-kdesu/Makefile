@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.21 2026/12/17 17:11:39 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/18 13:33:57 wiz Exp $
 
 DISTNAME=	kdesu-${KF6VER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	security
 
 HOMEPAGE=	https://community.kde.org/Frameworks

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.79 2026/12/17 17:10:05 adam Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/18 13:32:24 wiz Exp $
 
 DISTNAME=	gliv-1.9.6
-PKGREVISION=	53
+PKGREVISION=	54
 CATEGORIES=	graphics
 MASTER_SITES=	http://guichaz.free.fr/gliv/files/
 EXTRACT_SUFX=	.tar.bz2

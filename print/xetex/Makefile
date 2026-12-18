@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.140 2026/12/17 17:11:35 adam Exp $
+# $NetBSD: Makefile,v 1.141 2026/12/18 13:33:53 wiz Exp $
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "../../print/texlive/Makefile.common"
 
 PKGNAME=	xetex-0.999998

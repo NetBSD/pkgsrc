@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.16 2026/12/17 17:12:07 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/18 13:34:25 wiz Exp $
 
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.27 2026/11/11 11:52:44 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.28 2026/12/18 13:31:21 wiz Exp $
 
 BUILDLINK_TREE+=	libdazzle
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libdazzle
 LIBDAZZLE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libdazzle+=	libdazzle>=3.34
-BUILDLINK_ABI_DEPENDS.libdazzle?=		libdazzle>=3.38.0nb28
+BUILDLINK_ABI_DEPENDS.libdazzle?=		libdazzle>=3.38.0nb30
 BUILDLINK_PKGSRCDIR.libdazzle?=		../../devel/libdazzle
 BUILDLINK_INCDIRS.libdazzle+=		include/libdazzle-1.0
 

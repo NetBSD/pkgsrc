@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.11 2026/12/17 17:08:47 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/18 13:31:04 wiz Exp $
 
 DISTNAME=	libmongo-client-0.1.8
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	databases
 #MASTER_SITES=	https://github.com/algernon/libmongo-client/archive/
 

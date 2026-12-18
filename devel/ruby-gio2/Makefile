@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.14 2026/12/17 17:09:12 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/18 13:31:30 wiz Exp $
 #
 
 DISTNAME=		gio2-${VERSION}
 COMMENT=		Ruby binding of gio-2.0.x
-PKGREVISION=		1
+PKGREVISION=		2
 CATEGORIES=		devel
 
 MAINTAINER=		tsutsui@NetBSD.org

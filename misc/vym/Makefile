@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.100 2026/12/17 17:11:02 adam Exp $
+# $NetBSD: Makefile,v 1.101 2026/12/18 13:33:20 wiz Exp $
 
 DISTNAME=		vym-2.9.31
-PKGREVISION=		17
+PKGREVISION=		18
 CATEGORIES=		misc
 MASTER_SITES=		${MASTER_SITE_GITHUB:=insilmaril/}
 GITHUB_TAG=		da30b21109544ee0596ebf4d9738b5fed69b3cc4

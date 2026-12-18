@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.40 2026/12/17 17:11:09 adam Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/18 13:33:27 wiz Exp $
 
 DISTNAME=	kmediaplayer-${KF5VER}
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	multimedia
 
 HOMEPAGE=	https://community.kde.org/Frameworks

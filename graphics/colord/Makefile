@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.38 2026/12/17 17:10:01 adam Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/18 13:32:19 wiz Exp $
 
 DISTNAME=	colord-1.4.8
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	graphics gnome
 MASTER_SITES=	https://www.freedesktop.org/software/colord/releases/ \
 		http://ftp.slackware.com/pub/slackware/slackware64-current/source/l/colord/

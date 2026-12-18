@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.182 2026/12/17 17:09:17 adam Exp $
+# $NetBSD: Makefile,v 1.183 2026/12/18 13:31:35 wiz Exp $
 
 DISTNAME=		kile-2.9.94
-PKGREVISION=		13
+PKGREVISION=		14
 CATEGORIES=		editors kde
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=kile/}
 EXTRACT_SUFX=		.tar.bz2

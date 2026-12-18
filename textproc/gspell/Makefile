@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/12/17 17:12:04 adam Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/18 13:34:22 wiz Exp $
 
 DISTNAME=	gspell-1.14.6
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	textproc gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gspell/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

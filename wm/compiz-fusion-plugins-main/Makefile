@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.101 2026/12/17 17:12:13 adam Exp $
+# $NetBSD: Makefile,v 1.102 2026/12/18 13:34:31 wiz Exp $
 
 PKGVER=		0.8.8
 PKGNAME=	compiz-fusion-plugins-main-${PKGVER}
 DISTNAME=	compiz-plugins-main-${PKGVER}
-PKGREVISION=	68
+PKGREVISION=	69
 CATEGORIES=	wm x11
 MASTER_SITES=	#
 

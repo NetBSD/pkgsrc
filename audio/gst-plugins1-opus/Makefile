@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.13 2026/12/17 17:08:24 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/18 13:30:39 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-base/-opus/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	audio gnome
 
 COMMENT=	Open source multimedia framework - Opus audio plugin

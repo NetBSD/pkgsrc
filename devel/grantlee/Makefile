@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.26 2026/12/17 17:08:56 adam Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/18 13:31:13 wiz Exp $
 #
 
 DISTNAME=	grantlee-0.5.1
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	devel
 MASTER_SITES=	http://downloads.grantlee.org/
 

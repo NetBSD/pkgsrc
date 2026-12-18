@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.49 2026/12/17 17:11:54 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/18 13:34:12 wiz Exp $
 
 DISTNAME=	lnav-0.11.1
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	sysutils textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tstack/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

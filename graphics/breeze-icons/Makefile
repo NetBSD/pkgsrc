@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.70 2026/12/17 17:09:59 adam Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/18 13:32:17 wiz Exp $
 
 DISTNAME=	breeze-icons-${KF6VER}
 PKGNAME=	${DISTNAME}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	graphics
 
 HOMEPAGE=	https://community.kde.org/Frameworks

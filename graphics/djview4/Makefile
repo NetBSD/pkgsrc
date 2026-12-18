@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.94 2026/12/17 17:10:01 adam Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/18 13:32:20 wiz Exp $
 #
 
 DISTNAME=	djview-4.12
 PKGNAME=	${DISTNAME:S/djview/djview4/}
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=djvu/}
 

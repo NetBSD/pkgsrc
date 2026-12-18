@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.200 2026/12/17 17:10:01 adam Exp $
+# $NetBSD: Makefile,v 1.201 2026/12/18 13:32:19 wiz Exp $
 
 DISTNAME=	darktable-5.0.0
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=darktable-org/}
 GITHUB_PROJECT=	darktable

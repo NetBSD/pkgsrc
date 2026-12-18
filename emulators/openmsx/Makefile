@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.85 2026/12/17 17:09:25 adam Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/18 13:31:44 wiz Exp $
 
 DISTNAME=		openmsx-17.0
-PKGREVISION=		21
+PKGREVISION=		22
 CATEGORIES=		emulators
 MASTER_SITES=		${MASTER_SITE_GITHUB:=openMSX/}
 GITHUB_PROJECT=		openMSX

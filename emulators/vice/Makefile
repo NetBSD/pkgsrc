@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.215 2026/12/17 17:09:28 adam Exp $
+# $NetBSD: Makefile,v 1.216 2026/12/18 13:31:46 wiz Exp $
 
 DISTNAME=	vice-3.10
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=vice-emu/}
 

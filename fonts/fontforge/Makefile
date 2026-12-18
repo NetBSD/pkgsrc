@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.169 2026/12/17 17:09:31 adam Exp $
+# $NetBSD: Makefile,v 1.170 2026/12/18 13:31:49 wiz Exp $
 
 DISTNAME=	fontforge-20251009
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	fonts editors
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fontforge/}
 GITHUB_PROJECT=	fontforge

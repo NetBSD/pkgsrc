@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.59 2026/11/11 11:52:09 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.60 2026/12/18 13:31:02 wiz Exp $
 
 BUILDLINK_TREE+=	wv
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	wv
 WV_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.wv+=	wv>=1.0.0
-BUILDLINK_ABI_DEPENDS.wv+=	wv>=1.2.9nb39
+BUILDLINK_ABI_DEPENDS.wv+=	wv>=1.2.9nb41
 BUILDLINK_PKGSRCDIR.wv?=	../../converters/wv
 
 .include "../../converters/libiconv/buildlink3.mk"

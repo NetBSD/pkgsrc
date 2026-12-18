@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.224 2026/12/17 17:08:16 adam Exp $
+# $NetBSD: Makefile,v 1.225 2026/12/18 13:30:32 wiz Exp $
 
 DISTNAME=	amarok-3.3.1
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	audio multimedia
 MASTER_SITES=	${MASTER_SITE_KDE:=amarok/${PKGVERSION_NOREV}/}
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.17 2026/12/17 17:11:49 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/18 13:34:07 wiz Exp $
 
 DISTNAME=	eggdbus-0.6
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	sysutils
 MASTER_SITES=	https://cgit.freedesktop.org/~david/eggdbus/snapshot/
 EXTRACT_SUFX=	.tar.bz2

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.13 2026/12/17 17:11:01 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/18 13:33:18 wiz Exp $
 
 DISTNAME=	xdg-desktop-portal-kde-${PLASMAVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/plasma-desktop/

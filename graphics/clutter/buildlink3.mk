@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.66 2026/11/25 14:42:11 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.67 2026/12/18 13:32:18 wiz Exp $
 #
 
 BUILDLINK_TREE+=	clutter
@@ -7,7 +7,7 @@ BUILDLINK_TREE+=	clutter
 CLUTTER_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.clutter+=	clutter>=1.0.0
-BUILDLINK_ABI_DEPENDS.clutter+=	clutter>=1.26.2nb26
+BUILDLINK_ABI_DEPENDS.clutter+=	clutter>=1.26.2nb28
 BUILDLINK_PKGSRCDIR.clutter?=	../../graphics/clutter
 
 pkgbase := clutter

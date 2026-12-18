@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.64 2026/11/11 11:56:10 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.65 2026/12/18 13:34:33 wiz Exp $
 
 BUILDLINK_TREE+=	openbox
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	openbox
 OPENBOX_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.openbox+=	openbox>=3.5
-BUILDLINK_ABI_DEPENDS.openbox?=	openbox>=3.6.1nb46
+BUILDLINK_ABI_DEPENDS.openbox?=	openbox>=3.6.1nb48
 BUILDLINK_PKGSRCDIR.openbox?=	../../wm/openbox
 
 pkgbase := openbox

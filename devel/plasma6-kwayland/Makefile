@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.19 2026/12/17 17:09:09 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/18 13:31:27 wiz Exp $
 
 DISTNAME=	kwayland-${PLASMAVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	devel
 
 HOMEPAGE=	https://invent.kde.org/plasma/kwayland

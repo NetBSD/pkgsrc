@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.64 2026/12/17 17:12:27 adam Exp $
+# $NetBSD: Makefile,v 1.65 2026/12/18 13:34:46 wiz Exp $
 #
 
 DISTNAME=		gromit-20041213
-PKGREVISION=		53
+PKGREVISION=		54
 CATEGORIES=		x11
 MASTER_SITES=		http://www.home.unix-ag.org/simon/gromit/
 

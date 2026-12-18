@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/12/17 17:12:17 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/18 13:34:36 wiz Exp $
 
 DISTNAME=	c_icap_modules-0.5.3
 PKGNAME=	${DISTNAME:S/_/-/g}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=c-icap/}
 

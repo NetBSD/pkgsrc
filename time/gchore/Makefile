@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.74 2026/12/17 17:12:09 adam Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/18 13:34:27 wiz Exp $
 #
 
 DISTNAME=	gchore-1.0
-PKGREVISION=	68
+PKGREVISION=	69
 CATEGORIES=	x11 time
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gchore/}
 

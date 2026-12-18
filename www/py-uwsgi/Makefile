@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.85 2026/12/17 17:12:22 adam Exp $
+# $NetBSD: Makefile,v 1.86 2026/12/18 13:34:40 wiz Exp $
 
 DISTNAME=	uwsgi-2.0.31
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=u/uwsgi/}
 

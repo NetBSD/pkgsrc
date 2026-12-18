@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.131 2026/12/17 17:09:27 adam Exp $
+# $NetBSD: Makefile,v 1.132 2026/12/18 13:31:46 wiz Exp $
 
-PKGREVISION=	20
+PKGREVISION=	21
 .include "../../emulators/snes9x/Makefile.common"
 
 PKGNAME=	snes9x-gtk-${SNES9X_VERSION}

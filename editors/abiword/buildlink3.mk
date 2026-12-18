@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.78 2026/11/11 11:52:54 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.79 2026/12/18 13:31:32 wiz Exp $
 
 BUILDLINK_TREE+=	abiword
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	abiword
 ABIWORD_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.abiword+=	abiword>=3.0.1
-BUILDLINK_ABI_DEPENDS.abiword?=	abiword>=3.0.8nb6
+BUILDLINK_ABI_DEPENDS.abiword?=	abiword>=3.0.8nb8
 BUILDLINK_PKGSRCDIR.abiword?=	../../editors/abiword
 
 .include "../../converters/fribidi/buildlink3.mk"

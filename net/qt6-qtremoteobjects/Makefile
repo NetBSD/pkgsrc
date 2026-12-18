@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.37 2026/12/17 17:11:26 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/18 13:33:44 wiz Exp $
 
 DISTNAME=	qtremoteobjects-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtremoteobjects-${QTVERSION}
-PKGREVISION=	3
+PKGREVISION=	4
 COMMENT=	Qt6 module for easier IPC
 CATEGORIES=	net
 LICENSE=	gnu-lgpl-v3 OR gnu-lgpl-v2 OR gnu-gpl-v3

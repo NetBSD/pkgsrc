@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.62 2026/12/17 17:11:45 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/18 13:34:04 wiz Exp $
 
 DISTNAME=		amtterm-1.6
-PKGREVISION=		24
+PKGREVISION=		25
 CATEGORIES=		sysutils
 MASTER_SITES=		https://www.kraxel.org/releases/amtterm/
 

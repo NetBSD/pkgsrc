@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.80 2026/12/17 17:12:48 adam Exp $
+# $NetBSD: Makefile,v 1.81 2026/12/18 13:35:07 wiz Exp $
 
 DISTNAME=	qtwebchannel-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtwebchannel-${QTVERSION}
-PKGREVISION=	5
+PKGREVISION=	6
 COMMENT=	Qt5 WebChannel module
 
 MAKE_ENV+=		QTDIR=${QTDIR}

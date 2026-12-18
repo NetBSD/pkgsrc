@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.67 2026/12/17 17:10:57 adam Exp $
+# $NetBSD: Makefile,v 1.68 2026/12/18 13:33:15 wiz Exp $
 
 DISTNAME=	khelpcenter-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://userbase.kde.org/KHelpCenter

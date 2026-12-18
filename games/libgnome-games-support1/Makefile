@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.17 2026/12/17 17:09:45 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/18 13:32:03 wiz Exp $
 
 DISTNAME=	libgnome-games-support-1.8.2
 PKGNAME=	${DISTNAME:S/support/support1/}
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libgnome-games-support/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

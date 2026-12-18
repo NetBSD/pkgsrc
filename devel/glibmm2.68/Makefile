@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.20 2026/12/17 17:08:56 adam Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/18 13:31:13 wiz Exp $
 
 DISTNAME=	glibmm-2.90.0
 PKGNAME=	${DISTNAME:S/glibmm/glibmm2.68/}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/glibmm/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

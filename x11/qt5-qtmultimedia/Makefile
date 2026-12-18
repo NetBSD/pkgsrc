@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.122 2026/12/17 17:12:47 adam Exp $
+# $NetBSD: Makefile,v 1.123 2026/12/18 13:35:05 wiz Exp $
 
 DISTNAME=	qtmultimedia-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtmultimedia-${QTVERSION}
-PKGREVISION=	6
+PKGREVISION=	7
 COMMENT=	Qt5 module for multimedia
 
 BUILD_TARGET=		sub-src

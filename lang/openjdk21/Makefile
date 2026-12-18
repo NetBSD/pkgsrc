@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.38 2026/12/17 17:10:39 adam Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/18 13:32:57 wiz Exp $
 
 DISTNAME=	jdk21u-${GITHUB_TAG:C/\+/-/}
 PKGNAME=	openjdk21-1.${GITHUB_TAG:C/\+/./:C/jdk-([.0-9]+).*/\1/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_GITHUB:=battleblow/}
 GITHUB_PROJECT=	jdk21u

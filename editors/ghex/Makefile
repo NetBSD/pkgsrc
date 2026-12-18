@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.88 2026/12/17 17:09:16 adam Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/18 13:31:34 wiz Exp $
 
 DISTNAME=	ghex-3.18.4
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	editors gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/ghex/3.18/}
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.62 2026/12/17 17:10:56 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/18 13:33:13 wiz Exp $
 
 DISTNAME=	kemoticons-${KF5VER}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	misc
 
 HOMEPAGE=	https://community.kde.org/Frameworks

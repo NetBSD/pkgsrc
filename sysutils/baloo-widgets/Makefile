@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.76 2026/12/17 17:11:46 adam Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/18 13:34:04 wiz Exp $
 
 DISTNAME=	baloo-widgets-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	sysutils
 
 HOMEPAGE=	https://community.kde.org/Baloo

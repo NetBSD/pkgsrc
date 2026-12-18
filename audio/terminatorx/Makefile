@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.123 2026/12/17 17:08:33 adam Exp $
+# $NetBSD: Makefile,v 1.124 2026/12/18 13:30:49 wiz Exp $
 
 DISTNAME=	terminatorX-4.2.0
 PKGNAME=	${DISTNAME:S/X/x/1}
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	audio
 MASTER_SITES=	https://terminatorx.org/dist/
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.30 2026/12/17 17:11:49 adam Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/18 13:34:08 wiz Exp $
 
 .include "../../sysutils/gamin/Makefile.common"
 
-PKGREVISION=		14
+PKGREVISION=		15
 CONFIGURE_ARGS+=	--enable-server
 
 TEST_TARGET=		check

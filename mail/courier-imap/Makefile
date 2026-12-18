@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.99 2026/12/17 17:10:41 adam Exp $
+# $NetBSD: Makefile,v 1.100 2026/12/18 13:33:00 wiz Exp $
 
 DISTNAME=	courier-imap-5.2.6
 PKGREVISION=	
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	mail
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

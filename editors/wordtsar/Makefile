@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.19 2026/12/17 17:09:19 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/18 13:31:38 wiz Exp $
 
 DISTNAME=	wordtsar-0.5.1850-src
 PKGNAME=	${DISTNAME:S/-src//}
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=wordtsar/}
 EXTRACT_SUFX=	.zip

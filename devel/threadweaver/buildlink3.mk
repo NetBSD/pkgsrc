@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.41 2026/11/11 11:52:53 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.42 2026/12/18 13:31:31 wiz Exp $
 
 BUILDLINK_TREE+=	threadweaver
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	threadweaver
 THREADWEAVER_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.threadweaver+=	threadweaver>=5.21.0
-BUILDLINK_ABI_DEPENDS.threadweaver?=	threadweaver>=5.116.0nb11
+BUILDLINK_ABI_DEPENDS.threadweaver?=	threadweaver>=5.116.0nb13
 BUILDLINK_PKGSRCDIR.threadweaver?=	../../devel/threadweaver
 
 .include "../../x11/qt5-qtbase/buildlink3.mk"

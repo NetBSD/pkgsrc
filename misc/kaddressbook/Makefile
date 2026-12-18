@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.31 2026/12/17 17:10:54 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/18 13:33:12 wiz Exp $
 
 DISTNAME=	kaddressbook-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kontact.kde.org/

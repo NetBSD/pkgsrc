@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/12/17 17:11:11 adam Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/18 13:33:29 wiz Exp $
 
 PKGNAME=	mencoder-${MPLAYER_VERSION}
-PKGREVISION=	5
+PKGREVISION=	6
 
 COMMENT=	Simple movie encoder for MPlayer-playable movies
 

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.36 2026/11/11 11:52:44 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.37 2026/12/18 13:31:21 wiz Exp $
 
 BUILDLINK_TREE+=	libappindicator
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libappindicator
 LIBAPPINDICATOR_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libappindicator+=	libappindicator>=12.10.0
-BUILDLINK_ABI_DEPENDS.libappindicator+=	libappindicator>=12.10.0nb36
+BUILDLINK_ABI_DEPENDS.libappindicator+=	libappindicator>=12.10.0nb38
 BUILDLINK_PKGSRCDIR.libappindicator?=	../../devel/libappindicator
 
 .include "../../devel/libindicator/buildlink3.mk"

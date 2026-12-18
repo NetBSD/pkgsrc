@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.32 2026/12/17 17:11:29 adam Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/18 13:33:47 wiz Exp $
 #
 
 DISTNAME=	linda-0.1.1
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	parallel
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=linda/}
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.57 2026/12/17 17:09:11 adam Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/18 13:31:29 wiz Exp $
 
 DISTNAME=	pygit2-1.21.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/pygit2/}
 

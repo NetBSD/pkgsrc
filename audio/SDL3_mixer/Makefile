@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/12/17 17:08:16 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/18 13:30:31 wiz Exp $
 
 DISTNAME=	SDL3_mixer-3.2.4
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	audio devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=libsdl-org/}
 GITHUB_PROJECT=	SDL_mixer

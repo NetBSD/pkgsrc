@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.82 2026/12/17 17:12:15 adam Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/18 13:34:33 wiz Exp $
 
 DISTNAME=	pekwm-0.4.4
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	wm
 MASTER_SITES=	https://www.pekwm.se/pekwm/uv/
 

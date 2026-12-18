@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.12 2026/12/17 17:10:46 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/18 13:33:04 wiz Exp $
 
 PYTHON_FOR_BUILD_ONLY=		no
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "../../mail/notmuch/Makefile.common"
 
 WHEEL_NAME=	${DISTNAME:S/notmuch-/notmuch2-/}

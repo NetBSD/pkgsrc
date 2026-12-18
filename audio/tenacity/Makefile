@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.7 2026/12/17 17:08:33 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/18 13:30:49 wiz Exp $
 
 DISTNAME=		tenacity-v1.3.5
 PKGNAME=		${DISTNAME:S/-v/-/}
-PKGREVISION=		6
+PKGREVISION=		7
 CATEGORIES=		audio
 MASTER_SITES=		${MASTER_SITE_CODEBERG:=tenacityteam/}
 CODEBERG_PROJECT=	tenacity

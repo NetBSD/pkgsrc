@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.42 2026/12/17 17:09:51 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/18 13:32:10 wiz Exp $
 
 DISTNAME=	teeworlds-0.7.5-src
 PKGNAME=	${DISTNAME:S/-src//}
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=teeworlds/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

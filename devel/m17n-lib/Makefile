@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/12/17 17:09:08 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/18 13:31:25 wiz Exp $
 
 DISTNAME=	m17n-lib-1.8.0
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	devel converters editors inputmethod textproc time
 MASTER_SITES=	https://download.savannah.gnu.org/releases/m17n/
 

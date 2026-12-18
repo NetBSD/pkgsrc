@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.79 2026/12/17 17:10:40 adam Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/18 13:32:59 wiz Exp $
 
 SQUEAK_VERSION=	4.10.2.2614
 DISTNAME=	Squeak-${SQUEAK_VERSION}-src
 PKGNAME=	squeak-vm-${SQUEAK_VERSION:C/-/./}
-PKGREVISION=	42
+PKGREVISION=	43
 CATEGORIES=	lang
 MASTER_SITES=	https://files.squeak.org/
 DIST_SUBDIR=	squeak

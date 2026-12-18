@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.30 2026/12/17 17:12:03 adam Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/18 13:34:22 wiz Exp $
 
 DISTNAME=	gnome-dictionary-3.26.1
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/${PKGBASE}/${PKGVERSION_NOREV:R}/}
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	textproc gnome
 EXTRACT_SUFX=	.tar.xz
 

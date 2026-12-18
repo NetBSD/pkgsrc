@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.27 2026/11/11 11:55:28 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.28 2026/12/18 13:33:58 wiz Exp $
 
 BUILDLINK_TREE+=	libkleo
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libkleo
 LIBKLEO_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libkleo+=	libkleo>=25.08.3
-BUILDLINK_ABI_DEPENDS.libkleo?=	libkleo>=26.08.0nb4
+BUILDLINK_ABI_DEPENDS.libkleo?=	libkleo>=26.08.0nb6
 BUILDLINK_PKGSRCDIR.libkleo?=	../../security/libkleo
 
 BUILDLINK_FILES.libkleo+=	share/KPim6Libkleo/find-modules/*

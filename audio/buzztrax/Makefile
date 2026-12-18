@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.60 2026/12/17 17:08:18 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/18 13:30:33 wiz Exp $
 
 DISTNAME=	buzztrax-0.10.2
-PKGREVISION=	51
+PKGREVISION=	52
 CATEGORIES=	audio
 MASTER_SITES=	https://files.buzztrax.org/releases/
 

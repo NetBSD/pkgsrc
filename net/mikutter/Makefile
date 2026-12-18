@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.242 2026/12/17 17:11:24 adam Exp $
+# $NetBSD: Makefile,v 1.243 2026/12/18 13:33:42 wiz Exp $
 
 DISTNAME=	mikutter-5.1.2
 PKGNAME=	${RUBY_PKGPREFIX}-${DISTNAME}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	net
 MASTER_SITES=	https://mikutter.hachune.net/bin/
 

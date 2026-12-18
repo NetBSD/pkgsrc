@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.8 2026/12/17 17:11:07 adam Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/18 13:33:25 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-bad/-libde265/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	multimedia gnome
 
 COMMENT=	Open source multimedia framework - HEVC/H.265 decoder plugin

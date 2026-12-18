@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.88 2026/12/17 17:10:04 adam Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/18 13:32:23 wiz Exp $
 #
 
 DISTNAME=		gfract-0.32
-PKGREVISION=		52
+PKGREVISION=		53
 CATEGORIES=		graphics x11
 MASTER_SITES=		http://www.oskusoft.com/osku/gfract/
 DISTFILES=		${DISTNAME}${EXTRACT_SUFX} gfract-palettes-0.1.tar.gz

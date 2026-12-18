@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.48 2026/12/17 17:10:01 adam Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/18 13:32:19 wiz Exp $
 #
 
 DISTNAME=	Camera-0.3.0
 PKGNAME=	deforaos-camera-0.3.0
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	graphics
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Camera/
 

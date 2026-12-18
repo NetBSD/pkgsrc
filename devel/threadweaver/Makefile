@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.57 2026/12/17 17:09:13 adam Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/18 13:31:31 wiz Exp $
 
 DISTNAME=	threadweaver-${KF5VER}
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	devel
 
 HOMEPAGE=	https://community.kde.org/Frameworks

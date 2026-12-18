@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.69 2026/12/17 17:08:46 adam Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/18 13:31:02 wiz Exp $
 #
 
 DISTNAME=		wv2-0.2.3
-PKGREVISION=		38
+PKGREVISION=		39
 CATEGORIES=		converters
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=wvware/}
 EXTRACT_SUFX=		.tar.bz2

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.108 2026/12/17 17:11:15 adam Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/18 13:33:33 wiz Exp $
 
 .include "Makefile.common"
 
-PKGREVISION=		12
+PKGREVISION=		13
 
 MAINTAINER=		pkgsrc-users@NetBSD.org
 COMMENT=		Facilitate service discovery on a local network

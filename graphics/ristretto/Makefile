@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.89 2026/12/17 17:10:21 adam Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/18 13:32:39 wiz Exp $
 
 VERSION=	0.13.4
 DISTNAME=	ristretto-${VERSION}
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	graphics
 MASTER_SITES=	https://archive.xfce.org/src/apps/ristretto/${VERSION:R}/
 EXTRACT_SUFX=	.tar.xz

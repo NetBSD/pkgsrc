@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.21 2026/11/11 11:52:28 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.22 2026/12/18 13:31:09 wiz Exp $
 
 BUILDLINK_TREE+=	appstream
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	appstream
 APPSTREAM_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.appstream+=	appstream>=0.16.3
-BUILDLINK_ABI_DEPENDS.appstream+=	appstream>=1.2.2nb1
+BUILDLINK_ABI_DEPENDS.appstream+=	appstream>=1.2.3nb3
 BUILDLINK_PKGSRCDIR.appstream?=		../../devel/appstream
 
 .include "../../archivers/zstd/buildlink3.mk"

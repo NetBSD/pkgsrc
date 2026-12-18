@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.52 2026/12/17 17:10:18 adam Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/18 13:32:36 wiz Exp $
 
 DISTNAME=	png2html-1.1
-PKGREVISION=	35
+PKGREVISION=	36
 CATEGORIES=	graphics www
 #MASTER_SITES=	http://www.engr.mun.ca/~holden/
 

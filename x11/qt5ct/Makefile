@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.42 2026/12/17 17:12:49 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/18 13:35:07 wiz Exp $
 
 DISTNAME=		qt5ct-1.9
-PKGREVISION=		7
+PKGREVISION=		8
 CATEGORIES=		x11
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=qt5ct/}
 EXTRACT_SUFX=		.tar.bz2

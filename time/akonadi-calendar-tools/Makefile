@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.31 2026/12/17 17:12:08 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/18 13:34:26 wiz Exp $
 
 DISTNAME=	akonadi-calendar-tools-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	time
 
 HOMEPAGE=	https://kontact.kde.org/

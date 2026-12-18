@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.108 2026/12/17 17:08:44 adam Exp $
+# $NetBSD: Makefile,v 1.109 2026/12/18 13:31:01 wiz Exp $
 
 DISTNAME=	multisync-gui-0.91.0
-PKGREVISION=	90
+PKGREVISION=	91
 CATEGORIES=	comms
 #MASTER_SITES=	http://www.opensync.org/raw-attachment/wiki/releases/0.2x/download/
 

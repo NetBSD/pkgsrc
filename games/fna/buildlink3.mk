@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.28 2026/11/11 11:53:17 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.29 2026/12/18 13:31:56 wiz Exp $
 
 BUILDLINK_TREE+=	fna
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	fna
 FNA_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.fna+=	fna>=22.05
-BUILDLINK_ABI_DEPENDS.fna?=	fna>=22.05nb21
+BUILDLINK_ABI_DEPENDS.fna?=	fna>=22.05nb23
 BUILDLINK_PKGSRCDIR.fna?=	../../games/fna
 
 .include "../../graphics/mojoshader/buildlink3.mk"

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.144 2026/12/17 17:08:55 adam Exp $
+# $NetBSD: Makefile,v 1.145 2026/12/18 13:31:12 wiz Exp $
 
-PKGREVISION= 2
+PKGREVISION= 3
 .include "../../devel/git/Makefile.common"
 
 PKGNAME=	git-base-${GIT_VERSION}

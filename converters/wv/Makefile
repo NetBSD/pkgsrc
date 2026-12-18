@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.117 2026/12/17 17:08:46 adam Exp $
+# $NetBSD: Makefile,v 1.118 2026/12/18 13:31:02 wiz Exp $
 
 DISTNAME=	wv-1.2.9
-PKGREVISION=	40
+PKGREVISION=	41
 CATEGORIES=	converters
 #MASTER_SITES=	http://www.nl.abisource.com/downloads/wv/${PKGVERSION_NOREV}/
 

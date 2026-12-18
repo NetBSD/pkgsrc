@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.37 2026/12/17 17:09:48 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/18 13:32:06 wiz Exp $
 
 DISTNAME=	oshu-2.0.2
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fmang/}
 

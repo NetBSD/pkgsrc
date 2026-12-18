@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/12/17 17:08:56 adam Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/18 13:31:13 wiz Exp $
 
 DISTNAME=	gob2-2.0.20
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	devel gnome
 MASTER_SITES=	http://ftp.5z.com/pub/gob/
 

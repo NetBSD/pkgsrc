@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.37 2026/12/17 17:10:37 adam Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/18 13:32:55 wiz Exp $
 
 DISTNAME=	tegaki-wagomu-0.3.1
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	inputmethod
 MASTER_SITES=	http://www.tegaki.org/releases/${PKGVERSION_NOREV}/
 MASTER_SITES+=	http://www.tegaki.org/releases/0.3/

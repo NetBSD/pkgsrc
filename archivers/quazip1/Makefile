@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.10 2026/12/17 17:08:15 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/18 13:30:30 wiz Exp $
 
 DISTNAME=	quazip-1.7.2
 PKGNAME=	${DISTNAME:S/quazip/quazip1/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	archivers
 MASTER_SITES=	${MASTER_SITE_GITHUB:=stachenov/}
 GITHUB_PROJECT=	quazip

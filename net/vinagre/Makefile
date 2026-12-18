@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.149 2026/12/17 17:11:28 adam Exp $
+# $NetBSD: Makefile,v 1.150 2026/12/18 13:33:46 wiz Exp $
 
 DISTNAME=	vinagre-3.22.0
-PKGREVISION=	24
+PKGREVISION=	25
 CATEGORIES=	net x11 gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/vinagre/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

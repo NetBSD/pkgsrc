@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.140 2026/12/17 17:12:15 adam Exp $
+# $NetBSD: Makefile,v 1.141 2026/12/18 13:34:33 wiz Exp $
 
 DISTNAME=	openbox-3.6.1
-PKGREVISION=	47
+PKGREVISION=	48
 CATEGORIES=	wm x11
 MASTER_SITES=	http://openbox.org/dist/openbox/
 

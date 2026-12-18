@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.103 2026/12/17 17:12:26 adam Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/18 13:34:44 wiz Exp $
 
 DISTNAME=	eekboard-1.0.8
-PKGREVISION=	70
+PKGREVISION=	71
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ueno/}
 GITHUB_PROJECT=	eekboard
 GITHUB_TAG=	${DISTNAME}

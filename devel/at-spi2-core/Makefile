@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.78 2026/12/17 17:08:52 adam Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/18 13:31:09 wiz Exp $
 
 DISTNAME=	at-spi2-core-2.62.1
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	devel gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/at-spi2-core/${PKGVERSION_NOREV:R}/}
 MASTER_SITES+=	${MASTER_SITE_GNOME:=sources/at-spi2-core/${PKGVERSION_NOREV:R:R}/}

@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.72 2026/12/17 17:10:50 adam Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/18 13:33:08 wiz Exp $
 #
 
 DISTNAME=	release-0.12.0
 PKGNAME=	${DISTNAME:C/release/speedcrunch/}
-PKGREVISION=	44
+PKGREVISION=	45
 CATEGORIES=	math
 MASTER_SITES=	http://bitbucket.org/heldercorreia/speedcrunch/get/
 DIST_SUBDIR=	speedcrunch

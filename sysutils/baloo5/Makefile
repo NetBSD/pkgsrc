@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.90 2026/12/17 17:11:46 adam Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/18 13:34:04 wiz Exp $
 
 DISTNAME=	baloo-${KF5VER}
 PKGNAME=	baloo5-${KF5VER}
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	sysutils
 
 HOMEPAGE=	https://community.kde.org/Frameworks

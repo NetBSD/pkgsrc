@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.27 2026/12/17 17:12:16 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/18 13:34:34 wiz Exp $
 
 DISTNAME=		wmctrl-1.07
-PKGREVISION=		12
+PKGREVISION=		13
 CATEGORIES=		wm
 #MASTER_SITES=		https://sites.google.com/site/tstyblo/wmctrl/
 

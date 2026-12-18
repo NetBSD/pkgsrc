@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.107 2026/12/17 17:11:46 adam Exp $
+# $NetBSD: Makefile,v 1.108 2026/12/18 13:34:04 wiz Exp $
 
 DISTNAME=		apcupsd-3.14.14
-PKGREVISION=		13
+PKGREVISION=		14
 CATEGORIES=		sysutils
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=apcupsd/}
 

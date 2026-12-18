@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.24 2026/12/17 17:11:51 adam Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/18 13:34:09 wiz Exp $
 
 DISTNAME=	gsettings-desktop-schemas-50.1
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	sysutils gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gsettings-desktop-schemas/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

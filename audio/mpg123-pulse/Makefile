@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.53 2026/12/17 17:08:28 adam Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/18 13:30:44 wiz Exp $
 
 MPG123_MODULE=	pulse
 
-PKGREVISION= 5
+PKGREVISION= 6
 .include "../../audio/mpg123/Makefile.common"
 
 .include "../../audio/mpg123/buildlink3.mk"

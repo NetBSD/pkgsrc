@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:09:08 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:31:26 wiz Exp $
 
-PKGREVISION= 20
+PKGREVISION= 21
 .include "../../meta-pkgs/mate/Makefile.common"
 
 DISTNAME=	mate-common-${VERSION:R}.0

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.37 2026/11/11 11:52:33 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.38 2026/12/18 13:31:13 wiz Exp $
 
 BUILDLINK_TREE+=	glade
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	glade
 GLADE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.glade+=	glade>=3.22.0
-BUILDLINK_ABI_DEPENDS.glade+=	glade>=3.40.0nb29
+BUILDLINK_ABI_DEPENDS.glade+=	glade>=3.40.0nb31
 BUILDLINK_PKGSRCDIR.glade?=	../../devel/glade
 
 .include "../../x11/gtk3/buildlink3.mk"

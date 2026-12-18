@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.59 2026/12/17 17:08:52 adam Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/18 13:31:09 wiz Exp $
 
 DISTNAME=	appstream-glib-0.8.3
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=hughsie/}
 GITHUB_TAG=	${DISTNAME:S/-/_/g:S/./_/g}

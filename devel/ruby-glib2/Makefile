@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.12 2026/12/17 17:09:12 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/18 13:31:30 wiz Exp $
 #
 
 DISTNAME=		glib2-${VERSION}
 COMMENT=		Ruby binding of GLib-2.x
-PKGREVISION=		1
+PKGREVISION=		2
 CATEGORIES=		devel
 
 MAINTAINER=		tsutsui@NetBSD.org

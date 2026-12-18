@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.24 2026/12/17 17:09:13 adam Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/18 13:31:31 wiz Exp $
 
 DISTNAME=	sdl12-compat-1.2.78
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=libsdl-org/}
 GITHUB_RELEASE=	release-${PKGVERSION_NOREV}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/12/17 17:12:24 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/18 13:34:42 wiz Exp $
 
 DISTNAME=	arandr-0.1.11
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	x11
 MASTER_SITES=	http://christian.amsuess.com/tools/arandr/files/
 

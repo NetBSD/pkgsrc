@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.40 2026/12/17 17:12:23 adam Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/18 13:34:41 wiz Exp $
 
 DISTNAME=	syndication-${KF5VER}
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	www
 
 HOMEPAGE=	https://community.kde.org/Frameworks

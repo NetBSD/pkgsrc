@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.75 2026/12/17 17:08:25 adam Exp $
+# $NetBSD: Makefile,v 1.76 2026/12/18 13:30:41 wiz Exp $
 #
 
 DISTNAME=	herrie-2.2
-PKGREVISION=	59
+PKGREVISION=	60
 CATEGORIES=	audio
 MASTER_SITES=	http://herrie.info/distfiles/
 EXTRACT_SUFX=	.tar.bz2

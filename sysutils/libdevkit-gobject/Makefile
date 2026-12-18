@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.35 2026/12/17 17:11:53 adam Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/18 13:34:11 wiz Exp $
 
 DISTNAME=	DeviceKit-003
 PKGNAME=	${DISTNAME:S/DeviceKit/libdevkit-gobject/}
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	sysutils
 MASTER_SITES=	http://hal.freedesktop.org/releases/
 

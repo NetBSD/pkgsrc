@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.61 2026/12/17 17:10:59 adam Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/18 13:33:17 wiz Exp $
 
 DISTNAME=	libkeduvocdocument-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/education/

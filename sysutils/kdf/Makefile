@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.127 2026/12/17 17:11:52 adam Exp $
+# $NetBSD: Makefile,v 1.128 2026/12/18 13:34:10 wiz Exp $
 
 DISTNAME=	kdf-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	sysutils
 
 HOMEPAGE=	https://apps.kde.org/kdf/

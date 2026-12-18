@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.113 2026/12/17 17:12:13 adam Exp $
+# $NetBSD: Makefile,v 1.114 2026/12/18 13:34:31 wiz Exp $
 
 DISTNAME=	awesome-4.3
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	wm lua
 EXTRACT_SUFX=	.tar.xz
 MASTER_SITES=	${MASTER_SITE_GITHUB:=awesomeWM/}

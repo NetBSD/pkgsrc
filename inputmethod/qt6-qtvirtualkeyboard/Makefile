@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.36 2026/12/17 17:10:34 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/18 13:32:53 wiz Exp $
 
 DISTNAME=	qtvirtualkeyboard-everywhere-src-${QTVERSION}
 PKGNAME=	qt6-qtvirtualkeyboard-${QTVERSION}
-PKGREVISION=	3
+PKGREVISION=	4
 COMMENT=	Qt6 virtual keyboard
 CATEGORIES=	inputmethod
 

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.39 2026/12/17 17:12:25 adam Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/18 13:34:44 wiz Exp $
 
 DISTNAME=	Notes-0.2.0
 PKGNAME=	deforaos-notes-0.2.0
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	x11
 MASTER_SITES=	https://ftp.defora.org/pub/DeforaOS/Apps/Desktop/src/Notes/
 

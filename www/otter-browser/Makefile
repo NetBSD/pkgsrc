@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.82 2026/12/17 17:12:21 adam Exp $
+# $NetBSD: Makefile,v 1.83 2026/12/18 13:34:39 wiz Exp $
 
 DISTNAME=	otter-browser-1.0.03
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=OtterBrowser/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

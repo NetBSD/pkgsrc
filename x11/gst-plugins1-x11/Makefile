@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.13 2026/12/17 17:12:28 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/18 13:34:46 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/plugins/plugins1/:S/-base/-x11/}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	x11 gnome
 
 COMMENT=	Open source multimedia framework - X11 plugin

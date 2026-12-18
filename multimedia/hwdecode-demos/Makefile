@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 17:11:09 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/18 13:33:27 wiz Exp $
 #
 
 DISTNAME=	hwdecode-demos-0.9.6p1
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	multimedia
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gbeauchesne/}
 GITHUB_TAG=	6b4c053b70b612f7375a3ccf6f27e62cd2bc5fea

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/12/17 17:11:37 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/18 13:33:55 wiz Exp $
 
-PKGREVISION= 1
+PKGREVISION= 2
 .include "../../security/defguard/version.mk"
 
 DISTNAME=	defguard-${DEFGUARD_VERSION}

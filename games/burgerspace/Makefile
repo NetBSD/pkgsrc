@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.17 2026/12/17 17:09:34 adam Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/18 13:31:53 wiz Exp $
 
 DISTNAME=	burgerspace-1.10.0
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	games
 MASTER_SITES=	http://gvlsywt.cluster051.hosting.ovh.net/dev/
 

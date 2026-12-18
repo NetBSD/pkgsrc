@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/12/17 17:10:04 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/18 13:32:22 wiz Exp $
 
 DISTNAME=	gexiv2-0.14.3
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	graphics devel
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gexiv2/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

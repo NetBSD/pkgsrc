@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.152 2026/12/17 17:11:19 adam Exp $
+# $NetBSD: Makefile,v 1.153 2026/12/18 13:33:37 wiz Exp $
 
 DISTNAME=	gtk-gnutella-1.3.1
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gtk-gnutella/}
 EXTRACT_SUFX=	.tar.xz

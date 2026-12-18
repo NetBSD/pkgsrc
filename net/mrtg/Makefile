@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.148 2026/12/17 17:11:24 adam Exp $
+# $NetBSD: Makefile,v 1.149 2026/12/18 13:33:42 wiz Exp $
 
 DISTNAME=	mrtg-2.17.7
-PKGREVISION=	20
+PKGREVISION=	21
 CATEGORIES=	net
 MASTER_SITES=	https://oss.oetiker.ch/mrtg/pub/
 MASTER_SITES+=	https://oss.oetiker.ch/mrtg/pub/old/

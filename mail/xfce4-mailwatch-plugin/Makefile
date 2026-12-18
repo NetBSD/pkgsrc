@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.60 2026/12/17 17:10:47 adam Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/18 13:33:05 wiz Exp $
 
-PKGREVISION= 14
+PKGREVISION= 15
 .include "../../meta-pkgs/xfce4/Makefile.common"
 
 VERSION=	1.3.2

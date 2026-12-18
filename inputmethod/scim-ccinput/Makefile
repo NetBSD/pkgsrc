@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.63 2026/12/17 17:10:35 adam Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/18 13:32:53 wiz Exp $
 #
 
 DISTNAME=		scim-ccinput-0.3.1
-PKGREVISION=		56
+PKGREVISION=		57
 CATEGORIES=		inputmethod chinese
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=scim/}
 EXTRACT_SUFX=		.tar.bz2

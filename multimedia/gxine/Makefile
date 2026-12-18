@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.146 2026/12/17 17:11:09 adam Exp $
+# $NetBSD: Makefile,v 1.147 2026/12/18 13:33:27 wiz Exp $
 
 DISTNAME=	gxine-0.5.910
-PKGREVISION=	38
+PKGREVISION=	39
 CATEGORIES=	multimedia
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=xine/}
 EXTRACT_SUFX=	.tar.xz

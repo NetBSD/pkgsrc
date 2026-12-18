@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.25 2026/11/11 11:53:10 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.26 2026/12/18 13:31:49 wiz Exp $
 
 BUILDLINK_TREE+=	SDL2_ttf
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	SDL2_ttf
 SDL2_TTF_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.SDL2_ttf+=	SDL2_ttf>=2.0.12
-BUILDLINK_ABI_DEPENDS.SDL2_ttf+=	SDL2_ttf>=2.24.0nb5
+BUILDLINK_ABI_DEPENDS.SDL2_ttf+=	SDL2_ttf>=2.24.0nb7
 BUILDLINK_PKGSRCDIR.SDL2_ttf?=		../../fonts/SDL2_ttf
 
 .include "../../devel/SDL2/buildlink3.mk"

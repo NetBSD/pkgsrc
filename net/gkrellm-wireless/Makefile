@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.93 2026/12/17 17:11:17 adam Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/18 13:33:35 wiz Exp $
 
 DISTNAME=		gkrellmwireless-2.0.3
 PKGNAME=		${DISTNAME:S/gkrellm/gkrellm-/}
-PKGREVISION=		71
+PKGREVISION=		72
 CATEGORIES=		net sysutils
 MASTER_SITES=		${MASTER_SITE_GENTOO:=distfiles/e3/}
 

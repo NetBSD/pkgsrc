@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.132 2026/12/17 17:10:40 adam Exp $
+# $NetBSD: Makefile,v 1.133 2026/12/18 13:32:58 wiz Exp $
 
 DISTNAME=		racket-9.3-src
 PKGNAME=		${DISTNAME:S/-src$//}
-PKGREVISION=		5
+PKGREVISION=		6
 CATEGORIES=		lang
 MASTER_SITES_PLT=	https://mirror.racket-lang.org/installers/${PKGVERSION_NOREV}/
 MASTER_SITES_PLT+=	https://www-old.cs.utah.edu/plt/installers/${PKGVERSION_NOREV}/

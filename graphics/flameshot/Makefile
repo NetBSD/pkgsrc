@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.14 2026/12/17 17:10:02 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/18 13:32:21 wiz Exp $
 
 GITHUB_TAG=	refs/tags/v${PKGVERSION_NOREV}
 DISTNAME=	flameshot-13.3.0
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=flameshot-org/}
 

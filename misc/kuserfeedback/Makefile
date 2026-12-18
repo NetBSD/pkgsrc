@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.18 2026/12/17 17:10:58 adam Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/18 13:33:16 wiz Exp $
 
 DISTNAME=	kuserfeedback-1.3.0
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_KDE:=kuserfeedback/}
 

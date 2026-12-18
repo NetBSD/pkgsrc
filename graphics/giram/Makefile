@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.106 2026/12/17 17:10:05 adam Exp $
+# $NetBSD: Makefile,v 1.107 2026/12/18 13:32:23 wiz Exp $
 #
 
 DISTNAME=	giram-0.3.5
-PKGREVISION=	58
+PKGREVISION=	59
 CATEGORIES=	graphics
 #MASTER_SITES=	http://www.giram.org/downloads/
 

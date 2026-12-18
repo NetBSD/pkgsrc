@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.130 2026/12/17 17:09:17 adam Exp $
+# $NetBSD: Makefile,v 1.131 2026/12/18 13:31:35 wiz Exp $
 
 DISTNAME=		gummi-0.8.3
-PKGREVISION=		27
+PKGREVISION=		28
 CATEGORIES=		editors
 MASTER_SITES=		${MASTER_SITE_GITHUB:=alexandervdm/}
 

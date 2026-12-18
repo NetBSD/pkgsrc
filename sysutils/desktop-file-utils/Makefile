@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.58 2026/12/17 17:11:48 adam Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/18 13:34:06 wiz Exp $
 
 DISTNAME=	desktop-file-utils-0.28
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	sysutils gnome
 MASTER_SITES=	http://freedesktop.org/software/desktop-file-utils/releases/
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.93 2026/12/17 17:11:00 adam Exp $
+# $NetBSD: Makefile,v 1.94 2026/12/18 13:33:18 wiz Exp $
 
 DISTNAME=	parley-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/education/parley/

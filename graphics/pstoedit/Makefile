@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.163 2026/12/17 17:10:18 adam Exp $
+# $NetBSD: Makefile,v 1.164 2026/12/18 13:32:37 wiz Exp $
 
 DISTNAME=	pstoedit-3.78
-PKGREVISION=	49
+PKGREVISION=	50
 CATEGORIES=	graphics converters print
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=pstoedit/}
 

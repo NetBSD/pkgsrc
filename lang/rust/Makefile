@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.373 2026/12/17 17:10:40 adam Exp $
+# $NetBSD: Makefile,v 1.374 2026/12/18 13:32:58 wiz Exp $
 
 DISTNAME=	rustc-1.99.1-src
 PKGNAME=	${DISTNAME:S/rustc/rust/:S/-src//}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	lang
 MASTER_SITES=	https://static.rust-lang.org/dist/
 EXTRACT_SUFX=	.tar.xz

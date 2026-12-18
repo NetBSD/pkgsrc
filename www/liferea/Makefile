@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.218 2026/12/17 17:12:20 adam Exp $
+# $NetBSD: Makefile,v 1.219 2026/12/18 13:34:38 wiz Exp $
 
 DISTNAME=	liferea-1.12.8
-PKGREVISION=	42
+PKGREVISION=	43
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lwindolf/}
 EXTRACT_SUFX=	.tar.bz2

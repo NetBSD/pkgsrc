@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.84 2026/12/17 17:11:22 adam Exp $
+# $NetBSD: Makefile,v 1.85 2026/12/18 13:33:40 wiz Exp $
 
 DISTNAME=	kxmlrpcclient-${KF5VER}
-PKGREVISION=	15
+PKGREVISION=	16
 CATEGORIES=	net
 
 HOMEPAGE=	https://community.kde.org/Frameworks

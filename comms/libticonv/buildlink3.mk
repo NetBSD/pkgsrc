@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.7 2026/09/29 06:04:09 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.8 2026/12/18 13:31:01 wiz Exp $
 
 BUILDLINK_TREE+=	libticonv
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libticonv
 LIBTICONV_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libticonv+=	libticonv>=1.1.3
-BUILDLINK_ABI_DEPENDS.libticonv?=		libticonv>=1.1.3nb6
+BUILDLINK_ABI_DEPENDS.libticonv?=		libticonv>=1.1.3nb8
 BUILDLINK_PKGSRCDIR.libticonv?=		../../comms/libticonv
 
 .include "../../devel/glib2/buildlink3.mk"

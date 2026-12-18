@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.14 2026/12/17 17:12:40 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/18 13:34:59 wiz Exp $
 
 DISTNAME=	nativefiledialog-extended-1.4.1
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	x11 devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=btzy/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

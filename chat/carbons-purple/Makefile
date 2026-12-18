@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/12/17 17:08:38 adam Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/18 13:30:54 wiz Exp $
 
 DISTNAME=	carbons-purple-0.2.1
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gkdr/}
 GITHUB_PROJECT=	carbons

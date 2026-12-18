@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.28 2026/11/11 11:54:59 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.29 2026/12/18 13:33:36 wiz Exp $
 
 BUILDLINK_TREE+=	gnunet
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	gnunet
 GNUNET_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.gnunet+=	gnunet>=0.19.2
-BUILDLINK_ABI_DEPENDS.gnunet?=	gnunet>=0.21.1nb20
+BUILDLINK_ABI_DEPENDS.gnunet?=	gnunet>=0.21.1nb22
 BUILDLINK_PKGSRCDIR.gnunet?=	../../net/gnunet
 
 pkgbase:= gnunet

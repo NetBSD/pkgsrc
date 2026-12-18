@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.57 2026/12/17 17:10:25 adam Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/18 13:32:44 wiz Exp $
 
 # warning: TAG is also set, but upstream seems now to have release
 # name/tag/unpacking-location in alignment.
 DISTNAME=	freedv-1.4.2
-PKGREVISION=	29
+PKGREVISION=	30
 CATEGORIES=	ham
 MASTER_SITES=	${MASTER_SITE_GITHUB:=drowe67/}
 GITHUB_PROJECT=	freedv-gui

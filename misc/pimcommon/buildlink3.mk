@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.26 2026/11/11 11:54:41 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.27 2026/12/18 13:33:18 wiz Exp $
 
 BUILDLINK_TREE+=	pimcommon
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	pimcommon
 PIMCOMMON_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.pimcommon+=	pimcommon>=25.08.3
-BUILDLINK_ABI_DEPENDS.pimcommon?=	pimcommon>=26.08.0nb4
+BUILDLINK_ABI_DEPENDS.pimcommon?=	pimcommon>=26.08.0nb6
 BUILDLINK_PKGSRCDIR.pimcommon?=		../../misc/pimcommon
 
 .include "../../databases/kldap/buildlink3.mk"

@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.152 2026/12/17 17:11:56 adam Exp $
+# $NetBSD: Makefile,v 1.153 2026/12/18 13:34:14 wiz Exp $
 
 OVTVER=		12.5.4
 DISTNAME=	open-vm-tools-${OVTVER}-24964629
 PKGNAME=	open-vm-tools-${OVTVER}
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	sysutils
 MASTER_SITES=	${MASTER_SITE_GITHUB:=vmware/}
 GITHUB_RELEASE=	stable-${OVTVER}

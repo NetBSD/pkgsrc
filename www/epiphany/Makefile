@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.249 2026/12/17 17:12:18 adam Exp $
+# $NetBSD: Makefile,v 1.250 2026/12/18 13:34:36 wiz Exp $
 
 DISTNAME=	epiphany-40.6
-PKGREVISION=	38
+PKGREVISION=	39
 CATEGORIES=	www gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/epiphany/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.113 2026/12/17 17:11:26 adam Exp $
+# $NetBSD: Makefile,v 1.114 2026/12/18 13:33:44 wiz Exp $
 
 DISTNAME=	qbittorrent-5.3.1
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=qbittorrent/}
 GITHUB_PROJECT=	qBittorrent

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/12/17 17:10:04 adam Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/18 13:32:22 wiz Exp $
 
 DISTNAME=	geeqie-2.9
 PKGNAME=	${DISTNAME:S/geeqie/geeqie-gtk3/}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=BestImageViewer/}
 EXTRACT_SUFX=	.tar.xz

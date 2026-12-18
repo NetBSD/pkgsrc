@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.14 2026/12/17 17:11:57 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/18 13:34:15 wiz Exp $
 
 DISTNAME=	systemsettings-${PLASMAVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	sysutils
 
 HOMEPAGE=	https://kde.org/plasma-desktop/

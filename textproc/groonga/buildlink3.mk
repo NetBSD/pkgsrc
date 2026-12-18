@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.9 2026/09/29 06:07:48 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.10 2026/12/18 13:34:22 wiz Exp $
 
 BUILDLINK_TREE+=	groonga
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	groonga
 GROONGA_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.groonga+=	groonga>=7.0.4
-BUILDLINK_ABI_DEPENDS.groonga+=	groonga>=14.0.6nb6
+BUILDLINK_ABI_DEPENDS.groonga+=	groonga>=14.0.6nb8
 BUILDLINK_PKGSRCDIR.groonga?=	../../textproc/groonga
 BUILDLINK_INCDIRS.groonga+=	include/groonga
 

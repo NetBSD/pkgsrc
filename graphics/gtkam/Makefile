@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.122 2026/12/17 17:10:08 adam Exp $
+# $NetBSD: Makefile,v 1.123 2026/12/18 13:32:26 wiz Exp $
 #
 
 DISTNAME=	gtkam-0.1.18
-PKGREVISION=	67
+PKGREVISION=	68
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gphoto/}
 

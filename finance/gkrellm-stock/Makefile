@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.106 2026/12/17 17:09:30 adam Exp $
+# $NetBSD: Makefile,v 1.107 2026/12/18 13:31:48 wiz Exp $
 #
 
 DISTNAME=		gkrellstock-0.5.1
 PKGNAME=		gkrellm-stock-0.5.1
-PKGREVISION=		83
+PKGREVISION=		84
 CATEGORIES=		finance
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=gkrellstock/}
 

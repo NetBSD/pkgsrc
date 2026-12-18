@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.94 2026/12/17 17:09:38 adam Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/18 13:31:57 wiz Exp $
 
 DISTNAME=	frozen-bubble-2.2.1.0.20170702
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kthakore/}
 GITHUB_TAG=	d6a029110ad6ab9e4960052e175addc98807fb7e

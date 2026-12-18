@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.14 2026/09/29 06:05:48 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.15 2026/12/18 13:32:30 wiz Exp $
 
 BUILDLINK_TREE+=	lensfun
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	lensfun
 LENSFUN_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.lensfun+=	lensfun>=0.2.2b
-BUILDLINK_ABI_DEPENDS.lensfun+=	lensfun>=0.3.4nb5
+BUILDLINK_ABI_DEPENDS.lensfun+=	lensfun>=0.3.4nb7
 BUILDLINK_PKGSRCDIR.lensfun?=	../../graphics/lensfun
 
 .include "../../devel/glib2/buildlink3.mk"

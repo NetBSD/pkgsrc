@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.6 2026/12/17 17:11:37 adam Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/18 13:33:55 wiz Exp $
 
 DISTNAME=		cyrus-sasl-oauth2-oidc-1.0.2
-PKGREVISION=		5
+PKGREVISION=		6
 CATEGORIES=		security
 MASTER_SITES=		${MASTER_SITE_GITHUB:=stefb69/}
 GITHUB_PROJECT=		cyrus-sasl-oauth2-oidc

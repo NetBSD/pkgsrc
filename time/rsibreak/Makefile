@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.117 2026/12/17 17:12:10 adam Exp $
+# $NetBSD: Makefile,v 1.118 2026/12/18 13:34:29 wiz Exp $
 
 DISTNAME=	rsibreak-0.12.15
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	time
 MASTER_SITES=	${MASTER_SITE_KDE:=rsibreak/0.12/}
 

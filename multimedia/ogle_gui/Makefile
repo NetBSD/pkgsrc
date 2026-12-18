@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.87 2026/12/17 17:11:12 adam Exp $
+# $NetBSD: Makefile,v 1.88 2026/12/18 13:33:30 wiz Exp $
 
 DISTNAME=	ogle_gui-0.9.2
-PKGREVISION=	73
+PKGREVISION=	74
 CATEGORIES=	multimedia
 #MASTER_SITES=	http://www.dtek.chalmers.se/groups/dvd/dist/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.122 2026/12/17 17:09:16 adam Exp $
+# $NetBSD: Makefile,v 1.123 2026/12/18 13:31:34 wiz Exp $
 
 DISTNAME=	gtranslator-3.32.1
-PKGREVISION=	43
+PKGREVISION=	44
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gtranslator/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

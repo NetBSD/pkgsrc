@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.133 2026/12/17 17:11:26 adam Exp $
+# $NetBSD: Makefile,v 1.134 2026/12/18 13:33:44 wiz Exp $
 
 DISTNAME=	Remmina-v1.4.39
 PKGNAME=	${DISTNAME:tl:S/-v/-/1}
-PKGREVISION=	21
+PKGREVISION=	22
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITLAB:=Remmina/}
 GITLAB_PROJECT=	Remmina

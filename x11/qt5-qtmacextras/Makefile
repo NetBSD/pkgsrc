@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.78 2026/12/17 17:12:46 adam Exp $
+# $NetBSD: Makefile,v 1.79 2026/12/18 13:35:05 wiz Exp $
 
 DISTNAME=	qtmacextras-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtmacextras-${QTVERSION}
-PKGREVISION=	5
+PKGREVISION=	6
 COMMENT=	Qt5 module for Mac extras
 
 BUILD_TARGET=		sub-src

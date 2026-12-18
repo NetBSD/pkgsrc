@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.51 2026/12/17 17:08:49 adam Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/18 13:31:06 wiz Exp $
 
 PKGNAME=	poco-data-sqlite-${POCO_VERSION}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	databases
 
 COMMENT=	POCO C++ SQLite RDBMS Accessor libraries

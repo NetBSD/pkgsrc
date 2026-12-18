@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.42 2026/12/17 17:09:25 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/18 13:31:43 wiz Exp $
 
 DISTNAME=	melonDS-0.8.3
 PKGNAME=	${DISTNAME:S/DS/ds/}
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	emulators
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Arisotura/}
 

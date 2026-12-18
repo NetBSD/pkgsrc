@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.136 2026/12/17 17:08:43 adam Exp $
+# $NetBSD: Makefile,v 1.137 2026/12/18 13:31:00 wiz Exp $
 
 DISTNAME=		jpilot-1.8.2
-PKGREVISION=		33
+PKGREVISION=		34
 CATEGORIES=		comms
 #MASTER_SITES=		https://www.jpilot.org/ # withdrawn in favor of github
 

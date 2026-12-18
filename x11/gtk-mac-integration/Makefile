@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.41 2026/12/17 17:12:28 adam Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/18 13:34:46 wiz Exp $
 
 DISTNAME=	gtk-mac-integration-3.0.1
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	x11
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/gtk-mac-integration/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

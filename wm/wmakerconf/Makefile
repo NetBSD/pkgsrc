@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.118 2026/12/17 17:12:16 adam Exp $
+# $NetBSD: Makefile,v 1.119 2026/12/18 13:34:34 wiz Exp $
 
 DISTNAME=	wmakerconf-2.11
-PKGREVISION=	77
+PKGREVISION=	78
 CATEGORIES=	wm x11 windowmaker
 #MASTER_SITES=	http://starplot.org/wmakerconf/
 

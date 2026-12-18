@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.11 2026/09/29 06:07:30 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.12 2026/12/18 13:34:05 wiz Exp $
 #
 
 BUILDLINK_TREE+=	caja
@@ -7,7 +7,7 @@ BUILDLINK_TREE+=	caja
 CAJA_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.caja+=	caja>=1.8.2
-BUILDLINK_ABI_DEPENDS.caja+=	caja>=1.26.4nb17
+BUILDLINK_ABI_DEPENDS.caja+=	caja>=1.26.4nb20
 BUILDLINK_PKGSRCDIR.caja?=	../../sysutils/caja
 
 .include "../../x11/mate-desktop/buildlink3.mk"

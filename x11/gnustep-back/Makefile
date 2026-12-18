@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.109 2026/12/17 17:12:27 adam Exp $
+# $NetBSD: Makefile,v 1.110 2026/12/18 13:34:46 wiz Exp $
 
 GITHUB_PROJECT=	libs-back
 GITHUB_TAG=	back-0_28_0
 DISTNAME=	back-0_28_0
-PKGREVISION=	25
+PKGREVISION=	26
 CATEGORIES=	x11 gnustep
 PKGNAME=	gnustep-${DISTNAME:S/_/./g}
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gnustep/}

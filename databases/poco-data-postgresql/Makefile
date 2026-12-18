@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2026/12/17 17:08:49 adam Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/18 13:31:06 wiz Exp $
 
 PKGNAME=	poco-data-postgresql-${POCO_VERSION}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	databases
 
 COMMENT=	POCO C++ PostgreSQL RDBMS Accessor libraries

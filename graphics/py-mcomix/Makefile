@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:10:19 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:32:37 wiz Exp $
 
 DISTNAME=	mcomix-3.2.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	graphics python
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=mcomix/}
 

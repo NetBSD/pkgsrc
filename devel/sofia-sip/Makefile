@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.19 2026/12/17 17:09:13 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/18 13:31:31 wiz Exp $
 #
 
 DISTNAME=	sofia-sip-1.12.11
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	devel net comms
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=sofia-sip/}
 

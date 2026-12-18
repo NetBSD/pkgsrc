@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.39 2026/09/29 06:04:23 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.40 2026/12/18 13:31:13 wiz Exp $
 
 BUILDLINK_TREE+=	glib2
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	glib2
 GLIB2_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.glib2+=	glib2>=2.4.0
-BUILDLINK_ABI_DEPENDS.glib2+=	glib2>=2.90.0nb2
+BUILDLINK_ABI_DEPENDS.glib2+=	glib2>=2.90.2nb2
 BUILDLINK_PKGSRCDIR.glib2?=	../../devel/glib2
 BUILDLINK_INCDIRS.glib2+=	include/glib-2.0
 BUILDLINK_INCDIRS.glib2+=	include/gio-unix-2.0

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.62 2026/12/17 17:12:15 adam Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/18 13:34:33 wiz Exp $
 #
 
 DISTNAME=	selectwm-0.4.1
-PKGREVISION=	55
+PKGREVISION=	56
 CATEGORIES=	wm
 MASTER_SITES=	http://ordiluc.net/selectwm/
 

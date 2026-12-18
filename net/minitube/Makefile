@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.36 2026/12/17 17:11:24 adam Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/18 13:33:42 wiz Exp $
 
 DISTNAME=	minitube-3.9.3
-PKGREVISION=	23
+PKGREVISION=	24
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=flaviotordini/}
 GITHUB_PROJECT=	minitube

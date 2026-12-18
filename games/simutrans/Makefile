@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.21 2026/12/17 17:09:50 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/18 13:32:09 wiz Exp $
 
 DISTNAME=	simutrans-src-121-0
 PKGNAME=	${DISTNAME:S/-/./g:S/.src./-/1}
-PKGREVISION=	18
+PKGREVISION=	19
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=simutrans/}
 CATEGORIES=	games
 EXTRACT_SUFX=	.zip

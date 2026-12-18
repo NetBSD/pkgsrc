@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.256 2026/12/17 17:09:14 adam Exp $
+# $NetBSD: Makefile,v 1.257 2026/12/18 13:31:32 wiz Exp $
 
-PKGREVISION= 	7
+PKGREVISION= 	8
 .include 	"Makefile.common"
 
 PKGNAME=	${DISTNAME:tl:S/-release//1}

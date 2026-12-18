@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/12/17 17:11:23 adam Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/18 13:33:41 wiz Exp $
 
 DISTNAME=		linc-1.1.1
-PKGREVISION=		23
+PKGREVISION=		24
 CATEGORIES=		net gnome
 MASTER_SITES=		${MASTER_SITE_GNOME:=sources/linc/1.1/}
 EXTRACT_SUFX=		.tar.bz2

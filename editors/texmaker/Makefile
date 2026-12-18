@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.152 2026/12/17 17:09:19 adam Exp $
+# $NetBSD: Makefile,v 1.153 2026/12/18 13:31:37 wiz Exp $
 
 DISTNAME=	texmaker-5.1.4
-PKGREVISION=	18
+PKGREVISION=	19
 CATEGORIES=	editors
 MASTER_SITES=	https://www.xm1math.net/texmaker/
 EXTRACT_SUFX=	.tar.bz2

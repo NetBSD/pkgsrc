@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.175 2026/12/17 17:10:22 adam Exp $
+# $NetBSD: Makefile,v 1.176 2026/12/18 13:32:41 wiz Exp $
 
 DISTNAME=	shotwell-0.30.8
-PKGREVISION=	65
+PKGREVISION=	66
 CATEGORIES=	graphics gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/shotwell/0.30/}
 EXTRACT_SUFX=	.tar.xz

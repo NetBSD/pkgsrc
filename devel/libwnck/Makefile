@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.127 2026/12/17 17:09:07 adam Exp $
+# $NetBSD: Makefile,v 1.128 2026/12/18 13:31:24 wiz Exp $
 #
 
 DISTNAME=	libwnck-2.30.7
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	devel x11 gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/libwnck/2.30/}
 EXTRACT_SUFX=	.tar.bz2

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.90 2026/12/17 17:09:02 adam Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/18 13:31:20 wiz Exp $
 
 DISTNAME=	kompare-${KAPPSVER}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	devel
 
 HOMEPAGE=	https://kde.org/applications/development/kompare/

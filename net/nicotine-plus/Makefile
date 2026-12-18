@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.31 2026/12/17 17:11:25 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/18 13:33:43 wiz Exp $
 
 DISTNAME=	nicotine-plus-2.2.2
 MASTER_SITES=	${MASTER_SITE_PYPI:=n/nicotine-plus/}
-PKGREVISION=	26
+PKGREVISION=	27
 CATEGORIES=	net
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

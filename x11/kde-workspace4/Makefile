@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.142 2026/12/17 17:12:31 adam Exp $
+# $NetBSD: Makefile,v 1.143 2026/12/18 13:34:50 wiz Exp $
 
 DISTNAME=	kde-workspace-4.11.22
 PKGNAME=	${DISTNAME:S/-4/4-4/}
-PKGREVISION=	80
+PKGREVISION=	81
 CATEGORIES=	x11
 COMMENT=	Base workspace for the KDE 4 integrated X11 desktop
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/15.08.0/src/}

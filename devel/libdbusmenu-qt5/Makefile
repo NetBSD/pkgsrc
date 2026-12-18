@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.49 2026/12/17 17:09:05 adam Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/18 13:31:22 wiz Exp $
 
-PKGREVISION= 38
+PKGREVISION= 39
 .include "../../devel/libdbusmenu-qt/Makefile.common"
 
 DISTNAME=	libdbusmenu-qt_${_VER}

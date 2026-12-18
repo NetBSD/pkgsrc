@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/12/17 17:08:42 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/18 13:30:58 wiz Exp $
 
 DISTNAME=	telepathy-haze-0.8.0
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	chat
 MASTER_SITES=	https://telepathy.freedesktop.org/releases/telepathy-haze/
 

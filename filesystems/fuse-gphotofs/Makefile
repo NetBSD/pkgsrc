@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.35 2026/12/17 17:09:29 adam Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/18 13:31:48 wiz Exp $
 
 DISTNAME=	gphotofs-0.5
 PKGNAME=	fuse-${DISTNAME}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	filesystems
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=gphoto/}
 EXTRACT_SUFX=	.tar.bz2

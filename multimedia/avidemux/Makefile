@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.170 2026/12/17 17:11:03 adam Exp $
+# $NetBSD: Makefile,v 1.171 2026/12/18 13:33:21 wiz Exp $
 
 DISTNAME=	avidemux_2.5.4
 PKGNAME=	${DISTNAME:S/_/-/}
-PKGREVISION=	95
+PKGREVISION=	96
 CATEGORIES=	multimedia
 MASTER_SITES=	http://download.berlios.de/avidemux/
 

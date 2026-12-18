@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.42 2026/12/17 17:10:12 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/18 13:32:31 wiz Exp $
 
 DISTNAME=	libansilove-1.4.7
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ansilove/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

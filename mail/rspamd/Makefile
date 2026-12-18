@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.154 2026/12/17 17:10:46 adam Exp $
+# $NetBSD: Makefile,v 1.155 2026/12/18 13:33:04 wiz Exp $
 #
 # When updating this, run 'make cfgfiles'.
 
 DISTNAME=	rspamd-4.3.3
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rspamd/}
 
