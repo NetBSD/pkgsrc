@@ -1,4 +1,4 @@
-$NetBSD: patch-Cargo.toml,v 1.2 2026/12/09 06:45:47 adam Exp $
+$NetBSD: patch-Cargo.toml,v 1.3 2026/12/18 12:45:45 adam Exp $
 
 Add sub-path to libsql, as this is not currently handled by cargo.mk.
 
@@ -10,6 +10,6 @@ Add sub-path to libsql, as this is not currently handled by cargo.mk.
  # no upstream release has an equivalent.
 -libsql = { git = "https://github.com/pnpm/libsql", rev = "ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4" }
 +libsql = { path = "../libsql-ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4/libsql" }
- node-semver = { git = "https://github.com/pnpm/node-semver-rs", rev = "d7e467fbdc3af8127ab208809a66c3946cb5d7af" }
+ node-semver = { git = "https://github.com/pnpm/node-semver-rs", rev = "35c62d50b64e4a945d578c0b1687f0f5dc8dd209" }
  # Adds the `nightly` feature. Drop once an upstream release carries it.
  # See <https://github.com/pnpm/pnpm/pull/16951>.
