@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.21 2026/12/01 15:59:21 wiz Exp $
+$NetBSD: distinfo,v 1.22 2026/12/18 09:19:07 adam Exp $
 
-BLAKE2s (levenshtein-0.27.6.tar.gz) = c76de63272e74d869f5113ff306238bdd593729b3645497220d1245e63d5393e
-SHA512 (levenshtein-0.27.6.tar.gz) = 004da492d985ad18f555531399044918981d4eebf650425c20c6aa3f3e81eb391d59b13f919da13f5a5e618218d8428452ffd821372aea151dac96c49634b9d1
-Size (levenshtein-0.27.6.tar.gz) = 405704 bytes
-SHA1 (patch-CMakeLists.txt) = 55e88242d6cdc80017797fc056e1e236b05c2eb9
-SHA1 (patch-src_Levenshtein_CMakeLists.txt) = 67f56cfa38593351b337b59a058d496890646da8
+BLAKE2s (levenshtein-0.28.0.tar.gz) = b62c144d0980a1f36d91a860d75434648f8a4b5ffd66da285ed68f78aa5fe316
+SHA512 (levenshtein-0.28.0.tar.gz) = 21545c7ec387526a944e19ccf04ed259461a0c08fa8c71ced11ad720728abbbda98e2530076e8659e090f8d0829b7b4357b464e4d54c8d278dd63a834acf8ee2
+Size (levenshtein-0.28.0.tar.gz) = 547849 bytes
+SHA1 (patch-CMakeLists.txt) = 8a32854bdf3850b0471498ccaca8321af5267013
+SHA1 (patch-src_Levenshtein_CMakeLists.txt) = 9b8a51d147c0504711143d5582711c99aa2358e6
