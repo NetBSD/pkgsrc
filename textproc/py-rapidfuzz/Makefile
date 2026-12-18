@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.51 2026/12/18 09:17:59 adam Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/18 16:29:18 drixter Exp $
 
 DISTNAME=	rapidfuzz-4.0.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -24,7 +24,7 @@ PLIST_VARS+=	sse2
 # docs say it'll build them in any case and then autodetect at runtime
 # whether the system supports it (using _feature_detector_cpp.so)
 .if ${MACHINE_ARCH} == "x86_64"
-PLIST.avx2=	yes
+#PLIST.avx2=	yes
 .else
 .  if ${MACHINE_ARCH} == "i386"
 PLIST.avx2=	yes

@@ -1,0 +1,3 @@
+${PYSITELIB}/rapidfuzz/_feature_detector_cpp.so
+${PYSITELIB}/rapidfuzz/fuzz_cpp_x86_64_v3.so
+${PYSITELIB}/rapidfuzz/distance/metrics_cpp_x86_64_v3.so
