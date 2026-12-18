@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9225 2026/12/18 18:07:59 vins Exp $
+$NetBSD: CHANGES-2026,v 1.9226 2026/12/18 20:07:22 bsiegert Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13622,3 +13622,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated news/eilmeldung to 2.0.0 [pin 2026-12-18]
 	Updated sysutils/broot to 1.63.0 [pin 2026-12-18]
 	Updated devel/got to 0.133 [vins 2026-12-18]
+	Removed devel/golint [bsiegert 2026-12-18]
