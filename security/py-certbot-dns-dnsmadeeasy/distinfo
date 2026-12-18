@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.78 2026/12/17 10:12:28 adam Exp $
+$NetBSD: distinfo,v 1.79 2026/12/18 08:48:12 adam Exp $
 
-BLAKE2s (certbot_dns_dnsmadeeasy-5.12.0.tar.gz) = 8e44934ae2da2e03afd597418008d5d263b5d9b37a46ee7fa6b8ad7f6b888006
-SHA512 (certbot_dns_dnsmadeeasy-5.12.0.tar.gz) = a578ed3b01d09d3e1a4837cc7806bb7e9eb4487cec29d1b03219c81c79389301f8291138a423eb6e0dc261efcdc5c8f8bab093beec93c7517982702f494d88c2
-Size (certbot_dns_dnsmadeeasy-5.12.0.tar.gz) = 12402 bytes
+BLAKE2s (certbot_dns_dnsmadeeasy-5.12.1.tar.gz) = 5a412ed2be67a7bf77b8e8dd8f15d254a28017f825a97455de34411de3703683
+SHA512 (certbot_dns_dnsmadeeasy-5.12.1.tar.gz) = 31a5a2af2c4aa46d6d26b2a0eb9e934e9f0e2c35fdaa1d37eb24976a93fae8a2af9eb78b5c714a54d6e209a71ec42946f7162a8b1135e4f262ec772046aacda9
+Size (certbot_dns_dnsmadeeasy-5.12.1.tar.gz) = 12497 bytes

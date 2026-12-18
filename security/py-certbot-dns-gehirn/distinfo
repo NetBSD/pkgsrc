@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.78 2026/12/17 10:12:29 adam Exp $
+$NetBSD: distinfo,v 1.79 2026/12/18 08:48:12 adam Exp $
 
-BLAKE2s (certbot_dns_gehirn-5.12.0.tar.gz) = 2dd4eb5f3c5c58e2033343aeea1131f9511f98c354e5a9487fad32fe10d8c56d
-SHA512 (certbot_dns_gehirn-5.12.0.tar.gz) = 5a3a772d6703d39f8972e43a12a4cfe22add7c489829d8709fdab5e34ebf5711499a36b9709d28ab3e9868ff71f6f41d64141ea5a6bf5291c7626fc4b222592d
-Size (certbot_dns_gehirn-5.12.0.tar.gz) = 12339 bytes
+BLAKE2s (certbot_dns_gehirn-5.12.1.tar.gz) = 3b9de2438cc3362ca402f835245c27b8f9c9ac47ad5f94d1ec96d49944cfabd2
+SHA512 (certbot_dns_gehirn-5.12.1.tar.gz) = ac283cab315dc983b9637d7dc7330e5813fe5e2305ae2965b68210fdd5d828f069968710f5ec74fb632faa9d10d23dbb97e483ada1d73d14d9e54f92e8cb9b6b
+Size (certbot_dns_gehirn-5.12.1.tar.gz) = 12375 bytes

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.83 2026/12/17 10:12:29 adam Exp $
+$NetBSD: distinfo,v 1.84 2026/12/18 08:48:12 adam Exp $
 
-BLAKE2s (certbot_dns_rfc2136-5.12.0.tar.gz) = c501a8033acef693315951bb73c2d375bf6ff2c345f4a2fafa277644d70bed13
-SHA512 (certbot_dns_rfc2136-5.12.0.tar.gz) = 501d57a7c86d4893e83fc132a32cc3a5243ab15ecfdd771b29a38835eda4a1ef3af3639e8e66d4778a1b3eaf8c7c131418ec5a115ddb3a93c8b28c12b83585da
-Size (certbot_dns_rfc2136-5.12.0.tar.gz) = 16836 bytes
+BLAKE2s (certbot_dns_rfc2136-5.12.1.tar.gz) = 4bd9c9b0b0149c20b48e965a98b1ea9bc7c40e3ec51db3641fb0396b4f6175ca
+SHA512 (certbot_dns_rfc2136-5.12.1.tar.gz) = 4b4af24ce7bc5d876ff3ec93f9511a3e200fbcc1cb69b21c589dafeed07f36ebe6282e7db2403b6955a694346ae14dafd47a2bedb304c4e3d816fb001b237b9b
+Size (certbot_dns_rfc2136-5.12.1.tar.gz) = 16888 bytes

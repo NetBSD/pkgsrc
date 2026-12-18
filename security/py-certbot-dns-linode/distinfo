@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.78 2026/12/17 10:12:29 adam Exp $
+$NetBSD: distinfo,v 1.79 2026/12/18 08:48:12 adam Exp $
 
-BLAKE2s (certbot_dns_linode-5.12.0.tar.gz) = 4204eb7199afafb16718a501aeeb9550b601ee65e352361ac15002c98610bff6
-SHA512 (certbot_dns_linode-5.12.0.tar.gz) = fda1c8c8ab720a9716645720c23be5a7fe4211c11d6cca41b983bce4fb4dcc34ba2fd94ae7f96deb776677904ce6b30f471e422b7a742500c223e9cb42ea92b2
-Size (certbot_dns_linode-5.12.0.tar.gz) = 12540 bytes
+BLAKE2s (certbot_dns_linode-5.12.1.tar.gz) = 85395fbc00928d5489bcd38c8bbbcd49d4ef8ddbd82abad163325d9cfb7b5934
+SHA512 (certbot_dns_linode-5.12.1.tar.gz) = b16089e209b13ddc7b770ef5d01b82dcb3b27ceae9bc8e9be1e436db1c760210374e209597cbe2d419268dd94f33bc9e225bc8bb7a963fd0d711c41a4b6c3d52
+Size (certbot_dns_linode-5.12.1.tar.gz) = 12578 bytes

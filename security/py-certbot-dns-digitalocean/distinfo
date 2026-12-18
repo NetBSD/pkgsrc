@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.71 2026/12/17 10:12:28 adam Exp $
+$NetBSD: distinfo,v 1.72 2026/12/18 08:48:11 adam Exp $
 
-BLAKE2s (certbot_dns_digitalocean-5.12.0.tar.gz) = d3716ddc54b9d4901baaa0351077626f0fa85cc6e612e261f94fe41a5820c336
-SHA512 (certbot_dns_digitalocean-5.12.0.tar.gz) = 0f4ed531ac0fd220f14a48b117f7108c6365186c198d79c9c4de8a3e91f4da7f3f6147ea98712e4df763676a31128172af823392d1259a062c2142fc578f4259
-Size (certbot_dns_digitalocean-5.12.0.tar.gz) = 14500 bytes
+BLAKE2s (certbot_dns_digitalocean-5.12.1.tar.gz) = 382b3554a8b2e1544ec1ec0c11532831503a920d41bf0215edf5110d52c0d390
+SHA512 (certbot_dns_digitalocean-5.12.1.tar.gz) = 68dfb288af604a8805b465de85ff408d44ca0157e8f31cabe21a568173dc2098e47681c2bb375aaaff2782d3a26b888673f58568aa6ebb6cc223f65a51239fb5
+Size (certbot_dns_digitalocean-5.12.1.tar.gz) = 14587 bytes
