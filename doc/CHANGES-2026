@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9208 2026/12/18 08:48:43 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9209 2026/12/18 09:03:33 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13598,3 +13598,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/py-certbot-dns-route53 to 5.12.1 [adam 2026-12-18]
 	Updated security/py-certbot-dns-sakuracloud to 5.12.1 [adam 2026-12-18]
 	Updated security/py-certbot-nginx to 5.12.1 [adam 2026-12-18]
+	Updated net/haproxy to 3.5.1 [adam 2026-12-18]
+	Updated time/py-cftime to 1.6.7 [adam 2026-12-18]
+	Updated lang/nodejs to 26.15.1 [adam 2026-12-18]
