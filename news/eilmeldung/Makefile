@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/11/17 04:13:18 pin Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/18 16:35:05 pin Exp $
 
-DISTNAME=	eilmeldung-1.10.1
+DISTNAME=	eilmeldung-2.0.0
 CATEGORIES=	news
 MASTER_SITES=	${MASTER_SITE_GITHUB:=christo-auer/}
 
@@ -22,9 +22,9 @@ MAKE_ENV+=	AWS_LC_SYS_NO_JITTER_ENTROPY=1
 
 .include "cargo-depends.mk"
 
-#RUST_REQ=	1.101.0-beta.1
+#RUST_REQ=	1.101.0-beta.6
 #Upstream does not state the required MSRV.
-#This package is confirmed to build with Rust 1.101.0-beta.1 on amd64
+#This package is confirmed to build with Rust 1.101.0-beta.6 on amd64
 USE_LANGUAGES+=	c c++
 USE_TOOLS+=	pkg-config perl gmake
 
