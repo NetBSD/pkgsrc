@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/12/09 08:36:22 bsiegert Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/18 14:14:51 kikadf Exp $
 
-DISTNAME=	typescript-7.0.2
-PKGREVISION=	4
+DISTNAME=	typescript-7.1.2
 CATEGORIES=	lang
 GITHUB_PROJECT=	TypeScript
 GITHUB_TAG=	v${PKGVERSION_NOREV}
