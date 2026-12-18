@@ -1,4 +1,4 @@
-$NetBSD: patch-configure.ac,v 1.1 2026/12/18 18:07:36 vins Exp $
+$NetBSD: patch-configure.ac,v 1.2 2026/12/18 20:19:58 vins Exp $
 
 Prefer the native curses and panel libraries on NetBSD.
 
@@ -35,7 +35,7 @@ Prefer the native curses and panel libraries on NetBSD.
  if test "x$found_panel" = "xno"; then
 -PKG_CHECK_MODULES(
 -	LIBPANELW,
--	gnupanelw,
+-	gnupanel,
 -	[
 +	PKG_CHECK_MODULES(
 +		LIBPANELW,
