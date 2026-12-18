@@ -4,3 +4,6 @@ agent per user and host so you only have to enter your passphrases once
 per reboot. By writing the agent's environment to per-host files,
 Keychain makes it effortless for new shells and background cron jobs to
 securely access your cached keys.
+
+This package also includes startkeychain(1), a companion script that
+automates keychain initialization. 
