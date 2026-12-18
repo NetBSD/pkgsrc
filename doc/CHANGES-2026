@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9221 2026/12/18 16:19:09 bsiegert Exp $
+$NetBSD: CHANGES-2026,v 1.9222 2026/12/18 16:26:23 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13618,3 +13618,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/ruby-jekyll-sass-converter to 3.1.0nb1 [taca 2026-12-18]
 	Updated lang/typescript to 7.1.2 [kikadf 2026-12-18]
 	Updated security/openbao to 2.7.4 [bsiegert 2026-12-18]
+	Updated chat/matrix-synapse to 1.167.1 [gdt 2026-12-18]
