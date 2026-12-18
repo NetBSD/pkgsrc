@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.24 2026/10/19 12:09:24 adam Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/18 09:01:08 adam Exp $
 
-DISTNAME=	cftime-1.6.6.1
+DISTNAME=	cftime-1.6.7
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	time python
 MASTER_SITES=	${MASTER_SITE_PYPI:=c/cftime/}

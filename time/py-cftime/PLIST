@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2025/10/20 11:19:31 adam Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/18 09:01:08 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -8,8 +8,10 @@ ${PYSITELIB}/cftime/__init__.py
 ${PYSITELIB}/cftime/__init__.pyc
 ${PYSITELIB}/cftime/__init__.pyo
 ${PYSITELIB}/cftime/_cftime.c
+${PYSITELIB}/cftime/_cftime.pyi
 ${PYSITELIB}/cftime/_cftime.pyx
 ${PYSITELIB}/cftime/_cftime.so
 ${PYSITELIB}/cftime/_strptime.py
 ${PYSITELIB}/cftime/_strptime.pyc
 ${PYSITELIB}/cftime/_strptime.pyo
+${PYSITELIB}/cftime/py.typed

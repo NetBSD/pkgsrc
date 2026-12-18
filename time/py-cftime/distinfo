@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2026/10/19 12:09:24 adam Exp $
+$NetBSD: distinfo,v 1.12 2026/12/18 09:01:08 adam Exp $
 
-BLAKE2s (cftime-1.6.6.1.tar.gz) = a0f025a715a3a70dac827ee875be1fd9facea39c24eba0605cce995d52b613bd
-SHA512 (cftime-1.6.6.1.tar.gz) = 9ccc6d29ce46b5e4f11612805b77f6363e33e36c3b06c13c4a1dc6cbbd3fa55cfa9f915bf6dc6c5724661ededa05c342b465368b4dc6cd43c419c6d1284c6447
-Size (cftime-1.6.6.1.tar.gz) = 381552 bytes
+BLAKE2s (cftime-1.6.7.tar.gz) = 67964cdf05263f1f5282049127f173e85bce3118d5f3f17674f117c1fdecb3e3
+SHA512 (cftime-1.6.7.tar.gz) = 88313a5d0ce235bd3a53c7d41da15a6a6b2a36d519da697b051a249470014c13b6059f8b8145f51eff5164e16531ab34361edccf0eefab5da4a485641b108dbd
+Size (cftime-1.6.7.tar.gz) = 408479 bytes
