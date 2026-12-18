@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.1 2026/11/30 13:13:20 leot Exp $
+# $NetBSD: go-modules.mk,v 1.2 2026/12/18 10:00:55 leot Exp $
 
 GO_MODULE_FILES+=	cel.dev/expr/@v/v0.25.2.mod
 GO_MODULE_FILES+=	cel.dev/expr/@v/v0.25.2.zip
@@ -273,8 +273,6 @@ GO_MODULE_FILES+=	github.com/hashicorp/errwrap/@v/v1.1.0.zip
 GO_MODULE_FILES+=	github.com/hashicorp/go-cleanhttp/@v/v0.5.0.mod
 GO_MODULE_FILES+=	github.com/hashicorp/go-cleanhttp/@v/v0.5.2.mod
 GO_MODULE_FILES+=	github.com/hashicorp/go-cleanhttp/@v/v0.5.2.zip
-GO_MODULE_FILES+=	github.com/hashicorp/go-getter/@v/v1.8.8.mod
-GO_MODULE_FILES+=	github.com/hashicorp/go-getter/@v/v1.8.8.zip
 GO_MODULE_FILES+=	github.com/hashicorp/go-hclog/@v/v1.6.3.mod
 GO_MODULE_FILES+=	github.com/hashicorp/go-hclog/@v/v1.6.3.zip
 GO_MODULE_FILES+=	github.com/hashicorp/go-immutable-radix/@v/v1.0.0.mod

@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.2 2026/12/02 09:02:26 adam Exp $
+$NetBSD: distinfo,v 1.3 2026/12/18 10:00:55 leot Exp $
 
 BLAKE2s (cel.dev_expr_@v_v0.25.2.mod) = c36f332c45cf24a4dd4d1a4c6ff42cd78732769e87b139ce56cd3f7c66ff685e
 SHA512 (cel.dev_expr_@v_v0.25.2.mod) = 67aecc4be51ad90133564333b4619f3195b522bcc4cec478fe37fcb7eef22a7efbfdbae97bfccd9ef1c45828116977a56a53451a037fd1ada3faa906278f4842
@@ -819,12 +819,6 @@ Size (github.com_hashicorp_go-cleanhttp_@v_v0.5.2.mod) = 50 bytes
 BLAKE2s (github.com_hashicorp_go-cleanhttp_@v_v0.5.2.zip) = 388595a91069dac0cf7a8d02d7378fb21087403fbcd1df192d3675be0d688ff2
 SHA512 (github.com_hashicorp_go-cleanhttp_@v_v0.5.2.zip) = ba650d9cf967a21d4bf20c3db36d4f0560330ea3c3642f961e1bec4ae7472c3d07d9c31384bb1d64768cff8c34c9c9987a8725fdd920b6ee8f43d05ffaf13032
 Size (github.com_hashicorp_go-cleanhttp_@v_v0.5.2.zip) = 9586 bytes
-BLAKE2s (github.com_hashicorp_go-getter_@v_v1.8.8.mod) = 9a4c88a7cb003ea4877d184227b8495fb485c94e128a22fd7e9b13c9eb93eaa8
-SHA512 (github.com_hashicorp_go-getter_@v_v1.8.8.mod) = 4ca98c98369a6e48c95f87260de121b379f06be0bf0e27f37578d131f8614f3546d882afd885912d131d9db2d98c5ded5a826f0f5f82b062824c7024d973c4c4
-Size (github.com_hashicorp_go-getter_@v_v1.8.8.mod) = 4288 bytes
-BLAKE2s (github.com_hashicorp_go-getter_@v_v1.8.8.zip) = e616bf666662ef6d84368ee52855e5c364d16702442b64fad899c2272013fc63
-SHA512 (github.com_hashicorp_go-getter_@v_v1.8.8.zip) = ba09a04be94de2d53f02f60f4b75ec47ef95a21186fe60ed57b351a10456265a54211155b14bf3d903a302c932a384f6430b25f359373740001b0213ee30e3a6
-Size (github.com_hashicorp_go-getter_@v_v1.8.8.zip) = 203289 bytes
 BLAKE2s (github.com_hashicorp_go-hclog_@v_v1.6.3.mod) = 61fdd557f27ceae3c4a575092f7afe70a3a3f099cd4b27185b0304c493fbee23
 SHA512 (github.com_hashicorp_go-hclog_@v_v1.6.3.mod) = d666c3470ae72dd3708efbff1b72e9c7b696a17005da12c99b103ac400586f1c9922bf0dcf49b3d9af5996558cab44fb1b3d6b6e3eade1be2652d865fcc404aa
 Size (github.com_hashicorp_go-hclog_@v_v1.6.3.mod) = 314 bytes
@@ -2220,9 +2214,9 @@ Size (k8s.io_utils_@v_v0.0.0-20260707023825-cf1189d6abe3.mod) = 153 bytes
 BLAKE2s (k8s.io_utils_@v_v0.0.0-20260707023825-cf1189d6abe3.zip) = 63a953b8f5da7845262bf126050fe39f52a31226a02f9e077629bcd338f95d6c
 SHA512 (k8s.io_utils_@v_v0.0.0-20260707023825-cf1189d6abe3.zip) = 82ac8caf29efeb40e9166807dbcb6fa173294cf11c3c42b0cbfc6b32a3b8a8e9e5dec7000d28af9c2fe25f99afa2a2e7ff4d2d5d1d471ae7806173a56d75bef4
 Size (k8s.io_utils_@v_v0.0.0-20260707023825-cf1189d6abe3.zip) = 243317 bytes
-BLAKE2s (opentofu-1.13.11.tar.gz) = e0849e837587e2b68ae4cfd2c282c67ad22ecee600e2158d07230afa6c325c47
-SHA512 (opentofu-1.13.11.tar.gz) = 817050ec5f0efd66fb8248724dd53597d41a9895208c679e7eb7268fbfe1e19d0057dd0e0dc9f4b31e40f72c44d736a862f45ed1ae43c6622f02263cda074454
-Size (opentofu-1.13.11.tar.gz) = 5299419 bytes
+BLAKE2s (opentofu-1.13.12.tar.gz) = 8cae2e713a94831eb6c08bcb4490de0b4bf6a660cc65d4083d5f9001cbbc5a75
+SHA512 (opentofu-1.13.12.tar.gz) = 155a74c4e857024d77dfe5079041797612a208220d00756b6495df7a4e0350f3f78b8d1650ae1a4bc4f6dc5a54a92a032b3f4e215759fb4cac1a7272faf20031
+Size (opentofu-1.13.12.tar.gz) = 5363289 bytes
 BLAKE2s (oras.land_oras-go_v2_@v_v2.6.2.mod) = a05bfd763d6c7ca942fc709e0141598ac04a6eccf4d34dd82d106328e271ff90
 SHA512 (oras.land_oras-go_v2_@v_v2.6.2.mod) = a85719df83900da4e36c742e993ecdc89841f383d0bdf641ca9ea7e016dee97134abdae4a2870aeb235edf76cc72571f41081392a5702405a6695abbf70825a4
 Size (oras.land_oras-go_v2_@v_v2.6.2.mod) = 168 bytes
