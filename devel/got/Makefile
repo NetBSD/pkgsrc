@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.31 2026/11/28 14:31:58 vins Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/18 18:07:36 vins Exp $
 
-DISTNAME=	got-portable-0.131
+DISTNAME=	got-portable-0.133
 PKGNAME=	${DISTNAME:S/-portable//}
 CATEGORIES=	devel
 MASTER_SITES=	https://gameoftrees.org/releases/portable/
@@ -17,10 +17,8 @@ PREV_PKGPATH=	devel/got-portable
 BUILD_DEFS+=	VARBASE
 
 USE_TOOLS+=	pkg-config yacc ksh:test perl:test
+USE_TOOLS+=	autoconf automake autoreconf
 USE_CURSES=	halfdelay resize_term wgetnstr wide
-FAKE_NCURSES=	yes
-
-CPPFLAGS+=	-DOPENSSL_API_COMPAT=0x10100000	# HMAC_CTX_new()
 
 PKG_GROUPS=		_gotd
 PKG_USERS=		_gotd:_gotd
@@ -82,6 +80,9 @@ MESSAGE_SUBST+=		DOCDIR=${DOCDIR:Q}
 post-extract:
 	${RUN}cp ${FILESDIR}/README.pkgsrc ${WRKSRC}
 
+pre-configure:
+	set -e; cd ${WRKSRC} && autoreconf -fiv
+
 .if ${OPSYS} == "Linux"
 post-patch:
 # Avoid clash with libmd's own __SHA2_H__ implementation.
@@ -100,24 +101,11 @@ post-install:
 .  include "../../devel/libbsd/buildlink3.mk"
 .endif
 
-# hack for (gnu)panelw
-.include "../../mk/curses.buildlink3.mk"
-
-SUBST_CLASSES+=		ncursesw
-SUBST_STAGE.ncursesw=	pre-configure
-SUBST_MESSAGE.ncursesw=	Do not check for ncursesw
-SUBST_FILES.ncursesw=	configure
-.if ${CURSES_TYPE:M*ncurses*}
-SUBST_SED.ncursesw+=	-e "s:gnupanelw:gnupanel:g"
-.else
-SUBST_SED.ncursesw+=	-e "s:gnupanelw:panel:g"
-.endif
-SUBST_SED.ncursesw+=	-e "s:panelw:panel:g"
-
 # tog(1) uses POSIX threads
 .include "../../mk/pthread.buildlink3.mk"
 PTHREAD_OPTS+=			require
 
+.include "../../mk/curses.buildlink3.mk"
 .include "../../devel/libevent/buildlink3.mk"
 .include "../../devel/libuuid/buildlink3.mk"
 .include "../../devel/zlib/buildlink3.mk"

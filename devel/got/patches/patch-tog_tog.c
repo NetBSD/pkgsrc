@@ -1,7 +1,6 @@
-$NetBSD: patch-tog_tog.c,v 1.3 2026/04/17 19:14:28 vins Exp $
+$NetBSD: patch-tog_tog.c,v 1.4 2026/12/18 18:07:36 vins Exp $
 
-The userptr for panels is of type (char*), so add appropriate
-type casts.
+NetBSD's panel library uses char * for panel user data.
 
 --- tog/tog.c.orig	2026-04-17 18:18:57.654265899 +0000
 +++ tog/tog.c
@@ -10,7 +9,7 @@ type casts.
  	view->panel = new_panel(view->window);
  	if (view->panel == NULL ||
 -	    set_panel_userptr(view->panel, view) != OK) {
-+	    set_panel_userptr(view->panel, (char*)view) != OK) {
++	    set_panel_userptr(view->panel, (char *)view) != OK) {
  		view_close(view);
  		return NULL;
  	}
