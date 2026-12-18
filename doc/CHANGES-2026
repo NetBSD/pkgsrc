@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9212 2026/12/18 09:53:48 leot Exp $
+$NetBSD: CHANGES-2026,v 1.9213 2026/12/18 10:01:02 leot Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13607,3 +13607,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/atf to 0.27.1 [adam 2026-12-18]
 	Updated devel/kyua to 0.16.0 [adam 2026-12-18]
 	Updated net/opentofu112 to 1.12.14 [leot 2026-12-18]
+	Updated net/opentofu113 to 1.13.12 [leot 2026-12-18]
