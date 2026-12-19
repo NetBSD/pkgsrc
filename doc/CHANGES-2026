@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9229 2026/12/19 11:52:35 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9230 2026/12/19 12:12:44 bouyer Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13625,4 +13625,9 @@ Changes to the packages collection and infrastructure in 2026:
 	Removed devel/golint [bsiegert 2026-12-18]
 	Added lang/rocq version 9.3.1 [alnsn 2026-12-18]
 	mk/bsd.pkg.mk: started freeze for pkgsrc-2026Q4 branch [maya 2026-12-19]
+	Updated sysutils/xenkernel420 to 20261218 [bouyer 2026-12-19]
+	Updated sysutils/xentools420 to 20261218 [bouyer 2026-12-19]
+	Updated sysutils/xenstoretools to 20261218 [bouyer 2026-12-19]
+	Updated sysutils/xenkernel418 to 20261218 [bouyer 2026-12-19]
+	Updated sysutils/xentools418 to 20261218 [bouyer 2026-12-19]
 	Updated meta-pkgs/bulk-test-go to 20261219 [wiz 2026-12-19]
