@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/10/13 19:10:27 bsiegert Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/19 11:52:26 wiz Exp $
 
-DISTNAME=	bulk-test-go-20261013
+DISTNAME=	bulk-test-go-20261219
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
 DISTFILES=	# empty
@@ -57,7 +57,6 @@ DEPENDS+=	go-tcr-[0-9]*:../../devel/go-tcr
 DEPENDS+=	go-tools-[0-9]*:../../devel/go-tools
 DEPENDS+=	golangci-lint-[0-9]*:../../devel/golangci-lint
 DEPENDS+=	golds-[0-9]*:../../devel/golds
-DEPENDS+=	golint-[0-9]*:../../devel/golint
 DEPENDS+=	gomodifytags-[0-9]*:../../devel/gomodifytags
 DEPENDS+=	gopls-[0-9]*:../../devel/gopls
 DEPENDS+=	goredo-[0-9]*:../../devel/goredo
