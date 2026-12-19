@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.1 2026/12/18 21:41:27 alnsn Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/19 00:05:57 alnsn Exp $
 
-DISTNAME=	rocq-9.3.1
+DISTNAME=	rocq-${ROCQ_VERSION}
 CATEGORIES=	lang math
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rocq-prover/}
 GITHUB_TAG=	V${PKGVERSION_NOREV:S/_/+/}
@@ -9,6 +9,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://rocq-prover.org/
 COMMENT=	Theorem prover which extracts programs from proofs
 LICENSE=	gnu-lgpl-v2.1
+
+.include "../../lang/rocq/version.mk"
 
 CONFLICTS+=	coq-[0-9]*
 
