@@ -1,10 +1,10 @@
-# $NetBSD: version.mk,v 1.14 2026/12/05 18:08:09 bouyer Exp $
+# $NetBSD: version.mk,v 1.15 2026/12/19 11:55:47 bouyer Exp $
 #
 # Version number is used by xenkernel418, xentools418 
 
-VERSION=		20261204
-XEN_COMMIT=		850ca03df8fba5ac03441a5c03fe0cf1cabd8c67
-XEN_SHORTCOMMIT=	850ca03
+VERSION=		20261218
+XEN_COMMIT=		8ebd3d91128b58b049c8736f796ffec319c64f6c
+XEN_SHORTCOMMIT=	8ebd3d9
 
 DIST_SUBDIR=		xen418
 DISTNAME=		xen-${XEN_COMMIT}

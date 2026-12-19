@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.17 2026/12/05 18:08:09 bouyer Exp $
+$NetBSD: distinfo,v 1.18 2026/12/19 11:55:47 bouyer Exp $
 
 BLAKE2s (xen418/ipxe-1d1cf74a5e58811822bee4b3da3cff7282fcdfca.tar.gz) = 82256e7e5d45980590a6493e17a4e133ff63fa28f00aff1963db96371e702448
 SHA512 (xen418/ipxe-1d1cf74a5e58811822bee4b3da3cff7282fcdfca.tar.gz) = e1c11e37f53aab0cc6a3ceaace0b8417f07009b1f20ff8572320895fef24f1a796ade041094a024eb24c988b9bed404c556a1fdde809bba89fb49f0e0ff45a57
@@ -12,9 +12,9 @@ Size (xen418/qemu-xen-traditional-3d273dd.tar.gz) = 3733225 bytes
 BLAKE2s (xen418/seabios-1.16.2.tar.gz) = 5c61373b373fe039436fb73e6459ce48c1b18a11cd48df157ebffa3e91001cef
 SHA512 (xen418/seabios-1.16.2.tar.gz) = 4e6ede3cc614617e57f1a288e105e09d84aeaa47e53b03a20ba75124a4fac18f68ba0665c5661f7bfb75b57623866e2d0faf6da8270890b4da2cf7e0e8d1f534
 Size (xen418/seabios-1.16.2.tar.gz) = 635922 bytes
-BLAKE2s (xen418/xen-850ca03df8fba5ac03441a5c03fe0cf1cabd8c67.tar.gz) = 3f976c107a8c8ccf24dcf52fea36247b203a516a4fe64feb4dbfda669dd3bebc
-SHA512 (xen418/xen-850ca03df8fba5ac03441a5c03fe0cf1cabd8c67.tar.gz) = 6a25641f2103e69c09dd25c3706036681169130cda5cfc830cba6ceafc10d9488fc0767fa4076fdaac31a6b1e7cfb54ec5346ffaf65a002e6e97e36df5a83a00
-Size (xen418/xen-850ca03df8fba5ac03441a5c03fe0cf1cabd8c67.tar.gz) = 6872040 bytes
+BLAKE2s (xen418/xen-8ebd3d91128b58b049c8736f796ffec319c64f6c.tar.gz) = 854c846d448abc6be123055cf4d7108e6173cf1049ac877c48021cdc985f8ced
+SHA512 (xen418/xen-8ebd3d91128b58b049c8736f796ffec319c64f6c.tar.gz) = 2a47f57fc3d0aed5b336dc4a74a466b7ded3e237b695b3fae8300954940e23815cb016b65a87ab1f05ae57d12510541794c094a756a5eb51f0417bfe08228f88
+Size (xen418/xen-8ebd3d91128b58b049c8736f796ffec319c64f6c.tar.gz) = 6873926 bytes
 SHA1 (patch-.._seabios-rel-1.16.2_src_string.c) = a8861860e63fb38dee3ebca1fce7f470ec7ff000
 SHA1 (patch-Config.mk) = f2c5d83d4738db706e980fbbd0ae889477d87c7d
 SHA1 (patch-configure) = d52bd51ae234ffd0796b0d3c2453e5e5931c9b63

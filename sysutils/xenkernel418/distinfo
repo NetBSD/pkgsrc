@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.17 2026/12/05 18:08:09 bouyer Exp $
+$NetBSD: distinfo,v 1.18 2026/12/19 11:55:47 bouyer Exp $
 
-BLAKE2s (xen418/xen-850ca03df8fba5ac03441a5c03fe0cf1cabd8c67.tar.gz) = 3f976c107a8c8ccf24dcf52fea36247b203a516a4fe64feb4dbfda669dd3bebc
-SHA512 (xen418/xen-850ca03df8fba5ac03441a5c03fe0cf1cabd8c67.tar.gz) = 6a25641f2103e69c09dd25c3706036681169130cda5cfc830cba6ceafc10d9488fc0767fa4076fdaac31a6b1e7cfb54ec5346ffaf65a002e6e97e36df5a83a00
-Size (xen418/xen-850ca03df8fba5ac03441a5c03fe0cf1cabd8c67.tar.gz) = 6872040 bytes
+BLAKE2s (xen418/xen-8ebd3d91128b58b049c8736f796ffec319c64f6c.tar.gz) = 854c846d448abc6be123055cf4d7108e6173cf1049ac877c48021cdc985f8ced
+SHA512 (xen418/xen-8ebd3d91128b58b049c8736f796ffec319c64f6c.tar.gz) = 2a47f57fc3d0aed5b336dc4a74a466b7ded3e237b695b3fae8300954940e23815cb016b65a87ab1f05ae57d12510541794c094a756a5eb51f0417bfe08228f88
+Size (xen418/xen-8ebd3d91128b58b049c8736f796ffec319c64f6c.tar.gz) = 6873926 bytes
 SHA1 (patch-Config.mk) = 9372a09efd05c9fbdbc06f8121e411fcb7c7ba65
 SHA1 (patch-xen_Makefile) = 0c400e8054e907ce44faf2be955e0c2d63b768ed
 SHA1 (patch-xen_arch_x86_Makefile) = f05a5879518005417a9cdb69488d136f207a7ab1
