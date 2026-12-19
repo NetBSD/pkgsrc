@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.68 2026/12/09 08:36:24 bsiegert Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/19 20:44:14 drixter Exp $
 
-DISTNAME=	dnscontrol-5.12.0
-PKGREVISION=	1
+DISTNAME=	dnscontrol-5.13.0
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=StackExchange/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
