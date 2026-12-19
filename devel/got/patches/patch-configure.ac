@@ -1,167 +1,50 @@
-$NetBSD: patch-configure.ac,v 1.3 2026/12/18 21:13:21 vins Exp $
+$NetBSD: patch-configure.ac,v 1.4 2026/12/19 18:30:10 vins Exp $
 
-Prefer the native curses and panel libraries on NetBSD.
+Use native curses and panel libraries on NetBSD.
 
 --- configure.ac.orig	2026-12-17 14:58:48.000000000 +0000
 +++ configure.ac
-@@ -806,36 +806,43 @@ AC_LINK_IFELSE([AC_LANG_SOURCE(
+@@ -806,6 +806,35 @@ AC_LINK_IFELSE([AC_LANG_SOURCE(
  	[AC_MSG_RESULT(no)]
  )
  
--PKG_CHECK_MODULES(
--	LIBPANELW,
--	panelw,
--	LIBPANELW_LIBS="$LIBPANELW_LIBS"
--	found_panel=yes,
--	found_panel=no
--)
-+found_curses=no
++# Prefer NetBSD's native wide-character curses and panel libraries.
 +found_native_curses=no
-+found_panel=no
-+
 +if test "$PLATFORM" = "netbsd"; then
 +	save_LIBS="$LIBS"
-+	AC_CHECK_LIB(curses, ungetch, [
-+		AC_CHECK_LIB(panel, update_panels, [
-+			found_curses=yes
-+			found_native_curses=yes
-+			found_panel=yes
-+			libncurses_LIBS="-lpanel -lcurses"
-+		], [], [-lcurses])
-+	])
++	LIBS="-lpanel -lcurses $LIBS"
++	AC_MSG_CHECKING([for native curses and panel])
++	AC_LINK_IFELSE([AC_LANG_PROGRAM([
++		#include <wchar.h>
++		#include <curses.h>
++		#include <panel.h>
++	], [
++		WINDOW *window = initscr();
++		PANEL *panel = new_panel(window);
++		waddwstr(window, L"test");
++		update_panels();
++		del_panel(panel);
++		endwin();
++	])], [found_native_curses=yes])
++	AC_MSG_RESULT([$found_native_curses])
 +	LIBS="$save_LIBS"
 +fi
- 
- if test "x$found_panel" = "xno"; then
--PKG_CHECK_MODULES(
--	LIBPANELW,
--	gnupanelw,
--	[
-+	PKG_CHECK_MODULES(
-+		LIBPANELW,
-+		gnupanel,
- 		LIBPANELW_LIBS="$LIBPANELW_LIBS"
--		found_panel=yes
--	],
--	found_panel=no
--)
-+		found_panel=yes,
-+		found_panel=no
-+	)
- fi
- 
- if test "x$found_panel" = "xno"; then
--PKG_CHECK_MODULES(
--	LIBPANELW,
--	panel,
--	[
--		LIBPANELW_LIBS="$LIBPANELW_LIBS"
--		found_panel=yes
--	],
--	found_panel=no
--)
-+	PKG_CHECK_MODULES(
-+		LIBPANELW,
-+		panel,
-+		[
-+			LIBPANELW_LIBS="$LIBPANELW_LIBS"
-+			found_panel=yes
-+		],
-+		found_panel=no
-+	)
- fi
- 
- if test "x$found_panel" = "xno"; then
-@@ -843,52 +850,63 @@ if test "x$found_panel" = "xno"; then
- 		AC_MSG_ERROR([ "*** panelw not found for ncurses. ***"]),
- 		[-lncurses]
- 	)
-+fi
- 
-+if test "x$found_curses" = "xno"; then
-+	PKG_CHECK_MODULES(
-+		LIBNCURSES,
-+		ncursesw,
-+		found_ncurses=yes,
-+		found_ncurses=no
-+	)
- fi
- 
--PKG_CHECK_MODULES(
--	LIBNCURSES,
--	ncursesw,
--	found_ncurses=yes,
--	found_ncurses=no
--)
- if test "x$found_ncurses" = xyes; then
- 	libncurses_CFLAGS="$LIBNCURSES_CFLAGS $LIBTINFO_CFLAGS $LIBPANELW_CFLAGS"
- 	libncurses_LIBS="$LIBNCURSES_LIBS $LIBTINFO_LIBS $LIBPANELW_LIBS"
- 	AC_SUBST(libncurses_CFLAGS)
- 	AC_SUBST(libncurses_LIBS)
- else
--	AC_SEARCH_LIBS(
--		setupterm,
--		found_ncurses=yes,
--		found_ncurses=no
--	)
--	if test "x$found_ncurses" = xyes; then
--		AC_CHECK_HEADER(
--			ncurses.h,
--			libncurses_CFLAGS="$LIBPANELW_CFLAGS $LIBPANEL_CFLAGS"
--			libncurses_LIBS="$LIBPANELW_LIBS -lncursesw"
--			AC_SUBST(libncurses_CFLAGS)
--			AC_SUBST(libncurses_LIBS)
-+	if test "x$found_native_curses" = "xno"; then
-+		AC_SEARCH_LIBS(
-+			setupterm,
-+			found_ncurses=yes,
-+			found_ncurses=no
- 		)
-+		if test "x$found_ncurses" = xyes; then
-+			AC_CHECK_HEADER(
-+				ncurses.h,
-+				libncurses_CFLAGS="$LIBPANELW_CFLAGS $LIBPANEL_CFLAGS"
-+				libncurses_LIBS="$LIBPANELW_LIBS -lncursesw"
-+				AC_SUBST(libncurses_CFLAGS)
-+				AC_SUBST(libncurses_LIBS)
-+			)
-+		fi
++
++if test "x$found_native_curses" = "xyes"; then
++	libncurses_CFLAGS=""
++	libncurses_LIBS="-lpanel -lcurses"
++	AC_SUBST(libncurses_CFLAGS)
++	AC_SUBST(libncurses_LIBS)
++	AC_DEFINE([HAVE_CURSES_H], [1], [Curses_h])
++else
+ PKG_CHECK_MODULES(
+ 	LIBPANELW,
+ 	panelw,
+@@ -896,6 +925,7 @@ else
+ 		AC_MSG_ERROR("curses not found")
  	fi
  fi
-+
- if test "x$found_ncurses" = xyes; then
- 	AC_DEFINE([HAVE_NCURSES_H], [1], [NCurses])
- else
- 	# No ncurses, try curses.
--	AC_CHECK_FUNC(
--		setupterm,
--		found_curses=yes,
--		found_curses=no
--	)
--	AC_CHECK_HEADER(
--		curses.h,
--		found_curses=yes,
--		found_curses=no)
-+	if test "x$found_native_curses" = "xno"; then
-+		AC_CHECK_FUNC(
-+			setupterm,
-+			found_curses=yes,
-+			found_curses=no
-+		)
-+		AC_CHECK_HEADER(
-+			curses.h,
-+			found_curses=yes,
-+			found_curses=no
-+		)
-+	fi
-+
- 	if test "x$found_curses" = xyes; then
--		libncurses_CFLAGS="$LIBPANELW_CFLAGS $LIBPANEL_CFLAGS"
--		libncurses_LIBS="$LIBPANELW_LIBS -lncursesw -lpanelw"
-+		if test "x$found_native_curses" = "xno"; then
-+			libncurses_CFLAGS="$LIBPANELW_CFLAGS $LIBPANEL_CFLAGS"
-+			libncurses_LIBS="$LIBPANELW_LIBS -lncursesw -lpanelw"
-+		fi
- 		AC_SUBST(libncurses_CFLAGS)
- 		AC_SUBST(libncurses_LIBS)
- 		AC_DEFINE([HAVE_CURSES_H], [1], [Curses_h])
++fi
+ 
+ # Save our CFLAGS/CPPFLAGS/LDFLAGS for the Makefile and restore the old user
+ # variables.
