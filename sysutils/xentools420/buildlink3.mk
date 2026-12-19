@@ -1,14 +1,14 @@
-# $NetBSD: buildlink3.mk,v 1.1 2025/08/22 09:00:12 bouyer Exp $
+# $NetBSD: buildlink3.mk,v 1.2 2026/12/19 15:25:53 bouyer Exp $
 
-BUILDLINK_TREE+=	xentools415
+BUILDLINK_TREE+=	xentools420
 
-.if !defined(XENTOOLS415_BUILDLINK3_MK)
-XENTOOLS415_BUILDLINK3_MK:=
+.if !defined(XENTOOLS420_BUILDLINK3_MK)
+XENTOOLS420_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.xentools415+=	xentools415>=4.15.2nb3
-BUILDLINK_ABI_DEPENDS.xentools415?=	xentools415>=4.15.4nb1
-BUILDLINK_PKGSRCDIR.xentools415?=	../../sysutils/xentools415
+BUILDLINK_API_DEPENDS.xentools420+=	xentools420>=20261218
+BUILDLINK_ABI_DEPENDS.xentools420?=	xentools420>=20261218
+BUILDLINK_PKGSRCDIR.xentools420?=	../../sysutils/xentools420
 
-.endif	# XENTOOLS415_BUILDLINK3_MK
+.endif	# XENTOOLS420_BUILDLINK3_MK
 
-BUILDLINK_TREE+=	-xentools415
+BUILDLINK_TREE+=	-xentools420
