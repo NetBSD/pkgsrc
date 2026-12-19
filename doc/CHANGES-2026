@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9230 2026/12/19 12:12:44 bouyer Exp $
+$NetBSD: CHANGES-2026,v 1.9231 2026/12/19 14:37:32 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13631,3 +13631,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/xenkernel418 to 20261218 [bouyer 2026-12-19]
 	Updated sysutils/xentools418 to 20261218 [bouyer 2026-12-19]
 	Updated meta-pkgs/bulk-test-go to 20261219 [wiz 2026-12-19]
+	Updated security/p5-Net-SSLeay to 2.00 [wiz 2026-12-19]
