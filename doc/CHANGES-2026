@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9228 2026/12/19 02:45:19 maya Exp $
+$NetBSD: CHANGES-2026,v 1.9229 2026/12/19 11:52:35 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13625,3 +13625,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Removed devel/golint [bsiegert 2026-12-18]
 	Added lang/rocq version 9.3.1 [alnsn 2026-12-18]
 	mk/bsd.pkg.mk: started freeze for pkgsrc-2026Q4 branch [maya 2026-12-19]
+	Updated meta-pkgs/bulk-test-go to 20261219 [wiz 2026-12-19]
