@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9235 2026/12/20 14:04:18 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9236 2026/12/20 14:04:34 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13636,3 +13636,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/dnscontrol to 5.13.0 [drixter 2026-12-19]
 	Updated mail/mutt to 2.5.0 [tron 2026-12-20]
 	Updated www/resterm to 1.19.0 [drixter 2026-12-20]
+	Updated devel/ruby-railties72 to 7.2.4nb1 [taca 2026-12-20]
