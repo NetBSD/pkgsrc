@@ -1,0 +1,53 @@
+$NetBSD: patch-src_util_Makefile,v 1.1 2026/12/20 14:31:49 taca Exp $
+
+Pass proper LDFLAGS.
+
+--- src/util/Makefile.orig	1996-12-16 08:27:35.000000000 +0000
++++ src/util/Makefile
+@@ -41,28 +41,28 @@ $(XDIR)/cracker:        cracker.c $(XLIB
+ 
+ $(XDIR)/stdlib-cracker: cracker.c $(XLIB)
+ 	$(CC) $(CFLAGS) -c elcid.c
+-	$(CC) $(CFLAGS) -o $(XDIR)/cracker cracker.c elcid.o $(XLIB)
++	$(CC) $(CFLAGS) -o $(XDIR)/cracker $(LDFLAGS) cracker.c elcid.o $(XLIB)
+ 	date > $@
+ 
+ $(XDIR)/libdes-cracker: cracker.c $(XLIB)
+ 	$(CC) $(CFLAGS) -c elcid.c
+-	$(CC) $(CFLAGS) -o $(XDIR)/cracker cracker.c elcid.o $(XLIB) ../libdes/libdes.a
++	$(CC) $(CFLAGS) -o $(XDIR)/cracker $(LDFLAGS) cracker.c elcid.o $(XLIB) ../libdes/libdes.a
+ 	date > $@
+ 
+ $(XDIR)/ufc-cracker: cracker.c $(XLIB)
+ 	$(CC) $(CFLAGS) -DINITDES -DFCRYPT -c elcid.c
+-	$(CC) $(CFLAGS) -o $(XDIR)/cracker cracker.c elcid.o $(XLIB) ../ufc-crypt/libufc.a
++	$(CC) $(CFLAGS) -o $(XDIR)/cracker $(LDFLAGS) cracker.c elcid.o $(XLIB) ../ufc-crypt/libufc.a
+ 	date > $@
+ 
+ $(XDIR)/gnu-cracker: cracker.c $(XLIB)
+ 	$(CC) $(CFLAGS) -c elcid.c
+-	$(CC) $(CFLAGS) -o $(XDIR)/cracker cracker.c elcid.o $(XLIB) ../crypt/libufc.a
++	$(CC) $(CFLAGS) -o $(XDIR)/cracker $(LDFLAGS) cracker.c elcid.o $(XLIB) ../crypt/libufc.a
+ 	date > $@
+ 
+ #------------------------------------------------------------------
+ 
+ $(XDIR)/dawg: dawg.c $(XLIB)
+-	$(CC) $(CFLAGS) -o $(XDIR)/dawg dawg.c $(XLIB)
++	$(CC) $(CFLAGS) -o $(XDIR)/dawg $(LDFLAGS) dawg.c $(XLIB)
+ 	rm -f $(XDIR)/xdawg
+ 	ln $(XDIR)/dawg $(XDIR)/xdawg
+ 
+@@ -70,10 +70,10 @@ $(XDIR)/dawg: dawg.c $(XLIB)
+ 
+ # don't you just love dependency graphs?
+ $(XDIR)/dictfilt: dictfilt.c $(XLIB) $(XDIR)/cracker
+-	$(CC) $(CFLAGS) -o $(XDIR)/dictfilt dictfilt.c elcid.o $(XLIB)
++	$(CC) $(CFLAGS) -o $(XDIR)/dictfilt $(LDFLAGS) dictfilt.c elcid.o $(XLIB)
+ 
+ #------------------------------------------------------------------
+ 
+ $(XDIR)/kickdict: kickdict.c $(XLIB)
+-	$(CC) $(CFLAGS) -o $(XDIR)/kickdict kickdict.c $(XLIB)
++	$(CC) $(CFLAGS) -o $(XDIR)/kickdict $(LDFLAGS) kickdict.c $(XLIB)
+ 
