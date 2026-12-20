@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.21 2021/10/26 11:06:48 nia Exp $
+$NetBSD: distinfo,v 1.22 2026/12/20 14:27:59 taca Exp $
 
 BLAKE2s (freerdist-0.94.tar.gz) = 45143d1c0cb695dae29268dac275468ba7e1da195dd0db3f11f5421a7e2c52a1
 SHA512 (freerdist-0.94.tar.gz) = 32243f4c7809c88686db8afbe9e372fdcd80cf9a7a9616e15556e9f46e2b7cd392b3f973947c1fbf4f096d8c09a5736a171f2b4c8dec0ad96e76ca1a42a0d980
@@ -7,7 +7,7 @@ SHA1 (patch-aa) = 9a63f74b3507d35d54a2590a5178896ffb193a54
 SHA1 (patch-ab) = 3cd2de9d584e8aaa0cf4258c66ba027ff767a367
 SHA1 (patch-ac) = 78df932333c8742139368abb5d12b910d34e222c
 SHA1 (patch-ad) = 89500d25dc2fb34c0295836f7ab18433218c85ea
-SHA1 (patch-ah) = 35bda080c8b816b1e76f643548679dacbc10d2af
+SHA1 (patch-ah) = 3da77ceb2f8b0be10845d3c8e321fd92d929d3e7
 SHA1 (patch-am) = 26655eccc7b2051f42dc57004161263777c80f8d
 SHA1 (patch-src_client.c) = e6f35b4cee32d1abcb3c3cae8905f1dc49db673b
 SHA1 (patch-src_setargs.c) = 8074c9277e43b144beb73f7bb8235d3f462be4af
