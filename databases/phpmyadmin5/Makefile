@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.6 2026/10/16 10:38:19 tm Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/20 13:57:42 taca Exp $
 
 DISTNAME=	phpMyAdmin-5.2.3-all-languages
 PKGNAME=	${PHP_PKG_PREFIX}-${DISTNAME:S/-all-languages//:tl}
@@ -22,6 +22,8 @@ DEPENDS+=	${PHP_PKG_PREFIX}-zip>=${PHP_BASE_VERS}:../../archivers/php-zip
 DEPENDS+=	${PHP_PKG_PREFIX}-mbstring>=${PHP_BASE_VERS}:../../converters/php-mbstring
 DEPENDS+=	${PHP_PKG_PREFIX}-gettext>=${PHP_BASE_VERS}:../../devel/php-gettext
 DEPENDS+=	${PHP_PKG_PREFIX}-gd>=${PHP_BASE_VERS}:../../graphics/php-gd
+
+PHP_REQUIRE_MODULE=	json
 
 PHP_VERSIONS_INCOMPATIBLE=	56
 
@@ -84,5 +86,5 @@ do-install:
 			${DESTDIR}${PREFIX}/share/doc/phpmyadmin
 	${INSTALL_DATA} ${WRKDIR}/phpmyadmin.conf ${DESTDIR}${EXDIR}/apache.conf
 
-.include "../../lang/php/json.mk"
+.include "../../lang/php/compat.mk"
 .include "../../mk/bsd.pkg.mk"
