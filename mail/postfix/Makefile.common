@@ -1,8 +1,8 @@
-# $NetBSD: Makefile.common,v 1.69 2026/09/08 14:17:30 taca Exp $
+# $NetBSD: Makefile.common,v 1.70 2026/12/20 14:20:39 taca Exp $
 # used by mail/postfix/Makefile
 # used by mail/postfix/Makefile.module
 
-DISTNAME=	postfix-3.11.7
+DISTNAME=	postfix-3.11.8
 CATEGORIES=	mail
 MASTER_SITES=	https://ftp.fu-berlin.de/unix/mail/postfix/official/
 MASTER_SITES+=	https://ghostarchive.org/postfix/postfix-release/official/

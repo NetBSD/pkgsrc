@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.49 2026/11/11 11:54:26 wiz Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/20 14:20:39 taca Exp $
 
 COMMENT=		Postfix SMTP server SQLite backend module
-PKGREVISION=		1
 
 POSTFIX_LIB=		sqlite
 POSTFIX_LIBDIR=		src/global

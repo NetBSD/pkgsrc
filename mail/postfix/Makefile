@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.359 2026/11/11 11:54:26 wiz Exp $
+# $NetBSD: Makefile,v 1.360 2026/12/20 14:20:39 taca Exp $
 
-PKGREVISION= 1
 .include "../../mail/postfix/Makefile.common"
 
 COMMENT=	Fast, easy to administer, and secure mail transfer agent
