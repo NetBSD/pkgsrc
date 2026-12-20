@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.16 2026/11/04 16:07:13 taca Exp $
+@comment $NetBSD: PLIST,v 1.17 2026/12/20 14:52:40 taca Exp $
 ${CC_DOCDIR}/README
 ${CC_WEBDIR}/LICENSE.TXT
 ${CC_WEBDIR}/application/bootstrap/app.php
@@ -9,13 +9,9 @@ ${CC_WEBDIR}/application/images/countries/.gitkeep
 ${CC_WEBDIR}/application/index.html
 ${CC_WEBDIR}/composer.json
 ${CC_WEBDIR}/composer.lock
-${CC_WEBDIR}/concrete/api/swagger/index.css
 ${CC_WEBDIR}/concrete/api/swagger/swagger-ui-bundle.js
-${CC_WEBDIR}/concrete/api/swagger/swagger-ui-es-bundle-core.js
-${CC_WEBDIR}/concrete/api/swagger/swagger-ui-es-bundle.js
 ${CC_WEBDIR}/concrete/api/swagger/swagger-ui-standalone-preset.js
 ${CC_WEBDIR}/concrete/api/swagger/swagger-ui.css
-${CC_WEBDIR}/concrete/api/swagger/swagger-ui.js
 ${CC_WEBDIR}/concrete/attributes/address/controller.php
 ${CC_WEBDIR}/concrete/attributes/address/country_state.js
 ${CC_WEBDIR}/concrete/attributes/address/form.php
@@ -7687,6 +7683,7 @@ ${CC_WEBDIR}/concrete/src/Block/BlockServiceProvider.php
 ${CC_WEBDIR}/concrete/src/Block/BlockType/BlockType.php
 ${CC_WEBDIR}/concrete/src/Block/BlockType/BlockTypeList.php
 ${CC_WEBDIR}/concrete/src/Block/BlockType/Set.php
+${CC_WEBDIR}/concrete/src/Block/BlockType/TemplateCatalog.php
 ${CC_WEBDIR}/concrete/src/Block/CacheSettings.php
 ${CC_WEBDIR}/concrete/src/Block/Command/AddAliasDefaultsBlockCommand.php
 ${CC_WEBDIR}/concrete/src/Block/Command/AddAliasDefaultsBlockCommandHandler.php
@@ -8156,6 +8153,7 @@ ${CC_WEBDIR}/concrete/src/Database/Configuration.php
 ${CC_WEBDIR}/concrete/src/Database/Connection/Connection.php
 ${CC_WEBDIR}/concrete/src/Database/Connection/ConnectionFactory.php
 ${CC_WEBDIR}/concrete/src/Database/Connection/PDOConnection.php
+${CC_WEBDIR}/concrete/src/Database/Connection/SanitizedPDOException.php
 ${CC_WEBDIR}/concrete/src/Database/Connection/Timezone.php
 ${CC_WEBDIR}/concrete/src/Database/DatabaseManager.php
 ${CC_WEBDIR}/concrete/src/Database/DatabaseManagerORM.php
@@ -8484,6 +8482,7 @@ ${CC_WEBDIR}/concrete/src/Error/Handling/ErrorRenderer/ConcreteErrorRenderer.php
 ${CC_WEBDIR}/concrete/src/Error/Handling/PhpErrors.php
 ${CC_WEBDIR}/concrete/src/Error/Provider/ErrorHandlingServiceProvider.php
 ${CC_WEBDIR}/concrete/src/Error/UserMessageException.php
+${CC_WEBDIR}/concrete/src/Error/UserMessageHttpException.php
 ${CC_WEBDIR}/concrete/src/Events/EventDispatcher.php
 ${CC_WEBDIR}/concrete/src/Events/EventsServiceProvider.php
 ${CC_WEBDIR}/concrete/src/Export/ExportServiceProvider.php
@@ -8783,6 +8782,7 @@ ${CC_WEBDIR}/concrete/src/File/Search/ColumnSet/Available.php
 ${CC_WEBDIR}/concrete/src/File/Search/ColumnSet/Column/DateModifiedColumn.php
 ${CC_WEBDIR}/concrete/src/File/Search/ColumnSet/Column/DownloadsColumn.php
 ${CC_WEBDIR}/concrete/src/File/Search/ColumnSet/Column/FileIDColumn.php
+${CC_WEBDIR}/concrete/src/File/Search/ColumnSet/Column/FileSetDisplayOrderColumn.php
 ${CC_WEBDIR}/concrete/src/File/Search/ColumnSet/Column/FileVersionDateAddedColumn.php
 ${CC_WEBDIR}/concrete/src/File/Search/ColumnSet/Column/FileVersionFilenameColumn.php
 ${CC_WEBDIR}/concrete/src/File/Search/ColumnSet/Column/NameColumn.php
@@ -8795,6 +8795,7 @@ ${CC_WEBDIR}/concrete/src/File/Search/Field/Field/DateAddedField.php
 ${CC_WEBDIR}/concrete/src/File/Search/Field/Field/ExtensionField.php
 ${CC_WEBDIR}/concrete/src/File/Search/Field/Field/FileSetField.php
 ${CC_WEBDIR}/concrete/src/File/Search/Field/Field/FolderField.php
+${CC_WEBDIR}/concrete/src/File/Search/Field/Field/NoFileSetField.php
 ${CC_WEBDIR}/concrete/src/File/Search/Field/Field/SizeField.php
 ${CC_WEBDIR}/concrete/src/File/Search/Field/Field/StorageLocationField.php
 ${CC_WEBDIR}/concrete/src/File/Search/Field/Field/TypeField.php
@@ -9249,6 +9250,7 @@ ${CC_WEBDIR}/concrete/src/Logging/Search/Field/Field/ChannelField.php
 ${CC_WEBDIR}/concrete/src/Logging/Search/Field/Field/DateField.php
 ${CC_WEBDIR}/concrete/src/Logging/Search/Field/Field/KeywordsField.php
 ${CC_WEBDIR}/concrete/src/Logging/Search/Field/Field/LevelField.php
+${CC_WEBDIR}/concrete/src/Logging/Search/Field/Field/UserField.php
 ${CC_WEBDIR}/concrete/src/Logging/Search/Field/Manager.php
 ${CC_WEBDIR}/concrete/src/Logging/Search/Menu/MenuFactory.php
 ${CC_WEBDIR}/concrete/src/Logging/Search/Result/Column.php
@@ -9295,6 +9297,7 @@ ${CC_WEBDIR}/concrete/src/Marketplace/Update/Command/UpdateRemoteDataCommandHand
 ${CC_WEBDIR}/concrete/src/Marketplace/Update/Inspector.php
 ${CC_WEBDIR}/concrete/src/Marketplace/Update/UpdatedField.php
 ${CC_WEBDIR}/concrete/src/Marketplace/Update/UpdatedFieldInterface.php
+${CC_WEBDIR}/concrete/src/Messenger/Command/ConsumeMessagesCommand.php
 ${CC_WEBDIR}/concrete/src/Messenger/HandlersLocator.php
 ${CC_WEBDIR}/concrete/src/Messenger/MessageBusAwareInterface.php
 ${CC_WEBDIR}/concrete/src/Messenger/MessageBusAwareTrait.php
@@ -10760,6 +10763,7 @@ ${CC_WEBDIR}/concrete/src/Updater/Migrations/Migrations/Version20260914000000.ph
 ${CC_WEBDIR}/concrete/src/Updater/Migrations/Migrations/Version20261007000000.php
 ${CC_WEBDIR}/concrete/src/Updater/Migrations/Migrations/Version20261020000000.php
 ${CC_WEBDIR}/concrete/src/Updater/Migrations/Migrations/Version20261020120000.php
+${CC_WEBDIR}/concrete/src/Updater/Migrations/Migrations/Version20261106000000.php
 ${CC_WEBDIR}/concrete/src/Updater/Migrations/RepeatableMigrationInterface.php
 ${CC_WEBDIR}/concrete/src/Updater/Migrations/Routine/AddPageDraftsBooleanTrait.php
 ${CC_WEBDIR}/concrete/src/Updater/RemoteApplicationUpdate.php
@@ -12160,8 +12164,10 @@ ${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/primal/color/php8-co
 ${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/sunra/php-simple-html-dom-parser/minus-in-regular-expressions.patch
 ${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/sunra/php-simple-html-dom-parser/php8.1-compatibility.patch
 ${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/sunra/php-simple-html-dom-parser/return-types.patch
+${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/symfony/http-foundation/php8.6-compatibility.patch
 ${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/tedivm/jshrink/fix-minifier-loop.patch
 ${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/tedivm/jshrink/update-upstream-1.3.2.patch
+${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/twig/twig/cve-2026-133771-import-alias-autoescape.patch
 ${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/twig/twig/cve-2026-46627-sandbox-resource-exhaustion-docs.patch
 ${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/twig/twig/cve-2026-46628-spaceless-pre-escape.patch
 ${CC_WEBDIR}/concrete/vendor/concretecms/dependency-patches/twig/twig/cve-2026-46633-use-template-name-code-injection.patch
@@ -16931,6 +16937,7 @@ ${CC_WEBDIR}/concrete/vendor/patchwork/utf8/src/Patchwork/Utf8/data/translit_ext
 ${CC_WEBDIR}/concrete/vendor/phpseclib/phpseclib/AUTHORS
 ${CC_WEBDIR}/concrete/vendor/phpseclib/phpseclib/BACKERS.md
 ${CC_WEBDIR}/concrete/vendor/phpseclib/phpseclib/LICENSE
+${CC_WEBDIR}/concrete/vendor/phpseclib/phpseclib/VERSIONING.md
 ${CC_WEBDIR}/concrete/vendor/phpseclib/phpseclib/phpseclib/Common/Functions/Strings.php
 ${CC_WEBDIR}/concrete/vendor/phpseclib/phpseclib/phpseclib/Crypt/AES.php
 ${CC_WEBDIR}/concrete/vendor/phpseclib/phpseclib/phpseclib/Crypt/Blowfish.php
@@ -19510,7 +19517,9 @@ ${CC_WEBDIR}/concrete/vendor/symfony/polyfill-intl-normalizer/bootstrap80.php
 ${CC_WEBDIR}/concrete/vendor/symfony/polyfill-mbstring/LICENSE
 ${CC_WEBDIR}/concrete/vendor/symfony/polyfill-mbstring/Mbstring.php
 ${CC_WEBDIR}/concrete/vendor/symfony/polyfill-mbstring/Resources/unidata/caseFolding.php
+${CC_WEBDIR}/concrete/vendor/symfony/polyfill-mbstring/Resources/unidata/eastAsianWidthRegexp.php
 ${CC_WEBDIR}/concrete/vendor/symfony/polyfill-mbstring/Resources/unidata/lowerCase.php
+${CC_WEBDIR}/concrete/vendor/symfony/polyfill-mbstring/Resources/unidata/titleCase.php
 ${CC_WEBDIR}/concrete/vendor/symfony/polyfill-mbstring/Resources/unidata/titleCaseRegexp.php
 ${CC_WEBDIR}/concrete/vendor/symfony/polyfill-mbstring/Resources/unidata/upperCase.php
 ${CC_WEBDIR}/concrete/vendor/symfony/polyfill-mbstring/bootstrap.php

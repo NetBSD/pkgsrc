@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.18 2026/11/04 16:07:13 taca Exp $
+$NetBSD: distinfo,v 1.19 2026/12/20 14:52:40 taca Exp $
 
-BLAKE2s (concrete-cms-9.5.7.zip) = ecab75e76e2d98a6a010bebf4c12b28401f835b22e122a3de9a16e6c637440d9
-SHA512 (concrete-cms-9.5.7.zip) = 641c4f74881dae447717b3eee333569661b7e747077a639f97dc5919e2c3e9246624ff2b9a6901aeeea5ac19e0ae1875e1f36f14c35c83bb592df3e2e04d814e
-Size (concrete-cms-9.5.7.zip) = 77042071 bytes
+BLAKE2s (concrete-cms-9.5.8.zip) = f190d9eea4a736a3d483db5aef266203980c9f533a083a6c60fad76e5de43686
+SHA512 (concrete-cms-9.5.8.zip) = 9638adc7fb91434a02d448f46e28b9377dec68020abfacfe57d552b0890cf5823aecb6097b9db66d34fcc47ee8f4d3257d6c011f6e0ecaa0bc5f9d117426a923
+Size (concrete-cms-9.5.8.zip) = 76673462 bytes
