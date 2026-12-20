@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9237 2026/12/20 14:22:43 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9238 2026/12/20 14:36:03 taca Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13645,3 +13645,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/postfix-pcre to 3.11.8 [taca 2026-12-20]
 	Updated mail/postfix-pgsql to 3.11.8 [taca 2026-12-20]
 	Updated mail/postfix-sqlite to 3.11.8 [taca 2026-12-20]
+	Updated security/dehydrated to 0.7.2 [taca 2026-12-20]
