@@ -1,6 +1,6 @@
-$NetBSD: patch-aa,v 1.2 2001/01/11 01:56:13 wiz Exp $
+$NetBSD: patch-aa,v 1.3 2026/12/20 13:53:56 taca Exp $
 
---- Makefile.orig	Tue Jul 12 21:35:06 1988
+--- Makefile.orig	1988-07-12 19:35:06.000000000 +0000
 +++ Makefile
 @@ -14,33 +14,33 @@
  #	For Microsoft C under DOS, you need a real make, not MSC make,
@@ -43,7 +43,8 @@ $NetBSD: patch-aa,v 1.2 2001/01/11 01:56:13 wiz Exp $
 +#OPTIMIZE=	-Ox -G2			# Optimization Level (MSC, 80286)
 +#OPTIMIZE=	-O2			# Optimization Level (generic UNIX)
  
- LFLAGS=					#Loader Flags
+-LFLAGS=					#Loader Flags
++LFLAGS=		$(LDFLAGS)		#Loader Flags
  
 -CFLAGS=	$(OPTIMIZE) $(TIME_FUNC) -DHZ=$(HZ) $(ENUMS) $(STRUCTASSIGN) $(CFL)
 +CFLAGS+=	$(OPTIMIZE) $(TIME_FUNC) $(ENUMS) $(STRUCTASSIGN) $(CFL)
