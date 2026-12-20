@@ -1,4 +1,4 @@
-# $NetBSD: Makefile.common,v 1.53 2024/08/19 09:29:56 adam Exp $
+# $NetBSD: Makefile.common,v 1.54 2026/12/20 23:38:50 wiedi Exp $
 #
 # when updating to a new release, update ABI depends in
 # the buildlink3.mk file as well, since the plugins' version
@@ -53,6 +53,8 @@ TEST_TARGET=	check
 # implementation details.
 CONFIGURE_ARGS.SunOS+=	--with-ioloop=poll
 CONFIGURE_ARGS.SunOS+=	--with-notify=none
+
+CPPFLAGS.SunOS+=	-D_PAM_LEGACY_NONCONST
 
 .include "options.mk"
 
