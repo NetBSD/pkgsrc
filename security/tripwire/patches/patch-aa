@@ -1,6 +1,9 @@
-$NetBSD: patch-aa,v 1.6 2008/12/12 01:10:54 taca Exp $
+$NetBSD: patch-aa,v 1.7 2026/12/20 14:40:41 taca Exp $
 
---- Makefile.orig	1994-07-26 00:59:41.000000000 +0900
+* Modfy for pkgsrc.
+* Pass propery LDFLAGS.
+
+--- Makefile.orig	1994-07-25 15:59:41.000000000 +0000
 +++ Makefile
 @@ -12,7 +12,7 @@
  ###
@@ -25,7 +28,7 @@ $NetBSD: patch-aa,v 1.6 2008/12/12 01:10:54 taca Exp $
  #CFLAGS = -g 			# common 
  #CFLAGS = -g			# debugging
  #CFLAGS = -O -cckr		# SGI
-@@ -55,7 +55,7 @@ CFLAGS = -O			# common 
+@@ -55,19 +55,19 @@ CFLAGS = -O			# common 
                            	# where int [but not long] is a 32 bit quantity)
  
  # a C preprocessor (to build inode.h)
@@ -34,7 +37,12 @@ $NetBSD: patch-aa,v 1.6 2008/12/12 01:10:54 taca Exp $
  #CPP	= /usr/lib/cpp		# on older systems
  #CPP	= /lib/cpp		# on older systems
  
-@@ -67,7 +67,7 @@ LDFLAGS=			# common
+ # make sure libraries are not linked dynamically (as a security measure)
+-LDFLAGS=			# common
++#LDFLAGS=			# common
+ #LDFLAGS= -non_shared		# OSF/1
+ #LDFLAGS= -Bstatic		# SunOS 4 (cannot statically link tripwire
+                           	#          on Solaris 2.3)
  #LDFLAGS= -dn			# Pyramid DC/OSx (SVR4)
  
  # libraries
