@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9234 2026/12/20 13:20:13 tron Exp $
+$NetBSD: CHANGES-2026,v 1.9235 2026/12/20 14:04:18 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13635,3 +13635,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated shells/starship to 1.28.0 [pin 2026-12-19]
 	Updated net/dnscontrol to 5.13.0 [drixter 2026-12-19]
 	Updated mail/mutt to 2.5.0 [tron 2026-12-20]
+	Updated www/resterm to 1.19.0 [drixter 2026-12-20]
