@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.35 2026/12/19 18:30:10 vins Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/20 15:12:54 vins Exp $
 
 DISTNAME=	got-portable-0.133
 PKGNAME=	${DISTNAME:S/-portable//}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	devel
 MASTER_SITES=	https://gameoftrees.org/releases/portable/
 
@@ -87,7 +87,8 @@ pre-configure:
 .if ${OPSYS} == "Linux"
 post-patch:
 # Avoid clash with libmd's own __SHA2_H__ implementation.
-	${RUN}${RM} -f ${WRKSRC}/compat/sha2.h
+	cd ${WRKSRC} && \
+		${MV}  compat/sha2.h compat/got_sha2.h
 .endif
 
 post-install:

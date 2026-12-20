@@ -1,0 +1,16 @@
+$NetBSD: patch-compat_Makefile.am,v 1.1 2026/12/20 15:12:54 vins Exp $
+
+Prevent clash with libmd sha2.h.
+https://marc.gameoftrees.org/mail/1797630901.91895_0.html
+
+--- compat/Makefile.am.orig	2026-12-20 15:06:05.663791828 +0000
++++ compat/Makefile.am
+@@ -74,7 +74,7 @@ if !HOST_DARWIN
+ # it's a dummy assignment.
+ NOTING=something
+ if !HAVE_SHA2
+-libopenbsd_compat_a_SOURCES += sha2.c sha2.h
++libopenbsd_compat_a_SOURCES += sha2.c got_sha2.h
+ endif
+ endif
+ 

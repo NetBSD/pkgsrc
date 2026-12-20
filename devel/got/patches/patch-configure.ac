@@ -1,4 +1,4 @@
-$NetBSD: patch-configure.ac,v 1.4 2026/12/19 18:30:10 vins Exp $
+$NetBSD: patch-configure.ac,v 1.5 2026/12/20 15:12:54 vins Exp $
 
 Use native curses and panel libraries on NetBSD.
 
@@ -40,6 +40,15 @@ Use native curses and panel libraries on NetBSD.
  PKG_CHECK_MODULES(
  	LIBPANELW,
  	panelw,
+@@ -817,7 +846,7 @@ PKG_CHECK_MODULES(
+ if test "x$found_panel" = "xno"; then
+ PKG_CHECK_MODULES(
+ 	LIBPANELW,
+-	gnupanelw,
++	gnupanel,
+ 	[
+ 		LIBPANELW_LIBS="$LIBPANELW_LIBS"
+ 		found_panel=yes
 @@ -896,6 +925,7 @@ else
  		AC_MSG_ERROR("curses not found")
  	fi
