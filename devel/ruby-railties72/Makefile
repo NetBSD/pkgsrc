@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/04/08 14:54:19 taca Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/20 14:04:24 taca Exp $
 
 DISTNAME=	railties-${RAILS_VERSION}
 PKGNAME=	${RUBY_PKGPREFIX}-railties${RUBY_RAILS}-${RAILS_VERSION}
+PKGREVISION=	1
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -19,6 +20,7 @@ USE_LANGUAGES=	# none
 RUBY_RAILS_ACCEPTED=	72
 RUBY_RAILS_STRICT_DEP=	yes
 RUBYGEM_OPTIONS+=	--format-executable
+REPLACE_RUBY+=		${WRKSRC}/exe/rails${RUBY_RAILS}
 OVERRIDE_GEMSPEC+=	:executables rails=rails${RUBY_RAILS} \
 			:files exe/rails=exe/rails${RUBY_RAILS}
 
