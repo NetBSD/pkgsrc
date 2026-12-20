@@ -1,6 +1,9 @@
-$NetBSD: patch-aa,v 1.26 2024/01/04 00:07:04 gutteridge Exp $
+$NetBSD: patch-aa,v 1.27 2026/12/20 14:48:22 taca Exp $
 
---- Makefile.orig	2004-12-20 00:51:30.000000000 +1100
+* Modify for pkgsrc.
+* Pass LDFLAGS to linker.
+
+--- Makefile.orig	2004-12-19 13:51:30.000000000 +0000
 +++ Makefile
 @@ -2,16 +2,20 @@
  # Please read docs/Readme.html, or http://www.analog.cx/
@@ -36,3 +39,12 @@ $NetBSD: patch-aa,v 1.26 2024/01/04 00:07:04 gutteridge Exp $
  #               need -lm LAST
  #             if you defined HAVE_GD above you also need -lgd -lpng -ljpeg -lz
  #             if you defined HAVE_ZLIB above you also need -lz
+@@ -73,7 +77,7 @@ ALLCFLAGS = $(CFLAGS) $(DEFS) -D$(OS)
+ ALLOBJS = $(OBJS) $(SUBDIROBJS)
+ 
+ $(PROGRAM): $(OBJS) $(SUBDIRS) $(HEADERS) Makefile
+-	$(CC) $(CFLAGS) -o $(TARGET) $(ALLOBJS) $(LIBS)
++	$(CC) $(CFLAGS) -o $(TARGET) $(LDFLAGS) $(ALLOBJS) $(LIBS)
+ 
+ # There doesn't seem to be a good way to write all these rules in a generic
+ # form that works for all "make" programs
