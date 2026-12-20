@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.5 2023/04/23 17:45:42 nils Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/20 14:35:51 taca Exp $
 
-DISTNAME=	dehydrated-0.7.1
+DISTNAME=	dehydrated-0.7.2
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=dehydrated-io/}
 
@@ -27,7 +27,7 @@ AUTO_MKDIRS=		yes
 
 SUBST_CLASSES+=		paths
 SUBST_STAGE.paths=	post-extract
-SUBST_FILES.paths=	${WRKSRC}/dehydrated
+SUBST_FILES.paths=	dehydrated
 SUBST_SED.paths=	-e 's|/usr/local/etc|${PKG_SYSCONFBASE}|g'
 
 do-install:
