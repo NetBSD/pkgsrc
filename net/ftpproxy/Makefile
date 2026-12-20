@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.19 2020/01/26 17:31:49 rillig Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/20 14:26:51 taca Exp $
 #
 
 DISTNAME=	ftpproxy-${VERSION}
@@ -10,6 +10,7 @@ EXTRACT_SUFX=	.tgz
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.ftpproxy.org/
 COMMENT=	Application level gateway for FTP
+LICENSE=	gnu-gpl-v2
 
 BUILD_DIRS=	src
 VERSION=	1.2.3
