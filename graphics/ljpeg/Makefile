@@ -1,9 +1,10 @@
-# $NetBSD: Makefile,v 1.9 2021/04/21 15:30:41 wiz Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/20 14:15:44 taca Exp $
 
 DISTNAME=		ljpg
 PKGNAME=		ljpg-1.0
 CATEGORIES=		graphics
 #MASTER_SITES=		ftp://ftp.cs.cornell.edu/pub/multimed/
+DIST_SUBDIR=		${PKGNAME_NOREV}
 EXTRACT_SUFX=		.tar.Z
 
 MAINTAINER=		pkgsrc-users@NetBSD.org
@@ -11,7 +12,6 @@ MAINTAINER=		pkgsrc-users@NetBSD.org
 COMMENT=		Lossless JPEG codec
 
 WRKSRC=			${WRKDIR}
-DIST_SUBDIR=		${PKGNAME_NOREV}
 
 BUILD_TARGET=		default
 
