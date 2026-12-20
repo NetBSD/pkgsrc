@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.100 2023/12/23 23:30:57 nros Exp $
+# $NetBSD: Makefile,v 1.101 2026/12/20 21:45:28 wiedi Exp $
 
 .include "../../net/proftpd/Makefile.common"
 
@@ -41,6 +41,7 @@ CONFIGURE_ARGS+=	--with-shared=${MODULES:ts:}
 
 # needed for memset_s
 CFLAGS.SunOS+=		-D__STDC_WANT_LIB_EXT1__=1
+CPPFLAGS.SunOS+=	-D_PAM_LEGACY_NONCONST
 
 RCD_SCRIPTS=		proftpd
 REPLACE_PERL+=		contrib/ftpasswd
