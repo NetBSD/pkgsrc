@@ -1,0 +1,15 @@
+$NetBSD: patch-src_Makefile.in,v 1.1 2026/12/20 14:54:22 taca Exp $
+
+Pass LDFLAGS.
+
+--- src/Makefile.in.orig	2026-11-17 16:07:11.093577296 +0000
++++ src/Makefile.in
+@@ -48,7 +48,7 @@ OBJS= main.o parse.o image.o utils.o rwd
+ all: $(PROGNAME)
+ 
+ $(PROGNAME): $(OBJS)
+-	$(CC) $(CFLAGS) -o $(PROGNAME) $(OBJS) $(LIBS)
++	$(CC) $(CFLAGS) $(LDFLAGS) -o $(PROGNAME) $(OBJS) $(LIBS)
+ 	@cp $(PROGNAME) ../bin	        
+ 
+ main.o:	count.h config.h

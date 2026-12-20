@@ -1,4 +1,4 @@
-$NetBSD: patch-ab,v 1.4 2025/10/12 01:00:48 mrg Exp $
+$NetBSD: patch-ab,v 1.5 2026/12/20 14:54:22 taca Exp $
 
 --- configure.orig	1999-01-24 11:49:40.000000000 -0800
 +++ configure	2025-10-11 15:53:01.625572560 -0700
@@ -11,7 +11,7 @@ $NetBSD: patch-ab,v 1.4 2025/10/12 01:00:48 mrg Exp $
  EOF
  if { (eval echo configure:645: \"$ac_link\") 1>&5; (eval $ac_link) 2>&5; } && test -s conftest; then
    ac_cv_prog_cc_works=yes
-@@ -1573,7 +1575,7 @@ $extrasub
+@@ -1573,7 +1573,7 @@ $extrasub
  s%@CFLAGS@%$CFLAGS%g
  s%@CPPFLAGS@%$CPPFLAGS%g
  s%@CXXFLAGS@%$CXXFLAGS%g

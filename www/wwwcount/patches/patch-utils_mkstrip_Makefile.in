@@ -1,0 +1,15 @@
+$NetBSD: patch-utils_mkstrip_Makefile.in,v 1.1 2026/12/20 14:54:22 taca Exp $
+
+Pass LDFLAGS.
+
+--- utils/mkstrip/Makefile.in.orig	2026-11-17 16:07:49.113679251 +0000
++++ utils/mkstrip/Makefile.in
+@@ -25,7 +25,7 @@ OBJS= mkstrip.o
+ all: $(PROGNAME)
+ 
+ $(PROGNAME): $(OBJS)
+-	$(CC) $(CFLAGS) -o $(PROGNAME) $(OBJS) $(LIBS)
++	$(CC) $(CFLAGS) $(LDFLAGS) -o $(PROGNAME) $(OBJS) $(LIBS)
+ 	cp $(PROGNAME) ../../bin
+ 
+ clean:

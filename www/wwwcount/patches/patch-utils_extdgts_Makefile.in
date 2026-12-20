@@ -1,0 +1,15 @@
+$NetBSD: patch-utils_extdgts_Makefile.in,v 1.1 2026/12/20 14:54:22 taca Exp $
+
+Pass LDFLAGS.
+
+--- utils/extdgts/Makefile.in.orig	2026-11-17 16:08:09.944861427 +0000
++++ utils/extdgts/Makefile.in
+@@ -25,7 +25,7 @@ OBJS= extdgts.o
+ all: $(PROGNAME)
+ 
+ $(PROGNAME): $(OBJS)
+-	$(CC) $(CFLAGS) -o $(PROGNAME) $(OBJS) $(LIBS)
++	$(CC) $(CFLAGS) $(LDFLAGS) -o $(PROGNAME) $(OBJS) $(LIBS)
+ 	cp $(PROGNAME) ../../bin
+ 
+ clean:

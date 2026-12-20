@@ -1,10 +1,13 @@
-$NetBSD: distinfo,v 1.11 2025/10/16 10:18:35 wiz Exp $
+$NetBSD: distinfo,v 1.12 2026/12/20 14:54:22 taca Exp $
 
 BLAKE2s (wwwcount2.5.tar.gz) = dde44837bcbe078d4d9e176a0157ee09af0bfcb0144d0e6e8cd4c3d7c50868d5
 SHA512 (wwwcount2.5.tar.gz) = 1ab6224f9b165abc1d188ce8ea03558bb03a7b3d12baaf922c995c91e9b0b8bf7ea7ff6b3be433dd6825a8404afde322c143bb3d7420662df7dec25b4afda79e
 Size (wwwcount2.5.tar.gz) = 441215 bytes
 SHA1 (patch-aa) = 2c1db53763365a08e32e9724efd3148994af9963
-SHA1 (patch-ab) = 85aab82abf13579390275223b7db70a60a0e693f
+SHA1 (patch-ab) = 1fd8b1292c31a90819c0c8e4b72b51dbf016eb64
 SHA1 (patch-ae) = ab0d799eaf0a49eebace0ad200d53bee3ac6cee9
 SHA1 (patch-libs_bigplus_bigplus.c) = 0f15a6817bf77c8f78d21ffd07f9a7d12f155c88
+SHA1 (patch-src_Makefile.in) = 6dea9383aa57bc827a22a8de1d324222a3a516db
 SHA1 (patch-src_libs_mcfg_mcfg.h) = 796dd9ca10173a4cfff3fb421b7cf7e4f0ded146
+SHA1 (patch-utils_extdgts_Makefile.in) = 4b754920458f8ca34a63a118e218af981bb1affd
+SHA1 (patch-utils_mkstrip_Makefile.in) = 2209b661a446c3a20625fd5b7041cf12e1cb28f8
