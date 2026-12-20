@@ -1,8 +1,20 @@
-$NetBSD: patch-ag,v 1.4 2025/04/29 14:18:00 tnn Exp $
+$NetBSD: patch-ag,v 1.5 2026/12/20 23:16:07 wiedi Exp $
+
+Add includes for yp_get_default_domain and innetgr
 
 --- hosts_access.c.orig	2003-12-25 00:49:56.000000000 +0000
 +++ hosts_access.c
-@@ -33,9 +33,7 @@ static char sccsid[] = "@(#) hosts_acces
+@@ -28,14 +28,17 @@ static char sccsid[] = "@(#) hosts_acces
+ #include <netinet/in.h>
+ #include <arpa/inet.h>
+ #include <stdio.h>
++#include <netdb.h>
++#ifdef NETGROUP
++#include <rpcsvc/ypclnt.h>
++#include <rpcsvc/yp_prot.h>
++#endif
+ #include <syslog.h>
+ #include <ctype.h>
  #include <errno.h>
  #include <setjmp.h>
  #include <string.h>
@@ -13,7 +25,7 @@ $NetBSD: patch-ag,v 1.4 2025/04/29 14:18:00 tnn Exp $
  
  #ifndef	INADDR_NONE
  #define	INADDR_NONE	(-1)		/* XXX should be 0xffffffff */
-@@ -75,13 +73,13 @@ int     resident = (-1);		/* -1, 0: unkn
+@@ -75,13 +78,13 @@ int     resident = (-1);		/* -1, 0: unkn
  
  /* Forward declarations. */
  
@@ -34,7 +46,7 @@ $NetBSD: patch-ag,v 1.4 2025/04/29 14:18:00 tnn Exp $
  #ifdef HAVE_IPV6
  static void ipv6_mask();
  #endif
-@@ -188,7 +186,7 @@ struct request_info *request;
+@@ -188,7 +191,7 @@ struct request_info *request;
  static int list_match(list, request, match_fn)
  char   *list;
  struct request_info *request;
@@ -43,7 +55,7 @@ $NetBSD: patch-ag,v 1.4 2025/04/29 14:18:00 tnn Exp $
  {
      char   *tok;
  
-@@ -405,7 +403,7 @@ static void ipv6_mask(in6p, maskbits)
+@@ -405,7 +408,7 @@ static void ipv6_mask(in6p, maskbits)
  struct in6_addr *in6p;
  int maskbits;
  {
@@ -52,7 +64,7 @@ $NetBSD: patch-ag,v 1.4 2025/04/29 14:18:00 tnn Exp $
  
      if (maskbits < 0 || maskbits >= IPV6_ABITS)
  	return;
-@@ -416,7 +414,7 @@ int maskbits;
+@@ -416,7 +419,7 @@ int maskbits;
      if (maskbits != 0)
  	*p++ &= 0xff << (8 - maskbits);
  

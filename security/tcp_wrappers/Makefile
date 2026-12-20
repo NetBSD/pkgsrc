@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.48 2025/04/30 11:58:04 tnn Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/20 23:16:07 wiedi Exp $
 
 DISTNAME=	tcp_wrappers_7.6-ipv6.4
 PKGNAME=	${DISTNAME:S/_7.6-ipv6/-7.6/}
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	security net
 MASTER_SITES=	ftp://ftp.porcupine.org/pub/security/
 
