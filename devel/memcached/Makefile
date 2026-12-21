@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.98 2026/07/10 09:22:11 adam Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/21 20:41:15 wiedi Exp $
 
 DISTNAME=	memcached-1.6.45
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	https://memcached.org/files/
 
@@ -25,6 +26,8 @@ INSTALLATION_DIRS=	share/doc/${PKGBASE}
 LDFLAGS+=	-lMacportsLegacySupport
 .  include "../../devel/macports-legacy-support/buildlink3.mk"
 .endif
+
+CPPFLAGS.SunOS+=	-D_XOPEN_SOURCE=600 -D__EXTENSIONS__
 
 SUBST_CLASSES+=		rpath
 SUBST_STAGE.rpath=	pre-configure
