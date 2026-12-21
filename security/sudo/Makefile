@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.210 2025/07/07 05:00:26 wiz Exp $
+# $NetBSD: Makefile,v 1.211 2026/12/21 20:56:36 wiedi Exp $
 
 DISTNAME=	sudo-1.9.17p1
 CATEGORIES=	security
@@ -51,6 +51,8 @@ CONFIGURE_ENV+=		ax_cv_check_cflags___static_libgcc=no
 .else
 PLIST.noexec=		yes
 .endif
+
+CPPFLAGS.SunOS+=	-D_PAM_LEGACY_NONCONST
 
 .if ${OPSYS} == "NetBSD" && ${OPSYS_VERSION} > 070000
 CFLAGS+=	-D_OPENBSD_SOURCE=1
