@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2021/10/26 10:16:07 nia Exp $
+$NetBSD: distinfo,v 1.11 2026/12/21 10:52:25 wiz Exp $
 
-BLAKE2s (Cache-Cache-1.08.tar.gz) = de9a28481c0bddfa1f00887d056e888fddb745c77584bc42c18d679798a9661f
-SHA512 (Cache-Cache-1.08.tar.gz) = 7b0f215b9c765840a1ca1e831735aeff610288048c352889408d514d41820b9315d2de03712b4ad6637d9f0db59467240a0918c22c1257a3f87bc62add4f0e06
-Size (Cache-Cache-1.08.tar.gz) = 35124 bytes
+BLAKE2s (Cache-Cache-2.00.tar.gz) = f5338a9d31f2989f2e3697b2aaf69818f8549b6ebfbd7d335a314f0abfad80be
+SHA512 (Cache-Cache-2.00.tar.gz) = e80da48930612f7f0aa7bb82f71decc6aecf674362fceac6b5d08639e4bfb0b54ed509bc4efc38196e673a5f4efb2364afc1773f576552be23a6528931cfcc30
+Size (Cache-Cache-2.00.tar.gz) = 40489 bytes
