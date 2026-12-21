@@ -1,0 +1,22 @@
+$NetBSD: patch-OS_os.h-SunOS5,v 1.1 2026/12/21 17:58:46 wiedi Exp $
+
+When built with _XPG6 we don't need the "const" anymore.
+
+--- OS/os.h-SunOS5.orig	2026-12-21 17:43:53.822490566 +0000
++++ OS/os.h-SunOS5
+@@ -40,15 +40,6 @@ it seems. */
+ 
+ #define PAM_CONVERSE_ARG2_TYPE  struct pam_message
+ 
+-
+-/* default is non-const */
+-#define ICONV_ARG2_TYPE const char **
+-/* A GCC user reported that the following was needed.  Possibly using
+-Glibc iconv?
+-  #define ICONV_ARG2_TYPE char ** restrict
+-A way of spotting the difference would be useful.
+-*/
+-
+ #if _POSIX_C_SOURCE + 0 < 200112L
+ # define MISSING_UNSETENV_3
+ #endif

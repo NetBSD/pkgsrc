@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.232 2026/12/18 13:33:01 wiz Exp $
+# $NetBSD: Makefile,v 1.233 2026/12/21 17:58:45 wiedi Exp $
 
 DISTNAME=	exim-4.100.3
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	mail net
 MASTER_SITES=	https://ftp.exim.org/pub/exim/exim4/
 MASTER_SITES+=	https://ftp.exim.org/pub/exim/exim4/fixes/

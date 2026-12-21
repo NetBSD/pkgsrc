@@ -1,10 +1,11 @@
-$NetBSD: distinfo,v 1.102 2026/12/01 16:38:50 adam Exp $
+$NetBSD: distinfo,v 1.103 2026/12/21 17:58:45 wiedi Exp $
 
 BLAKE2s (exim-4.100.3.tar.xz) = 6f77e24d4374d7e56156555ed6bbdbce08caae1d3d140a9d60d8bcd5e0203eae
 SHA512 (exim-4.100.3.tar.xz) = 720505c03b2b6931f112dbf5cf662cb690a7d29addb0c7d3c348de73df61e12704d7f3dd1f6f424afd83fb96d249ed0f21ef9cb5bdc0ce88bb3dc34360367b3e
 Size (exim-4.100.3.tar.xz) = 2008360 bytes
 SHA1 (patch-Local_Makefile.pkgsrc) = 9414802bae7ca32eb0639058c5e77795c685f308
 SHA1 (patch-OS_Makefile-Default) = 32681d5114eef2da1f624127655edfdeaaa68d64
+SHA1 (patch-OS_os.h-SunOS5) = 85a2486ec24a2caf8033e14fd7859f4d792edd4a
 SHA1 (patch-lookups_Makefile) = ed0c54d1e4ad36944ab5d0947d92f4ebfd98417d
 SHA1 (patch-scripts_exim__install) = aa0a31e77d5f76e33bc92140c14d39c79f710b95
 SHA1 (patch-src_miscmods_dmarc__common.c) = b76ef65d7542bf3a124744d11ad24f49e922ce6f
