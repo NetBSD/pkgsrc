@@ -1,10 +1,20 @@
-$NetBSD: patch-argp-help.c,v 1.3 2026/06/23 09:52:25 wiz Exp $
+$NetBSD: patch-argp-help.c,v 1.4 2026/12/21 22:08:55 wiedi Exp $
 
 Fix ctype(3) usage.
 
---- argp-help.c.orig	2026-06-23 09:46:08.262497366 +0000
+--- argp-help.c.orig	2022-05-03 07:41:05.000000000 +0000
 +++ argp-help.c
-@@ -176,7 +176,7 @@ fill_in_uparams(const struct argp_state* state)
+@@ -26,6 +26,9 @@
+ #endif
+ 
+ /* AIX requires this to be the first thing in the file.  */
++#if defined(__sun)
++#include <alloca.h>
++#endif
+ #ifndef __GNUC__
+ #if HAVE_ALLOCA_H || 0
+ #include <alloca.h>
+@@ -176,7 +179,7 @@ fill_in_uparams(const struct argp_state*
  #define SKIPWS(p)                                                                                  \
      do                                                                                             \
      {                                                                                              \
@@ -13,7 +23,7 @@ Fix ctype(3) usage.
              p++;                                                                                   \
      } while (0);
  
-@@ -186,14 +186,14 @@ fill_in_uparams(const struct argp_state* state)
+@@ -186,14 +189,14 @@ fill_in_uparams(const struct argp_state*
          {
              SKIPWS(var);
  
@@ -30,7 +40,7 @@ Fix ctype(3) usage.
                      arg++;
                  var_len = arg - var;
  
-@@ -218,10 +218,10 @@ fill_in_uparams(const struct argp_state* state)
+@@ -218,10 +221,10 @@ fill_in_uparams(const struct argp_state*
                      else
                          val = 1;
                  }
@@ -43,7 +53,7 @@ Fix ctype(3) usage.
                          arg++;
                      SKIPWS(arg);
                  }
-@@ -732,12 +732,12 @@ canon_doc_option(const char** name)
+@@ -732,12 +735,12 @@ canon_doc_option(const char** name)
  {
      int non_opt;
      /* Skip initial whitespace.  */

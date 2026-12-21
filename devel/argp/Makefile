@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.13 2026/06/26 06:15:09 wiz Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/21 22:08:55 wiedi Exp $
 
 DISTNAME=	argp-standalone-1.5.0
 PKGNAME=	${DISTNAME:S/-standalone//}
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=argp-standalone/}
 GITHUB_PROJECT=	argp-standalone
