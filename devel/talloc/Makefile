@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.54 2026/12/17 20:34:32 adam Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/21 17:18:24 wiedi Exp $
 
 DISTNAME=	talloc-2.6.0
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	https://www.samba.org/ftp/talloc/
 

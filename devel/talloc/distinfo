@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.41 2026/12/17 20:34:32 adam Exp $
+$NetBSD: distinfo,v 1.42 2026/12/21 17:18:24 wiedi Exp $
 
 BLAKE2s (talloc-2.6.0.tar.gz) = 55bc8cb1181357861be854b7ca75ef5873a1875175b6e2a95ea3f3b2ecae342d
 SHA512 (talloc-2.6.0.tar.gz) = b2cab89809203f2ba789c40fac82c2ce162087b34349874abc2cd5e1c0677e4013c952a011043bf142257a885a7005027ce3dae40f521832a6e7a9cfac8b7975
@@ -6,4 +6,5 @@ Size (talloc-2.6.0.tar.gz) = 697450 bytes
 SHA1 (patch-buildtools_wafsamba_samba__conftests.py) = 50ff76f5b085f770751ca8bb93c8544cfdcd40d9
 SHA1 (patch-buildtools_wafsamba_samba__install.py) = d801340617da325e3bb70a90350e45cc8e383c2d
 SHA1 (patch-buildtools_wafsamba_samba__utils.py) = 0a587421870c1974175fadbb02dde215f35938f2
+SHA1 (patch-lib_replace_system_network.h) = d72f0906402a7158849d12dc67c9b2db46660579
 SHA1 (patch-third__party_waf_waflib_Tools_python.py) = 3972a15c4b9e48577579fa84b390ba28b3634640
