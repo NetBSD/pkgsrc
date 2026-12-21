@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.16 2017/08/01 16:47:40 wiz Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/21 09:29:08 wiedi Exp $
 #
 
 DISTNAME=	cuetools-1.3.1
+PKGREVISION=	1
 CATEGORIES=	misc
 MASTER_SITES=	http://download.berlios.de/cuetools/
 
