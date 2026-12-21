@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9239 2026/12/20 14:52:59 taca Exp $
+$NetBSD: CHANGES-2026,v 1.9240 2026/12/21 10:52:37 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13647,3 +13647,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/postfix-sqlite to 3.11.8 [taca 2026-12-20]
 	Updated security/dehydrated to 0.7.2 [taca 2026-12-20]
 	Updated www/php-concrete-cms to 9.5.8 [taca 2026-12-20]
+	Updated devel/p5-Cache-Cache to 2.00 [wiz 2026-12-21]
