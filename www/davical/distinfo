@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.25 2026/07/08 12:43:27 hauke Exp $
+$NetBSD: distinfo,v 1.26 2026/12/22 10:28:00 hauke Exp $
 
-BLAKE2s (davical-1.1.13.tar.gz) = 86b0696866ea41ec7970dfe898cf9d48dfdf2335d7395f56c85856340d815c45
-SHA512 (davical-1.1.13.tar.gz) = 2a891b85543ab7fb054b85eb980776cc12b138a412bf7b9014d847c3c768fa7823e5aa9e1dc34de030779c42acf6084981d06634640081be28f192d70295cc70
-Size (davical-1.1.13.tar.gz) = 1968533 bytes
+BLAKE2s (davical-1.1.14.tar.gz) = f4bc623b569f5b4f60e30133cee7c4805d2a3164b78ac8ae73d5e8470d40838c
+SHA512 (davical-1.1.14.tar.gz) = 2c7116c5b2179de81f5cff4c53be47e6cc0f6038753fa5bc5743e5ca951b88f98e258b83894e61fc860029d1b94dc60fa6e23cd1ba1f728c59e3b2bdcecaead9
+Size (davical-1.1.14.tar.gz) = 1998484 bytes
 SHA1 (patch-aa) = 39d61a0bd2bc76d111fb7f03ea663ffac7dbd12f
 SHA1 (patch-ab) = 7ae06c595f54d3a959db481d303978b29ebbd899
 SHA1 (patch-ac) = 357abb2ad470121f3f30d19a4602692c77661872

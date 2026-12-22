@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.54 2026/07/08 12:43:27 hauke Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/22 10:28:00 hauke Exp $
 
-DAVICAL_VERSION=	1.1.13
+DAVICAL_VERSION=	1.1.14
 
 DISTNAME=	davical-${DAVICAL_VERSION}
 PKGNAME=	${PHP_PKG_PREFIX}-davical-${DAVICAL_VERSION}
