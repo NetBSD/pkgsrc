@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.115 2026/12/18 13:32:59 wiz Exp $
+# $NetBSD: Makefile,v 1.116 2026/12/22 15:36:01 prlw1 Exp $
 
 DISTNAME=	vala-0.56.19
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	lang gnome
 MASTER_SITES=	${MASTER_SITE_GNOME:=sources/vala/${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.xz

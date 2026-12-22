@@ -1,6 +1,7 @@
-$NetBSD: distinfo,v 1.82 2026/03/30 15:50:31 adam Exp $
+$NetBSD: distinfo,v 1.83 2026/12/22 15:36:01 prlw1 Exp $
 
 BLAKE2s (vala-0.56.19.tar.xz) = 5c22dd05797e2293bf108f52131534c913aeccebfa25a94217c8e117bb9fadfe
 SHA512 (vala-0.56.19.tar.xz) = 68e87db80362243a071b33dd33b35e0b788e6f16fa993bcf1bbf3ccc65fb704fd3be50d41a8d50530328061c55edbe53a4fd094745435b858fd07851e963ef36
 Size (vala-0.56.19.tar.xz) = 4007612 bytes
 SHA1 (patch-build-aux_testrunner.sh) = d30ce05459b398a18e9dbd4420f28d8bfdf7323a
+SHA1 (patch-vapi_libsoup-3.0.vapi) = aef0ce2c5253452d232e8319dab6e9ebaddc6db5
