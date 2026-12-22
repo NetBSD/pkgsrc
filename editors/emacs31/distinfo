@@ -1,7 +1,10 @@
-$NetBSD: distinfo,v 1.3 2026/12/12 18:10:55 wiz Exp $
+$NetBSD: distinfo,v 1.4 2026/12/22 18:45:51 wiz Exp $
 
 BLAKE2s (emacs-31.1.tar.xz) = 7ba508747b7a4daf6744b45e548e4e1fe8d10563b9d8ed08233d69c07986e69f
 SHA512 (emacs-31.1.tar.xz) = 25cb810d09eaaa58306f4c10f406466c424517657dd1c9db056dadb624f0bc33db58f3bcdf527d81e5059e492b81c237f164eb3997bf4357bd84c696537f6836
 Size (emacs-31.1.tar.xz) = 57977476 bytes
 SHA1 (patch-lisp_files.el) = fdf3f72836cfcbccb88c4b169b797c806edbbe15
+SHA1 (patch-lisp_progmodes_etags-regen.el) = 913afc0a219699241a6f0273d63b093f50b490ef
 SHA1 (patch-lisp_progmodes_vhdl-mode.el) = 4d44a7476ab5e1625061b554ec50f2fe78d19154
+SHA1 (patch-lisp_ses.el) = d24253d4a0c5a074735f6df74798eb3eacb1997b
+SHA1 (patch-test_lisp_ses-tests.el) = 07c5f515fdac4dc458117712b82f9bb0038dcbb4
