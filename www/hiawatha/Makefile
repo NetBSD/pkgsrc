@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.58 2026/11/11 11:56:15 wiz Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/22 22:18:07 hauke Exp $
 
 PKGNAME=	hiawatha-${PKGVER}
-PKGREVISION=	1
 DISTNAME=	hiawatha-v${PKGVER}
-PKGVER=		12.4
+PKGVER=		12.5
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_GITLAB:=hsleisink/hiawatha/-/archive/v${PKGVER}/}
 EXTRACT_SUFX=	.tar.gz

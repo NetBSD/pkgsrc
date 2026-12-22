@@ -1,9 +1,9 @@
-$NetBSD: distinfo,v 1.21 2026/09/30 20:58:57 hauke Exp $
+$NetBSD: distinfo,v 1.22 2026/12/22 22:18:07 hauke Exp $
 
-BLAKE2s (hiawatha-v12.4.tar.gz) = 2dea3604a6e58de421f19d24ac9dcb8099dc326e4b2b33543d30d1ec65bf3c28
-SHA512 (hiawatha-v12.4.tar.gz) = c8c0007864c5f20633c75f43dcd62f1e5ec2fe024979849259494f73d82b42c664e5f1f120f8d2fb609180f7147613516cdb0e5d4bae883facf1d97821a2356e
-Size (hiawatha-v12.4.tar.gz) = 3091346 bytes
-SHA1 (patch-CMakeLists.txt) = 653377ff610d73d92d800151aa3414eba0262a72
+BLAKE2s (hiawatha-v12.5.tar.gz) = 1ed8150c4b0812eea18942d1b0631781fdc1b02cbbf0d28f8dfc5f8f7304776f
+SHA512 (hiawatha-v12.5.tar.gz) = f3d7a0d0bdccd3918ba121444c382c150cd59087433b902a301faea59bb36693155af9c35f6f8a65127a52aee74dfbd1ef1fc9dd7f6562357c5d983646b9781a
+Size (hiawatha-v12.5.tar.gz) = 3187670 bytes
+SHA1 (patch-CMakeLists.txt) = 1c5e9bfe3153a9718eceba3bec20d5ba028089bf
 SHA1 (patch-config_hiawatha.conf.in) = 8a58402b0201ec6cd661f5d949e127edfe4b693a
 SHA1 (patch-extra_letsencrypt_letsencrypt.conf.in) = 718d44e883f8206fd88480c5503d962198992347
 SHA1 (patch-src_hiawatha.c) = f9ad176fe49ad73d0f4eb433d2f4f97c0a1ce351

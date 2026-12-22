@@ -1,13 +1,13 @@
-$NetBSD: patch-CMakeLists.txt,v 1.5 2026/09/30 20:58:57 hauke Exp $
+$NetBSD: patch-CMakeLists.txt,v 1.6 2026/12/22 22:18:07 hauke Exp $
 
 setuid binaries should not be writable by anyone.
 
 Keep build system from installing to PKG_SYSCONFDIR - we handle
 preference files ourselves.
 
---- CMakeLists.txt.orig	2026-09-26 08:48:13.000000000 +0000
+--- CMakeLists.txt.orig	2026-12-22 21:55:30.000000000 +0000
 +++ CMakeLists.txt
-@@ -185,14 +185,7 @@ endif()
+@@ -186,14 +186,7 @@ endif()
  # Installation
  install(TARGETS hiawatha ssi-cgi wigwam DESTINATION ${CMAKE_INSTALL_SBINDIR})
  install(TARGETS cgi-wrapper DESTINATION ${CMAKE_INSTALL_SBINDIR}
@@ -22,4 +22,4 @@ preference files ourselves.
 +	PERMISSIONS OWNER_READ OWNER_EXECUTE GROUP_READ GROUP_EXECUTE WORLD_READ WORLD_EXECUTE SETUID)
  
  install(FILES ${manual_pages} DESTINATION ${CMAKE_INSTALL_FULL_MANDIR}/man1)
- foreach(manpage ${manual_pages_in})
+ install(FILES ${manual_pages5} DESTINATION ${CMAKE_INSTALL_FULL_MANDIR}/man5)
