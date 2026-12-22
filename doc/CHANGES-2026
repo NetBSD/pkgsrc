@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9240 2026/12/21 10:52:37 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9241 2026/12/22 10:28:12 hauke Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13648,3 +13648,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/dehydrated to 0.7.2 [taca 2026-12-20]
 	Updated www/php-concrete-cms to 9.5.8 [taca 2026-12-20]
 	Updated devel/p5-Cache-Cache to 2.00 [wiz 2026-12-21]
+	Updated www/davical to 1.1.14 [hauke 2026-12-22]
