@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.5 2026/12/12 18:10:55 wiz Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/22 18:47:23 wiz Exp $
 
 PKGNAME=	${DISTNAME:S/emacs/emacs31/:S/-/-nox11-/}
-PKGREVISION=	4
+PKGREVISION=	5
 
 CONFLICTS+=	emacs31-[0-9]*
 
