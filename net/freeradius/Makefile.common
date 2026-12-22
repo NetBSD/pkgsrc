@@ -1,8 +1,8 @@
-# $NetBSD: Makefile.common,v 1.21 2026/12/15 17:08:02 manu Exp $
+# $NetBSD: Makefile.common,v 1.22 2026/12/22 18:36:41 wiedi Exp $
 # used by net/freeradius/Makefile.module
 
 DISTNAME=	freeradius-server-3.2.11
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	net
 MASTER_SITES=	https://www.freeradius.org/ftp/pub/freeradius/
 EXTRACT_SUFX=	.tar.bz2

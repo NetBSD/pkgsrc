@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.44 2026/12/15 17:01:49 bouyer Exp $
+@comment $NetBSD: PLIST,v 1.45 2026/12/22 18:36:41 wiedi Exp $
 bin/dhcpclient
 bin/map_unit
 bin/rad_counter
@@ -104,7 +104,6 @@ lib/rlm_always.${SHLIB_EXT}
 lib/rlm_attr_filter.${SHLIB_EXT}
 lib/rlm_cache.${SHLIB_EXT}
 lib/rlm_cache_rbtree.${SHLIB_EXT}
-lib/rlm_cache_sqlite.${SHLIB_EXT}
 lib/rlm_chap.${SHLIB_EXT}
 lib/rlm_counter.${SHLIB_EXT}
 lib/rlm_date.${SHLIB_EXT}
