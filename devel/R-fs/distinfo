@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.11 2026/06/01 22:12:15 mef Exp $
+$NetBSD: distinfo,v 1.12 2026/12/22 17:44:34 wiedi Exp $
 
 BLAKE2s (R/fs_2.1.0.tar.gz) = 8e304a53024fa963c343d4a0eb1b7418c5d6963f7acaf7fdc31f9be9080f4737
 SHA512 (R/fs_2.1.0.tar.gz) = 46a8623ebcc968018fec0b2c6c8c93a5ad8219642ad6bd4293b5ec4b17cb7229e8098cae95a87ff0283ccb225abddf5b27888403bf8d142fc56fa9561cb00c69
 Size (R/fs_2.1.0.tar.gz) = 1471347 bytes
-SHA1 (patch-src_Makevars) = f294fa0008cb0f01e8a640fd4feecd62904c8734
+SHA1 (patch-src_Makevars) = 1c529f8bb6be3361ea37839933cf8f7237ae7d07

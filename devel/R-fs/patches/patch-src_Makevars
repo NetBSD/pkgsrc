@@ -1,10 +1,11 @@
-$NetBSD: patch-src_Makevars,v 1.3 2026/06/01 22:12:15 mef Exp $
+$NetBSD: patch-src_Makevars,v 1.4 2026/12/22 17:44:34 wiedi Exp $
 
 Add NetBSD for lkvm location
+Add SunOS for setmode as well
 
---- src/Makevars.orig	2019-02-11 21:16:12.000000000 +0000
-+++ src/Makevars.in	2019-02-11 21:16:12.000000000 +0000
-@@ -12,6 +12,9 @@ endif
+--- src/Makevars.in.orig	2026-03-21 21:48:10.000000000 +0000
++++ src/Makevars.in
+@@ -8,12 +8,15 @@ UNAME := $(shell uname)
  ifeq ($(UNAME), FreeBSD)
  PKG_LIBS += -lkvm
  endif
@@ -13,4 +14,11 @@ Add NetBSD for lkvm location
 +endif
  ifeq ($(UNAME), OpenBSD)
  PKG_LIBS += -lkvm
+ endif
+ ifeq ($(UNAME), NetBSD)
+ PKG_LIBS += -lkvm
+ endif
+-ifneq ($(filter $(UNAME), Linux AIX OS400),)
++ifneq ($(filter $(UNAME), Linux AIX OS400 SunOS),)
+ OBJECTS +=  bsd/setmode.o bsd/strmode.o bsd/reallocarray.o
  endif
