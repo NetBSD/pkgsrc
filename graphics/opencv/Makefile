@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.177 2026/12/18 13:32:34 wiz Exp $
+# $NetBSD: Makefile,v 1.178 2026/12/22 22:22:10 wiedi Exp $
 
-PKGREVISION= 12
+PKGREVISION= 13
 .include "Makefile.common"
 
 DISTNAME=	opencv-${OPENCV_VERSION}
