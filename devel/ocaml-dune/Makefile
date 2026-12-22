@@ -1,8 +1,9 @@
-# $NetBSD: Makefile,v 1.21 2026/03/28 10:22:15 wiz Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/22 23:09:21 wiedi Exp $
 
 .include "Makefile.common"
 
 PKGNAME=	ocaml-${DISTNAME}
+PKGREVISION=	1
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -12,7 +13,7 @@ COMMENT=	Composable build system for OCaml
 CONFLICTS=	ocaml-jbuilder-[0-9]*
 SUPERSEDES=	ocaml-jbuilder-[0-9]*
 
-USE_TOOLS+=		gmake
+USE_TOOLS+=		gmake git
 USE_LANGUAGES=		# none
 UNLIMIT_RESOURCES+=	stacksize
 
@@ -22,6 +23,8 @@ CONFIGURE_ARGS=		--libdir ${PREFIX}/lib/ocaml --libdir ${PREFIX}/${OCAML_SITELIB
 BUILD_TARGET=		release
 MAKE_ENV+=		MAKE_JOBS=${MAKE_JOBS:U1}
 INSTALLATION_DIRS+=	bin ${PKGMANDIR}/man1 ${PKGMANDIR}/man5 ${OCAML_SITELIBDIR}/dune
+
+CFLAGS.SunOS+=		-D__EXTENSIONS__ -DEV_USE_INOTIFY=0
 
 OCAML_USE_FINDLIB=	yes
 OCAML_FINDLIB_DIRS=	dune
