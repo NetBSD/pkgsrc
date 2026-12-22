@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.39 2026/12/06 22:52:18 tm Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/22 19:39:07 wiedi Exp $
 
 VERSION=	7.9.0p0
 DISTNAME=	opensmtpd-${VERSION}
+PKGREVISION=	1
 CATEGORIES=	mail net
 MASTER_SITES=	https://www.opensmtpd.org/archives/
 
@@ -30,6 +31,8 @@ DEPENDS+=	mozilla-rootcerts-[0-9]*:../../security/mozilla-rootcerts
 PLIST_SRC=	PLIST.common
 
 CFLAGS.SunOS+=	-D__EXTENSIONS__
+CONFIGURE_ENV.SunOS+=	ac_cv_search___b64_ntop=no
+CONFIGURE_ENV.SunOS+=	ac_cv_search___b64_pton=no
 
 PKG_GROUPS=		_smtpd _smtpq
 PKG_USERS=		_smtpd:_smtpd _smtpq:_smtpq

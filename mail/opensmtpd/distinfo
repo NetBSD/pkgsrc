@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.17 2026/11/28 16:49:06 vins Exp $
+$NetBSD: distinfo,v 1.18 2026/12/22 19:39:07 wiedi Exp $
 
 BLAKE2s (opensmtpd-7.9.0p0.tar.gz) = d07298faa480d923c17dc14eb54fc0530146b43452dc07f612e299e45285d6eb
 SHA512 (opensmtpd-7.9.0p0.tar.gz) = 8a893adb5c291f19a64b569df27565ddeee8c13f376146b13f33b4515d4ac5f149cad351ab2a4624bc81cf182ccf84307f36283ab0e33de0944e67f8aef3e919
@@ -10,6 +10,7 @@ SHA1 (patch-openbsd-compat_getpeereid.c) = 8d60140bffcabb6accf9b7bbe0f419c2c25d3
 SHA1 (patch-openbsd-compat_imsg-buffer.c) = 4b6861eec3461a192e20aa2daba4d74bd2659339
 SHA1 (patch-openbsd-compat_imsg.c) = 762b2ae2362716947ea007fa229e9e31fa6d08f3
 SHA1 (patch-openbsd-compat_libtls_tls.c) = 09b9ab78709e8989b86843a5ddc24a0a7231c604
+SHA1 (patch-usr.sbin_smtpd_mta__session.c) = 3b7add9a93f9a76ebd65ec1fbd56ad4f3a816b78
 SHA1 (patch-usr.sbin_smtpd_proxy.c) = 895d3e9532bf53dcdb7a52825043acacac51b378
 SHA1 (patch-usr.sbin_smtpd_queue__fs.c) = f40d5be4c05d8d54f7368af8d20f4ee007860dc7
 SHA1 (patch-usr.sbin_smtpd_smtp__session.c) = 88f95cf9d228c1873d9780bf4977a9ca6ab4e410
