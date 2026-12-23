@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/04/09 21:52:47 gutteridge Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/23 17:44:21 gutteridge Exp $
 bin/xfce4-screenshooter
 lib/xfce4/panel/plugins/libscreenshooterplugin.so
 man/man1/xfce4-screenshooter.1
@@ -40,6 +40,7 @@ share/locale/ja/LC_MESSAGES/xfce4-screenshooter.mo
 share/locale/ka/LC_MESSAGES/xfce4-screenshooter.mo
 share/locale/kk/LC_MESSAGES/xfce4-screenshooter.mo
 share/locale/ko/LC_MESSAGES/xfce4-screenshooter.mo
+share/locale/lo/LC_MESSAGES/xfce4-screenshooter.mo
 share/locale/lt/LC_MESSAGES/xfce4-screenshooter.mo
 share/locale/lv/LC_MESSAGES/xfce4-screenshooter.mo
 share/locale/ms/LC_MESSAGES/xfce4-screenshooter.mo

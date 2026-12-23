@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.87 2026/12/18 13:35:12 wiz Exp $
+# $NetBSD: Makefile,v 1.88 2026/12/23 17:44:21 gutteridge Exp $
 
-PKGREVISION= 7
 .include "../../meta-pkgs/xfce4/Makefile.common"
 
-VERSION=	1.11.3
+VERSION=	1.11.4
 DISTNAME=	xfce4-screenshooter-${VERSION}
 CATEGORIES=	x11
 MASTER_SITES=	https://archive.xfce.org/src/apps/xfce4-screenshooter/${VERSION:R}/
