@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9249 2026/12/23 11:17:20 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9250 2026/12/23 17:44:40 gutteridge Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13657,3 +13657,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/ap-modsecurity2 to 2.9.17 [drixter 2026-12-23]
 	Updated security/p5-CryptX to 0.093 [wiz 2026-12-23]
 	Updated devel/p5-CHI to 0.63 [wiz 2026-12-23]
+	Updated x11/xfce4-screenshooter to 1.11.4 [gutteridge 2026-12-23]
