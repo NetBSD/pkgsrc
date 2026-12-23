@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.144 2026/12/18 13:33:09 wiz Exp $
+# $NetBSD: Makefile,v 1.145 2026/12/23 17:47:03 gutteridge Exp $
 
 META_PACKAGE=	yes
 
 .include "../../meta-pkgs/xfce4/Makefile.common"
 
 DISTNAME=	xfce4-extras-${XFCE4_VERSION}
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	meta-pkgs
 COMMENT=	Meta-package for extra optional items for the Xfce desktop environment
 
@@ -33,7 +33,7 @@ DEPENDS+=	xfce4-netload-plugin>=1.4.2:../../sysutils/xfce4-netload-plugin
 DEPENDS+=	xfce4-notes-plugin>=1.11.2:../../x11/xfce4-notes-plugin
 DEPENDS+=	xfce4-notifyd>=0.9.7:../../x11/xfce4-notifyd
 DEPENDS+=	xfce4-places-plugin>=1.8.4:../../x11/xfce4-places-plugin
-DEPENDS+=	xfce4-screenshooter>=1.11.1:../../x11/xfce4-screenshooter
+DEPENDS+=	xfce4-screenshooter>=1.11.4:../../x11/xfce4-screenshooter
 DEPENDS+=	xfce4-smartbookmark-plugin>=0.5.3:../../misc/xfce4-smartbookmark-plugin
 DEPENDS+=	xfce4-time-out-plugin>=1.1.4:../../misc/xfce4-time-out-plugin
 DEPENDS+=	xfce4-timer-plugin>=1.7.3:../../time/xfce4-timer-plugin
