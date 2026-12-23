@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9246 2026/12/23 05:39:44 fox Exp $
+$NetBSD: CHANGES-2026,v 1.9247 2026/12/23 10:50:02 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13654,3 +13654,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/hiawatha to 12.5 [hauke 2026-12-22]
 	Updated security/wolfssl to 5.9.6 [fox 2026-12-23]
 	Updated audio/fasttracker2 to 2.32 [fox 2026-12-23]
+	Updated security/ap-modsecurity2 to 2.9.17 [drixter 2026-12-23]
