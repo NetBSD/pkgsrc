@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9245 2026/12/23 05:32:53 fox Exp $
+$NetBSD: CHANGES-2026,v 1.9246 2026/12/23 05:39:44 fox Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13653,3 +13653,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated editors/emacs31-nox11 to 31.1nb5 [wiz 2026-12-22]
 	Updated www/hiawatha to 12.5 [hauke 2026-12-22]
 	Updated security/wolfssl to 5.9.6 [fox 2026-12-23]
+	Updated audio/fasttracker2 to 2.32 [fox 2026-12-23]
