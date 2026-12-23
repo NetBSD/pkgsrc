@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/12/09 08:36:23 bsiegert Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/23 06:11:03 kim Exp $
 
-DISTNAME=		sesh-2.34.0
-PKGREVISION=		1
+DISTNAME=		sesh-2.39.0
 CATEGORIES=		misc
 MASTER_SITES=		${MASTER_SITE_GITHUB:=joshmedeski/}
 GITHUB_TAG=		v${PKGVERSION_NOREV}
