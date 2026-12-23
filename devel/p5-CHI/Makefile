@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.22 2026/07/16 19:01:55 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/23 11:16:43 wiz Exp $
 
-DISTNAME=	CHI-0.61
+DISTNAME=	CHI-0.63
 PKGNAME=	p5-${DISTNAME}
-PKGREVISION=	3
 CATEGORIES=	devel perl5
-MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=CHI/}
+MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=../../authors/id/A/AS/ASB/}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://metacpan.org/release/CHI
