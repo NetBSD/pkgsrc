@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.36 2026/12/20 14:47:20 taca Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/23 14:16:41 taca Exp $
 #
 
 DISTNAME=	sary-ruby-1.2.0
@@ -11,6 +11,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://sary.sourceforge.net/
 COMMENT=	Ruby Binding of Sary
 LICENSE=	gnu-lgpl-v2.1
+
+RUBY_VERSIONS_ACCEPTED=	33
 
 USE_RUBY_EXTCONF=	yes
 USE_TOOLS+=		pkg-config
