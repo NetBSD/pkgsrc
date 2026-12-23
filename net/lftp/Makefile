@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.158 2026/11/11 11:55:04 wiz Exp $
+# $NetBSD: Makefile,v 1.159 2026/12/23 09:28:55 wiedi Exp $
 
 DISTNAME=	lftp-4.9.3
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	net
 MASTER_SITES=	http://lftp.yar.ru/ftp/
 MASTER_SITES+=	ftp://ftp.st.ryukoku.ac.jp/pub/network/ftp/lftp/
