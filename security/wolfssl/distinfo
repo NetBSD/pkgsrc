@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.34 2026/09/28 03:34:47 fox Exp $
+$NetBSD: distinfo,v 1.35 2026/12/23 05:32:31 fox Exp $
 
-BLAKE2s (wolfssl-5.9.4.zip) = 0abc0b9ed9c1ea3a41973f9c7712d05aeeadfaadcf3e8d5e492008be98b7f334
-SHA512 (wolfssl-5.9.4.zip) = ceb4ca01be9d892e3d40398f0e9374b5ec20ebc0b378b1b9e06784cdbfd360b0c826615c532ff785adb41726940032b631acdaab120f6ebc506f463398f35ddc
-Size (wolfssl-5.9.4.zip) = 36334939 bytes
+BLAKE2s (wolfssl-5.9.6.zip) = e00df8374a824d6ec45b2f7b2e0fad082163d38ec4fb7f8f3a5b79fd723e936f
+SHA512 (wolfssl-5.9.6.zip) = f0def40ea9d79a7d3c4e95925b190a74d38e44ff0d5b5bb6fb7498aabe5eee7fac78d8471e82bc735ec28a128e075904a03f5f6b1f0d487ca8959499ee5d9c70
+Size (wolfssl-5.9.6.zip) = 40372859 bytes

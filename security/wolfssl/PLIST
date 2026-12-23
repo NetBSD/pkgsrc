@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.20 2026/09/28 03:34:47 fox Exp $
+@comment $NetBSD: PLIST,v 1.21 2026/12/23 05:32:31 fox Exp $
 bin/wolfssl-config
 include/wolfssl/callbacks.h
 include/wolfssl/certs_test.h
@@ -99,6 +99,7 @@ include/wolfssl/wolfcrypt/ecc.h
 include/wolfssl/wolfcrypt/eccsi.h
 include/wolfssl/wolfcrypt/ed25519.h
 include/wolfssl/wolfcrypt/ed448.h
+include/wolfssl/wolfcrypt/entropy-timers.h
 include/wolfssl/wolfcrypt/error-crypt.h
 include/wolfssl/wolfcrypt/falcon.h
 include/wolfssl/wolfcrypt/fe_448.h
@@ -124,12 +125,28 @@ include/wolfssl/wolfcrypt/oid_sum.h
 include/wolfssl/wolfcrypt/pkcs12.h
 include/wolfssl/wolfcrypt/pkcs7.h
 include/wolfssl/wolfcrypt/poly1305.h
+include/wolfssl/wolfcrypt/port/altera/altera_fcs.h
+include/wolfssl/wolfcrypt/port/nordic/cracen_cryptocb.h
+include/wolfssl/wolfcrypt/port/nordic/cracen_hw.h
+include/wolfssl/wolfcrypt/port/nordic/cracen_regs.h
+include/wolfssl/wolfcrypt/port/nordic/cracen_settings.h
+include/wolfssl/wolfcrypt/port/nuvoton/nuvoton_cryptocb.h
+include/wolfssl/wolfcrypt/port/nuvoton/nuvoton_key.h
+include/wolfssl/wolfcrypt/port/nuvoton/nuvoton_settings.h
+include/wolfssl/wolfcrypt/port/silabs/silabs_aes.h
+include/wolfssl/wolfcrypt/port/silabs/silabs_cryptocb.h
+include/wolfssl/wolfcrypt/port/silabs/silabs_ecc.h
+include/wolfssl/wolfcrypt/port/silabs/silabs_hash.h
+include/wolfssl/wolfcrypt/port/silabs/silabs_random.h
+include/wolfssl/wolfcrypt/port/silabs/silabs_settings.h
+include/wolfssl/wolfcrypt/port/silabs/silabs_shim.h
 include/wolfssl/wolfcrypt/puf.h
 include/wolfssl/wolfcrypt/pwdbased.h
 include/wolfssl/wolfcrypt/random.h
 include/wolfssl/wolfcrypt/rc2.h
 include/wolfssl/wolfcrypt/ripemd.h
 include/wolfssl/wolfcrypt/rng_bank.h
+include/wolfssl/wolfcrypt/rng_noisesrc.h
 include/wolfssl/wolfcrypt/rsa.h
 include/wolfssl/wolfcrypt/sakke.h
 include/wolfssl/wolfcrypt/settings.h
@@ -152,6 +169,7 @@ include/wolfssl/wolfcrypt/wc_compat.h
 include/wolfssl/wolfcrypt/wc_encrypt.h
 include/wolfssl/wolfcrypt/wc_frodokem.h
 include/wolfssl/wolfcrypt/wc_frodokem_mat.h
+include/wolfssl/wolfcrypt/wc_hqc.h
 include/wolfssl/wolfcrypt/wc_keystore.h
 include/wolfssl/wolfcrypt/wc_lms.h
 include/wolfssl/wolfcrypt/wc_mldsa.h
@@ -172,6 +190,7 @@ lib/pkgconfig/wolfssl.pc
 share/doc/wolfssl/ALGORITHM_DEFINES.md
 share/doc/wolfssl/ASM_AND_MATH_DEFINES.md
 share/doc/wolfssl/CRA.md
+share/doc/wolfssl/OPENSSL_OPTION_MAPPING.md
 share/doc/wolfssl/QUIC.md
 share/doc/wolfssl/README.txt
 share/doc/wolfssl/SBOM.md

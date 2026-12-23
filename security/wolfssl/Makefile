@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.33 2026/09/28 03:34:47 fox Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/23 05:32:31 fox Exp $
 
-DISTNAME=	wolfssl-5.9.4
+DISTNAME=	wolfssl-5.9.6
 CATEGORIES=	security
 MASTER_SITES=	https://www.wolfssl.com/
 EXTRACT_SUFX=	.zip
@@ -19,6 +19,7 @@ CONFIGURE_ARGS+=	--enable-ecc
 CONFIGURE_ARGS+=	--enable-ipv6
 CONFIGURE_ARGS+=	--enable-keygen
 CONFIGURE_ARGS+=	--enable-opensslextra
+CONFIGURE_ARGS+=	--enable-reproducible-build
 CONFIGURE_ARGS+=	--enable-ripemd
 CONFIGURE_ARGS+=	--enable-sha512
 CONFIGURE_ARGS+=	--enable-shared
