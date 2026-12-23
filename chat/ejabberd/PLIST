@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.69 2026/08/06 16:22:59 gdt Exp $
+@comment $NetBSD: PLIST,v 1.70 2026/12/23 14:51:19 gdt Exp $
 lib/${PKGNAME}/COPYING
 lib/${PKGNAME}/ebin/ELDAPv3.beam
 lib/${PKGNAME}/ebin/acl.beam
@@ -385,8 +385,6 @@ lib/${PKGNAME}/priv/mod_invites/reset_error.html
 lib/${PKGNAME}/priv/mod_invites/reset_success.html
 lib/${PKGNAME}/priv/mod_invites/reset_token.html
 lib/${PKGNAME}/priv/mod_invites/roster.html
-lib/${PKGNAME}/priv/mod_invites/static/bootstrap/css/bootstrap.min.css
-lib/${PKGNAME}/priv/mod_invites/static/bootstrap/js/bootstrap.min.js
 lib/${PKGNAME}/priv/mod_invites/static/favicon.png
 lib/${PKGNAME}/priv/mod_invites/static/illus-empty.svg
 lib/${PKGNAME}/priv/mod_invites/static/invite.css

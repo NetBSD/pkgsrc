@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.120 2026/10/08 15:26:08 gdt Exp $
+# $NetBSD: Makefile,v 1.121 2026/12/23 14:51:19 gdt Exp $
 
 DISTNAME=	ejabberd-26.09
+PKGREVISION=	1
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GITHUB:=processone/}
 
@@ -80,20 +81,6 @@ DEPENDS+=	erlang-stun>=1.2.21:../../net/erlang-stun
 DEPENDS+=	erlang-xmpp>=1.13.4:../../net/erlang-xmpp
 DEPENDS+=	erlang-yconf>=1.0.22:../../textproc/erlang-yconf
 
-# dl_invites_page_deps.sh uses sha256sum which is a linuxism; patch it
-# to use a g prefix to align with our TOOLS requirements of coreutils.
-# Not yet addressed upstream.
-TOOL_DEPENDS+=		coreutils-[0-9]*:../../sysutils/coreutils
-SUBST_CLASSES+=		invites
-SUBST_MESSAGE.invites=	Fixing Linuxism of sha256sum
-SUBST_STAGE.invites=	pre-configure
-SUBST_FILES.invites=	tools/dl_invites_page_deps.sh
-SUBST_SED.invites=	-e 's/sha256sum/g&/'
-
-# Leave network usage at build time unremediated, on the theory that
-# updating for security fixes is more important than ick reduction.
-ALLOW_NETWORK_ACCESS=	yes
-
 BUILD_DEFS+=		EJABBERD_USER EJABBERD_GROUP EJABBERD_LOGDIR
 BUILD_DEFS+=		EJABBERD_PIDDIR EJABBERD_DB
 BUILD_DEFS+=		VARBASE
@@ -115,6 +102,29 @@ CONFIGURE_ARGS+=	--enable-user=${EJABBERD_USER}
 CONFIGURE_ARGS+=	--enable-group=${EJABBERD_GROUP}
 CONFIGURE_ARGS+=	--sysconfdir=${PKG_SYSCONFBASEDIR}
 CONFIGURE_ARGS+=	--localstatedir=${VARBASE}
+
+# ejabberd has complicated code to build or download frontend code for
+# the invitation module.  Downloading is never ok, and in theory
+# building it (which requires npm) could be added as an option.
+# However, none of the zero people that said they use ejabberd from
+# pkgsrc report using mod_invites, so this is deferred.
+.if 1
+CONFIGURE_ARGS+=	--enable-bootstrap=no
+.else
+# dl_invites_page_deps.sh uses sha256sum which is a linuxism; patch it
+# to use a g prefix to align with our TOOLS requirements of coreutils.
+# Not yet addressed upstream.
+TOOL_DEPENDS+=		coreutils-[0-9]*:../../sysutils/coreutils
+SUBST_CLASSES+=		invites
+SUBST_MESSAGE.invites=	Fixing Linuxism of sha256sum
+SUBST_STAGE.invites=	pre-configure
+SUBST_FILES.invites=	tools/dl_invites_page_deps.sh
+SUBST_SED.invites=	-e 's/sha256sum/g&/'
+
+# Leave network usage at build time unremediated, on the theory that
+# updating for security fixes is more important than ick reduction.
+ALLOW_NETWORK_ACCESS=	yes
+.endif
 
 RCD_SCRIPTS=		ejabberd
 
