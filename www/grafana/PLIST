@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.46 2026/11/13 12:27:34 wiz Exp $
+@comment $NetBSD: PLIST,v 1.47 2026/12/23 23:36:11 he Exp $
 bin/grafana
 share/grafana/conf/defaults.ini
 share/grafana/conf/ldap.toml
@@ -576,6 +576,7 @@ share/grafana/public/app/core/utils/timePicker.test.ts
 share/grafana/public/app/core/utils/timePicker.ts
 share/grafana/public/app/core/utils/timeRegions.test.ts
 share/grafana/public/app/core/utils/timeRegions.ts
+share/grafana/public/app/core/utils/url.ts
 share/grafana/public/app/core/utils/urlToken.ts
 share/grafana/public/app/core/utils/version.ts
 share/grafana/public/app/dev-utils.ts
@@ -5669,6 +5670,7 @@ share/grafana/public/app/plugins/datasource/alertmanager/types.ts
 share/grafana/public/app/plugins/datasource/azuremonitor/CHANGELOG.md
 share/grafana/public/app/plugins/datasource/azuremonitor/README.md
 share/grafana/public/app/plugins/datasource/azuremonitor/azureMetadata/logsResourceTypes.ts
+share/grafana/public/app/plugins/datasource/azuremonitor/azureMetadata/multiResourceCompatibleTypes.json
 share/grafana/public/app/plugins/datasource/azuremonitor/azureMetadata/resourceTypes.ts
 share/grafana/public/app/plugins/datasource/azuremonitor/azure_log_analytics/azure_log_analytics_datasource.test.ts
 share/grafana/public/app/plugins/datasource/azuremonitor/azure_log_analytics/azure_log_analytics_datasource.ts
@@ -5826,6 +5828,7 @@ share/grafana/public/app/plugins/datasource/azuremonitor/dist/360.js.map
 share/grafana/public/app/plugins/datasource/azuremonitor/dist/CHANGELOG.md
 share/grafana/public/app/plugins/datasource/azuremonitor/dist/LICENSE
 share/grafana/public/app/plugins/datasource/azuremonitor/dist/README.md
+share/grafana/public/app/plugins/datasource/azuremonitor/dist/azureMetadata/multiResourceCompatibleTypes.json
 share/grafana/public/app/plugins/datasource/azuremonitor/dist/dashboards/adx.json
 share/grafana/public/app/plugins/datasource/azuremonitor/dist/dashboards/appInsights.json
 share/grafana/public/app/plugins/datasource/azuremonitor/dist/dashboards/appInsightsFailureDependencies.json
@@ -6810,6 +6813,7 @@ share/grafana/public/app/plugins/panel/news/NewsPanel.tsx
 share/grafana/public/app/plugins/panel/news/README.md
 share/grafana/public/app/plugins/panel/news/atom.test.ts
 share/grafana/public/app/plugins/panel/news/atom.ts
+share/grafana/public/app/plugins/panel/news/component/News.test.tsx
 share/grafana/public/app/plugins/panel/news/component/News.tsx
 share/grafana/public/app/plugins/panel/news/constants.ts
 share/grafana/public/app/plugins/panel/news/feed.ts
@@ -7333,8 +7337,8 @@ share/grafana/public/build-swagger/970.c9e7d12e0715714dbc64.js.map
 share/grafana/public/build-swagger/9838.a298dde600ed0843afd2.js
 share/grafana/public/build-swagger/9838.a298dde600ed0843afd2.js.map
 share/grafana/public/build-swagger/app.100b65854c05b277e7c3.css
-share/grafana/public/build-swagger/app.56c9415d62dcf9d82c68.js
-share/grafana/public/build-swagger/app.56c9415d62dcf9d82c68.js.map
+share/grafana/public/build-swagger/app.4141a75609aa4875e569.js
+share/grafana/public/build-swagger/app.4141a75609aa4875e569.js.map
 share/grafana/public/build-swagger/assets-manifest.json
 share/grafana/public/build-swagger/b797181c93b3755f4fa1.ttf
 share/grafana/public/build-swagger/react-monaco-editor.48daebd629d506724bb7.js
@@ -7502,8 +7506,8 @@ share/grafana/public/build/3303.b0db3b20a5f0e3f0b127.js
 share/grafana/public/build/3303.b0db3b20a5f0e3f0b127.js.map
 share/grafana/public/build/3338.6b55b6a79e763486230f.js
 share/grafana/public/build/3338.6b55b6a79e763486230f.js.map
-share/grafana/public/build/3340.392d81b501dc9ee4fc46.js
-share/grafana/public/build/3340.392d81b501dc9ee4fc46.js.map
+share/grafana/public/build/3340.b300e47a6a0cbb60e340.js
+share/grafana/public/build/3340.b300e47a6a0cbb60e340.js.map
 share/grafana/public/build/344.7e93e24397617b3f70e2.js
 share/grafana/public/build/344.7e93e24397617b3f70e2.js.map
 share/grafana/public/build/3445.8964200f6b525fadf4db.js
@@ -7702,8 +7706,8 @@ share/grafana/public/build/6501.043378113680f35f1e24.js
 share/grafana/public/build/6501.043378113680f35f1e24.js.map
 share/grafana/public/build/6502.e9a08735c0018984e036.js
 share/grafana/public/build/6502.e9a08735c0018984e036.js.map
-share/grafana/public/build/6540.cc5f2320e91c884eca5a.js
-share/grafana/public/build/6540.cc5f2320e91c884eca5a.js.map
+share/grafana/public/build/6540.7b1aff9efc308cb7c317.js
+share/grafana/public/build/6540.7b1aff9efc308cb7c317.js.map
 share/grafana/public/build/6594.712e3495aacd29e922be.js
 share/grafana/public/build/6594.712e3495aacd29e922be.js.map
 share/grafana/public/build/661.378e850017c290ad26a6.js
@@ -9888,8 +9892,8 @@ share/grafana/public/build/pluginSandbox.fd5dc75a2c9cb4ec3538.js
 share/grafana/public/build/pluginSandbox.fd5dc75a2c9cb4ec3538.js.map
 share/grafana/public/build/react-codemirror-editor.bfe0a0424f7d45fe52c2.js
 share/grafana/public/build/react-codemirror-editor.bfe0a0424f7d45fe52c2.js.map
-share/grafana/public/build/runtime.8ce8fe3b082d85bf9069.js
-share/grafana/public/build/runtime.8ce8fe3b082d85bf9069.js.map
+share/grafana/public/build/runtime.c268352fceecf39201f4.js
+share/grafana/public/build/runtime.c268352fceecf39201f4.js.map
 share/grafana/public/build/statPanel.280c9ee0cecc3c4a4196.js
 share/grafana/public/build/statPanel.280c9ee0cecc3c4a4196.js.map
 share/grafana/public/build/stateTimelinePanel.b082dce6bce337581775.js
