@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9248 2026/12/23 11:14:30 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9249 2026/12/23 11:17:20 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13656,3 +13656,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated audio/fasttracker2 to 2.32 [fox 2026-12-23]
 	Updated security/ap-modsecurity2 to 2.9.17 [drixter 2026-12-23]
 	Updated security/p5-CryptX to 0.093 [wiz 2026-12-23]
+	Updated devel/p5-CHI to 0.63 [wiz 2026-12-23]
