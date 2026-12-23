@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9251 2026/12/23 18:06:58 gutteridge Exp $
+$NetBSD: CHANGES-2026,v 1.9252 2026/12/23 19:53:57 kim Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13659,3 +13659,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-CHI to 0.63 [wiz 2026-12-23]
 	Updated x11/xfce4-screenshooter to 1.11.4 [gutteridge 2026-12-23]
 	Updated meta-pkgs/xfce4-extras to 4.20.0nb42 [gutteridge 2026-12-23]
+	Updated misc/sesh to 2.39.0 [kim 2026-12-23]
