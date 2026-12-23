@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.158 2026/12/09 08:36:41 bsiegert Exp $
+# $NetBSD: Makefile,v 1.159 2026/12/23 09:18:43 he Exp $
 
 DISTNAME=	grafana-13.2.6
 PKGREVISION=	1
@@ -71,7 +71,9 @@ INSTALLATION_DIRS+=	share/grafana/public
 CONF_FILES+=	${PREFIX}/share/grafana/conf/sample.ini \
 		${PKG_SYSCONFDIR}/grafana.conf
 
+GO_MODULE_FILES+=	github.com/coreos/go-systemd/v22/@v/v22.7.0.zip
 GO_MODULE_EXTRACT+=	github.com_coreos_go-systemd_v22_@v_v22.7.0.zip
+GO_MODULE_FILES+=	k8s.io/apiserver/@v/v0.36.2.zip
 GO_MODULE_EXTRACT+=	k8s.io_apiserver_@v_v0.36.2.zip
 
 post-extract:
