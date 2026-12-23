@@ -1,14 +1,14 @@
-$NetBSD: distinfo,v 1.52 2026/12/13 22:27:50 nia Exp $
+$NetBSD: distinfo,v 1.53 2026/12/23 16:47:13 nia Exp $
 
-BLAKE2s (palemoon-35.1.0/icudt78b.dat.gz) = f7414c79346600686ea9e0660e2604156b04cf655cb70e04915fdfd15f24ce93
-SHA512 (palemoon-35.1.0/icudt78b.dat.gz) = 5ea8779e6f8809cdd30662da7fc1f578274d8a9ea79ed0f2ae63807bb9ae0bcbe1f8302d4ba4d58d2997d46a3bcb10f0697288b16e19c7cfb5af288358cde314
-Size (palemoon-35.1.0/icudt78b.dat.gz) = 13078670 bytes
-BLAKE2s (palemoon-35.1.0/palemoon.tar.gz) = 9a7e30933648ca0ec3597ad0f1f3af76ef69333919c6fdc38095d0f29d6fee34
-SHA512 (palemoon-35.1.0/palemoon.tar.gz) = cb0f437cc824e8dc24524407a915d72e4bf71a6775b652cd9afd1664c592bb8921b4e1082f83fa627e395fcb421372a2b1ac88e58c3b1dc3281ea381c44b3339
-Size (palemoon-35.1.0/palemoon.tar.gz) = 5618277 bytes
-BLAKE2s (palemoon-35.1.0/uxp.tar.gz) = d4539c3d2c2174d17f30ec59c787a125e7cf95d3141ed005c2a831ec43323a8b
-SHA512 (palemoon-35.1.0/uxp.tar.gz) = 2469d061fb43c1bd14ba538df27d08c42360f5fe3fa7c1a5a740e1841e3ee9890a6d7b2f2a1486eb144cca776424c8e15862a84ce638676604caf60b1c86c404
-Size (palemoon-35.1.0/uxp.tar.gz) = 286438769 bytes
+BLAKE2s (palemoon-35.1.1/icudt78b.dat.gz) = f7414c79346600686ea9e0660e2604156b04cf655cb70e04915fdfd15f24ce93
+SHA512 (palemoon-35.1.1/icudt78b.dat.gz) = 5ea8779e6f8809cdd30662da7fc1f578274d8a9ea79ed0f2ae63807bb9ae0bcbe1f8302d4ba4d58d2997d46a3bcb10f0697288b16e19c7cfb5af288358cde314
+Size (palemoon-35.1.1/icudt78b.dat.gz) = 13078670 bytes
+BLAKE2s (palemoon-35.1.1/palemoon.tar.gz) = 36ce5b97f0cd14ce604dfe34a1d318932206a9e0f8869da46dd48a99a312c7fc
+SHA512 (palemoon-35.1.1/palemoon.tar.gz) = 3966a5e2c343ac411eabaa019cc6197f21282883f787cbb869c28d8f92266052c21c8017421375ccfce30ada8954928653b323f5f7a031f70a2108f0ee24f79e
+Size (palemoon-35.1.1/palemoon.tar.gz) = 5618265 bytes
+BLAKE2s (palemoon-35.1.1/uxp.tar.gz) = 550fe94b5d40c593161566d20900aff98bb2edaad53037c873e24a7b58f72471
+SHA512 (palemoon-35.1.1/uxp.tar.gz) = d19ce220da0a96989a4dab065f8b977ce2825421fddfdedadc5223b50b610eea8cc77b039eaa3a87a1bc484198a2c806a4c56be37477d245965240e34fbcf850
+Size (palemoon-35.1.1/uxp.tar.gz) = 286430348 bytes
 SHA1 (patch-palemoon_app_profile_palemoon.js) = 0687dccbb5adff1ee0ea71fef4ebd46174a434d4
 SHA1 (patch-platform__ipc__chromium__src__third__party__libevent__kqueue.c) = 4064ba31a324ed9fdcae64274b6a632be7d45fa0
 SHA1 (patch-platform_build_autoconf_compiler-opts.m4) = 070755db1960b1f42c98adcfcc32b0ee79ae0952

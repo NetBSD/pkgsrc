@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.60 2026/12/18 13:34:40 wiz Exp $
+# $NetBSD: Makefile,v 1.61 2026/12/23 16:47:13 nia Exp $
 
 PM_GTK_VER=	2
 
-PKGREVISION= 2
 .include "Makefile.common"
 
 PKGNAME=	palemoon-${PM_VER}

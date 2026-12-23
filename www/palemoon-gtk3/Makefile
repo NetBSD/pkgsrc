@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.16 2026/12/18 13:34:40 wiz Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/23 16:47:13 nia Exp $
 
 PM_GTK_VER=	3
 
-PKGREVISION= 2
 .include "../../www/palemoon/Makefile.common"
 .include "../../www/palemoon/hacks.mk"
 
