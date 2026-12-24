@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.63 2026/12/09 20:10:53 wiz Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/24 21:37:23 wiz Exp $
 
 DISTNAME=		majordomo-1.94.5
-PKGREVISION=		29
+PKGREVISION=		30
 CATEGORIES=		mail
 MASTER_SITES+=		# ftp://ftp-europe.sgi.com/other/majordomo/1.94.5/
 EXTRACT_SUFX=		.tgz
@@ -121,8 +121,8 @@ SPECIAL_PERMS+=		libexec/majordomo/Tools/makeindex.pl ${REAL_ROOT_USER} ${MAJORD
 SPECIAL_PERMS+=		libexec/majordomo/Tools/new-list ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755
 SPECIAL_PERMS+=		libexec/majordomo/Tools/sequencer ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755
 SPECIAL_PERMS+=		libexec/majordomo/archive ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755
-SPECIAL_PERMS+=		libexec/majordomo/archive2.p ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755l
-SPECIAL_PERMS+=		libexec/majordomo/bounce-remind ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755d
+SPECIAL_PERMS+=		libexec/majordomo/archive2.p ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755
+SPECIAL_PERMS+=		libexec/majordomo/bounce-remind ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755
 SPECIAL_PERMS+=		libexec/majordomo/config-test ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755
 SPECIAL_PERMS+=		libexec/majordomo/config_parse.pl ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755
 SPECIAL_PERMS+=		libexec/majordomo/digest ${REAL_ROOT_USER} ${MAJORDOMO_GROUP} 0755
