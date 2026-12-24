@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9256 2026/12/24 08:34:40 kim Exp $
+$NetBSD: CHANGES-2026,v 1.9257 2026/12/24 08:35:36 kim Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13665,3 +13665,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/grafana to 13.2.9 [he 2026-12-23]
 	Updated devel/py-shtab to 1.14.2 [kim 2026-12-24]
 	Updated misc/py-libtmux to 0.70.0 [kim 2026-12-24]
+	Updated misc/py-tmuxp to 1.84.0 [kim 2026-12-24]
