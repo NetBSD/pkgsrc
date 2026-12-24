@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9262 2026/12/24 21:38:03 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9263 2026/12/24 22:04:33 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13671,3 +13671,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated x11/liblxqt to 2.5.1 [gutteridge 2026-12-24]
 	Updated meta-pkgs/lxqt to 2.5.0nb1 [gutteridge 2026-12-24]
 	Updated mail/majordomo to 1.94.5nb30 [wiz 2026-12-24]
+	Updated audio/navidrome to 0.66.0 [wiz 2026-12-24]
