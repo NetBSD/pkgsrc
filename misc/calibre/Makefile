@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.328 2026/12/18 13:33:09 wiz Exp $
+# $NetBSD: Makefile,v 1.329 2026/12/24 23:42:35 wiz Exp $
 
 # Needs update to 6.9.0
 DISTNAME=	calibre-5.44.0
@@ -43,7 +43,10 @@ TOOL_DEPENDS+=	${PYPKGPREFIX}-qt-builder>=1:../../x11/py-qt-builder
 TOOL_DEPENDS+=	${PYPKGPREFIX}-sip6-[0-9]*:../../x11/py-sip6
 TOOL_DEPENDS+=	xdg-utils>=1.0.2:../../misc/xdg-utils
 
-PYTHON_VERSIONS_INCOMPATIBLE+=	315 # py-qt5
+#   File "/usr/pkg/lib/python3.15/re/__init__.py", line 406, in __init__
+#     raise ValueError("Cannot use capturing groups in re.Scanner")
+# ValueError: Cannot use capturing groups in re.Scanner
+PYTHON_VERSIONS_INCOMPATIBLE+=	315
 
 EXTRACT_USING=	bsdtar
 
