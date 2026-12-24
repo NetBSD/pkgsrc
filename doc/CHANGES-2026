@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9259 2026/12/24 17:45:47 gutteridge Exp $
+$NetBSD: CHANGES-2026,v 1.9260 2026/12/24 17:47:33 gutteridge Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13668,3 +13668,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/py-tmuxp to 1.84.0 [kim 2026-12-24]
 	Updated misc/tmuxp to 1.84.0 [kim 2026-12-24]
 	Updated x11/liblxqt to 2.5.1 [gutteridge 2026-12-24]
+	Updated meta-pkgs/lxqt to 2.5.0nb1 [gutteridge 2026-12-24]
