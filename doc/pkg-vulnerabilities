@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.848 2026/12/24 14:26:21 nia Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.849 2026/12/24 18:17:00 cp Exp $
 #
 #FORMAT 1.0.0
 #
@@ -18506,7 +18506,7 @@ xenkernel48-[0-9]*	privilege-escalation	https://xenbits.xen.org/xsa/advisory-306
 xenkernel411<4.11.2nb3	privilege-escalation	https://xenbits.xen.org/xsa/advisory-306.html
 wireshark<2.6.13	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2019-19553
 wireshark>=3.0.0<3.0.7	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2019-19553
-radare2-[0-9]*		integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2019-19590
+radare2<4.1.0		integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2019-19590
 py{27,36,37,38}-validators<0.12.6	infinite-loop		https://nvd.nist.gov/vuln/detail/CVE-2019-19588
 minidlna<1.1.0		sql-injection		https://nvd.nist.gov/vuln/detail/CVE-2013-2745
 ap{22,24}-fcgid-[0-9]*	security-bypass		https://nvd.nist.gov/vuln/detail/CVE-2016-1000104
@@ -18522,7 +18522,7 @@ libsixel<1.8.3		heap-overflow		https://nvd.nist.gov/vuln/detail/CVE-2019-19635
 libsixel<1.8.3		integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2019-19636
 libsixel<1.8.3		integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2019-19637
 libsixel<1.8.3		heap-overflow		https://nvd.nist.gov/vuln/detail/CVE-2019-19638
-radare2-[0-9]*		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2019-19647
+radare2<4.1.0		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2019-19647
 yara-[0-9]*		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2019-19648
 ruby{22,24,25,26}-base-[0-9]*	unspecified	https://nvd.nist.gov/vuln/detail/CVE-2011-3624
 sqlite3<3.31.0	invalid-validation	https://nvd.nist.gov/vuln/detail/CVE-2019-19603
@@ -19752,7 +19752,7 @@ libssh<0.9.5		null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2020
 evolution-data-server<3.35.91		null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2020-16117
 ruby{25,26,27}-faye-websocket<0.11.0	improper-certificate-validation https://nvd.nist.gov/vuln/detail/CVE-2020-15133
 php{56,71,72,73,74}-tiki6-[0-9]*	cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2020-8966
-radare2-[0-9]*				unspecified		https://nvd.nist.gov/vuln/detail/CVE-2020-16269
+radare2<4.5.1				unspecified		https://nvd.nist.gov/vuln/detail/CVE-2020-16269
 ark<20.04.1nb3	directory-traversal	https://nvd.nist.gov/vuln/detail/CVE-2020-16116
 php{56,71,72,73,74}-tiki6-[0-9]*	cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2020-16131
 modular-xorg-server<1.20.9	memory-leak	https://nvd.nist.gov/vuln/detail/CVE-2020-14347
@@ -19765,7 +19765,7 @@ apache<2.4.46	memory-corruption	https://nvd.nist.gov/vuln/detail/CVE-2020-11993
 apache<2.4.24	spoofing	https://nvd.nist.gov/vuln/detail/CVE-2020-11985
 thunderbird<68.11	multiple-vulnerabilities	https://www.mozilla.org/en-US/security/advisories/mfsa2020-35/
 qemu<5.1.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2020-16092
-radare2-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2020-17487
+radare2<4.5.1	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2020-17487
 jenkins-lts<2.235.4	multiple-vulnerabilities	https://www.jenkins.io/security/advisory/2020-08-12/
 jenkins<2.252		multiple-vulnerabilities	https://www.jenkins.io/security/advisory/2020-08-12/
 dovecot<2.3.11.3	remote-denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2020-12100
@@ -21176,7 +21176,7 @@ python39<3.9.5		server-side-request-forgery	https://nvd.nist.gov/vuln/detail/CVE
 qemu<6.0.0		privilege-escalation		https://nvd.nist.gov/vuln/detail/CVE-2021-20181
 qemu<6.0.0		out-of-bounds-read		https://nvd.nist.gov/vuln/detail/CVE-2021-20221
 qemu<7.1.0		denial-of-service		https://nvd.nist.gov/vuln/detail/CVE-2021-3507
-radare2-[0-9]*		denial-of-service		https://nvd.nist.gov/vuln/detail/CVE-2021-32613
+radare2<5.3.0		denial-of-service		https://nvd.nist.gov/vuln/detail/CVE-2021-32613
 raptor-[0-9]*		buffer-overflow			https://nvd.nist.gov/vuln/detail/CVE-2020-25713
 raptor2<2.0.16		buffer-overflow			https://nvd.nist.gov/vuln/detail/CVE-2020-25713
 redis<6.2.3		integer-overflow		https://nvd.nist.gov/vuln/detail/CVE-2021-29477
@@ -21649,7 +21649,7 @@ php{56,73,74,80}-concrete5-[0-9]*	php-object-injection	https://nvd.nist.gov/vuln
 powerdns>=4.5.0<4.5.1	remote-denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-36754
 prosody>=0.11.0<0.11.10		sensitive-information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2021-37601
 py{27,36,37,38,39}-Glances<3.2.1	xml-external-entity		https://nvd.nist.gov/vuln/detail/CVE-2021-23418
-radare2-[0-9]*		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-3673
+radare2<5.3.0		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-3673
 ruby26-base<2.6.8	command-injection	https://nvd.nist.gov/vuln/detail/CVE-2021-31799
 ruby27-base<2.7.4	command-injection	https://nvd.nist.gov/vuln/detail/CVE-2021-31799
 ruby30-base<3.0.2	command-injection	https://nvd.nist.gov/vuln/detail/CVE-2021-31799
@@ -22676,7 +22676,7 @@ binaryen<105	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-46055
 phoronix-test-suite-[0-9]*	cross-site-request-forgery	https://nvd.nist.gov/vuln/detail/CVE-2022-0196
 phoronix-test-suite-[0-9]*	cross-site-request-forgery	https://nvd.nist.gov/vuln/detail/CVE-2022-0197
 phoronix-test-suite-[0-9]*	cross-site-request-forgery	https://nvd.nist.gov/vuln/detail/CVE-2022-0238
-radare2-[0-9]*	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2022-0173
+radare2<5.6.0	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2022-0173
 samba<4.13.16	arbitrary-file-write	https://nvd.nist.gov/vuln/detail/CVE-2021-43566
 spin-[0-9]*	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2021-46168
 vim<8.2.4074	heap-overflow		https://nvd.nist.gov/vuln/detail/CVE-2022-0213
@@ -23340,10 +23340,10 @@ dcraw-[0-9]*	integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2021-3624
 freetype2<2.12.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-27406
 freetype2<2.12.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-27405
 freetype2<2.12.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-27404
-radare2-[0-9]*	heap-based-buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-1437
-radare2-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-1444
-radare2-[0-9]*	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2022-1452
-radare2-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-1451
+radare2<5.7.0	heap-based-buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-1437
+radare2<5.7.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-1444
+radare2<5.7.0	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2022-1452
+radare2<5.7.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-1451
 glpi<10.0.0	authentication-bypass	https://nvd.nist.gov/vuln/detail/CVE-2022-24869
 glpi<10.0.0	cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2022-24868
 glpi<10.0.0	information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2022-24867
@@ -23406,7 +23406,7 @@ qemu<7.0.0	buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2021-4207
 qemu<7.0.0	buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2021-4206
 mediawiki<1.36.4	information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2022-28323
 prosody<0.11.12		denial-of-service	https://prosody.im/security/advisory_20220113/
-radare2-[0-9]*	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2022-1649
+radare2<5.7.0	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2022-1649
 vim<8.2.4925	buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-1629
 vim<8.2.4919	heap-based-buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-1621
 libsixel<1.8.7	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-29977
@@ -23416,7 +23416,7 @@ qemu<7.0.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-3611
 mp3gain-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-34085
 njs<0.7.3	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-29369
 vim<8.2.4938	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2022-1674
-radare2-[0-9]*	heap-based-buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-1714
+radare2<5.7.0	heap-based-buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-1714
 webmin-[0-9]*	remote-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2022-30708
 unrar<6.1.7	directory-traversal	https://nvd.nist.gov/vuln/detail/CVE-2022-30333
 janet<1.22.0	array-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-30763
@@ -23783,8 +23783,8 @@ u-boot<2022.07	buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-34835
 u-boot<2022.07	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2022-33103
 u-boot<2022.07	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-33967
 xpdf-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-33108
-radare2-[0-9]*	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2022-34520
-radare2-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-34502
+radare2<5.8.0	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2022-34520
+radare2<5.8.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2022-34502
 gpac-[0-9]*	integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-2454
 gpac-[0-9]*	use-after-free	https://nvd.nist.gov/vuln/detail/CVE-2022-2453
 gpac-[0-9]*	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2022-2549
@@ -24207,7 +24207,7 @@ wordpress-[0-9]*	unspecified	https://nvd.nist.gov/vuln/detail/CVE-2023-22622
 radare2<4.4.0	double-free	https://nvd.nist.gov/vuln/detail/CVE-2020-27794
 radare2<4.4.0	off-by-one	https://nvd.nist.gov/vuln/detail/CVE-2020-27793
 radare2<4.4.0	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2020-27795
-radare2-[0-9]*	integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-4398
+radare2<5.8.2	integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2022-4398
 radare2<5.8.2	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2022-4843
 radare2<5.8.2	null-pointer-dereference	https://nvd.nist.gov/vuln/detail/CVE-2023-0302
 exim-[0-9]*	use-after-free	https://nvd.nist.gov/vuln/detail/CVE-2022-3559
