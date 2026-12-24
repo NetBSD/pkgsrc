@@ -1,9 +1,9 @@
-$NetBSD: patch-shlr_sdb_include_sdb_cwisstable.h,v 1.1 2025/03/24 09:55:40 nia Exp $
+$NetBSD: patch-shlr_sdb_include_sdb_cwisstable.h,v 1.2 2026/12/24 18:09:40 cp Exp $
 
 Use built-in bswap64 on NetBSD.
 
---- shlr/sdb/include/sdb/cwisstable.h.orig	2025-03-24 09:42:08.245685371 +0000
-+++ shlr/sdb/include/sdb/cwisstable.h
+--- subprojects/sdb/include/sdb/cwisstable.h.orig	2025-03-24 09:42:08.245685371 +0000
++++ subprojects/sdb/include/sdb/cwisstable.h
 @@ -41,6 +41,9 @@
  #if !CWISS_IS_MACPPC
  #include <stdalign.h>

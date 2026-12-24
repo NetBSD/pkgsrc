@@ -1,21 +1,27 @@
-# $NetBSD: Makefile,v 1.56 2026/11/11 11:52:52 wiz Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/24 18:09:39 cp Exp $
 
-DISTNAME=	radare2-5.9.6
-PKGREVISION=	6
+DISTNAME=	radare2-6.2.6
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=radareorg/}
 DISTFILES=	${DEFAULT_DISTFILES}
-DISTFILES+=	vector35-arch-arm64-55d73c6bbb94448a5c615933179e73ac618cf876.tar.gz
-DISTFILES+=	vector35-arch-armv7-f270a6cc99644cb8e76055b6fa632b25abd26024.tar.gz
-SITES.vector35-arch-arm64-55d73c6bbb94448a5c615933179e73ac618cf876.tar.gz= \
-		-${MASTER_SITES:=vector35-arch-arm64/archive/55d73c6bbb94448a5c615933179e73ac618cf876.tar.gz}
-SITES.vector35-arch-armv7-f270a6cc99644cb8e76055b6fa632b25abd26024.tar.gz= \
-		-${MASTER_SITES:=vector35-arch-armv7/archive/f270a6cc99644cb8e76055b6fa632b25abd26024.tar.gz}
+DISTFILES+=	binaryninja-api-${BN_HASH}.tar.gz
+DISTFILES+=	quickjs-${QJS_HASH}.tar.gz
+DISTFILES+=	sdb-${SDB_VER}.tar.gz
+SITES.binaryninja-api-${BN_HASH}.tar.gz= \
+		-${MASTER_SITE_GITHUB:=Vector35/binaryninja-api/archive/}${BN_HASH}.tar.gz
+SITES.quickjs-${QJS_HASH}.tar.gz= \
+		-${MASTER_SITE_GITHUB:=quickjs-ng/quickjs/archive/}${QJS_HASH}.tar.gz
+SITES.sdb-${SDB_VER}.tar.gz= \
+		-${MASTER_SITE_GITHUB:=radareorg/sdb/archive/refs/tags/}${SDB_VER}.tar.gz
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
-HOMEPAGE=	https://www.radare.org/
+HOMEPAGE=	https://radare.org
 COMMENT=	Reverse engineering framework
 LICENSE=	gnu-gpl-v3 AND gnu-lgpl-v3
+
+BN_HASH=	ba13f6ec7d0ce9a18a03a1c895fb72d18e03014a
+QJS_HASH=	b51e5278439b2fa0510fbb1f3b3dff9f0064d5d7
+SDB_VER=	2.6.2
 
 HAS_CONFIGURE=		YES
 CONFIGURE_ARGS+=	--mandir=${PREFIX}/${PKGMANDIR}
@@ -23,7 +29,13 @@ CONFIGURE_ARGS+=	--with-sysmagic
 CONFIGURE_ARGS+=	--with-syscapstone
 CONFIGURE_ARGS+=	--with-syszip
 PKGCONFIG_OVERRIDE+=	pkgcfg/*.pc*
-USE_TOOLS+=		gmake patch pkg-config perl
+USE_TOOLS+=		gmake patch pkg-config perl git
+
+SUBST_CLASSES+=		hostcc
+SUBST_STAGE.hostcc=	pre-configure
+SUBST_MESSAGE.hostcc=	Setting HOST_CC in shlr/Makefile
+SUBST_FILES.hostcc=	shlr/Makefile
+SUBST_SED.hostcc=	-e 's/HOST_CC=$$(HOST_CC)/HOST_CC=${CC}/g'
 
 # node
 CHECK_INTERPRETER_SKIP+=	share/radare2/${PKGVERSION_NOREV}/www/m/fonts/iconjar-map.js
@@ -39,10 +51,37 @@ PRINT_PLIST_AWK+=	{ gsub(/${R2VERSION}/, "$${R2VERSION}") }
 PRINT_PLIST_AWK+=	{ gsub(/${R2VERSION_MN}/, "$${R2VERSION_MN}") }
 
 post-extract:
-	${MV} ${WRKDIR}/vector35-arch-arm64-55d73c6bbb94448a5c615933179e73ac618cf876\
-		${WRKSRC}/libr/arch/p/arm/v35/arch-arm64
-	${MV} ${WRKDIR}/vector35-arch-armv7-f270a6cc99644cb8e76055b6fa632b25abd26024 \
-		${WRKSRC}/libr/arch/p/arm/v35/arch-armv7
+	${MV} ${WRKDIR}/binaryninja-api-${BN_HASH} \
+		${WRKSRC}/subprojects/binaryninja
+	${CP} -rf ${WRKSRC}/subprojects/packagefiles/binaryninja/* \
+		${WRKSRC}/subprojects/binaryninja/
+	cd ${WRKSRC}/subprojects/binaryninja && git init -q && \
+		git config user.email "pkgsrc@NetBSD.org" && \
+		git config user.name "pkgsrc" && \
+		git commit -q --allow-empty -m "init" && \
+		git update-ref refs/acr-wrap/${BN_HASH} HEAD
+
+	${MV} ${WRKDIR}/quickjs-${QJS_HASH} \
+		${WRKSRC}/subprojects/qjs
+	${CP} -rf ${WRKSRC}/subprojects/packagefiles/qjs/* \
+		${WRKSRC}/subprojects/qjs/
+	cd ${WRKSRC}/subprojects/qjs && git init -q && \
+		git config user.email "pkgsrc@NetBSD.org" && \
+		git config user.name "pkgsrc" && \
+		git commit -q --allow-empty -m "init" && \
+		git update-ref refs/acr-wrap/${QJS_HASH} HEAD
+
+	${MV} ${WRKDIR}/sdb-${SDB_VER} \
+		${WRKSRC}/subprojects/sdb
+	${CP} -rf ${WRKSRC}/subprojects/packagefiles/sdb/* \
+		${WRKSRC}/subprojects/sdb/
+	${PATCH} -d ${WRKSRC}/subprojects/sdb -p1 < \
+		${WRKSRC}/subprojects/packagefiles/sdb/archive-create.patch
+	cd ${WRKSRC}/subprojects/sdb && git init -q && \
+		git config user.email "pkgsrc@NetBSD.org" && \
+		git config user.name "pkgsrc" && \
+		git commit -q --allow-empty -m "init" && \
+		git update-ref refs/acr-wrap/${SDB_VER} HEAD
 
 # FIXME: replace by proper LDFLAGS handling
 _WRAP_EXTRA_ARGS.CC+=	${_RELRO_LDFLAGS}
@@ -56,3 +95,4 @@ CWRAPPERS_PREPEND.cxx+=	${_RELRO_LDFLAGS}
 .include "../../sysutils/file/buildlink3.mk"
 .include "../../archivers/libzip/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
+
