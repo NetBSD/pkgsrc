@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.844 2026/12/24 13:43:31 nia Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.845 2026/12/24 13:46:08 nia Exp $
 #
 #FORMAT 1.0.0
 #
@@ -27201,7 +27201,7 @@ php81-soap<8.1.33	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-64
 php82-soap<8.2.29	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-6491
 php83-soap<8.3.23	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-6491
 php84-soap<8.4.10	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-6491
-polkit-[0-9]*		out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2025-7519
+polkit<127		out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2025-7519
 py{27,39,310,311,312,313}-aiohttp<3.12.14	request-smuggling	https://nvd.nist.gov/vuln/detail/CVE-2025-53643
 roundup<2.5.0		cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2025-53865
 p5-Plack-Middleware-Session<0.35		insufficiently-random-numbers	https://nvd.nist.gov/vuln/detail/CVE-2025-40923
