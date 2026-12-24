@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.51 2026/11/15 02:35:40 gutteridge Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/24 17:47:26 gutteridge Exp $
 
 PKGNAME=	lxqt-2.5.0
+PKGREVISION=	1
 CATEGORIES=	meta-pkgs
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -13,7 +14,7 @@ META_PACKAGE=	yes
 
 DEPENDS+=	libqtxdg>=4.5.0:../../x11/libqtxdg
 DEPENDS+=	qtxdg-tools>=4.5.0:../../x11/qtxdg-tools
-DEPENDS+=	liblxqt>=2.5.0:../../x11/liblxqt
+DEPENDS+=	liblxqt>=2.5.1:../../x11/liblxqt
 DEPENDS+=	lxqt-menu-data>=2.5.0:../../sysutils/lxqt-menu-data
 DEPENDS+=	libfm-qt>=2.5.0:../../x11/libfm-qt
 DEPENDS+=	lxqt-themes>=2.5.0:../../graphics/lxqt-themes
