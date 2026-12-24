@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.14 2026/10/22 11:06:23 adam Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/24 15:38:27 nia Exp $
 
 DISTNAME=	brotli-1.2.1
 CATEGORIES=	archivers
@@ -13,6 +13,11 @@ COMMENT=	Generic-purpose lossless compression algorithm
 LICENSE=	mit
 
 USE_LANGUAGES=	c c++
+
+# Assumes the compiler defaults to c99 mode:
+# error: 'for' loop initial declarations are only allowed in C99 mode
+# gnu99 chosen for safety as the GCC/Clang default.
+FORCE_C_STD=	gnu99
 
 PKGCONFIG_OVERRIDE+=	scripts/libbrotlicommon.pc.in
 PKGCONFIG_OVERRIDE+=	scripts/libbrotlidec.pc.in
