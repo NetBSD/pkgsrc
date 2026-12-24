@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.17 2026/11/15 02:02:56 gutteridge Exp $
+$NetBSD: distinfo,v 1.18 2026/12/24 17:45:35 gutteridge Exp $
 
-BLAKE2s (liblxqt-2.5.0.tar.xz) = 4811cb5ac7339557101911e9a7a7688ba218f9d0d78e46e005929e2ab367a364
-SHA512 (liblxqt-2.5.0.tar.xz) = 08c61438831f52fc4540bb1871ab57548ae4d4e118e13907a2e3008e5f1eb92bc67925b498dc3a2cef6afd6878f141aeb0181af1877112c71580fe51c86b33f4
-Size (liblxqt-2.5.0.tar.xz) = 90220 bytes
+BLAKE2s (liblxqt-2.5.1.tar.xz) = 625d37a83015c8e2f72d8e0ffc81ff609af9c6ddab2ffbf39bd9c133ec1cdfe4
+SHA512 (liblxqt-2.5.1.tar.xz) = 4a76b6a914b51d7539115c4ff5ea3358cf75680a4dac176c02d1f8c9091de8ae0d9fba34bc3e3ef285d63607998024131e5797bb57eba9b46614e7368295ca5c
+Size (liblxqt-2.5.1.tar.xz) = 90316 bytes
