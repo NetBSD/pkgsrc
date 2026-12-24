@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.8 2026/11/26 22:49:18 kim Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/24 08:35:24 kim Exp $
 
 DISTNAME=	tmuxp-${VERSION}
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
@@ -12,7 +12,7 @@ HOMEPAGE=	https://tmuxp.git-pull.com/
 COMMENT=	Session manager for tmux
 LICENSE=	mit
 
-DEPENDS+=	${PYPKGPREFIX}-libtmux>=0.68:../../misc/py-libtmux
+DEPENDS+=	${PYPKGPREFIX}-libtmux>=0.70:../../misc/py-libtmux
 DEPENDS+=	${PYPKGPREFIX}-yaml>=6:../../textproc/py-yaml
 TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=1.29:../../devel/py-hatchling
 # shtab imports tmuxp to generate the shell completions at build time

@@ -1,3 +1,3 @@
-# $NetBSD: version.mk,v 1.3 2026/11/26 22:49:18 kim Exp $
+# $NetBSD: version.mk,v 1.4 2026/12/24 08:35:24 kim Exp $
 
-VERSION=	1.82.0
+VERSION=	1.84.0

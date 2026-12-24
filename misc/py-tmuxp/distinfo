@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/11/26 22:49:18 kim Exp $
+$NetBSD: distinfo,v 1.4 2026/12/24 08:35:24 kim Exp $
 
-BLAKE2s (tmuxp-1.82.0.tar.gz) = 16492eca88561db5e9847e53bd5afb519d6362d64542dea682f9fb3d121ae2af
-SHA512 (tmuxp-1.82.0.tar.gz) = fd3cdf58d1c84903063e56386259b69de7798523348329f77f1f4894db9de046e663501098dff043dde6c3e9361177504bcdb15995df2d5b38fbc07c58e898e5
-Size (tmuxp-1.82.0.tar.gz) = 1163024 bytes
+BLAKE2s (tmuxp-1.84.0.tar.gz) = ec5194795454b5c7ef23b928656c6524634210f83f19fc9189ec6c217b691e07
+SHA512 (tmuxp-1.84.0.tar.gz) = 5f9f20eb1719bb83e772a3b0922ccc2c47cb6a1733a5c08ff226f677a73f983aace70009a60a7feb36ada8ca90c0598c81aa95ac8151eda821ce843cde72f6bb
+Size (tmuxp-1.84.0.tar.gz) = 1166647 bytes
