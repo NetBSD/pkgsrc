@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.840 2026/12/23 18:09:52 he Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.841 2026/12/24 13:28:41 nia Exp $
 #
 #FORMAT 1.0.0
 #
@@ -20886,7 +20886,7 @@ privoxy<3.0.32	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-20276
 py{27,36,37,38,39}-lxml<4.6.3		cross-site-scripting	https://nvd.nist.gov/vuln/detail/CVE-2021-28957
 py{27,36,37,38,39}-pygments<2.7.4	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-20270
 p5-Data-Validate-IP<0.30		invalid-validation	https://nvd.nist.gov/vuln/detail/CVE-2021-29662
-qemu-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-20255
+qemu<5.2.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-20255
 qemu>=2.10.0<6.0.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2021-3392
 qemu<6.0.0	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2021-3409
 redis<6.2.0	heap-overflow		https://nvd.nist.gov/vuln/detail/CVE-2021-3470
@@ -21473,7 +21473,7 @@ qemu<4.6.0	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2021-3595
 qemu<4.6.0	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2021-3594
 qemu<4.6.0	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2021-3593
 qemu<4.6.0	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2021-3592
-qemu-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2020-35503
+qemu<=6.0	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2020-35503
 libraw<0.20.1	buffer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2020-24870
 ffmpeg4-[0-9]*	memory-leak	https://nvd.nist.gov/vuln/detail/CVE-2020-22056
 ffmpeg4-[0-9]*	memory-leak	https://nvd.nist.gov/vuln/detail/CVE-2020-22054
@@ -27742,7 +27742,8 @@ fetchmail<6.5.6		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-619
 assimp-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-11274
 assimp-[0-9]*	heap-overflow		https://nvd.nist.gov/vuln/detail/CVE-2025-11275
 assimp-[0-9]*	heap-overflow		https://nvd.nist.gov/vuln/detail/CVE-2025-11277
-qemu-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-11234
+qemu<10.0.5		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-11234
+qemu>=10.1<10.1.2	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-11234
 qt6-qtsvg<6.9.3	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-10728
 qt6-qtsvg<6.9.3	use-after-free		https://nvd.nist.gov/vuln/detail/CVE-2025-10729
 redis<8.2.2	remote-code-execution	https://nvd.nist.gov/vuln/detail/CVE-2025-46817
@@ -28794,7 +28795,7 @@ python311<3.11.15	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-60
 python312<3.12.13	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-6075
 python313<3.13.10	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-6075
 python314<3.14.0nb3	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-6075
-qemu-[0-9]*		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-12464
+qemu<10.1.3		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-12464
 gsl-[0-9]*		integer-overflow	https://nvd.nist.gov/vuln/detail/CVE-2024-50610
 gsoap<2.8.133		denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2024-4227
 gst-rtsp-server<1.24.9	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2024-44331
@@ -29941,10 +29942,13 @@ py{27,310,311,312,313,314}-pdf<6.7.1	denial-of-service	https://nvd.nist.gov/vuln
 py{27,310,311,312,313,314}-pdf<6.7.1	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-27026
 py{27,310,311,312,313,314}-pdf<6.7.2	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-27628
 py{27,310,311,312,313,314}-werkzeug<3.1.6	input-validation	https://nvd.nist.gov/vuln/detail/CVE-2026-27199
-qemu-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-14876
-qemu<10.1.0	sensitive-information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2025-8860
-qemu-[0-9]*	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2026-0665
-qemu-[0-9]*	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2026-2243
+qemu>=10.1<10.2	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-14876
+qemu<10.0.8	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2025-14876
+qemu<10.0.4	sensitive-information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2025-8860
+qemu>=10.1<10.2	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2026-0665
+qemu<10.0.8	out-of-bounds-write	https://nvd.nist.gov/vuln/detail/CVE-2026-0665
+qemu>=10.1<=10.2.1	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2026-2243
+qemu<10.0.8	out-of-bounds-read	https://nvd.nist.gov/vuln/detail/CVE-2026-2243
 re2c-[0-9]*	denial-of-service	https://nvd.nist.gov/vuln/detail/CVE-2026-2903
 ruby{32,33,34,40}-rack2<2.2.22	path-traversal	https://nvd.nist.gov/vuln/detail/CVE-2026-22860
 ruby{32,33,34,40}-rack<3.2.5	path-traversal	https://nvd.nist.gov/vuln/detail/CVE-2026-22860
