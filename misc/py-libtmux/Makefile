@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/11/26 22:44:02 kim Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/24 08:34:30 kim Exp $
 
-DISTNAME=	libtmux-0.68.0
+DISTNAME=	libtmux-0.70.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	misc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=l/libtmux/}

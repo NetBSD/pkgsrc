@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2026/11/26 22:44:02 kim Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/24 08:34:30 kim Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -28,6 +28,9 @@ ${PYSITELIB}/libtmux/_internal/dataclasses.pyo
 ${PYSITELIB}/libtmux/_internal/env.py
 ${PYSITELIB}/libtmux/_internal/env.pyc
 ${PYSITELIB}/libtmux/_internal/env.pyo
+${PYSITELIB}/libtmux/_internal/log_context.py
+${PYSITELIB}/libtmux/_internal/log_context.pyc
+${PYSITELIB}/libtmux/_internal/log_context.pyo
 ${PYSITELIB}/libtmux/_internal/query_list.py
 ${PYSITELIB}/libtmux/_internal/query_list.pyc
 ${PYSITELIB}/libtmux/_internal/query_list.pyo

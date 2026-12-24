@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/11/26 22:44:02 kim Exp $
+$NetBSD: distinfo,v 1.6 2026/12/24 08:34:30 kim Exp $
 
-BLAKE2s (libtmux-0.68.0.tar.gz) = b6c59ef88b92de7bebaa8b773e11a719ba0def02045914d76180f7df2cbff727
-SHA512 (libtmux-0.68.0.tar.gz) = 5321106536d3f89e76765ea9bf2d4efc378470fa0569813a5dc1e4742de6e5d7810ab8e5861e01a2e9279920879db05a23e34461bc1a0537f8084b5c5b9b62fb
-Size (libtmux-0.68.0.tar.gz) = 717849 bytes
+BLAKE2s (libtmux-0.70.0.tar.gz) = f9b988cd0bd3005a995b4aa94089eadd34b56897f9d052ff812df73b16a6567e
+SHA512 (libtmux-0.70.0.tar.gz) = 045b3e1d71d393ed4d8176d26fd1c017a558d2456129546537cd4d410e51f5f1edb89581d8bc608b1774dcef4dbcd29c64c9e5bcc6a32a747202ea73d45155cc
+Size (libtmux-0.70.0.tar.gz) = 1491548 bytes
