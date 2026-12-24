@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/11/26 21:05:04 kim Exp $
+$NetBSD: distinfo,v 1.2 2026/12/24 08:33:11 kim Exp $
 
-BLAKE2s (shtab-1.13.0.tar.gz) = c240a9b37c153d77faca84286587fe7810d36bf373e4ed1ccfe407969be12405
-SHA512 (shtab-1.13.0.tar.gz) = 21b241a07d0bdc7c3a89ae45bc0ab53fc6d5c9515cd14bcfb1167e6d8349d8ccd7027b519d3ee85c4c4ec5a6f8f0db7eed436c145832c2fe86e75926441379df
-Size (shtab-1.13.0.tar.gz) = 67655 bytes
+BLAKE2s (shtab-1.14.2.tar.gz) = c5d2ddbfe7f9b63a4567c9954520e966d4ecbf98a3b72a34a84588c79b258bec
+SHA512 (shtab-1.14.2.tar.gz) = 337d714de53d3168e788266d8df3305e811fe4da4072e8a18ac1ae58b97190b0309b8fa32163b456702c8215d8a6381cddde2ab9f92f06b1f7ccbccd5c957109
+Size (shtab-1.14.2.tar.gz) = 71903 bytes

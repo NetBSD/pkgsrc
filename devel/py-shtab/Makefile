@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.1 2026/11/26 21:05:04 kim Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/24 08:33:11 kim Exp $
 
-DISTNAME=	shtab-1.13.0
+DISTNAME=	shtab-1.14.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=s/shtab/}
