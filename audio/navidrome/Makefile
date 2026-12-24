@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.3 2026/12/13 19:29:05 wiz Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/24 22:03:55 wiz Exp $
 
-DISTNAME=	navidrome-0.65.0
-PKGREVISION=	1
-GITID=		b2debbb31c4c75cfede0c9f757c1abd03de476d4
+DISTNAME=	navidrome-0.66.0
+GITID=		759695ae53a36c004b48eb7ba3ddc2b87765c092
 CATEGORIES=	audio net www
 MASTER_SITES=	${MASTER_SITE_GITHUB:=navidrome/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
