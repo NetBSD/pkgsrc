@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.25 2024/07/20 05:58:38 adam Exp $
+$NetBSD: distinfo,v 1.26 2026/12/24 22:30:26 wiz Exp $
 
 BLAKE2s (PyQt5-5.15.11.tar.gz) = 42a8de1e2338b804102ec9da9b44911d3ae192aff9d028c4b85d9590dca043b1
 SHA512 (PyQt5-5.15.11.tar.gz) = e52ca215f65dbb035deff042112e26be38b77405a45caebdae3e626ffe6487c88c97c54bfa33cc83d96537daa82b67b7a1c621696538e154e5996714fc063a92
@@ -6,3 +6,4 @@ Size (PyQt5-5.15.11.tar.gz) = 3216775 bytes
 SHA1 (patch-designer_designer.pro-in) = 8b7d885c4a5c5336dbdbead2bd88a4da02026ee2
 SHA1 (patch-project.py) = 18a830200f47f0005f9cacab878f49cc65a6d982
 SHA1 (patch-qmlscene_qmlscene.pro-in) = 055ad9670d9d67dd8fca2f293a0b8b8c71512a4d
+SHA1 (patch-qpy_QtCore_qpycore_pyqtslot.cpp) = d45227309c4293b4953e3f7038f69285e4da8ba9
