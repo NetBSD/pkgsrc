@@ -1,4 +1,4 @@
-# $NetBSD: pkg-vulnerabilities,v 1.846 2026/12/24 13:48:38 nia Exp $
+# $NetBSD: pkg-vulnerabilities,v 1.847 2026/12/24 13:57:17 leot Exp $
 #
 #FORMAT 1.0.0
 #
@@ -28613,7 +28613,7 @@ grafana<9.5.4	authentication-bypass	https://nvd.nist.gov/vuln/detail/CVE-2023-31
 grafana<10.1.5	security-bypass		https://nvd.nist.gov/vuln/detail/CVE-2023-4399
 grafana<10.1.3	privilege-escalation	https://nvd.nist.gov/vuln/detail/CVE-2023-4822
 grafana<10.3.3	security-bypass		https://nvd.nist.gov/vuln/detail/CVE-2023-6152
-grafana<=10.4.0 authorization-bypass	https://nvd.nist.gov/vuln/detail/CVE-2024-10452
+grafana>=10.4.0<10.4.1 authorization-bypass	https://nvd.nist.gov/vuln/detail/CVE-2024-10452
 grafana<11.5.0	sensitive-information-disclosure	https://nvd.nist.gov/vuln/detail/CVE-2024-11741
 grafana<10.3.5	authorization-bypass	https://nvd.nist.gov/vuln/detail/CVE-2024-1313
 grafana<10.3.4	authorization-bypass	https://nvd.nist.gov/vuln/detail/CVE-2024-1442
