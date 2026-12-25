@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.13 2026/11/15 02:27:02 gutteridge Exp $
+@comment $NetBSD: PLIST,v 1.14 2026/12/25 20:55:47 gutteridge Exp $
 bin/lxqt-config-globalkeyshortcuts
 bin/lxqt-globalkeysd
 include/lxqt-globalkeys-ui/LXQtGlobalKeysUi/ShortcutSelector
@@ -13,10 +13,10 @@ include/lxqt-globalkeys/lxqt-globalkeys.h
 include/lxqt-globalkeys/lxqtglobalkeys.h
 lib/liblxqt-globalkeys-ui.so
 lib/liblxqt-globalkeys-ui.so.2
-lib/liblxqt-globalkeys-ui.so.${PKGVERSION}
+lib/liblxqt-globalkeys-ui.so.2.5.1
 lib/liblxqt-globalkeys.so
 lib/liblxqt-globalkeys.so.2
-lib/liblxqt-globalkeys.so.${PKGVERSION}
+lib/liblxqt-globalkeys.so.2.5.1
 lib/pkgconfig/lxqt-globalkeys-ui.pc
 lib/pkgconfig/lxqt-globalkeys.pc
 share/applications/lxqt-config-globalkeyshortcuts.desktop
