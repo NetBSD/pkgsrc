@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/10/29 11:21:15 wen Exp $
+$NetBSD: distinfo,v 1.16 2026/12/25 09:59:54 wiz Exp $
 
-BLAKE2s (Net-Netmask-2.0003.tar.gz) = 233e87057567260f0e959b70741bb24d43dbc40f508b0bc50aa24ff3d93e1a1f
-SHA512 (Net-Netmask-2.0003.tar.gz) = 2ac22b0f5d97af4615deec0591d2ef3091d421b93224eb36e5c6f5ae291ebf95572453152b7e27d2663186a20cc130a6b3d1fa4438113f96864f1565ee038cb6
-Size (Net-Netmask-2.0003.tar.gz) = 43996 bytes
+BLAKE2s (Net-Netmask-3.001.tar.gz) = 4dddeaaeadbc199553396cf136738c3cc3f0df47749167f630ed47a3e313c769
+SHA512 (Net-Netmask-3.001.tar.gz) = 60d61a707974bc0b5df888e78b49ab68eb4ada7fea993f7325b4515bc37aaafe3b4defa91c6ff21c6864251baeebb0c5e3bf561ea3b760881fb0a2cda9a29026
+Size (Net-Netmask-3.001.tar.gz) = 63010 bytes
