@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28620 2026/12/24 22:04:33 wiz Exp $
+$NetBSD: TODO,v 1.28621 2026/12/25 10:00:35 wiz Exp $
 
 Suggested new packages
 ======================
@@ -940,6 +940,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o mesure-0.7.2
 	o metacity-3.14.2
 	o mftrace-1.2.20
+	o mgba-0.11.0
 	o mgetty+sendfax-1.2.1
 	o micropython-1.25
 	o milkytracker-1.05.01
@@ -947,6 +948,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o mingw-binutils-2.36.1
 	o mini_sendmail-1.3.9
 	o minicom-2.10
+	o miniflux-2.3.7
 	o miniircd-2.1
 	o miniupnpd-2.3.7
 	o mipsel-none-elf-binutils-2.36.1
@@ -954,7 +956,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o mit-krb5-1.22.4
 	o mit-scheme-bin-9.2
 	o modular-xorg-server-26.1.0 [wip]
-	o mold-3.0.0
+	o mold-3.1
 	o mongo-c-driver-2.3.3
 	o mono-nat-1.1.0
 	o monocypher-3.1.2
@@ -1218,8 +1220,9 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o rt4-4.4.4
 	o rtty-4.0 [at ftp://ftp.isc.org/isc/rtty/]
 	o rubber-1.5.1
-	o rumdl-0.4.3
+	o rumdl-0.4.4
 	o rust-1.100.1 [wip]
+	o rust-1.101.0
 	o rustdesk-1.5.0
 	o rustdesk-server-1.1.16
 	o rvault-0.4

@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9264 2026/12/24 22:31:09 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9265 2026/12/25 10:00:34 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13673,3 +13673,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/majordomo to 1.94.5nb30 [wiz 2026-12-24]
 	Updated audio/navidrome to 0.66.0 [wiz 2026-12-24]
 	Updated x11/py-qt5 to 5.15.11nb18 [wiz 2026-12-24]
+	Updated devel/p5-Net-Netmask to 3.001 [wiz 2026-12-25]
