@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.90 2026/12/18 13:33:42 wiz Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/25 00:15:16 wiz Exp $
 
 DISTNAME=	nagstamon-3.18.2
 PKGREVISION=	5
@@ -36,8 +36,6 @@ SUBST_VARS.manpath=     PKGMANDIR
 WRKSRC=		${WRKDIR}/${DISTNAME:S/^n/N/}
 
 INSTALLATION_DIRS=	${PKGMANDIR}/man1
-
-PYTHON_VERSIONS_INCOMPATIBLE+=	315 # py-qt5
 
 .include "../../x11/qt5-qtmultimedia/buildlink3.mk"
 .include "../../x11/qt5-qtsvg/buildlink3.mk"

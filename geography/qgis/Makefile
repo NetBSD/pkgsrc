@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.294 2026/12/18 13:32:15 wiz Exp $
+# $NetBSD: Makefile,v 1.295 2026/12/25 00:15:15 wiz Exp $
 
 # This is intentionally 3.44, Long Term Release.  Please do not update
 # to later branches without MAINTAINER consensus.  The transition to
@@ -109,7 +109,6 @@ DEPENDS+=	${PYPKGPREFIX}-yaml-[0-9]*:../../textproc/py-yaml
 DEPENDS+=	${PYPKGPREFIX}-owslib-[0-9]*:../../geography/py-owslib
 
 PYTHON_VERSIONS_INCOMPATIBLE=	311
-PYTHON_VERSIONS_INCOMPATIBLE+=	315 # py-qt5
 .include "../../lang/python/pyversion.mk"
 
 .include "../../mk/pgsql.buildlink3.mk"

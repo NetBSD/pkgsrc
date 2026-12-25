@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.18 2026/10/13 09:33:24 wiz Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/25 00:15:15 wiz Exp $
 
 DISTNAME=	fs-uae-arcade-3.1.63
 PKGREVISION=	3
@@ -22,8 +22,6 @@ DEPENDS+=	${PYPKGPREFIX}-pyobjc-framework-Quartz>=3:../../devel/py-pyobjc-framew
 
 INSTALL_TARGET=		install-data
 USE_TOOLS+=		gmake msgfmt
-
-PYTHON_VERSIONS_INCOMPATIBLE=	315 # py-qt5
 
 USE_PKG_RESOURCES=	yes
 

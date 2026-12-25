@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.42 2026/12/18 13:35:02 wiz Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/25 00:15:16 wiz Exp $
 
 DISTNAME=	pyqt-qwt-1.02.02
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/pyqt-qwt/qwt-qt5/}
@@ -19,8 +19,6 @@ DEPENDS+=	${PYPKGPREFIX}-qt5-[0-9]*:../../x11/py-qt5
 DEPENDS+=	${PYPKGPREFIX}-sip-qt5>=12:../../x11/py-sip-qt5
 
 WHEEL_NAME=	pyqt_qwt-${PKGVERSION_NOREV}
-
-PYTHON_VERSIONS_INCOMPATIBLE+=	315 # py-qt5
 
 USE_LANGUAGES=	c++
 

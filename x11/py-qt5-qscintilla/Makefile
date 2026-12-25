@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.45 2026/12/18 13:35:02 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/25 00:15:16 wiz Exp $
 
 PKGREVISION= 16
-PYTHON_VERSIONS_INCOMPATIBLE+=	315 # py-qt5
 
 .include "../../x11/qt5-qscintilla/Makefile.common"
 
