@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.58 2026/12/25 19:03:55 cp Exp $
+# $NetBSD: Makefile,v 1.59 2026/12/25 19:46:01 cp Exp $
 
 DISTNAME=	radare2-6.2.6
 CATEGORIES=	devel
@@ -37,8 +37,11 @@ SUBST_MESSAGE.hostcc=	Setting HOST_CC in shlr/Makefile
 SUBST_FILES.hostcc=	shlr/Makefile
 SUBST_SED.hostcc=	-e 's/HOST_CC=$$(HOST_CC)/HOST_CC=${CC}/g'
 
-# node
+# node & r2 scripts
 CHECK_INTERPRETER_SKIP+=	share/radare2/${PKGVERSION_NOREV}/www/m/fonts/iconjar-map.js
+CHECK_INTERPRETER_SKIP+=	share/radare2/${PKGVERSION_NOREV}/scripts/licenses.r2.js
+
+REPLACE_PYTHON+=	sys/clang-format-radare2
 
 #R2VERSION=	${PKGVERSION_NOREV}-git # trunk revision
 R2VERSION=	${PKGVERSION_NOREV} # release version
@@ -89,9 +92,12 @@ _WRAP_EXTRA_ARGS.CXX+=	${_RELRO_LDFLAGS}
 CWRAPPERS_PREPEND.cc+=	${_RELRO_LDFLAGS}
 CWRAPPERS_PREPEND.cxx+=	${_RELRO_LDFLAGS}
 
+PYTHON_FOR_BUILD_ONLY=	tool
+
 .include "options.mk"
 
 .include "../../devel/capstone/buildlink3.mk"
 .include "../../sysutils/file/buildlink3.mk"
 .include "../../archivers/libzip/buildlink3.mk"
+.include "../../lang/python/application.mk"
 .include "../../mk/bsd.pkg.mk"
