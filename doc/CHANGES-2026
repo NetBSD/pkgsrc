@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9266 2026/12/25 12:00:14 leot Exp $
+$NetBSD: CHANGES-2026,v 1.9267 2026/12/25 12:43:14 leot Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13675,3 +13675,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated x11/py-qt5 to 5.15.11nb18 [wiz 2026-12-24]
 	Updated devel/p5-Net-Netmask to 3.001 [wiz 2026-12-25]
 	Updated net/opentofu112 to 1.12.15 [leot 2026-12-25]
+	Updated net/opentofu113 to 1.13.13 [leot 2026-12-25]
