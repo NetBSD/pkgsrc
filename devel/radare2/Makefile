@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.59 2026/12/25 19:46:01 cp Exp $
+# $NetBSD: Makefile,v 1.60 2026/12/25 20:01:56 cp Exp $
 
 DISTNAME=	radare2-6.2.6
 CATEGORIES=	devel
@@ -85,6 +85,10 @@ post-extract:
 		git config user.name "pkgsrc" && \
 		git commit -q --allow-empty -m "init" && \
 		git update-ref refs/acr-wrap/${SDB_VER} HEAD
+
+post-install:
+	${CHMOD} -R g-w ${DESTDIR}${PREFIX}/share/radare2/${PKGVERSION_NOREV}
+	${CHMOD} ${NONBINMODE} ${DESTDIR}${PREFIX}/share/radare2/${PKGVERSION_NOREV}/magic/archive
 
 # FIXME: replace by proper LDFLAGS handling
 _WRAP_EXTRA_ARGS.CC+=	${_RELRO_LDFLAGS}
