@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.14 2026/12/24 18:09:39 cp Exp $
+@comment $NetBSD: PLIST,v 1.15 2026/12/25 19:03:55 cp Exp $
 bin/clang-format-radare2
 bin/r2
 bin/r2agent
@@ -291,7 +291,6 @@ lib/pkgconfig/r_search.pc
 lib/pkgconfig/r_socket.pc
 lib/pkgconfig/r_syscall.pc
 lib/pkgconfig/r_util.pc
-lib/radare2/${R2VERSION}/${R2VERSION}
 lib/radare2/${R2VERSION}/io_shm.so
 lib/radare2/last
 man/man1/r2.1

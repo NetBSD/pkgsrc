@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.57 2026/12/24 18:09:39 cp Exp $
+# $NetBSD: Makefile,v 1.58 2026/12/25 19:03:55 cp Exp $
 
 DISTNAME=	radare2-6.2.6
 CATEGORIES=	devel
@@ -7,15 +7,15 @@ DISTFILES=	${DEFAULT_DISTFILES}
 DISTFILES+=	binaryninja-api-${BN_HASH}.tar.gz
 DISTFILES+=	quickjs-${QJS_HASH}.tar.gz
 DISTFILES+=	sdb-${SDB_VER}.tar.gz
-SITES.binaryninja-api-${BN_HASH}.tar.gz= \
+SITES.binaryninja-api-ba13f6ec7d0ce9a18a03a1c895fb72d18e03014a.tar.gz= \
 		-${MASTER_SITE_GITHUB:=Vector35/binaryninja-api/archive/}${BN_HASH}.tar.gz
-SITES.quickjs-${QJS_HASH}.tar.gz= \
+SITES.quickjs-b51e5278439b2fa0510fbb1f3b3dff9f0064d5d7.tar.gz= \
 		-${MASTER_SITE_GITHUB:=quickjs-ng/quickjs/archive/}${QJS_HASH}.tar.gz
-SITES.sdb-${SDB_VER}.tar.gz= \
+SITES.sdb-2.6.2.tar.gz= \
 		-${MASTER_SITE_GITHUB:=radareorg/sdb/archive/refs/tags/}${SDB_VER}.tar.gz
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
-HOMEPAGE=	https://radare.org
+HOMEPAGE=	https://radare.org/
 COMMENT=	Reverse engineering framework
 LICENSE=	gnu-gpl-v3 AND gnu-lgpl-v3
 
@@ -95,4 +95,3 @@ CWRAPPERS_PREPEND.cxx+=	${_RELRO_LDFLAGS}
 .include "../../sysutils/file/buildlink3.mk"
 .include "../../archivers/libzip/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
-
