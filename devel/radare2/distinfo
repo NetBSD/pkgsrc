@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.23 2026/12/24 18:09:39 cp Exp $
+$NetBSD: distinfo,v 1.24 2026/12/25 19:13:09 wiz Exp $
 
 BLAKE2s (binaryninja-api-ba13f6ec7d0ce9a18a03a1c895fb72d18e03014a.tar.gz) = f9cddd111ca113f24c939055627721915c36a7368aaba72bd8596df45001e17b
 SHA512 (binaryninja-api-ba13f6ec7d0ce9a18a03a1c895fb72d18e03014a.tar.gz) = a88ceb3c148c58dadde970770c1a229f01eddcad033be9807160f6e8a9bb70eecb2c612cc8096c1dca5bb8b5909858b4c92a73607048b136b2791973b94fec21
@@ -13,3 +13,4 @@ BLAKE2s (sdb-2.6.2.tar.gz) = fd50b6c06f98c5bbb60ecd6992bfdb9ee86313ce044296866dc
 SHA512 (sdb-2.6.2.tar.gz) = 66327aadc262b8e1d105666cf9e1f9bb4fdbfe2aa4dbd1b1773c8690f465f1e0406b1785e7d3d75e47fcccdfe9cda87c9735803ddd2d8761261093440233caf2
 Size (sdb-2.6.2.tar.gz) = 325096 bytes
 SHA1 (patch-subprojects_sdb_include_sdb_cwisstable.h) = 28a4fe3b8a6c28f76f9e7b9f84ca82e845e8d513
+SHA1 (patch-subprojects_sdb_test_collision.sh) = 0c5b4ae0811360561ba29b517676953205284019
