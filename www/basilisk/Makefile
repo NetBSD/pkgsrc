@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.18 2026/12/18 13:34:35 wiz Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/25 22:44:19 nia Exp $
 # This package is mostly derived from www/palemoon since they use the
 # same backend.  However, several key things are different.
 
@@ -159,7 +159,7 @@ post-install:
 	${RM} -rf ${DESTDIR}${PREFIX}/share/idl
 .if ${PM_BIG_ENDIAN:tl} != "no"
 	${INSTALL_DATA} ${WRKDIR}/icudt${ICU_MAJOR}b.dat \
-	    ${DESTDIR}${PREFIX}/lib/${PKGNAME_NOREV}/
+	    ${DESTDIR}${PREFIX}/lib/basilisk-52.9.0/
 .endif
 	${RM} -rf ${DESTDIR}${PREFIX}/lib/*-devel*
 	${RM} -rf ${DESTDIR}${PREFIX}/lib/basilisk-devel-${PKGVERSION_NOREV}

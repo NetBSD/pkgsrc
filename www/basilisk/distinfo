@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.8 2026/11/06 15:24:33 nia Exp $
+$NetBSD: distinfo,v 1.9 2026/12/25 22:44:19 nia Exp $
 
 BLAKE2s (basilisk-2026.11.01/basilisk.tar.gz) = 11d41b8dfd29a4b118f46214d329fad2fbd6cf7503929b42845d0ba23b16b7a5
 SHA512 (basilisk-2026.11.01/basilisk.tar.gz) = 00736aac989c3e5a044991ea5f2a37b951b45c05af12add9b0aa286585f0db335a54f90f50dad0cd168e0980975e70fdac22b79f3caa6d5236d28ca881385d3c
@@ -17,6 +17,7 @@ SHA1 (patch-platform_ipc_chromium_src_base_atomicops__internals__arm__gcc.h) = f
 SHA1 (patch-platform_js_src_wasm_WasmSignalHandlers.cpp) = 12606cc0fa96d963b7ad38554e5e73cedb7fff34
 SHA1 (patch-platform_media_ffvpx_config__unix__sparc64.h) = bbecefd480ab7bc20206bd46ef918fcedbd700f5
 SHA1 (patch-platform_media_ffvpx_libavutil_arm_bswap.h) = f4d4777533c2c307e1d544aaceaf544bae1bbe09
+SHA1 (patch-platform_media_highway_src_hwy_detect__compiler__arch.h) = da81f3a0e521f6fc7edc7f51c77b3cdee8d0ff4e
 SHA1 (patch-platform_media_libaom_config_linux_arm_config_aom__config.h) = 69ef22fe9892c2288accb6eb00b4533d8cee0299
 SHA1 (patch-platform_media_libcubeb_src_cubeb__sun.c) = ce27774d772d65fa60b6be5bee82fbe4f787f3d1
 SHA1 (patch-platform_media_libtheora_moz.build) = a7bad662dabb87c6a85542a4a50f8ed693064bc6
