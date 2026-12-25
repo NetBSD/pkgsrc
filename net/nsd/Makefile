@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.142 2026/12/03 14:19:33 ryoon Exp $
+# $NetBSD: Makefile,v 1.143 2026/12/25 03:36:04 ryoon Exp $
 
 DISTNAME=	nsd-4.15.4
 CATEGORIES=	net
@@ -21,11 +21,6 @@ PKG_SUGGESTED_OPTIONS=	inet6
 USE_LANGUAGES=	c c++
 USE_LIBTOOL=	yes
 USE_TOOLS+=	pkg-config
-
-.if ${OPSYS} == "NetBSD"
-# Some _NETBSD_SOURCE definitions are required to build.
-CPPFLAGS+=	-D_NETBSD_SOURCE
-.endif
 
 GNU_CONFIGURE=	yes
 
