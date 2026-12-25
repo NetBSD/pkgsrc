@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.4 2026/12/18 09:53:24 leot Exp $
+# $NetBSD: go-modules.mk,v 1.5 2026/12/25 11:58:14 leot Exp $
 
 GO_MODULE_FILES+=	cel.dev/expr/@v/v0.25.1.mod
 GO_MODULE_FILES+=	cel.dev/expr/@v/v0.25.1.zip

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2026/12/18 09:53:24 leot Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/25 11:58:14 leot Exp $
 
-DISTNAME=	opentofu-1.12.14
+DISTNAME=	opentofu-1.12.15
 PKGNAME=	${DISTNAME:S/opentofu/&112/}
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=opentofu/}
