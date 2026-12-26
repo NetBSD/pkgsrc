@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/02/15 09:20:54 wiz Exp $
+$NetBSD: distinfo,v 1.21 2026/12/26 19:55:03 wiz Exp $
 
-BLAKE2s (libintl-perl-1.37.tar.gz) = 6266c2b55e7f51d5495e62cb11ef06f54899249167f1ea9bc6c5e3773c4ad2f4
-SHA512 (libintl-perl-1.37.tar.gz) = 86591b61b05a54a9cbfdd0f040afb0f5a80b0d80fb5953298b764019a153ff7966a2d5479be9d43bd3b4d5797572da93faa738f730a59824cee300bd8f65153a
-Size (libintl-perl-1.37.tar.gz) = 583792 bytes
+BLAKE2s (libintl-perl-1.38.tar.gz) = 6aec1ef40b12469510a636d33b24bed5c446dd1ef2ec2cb46067c7e90c008527
+SHA512 (libintl-perl-1.38.tar.gz) = d92c4fb302294cbc782e57a920d2672a76f687410c3d20804a7945b9b5d69cbfcfd7a7c3df42a6c66a888f0cddb22c130efdca2b3a89e33f14c386814acd3eb8
+Size (libintl-perl-1.38.tar.gz) = 584030 bytes
