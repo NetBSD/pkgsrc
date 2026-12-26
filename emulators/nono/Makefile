@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.79 2026/12/18 13:31:43 wiz Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/26 20:59:04 jun Exp $
 
-DISTNAME=	nono-1.8.5
-PKGREVISION=	2
+DISTNAME=	nono-1.8.6
 CATEGORIES=	emulators
 MASTER_SITES=	https://www.pastel-flower.jp/~isaki/nono/archive/
 
