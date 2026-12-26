@@ -1,14 +1,16 @@
-$NetBSD: patch-make.local,v 1.1 2025/07/13 15:13:34 vins Exp $
+$NetBSD: patch-make.local,v 1.2 2026/12/26 20:38:14 vins Exp $
 
 Local makefile for pkgsrc.
+Avoids dependency on pkg-config, gmake and git.
 
---- make.local.orig	2025-07-13 14:21:28.214790743 +0000
+--- make.local.orig	2026-12-26 21:29:34.689018893 +0000
 +++ make.local
-@@ -0,0 +1,24 @@
+@@ -0,0 +1,34 @@
 +CC	?= gcc
 +
 +CFLAGS	+= -Wall
-+LDFLAGS	+= -lX11 -lXinerama -lImlib2
++CPPFLAGS+= -DVERSION=\"$(VERSION)\"
++LDFLAGS	+= -lX11 -lXinerama -lXrandr -lImlib2
 +
 +PREFIX	?=
 +BINDIR	?= $(PREFIX)/bin
@@ -18,14 +20,23 @@ Local makefile for pkgsrc.
 +
 +all: $(PROGS)
 +
++hsetroot: hsetroot.o outputs.o
++	$(CC) $(LDFLAGS) -o $@ hsetroot.o outputs.o $(LIBS)
++
++hsr-outputs: hsr-outputs.o outputs.o
++	$(CC) $(LDFLAGS) -o $@ hsr-outputs.o outputs.o
++
 +.c.o:
-+	$(CC) $(CFLAGS) -c -o $(<:.c=.o) $>
++	$(CC) $(CPPFLAGS) $(CFLAGS) -c -o $@ $<
 +
 +install: all
 +	$(BSD_INSTALL_PROGRAM_DIR) $(DESTDIR)$(BINDIR)
 +	$(BSD_INSTALL_PROGRAM) $(PROGS) $(DESTDIR)$(BINDIR)
 +	$(BSD_INSTALL_MAN_DIR) $(DESTDIR)$(MANDIR)
 +	$(BSD_INSTALL_MAN) hsetroot.1 $(DESTDIR)$(MANDIR)
++
++check: hsetroot hsr-outputs
++	$(SH) tests/run.sh
 +
 +clean:
 +	rm -f *.o hsetroot hsr-outputs
