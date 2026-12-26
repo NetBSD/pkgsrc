@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.4 2026/10/02 20:15:03 charlotte Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/26 23:57:46 wiedi Exp $
 
 DISTNAME=	qbe-1.3
+PKGREVISION=	1
 CATEGORIES=	lang
 MASTER_SITES=	https://c9x.me/compile/release/
 EXTRACT_SUFX=	.tar.xz
@@ -18,6 +19,9 @@ NO_CONFIGURE=	yes
 
 BUILD_TARGET=	qbe
 TEST_TARGET=	check
+
+CFLAGS+=	-fno-strict-aliasing
+CFLAGS.SunOS+=	-D__EXTENSIONS__
 
 INSTALL_MAKE_FLAGS+=	BINDIR=${PREFIX}/bin
 
