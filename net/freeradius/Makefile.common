@@ -1,8 +1,8 @@
-# $NetBSD: Makefile.common,v 1.22 2026/12/22 18:36:41 wiedi Exp $
+# $NetBSD: Makefile.common,v 1.23 2026/12/26 15:19:31 wiedi Exp $
 # used by net/freeradius/Makefile.module
 
 DISTNAME=	freeradius-server-3.2.11
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	net
 MASTER_SITES=	https://www.freeradius.org/ftp/pub/freeradius/
 EXTRACT_SUFX=	.tar.bz2
@@ -16,6 +16,7 @@ USE_TOOLS+=		gmake perl:run
 GNU_CONFIGURE=		yes
 CONFIGURE_ARGS+=	--with-openssl-include-dir=${BUILDLINK_PREFIX.openssl}/include
 CONFIGURE_ARGS+=	--with-openssl-lib-dir=${BUILDLINK_PREFIX.openssl}/lib
+CONFIGURE_ARGS+=	--without-rlm_ldap
 CONFIGURE_ARGS+=	--without-rlm_yubikey
 
 CFLAGS.SunOS+=		-D_XPG4_2 -D__EXTENSIONS__

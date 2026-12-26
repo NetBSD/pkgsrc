@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.135 2026/12/22 18:36:41 wiedi Exp $
+# $NetBSD: Makefile,v 1.136 2026/12/26 15:19:31 wiedi Exp $
 
 .include "Makefile.common"
 
@@ -16,7 +16,6 @@ CONFIGURE_ARGS+=	--without-rlm_sql_sqlite
 CONFIGURE_ARGS+=	--without-rlm_cache_memcached
 CONFIGURE_ARGS+=	--without-rlm_cache_sqlite
 CONFIGURE_ARGS+=	--without-rlm_krb5
-CONFIGURE_ARGS+=	--without-rlm_ldap
 CONFIGURE_ARGS+=	--without-rlm_perl
 CONFIGURE_ARGS+=	--without-rlm_python
 CONFIGURE_ARGS+=	--without-rlm_redis
