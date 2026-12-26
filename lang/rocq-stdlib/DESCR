@@ -1,0 +1,3 @@
+The Rocq standard library: the set of modules in the Stdlib namespace
+(ZArith, Lists, Reals, and so on), split out of the Rocq prover core
+as of Rocq 9.

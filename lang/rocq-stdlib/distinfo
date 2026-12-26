@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/26 22:00:41 alnsn Exp $
+
+BLAKE2s (rocq-stdlib-9.2.0.tar.gz) = 691bbf5b4f37820022987e6c2ff6e65a33657760e065da98c6383d91b0ad593d
+SHA512 (rocq-stdlib-9.2.0.tar.gz) = 9160776b4e3097a10008a469752c1459d35298fca2b78c61fdbe023ca41085b4bb88cdc12c77f5dae1166bf6b74671f0afe415ff58f6f102bea716361d52755a
+Size (rocq-stdlib-9.2.0.tar.gz) = 1849636 bytes
