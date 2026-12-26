@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/05/17 14:14:32 wiz Exp $
+$NetBSD: distinfo,v 1.6 2026/12/26 19:42:55 wiz Exp $
 
-BLAKE2s (libkiwix-14.2.1.tar.gz) = 8a26163cb3007648eade61d6d0bb2922daa76af5d1dda470c5876c55d930e5ff
-SHA512 (libkiwix-14.2.1.tar.gz) = c93de963496a88edabfcf9615931e7af488c597f9d4dc3311d3f6d2a0d8346f59a72810d34a6bc158e453f73609fe15f7b405deca414cb4ab4c457a47d3b521d
-Size (libkiwix-14.2.1.tar.gz) = 1307230 bytes
+BLAKE2s (libkiwix-15.0.0.tar.gz) = b371e5a89c4e74438b965a52ae7cb2c0efec29df478425a3634ea2a5d3d50880
+SHA512 (libkiwix-15.0.0.tar.gz) = 1eb8a6d932cbe25db55856b9f842e194ce3a5b2ac07a08469843d1c7c933bd5e57a776bdc13b95fcd779cdccb8615a0d89bcc182e2d770df1691529e381a6f2b
+Size (libkiwix-15.0.0.tar.gz) = 1340721 bytes

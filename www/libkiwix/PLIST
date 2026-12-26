@@ -1,10 +1,9 @@
-@comment $NetBSD: PLIST,v 1.2 2025/11/01 22:30:38 wiz Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/26 19:42:55 wiz Exp $
 bin/kiwix-compile-i18n
 bin/kiwix-compile-resources
 include/kiwix/book.h
 include/kiwix/bookmark.h
 include/kiwix/common.h
-include/kiwix/downloader.h
 include/kiwix/i18n.h
 include/kiwix/kiwix_config.h
 include/kiwix/kiwixserve.h
@@ -13,11 +12,12 @@ include/kiwix/manager.h
 include/kiwix/name_mapper.h
 include/kiwix/search_renderer.h
 include/kiwix/server.h
+include/kiwix/smartptr.h
 include/kiwix/spelling_correction.h
 include/kiwix/tools.h
 include/kiwix/version.h
 lib/libkiwix.so
-lib/libkiwix.so.14
+lib/libkiwix.so.15
 lib/libkiwix.so.${PKGVERSION}
 lib/pkgconfig/libkiwix.pc
 man/man1/kiwix-compile-i18n.1

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/11/11 11:56:17 wiz Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/26 19:42:55 wiz Exp $
 
-DISTNAME=	libkiwix-14.2.1
-PKGREVISION=	1
+DISTNAME=	libkiwix-15.0.0
 CATEGORIES=	www textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kiwix/}
 GITHUB_TAG=	${PKGVERSION_NOREV}
