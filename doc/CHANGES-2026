@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9297 2026/12/26 19:58:34 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9298 2026/12/26 19:59:21 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13706,3 +13706,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/p5-Locale-libintl to 1.38 [wiz 2026-12-26]
 	Updated devel/p5-PPI to 1.296 [wiz 2026-12-26]
 	Updated devel/p5-Readonly to 2.06 [wiz 2026-12-26]
+	Updated time/p5-TimeDate to 2.39 [wiz 2026-12-26]
