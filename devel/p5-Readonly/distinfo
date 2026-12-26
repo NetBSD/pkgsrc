@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2021/10/26 10:17:22 nia Exp $
+$NetBSD: distinfo,v 1.10 2026/12/26 19:57:54 wiz Exp $
 
-BLAKE2s (Readonly-2.05.tar.gz) = c1fa148b847a3b6b6595a26ce1343fa3bc47d9fd3c292c3ece8d03b46ff15f5d
-SHA512 (Readonly-2.05.tar.gz) = d42406c1985248a352860f80c3b0b1a41476e5a7b4bff71e83122d7c5eb609296a1eb00aa71cf9f899317e31c706d75ff07950815eff84afb6bec40de6de2ace
-Size (Readonly-2.05.tar.gz) = 28877 bytes
+BLAKE2s (Readonly-2.06.tar.gz) = 768bfd39e6b51e7f21325b17bd2113e48c904e6f430b4fa1db2cc5ef5cbc81cf
+SHA512 (Readonly-2.06.tar.gz) = 1ad7ecd54043d1c15807e7ab5cfd24d19ca47ca0730f3f44dda8ececefc01b374225e037801154a5431fecc3e0fe5a872117971d54611bc1d6c29f0046eb02b1
+Size (Readonly-2.06.tar.gz) = 27752 bytes
