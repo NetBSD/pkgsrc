@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.46 2026/08/16 08:40:34 wiz Exp $
+@comment $NetBSD: PLIST,v 1.47 2026/12/26 22:34:15 wiz Exp $
 bin/zsh
 bin/${PKGNAME}
 info/zsh.info
@@ -266,7 +266,6 @@ share/zsh/${PKGVERSION}/functions/_cygrunsrv
 share/zsh/${PKGVERSION}/functions/_cygserver
 share/zsh/${PKGVERSION}/functions/_cygstart
 share/zsh/${PKGVERSION}/functions/_dak
-share/zsh/${PKGVERSION}/functions/_darcs
 share/zsh/${PKGVERSION}/functions/_date
 share/zsh/${PKGVERSION}/functions/_date_formats
 share/zsh/${PKGVERSION}/functions/_dates
@@ -411,6 +410,7 @@ share/zsh/${PKGVERSION}/functions/_fuse_values
 share/zsh/${PKGVERSION}/functions/_fuser
 share/zsh/${PKGVERSION}/functions/_fusermount
 share/zsh/${PKGVERSION}/functions/_fw_update
+share/zsh/${PKGVERSION}/functions/_gameoftrees
 share/zsh/${PKGVERSION}/functions/_gcc
 share/zsh/${PKGVERSION}/functions/_gcore
 share/zsh/${PKGVERSION}/functions/_gdb
@@ -788,7 +788,6 @@ share/zsh/${PKGVERSION}/functions/_renice
 share/zsh/${PKGVERSION}/functions/_reprepro
 share/zsh/${PKGVERSION}/functions/_requested
 share/zsh/${PKGVERSION}/functions/_retrieve_cache
-share/zsh/${PKGVERSION}/functions/_retrieve_mac_apps
 share/zsh/${PKGVERSION}/functions/_ri
 share/zsh/${PKGVERSION}/functions/_rlogin
 share/zsh/${PKGVERSION}/functions/_rm
@@ -1178,6 +1177,7 @@ share/zsh/${PKGVERSION}/functions/prompt_pws_setup
 share/zsh/${PKGVERSION}/functions/prompt_redhat_setup
 share/zsh/${PKGVERSION}/functions/prompt_restore_setup
 share/zsh/${PKGVERSION}/functions/prompt_special_chars
+share/zsh/${PKGVERSION}/functions/prompt_sprint2_setup
 share/zsh/${PKGVERSION}/functions/prompt_suse_setup
 share/zsh/${PKGVERSION}/functions/prompt_walters_setup
 share/zsh/${PKGVERSION}/functions/prompt_zefram_setup
@@ -1192,13 +1192,18 @@ share/zsh/${PKGVERSION}/functions/replace-string
 share/zsh/${PKGVERSION}/functions/replace-string-again
 share/zsh/${PKGVERSION}/functions/run-help
 share/zsh/${PKGVERSION}/functions/run-help-btrfs
+share/zsh/${PKGVERSION}/functions/run-help-docker
 share/zsh/${PKGVERSION}/functions/run-help-git
 share/zsh/${PKGVERSION}/functions/run-help-ip
 share/zsh/${PKGVERSION}/functions/run-help-openssl
 share/zsh/${PKGVERSION}/functions/run-help-p4
+share/zsh/${PKGVERSION}/functions/run-help-perf
+share/zsh/${PKGVERSION}/functions/run-help-podman
+share/zsh/${PKGVERSION}/functions/run-help-ssh
 share/zsh/${PKGVERSION}/functions/run-help-sudo
 share/zsh/${PKGVERSION}/functions/run-help-svk
 share/zsh/${PKGVERSION}/functions/run-help-svn
+share/zsh/${PKGVERSION}/functions/run-help-svnadmin
 share/zsh/${PKGVERSION}/functions/select-bracketed
 share/zsh/${PKGVERSION}/functions/select-quoted
 share/zsh/${PKGVERSION}/functions/select-word-match
