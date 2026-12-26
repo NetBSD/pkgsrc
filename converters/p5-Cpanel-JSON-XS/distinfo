@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.18 2026/12/14 17:27:59 wiz Exp $
+$NetBSD: distinfo,v 1.19 2026/12/26 19:52:21 wiz Exp $
 
-BLAKE2s (Cpanel-JSON-XS-4.84.tar.gz) = ea5117e7c0022f31e114b9c0408f823313fbbe5270f36aea2e85c18704e08d32
-SHA512 (Cpanel-JSON-XS-4.84.tar.gz) = 0ef62515b317d1146945cd1fae52c3cdffcedf2480d5dd75e2dd7c87b835b8349e3c3fbb26b549b87a27cb7d1ec312a302dfd374d61767d65dfd444735d768db
-Size (Cpanel-JSON-XS-4.84.tar.gz) = 313784 bytes
+BLAKE2s (Cpanel-JSON-XS-4.85.tar.gz) = 40466b42e3d9bb2ceed89332b5f42c5bb11ba426b4af430bee20a9bee90ff9b1
+SHA512 (Cpanel-JSON-XS-4.85.tar.gz) = 50cafa07de9e2727cf876f96dcc158f8e50e3a958e994cabe4250707e1e79c62ceaec00016d8876b67841d2f3995cc9536b2f272fa8d098e6c10ce253dcc0223
+Size (Cpanel-JSON-XS-4.85.tar.gz) = 314109 bytes
