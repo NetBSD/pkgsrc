@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/09/26 09:51:51 wiz Exp $
+$NetBSD: distinfo,v 1.14 2026/12/26 19:45:33 wiz Exp $
 
-BLAKE2s (libuninameslist-dist-20260918.tar.gz) = 8e4315e4d8074162b34127a8a4523ceb31426223ab4668a9c54241f2b44501ec
-SHA512 (libuninameslist-dist-20260918.tar.gz) = e8a5d93634f4e773e695c37e8a3f252985a309edc7d605ebdd5746fdca676a9ca0320812c35154c1ba77c38134e6ac3aa7112397bdb6e693e2afc1b3f7df5583
-Size (libuninameslist-dist-20260918.tar.gz) = 1468288 bytes
+BLAKE2s (libuninameslist-dist-20261216.tar.gz) = 9faedc50a1f6e05a6def36e7043b7fa5d775209f8c8397836333f62a10fd9940
+SHA512 (libuninameslist-dist-20261216.tar.gz) = a4141dca8aef4b40138e9cbac4e6a6647293a81805c5c0136d2c2b9bcd42b612287f7a4b5a48d8934e1d87d9d7a92533d802470ab462d03bc53e038a30563c71
+Size (libuninameslist-dist-20261216.tar.gz) = 1475351 bytes

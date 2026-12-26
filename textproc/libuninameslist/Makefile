@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/09/26 09:51:51 wiz Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/26 19:45:33 wiz Exp $
 
-DISTNAME=	libuninameslist-dist-20260918
+DISTNAME=	libuninameslist-dist-20261216
 PKGNAME=	${DISTNAME:S/-dist//}
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fontforge/}
