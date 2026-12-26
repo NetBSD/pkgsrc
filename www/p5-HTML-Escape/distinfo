@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:29:56 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/26 19:53:33 wiz Exp $
 
-BLAKE2s (HTML-Escape-1.11.tar.gz) = b579981fbd7a9ad5a8b0dedb07089a0ad194476f145557b493d954e83cb5adb7
-SHA512 (HTML-Escape-1.11.tar.gz) = 572fa1915cfceec75eba8c2425b6bd107b90553b4d18d1cdfd3efb49a31f57471cb5428f75c94916c664c1022beb7969b52fe47faae8ddc9a79a2fc95d48b48c
-Size (HTML-Escape-1.11.tar.gz) = 57093 bytes
+BLAKE2s (HTML-Escape-1.12.tar.gz) = b50522e3b8c59bebebe9aa738d41fcb57d65a624a5939ee1774615197c70fba2
+SHA512 (HTML-Escape-1.12.tar.gz) = 18b447836e71e605ee1df1f94af7d7cf07563020268cc991996f9bea1cc0929dd0dd61ade8f61f6426cf55b168ccb90c4d558f001e463cd04c8f0c8d724e7aca
+Size (HTML-Escape-1.12.tar.gz) = 56959 bytes
