@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.79 2026/06/24 22:39:03 leot Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/26 15:57:41 maya Exp $
 
 DISTNAME=		pkgsrc-guide-${PKGVERSION}
 CATEGORIES=		# empty
 MASTER_SITES=		${MASTER_SITE_LOCAL}
-DISTFILES=		htdocs-share-20260625.tar.gz
+DISTFILES=		htdocs-share-20261226.tar.gz
 
 MAINTAINER=		pkgsrc-users@NetBSD.org
 HOMEPAGE=		http://www.NetBSD.org/docs/pkgsrc/

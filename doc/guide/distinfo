@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.40 2026/06/24 22:39:03 leot Exp $
+$NetBSD: distinfo,v 1.41 2026/12/26 15:57:41 maya Exp $
 
-BLAKE2s (pkgsrc-guide/htdocs-share-20260625.tar.gz) = b986afa4063c42b07002d227b3322bc64970a0205f655a013dfffa906168f9e5
-SHA512 (pkgsrc-guide/htdocs-share-20260625.tar.gz) = 3c5d80dfe46a95328852da8e62e3ce25b5487c75783b814b41e0e08e3e6ad77309b1fcf1cda9f22f81c3455265ade9009a49abe3ed5363ddf8cf88816fddfcf4
-Size (pkgsrc-guide/htdocs-share-20260625.tar.gz) = 105753 bytes
+BLAKE2s (pkgsrc-guide/htdocs-share-20261226.tar.gz) = 7bfca6b649797a28303c079db0278f1fd6e0b4c6c3e3ba01b99d59ac484f40b0
+SHA512 (pkgsrc-guide/htdocs-share-20261226.tar.gz) = 2e21996f1c6a93395a088b8fda7d3a2369da4de091ee4674f47663be9eed3469937db9f68906fcf9176a87913d5517356e74192289d4576f0e9c4de0517b595e
+Size (pkgsrc-guide/htdocs-share-20261226.tar.gz) = 105908 bytes
