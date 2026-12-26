@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2024/04/03 21:21:01 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/26 17:39:03 wiz Exp $
 
-DISTNAME=		xorg-docs-1.7.3
+DISTNAME=		xorg-docs-1.7.4
 CATEGORIES=		misc x11
 MASTER_SITES=		${MASTER_SITE_XORG:=doc/}
 EXTRACT_SUFX=		.tar.xz

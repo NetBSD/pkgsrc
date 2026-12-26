@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2024/04/03 21:21:01 wiz Exp $
+$NetBSD: distinfo,v 1.13 2026/12/26 17:39:03 wiz Exp $
 
-BLAKE2s (xorg-docs-1.7.3.tar.xz) = eb2b19adb1cb5a8b090445c43d05486859b4295e654f67dc8039fa168577ea3b
-SHA512 (xorg-docs-1.7.3.tar.xz) = d9c0ed401e6b4d7e8572fb13c773f1dbe0a1efed12076bdfdafd9759f5d359e1bc6638e983189b53c72784becd5e61d2b552893c4e9af4f2d538c9e213324b50
-Size (xorg-docs-1.7.3.tar.xz) = 326508 bytes
+BLAKE2s (xorg-docs-1.7.4.tar.xz) = 48ddaf2ed37f7f03afac6bb97a5bdb3f84181135fa514813f749e6ea16b6cf1f
+SHA512 (xorg-docs-1.7.4.tar.xz) = 2793b2198f032ef881220e4782fc2da67974c04c29c1f8f5736483c4ba9a892c8e50786df890f096b3b54c98695a895b7c02968108dd6700aefe01a8c2ae2567
+Size (xorg-docs-1.7.4.tar.xz) = 334852 bytes
