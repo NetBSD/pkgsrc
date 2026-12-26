@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/11/11 11:56:16 wiz Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/26 19:43:47 wiz Exp $
 
-DISTNAME=	kiwix-tools-3.8.2
-PKGREVISION=	2
+DISTNAME=	kiwix-tools-4.0.0
 CATEGORIES=	www textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kiwix/}
 GITHUB_TAG=	${PKGVERSION_NOREV}
@@ -19,6 +18,6 @@ BUILDLINK_TRANSFORM+=	rm:-Wl,--fatal-warnings
 .include "../../devel/meson/build.mk"
 .include "../../devel/docopt.cpp/buildlink3.mk"
 .include "../../textproc/libzim/buildlink3.mk"
-BUILDLINK_API_DEPENDS.libkiwix+=	libkiwix>=14.1.0
+BUILDLINK_API_DEPENDS.libkiwix+=	libkiwix>=15.0.0
 .include "../../www/libkiwix/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"

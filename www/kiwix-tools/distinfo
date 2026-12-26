@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/03/09 16:36:20 wiz Exp $
+$NetBSD: distinfo,v 1.5 2026/12/26 19:43:47 wiz Exp $
 
-BLAKE2s (kiwix-tools-3.8.2.tar.gz) = d48371f1c2e22511804a27cd7833dd1203db14cfbca43d1ece756e1820799e8f
-SHA512 (kiwix-tools-3.8.2.tar.gz) = 69dd83c68df713b59d0566879eb337bcd31974712c7dd4ec5d30994be80196ac04ed71be02ba94b12ca46ba22b3dc45d65212479133d4afdf978f8b8100baad7
-Size (kiwix-tools-3.8.2.tar.gz) = 542248 bytes
+BLAKE2s (kiwix-tools-4.0.0.tar.gz) = c9c6d5c069e15cee1a8837a990e4a419d73f7e3f8437be38c82166fbaa9c520d
+SHA512 (kiwix-tools-4.0.0.tar.gz) = 97529fb4d35676ccae332e4c83a8f49a527e9e6950fd8f915c17fbde97195016571b957be457c9d83a1dbff3945abbe15d8fa39cdc4317bc82641d7d84cbf991
+Size (kiwix-tools-4.0.0.tar.gz) = 545833 bytes
