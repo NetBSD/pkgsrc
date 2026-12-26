@@ -1,16 +1,15 @@
-@comment $NetBSD: PLIST,v 1.2 2025/04/12 21:37:06 adam Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/26 20:56:12 wiz Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
-${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
 ${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE.md
-${PYSITELIB}/${WHEEL_INFODIR}/top_level.txt
 ${PYSITELIB}/urwid_readline/__init__.py
 ${PYSITELIB}/urwid_readline/__init__.pyc
 ${PYSITELIB}/urwid_readline/__init__.pyo
+${PYSITELIB}/urwid_readline/py.typed
 ${PYSITELIB}/urwid_readline/readline_edit.py
 ${PYSITELIB}/urwid_readline/readline_edit.pyc
 ${PYSITELIB}/urwid_readline/readline_edit.pyo
-${PYSITELIB}/urwid_readline/test_readline_edit.py
-${PYSITELIB}/urwid_readline/test_readline_edit.pyc
-${PYSITELIB}/urwid_readline/test_readline_edit.pyo
+${PYSITELIB}/urwid_readline/vi.py
+${PYSITELIB}/urwid_readline/vi.pyc
+${PYSITELIB}/urwid_readline/vi.pyo

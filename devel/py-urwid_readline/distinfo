@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2024/10/14 11:41:41 adam Exp $
+$NetBSD: distinfo,v 1.3 2026/12/26 20:56:12 wiz Exp $
 
-BLAKE2s (urwid_readline-0.15.1.tar.gz) = 6bd17c3713276db419f2829dc1ad36f4bdee6c9e137b7a5ef58f6552e605481e
-SHA512 (urwid_readline-0.15.1.tar.gz) = 5adb1a1e357255efa95774dade1cff922006b6d9211ec4cd77e773438bdc99c877abd7e8a120c28a5aa030d87d378217005975af90a6971053caf433fed77853
-Size (urwid_readline-0.15.1.tar.gz) = 9007 bytes
+BLAKE2s (urwid_readline-0.17.0.tar.gz) = 1db0596fbaec650b4e18334c66eede222f4daf5177940e6c8f0355a2c2c9d744
+SHA512 (urwid_readline-0.17.0.tar.gz) = aefcb5a3287c86e7e42c5bd4fd020aa4c828b9aee333d93a8aa7f77b8d223848b1131472023e3d44890885f00ffb3c803a93917af72b1792e90b0a9fcea3ec9f
+Size (urwid_readline-0.17.0.tar.gz) = 13808 bytes
