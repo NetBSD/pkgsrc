@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9291 2026/12/26 19:50:15 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9292 2026/12/26 19:50:49 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13700,3 +13700,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/libuninameslist to 20261216 [wiz 2026-12-26]
 	Updated shells/yash to 2.62 [vins 2026-12-26]
 	Updated www/nghttp3 to 1.20.0 [wiz 2026-12-26]
+	Updated archivers/p5-Archive-Zip to 1.70 [wiz 2026-12-26]
