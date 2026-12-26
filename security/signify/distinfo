@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/10/19 20:34:04 vins Exp $
+$NetBSD: distinfo,v 1.6 2026/12/26 19:18:37 vins Exp $
 
-BLAKE2s (signify-20250520.tar.xz) = e007a8d26b9b654ae9ffe0fecad2950fdf29a48fa9cfd98280b81a4f59c846a8
-SHA512 (signify-20250520.tar.xz) = daa5a7b1d223d6e2c39d9d46c112afb17997bb9cbb4b08458e7030ded6815cf7f401c9fa1edabb137d6a56d6d2aa8d10ab6b8b3627c071a197110ea1909ef0a1
-Size (signify-20250520.tar.xz) = 79832 bytes
+BLAKE2s (signify-20261031.1-20261031.1.tar.gz) = 9328b0bbdf1237ab0b5c754541483e12c5999eb81dd22dae2459a016a771c5e1
+SHA512 (signify-20261031.1-20261031.1.tar.gz) = caf10eb1d32d1409ade45b3a59caedf4769aac4b4631ca851600733c0bc476279bef2a0ae50a0b31c411e4c84dab7ff8b1f84946ae92351645c0f8ddecc854c3
+Size (signify-20261031.1-20261031.1.tar.gz) = 103234 bytes
