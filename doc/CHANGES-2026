@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9307 2026/12/26 20:43:03 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9308 2026/12/26 20:52:41 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13716,3 +13716,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/py-platformdirs to 4.16.0 [wiz 2026-12-26]
 	Updated devel/py-sbom-backend to 0.1.2 [wiz 2026-12-26]
 	Updated devel/py-sbom to 0.7.1 [wiz 2026-12-26]
+	Updated devel/py-typer to 0.30.1 [wiz 2026-12-26]
