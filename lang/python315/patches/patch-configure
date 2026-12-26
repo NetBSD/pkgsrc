@@ -1,4 +1,4 @@
-$NetBSD: patch-configure,v 1.2 2026/12/08 17:52:03 adam Exp $
+$NetBSD: patch-configure,v 1.3 2026/12/26 17:36:39 wiz Exp $
 
 Chunks 1, 5, 6: Changes for consistency across pkgsrc platforms.
 Chunk 1: Simplify _sysconfigdata to include only platform name.
@@ -28,7 +28,7 @@ Chunk 4: Do not set duplicated HAVE_UUID_H. This is a hack only for pkgsrc.
  	case "$host" in
  	*-*-linux*)
  		case "$host_cpu" in
-@@ -10690,7 +10690,7 @@ printf "%s\n" "#define _Py_WITH_FRAME_PO
+@@ -10690,7 +10690,7 @@ printf "%s\n" "#define _Py_WITH_FRAME_POINTERS 1" >>co
  
      fi
  
@@ -37,7 +37,7 @@ Chunk 4: Do not set duplicated HAVE_UUID_H. This is a hack only for pkgsrc.
  
  
  
-@@ -15312,14 +15312,6 @@ then :
+@@ -15312,15 +15312,7 @@ fi
  
  fi
  
@@ -47,12 +47,13 @@ Chunk 4: Do not set duplicated HAVE_UUID_H. This is a hack only for pkgsrc.
 -if test "$ac_sys_system" = "NetBSD" || test "$ac_sys_system" = "OpenBSD"; then
 -  have_uuid=missing
 -  printf "%s\n" "#define HAVE_UUID_H 0" >>confdefs.h
--
--fi
  
+-fi
+-
  if test "x$have_uuid" = xmissing
  then :
-@@ -27927,7 +27919,7 @@ printf "%s\n" "#define ALT_SOABI \"${ALT
+   have_uuid=no
+@@ -27927,7 +27919,7 @@ fi
  fi
  
  
@@ -61,7 +62,7 @@ Chunk 4: Do not set duplicated HAVE_UUID_H. This is a hack only for pkgsrc.
  
  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking LDVERSION" >&5
  printf %s "checking LDVERSION... " >&6; }
-@@ -27995,11 +27987,7 @@ LIBDEST='${prefix}/${PLATLIBDIR}/python$
+@@ -27995,11 +27987,7 @@ BINLIBDEST='${exec_prefix}/${PLATLIBDIR}/python$(VERSI
  BINLIBDEST='${exec_prefix}/${PLATLIBDIR}/python$(VERSION)$(ABI_THREAD)'
  
  

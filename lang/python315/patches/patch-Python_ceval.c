@@ -1,29 +1,113 @@
-$NetBSD: patch-Python_ceval.c,v 1.2 2026/12/15 16:16:06 wiz Exp $
+$NetBSD: patch-Python_ceval.c,v 1.3 2026/12/26 17:36:39 wiz Exp $
 
-NetBSD's stack size problem with posix_spawn was fixed in
-https://gnats.netbsd.org/60653
+Sync with upstream to get
 
-https://github.com/python/cpython/issues/163755
+[3.15] gh-163759: Fix crash on deep recursion on NetBSD (GH-163763) (GH-164219)
+Use pthread_getattr_np() on NetBSD again for threads other than the main
+thread.  For the main thread, use it only on NetBSD versions with the fix
+for PR kern/60653 (10.3, 11.1 and 11.99.8 or newer), otherwise use the
+estimate, now reduced to 3 MB to fit the default main thread stack.
+(cherry picked from commit 3f9bba9)
 
---- Python/ceval.c.orig	2026-12-15 15:43:39.095877315 +0000
+--- Python/ceval.c.orig	2026-12-08 12:07:03.000000000 +0000
 +++ Python/ceval.c
-@@ -3,6 +3,10 @@
+@@ -3,8 +3,18 @@
  #include "ceval.h"
  #include "pycore_long.h"
  
 +#ifdef __NetBSD__
-+#include <sys/param.h>
++#  include <sys/param.h>          // __NetBSD_Prereq__()
++   // After posix_spawn(), the address of the main thread stack can be
++   // wrong (NetBSD PR kern/60653, fixed in 10.3, 11.1 and 11.99.8).
++#  if !((__NetBSD_Prereq__(10, 3, 0) && !__NetBSD_Prereq__(10, 99, 0)) \
++        || (__NetBSD_Prereq__(11, 1, 0) && !__NetBSD_Prereq__(11, 99, 0)) \
++        || __NetBSD_Prereq__(11, 99, 8))
++#    define _Py_UNRELIABLE_MAIN_THREAD_STACK
++#  endif
 +#endif
-+
  #ifdef HAVE_PTHREAD_NP_H
- #  include <pthread_np.h>         // pthread_attr_get_np()
+-#  include <pthread_np.h>         // pthread_attr_get_np()
++#  include <pthread_np.h>         // pthread_attr_get_np(), pthread_stackseg_np()
  #endif
-@@ -172,7 +176,7 @@ hardware_stack_limits(uintptr_t *base, uintptr_t *top,
+ 
+ 
+@@ -80,6 +90,9 @@ _Py_EnterRecursiveCallUnchecked(PyThreadState *tstate)
+ #  define Py_C_STACK_SIZE 1600000
+ #elif defined(__hppa__) || defined(__powerpc64__)
+ #  define Py_C_STACK_SIZE 2000000
++#elif defined(__NetBSD__)
++   // The default main thread stack is 4 MiB including a 1 MiB guard.
++#  define Py_C_STACK_SIZE 3000000
+ #else
+ #  define Py_C_STACK_SIZE 4000000
+ #endif
+@@ -93,6 +106,7 @@ _Py_EnterRecursiveCallUnchecked(PyThreadState *tstate)
+ #include "emscripten/stack.h"
+ 
+ #define pthread_attr_t workaround_pthread_attr_t
++#define pthread_attr_init workaround_pthread_attr_init
+ #define pthread_getattr_np workaround_pthread_getattr_np
+ #define pthread_attr_getguardsize workaround_pthread_attr_getguardsize
+ #define pthread_attr_getstack workaround_pthread_attr_getstack
+@@ -105,6 +119,11 @@ extern __attribute__((__visibility__("hidden"))) unsig
+ 
+ extern __attribute__((__visibility__("hidden"))) unsigned __default_guardsize;
+ 
++int pthread_attr_init(pthread_attr_t *a)
++{
++	return 0;
++}
++
+ // Modified version of pthread_getattr_np from the upstream PR.
+ 
+ int pthread_getattr_np(pthread_t thread, pthread_attr_t *attr) {
+@@ -171,17 +190,37 @@ hardware_stack_limits(uintptr_t *base, uintptr_t *top,
+     *top = (uintptr_t)stack_addr;
      *base = ((uintptr_t)stack_addr) - stack_size;
  #else
++#  ifdef __OpenBSD__
++    stack_t ss;
++    if (pthread_stackseg_np(pthread_self(), &ss) == 0) {
++        // ss_sp is the top of the stack
++        *top = (uintptr_t)ss.ss_sp;
++        *base = (uintptr_t)ss.ss_sp - ss.ss_size;
++        return;
++    }
++#  endif
  #  if (defined(HAVE_PTHREAD_GETATTR_NP) || defined(_Py_HAVE_PTHREAD_ATTR_GET_NP)) \
 -        && !defined(_AIX) && !defined(__NetBSD__)
-+        && !defined(_AIX) && !(defined(__NetBSD__) && (_NetBSD_Version__ - 0 >= 1199000800))
++        && !defined(_AIX)
      size_t stack_size, guard_size;
      void *stack_addr;
      pthread_attr_t attr;
++
++    int err;
++#ifdef _Py_UNRELIABLE_MAIN_THREAD_STACK
++    if (_Py_IsMainThread()) {
++        // Use the estimate below.
++        err = 1;
++    }
++    else
++#endif
++    {
++        err = pthread_attr_init(&attr);
+ #ifdef _Py_HAVE_PTHREAD_ATTR_GET_NP
+-    int err = pthread_attr_init(&attr);
+-    err |= pthread_attr_get_np(pthread_self(), &attr);
++        err |= pthread_attr_get_np(pthread_self(), &attr);
+ #else
+-    int err = pthread_getattr_np(pthread_self(), &attr);
++        err |= pthread_getattr_np(pthread_self(), &attr);
+ #endif
++    }
+     if (err == 0) {
+         err = pthread_attr_getguardsize(&attr, &guard_size);
+         err |= pthread_attr_getstack(&attr, &stack_addr, &stack_size);
+@@ -215,6 +254,7 @@ hardware_stack_limits(uintptr_t *base, uintptr_t *top,
+         return;
+     }
+ #  endif
++
+     // Add some space for caller function then round to minimum page size
+     // This is a guess at the top of the stack, but should be a reasonably
+     // good guess if called from _PyThreadState_Attach when creating a thread.
