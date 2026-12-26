@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.6 2026/11/10 09:14:55 adam Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/26 20:52:03 wiz Exp $
 bin/typer-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -6,6 +6,7 @@ ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
 ${PYSITELIB}/${WHEEL_INFODIR}/entry_points.txt
 ${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
 ${PYSITELIB}/typer/.agents/skills/typer/SKILL.md
+${PYSITELIB}/typer/.agents/skills/typer/references/upgrading.md
 ${PYSITELIB}/typer/__init__.py
 ${PYSITELIB}/typer/__init__.pyc
 ${PYSITELIB}/typer/__init__.pyo

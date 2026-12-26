@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/11/26 12:46:35 adam Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/26 20:52:03 wiz Exp $
 
-DISTNAME=	typer-0.29.3
+DISTNAME=	typer-0.30.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/typer/}
@@ -23,7 +23,13 @@ USE_LANGUAGES=	# none
 
 PY_RENAME_BINARIES=	typer
 
-# as of 0.29.2, all tests pass after 'make install'
+# as of 0.30.1
+#    1680 passed
+#       2 failed
+#         - tests/test_tutorial/test_parameter_types/test_index/test_tutorial008.py:8 test_email_and_password
+#         - tests/test_tutorial/test_parameter_types/test_index/test_tutorial008.py:16 test_invalid_email
+#       3 xfailed
+#      39 skipped
 TEST_ENV+=	PYTHONPATH=${WRKSRC}
 # from scripts/test.sh
 TEST_ENV+=	TERMINAL_WIDTH=3000
