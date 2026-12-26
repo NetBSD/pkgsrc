@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.37 2021/11/09 11:56:24 nia Exp $
+# $NetBSD: Makefile,v 1.38 2026/12/26 15:46:53 wiedi Exp $
 
 DISTNAME=	libnet-1.2
 CATEGORIES=	devel net
@@ -17,6 +17,8 @@ GNU_CONFIGURE=	yes
 
 .if ${OPSYS} == "Linux"
 CONFIGURE_ARGS+=	--with-link-layer=linux
+.elif ${OPSYS} == "SunOS"
+CONFIGURE_ARGS+=	--with-link-layer=dlpi
 .elif exists(/usr/include/net/bpf.h)
 CONFIGURE_ARGS+=	--with-link-layer=bpf
 .endif
