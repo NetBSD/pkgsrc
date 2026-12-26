@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.4 2026/08/30 15:05:45 wiz Exp $
+$NetBSD: distinfo,v 1.5 2026/12/26 19:36:56 wiz Exp $
 
 BLAKE2s (aho-corasick-1.1.3.crate) = 36150b5dacb72fa7cd0d33aee15e14857914224878f0af76eabcb9daa68e3ae0
 SHA512 (aho-corasick-1.1.3.crate) = ba422a54688c4678fcf16e34fdf3ed06c333e6e3fc8b75af9272a215add494d43ebaef319021134b61327fd5d3572aec0dc655b714ffb3bc71ba3c265c9ebb69
@@ -171,6 +171,9 @@ Size (fnv-1.0.7.crate) = 11266 bytes
 BLAKE2s (foldhash-0.1.5.crate) = d2e18d6a9ac10fd481f5d9c3d1d534545c67b1d4318170083b7747eb374caa3b
 SHA512 (foldhash-0.1.5.crate) = 3a634fdec410d87ffced8aa1bf8dacd9316a04c51424563d60b4dd611617041f09085edfd0ec96e6bb0e0db74a0e950b0616d1fb94a31667af35af1637604c22
 Size (foldhash-0.1.5.crate) = 21901 bytes
+BLAKE2s (foldhash-0.2.0.crate) = 093b2ace06b78950fe9cb5eb123449fc6b9454138ee56a7df3db9b9b46153560
+SHA512 (foldhash-0.2.0.crate) = 1495281089a8a1b7bbacf8004a5e8051bb00bf37718e9ddce9d43e4e198f529135f864b6850ee4422456b0d4731ae58647f0a1aaae0d67921c389f5d108fc163
+Size (foldhash-0.2.0.crate) = 23329 bytes
 BLAKE2s (generic-array-0.14.7.crate) = 33b16435fa4f360b4b5548090f6bd5548cfc42c6c7415dd9fb884ba3a3b8b7c0
 SHA512 (generic-array-0.14.7.crate) = 363a7b04e4102f9ca63d429721c1ada6272be6bf0a2e97da681faf76381f73f0e3acb86623b9ce2dae441de9fda704088391779b9769ec02b3c8c9f9f35f897d
 Size (generic-array-0.14.7.crate) = 15950 bytes
@@ -252,9 +255,9 @@ Size (jql-runner-8.1.2.crate) = 19385 bytes
 BLAKE2s (js-sys-0.3.72.crate) = 582023a9447d2fb6d8330cb8ab3c8417dac2ae58f445a1e3cbb630e7b943d2f8
 SHA512 (js-sys-0.3.72.crate) = 5a83d711a02bead2d9c05aaf8a7e3f351307b3219f4f6697bf190d9a9b36bcc10fd33ce0a334e4f3e251d52fc7411020a3631d0874097e9b519e839b713e1c42
 Size (js-sys-0.3.72.crate) = 54096 bytes
-BLAKE2s (jsongrep-0.10.0.tar.gz) = 36273349107af2e20f665b080a43647df11a04ccde3b78f44bb8f7b36ad84fb0
-SHA512 (jsongrep-0.10.0.tar.gz) = ed6facddca24c3a61f747610eea8c3411de67d27d33ad57d14d8842fcc199c809ad9e76b0bb1887e1b1e2d6541f388b5ea267443105df806077ae984febf4dd6
-Size (jsongrep-0.10.0.tar.gz) = 472159 bytes
+BLAKE2s (jsongrep-0.11.0.tar.gz) = 9bbff7a95d40e494721c9aa8388305fe4ce25e1fc826f978a0f764ae48e3f7e7
+SHA512 (jsongrep-0.11.0.tar.gz) = 42fbbc48e435dca26b3fb10aea8674bb9109399bf825bc65fc94c30c4abd1398afe8e8b762a9cb9d2239bc230f197fff42c8ae9f3f4bb1fa0ba6575c5d307769
+Size (jsongrep-0.11.0.tar.gz) = 483684 bytes
 BLAKE2s (jsonpath-rust-1.0.4.crate) = 3e02ef9b568c7de59dba6cbebc45624a2c375d4a2bc316e1e259cb71cd766376
 SHA512 (jsonpath-rust-1.0.4.crate) = ce6dc4c9c67b1b9dcf3783653fc6effb745e03b8a2e117cdc2c8a01e1cc74b4d74e2b4f99b27140cb1f8824fd9eb2d6a64b2d493ea57f2cb0adf3f6a237ef977
 Size (jsonpath-rust-1.0.4.crate) = 41406 bytes
@@ -432,9 +435,9 @@ Size (serde_core-1.0.228.crate) = 63111 bytes
 BLAKE2s (serde_derive-1.0.228.crate) = 96ba1b9a1d86ef1d6189da828e4acb22c58e4c75bb851d67131f2b85dd11d75c
 SHA512 (serde_derive-1.0.228.crate) = 8bfdfeee10ee7ef0670972aa963ef63b13e8eb2c8a09b9e0b717f92551aa89b3dd2a0dcbae6ccf20a1caece07e6adb18f0db56fdac020e4e0281b0d24e376003
 Size (serde_derive-1.0.228.crate) = 59605 bytes
-BLAKE2s (serde_json-1.0.149.crate) = 2d8799691eba81211f3c93711b5afe6f051948eb7ed4d813d2e4dba1b4e95ed0
-SHA512 (serde_json-1.0.149.crate) = 85fa8cb7b479f8241a4fd2255dd80e346fa5cde103aa7f25c14ccbcdf0e3276578fd0645e1d2542ee07c7e08c32058ff662bbf03926cd796c38622a12f423d43
-Size (serde_json-1.0.149.crate) = 155994 bytes
+BLAKE2s (serde_json-1.0.157.crate) = bba5d18b64f3f2b5f6b77607ed2320b923c2993d43a1db26f339e5c27967aa0d
+SHA512 (serde_json-1.0.157.crate) = dea36b8ff8de35323a718982b5b4d309705edc46e16fa40066a940a902ab960ceba813f57ff524af5ddc216adb447672aae0f504b29c2f1663d084bebadc6c21
+Size (serde_json-1.0.157.crate) = 160492 bytes
 BLAKE2s (serde_json_borrow-0.9.0.crate) = 34d813e8fa3a3477bd8a0eac9503afcdb7cf286e23d4a7aba06f31b342e28f79
 SHA512 (serde_json_borrow-0.9.0.crate) = 81d8202bae393f25d89f05bc340f63cecb034abcb0dbacab85f0874a23f52305ef5d1a35bd5e656156d383791e51886bd02c9832b762bf72da3309639fd59900
 Size (serde_json_borrow-0.9.0.crate) = 25836 bytes
