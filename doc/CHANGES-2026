@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9283 2026/12/26 19:37:39 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9284 2026/12/26 19:38:58 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13692,3 +13692,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/gnuls to 9.13 [wiz 2026-12-26]
 	Updated textproc/git-delta to 0.25.0 [wiz 2026-12-26]
 	Updated textproc/jsongrep to 0.11.0 [wiz 2026-12-26]
+	Updated textproc/libzim to 9.9.1 [wiz 2026-12-26]
