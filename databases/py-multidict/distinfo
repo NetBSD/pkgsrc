@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.44 2026/10/25 06:01:14 adam Exp $
+$NetBSD: distinfo,v 1.45 2026/12/26 20:24:27 wiz Exp $
 
-BLAKE2s (multidict-7.2.1.tar.gz) = 2d689db08e38233c0fe432eba0c932fce3a46e06527c0b714bd5b677bbf4cc44
-SHA512 (multidict-7.2.1.tar.gz) = d456aa97a849821fd5320946e85e0e6458539bc0247a0ba693cb88eef507c7728fdc494b73b72c32a9e1edc366e39748a8855e3611f111db9b41d1e58a0d9544
-Size (multidict-7.2.1.tar.gz) = 369994 bytes
+BLAKE2s (multidict-7.3.0.tar.gz) = ad422596051bcc3d13de7c9bbd276a845ad64ba0890b00e86a4bd1e2be185865
+SHA512 (multidict-7.3.0.tar.gz) = a2f7516fdacbed2711be6c11b428b4cd03d346ae57ec66f7d0adbdf9a3660089ea0a89528d16005d7000d4e2b420b21b08253e9f7530601b959bd1d7d23989de
+Size (multidict-7.3.0.tar.gz) = 391753 bytes
 SHA1 (patch-setup.py) = afb1fa30f8381dfdb5426ddcb441ed438426e2ea
