@@ -1,4 +1,4 @@
-# $NetBSD: NetBSD.mk,v 1.90 2026/08/24 21:40:17 wiz Exp $
+# $NetBSD: NetBSD.mk,v 1.91 2026/12/26 17:38:08 wiz Exp $
 #
 # Variable definitions for the NetBSD operating system.
 
@@ -59,7 +59,6 @@ X11_TYPE?=		native
 .endif
 
 _OPSYS_EMULDIR.aout=		/emul/aout
-_OPSYS_EMULDIR.darwin=		/emul/darwin
 _OPSYS_EMULDIR.freebsd=		/emul/freebsd
 _OPSYS_EMULDIR.hpux=		/emul/hpux
 _OPSYS_EMULDIR.irix=		/emul/irix

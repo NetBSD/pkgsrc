@@ -1,12 +1,10 @@
-# $NetBSD: darwin.mk,v 1.3 2007/10/13 11:04:17 dsl Exp $
+# $NetBSD: darwin.mk,v 1.4 2026/12/26 17:38:08 wiz Exp $
 #
 # Darwin (Mac OS X) binary emulation framework
 #
 
 .if !empty(OPSYS:MDarwin*)
 EMUL_TYPE.darwin?=	native
-.else
-EMUL_TYPE.darwin?=	opendarwin
 .endif
 EMUL_MODULES.darwin?=	# empty
 
@@ -22,7 +20,6 @@ OPSYS_EMULDIR=		${_OPSYS_EMULDIR.darwin}
 #
 _EMUL_TYPES=		builtin
 _EMUL_TYPES+=		native
-_EMUL_TYPES+=		opendarwin
 _EMUL_TYPE?=		${EMUL_TYPE.darwin}
 
 _EMUL_MODULES=		# empty
@@ -33,8 +30,6 @@ EMUL_DISTRO=		builtin-darwin	# managed outside pkgsrc
 EMUL_DISTRO=		native-darwin	# native OSF/1 (Tru64)
 EMULDIR=		${PREFIX}
 EMULSUBDIR=		# empty
-.else
-.  include "darwin-${_EMUL_TYPE}.mk"
 .endif
 
 .if (${_EMUL_TYPE} == "builtin") || (${_EMUL_TYPE} == "native")
