@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.29 2026/12/14 13:38:23 adam Exp $
+@comment $NetBSD: PLIST,v 1.30 2026/12/26 20:53:38 wiz Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -7,6 +7,9 @@ ${PYSITELIB}/${WHEEL_INFODIR}/top_level.txt
 ${PYSITELIB}/urwid/__init__.py
 ${PYSITELIB}/urwid/__init__.pyc
 ${PYSITELIB}/urwid/__init__.pyo
+${PYSITELIB}/urwid/_callback_lock.py
+${PYSITELIB}/urwid/_callback_lock.pyc
+${PYSITELIB}/urwid/_callback_lock.pyo
 ${PYSITELIB}/urwid/_deprecation.py
 ${PYSITELIB}/urwid/_deprecation.pyc
 ${PYSITELIB}/urwid/_deprecation.pyo
@@ -129,6 +132,12 @@ ${PYSITELIB}/urwid/display/_raw_display_base/_screen.pyo
 ${PYSITELIB}/urwid/display/_sgr.py
 ${PYSITELIB}/urwid/display/_sgr.pyc
 ${PYSITELIB}/urwid/display/_sgr.pyo
+${PYSITELIB}/urwid/display/_svg.py
+${PYSITELIB}/urwid/display/_svg.pyc
+${PYSITELIB}/urwid/display/_svg.pyo
+${PYSITELIB}/urwid/display/_svg_shapes.py
+${PYSITELIB}/urwid/display/_svg_shapes.pyc
+${PYSITELIB}/urwid/display/_svg_shapes.pyo
 ${PYSITELIB}/urwid/display/_win32.py
 ${PYSITELIB}/urwid/display/_win32.pyc
 ${PYSITELIB}/urwid/display/_win32.pyo
@@ -156,6 +165,9 @@ ${PYSITELIB}/urwid/display/common/_mouse_event.pyo
 ${PYSITELIB}/urwid/display/common/_screen.py
 ${PYSITELIB}/urwid/display/common/_screen.pyc
 ${PYSITELIB}/urwid/display/common/_screen.pyo
+${PYSITELIB}/urwid/display/common/_terminal_properties.py
+${PYSITELIB}/urwid/display/common/_terminal_properties.pyc
+${PYSITELIB}/urwid/display/common/_terminal_properties.pyo
 ${PYSITELIB}/urwid/display/curses.py
 ${PYSITELIB}/urwid/display/curses.pyc
 ${PYSITELIB}/urwid/display/curses.pyo
@@ -183,6 +195,21 @@ ${PYSITELIB}/urwid/display/html_fragment.pyo
 ${PYSITELIB}/urwid/display/lcd.py
 ${PYSITELIB}/urwid/display/lcd.pyc
 ${PYSITELIB}/urwid/display/lcd.pyo
+${PYSITELIB}/urwid/display/multi/__init__.py
+${PYSITELIB}/urwid/display/multi/__init__.pyc
+${PYSITELIB}/urwid/display/multi/__init__.pyo
+${PYSITELIB}/urwid/display/multi/_attached.py
+${PYSITELIB}/urwid/display/multi/_attached.pyc
+${PYSITELIB}/urwid/display/multi/_attached.pyo
+${PYSITELIB}/urwid/display/multi/_input.py
+${PYSITELIB}/urwid/display/multi/_input.pyc
+${PYSITELIB}/urwid/display/multi/_input.pyo
+${PYSITELIB}/urwid/display/multi/_screen.py
+${PYSITELIB}/urwid/display/multi/_screen.pyc
+${PYSITELIB}/urwid/display/multi/_screen.pyo
+${PYSITELIB}/urwid/display/multi/_view.py
+${PYSITELIB}/urwid/display/multi/_view.pyc
+${PYSITELIB}/urwid/display/multi/_view.pyo
 ${PYSITELIB}/urwid/display/raw.py
 ${PYSITELIB}/urwid/display/raw.pyc
 ${PYSITELIB}/urwid/display/raw.pyo
@@ -232,6 +259,9 @@ ${PYSITELIB}/urwid/display/websocket/websocket.js
 ${PYSITELIB}/urwid/event_loop/__init__.py
 ${PYSITELIB}/urwid/event_loop/__init__.pyc
 ${PYSITELIB}/urwid/event_loop/__init__.pyo
+${PYSITELIB}/urwid/event_loop/_asyncio_tasks.py
+${PYSITELIB}/urwid/event_loop/_asyncio_tasks.pyc
+${PYSITELIB}/urwid/event_loop/_asyncio_tasks.pyo
 ${PYSITELIB}/urwid/event_loop/abstract_loop.py
 ${PYSITELIB}/urwid/event_loop/abstract_loop.pyc
 ${PYSITELIB}/urwid/event_loop/abstract_loop.pyo
