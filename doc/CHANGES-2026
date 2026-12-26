@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9269 2026/12/26 15:40:17 maya Exp $
+$NetBSD: CHANGES-2026,v 1.9270 2026/12/26 17:35:10 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13677,3 +13677,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/opentofu112 to 1.12.15 [leot 2026-12-25]
 	Updated net/opentofu113 to 1.13.13 [leot 2026-12-25]
 	mk/bsd.pkg.mk: freeze ended for pkgsrc-2026Q4 branch [maya 2026-12-26]
+	Updated graphics/mesa to 26.3.3 [wiz 2026-12-26]
