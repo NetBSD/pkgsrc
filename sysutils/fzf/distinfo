@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.59 2026/11/08 15:47:17 wiz Exp $
+$NetBSD: distinfo,v 1.60 2026/12/26 19:16:11 wiz Exp $
 
-BLAKE2s (fzf-0.75.0.tar.gz) = f98a7bf565b6a7190e68ff066d7e06c1c9e2a43e82627e514e62c2837b4e4bfa
-SHA512 (fzf-0.75.0.tar.gz) = f7bae3b7dfe67addd7aca810f5bb5fab3c67962904c1193b26f125e84fe6a710fde5d8569c39c898be7e0c36e65ac56682ab341d1e04058cd250cdc550264081
-Size (fzf-0.75.0.tar.gz) = 501079 bytes
+BLAKE2s (fzf-0.76.0.tar.gz) = 74ea8b289e4c4d9cf3b66034b2361a3e7503be25f8f18b1991b2d03c63eba01f
+SHA512 (fzf-0.76.0.tar.gz) = bf857bf4949f6e9c9f999c791cc4ec3a3ac45cb89a8fd7e78ec72524c112b5db02273ccaf53e114d7a3e83f25da2c7609a29ea32965795b0797d6581f2dbc9a8
+Size (fzf-0.76.0.tar.gz) = 517298 bytes
 BLAKE2s (github.com_charlievieth_fastwalk_@v_v1.0.14.mod) = 8225a56cd73ef07f4f34aa10fb819ecd8b5334c43a456c4520977b5120f76512
 SHA512 (github.com_charlievieth_fastwalk_@v_v1.0.14.mod) = 3ce875eb677a95df738a185ba9af982e9e48162218a809b2af9e4237c2ad0d65d959c3930d99b960f6483d88930f597d222b71f6f339e694ce24fdb9e98199ff
 Size (github.com_charlievieth_fastwalk_@v_v1.0.14.mod) = 92 bytes
