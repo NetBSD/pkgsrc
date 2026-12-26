@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/12/15 13:42:37 wiz Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/26 20:42:21 wiz Exp $
 
-DISTNAME=	python_sbom-0.6.0
+DISTNAME=	python_sbom-0.7.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/python_//}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/python-sbom/}
@@ -31,7 +31,7 @@ USE_TOOLS+=	git:test
 
 PYTHON_SELF_CONFLICT=	yes
 
-# as of 0.6.0
+# as of 0.7.1
 # 686 passed
 
 # ignore some tests, per tox.toml
