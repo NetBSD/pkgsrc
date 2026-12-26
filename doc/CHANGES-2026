@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9290 2026/12/26 19:48:13 vins Exp $
+$NetBSD: CHANGES-2026,v 1.9291 2026/12/26 19:50:15 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13699,3 +13699,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/kiwix-tools to 4.0.0 [wiz 2026-12-26]
 	Updated textproc/libuninameslist to 20261216 [wiz 2026-12-26]
 	Updated shells/yash to 2.62 [vins 2026-12-26]
+	Updated www/nghttp3 to 1.20.0 [wiz 2026-12-26]
