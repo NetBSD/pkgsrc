@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.5 2011/04/22 13:44:16 obache Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/26 21:31:40 wiedi Exp $
 
 .include "../../multimedia/libdv/Makefile.common"
 
 PKGNAME=		${DISTNAME:S/-/-tools-/}
-PKGREVISION=		1
+PKGREVISION=		2
 
 COMMENT+=		(standalone tools)
 
