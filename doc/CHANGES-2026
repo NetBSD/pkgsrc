@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9277 2026/12/26 19:15:12 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9278 2026/12/26 19:16:48 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13686,3 +13686,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated finance/gnucash-docs to 5.18 [wiz 2026-12-26]
 	Updated mail/p5-MIME-Lite to 3.039 [wiz 2026-12-26]
 	Updated www/fcgi to 2.4.11 [wiz 2026-12-26]
+	Updated sysutils/fzf to 0.76.0 [wiz 2026-12-26]
