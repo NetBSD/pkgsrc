@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.25 2025/11/30 13:52:38 wiz Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/26 19:14:35 wiz Exp $
 
-DISTNAME=		fcgi2-2.4.7
+DISTNAME=		fcgi2-2.4.11
 PKGNAME=		${DISTNAME:S/fcgi2/fcgi/}
 CATEGORIES=		www devel
 MASTER_SITES=		${MASTER_SITE_GITHUB:=FastCGI-Archives/}

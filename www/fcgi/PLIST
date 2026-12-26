@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2025/04/24 10:13:19 wiz Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/26 19:14:35 wiz Exp $
 bin/cgi-fcgi
 include/fastcgi.h
 include/fcgi_config.h
@@ -16,3 +16,4 @@ man/man3/FCGI_Accept.3
 man/man3/FCGI_Finish.3
 man/man3/FCGI_SetExitStatus.3
 man/man3/FCGI_StartFilterData.3
+man/man3/FCGI_printf.3
