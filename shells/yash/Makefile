@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/04/20 18:36:04 vins Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/26 19:47:24 vins Exp $
 
-DISTNAME=	yash-2.61
+DISTNAME=	yash-2.62
 CATEGORIES=	shells
 MASTER_SITES=	${MASTER_SITE_GITHUB:=magicant/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.10 2026/04/20 18:36:05 vins Exp $
+$NetBSD: distinfo,v 1.11 2026/12/26 19:47:24 vins Exp $
 
-BLAKE2s (yash-2.61.tar.xz) = 4e61ba0db712a6cd0e9796fd5c9691408306534f238125bfb0da19c1a326a21a
-SHA512 (yash-2.61.tar.xz) = 17e11aafb387d007dc7adee07e83d5166f0e6022a64eeaed36eeedb529c25f49ca7631cd4225bac3c01e14aa1cafe49514b8742a6e6a886d1e94cd7af3706ca8
-Size (yash-2.61.tar.xz) = 821560 bytes
+BLAKE2s (yash-2.62.tar.xz) = b2f8abe4712f343968c1a78d29b7ecbe18fc57598e9169ed08c4c060d795ad4a
+SHA512 (yash-2.62.tar.xz) = b2e8cbe14dba62992d38a57d293924dc3d02f785bb84486bb731c142cba1812692454878a114448b1b84717dfea1cd8493ec523717f0d954d745717f25ce2ba5
+Size (yash-2.62.tar.xz) = 827456 bytes
 SHA1 (patch-Makefile.in) = ae994a5033df3d4feb13907b9798dfab422ece3d
