@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.30 2026/11/02 18:19:56 adam Exp $
+$NetBSD: distinfo,v 1.31 2026/12/26 19:49:37 wiz Exp $
 
-BLAKE2s (nghttp3-1.19.0.tar.xz) = c7a65e4f79eeac27e2bfa190468002f1c5c7dee3e60f7659786b42270fa7cfa0
-SHA512 (nghttp3-1.19.0.tar.xz) = fc8a65ccc2119a020bc76f356fe0f7adb553ead0c4d28b7c6de008045b025e5a1c57ac6f3acb095ce42e15a9283c6e943cb9a6415c9d9433971528b592eea4f7
-Size (nghttp3-1.19.0.tar.xz) = 418660 bytes
+BLAKE2s (nghttp3-1.20.0.tar.xz) = cc4f1bd1e35ba1ceb741ba1b876479a7bdf2aecd43542070b5a40baead42c1a3
+SHA512 (nghttp3-1.20.0.tar.xz) = 5c3855b99f64c5372933257578622152e4cd1a1bc9d0c13e9a9928b76c08adfb2083684343c46ee73295a562d37632b9bc7fa342886d2eeb6a91bcdb01c50387
+Size (nghttp3-1.20.0.tar.xz) = 438940 bytes
