@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.39 2026/09/22 12:52:41 adam Exp $
+$NetBSD: distinfo,v 1.40 2026/12/26 21:37:58 wiz Exp $
 
-BLAKE2s (pyparsing-3.3.3.tar.gz) = bc2f7aa07fa3ccb48e34c3bfbc25abc8c453ea75847498ad0fa8f85af3a11ee7
-SHA512 (pyparsing-3.3.3.tar.gz) = 1c47c6a0ff3713431e606972c28964adab2439b7df687399c32f702713f77740d83730c729ef596d035a0a1582b88a3ff2fbd7cfeb48527861f5cf37b4acef69
-Size (pyparsing-3.3.3.tar.gz) = 1050487 bytes
+BLAKE2s (pyparsing-3.3.4.tar.gz) = 64e3a2da8a62a1a80e5a2d149743b50b887a78714bb43b6de9340882113fb83d
+SHA512 (pyparsing-3.3.4.tar.gz) = 7cd6bf99126ea492cd79213a1b2bb75d1893578c00873b46abf8be307c5edfea81cb159aa191d3ca8aa4eda70200d7324ae597717833c61963cf08c70780e25d
+Size (pyparsing-3.3.4.tar.gz) = 1058047 bytes
