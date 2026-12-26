@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.63 2026/12/10 12:46:58 adam Exp $
+$NetBSD: distinfo,v 1.64 2026/12/26 20:34:57 wiz Exp $
 
-BLAKE2s (platformdirs-4.14.10.tar.gz) = 197aa125da1ab00a99e8fbefef93cadc7500b4de2f8c1083bdd428064d49c251
-SHA512 (platformdirs-4.14.10.tar.gz) = ca79dfd4d5dd9f40ba39be2485616e333e285e2c75e4e8ec488347e4bed5e2bc60d5dd8b0590cfa9456ad58b8094415742cd4b7c7e09a52b7f167393e13cc704
-Size (platformdirs-4.14.10.tar.gz) = 88600 bytes
+BLAKE2s (platformdirs-4.16.0.tar.gz) = 6a19f7666deadbfcba867a28eb95a11dca16bc6b8458cf1c62b5224dc7992255
+SHA512 (platformdirs-4.16.0.tar.gz) = 9e0005dd8aedc585116f5792977bf383297d4396f92ed86ed530e8d16c42bb4ef3df22d4c6bd9a7254cc092223a6c647b3072d56a03dfca33a077bb65fc0b408
+Size (platformdirs-4.16.0.tar.gz) = 90767 bytes
