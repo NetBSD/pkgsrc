@@ -1,26 +1,42 @@
-$NetBSD: patch-doas.c,v 1.4 2026/12/14 07:18:37 vins Exp $
+$NetBSD: patch-doas.c,v 1.5 2026/12/26 19:03:17 vins Exp $
 
-* Backport commit from OpenBSD/src, which attempts to make doas more
-  resistant to rowhammer attacks.
-  https://github.com/openbsd/src/commit/38599afa1d1d1f14a897b01350e8ce94486e1788
-
-* Prevent missing declaration of GID_MAX on SunOS.
+Backport commits from upstream OpenBSD/src:
+* Attempt to make doas more resistant to rowhammer attacks.
+  https://marc.info/?l=openbsd-cvs&m=170802339328526&w=2
+* Stop using non-standard UID_MAX and GID_MAX.
+  https://marc.info/?l=openbsd-cvs&m=179043469664882&w=2
 
 --- doas.c.orig	2022-01-26 16:01:11.000000000 +0000
 +++ doas.c
-@@ -36,6 +36,11 @@
- #include <errno.h>
- #include <fcntl.h>
+@@ -55,11 +55,11 @@ parseuid(const char *s, uid_t *uid)
  
-+/* GID_MAX not defined on SunOS. */
-+#ifndef GID_MAX
-+#  define GID_MAX ((gid_t)-1)
-+#endif
-+
- #include "openbsd.h"
- #include "doas.h"
+ 	if ((pw = getpwnam(s)) != NULL) {
+ 		*uid = pw->pw_uid;
+-		if (*uid == UID_MAX)
++		if (*uid == (uid_t)-1)
+ 			return -1;
+ 		return 0;
+ 	}
+-	*uid = strtonum(s, 0, UID_MAX - 1, &errstr);
++	*uid = strtonum(s, 0, UINT_MAX - 1, &errstr);
+ 	if (errstr)
+ 		return -1;
+ 	return 0;
+@@ -85,11 +85,11 @@ parsegid(const char *s, gid_t *gid)
  
-@@ -148,6 +153,8 @@ permit(uid_t uid, gid_t *groups, int ngr
+ 	if ((gr = getgrnam(s)) != NULL) {
+ 		*gid = gr->gr_gid;
+-		if (*gid == GID_MAX)
++		if (*gid == (gid_t)-1)
+ 			return -1;
+ 		return 0;
+ 	}
+-	*gid = strtonum(s, 0, GID_MAX - 1, &errstr);
++	*gid = strtonum(s, 0, UINT_MAX - 1, &errstr);
+ 	if (errstr)
+ 		return -1;
+ 	return 0;
+@@ -148,6 +148,8 @@ permit(uid_t uid, gid_t *groups, int ngr
  			*lastr = rules[i];
  	}
  	if (!*lastr)
@@ -29,7 +45,7 @@ $NetBSD: patch-doas.c,v 1.4 2026/12/14 07:18:37 vins Exp $
  		return 0;
  	return (*lastr)->action == PERMIT;
  }
-@@ -184,6 +191,7 @@ checkconfig(const char *confpath, int ar
+@@ -184,6 +186,7 @@ checkconfig(const char *confpath, int ar
      uid_t uid, gid_t *groups, int ngroups, uid_t target)
  {
  	const struct rule *rule;
@@ -37,7 +53,7 @@ $NetBSD: patch-doas.c,v 1.4 2026/12/14 07:18:37 vins Exp $
  
  	if (setresuid(uid, uid, uid) != 0)
  		err(1, "setresuid");
-@@ -192,8 +200,9 @@ checkconfig(const char *confpath, int ar
+@@ -192,8 +195,9 @@ checkconfig(const char *confpath, int ar
  	if (!argc)
  		exit(0);
  
@@ -49,7 +65,7 @@ $NetBSD: patch-doas.c,v 1.4 2026/12/14 07:18:37 vins Exp $
  		printf("permit%s\n", (rule->options & NOPASS) ? " nopass" : "");
  		exit(0);
  	} else {
-@@ -347,8 +356,9 @@ main(int argc, char **argv)
+@@ -347,8 +351,9 @@ main(int argc, char **argv)
  	}
  
  	cmd = argv[0];

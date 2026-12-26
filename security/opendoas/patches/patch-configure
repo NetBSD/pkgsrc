@@ -1,12 +1,31 @@
-$NetBSD: patch-configure,v 1.3 2026/12/14 07:18:37 vins Exp $
+$NetBSD: patch-configure,v 1.4 2026/12/26 19:03:17 vins Exp $
 
-* Fix value assignment to GID_MAX.
+* Stop using non-standard UID_MAX and GID_MAX.
 * Fix compiler host detection, by renaming HOST variable.
 * Support SunOS as target host.
 
 --- configure.orig	2022-01-26 16:01:11.000000000 +0000
 +++ configure
-@@ -54,7 +54,7 @@ for x; do
+@@ -29,9 +29,6 @@ usage: configure [options]
+ 
+   --with-timestamp       enable timestamp support
+ 
+-  --uid-max=NUM          set UID_MAX (default 65535)
+-  --gid-max=NUM          set GID_MAX (default 65535)
+-
+   --help, -h             display this help and exit
+ EOF
+ 	exit 0
+@@ -39,8 +36,6 @@ EOF
+ 
+ # defaults
+ WITHOUT_TIMESTAMP=yes
+-UID_MAX=65535
+-GID_MAX=65535
+ 
+ for x; do
+ 	opt=${x%%=*}
+@@ -54,7 +49,7 @@ for x; do
  	--sysconfdir) SYSCONFDIR=$var ;;
  	--pamdir) PAMDIR=$var ;;
  	--build) BUILD=$var ;;
@@ -15,16 +34,16 @@ $NetBSD: patch-configure,v 1.3 2026/12/14 07:18:37 vins Exp $
  	--target) TARGET=$var ;;
  	--enable-debug) DEBUG=yes ;;
  	--enable-static) BUILD_STATIC=yes ;;
-@@ -65,7 +65,7 @@ for x; do
+@@ -64,8 +59,6 @@ for x; do
+ 	--without-shadow) WITHOUT_SHADOW=yes ;;
  	--with-timestamp) WITHOUT_TIMESTAMP= ;;
  	--without-timestamp) WITHOUT_TIMESTAMP=yes ;;
- 	--uid-max) UID_MAX=$var ;;
+-	--uid-max) UID_MAX=$var ;;
 -	--gid-max) UID_MAX=$var ;;
-+	--gid-max) GID_MAX=$var ;;
  	--help|-h) usage ;;
  	*) die "Error: unknown option $opt" ;;
  	esac
-@@ -84,13 +84,13 @@ cat <<! >$CONFIG_H
+@@ -84,13 +77,13 @@ cat <<! >$CONFIG_H
  if [ -z "$BUILD" ]; then
  	BUILD="$(uname -m)-unknown-$(uname -s | tr '[:upper:]' '[:lower:]')"
  fi
@@ -42,7 +61,18 @@ $NetBSD: patch-configure,v 1.3 2026/12/14 07:18:37 vins Exp $
  fi
  
  if [ -z "$OS" ]; then
-@@ -126,6 +126,11 @@ case "$OS" in
+@@ -108,10 +101,6 @@ OS_CFLAGS="-D__${OS}__"
+ 
+ case "$OS" in
+ 	linux)
+-		printf 'Setting UID_MAX\t\t\t\t%d.\n' "$UID_MAX" >&2
+-		printf '#define UID_MAX %s\n' "$UID_MAX" >>$CONFIG_H
+-		printf 'Setting GID_MAX\t\t\t\t%d.\n' "$GID_MAX" >&2
+-		printf '#define GID_MAX %s\n' "$GID_MAX" >>$CONFIG_H
+ 		OS_CFLAGS="$OS_CFLAGS -D_DEFAULT_SOURCE -D_GNU_SOURCE"
+ 		;;
+ 	netbsd)
+@@ -126,6 +115,11 @@ case "$OS" in
  	darwin)
  		: ${BINGRP:=wheel}
  		;;
@@ -54,7 +84,7 @@ $NetBSD: patch-configure,v 1.3 2026/12/14 07:18:37 vins Exp $
  esac
  
  : ${PREFIX:=/usr/local}
-@@ -166,7 +171,7 @@ XCC="${CC:=cc} $CFLAGS $OS_CFLAGS $CPPFL
+@@ -166,7 +160,7 @@ XCC="${CC:=cc} $CFLAGS $OS_CFLAGS $CPPFL
  # Make sure to disable --as-needed for CC tests.
  
  case "$OS" in
