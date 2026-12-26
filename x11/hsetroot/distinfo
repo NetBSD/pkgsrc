@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.8 2026/12/26 20:38:14 vins Exp $
+$NetBSD: distinfo,v 1.9 2026/12/26 20:41:28 vins Exp $
 
 BLAKE2s (hsetroot-1.1.0.tar.gz) = 2de9c71cb0d8546010d6bb95d5759025d5159ba5314ab131862ea307672cb904
 SHA512 (hsetroot-1.1.0.tar.gz) = 992601c51600c7f1e587fe544f2d26ff0ff697ac16a02fd9a8cc3a429e02e602dbe00b6d6626f4d85a2791e6a1482a498f91a652c67768fec1757dd21a37714d
 Size (hsetroot-1.1.0.tar.gz) = 26531 bytes
-SHA1 (patch-make.local) = 6d2a0c4d4bb5f41e3044ab56186de63fc0e7ac41
+SHA1 (patch-make.local) = e665b40cc0897175f5b828fde9af5373bf47c9ca
