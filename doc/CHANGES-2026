@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9309 2026/12/26 20:54:20 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9310 2026/12/26 20:56:51 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13718,3 +13718,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-sbom to 0.7.1 [wiz 2026-12-26]
 	Updated devel/py-typer to 0.30.1 [wiz 2026-12-26]
 	Updated devel/py-urwid to 5.4.0 [wiz 2026-12-26]
+	Updated devel/py-urwid_readline to 0.17.0 [wiz 2026-12-26]
