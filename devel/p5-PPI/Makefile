@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.52 2026/12/14 17:31:37 wiz Exp $
+# $NetBSD: Makefile,v 1.53 2026/12/26 19:57:02 wiz Exp $
 
-DISTNAME=	PPI-1.292
+DISTNAME=	PPI-1.296
 PKGNAME=	p5-${DISTNAME}
 CATEGORIES=	devel perl5
 MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=../../authors/id/M/MI/MITHALDU/}
@@ -14,7 +14,7 @@ LICENSE=	${PERL5_LICENSE}
 # If it is greater than version of devel/p5-PPI-XS, p5-PPI-XS should be updated.
 DEPENDS+=	p5-Clone>=0.30:../../devel/p5-Clone
 DEPENDS+=	p5-List-MoreUtils>=0.16:../../devel/p5-List-MoreUtils
-DEPENDS+=	p5-Params-Util>=1.00:../../devel/p5-Params-Util
+DEPENDS+=	p5-Params-SomeUtil>=0:../../devel/p5-Params-SomeUtil
 DEPENDS+=	p5-Task-Weaken-[0-9]*:../../devel/p5-Task-Weaken
 DEPENDS+=	p5-Safe-Isa-[0-9]*:../../devel/p5-Safe-Isa
 DEPENDS+=	p5-YAML-PP-[0-9]*:../../textproc/p5-YAML-PP
