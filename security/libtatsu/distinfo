@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/11/15 19:45:00 wiz Exp $
+$NetBSD: distinfo,v 1.4 2026/12/26 19:42:05 wiz Exp $
 
-BLAKE2s (libtatsu-1.1.1.tar.bz2) = 31f9611e80415561e6e7fcc9ecd71fc54287f0a6e581f365f8a08620a1dc8b7f
-SHA512 (libtatsu-1.1.1.tar.bz2) = f4e0b729ea41d608c88c3cad2100f397300afb2468a9f9a3cecf0d561b8fa49146ecd660d3f02f50070a97e176aea5e5f7a9f401edaf1f252c84347289f9098b
-Size (libtatsu-1.1.1.tar.bz2) = 309461 bytes
+BLAKE2s (libtatsu-1.2.0.tar.bz2) = 4b52693c5e693ea256b7283a8e496c3252b34ac6d0ff8462927f8d04d8cd28fb
+SHA512 (libtatsu-1.2.0.tar.bz2) = 86bd095ac6fe971231245ea56171b2329ed28c37798068a62b70c9895f0c94bb77aba29ff06506d52a2fb399f9228f372fba1cc62a651105abeba7fdd4116c2d
+Size (libtatsu-1.2.0.tar.bz2) = 313150 bytes
