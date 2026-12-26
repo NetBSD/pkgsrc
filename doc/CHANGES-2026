@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9301 2026/12/26 20:19:18 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9302 2026/12/26 20:20:25 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13710,3 +13710,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/meson to 1.13.1 [wiz 2026-12-26]
 	Updated devel/py-astroid to 4.4.2 [wiz 2026-12-26]
 	Updated devel/py-filelock to 4.7.0 [wiz 2026-12-26]
+	Updated devel/py-google-api-core to 2.46.2 [wiz 2026-12-26]
