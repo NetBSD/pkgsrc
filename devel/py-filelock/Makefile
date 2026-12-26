@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.77 2026/12/15 13:44:55 wiz Exp $
+# $NetBSD: Makefile,v 1.78 2026/12/26 20:18:40 wiz Exp $
 
-DISTNAME=	filelock-4.6.1
+DISTNAME=	filelock-4.7.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=f/filelock/}
@@ -26,8 +26,8 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-virtualenv>=21.2:../../devel/py-virtualenv
 
 USE_LANGUAGES=	# none
 
-# as of 4.6.1
-# 3398 passed, 582 skipped
+# as of 4.7.0
+# 3414 passed, 594 skipped
 
 .include "../../lang/python/wheel.mk"
 .include "../../mk/bsd.pkg.mk"
