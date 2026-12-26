@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9305 2026/12/26 20:35:37 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9306 2026/12/26 20:41:14 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13714,3 +13714,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated databases/py-multidict to 7.3.0 [wiz 2026-12-26]
 	Updated lang/py-mypy to 2.5.0 [wiz 2026-12-26]
 	Updated misc/py-platformdirs to 4.16.0 [wiz 2026-12-26]
+	Updated devel/py-sbom-backend to 0.1.2 [wiz 2026-12-26]
