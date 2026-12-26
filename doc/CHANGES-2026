@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9314 2026/12/26 21:36:19 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9315 2026/12/26 21:37:28 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13723,3 +13723,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/qbittorrent to 5.3.2 [wiz 2026-12-26]
 	Updated mail/rspamd to 4.3.4 [wiz 2026-12-26]
 	Updated textproc/tree-sitter to 0.27.3 [wiz 2026-12-26]
+	Updated textproc/tree-sitter-c-sharp to 0.25.1 [wiz 2026-12-26]
