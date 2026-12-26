@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9279 2026/12/26 19:19:03 vins Exp $
+$NetBSD: CHANGES-2026,v 1.9280 2026/12/26 19:21:42 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13688,3 +13688,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/fcgi to 2.4.11 [wiz 2026-12-26]
 	Updated sysutils/fzf to 0.76.0 [wiz 2026-12-26]
 	Updated security/signify to 20261031.1 [vins 2026-12-26]
+	Updated sysutils/coreutils to 9.13 [wiz 2026-12-26]
