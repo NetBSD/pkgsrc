@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.80 2026/12/26 20:31:36 wiz Exp $
+# $NetBSD: Makefile,v 1.81 2026/12/26 22:27:21 wiz Exp $
 
 DISTNAME=	mypy-2.5.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
+PKGREVISION=	1
 CATEGORIES=	lang python
 MASTER_SITES=	${MASTER_SITE_PYPI:=m/mypy/}
 
@@ -25,10 +26,12 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-test-xdist>=1.34.0:../../devel/py-test-xdist
 USE_LANGUAGES=	c # for tests
 
 # as of 2.5.0
-# 1158 failed, 13723 passed, 405 skipped, 11 xfailed
+# 6 failed, 14875 passed, 405 skipped, 11 xfailed
 .if make(test)
 ALLOW_NETWORK_ACCESS=	yes
 .endif
+
+TEST_ENV+=		PYTHONPATH=${WRKSRC}
 
 REPLACE_PYTHON+=	mypy/typeshed/scripts/update-stubtest-whitelist.py
 REPLACE_PYTHON+=	mypy/typeshed/tests/*.py
