@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.39 2026/11/08 16:04:09 wiz Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/26 21:35:42 wiz Exp $
 #
 # Changes:
 # https://github.com/tree-sitter/tree-sitter/releases/
 
-DISTNAME=	tree-sitter-0.27.2
+DISTNAME=	tree-sitter-0.27.3
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tree-sitter/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
