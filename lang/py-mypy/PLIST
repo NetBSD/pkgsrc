@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.48 2026/10/05 07:37:32 wiz Exp $
+@comment $NetBSD: PLIST,v 1.49 2026/12/26 20:31:36 wiz Exp $
 bin/dmypy-${PYVERSSUFFIX}
 bin/mypy-${PYVERSSUFFIX}
 bin/mypyc-${PYVERSSUFFIX}
@@ -587,6 +587,7 @@ ${PYSITELIB}/mypy/typeshed/stdlib/_blake2.pyi
 ${PYSITELIB}/mypy/typeshed/stdlib/_bz2.pyi
 ${PYSITELIB}/mypy/typeshed/stdlib/_codecs.pyi
 ${PYSITELIB}/mypy/typeshed/stdlib/_collections_abc.pyi
+${PYSITELIB}/mypy/typeshed/stdlib/_colorize.pyi
 ${PYSITELIB}/mypy/typeshed/stdlib/_compat_pickle.pyi
 ${PYSITELIB}/mypy/typeshed/stdlib/_compression.pyi
 ${PYSITELIB}/mypy/typeshed/stdlib/_contextvars.pyi
@@ -1521,6 +1522,9 @@ ${PYSITELIB}/mypyc/irbuild/prebuildvisitor.pyo
 ${PYSITELIB}/mypyc/irbuild/prepare.py
 ${PYSITELIB}/mypyc/irbuild/prepare.pyc
 ${PYSITELIB}/mypyc/irbuild/prepare.pyo
+${PYSITELIB}/mypyc/irbuild/safe_bases.py
+${PYSITELIB}/mypyc/irbuild/safe_bases.pyc
+${PYSITELIB}/mypyc/irbuild/safe_bases.pyo
 ${PYSITELIB}/mypyc/irbuild/specialize.py
 ${PYSITELIB}/mypyc/irbuild/specialize.pyc
 ${PYSITELIB}/mypyc/irbuild/specialize.pyo
@@ -1664,9 +1668,13 @@ ${PYSITELIB}/mypyc/lib-rt/vecs/vec_float.c
 ${PYSITELIB}/mypyc/lib-rt/vecs/vec_i16.c
 ${PYSITELIB}/mypyc/lib-rt/vecs/vec_i32.c
 ${PYSITELIB}/mypyc/lib-rt/vecs/vec_i64.c
+${PYSITELIB}/mypyc/lib-rt/vecs/vec_i8.c
 ${PYSITELIB}/mypyc/lib-rt/vecs/vec_nested.c
 ${PYSITELIB}/mypyc/lib-rt/vecs/vec_t.c
 ${PYSITELIB}/mypyc/lib-rt/vecs/vec_template.c
+${PYSITELIB}/mypyc/lib-rt/vecs/vec_u16.c
+${PYSITELIB}/mypyc/lib-rt/vecs/vec_u32.c
+${PYSITELIB}/mypyc/lib-rt/vecs/vec_u64.c
 ${PYSITELIB}/mypyc/lib-rt/vecs/vec_u8.c
 ${PYSITELIB}/mypyc/lib-rt/vecs/vecs_internal.h
 ${PYSITELIB}/mypyc/lib-rt/vecs_extra_ops.c
@@ -1786,6 +1794,9 @@ ${PYSITELIB}/mypyc/test/test_analysis.pyo
 ${PYSITELIB}/mypyc/test/test_annotate.py
 ${PYSITELIB}/mypyc/test/test_annotate.pyc
 ${PYSITELIB}/mypyc/test/test_annotate.pyo
+${PYSITELIB}/mypyc/test/test_bitset.py
+${PYSITELIB}/mypyc/test/test_bitset.pyc
+${PYSITELIB}/mypyc/test/test_bitset.pyo
 ${PYSITELIB}/mypyc/test/test_borrow_generator_attrs.py
 ${PYSITELIB}/mypyc/test/test_borrow_generator_attrs.pyc
 ${PYSITELIB}/mypyc/test/test_borrow_generator_attrs.pyo
@@ -1858,6 +1869,9 @@ ${PYSITELIB}/mypyc/test/test_refcount.pyo
 ${PYSITELIB}/mypyc/test/test_run.py
 ${PYSITELIB}/mypyc/test/test_run.pyc
 ${PYSITELIB}/mypyc/test/test_run.pyo
+${PYSITELIB}/mypyc/test/test_safe_bases.py
+${PYSITELIB}/mypyc/test/test_safe_bases.pyc
+${PYSITELIB}/mypyc/test/test_safe_bases.pyo
 ${PYSITELIB}/mypyc/test/test_serialization.py
 ${PYSITELIB}/mypyc/test/test_serialization.pyc
 ${PYSITELIB}/mypyc/test/test_serialization.pyo
@@ -1870,6 +1884,9 @@ ${PYSITELIB}/mypyc/test/test_statement.pyo
 ${PYSITELIB}/mypyc/test/test_struct.py
 ${PYSITELIB}/mypyc/test/test_struct.pyc
 ${PYSITELIB}/mypyc/test/test_struct.pyo
+${PYSITELIB}/mypyc/test/test_target_python.py
+${PYSITELIB}/mypyc/test/test_target_python.pyc
+${PYSITELIB}/mypyc/test/test_target_python.pyo
 ${PYSITELIB}/mypyc/test/test_tuplename.py
 ${PYSITELIB}/mypyc/test/test_tuplename.pyc
 ${PYSITELIB}/mypyc/test/test_tuplename.pyo

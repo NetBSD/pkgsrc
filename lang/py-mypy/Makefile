@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.79 2026/11/01 21:58:06 wiz Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/26 20:31:36 wiz Exp $
 
-DISTNAME=	mypy-2.4.1
+DISTNAME=	mypy-2.5.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	lang python
 MASTER_SITES=	${MASTER_SITE_PYPI:=m/mypy/}
@@ -24,8 +24,8 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-test-xdist>=1.34.0:../../devel/py-test-xdist
 
 USE_LANGUAGES=	c # for tests
 
-# as of 2.4.1
-# 6 failed, 14427 passed, 409 skipped, 12 xfailed
+# as of 2.5.0
+# 1158 failed, 13723 passed, 405 skipped, 11 xfailed
 .if make(test)
 ALLOW_NETWORK_ACCESS=	yes
 .endif

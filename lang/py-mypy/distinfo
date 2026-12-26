@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.71 2026/11/01 10:33:18 adam Exp $
+$NetBSD: distinfo,v 1.72 2026/12/26 20:31:36 wiz Exp $
 
-BLAKE2s (mypy-2.4.1.tar.gz) = 346f340787385087c3f26514250db1c7f7af8c572beb2ff67aff152009564a9a
-SHA512 (mypy-2.4.1.tar.gz) = 7505b26abed6afd24128fdf7b6bdf06fe60964bdba35ee4137b235a352a7cccc03b208c07dc3b6dc447aea614c04e324ce1936bdc37390700eb6c566edf2ad1b
-Size (mypy-2.4.1.tar.gz) = 4066728 bytes
-SHA1 (patch-mypy_util.py) = 9bf5722ee5061b92f6d8886d899b7d1f9e682fc2
+BLAKE2s (mypy-2.5.0.tar.gz) = 544f37644cdd5329936669b47582ffa38a00223eb1ca252d040cfd2acc4de472
+SHA512 (mypy-2.5.0.tar.gz) = 070df1633c5af81579fe6572af1ccca59383a87075e2d112c4d1e8a5fe0411363af5b774e68d7b3d188dde537ecd4b25b0cfa8cdc63ad110580afe91fb78bdea
+Size (mypy-2.5.0.tar.gz) = 4269732 bytes
