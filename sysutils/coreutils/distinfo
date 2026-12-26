@@ -1,13 +1,6 @@
-$NetBSD: distinfo,v 1.55 2026/09/25 07:14:32 wiz Exp $
+$NetBSD: distinfo,v 1.56 2026/12/26 19:21:03 wiz Exp $
 
-BLAKE2s (coreutils-9.12.tar.xz) = ee4915fff2d9eb4503f67069073ae39e0d91f010171a81379f218ea44ca0dbe6
-SHA512 (coreutils-9.12.tar.xz) = f25514cf02fd25365252d9a8f6fc5f8ed063fffdcb11c7eff380e3fa632741105d11b45ded332a2af5e913f77a143b68a2bd1fbdca0085e127fb17c80c35279b
-Size (coreutils-9.12.tar.xz) = 6704996 bytes
+BLAKE2s (coreutils-9.13.tar.xz) = e59ac96887cd00e2e07f6451f09c3df1a4c022c63f6228735799acf137c1340e
+SHA512 (coreutils-9.13.tar.xz) = e193619d9e58880ed7f5b1c5d4a0073aff0c910357653edfe94e84238ab4e6377ca5d3cd1fcab440c13fd68b061dee769c4557acab54be037026183e2288bb9d
+Size (coreutils-9.13.tar.xz) = 6982284 bytes
 SHA1 (patch-Makefile.in) = bc7f1e8ee125150996e828266ef115930642f9cc
-SHA1 (patch-doc_coreutils.texi) = 9958a5389333261c902b77b6127f094ae8401a7e
-SHA1 (patch-src_env.c) = e140d82b24631049a296baefcc32e62ffb0cb82a
-SHA1 (patch-src_printenv.c) = 7ff8ec258a9d88efb92cd13b62178977512d5dff
-SHA1 (patch-src_tail.c) = ac8847f9c7b1e1cd91f6aef4b4df1712c1135f99
-SHA1 (patch-tests_date_date.pl) = cfe3be1f5862549e0bab98b4ae15e8724efbf602
-SHA1 (patch-tests_env_env.sh) = 8d0d956491bf0af3c92a7cd5ac1224d95e698d4e
-SHA1 (patch-tests_misc_printenv.sh) = 826403687a082769270d57db0c1ab73e50054d31

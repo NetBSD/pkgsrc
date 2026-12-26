@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.26 2026/02/05 22:29:45 wiz Exp $
+@comment $NetBSD: PLIST,v 1.27 2026/12/26 19:21:03 wiz Exp $
 bin/g[
 bin/gb2sum
 bin/gbase32
@@ -439,6 +439,8 @@ share/locale/et/LC_MESSAGES/coreutils.mo
 share/locale/et/LC_TIME/coreutils.mo
 share/locale/eu/LC_MESSAGES/coreutils.mo
 share/locale/eu/LC_TIME/coreutils.mo
+share/locale/fa/LC_MESSAGES/coreutils.mo
+share/locale/fa/LC_TIME/coreutils.mo
 share/locale/fi/LC_MESSAGES/coreutils.mo
 share/locale/fi/LC_TIME/coreutils.mo
 share/locale/fr/LC_MESSAGES/coreutils.mo
@@ -469,6 +471,8 @@ share/locale/lg/LC_MESSAGES/coreutils.mo
 share/locale/lg/LC_TIME/coreutils.mo
 share/locale/lt/LC_MESSAGES/coreutils.mo
 share/locale/lt/LC_TIME/coreutils.mo
+share/locale/lv/LC_MESSAGES/coreutils.mo
+share/locale/lv/LC_TIME/coreutils.mo
 share/locale/ms/LC_MESSAGES/coreutils.mo
 share/locale/ms/LC_TIME/coreutils.mo
 share/locale/nb/LC_MESSAGES/coreutils.mo
