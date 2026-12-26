@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9286 2026/12/26 19:42:45 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9287 2026/12/26 19:43:32 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13695,3 +13695,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/libzim to 9.9.1 [wiz 2026-12-26]
 	Updated devel/libcbor to 0.15.2 [wiz 2026-12-26]
 	Updated security/libtatsu to 1.2.0 [wiz 2026-12-26]
+	Updated www/libkiwix to 15.0.0 [wiz 2026-12-26]
