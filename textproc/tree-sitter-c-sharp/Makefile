@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.4 2026/11/22 18:58:38 wiz Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/26 21:36:51 wiz Exp $
 
-DISTNAME=	tree-sitter-c-sharp-0.24.0
+DISTNAME=	tree-sitter-c-sharp-0.25.1
 CATEGORIES=	textproc devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tree-sitter/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

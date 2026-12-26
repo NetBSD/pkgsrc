@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/11/22 18:58:38 wiz Exp $
+$NetBSD: distinfo,v 1.5 2026/12/26 21:36:51 wiz Exp $
 
-BLAKE2s (tree-sitter-c-sharp-0.24.0.tar.gz) = 46cd93640e4e96efab918edf0876dda6d81d5076a0e9b4f02af915c4199fcc20
-SHA512 (tree-sitter-c-sharp-0.24.0.tar.gz) = 3e71260f564be29c5014c2f14ba09ff40b49721ea3231aff88acb8fdd73599ee6284c0ad142dfbfeca49e4c192f6d2b309c3d38e41e32be4bb74528653c7b9f6
-Size (tree-sitter-c-sharp-0.24.0.tar.gz) = 1799371 bytes
+BLAKE2s (tree-sitter-c-sharp-0.25.1.tar.gz) = 16c084faa53bd473f03766d0b37478bd6db8694ac79d0f4ee0640480f23815fc
+SHA512 (tree-sitter-c-sharp-0.25.1.tar.gz) = f5d6187dafdcb1f596171c2a503ca72e18a70f8750d9974c5a07ed8e2379e18fb92391ba642b5673a85d422000b11c91834473527cf6ca9ce66cf71137c2f2de
+Size (tree-sitter-c-sharp-0.25.1.tar.gz) = 1382465 bytes
