@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.65 2026/12/14 11:38:09 fox Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/26 22:15:31 wiz Exp $
 
-DISTNAME=	glances-5.0.0.1
+DISTNAME=	glances-5.0.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/g/G/}
 CATEGORIES=	sysutils python
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nicolargo/}
@@ -30,8 +30,8 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-test-asyncio-[0-9]*:../../devel/py-test-asyncio
 # for testing
 ALLOW_NETWORK_ACCESS=	yes
 TEST_ENV+=		PYTHONPATH=${WRKSRC}
-# as of 5.0.0.1
-# 4199 passed, 522 skipped
+# as of 5.0.1
+# 4461 passed, 539 skipped, 7 warnings
 
 USE_LANGUAGES=	# none
 
