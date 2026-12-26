@@ -1,4 +1,4 @@
-$NetBSD: patch-mesonbuild_compilers_detect.py,v 1.9 2026/10/13 09:12:55 wiz Exp $
+$NetBSD: patch-mesonbuild_compilers_detect.py,v 1.10 2026/12/26 20:09:47 wiz Exp $
 
 Specify c++ language when making CXX parse standard input.
 Fixes problem where graphics/MesaLib fails to build due to:
@@ -8,9 +8,9 @@ Fixes problem where graphics/MesaLib fails to build due to:
 
 Also account for multiple versions of cython in pkgsrc.
 
---- mesonbuild/compilers/detect.py.orig	2024-06-24 16:26:41.000000000 +0000
+--- mesonbuild/compilers/detect.py.orig	2026-12-22 16:11:50.000000000 +0000
 +++ mesonbuild/compilers/detect.py
-@@ -68,7 +68,7 @@ defaults['cuda'] = ['nvcc']
+@@ -79,7 +79,7 @@ defaults['vala'] = ['valac']
  defaults['rust'] = ['rustc']
  defaults['swift'] = ['swiftc']
  defaults['vala'] = ['valac']
@@ -18,8 +18,8 @@ Also account for multiple versions of cython in pkgsrc.
 +defaults['cython'] = ['cython', 'cython-3.15', 'cython-3.14', 'cython-3.13', 'cython-3.12', 'cython-3.11', 'cython-3.10' ] # Handle pkgsrc multi-versions.
  defaults['static_linker'] = ['ar', 'gar']
  defaults['strip'] = ['strip']
- defaults['vs_static_linker'] = ['lib']
-@@ -1346,7 +1346,10 @@ def _get_gnu_compiler_defines(compiler:
+ defaults['clang_cl_static_linker'] = ['llvm-lib']
+@@ -1532,7 +1532,10 @@ def _get_gnu_compiler_defines(compiler: T.List[str], l
  
      # Arguments to output compiler pre-processor defines to stdout
      # gcc, g++, and gfortran all support these arguments
@@ -31,7 +31,7 @@ Also account for multiple versions of cython in pkgsrc.
      try:
          # We assume that when _get_gnu_compiler_defines is called, it's
          # close enough to a GCCish compiler so we reuse the _LANG_MAP
-@@ -1398,7 +1401,10 @@ def _get_clang_compiler_defines(compiler
+@@ -1584,7 +1587,10 @@ def _get_clang_compiler_defines(compiler: T.List[str],
          return output
  
      # Arguments to output compiler pre-processor defines to stdout

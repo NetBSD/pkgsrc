@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.98 2026/10/13 09:12:55 wiz Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/26 20:09:47 wiz Exp $
 #
 # Release notes in markdown format:
 # https://github.com/mesonbuild/meson/tree/master/docs/markdown/
 
-DISTNAME=	meson-1.12.1
-PKGREVISION=	1
+DISTNAME=	meson-1.13.1
 CATEGORIES=	devel python
 #MASTER_SITES=	${MASTER_SITE_PYPI:=m/meson/}
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mesonbuild/}
@@ -40,10 +39,10 @@ REPLACE_PYTHON+=	test\ cases/common/14\ configure\ file/test.py.in
 REPLACE_PYTHON+=	test\ cases/windows/8\ find\ program/test-script
 REPLACE_PYTHON+=	tools/*.py
 
-# as of 1.12.0
-# Total passed tests:  528
+# as of 1.13.1
+# Total passed tests:  541
 # Total failed tests:  14
-# Total skipped tests: 114
+# Total skipped tests: 119
 
 do-test:
 	cd ${WRKSRC} && ${SETENV} ${TEST_ENV} ${PYTHONBIN} run_tests.py

@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.27 2026/08/11 11:43:05 wiz Exp $
+@comment $NetBSD: PLIST,v 1.28 2026/12/26 20:09:47 wiz Exp $
 bin/meson
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -48,6 +48,9 @@ ${PYSITELIB}/mesonbuild/backend/ninjabackend.pyo
 ${PYSITELIB}/mesonbuild/backend/nonebackend.py
 ${PYSITELIB}/mesonbuild/backend/nonebackend.pyc
 ${PYSITELIB}/mesonbuild/backend/nonebackend.pyo
+${PYSITELIB}/mesonbuild/backend/rspfile.py
+${PYSITELIB}/mesonbuild/backend/rspfile.pyc
+${PYSITELIB}/mesonbuild/backend/rspfile.pyo
 ${PYSITELIB}/mesonbuild/backend/vs2010backend.py
 ${PYSITELIB}/mesonbuild/backend/vs2010backend.pyc
 ${PYSITELIB}/mesonbuild/backend/vs2010backend.pyo
@@ -220,6 +223,12 @@ ${PYSITELIB}/mesonbuild/compilers/mixins/microchip.pyo
 ${PYSITELIB}/mesonbuild/compilers/mixins/pgi.py
 ${PYSITELIB}/mesonbuild/compilers/mixins/pgi.pyc
 ${PYSITELIB}/mesonbuild/compilers/mixins/pgi.pyo
+${PYSITELIB}/mesonbuild/compilers/mixins/qcc.py
+${PYSITELIB}/mesonbuild/compilers/mixins/qcc.pyc
+${PYSITELIB}/mesonbuild/compilers/mixins/qcc.pyo
+${PYSITELIB}/mesonbuild/compilers/mixins/sdcc.py
+${PYSITELIB}/mesonbuild/compilers/mixins/sdcc.pyc
+${PYSITELIB}/mesonbuild/compilers/mixins/sdcc.pyo
 ${PYSITELIB}/mesonbuild/compilers/mixins/tasking.py
 ${PYSITELIB}/mesonbuild/compilers/mixins/tasking.pyc
 ${PYSITELIB}/mesonbuild/compilers/mixins/tasking.pyo
@@ -427,6 +436,9 @@ ${PYSITELIB}/mesonbuild/mdevenv.pyo
 ${PYSITELIB}/mesonbuild/mdist.py
 ${PYSITELIB}/mesonbuild/mdist.pyc
 ${PYSITELIB}/mesonbuild/mdist.pyo
+${PYSITELIB}/mesonbuild/meson_pickle.py
+${PYSITELIB}/mesonbuild/meson_pickle.pyc
+${PYSITELIB}/mesonbuild/meson_pickle.pyo
 ${PYSITELIB}/mesonbuild/mesondata.py
 ${PYSITELIB}/mesonbuild/mesondata.pyc
 ${PYSITELIB}/mesonbuild/mesondata.pyo
