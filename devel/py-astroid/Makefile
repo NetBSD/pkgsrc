@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.118 2026/12/06 14:48:20 wiz Exp $
+# $NetBSD: Makefile,v 1.119 2026/12/26 20:10:51 wiz Exp $
 
-DISTNAME=	astroid-4.4.1
+DISTNAME=	astroid-4.4.2
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/astroid/}
