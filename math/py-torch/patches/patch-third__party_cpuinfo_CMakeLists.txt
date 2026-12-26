@@ -1,15 +1,15 @@
-$NetBSD: patch-third__party_cpuinfo_CMakeLists.txt,v 1.1 2025/01/21 13:36:49 ryoon Exp $
+$NetBSD: patch-third__party_cpuinfo_CMakeLists.txt,v 1.2 2026/12/26 17:54:24 wiz Exp $
 
 * Add NetBSD support.
 
---- third_party/cpuinfo/CMakeLists.txt.orig	2025-01-17 16:38:38.758427409 +0000
+--- third_party/cpuinfo/CMakeLists.txt.orig	2026-06-18 00:45:14.000000000 +0000
 +++ third_party/cpuinfo/CMakeLists.txt
 @@ -108,7 +108,7 @@ IF(NOT CMAKE_SYSTEM_NAME)
        "Target operating system is not specified. "
        "cpuinfo will compile, but cpuinfo_initialize() will always fail.")
    SET(CPUINFO_SUPPORTED_PLATFORM FALSE)
--ELSEIF(NOT CMAKE_SYSTEM_NAME MATCHES "^(Windows|WindowsStore|CYGWIN|MSYS|Darwin|Linux|Android|FreeBSD)$")
-+ELSEIF(NOT CMAKE_SYSTEM_NAME MATCHES "^(Windows|WindowsStore|CYGWIN|MSYS|Darwin|Linux|Android|FreeBSD|NetBSD)$")
+-ELSEIF(NOT CMAKE_SYSTEM_NAME MATCHES "^(Windows|WindowsStore|CYGWIN|MSYS|Darwin|Linux|Android|FreeBSD|Emscripten)$")
++ELSEIF(NOT CMAKE_SYSTEM_NAME MATCHES "^(Windows|WindowsStore|CYGWIN|MSYS|Darwin|Linux|Android|FreeBSD|Emscripten|NetBSD)$")
    IF(${CMAKE_VERSION} VERSION_GREATER_EQUAL "3.14" AND NOT IS_APPLE_OS)
      MESSAGE(WARNING
        "Target operating system \"${CMAKE_SYSTEM_NAME}\" is not supported in cpuinfo. "
@@ -20,9 +20,9 @@ $NetBSD: patch-third__party_cpuinfo_CMakeLists.txt,v 1.1 2025/01/21 13:36:49 ryo
 +    ELSEIF(CMAKE_SYSTEM_NAME STREQUAL "NetBSD")
 +      LIST(APPEND CPUINFO_SRCS src/x86/netbsd/init.c)
      ENDIF()
-   ELSEIF(CMAKE_SYSTEM_NAME MATCHES "^Windows" AND CPUINFO_TARGET_PROCESSOR MATCHES "^(ARM64|arm64)$")
+   ELSEIF(CMAKE_SYSTEM_NAME MATCHES "^Windows" AND CPUINFO_TARGET_PROCESSOR MATCHES "^(ARM64|arm64|aarch64)$")
      LIST(APPEND CPUINFO_SRCS
-@@ -241,9 +243,11 @@ IF(CPUINFO_SUPPORTED_PLATFORM)
+@@ -242,9 +244,11 @@ IF(CPUINFO_SUPPORTED_PLATFORM)
      LIST(APPEND CPUINFO_SRCS src/mach/topology.c)
    ELSEIF(CMAKE_SYSTEM_NAME STREQUAL "FreeBSD")
      LIST(APPEND CPUINFO_SRCS src/freebsd/topology.c)
@@ -35,13 +35,13 @@ $NetBSD: patch-third__party_cpuinfo_CMakeLists.txt,v 1.1 2025/01/21 13:36:49 ryo
      SET(CMAKE_THREAD_PREFER_PTHREAD TRUE)
      SET(THREADS_PREFER_PTHREAD_FLAG TRUE)
      FIND_PACKAGE(Threads REQUIRED)
-@@ -311,6 +315,9 @@ IF(CPUINFO_SUPPORTED_PLATFORM)
+@@ -310,6 +314,9 @@ IF(CPUINFO_SUPPORTED_PLATFORM)
+     TARGET_COMPILE_DEFINITIONS(cpuinfo PRIVATE _GNU_SOURCE=1)
+     TARGET_COMPILE_DEFINITIONS(cpuinfo_internals PRIVATE _GNU_SOURCE=1)
    ELSEIF(CMAKE_SYSTEM_NAME STREQUAL "FreeBSD")
-     TARGET_LINK_LIBRARIES(cpuinfo PUBLIC ${CMAKE_THREAD_LIBS_INIT})
-     TARGET_LINK_LIBRARIES(cpuinfo_internals PUBLIC ${CMAKE_THREAD_LIBS_INIT})
-+  ELSEIF(CMAKE_SYSTEM_NAME STREQUAL "NetBSD")
 +    TARGET_LINK_LIBRARIES(cpuinfo PUBLIC ${CMAKE_THREAD_LIBS_INIT})
 +    TARGET_LINK_LIBRARIES(cpuinfo_internals PUBLIC ${CMAKE_THREAD_LIBS_INIT})
++  ELSEIF(CMAKE_SYSTEM_NAME STREQUAL "NetBSD")
+     TARGET_LINK_LIBRARIES(cpuinfo PUBLIC ${CMAKE_THREAD_LIBS_INIT})
+     TARGET_LINK_LIBRARIES(cpuinfo_internals PUBLIC ${CMAKE_THREAD_LIBS_INIT})
    ENDIF()
- ELSE()
-   TARGET_COMPILE_DEFINITIONS(cpuinfo INTERFACE CPUINFO_SUPPORTED_PLATFORM=0)

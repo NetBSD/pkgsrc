@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_kineto_libkineto_src_ThreadUtil.cpp,v 1.2 2025/09/27 01:19:55 ryoon Exp $
+$NetBSD: patch-torch_csrc_profiler_kineto_libkineto_src_ThreadUtil.cpp,v 1.1 2026/12/26 17:54:24 wiz Exp $
 
-* Support NetBSD.
+Add NetBSD support.
 
---- third_party/kineto/libkineto/src/ThreadUtil.cpp.orig	2025-08-06 17:08:03.000000000 +0000
-+++ third_party/kineto/libkineto/src/ThreadUtil.cpp
-@@ -27,6 +27,10 @@
+--- torch/csrc/profiler/kineto/libkineto/src/ThreadUtil.cpp.orig	2026-12-17 17:13:15.000000000 +0000
++++ torch/csrc/profiler/kineto/libkineto/src/ThreadUtil.cpp
+@@ -26,6 +26,10 @@
  #undef ERROR
  #endif // _WIN32
  
@@ -15,16 +15,16 @@ $NetBSD: patch-third__party_kineto_libkineto_src_ThreadUtil.cpp,v 1.2 2025/09/27
  #ifdef __ANDROID__
  #include <sys/prctl.h>
  #endif
-@@ -90,6 +94,8 @@ int32_t systemThreadId(bool cache) {
+@@ -95,6 +99,8 @@ int32_t systemThreadId(bool cache) {
      syscall(SYS_thr_self, &sysTid);
  #elif defined _AIX
      sysTid = pthread_self();
 +#elif defined __NetBSD__
 +    sysTid = (int32_t)_lwp_self();
  #else
-     sysTid = (int32_t)syscall(SYS_gettid);
+     sysTid = static_cast<int32_t>(syscall(SYS_gettid));
  #endif
-@@ -161,6 +167,8 @@ bool setThreadName(const std::string& na
+@@ -166,6 +172,8 @@ bool setThreadName(const std::string& name) {
    return SUCCEEDED(hr);
  #elif defined _AIX
    return 0;

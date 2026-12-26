@@ -1,10 +1,10 @@
-$NetBSD: patch-c10_macros_Macros.h,v 1.1 2025/01/21 13:36:49 ryoon Exp $
+$NetBSD: patch-torch_headeronly_macros_Macros.h,v 1.1 2026/12/26 17:54:24 wiz Exp $
 
-* Avoid undefined reference of __assert_fail().
+Avoid undefined reference of __assert_fail().
 
---- c10/macros/Macros.h.orig	2025-01-17 17:30:50.856258217 +0000
-+++ c10/macros/Macros.h
-@@ -342,7 +342,7 @@ constexpr uint32_t CUDA_THREADS_PER_BLOC
+--- torch/headeronly/macros/Macros.h.orig	2026-07-02 20:56:17.538514982 +0000
++++ torch/headeronly/macros/Macros.h
+@@ -415,7 +415,7 @@ static inline int C10_WARP_SIZE_INTERNAL() {
  // CUDA_KERNEL_ASSERT checks the assertion
  // even when NDEBUG is defined. This is useful for important assertions in CUDA
  // code that would otherwise be suppressed when building Release.
