@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/12/03 06:17:37 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/26 19:41:03 wiz Exp $
 
-DISTNAME=	libcbor-0.15.1
+DISTNAME=	libcbor-0.15.2
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=PJK/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
