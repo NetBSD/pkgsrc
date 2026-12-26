@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.68 2026/12/18 11:22:38 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/26 10:53:04 mef Exp $
 
 DISTNAME=	Template-Toolkit-3.107
 PKGNAME=	p5-${DISTNAME}
@@ -19,7 +19,10 @@ TEST_DEPENDS+=	p5-Test-LeakTrace-[0-9]*:../../devel/p5-Test-LeakTrace
 
 PERL5_PACKLIST=	auto/Template/.packlist
 
-MAKE_PARAMS=	TT_ACCEPT=y
+MAKE_PARAMS=		TT_ACCEPT=y
+# https://mail-index.netbsd.org/pkgsrc-users/2026/12/21/msg043958.html
+#XTRACT_OPTS_TAR+=	--no-mac-metadata --no-xattrs
+EXTRACT_USING=		gtar
 
 .include "../../lang/perl5/module.mk"
 .include "../../mk/bsd.pkg.mk"
