@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28640 2026/12/26 19:55:40 wiz Exp $
+$NetBSD: TODO,v 1.28641 2026/12/26 19:57:40 wiz Exp $
 
 Suggested new packages
 ======================
@@ -1048,7 +1048,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o p5-MooseX-Types-DateTime-0.16
 	o p5-Net-INET6Glue-0.604
 	o p5-Net-Jabber-2.1.7
-	o p5-PPI-1.296
 	o p5-Publican-4.3.2
 	o p5-RT-Authen-ExternalAuth-0.27
 	o p5-Readonly-2.06

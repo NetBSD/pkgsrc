@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9295 2026/12/26 19:55:40 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9296 2026/12/26 19:57:39 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13704,3 +13704,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated converters/p5-Cpanel-JSON-XS to 4.85 [wiz 2026-12-26]
 	Updated www/p5-HTML-Escape to 1.12 [wiz 2026-12-26]
 	Updated misc/p5-Locale-libintl to 1.38 [wiz 2026-12-26]
+	Updated devel/p5-PPI to 1.296 [wiz 2026-12-26]
