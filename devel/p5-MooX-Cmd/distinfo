@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2026/10/05 13:46:37 wen Exp $
+$NetBSD: distinfo,v 1.13 2026/12/27 17:24:15 wiz Exp $
 
-BLAKE2s (MooX-Cmd-1.000.tar.gz) = b9e9907615dbea56dca8fc4dac45b088ee3b4b76519cc8e7265a475fecb53c43
-SHA512 (MooX-Cmd-1.000.tar.gz) = a8d7aaffcdc86fe9dc3834cbb64a48e143baf76af82ddfda51cf820e8067d49b4bc8b216bd355ce006de4129fe58a743184c75b012093d2eb7910351ac51569a
-Size (MooX-Cmd-1.000.tar.gz) = 29697 bytes
+BLAKE2s (MooX-Cmd-1.002.tar.gz) = c122ea9d580ad5a77fdbef735e88aeb28d68dc656f877cc1cd40ce12f6f71498
+SHA512 (MooX-Cmd-1.002.tar.gz) = 6445d9c455e34d37473d96c9817b4b97164e852164255552335a5e3ff29983477d412b0241424aa43cee1abf383b228631e1122b194e03952fc2f9c0db55c50f
+Size (MooX-Cmd-1.002.tar.gz) = 96673 bytes
