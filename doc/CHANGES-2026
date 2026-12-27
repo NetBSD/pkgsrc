@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9334 2026/12/27 07:31:35 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9335 2026/12/27 07:34:48 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13754,3 +13754,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated wm/fvwm3 to 1.1.6 [vins 2026-12-27]
 	Updated audio/py-discid to 1.5.0 [adam 2026-12-27]
 	Updated security/ssh-audit to 4.0.0 [adam 2026-12-27]
+	Updated archivers/libaec to 1.1.8 [adam 2026-12-27]
+	Updated archivers/lz4 to 1.12.0 [adam 2026-12-27]
