@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.76 2026/11/30 08:55:44 adam Exp $
+$NetBSD: distinfo,v 1.77 2026/12/27 11:33:00 adam Exp $
 
-BLAKE2s (rtorrent-0.16.29.tar.gz) = 071bc0e035edd6a5aaef453c148aab716f171f7ca93794cd0c7c6f10d78b5d4f
-SHA512 (rtorrent-0.16.29.tar.gz) = baf33b820535bfe081111578cd82588b68ea30c420505bfe91c63f7f79f0dc613eadd6352d4d1d8427623688ab38834281edf70eb56881147ee77a2a5a46c301
-Size (rtorrent-0.16.29.tar.gz) = 917547 bytes
+BLAKE2s (rtorrent-0.16.32.tar.gz) = 6f3460a0e0a82b6b7164ba6f3a002d1232448a5ce53fc4638e76dc548a8d633a
+SHA512 (rtorrent-0.16.32.tar.gz) = 3ad332350a01fd894c2f43d06a8b11f6fc048a7fd30046fe8eb9a10e3e49ea8ab123e3196993a70b87f5e86093049de626b3983b6c5316d460ace116cdedad9f
+Size (rtorrent-0.16.32.tar.gz) = 914015 bytes
 SHA1 (patch-src_display_canvas.h) = c097e0ac95b2df2c3c54dbf4367f7f9f76adbd10
 SHA1 (patch-src_utils_directory.h) = 77280b6ab0ba69c77c5bb88eca7beb11954415ad
