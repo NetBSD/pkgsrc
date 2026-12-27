@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/07/01 09:41:44 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/27 07:32:13 adam Exp $
 #
 # for bug reports, use https://github.com/Deutsches-Klimarechenzentrum/libaec
 
-DISTNAME=	libaec-v1.1.3
+DISTNAME=	libaec-v1.1.8
 PKGNAME=	${DISTNAME:S/-v/-/}
 CATEGORIES=	archivers
 MASTER_SITES=	https://gitlab.dkrz.de/dkrz-sw/libaec/-/archive/v${PKGVERSION_NOREV}/
