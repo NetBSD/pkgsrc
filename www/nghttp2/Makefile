@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.99 2026/11/11 11:56:19 wiz Exp $
+# $NetBSD: Makefile,v 1.100 2026/12/27 07:09:08 adam Exp $
 
-PKGREVISION= 1
 .include "Makefile.common"
 
 COMMENT=	Implementation of HTTP/2 in C
