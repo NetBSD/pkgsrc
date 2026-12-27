@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/12/10 11:01:42 wiz Exp $
+$NetBSD: distinfo,v 1.5 2026/12/27 14:49:37 drixter Exp $
 
-BLAKE2s (chawan/v0.5.4.tar.gz) = bde92317411286c1f99d266ac9163976b186231614f7e1659cc300790275948d
-SHA512 (chawan/v0.5.4.tar.gz) = 7d85c0dd753c809e59a269e5ff166b8e1bc1edb1f273d78aae605e30877113cb125b57b0460b728bc0e8854afba0a50099a11da39f2e8e19c142148cd13049e6
-Size (chawan/v0.5.4.tar.gz) = 3797421 bytes
+BLAKE2s (chawan/v0.5.5.tar.gz) = ae42be94636f64c36d948483562ce940662086caf9928b82a8be068d87ebd7b1
+SHA512 (chawan/v0.5.5.tar.gz) = 3b58022e86ee8928618353fa0659f0424dcf3cddfcce094778598279ee60bc1283801c3b1d03b84cdc4581a4f41f4882b0e87e203347a33ba1ae96fbe9392eca
+Size (chawan/v0.5.5.tar.gz) = 3797403 bytes

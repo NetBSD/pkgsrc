@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.5 2026/12/10 11:01:42 wiz Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/27 14:49:37 drixter Exp $
 
-DISTNAME=	v0.5.4
+DISTNAME=	v0.5.5
 PKGNAME=	chawan-${DISTNAME:S/v//}
 CATEGORIES=	www
 MASTER_SITES=	https://git.sr.ht/~bptato/chawan/archive/
