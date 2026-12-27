@@ -1,16 +1,16 @@
-$NetBSD: patch-target_arm_tcg_translate-sve.c,v 1.4 2026/04/27 10:25:01 adam Exp $
+$NetBSD: patch-target_arm_tcg_translate-sve.c,v 1.5 2026/12/27 08:37:06 adam Exp $
 
 Avoid FSCALE define, notably on SunOS.
 
---- target/arm/tcg/translate-sve.c.orig	2026-04-21 19:36:26.000000000 +0000
+--- target/arm/tcg/translate-sve.c.orig	2026-12-18 03:11:03.000000000 +0000
 +++ target/arm/tcg/translate-sve.c
-@@ -4241,6 +4241,9 @@ TRANS_FEAT_NONSTREAMING(FTSMUL, aa64_sve
-                s->fpcr_ah ? name##_ah_zpzz_fns[a->esz] :                \
-                name##_zpzz_fns[a->esz], a)
+@@ -733,6 +733,9 @@ static bool do_sel_z(DisasContext *s, in
+     TRANS_FEAT(NAME, FEAT, gen_gvec_ool_arg_zpzz,                         \
+                name##_zpzz_fns[a->esz], a, 0)
  
 +#ifdef FSCALE
 +#undef FSCALE
 +#endif
- DO_ZPZZ_FP_B16(FADD_zpzz, aa64_sme_or_sve, sve_fadd)
- DO_ZPZZ_FP_B16(FSUB_zpzz, aa64_sme_or_sve, sve_fsub)
- DO_ZPZZ_FP_B16(FMUL_zpzz, aa64_sme_or_sve, sve_fmul)
+ DO_ZPZZ(AND_zpzz, aa64_sme_or_sve, sve_and)
+ DO_ZPZZ(EOR_zpzz, aa64_sme_or_sve, sve_eor)
+ DO_ZPZZ(ORR_zpzz, aa64_sme_or_sve, sve_orr)

@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.108 2026/09/07 22:29:44 alnsn Exp $
+@comment $NetBSD: PLIST,v 1.109 2026/12/27 08:37:06 adam Exp $
 bin/elf2dmp
 ${PLIST.aarch64}bin/qemu-aarch64
 ${PLIST.aarch64_be}bin/qemu-aarch64_be
@@ -83,9 +83,9 @@ ${PLIST.doc}man/man7/qemu-storage-daemon-qmp-ref.7
 ${PLIST.doc}man/man8/qemu-nbd.8
 ${PLIST.doc}man/man8/qemu-pr-helper.8
 share/applications/qemu.desktop
-share/doc/qemu/Makefile.multinode-NetBSD
-share/doc/qemu/README.NetBSD
 ${PLIST.doc}share/doc/qemu/.buildinfo
+${PLIST.doc}share/doc/qemu/Makefile.multinode-NetBSD
+${PLIST.doc}share/doc/qemu/README.NetBSD
 ${PLIST.doc}share/doc/qemu/about/build-platforms.html
 ${PLIST.doc}share/doc/qemu/about/deprecated.html
 ${PLIST.doc}share/doc/qemu/about/emulation.html
@@ -108,6 +108,7 @@ ${PLIST.doc}share/doc/qemu/devel/crypto.html
 ${PLIST.doc}share/doc/qemu/devel/decodetree.html
 ${PLIST.doc}share/doc/qemu/devel/docs.html
 ${PLIST.doc}share/doc/qemu/devel/ebpf_rss.html
+${PLIST.doc}share/doc/qemu/devel/hexagon-l2vic.html
 ${PLIST.doc}share/doc/qemu/devel/hexagon-sys.html
 ${PLIST.doc}share/doc/qemu/devel/index-api.html
 ${PLIST.doc}share/doc/qemu/devel/index-build.html
@@ -116,6 +117,7 @@ ${PLIST.doc}share/doc/qemu/devel/index-process.html
 ${PLIST.doc}share/doc/qemu/devel/index-tcg.html
 ${PLIST.doc}share/doc/qemu/devel/index.html
 ${PLIST.doc}share/doc/qemu/devel/kconfig.html
+${PLIST.doc}share/doc/qemu/devel/llm-usage.html
 ${PLIST.doc}share/doc/qemu/devel/loads-stores.html
 ${PLIST.doc}share/doc/qemu/devel/lockcnt.html
 ${PLIST.doc}share/doc/qemu/devel/luks-detached-header.html
@@ -125,6 +127,7 @@ ${PLIST.doc}share/doc/qemu/devel/migration/CPR.html
 ${PLIST.doc}share/doc/qemu/devel/migration/best-practices.html
 ${PLIST.doc}share/doc/qemu/devel/migration/compatibility.html
 ${PLIST.doc}share/doc/qemu/devel/migration/dirty-limit.html
+${PLIST.doc}share/doc/qemu/devel/migration/fast-snapshot-load.html
 ${PLIST.doc}share/doc/qemu/devel/migration/features.html
 ${PLIST.doc}share/doc/qemu/devel/migration/index.html
 ${PLIST.doc}share/doc/qemu/devel/migration/main.html
@@ -241,8 +244,10 @@ ${PLIST.doc}share/doc/qemu/specs/ppc-xive.html
 ${PLIST.doc}share/doc/qemu/specs/pvpanic.html
 ${PLIST.doc}share/doc/qemu/specs/rapl-msr.html
 ${PLIST.doc}share/doc/qemu/specs/riscv-aia.html
+${PLIST.doc}share/doc/qemu/specs/riscv-debug.html
 ${PLIST.doc}share/doc/qemu/specs/riscv-iommu.html
 ${PLIST.doc}share/doc/qemu/specs/rocker.html
+${PLIST.doc}share/doc/qemu/specs/s390x-secure-ipl.html
 ${PLIST.doc}share/doc/qemu/specs/sev-guest-firmware.html
 ${PLIST.doc}share/doc/qemu/specs/spdm.html
 ${PLIST.doc}share/doc/qemu/specs/standard-vga.html
@@ -250,6 +255,7 @@ ${PLIST.doc}share/doc/qemu/specs/tpm.html
 ${PLIST.doc}share/doc/qemu/specs/virt-ctlr.html
 ${PLIST.doc}share/doc/qemu/specs/vmcoreinfo.html
 ${PLIST.doc}share/doc/qemu/specs/vmgenid.html
+${PLIST.doc}share/doc/qemu/specs/vmlaunchupdate.html
 ${PLIST.doc}share/doc/qemu/specs/vmw_pvscsi-spec.html
 ${PLIST.doc}share/doc/qemu/system/arm/aspeed.html
 ${PLIST.doc}share/doc/qemu/system/arm/b-l475e-iot01a.html
@@ -270,7 +276,6 @@ ${PLIST.doc}share/doc/qemu/system/arm/mcimx6ul-evk.html
 ${PLIST.doc}share/doc/qemu/system/arm/mcimx7d-sabre.html
 ${PLIST.doc}share/doc/qemu/system/arm/mps2.html
 ${PLIST.doc}share/doc/qemu/system/arm/musca.html
-${PLIST.doc}share/doc/qemu/system/arm/musicpal.html
 ${PLIST.doc}share/doc/qemu/system/arm/nrf.html
 ${PLIST.doc}share/doc/qemu/system/arm/nuvoton.html
 ${PLIST.doc}share/doc/qemu/system/arm/orangepi.html
@@ -308,6 +313,7 @@ ${PLIST.doc}share/doc/qemu/system/devices/net.html
 ${PLIST.doc}share/doc/qemu/system/devices/nvme.html
 ${PLIST.doc}share/doc/qemu/system/devices/scsi/index.html
 ${PLIST.doc}share/doc/qemu/system/devices/scsi/migrate-pr.html
+${PLIST.doc}share/doc/qemu/system/devices/ufs.html
 ${PLIST.doc}share/doc/qemu/system/devices/usb-u2f.html
 ${PLIST.doc}share/doc/qemu/system/devices/usb.html
 ${PLIST.doc}share/doc/qemu/system/devices/vfio-user.html
@@ -320,8 +326,13 @@ ${PLIST.doc}share/doc/qemu/system/devices/virtio/virtio-snd.html
 ${PLIST.doc}share/doc/qemu/system/gdb.html
 ${PLIST.doc}share/doc/qemu/system/generic-loader.html
 ${PLIST.doc}share/doc/qemu/system/guest-loader.html
+${PLIST.doc}share/doc/qemu/system/guest-memfd.html
+${PLIST.doc}share/doc/qemu/system/hexagon/boot.html
 ${PLIST.doc}share/doc/qemu/system/hexagon/cdsp.html
 ${PLIST.doc}share/doc/qemu/system/hexagon/emulation.html
+${PLIST.doc}share/doc/qemu/system/hexagon/machines.html
+${PLIST.doc}share/doc/qemu/system/hexagon/operating-systems.html
+${PLIST.doc}share/doc/qemu/system/hexagon/sdk-programs.html
 ${PLIST.doc}share/doc/qemu/system/i386/amd-memory-encryption.html
 ${PLIST.doc}share/doc/qemu/system/i386/cpu.html
 ${PLIST.doc}share/doc/qemu/system/i386/hyperv.html
@@ -366,7 +377,9 @@ ${PLIST.doc}share/doc/qemu/system/replay.html
 ${PLIST.doc}share/doc/qemu/system/riscv/k230.html
 ${PLIST.doc}share/doc/qemu/system/riscv/microblaze-v-generic.html
 ${PLIST.doc}share/doc/qemu/system/riscv/microchip-icicle-kit.html
+${PLIST.doc}share/doc/qemu/system/riscv/milkv-duo.html
 ${PLIST.doc}share/doc/qemu/system/riscv/mips.html
+${PLIST.doc}share/doc/qemu/system/riscv/riscv-server-ref.html
 ${PLIST.doc}share/doc/qemu/system/riscv/shakti-c.html
 ${PLIST.doc}share/doc/qemu/system/riscv/sifive_u.html
 ${PLIST.doc}share/doc/qemu/system/riscv/tt_atlantis.html
@@ -374,10 +387,12 @@ ${PLIST.doc}share/doc/qemu/system/riscv/virt.html
 ${PLIST.doc}share/doc/qemu/system/riscv/xiangshan-kunminghu.html
 ${PLIST.doc}share/doc/qemu/system/s390x/3270.html
 ${PLIST.doc}share/doc/qemu/system/s390x/bootdevices.html
+${PLIST.doc}share/doc/qemu/system/s390x/cpacf.html
 ${PLIST.doc}share/doc/qemu/system/s390x/cpu-topology.html
 ${PLIST.doc}share/doc/qemu/system/s390x/css.html
 ${PLIST.doc}share/doc/qemu/system/s390x/pcidevices.html
 ${PLIST.doc}share/doc/qemu/system/s390x/protvirt.html
+${PLIST.doc}share/doc/qemu/system/s390x/secure-ipl.html
 ${PLIST.doc}share/doc/qemu/system/s390x/vfio-ap.html
 ${PLIST.doc}share/doc/qemu/system/s390x/vfio-ccw.html
 ${PLIST.doc}share/doc/qemu/system/secrets.html
@@ -446,16 +461,12 @@ share/qemu/dtb/pegasos2.dtb
 share/qemu/dtb/petalogix-ml605.dtb
 share/qemu/dtb/petalogix-s3adsp1800.dtb
 share/qemu/edk2-aarch64-code.fd
-share/qemu/edk2-arm-code.fd
-share/qemu/edk2-arm-vars.fd
-share/qemu/edk2-i386-code.fd
-share/qemu/edk2-i386-secure-code.fd
-share/qemu/edk2-i386-vars.fd
+share/qemu/edk2-aarch64-vars.fd
 share/qemu/edk2-licenses.txt
 share/qemu/edk2-loongarch64-code.fd
 share/qemu/edk2-loongarch64-vars.fd
-share/qemu/edk2-riscv-code.fd
-share/qemu/edk2-riscv-vars.fd
+share/qemu/edk2-riscv64-code.fd
+share/qemu/edk2-riscv64-vars.fd
 share/qemu/edk2-x86_64-code.fd
 share/qemu/edk2-x86_64-secure-code.fd
 share/qemu/efi-e1000.rom
@@ -466,14 +477,22 @@ share/qemu/efi-pcnet.rom
 share/qemu/efi-rtl8139.rom
 share/qemu/efi-virtio.rom
 share/qemu/efi-vmxnet3.rom
-share/qemu/firmware/50-edk2-i386-secure.json
 share/qemu/firmware/50-edk2-x86_64-secure.json
 share/qemu/firmware/60-edk2-aarch64.json
-share/qemu/firmware/60-edk2-arm.json
-share/qemu/firmware/60-edk2-i386.json
 share/qemu/firmware/60-edk2-loongarch64.json
 share/qemu/firmware/60-edk2-riscv64.json
 share/qemu/firmware/60-edk2-x86_64.json
+share/qemu/hexagon-hypervisor-license.txt
+share/qemu/hexagon_booter_qcs6490_cdsp
+share/qemu/hexagon_booter_sa8775p_cdsp
+share/qemu/hexagon_booter_sa8797p_nsp0
+share/qemu/hexagon_booter_sc8480xp_nsp0
+share/qemu/hexagon_booter_sm8975_nsp
+share/qemu/hexagon_loadlinux_qcs6490_cdsp
+share/qemu/hexagon_loadlinux_sa8775p_cdsp
+share/qemu/hexagon_loadlinux_sa8797p_nsp0
+share/qemu/hexagon_loadlinux_sc8480xp_nsp0
+share/qemu/hexagon_loadlinux_sm8975_nsp
 share/qemu/hppa-firmware.img
 share/qemu/hppa-firmware64.img
 share/qemu/keymaps/ar

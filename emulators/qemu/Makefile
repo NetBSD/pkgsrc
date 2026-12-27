@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.425 2026/12/18 13:31:44 wiz Exp $
+# $NetBSD: Makefile,v 1.426 2026/12/27 08:37:06 adam Exp $
 
-PKGREVISION= 2
 .include "../../emulators/qemu/Makefile.common"
 
 CATEGORIES=	emulators
@@ -100,12 +99,6 @@ SUBST_MESSAGE.oss=	Correcting the path to the OSS device.
 SUBST_FILES.oss+=	audio/ossaudio.c
 SUBST_SED.oss+=		-e "s,/dev/dsp,${DEVOSSAUDIO},g"
 .endif
-
-SUBST_CLASSES+=		man
-SUBST_STAGE.man=	pre-configure
-SUBST_MESSAGE.man=	Fixing paths in manpages.
-SUBST_FILES.man+=	qemu-options.hx
-SUBST_VARS.man+=	PKG_SYSCONFDIR
 
 UE_ARCHS+=		aarch64 aarch64_be
 UE_ARCHS+=		alpha arm armeb
