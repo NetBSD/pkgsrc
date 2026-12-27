@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.6 2026/12/18 13:32:57 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/27 13:28:42 nia Exp $
 
 DISTNAME=	jdk25u-${GITHUB_TAG:C/\+/-/}
 PKGNAME=	openjdk25-1.${GITHUB_TAG:C/\+/./:C/jdk-([.0-9]+).*/\1/}
@@ -51,7 +51,10 @@ CONFIG_SUB_OVERRIDE+=	make/autoconf/build-aux/autoconf-config.sub
 CONFIG_GUESS_OVERRIDE+=	make/autoconf/build-aux/autoconf-config.guess
 USE_LANGUAGES=		c c++
 USE_CXX_FEATURES=	c++14
-USE_TOOLS+=		bash gmake pax pkg-config unzip:run zip:run autoconf automake
+USE_TOOLS+=		bash gmake pax pkg-config autoconf automake
+# Need zip/unzip as a host tool when cross-compiling _and_ as a runtime
+# dependency in the final JVM.
+USE_TOOLS+=		zip zip:run unzip unzip:run
 UNLIMIT_RESOURCES=	datasize stacksize virtualsize cputime
 
 BUILDLINK_PASSTHRU_DIRS+=	${ALT_BOOTDIR}
@@ -64,7 +67,7 @@ CONFIGURE_ARGS+=	--openjdk-target=${MACHINE_GNU_PLATFORM}
 CONFIGURE_ARGS+=	--with-boot-jdk=${ALT_BOOTDIR}
 CONFIGURE_ARGS+=	--with-giflib=bundled
 CONFIGURE_ARGS+=	--with-lcms=bundled
-CONFIGURE_ARGS+=	--with-cups-include=${BUILDLINK_PREFIX.libcups}/include
+CONFIGURE_ARGS+=	--with-cups-include=${BUILDLINK_DIR}/include
 .if ${OPSYS} == "Darwin"
 CONFIGURE_ARGS+=	--with-freetype=bundled
 .else
@@ -89,7 +92,7 @@ CONFIGURE_ARGS+=	USER=pkgsrc
 # Avoid build errors when JAVA_HOME and CLASSPATH are defined by user.
 MAKE_ENV+=	JAVA_HOME=
 MAKE_ENV+=	CLASSPATH=
-.if ${OPSYS} == "NetBSD" && ${OPSYS_VERSION} > 099980
+.if ${NATIVE_OPSYS} == "NetBSD" && ${NATIVE_OPSYS_VERSION} > 099980
 ALL_ENV+=	SED="sed -g"
 .endif
 
@@ -101,6 +104,20 @@ BUILDLINK_PASSTHRU_RPATHDIRS+=	${PREFIX}/java/${JAVA_NAME}/lib/${BUILD_VARIANT}
 WRKSRC=				${WRKDIR}/${DISTNAME}
 
 .include "../../mk/compiler.mk"
+
+.if !empty(CROSS_DESTDIR)
+CONFIGURE_ARGS+=	--with-sysroot=${CROSS_DESTDIR:Q}
+CONFIGURE_ARGS+=	--with-toolchain-path=${TOOLDIR:Q}
+
+# Cross compiling, but also need a host toolchain in the build process.
+TOOL_DEPENDS+=		libffi-[0-9]*:../../devel/libffi
+
+# It is intentional to use CONFIGURE_ARGS instead of CONFIGURE_ENV here.
+CONFIGURE_ARGS+=	BUILD_CC="${NATIVE_CC} -I${TOOLBASE}/include -L${TOOLBASE}/lib ${COMPILER_RPATH_FLAG}${TOOLBASE}/lib"
+CONFIGURE_ARGS+=	BUILD_CXX="${NATIVE_CXX} -I${TOOLBASE}/include -L${TOOLBASE}/lib ${COMPILER_RPATH_FLAG}${TOOLBASE}/lib"
+CONFIGURE_ARGS+=	BUILD_AR="${NATIVE_AR}"
+CONFIGURE_ARGS+=	BUILD_STRIP="${NATIVE_STRIP}"
+.endif
 
 PLIST_VARS+=		gcc
 .if !empty(PKGSRC_COMPILER:Mclang)
@@ -155,7 +172,7 @@ SUBST_SED.kqueue+=		-e 's/static final int EV_ONESHOT = 0x0010;/static final int
 SUBST_SED.kqueue+=		-e 's/static final int EV_CLEAR   = 0x0020;/static final int EV_CLEAR   = 0x0008;/'
 .endif
 
-.if ${OPSYS} == "NetBSD"
+.if ${NATIVE_OPSYS} == "NetBSD"
 TOOLS_PLATFORM.unzip=
 .endif
 
@@ -182,8 +199,9 @@ post-extract:
 pre-configure: ${WRKDIR}/cacerts.out
 
 ${WRKDIR}/cacerts.out:
+	# TODO: teach tools framework about mozilla-rootcerts
 	mkdir ${WRKDIR}/cacerts && cd ${WRKDIR}/cacerts && 		\
-		${PREFIX}/sbin/mozilla-rootcerts extract
+		${TOOLBASE}/sbin/mozilla-rootcerts extract
 	${_ULIMIT_CMD} for cert in ${WRKDIR}/cacerts/*.pem; do				\
 		${INFO_MSG} "Importing $$cert" &&			\
 		 ${SETENV} ${CONFIGURE_ENV} LC_ALL=C			\
