@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.45 2026/12/18 13:31:09 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/27 07:51:19 adam Exp $
 
-DISTNAME=	appstream-1.2.3
-PKGREVISION=	3
+DISTNAME=	appstream-1.2.4
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ximion/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

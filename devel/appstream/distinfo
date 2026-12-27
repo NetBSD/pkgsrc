@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.19 2026/11/17 09:24:51 adam Exp $
+$NetBSD: distinfo,v 1.20 2026/12/27 07:51:19 adam Exp $
 
-BLAKE2s (appstream-1.2.3.tar.gz) = 948707cf6b3278bd3f77f394e5b15e9794422bf68442b977ff7273829185da17
-SHA512 (appstream-1.2.3.tar.gz) = 2e4e293e19d27968c7ff832091968125db034abaa722382043b32a542b85853a2838889f8b7eb3628ae51fa18a591f1442a0bfa96c53c367e963f1ccaaebafa5
-Size (appstream-1.2.3.tar.gz) = 4677002 bytes
+BLAKE2s (appstream-1.2.4.tar.gz) = 8e74af31471a39493cf392c094767a63a5fbcb732b663fb70f439695e554fa27
+SHA512 (appstream-1.2.4.tar.gz) = b8ff4886f7ad653f32dca3ced6ca8cb5d17a7ee4865e5f6dfbc8f25330a2e93f94ba37fd3daffbf03662ffe833803b40d575a91b56d615205cd6f5efb34712ad
+Size (appstream-1.2.4.tar.gz) = 4755534 bytes
 SHA1 (patch-docs_meson.build) = a40e94677655387ca1c94c46b044aebafb617686
 SHA1 (patch-src_as-system-info.c) = 7d96a06658739979901e526126755b374fcf4aad
