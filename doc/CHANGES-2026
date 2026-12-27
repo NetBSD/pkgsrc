@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9363 2026/12/27 11:15:37 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9364 2026/12/27 11:16:26 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13789,3 +13789,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/p5-Email-Simple to 2.220 [wiz 2026-12-27]
 	Updated mail/p5-Email-MIME-ContentType to 1.029 [wiz 2026-12-27]
 	Updated mail/p5-Email-MIME to 1.955 [wiz 2026-12-27]
+	Updated net/p5-Net to 3.19 [wiz 2026-12-27]
