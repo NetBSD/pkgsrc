@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9385 2026/12/27 16:01:53 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9386 2026/12/27 17:13:19 osa Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13816,3 +13816,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/fzf to 0.77.0 [wiz 2026-12-27]
 	Updated devel/ocaml-csexp to 1.6.0 [wiz 2026-12-27]
 	Updated textproc/tree-sitter-php to 0.26.0 [wiz 2026-12-27]
+	Updated www/freenginx-devel to 1.31.7 [osa 2026-12-27]
