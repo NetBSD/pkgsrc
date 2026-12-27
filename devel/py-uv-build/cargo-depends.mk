@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.13 2026/12/17 06:33:34 adam Exp $
+# $NetBSD: cargo-depends.mk,v 1.14 2026/12/27 13:06:08 wiz Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aho-corasick-1.1.4
@@ -13,7 +13,6 @@ CARGO_CRATE_DEPENDS+=	archive-trait-0.0.21
 CARGO_CRATE_DEPENDS+=	arcstr-1.2.0
 CARGO_CRATE_DEPENDS+=	arrayvec-0.7.8
 CARGO_CRATE_DEPENDS+=	astral-mail-headers-0.0.1
-CARGO_CRATE_DEPENDS+=	astral-tokio-tar-0.7.1
 CARGO_CRATE_DEPENDS+=	astral-version-ranges-0.2.3
 CARGO_CRATE_DEPENDS+=	astral_async_zip-0.0.24
 CARGO_CRATE_DEPENDS+=	async-compression-0.4.50
@@ -212,7 +211,6 @@ CARGO_CRATE_DEPENDS+=	tinyvec-1.11.0
 CARGO_CRATE_DEPENDS+=	tinyvec_macros-0.1.1
 CARGO_CRATE_DEPENDS+=	tokio-1.54.1
 CARGO_CRATE_DEPENDS+=	tokio-macros-2.7.0
-CARGO_CRATE_DEPENDS+=	tokio-stream-0.1.19
 CARGO_CRATE_DEPENDS+=	toml-1.2.1+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	toml_datetime-1.1.3+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	toml_edit-0.25.19+spec-1.1.0
@@ -282,8 +280,6 @@ CARGO_CRATE_DEPENDS+=	winx-0.36.4
 CARGO_CRATE_DEPENDS+=	writeable-0.6.2
 CARGO_CRATE_DEPENDS+=	yoke-0.8.1
 CARGO_CRATE_DEPENDS+=	yoke-derive-0.8.1
-CARGO_CRATE_DEPENDS+=	zerocopy-0.8.63
-CARGO_CRATE_DEPENDS+=	zerocopy-derive-0.8.63
 CARGO_CRATE_DEPENDS+=	zerofrom-0.1.6
 CARGO_CRATE_DEPENDS+=	zerofrom-derive-0.1.6
 CARGO_CRATE_DEPENDS+=	zerotrie-0.2.3

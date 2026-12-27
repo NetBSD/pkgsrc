@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.56 2026/12/17 06:33:34 adam Exp $
+$NetBSD: distinfo,v 1.57 2026/12/27 13:06:08 wiz Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -63,9 +63,9 @@ Size (assert_fs-1.1.4.crate) = 18946 bytes
 BLAKE2s (astral-html-0.0.4.crate) = 1b253bcee3a43133ee3f12eb1a0aa74d9fcb62e26ccaaf0d3d606ae17e70f42e
 SHA512 (astral-html-0.0.4.crate) = 1c139547a364bbb4a9279d2f580ec1f352f8fb1f75c9ea038756e08bea4f0303ef9365fc01d9ca8c58fa73d511adff9ec2639c2f63b96b4d102f49e3f35951c6
 Size (astral-html-0.0.4.crate) = 455947 bytes
-BLAKE2s (astral-ini-0.0.1.crate) = 5aee1a15678b1c460eeef3298f6028b718414ecdd211408882a0b40887216ed1
-SHA512 (astral-ini-0.0.1.crate) = 4d6089a8efdb92eb47a693224aacb52b70b6c9ecb06969c0b2f06156214d68ea31f633a967d30bced5a5feae71d53005b25169e9da3715904d654c710b0ae4c0
-Size (astral-ini-0.0.1.crate) = 75989 bytes
+BLAKE2s (astral-ini-0.0.2.crate) = 76ed6439b11a3cc1e88511f5c50fe357f983357727b1886257cb5082bad29f71
+SHA512 (astral-ini-0.0.2.crate) = 212db6b0fd10486a9be4b91dc04d681c4a1d3e04403549ca2ad9a7a99a90e9e17c6de45976ba5c0e435440996eb959f0ab8b8bbb880af9658a02e4cfafee3b6d
+Size (astral-ini-0.0.2.crate) = 86110 bytes
 BLAKE2s (astral-mail-headers-0.0.1.crate) = d8b8f516672a7e634e18b6d89d7299b38995051c6415a798410df9ccbb291275
 SHA512 (astral-mail-headers-0.0.1.crate) = 6138a01ec9fee5654fd7abc818568a54d3b4bd3dd39233850a90c90692c46158ed45b5563ab38a1518da81f70314f4103199e8586a63c3fa52652b38f03d54cb
 Size (astral-mail-headers-0.0.1.crate) = 217813 bytes
@@ -78,9 +78,6 @@ Size (astral-reqwest-middleware-0.5.1.crate) = 29138 bytes
 BLAKE2s (astral-reqwest-retry-0.9.1.crate) = fa094053caaf987cf92cacd1ef56f79ddfb02b80c8781a4aa5cf8253ee582312
 SHA512 (astral-reqwest-retry-0.9.1.crate) = 8ec1b5ae1d76d47e62fa8eea1abd44a815a2086a2927e3168cfc00232f54634971959a4b7b1f66d53c3db84c68317cb4c379637d99b7d67257b9a2edcb8c67e9
 Size (astral-reqwest-retry-0.9.1.crate) = 26651 bytes
-BLAKE2s (astral-tokio-tar-0.7.1.crate) = c57a88f7d418f0e0d802deaa32d46deda60081fdf5f12ad6dcad86728f961e99
-SHA512 (astral-tokio-tar-0.7.1.crate) = 2247ba7f4d0888e58b532278ca8d59cb2daeb84d2653efed2c8a2e90fb324534bd89dc98596841f777eaaa9df0c45953efe25ff804d017d96a6260237129725b
-Size (astral-tokio-tar-0.7.1.crate) = 81704 bytes
 BLAKE2s (astral-version-ranges-0.2.3.crate) = 961363f8c99e475b252954e4f3d658d6962c0efa0500483a79069e590ab294a5
 SHA512 (astral-version-ranges-0.2.3.crate) = 4172921ae4b651f7f4400ec6d1068e0da2af66dd305987ec8b83befac04bda232200e82e3f7c505ef155150827cad65b40b30ba8e31dd76f9f6f5612bdc9da2e
 Size (astral-version-ranges-0.2.3.crate) = 28033 bytes
@@ -1515,9 +1512,9 @@ Size (utf8parse-0.2.2.crate) = 13499 bytes
 BLAKE2s (uuid-1.29.2.crate) = 547942d2dd094c2549a26832cfd29b2d5f58a30535303e2ec401299124b8824c
 SHA512 (uuid-1.29.2.crate) = e5f90e579e238ee5c0b1d176dd6f9dd3cf3946166cadb3e37726cfece8029a36a37befec26f7205783afff198fdf9ff6dd5dbba8dcbc38096e4481205d0de767
 Size (uuid-1.29.2.crate) = 69968 bytes
-BLAKE2s (uv-0.13.17.tar.gz) = 904ba629ad3be721a83dfbaf2f0d0c63760f5dd62316e460b9439732b89351db
-SHA512 (uv-0.13.17.tar.gz) = 53f70264701a0290659010c4ae9eb2da44035b4cb5a2fa909339d50fed24933678d8256c7a0062ce8cf23c1d78417a2292036d84c6e37684edb76fe2ccd83ed2
-Size (uv-0.13.17.tar.gz) = 7725327 bytes
+BLAKE2s (uv-0.14.0.tar.gz) = 55deda880b0e1d97228a4c8fc3190f621f76dd718f1bbafcda7ac24d89600f7a
+SHA512 (uv-0.14.0.tar.gz) = 3538d87765ba7903295f2a0d3c01b2077a657b60278e371944352c57b9ebcab1e70a8bfdac953102b48bc0f1e9b197e515fdf350fb4c4a5548fbf1902b2eeb24
+Size (uv-0.14.0.tar.gz) = 7752412 bytes
 BLAKE2s (valuable-0.1.1.crate) = df7602da20aa0212438759173532cf82c56ba05307e036b22bfddb318e2f82b7
 SHA512 (valuable-0.1.1.crate) = d8a4bffdc8a166d1ee11b87dd91cd68e5c898916b14db7039ad2faaad34f4bfef76f3fc3d17d6e7bf05e495778f7c9d5223fbf45331bd114f93fb6ec950eadbf
 Size (valuable-0.1.1.crate) = 28679 bytes

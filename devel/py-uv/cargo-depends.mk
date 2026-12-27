@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.52 2026/12/17 06:33:34 adam Exp $
+# $NetBSD: cargo-depends.mk,v 1.53 2026/12/27 13:06:08 wiz Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aes-0.8.4
@@ -21,12 +21,11 @@ CARGO_CRATE_DEPENDS+=	assert-json-diff-2.0.2
 CARGO_CRATE_DEPENDS+=	assert_cmd-2.2.2
 CARGO_CRATE_DEPENDS+=	assert_fs-1.1.4
 CARGO_CRATE_DEPENDS+=	astral-html-0.0.4
-CARGO_CRATE_DEPENDS+=	astral-ini-0.0.1
+CARGO_CRATE_DEPENDS+=	astral-ini-0.0.2
 CARGO_CRATE_DEPENDS+=	astral-mail-headers-0.0.1
 CARGO_CRATE_DEPENDS+=	astral-pubgrub-0.7.1
 CARGO_CRATE_DEPENDS+=	astral-reqwest-middleware-0.5.1
 CARGO_CRATE_DEPENDS+=	astral-reqwest-retry-0.9.1
-CARGO_CRATE_DEPENDS+=	astral-tokio-tar-0.7.1
 CARGO_CRATE_DEPENDS+=	astral-version-ranges-0.2.3
 CARGO_CRATE_DEPENDS+=	astral_async_http_range_reader-0.12.0
 CARGO_CRATE_DEPENDS+=	astral_async_zip-0.0.24
