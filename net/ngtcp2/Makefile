@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.43 2026/12/27 11:57:16 adam Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/27 17:46:16 adam Exp $
 
-DISTNAME=	ngtcp2-1.27.0
+DISTNAME=	ngtcp2-1.27.1
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ngtcp2/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}
