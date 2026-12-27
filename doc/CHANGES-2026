@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9358 2026/12/27 11:09:51 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9359 2026/12/27 11:10:40 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13784,3 +13784,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-Alien-Build to 2.90 [wiz 2026-12-27]
 	Updated converters/p5-Cpanel-JSON-XS to 4.86 [wiz 2026-12-27]
 	Updated security/p5-Crypt-SysRandom to 0.009 [wiz 2026-12-27]
+	Updated databases/p5-DBD-SQLite to 1.79 [wiz 2026-12-27]
