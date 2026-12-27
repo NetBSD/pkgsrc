@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.32 2026/11/16 17:01:13 ktnb Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/27 07:34:27 adam Exp $
 
-DISTNAME=	lz4-1.11.1
+DISTNAME=	lz4-1.12.0
 CATEGORIES=	archivers
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lz4/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
