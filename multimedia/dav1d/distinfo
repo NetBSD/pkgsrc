@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.19 2026/07/22 17:33:07 ryoon Exp $
+$NetBSD: distinfo,v 1.20 2026/12/27 11:45:15 wiz Exp $
 
-BLAKE2s (dav1d-1.5.4.tar.xz) = 4932d08d4717dd5be43d0789385f4580b480d224168958d9d05a01504d30ae4b
-SHA512 (dav1d-1.5.4.tar.xz) = 75ab7c922bc9647d73534c9f6c95a514748557adbf7a4debf95eee52ef1db681012cbaad165a46141d904cdd01c1e6319cdea33d254afb5c6b3d968679e55b98
-Size (dav1d-1.5.4.tar.xz) = 1038852 bytes
+BLAKE2s (dav1d-1.6.0.tar.xz) = 37b502a019c69933e3c77a579da81cd1f3168d5b88335f339ef0cb931d697ba8
+SHA512 (dav1d-1.6.0.tar.xz) = 638dab7d1600f9019b17e5cbdf977107b420b143b72f1f18ba1c9b8afb49041143bdefd46d5ee8d3fd0e484aeea693564e8fe152e0a87d75c6418b9eff4504e8
+Size (dav1d-1.6.0.tar.xz) = 1063196 bytes
