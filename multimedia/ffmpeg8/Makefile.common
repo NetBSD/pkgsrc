@@ -1,4 +1,4 @@
-# $NetBSD: Makefile.common,v 1.7 2026/12/06 16:48:37 adam Exp $
+# $NetBSD: Makefile.common,v 1.8 2026/12/27 23:01:28 nia Exp $
 # used by multimedia/ffmpeg8/Makefile
 # used by multimedia/ffplay8/Makefile
 
@@ -15,6 +15,8 @@ FILESDIR=	${.CURDIR}/../../multimedia/ffmpeg8/files
 
 USE_LIBTOOL=		yes
 USE_TOOLS+=		gmake pod2man perl pkg-config
+# wants c11 atomics if pthreads are enabled
+USE_CC_FEATURES+=	c11
 HAS_CONFIGURE=		yes
 CONFIGURE_ARGS+=	--cc=${CC:Q}
 CONFIGURE_ARGS+=	--disable-debug
