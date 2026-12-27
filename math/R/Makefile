@@ -1,11 +1,10 @@
-# $NetBSD: Makefile,v 1.294 2026/12/18 13:33:05 wiz Exp $
+# $NetBSD: Makefile,v 1.295 2026/12/27 13:56:22 mef Exp $
 
 #
 # If updating this package, please try to ensure PLIST.Darwin is kept in sync
 # to avoid unnecessarily breaking macOS users.
 #
-DISTNAME=	R-4.6.1
-PKGREVISION=	7
+DISTNAME=	R-4.6.2
 CATEGORIES=	math
 MASTER_SITES=	${MASTER_SITE_R_CRAN:=base/R-4/}
 EXTRACT_SUFX=	.tar.xz
