@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2025/03/05 06:24:20 adam Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/27 07:42:42 adam Exp $
 bin/h5c++
 include/H5AbstractDs.h
 include/H5Alltypes.h
@@ -9,7 +9,6 @@ include/H5Classes.h
 include/H5CommonFG.h
 include/H5CompType.h
 include/H5Cpp.h
-include/H5CppDoc.h
 include/H5DaccProp.h
 include/H5DataSet.h
 include/H5DataSpace.h
@@ -38,6 +37,6 @@ include/H5StrType.h
 include/H5VarLenType.h
 lib/libhdf5_cpp.a
 lib/libhdf5_cpp.so
-lib/libhdf5_cpp.so.310
-lib/libhdf5_cpp.so.310.0.6
+lib/libhdf5_cpp.so.320
+lib/libhdf5_cpp.so.320.2.2
 lib/pkgconfig/hdf5_cpp.pc

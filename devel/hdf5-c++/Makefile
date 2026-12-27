@@ -1,13 +1,11 @@
-# $NetBSD: Makefile,v 1.15 2026/11/11 11:52:34 wiz Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/27 07:42:42 adam Exp $
 
 PKGNAME=	${DISTNAME:S/-/-c++-/}
-PKGREVISION=	1
 COMMENT=	Hierarchical Data Format (new generation) - C++ wrappers
 
-WRKSRC=		${WRKDIR}/hdf5-${DISTNAME:S/-/_/}
 BUILD_DIRS+=	c++
 
-USE_LANGUAGES=		c c++
+USE_LANGUAGES=	c c++
 
 CMAKE_CONFIGURE_ARGS+=	-DHDF5_BUILD_CPP_LIB=ON
 
