@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.32 2026/12/13 09:38:59 pin Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/27 09:39:42 pin Exp $
 
-DISTNAME=	treemd-0.13.0
+DISTNAME=	treemd-0.15.0
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Epistates/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
