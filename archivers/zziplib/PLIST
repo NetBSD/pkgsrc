@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.21 2025/05/30 09:12:31 adam Exp $
+@comment $NetBSD: PLIST,v 1.22 2026/12/27 07:53:55 adam Exp $
 bin/unzip-mem
 bin/unzzip
 bin/unzzip-big
@@ -40,25 +40,25 @@ lib/libzzip-0.${SHLIB_EXT}.11
 lib/libzzip-0.${SHLIB_EXT}.12
 lib/libzzip-0.so
 lib/libzzip-0.so.13
-lib/libzzip-0.so.13.0.80
+lib/libzzip-0.so.13.0.81
 lib/libzzip.so
 lib/libzzipfseeko-0.${SHLIB_EXT}.10
 lib/libzzipfseeko-0.${SHLIB_EXT}.11
 lib/libzzipfseeko-0.${SHLIB_EXT}.12
 lib/libzzipfseeko-0.so
 lib/libzzipfseeko-0.so.13
-lib/libzzipfseeko-0.so.13.0.80
+lib/libzzipfseeko-0.so.13.0.81
 lib/libzzipfseeko.so
 lib/libzzipmmapped-0.${SHLIB_EXT}.10
 lib/libzzipmmapped-0.${SHLIB_EXT}.11
 lib/libzzipmmapped-0.${SHLIB_EXT}.12
 lib/libzzipmmapped-0.so
 lib/libzzipmmapped-0.so.13
-lib/libzzipmmapped-0.so.13.0.80
+lib/libzzipmmapped-0.so.13.0.81
 lib/libzzipmmapped.so
 lib/libzzipwrap-0.so
 lib/libzzipwrap-0.so.13
-lib/libzzipwrap-0.so.13.0.80
+lib/libzzipwrap-0.so.13.0.81
 lib/libzzipwrap.so
 lib/pkgconfig/zzipfseeko.pc
 lib/pkgconfig/zziplib.pc
@@ -67,6 +67,7 @@ lib/pkgconfig/zzipwrap.pc
 man/man3/__zzip_fetch_disk_trailer.3
 man/man3/__zzip_parse_root_directory.3
 man/man3/__zzip_try_open.3
+man/man3/posix_write.3
 man/man3/zzip_close.3
 man/man3/zzip_closedir.3
 man/man3/zzip_compr_str.3

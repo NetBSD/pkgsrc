@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.46 2025/05/30 09:12:31 adam Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/27 07:53:55 adam Exp $
 
-DISTNAME=	zziplib-0.13.80
+DISTNAME=	zziplib-0.13.81
 CATEGORIES=	archivers
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gdraheim/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
