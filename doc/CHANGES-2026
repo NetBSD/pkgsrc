@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9338 2026/12/27 07:46:26 vins Exp $
+$NetBSD: CHANGES-2026,v 1.9339 2026/12/27 07:54:12 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13762,3 +13762,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/fast_float to 9.0.2 [adam 2026-12-27]
 	Updated archivers/bkcrack to 1.8.2 [adam 2026-12-27]
 	Updated security/keychain to 3.0.12 [vins 2026-12-27]
+	Updated devel/appstream to 1.2.4 [adam 2026-12-27]
+	Updated archivers/zziplib to 0.13.81 [adam 2026-12-27]
