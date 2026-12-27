@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.32 2026/07/16 19:04:02 wiz Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/27 11:14:11 wiz Exp $
 
-DISTNAME=		Email-MIME-ContentType-1.028
+DISTNAME=		Email-MIME-ContentType-1.029
 PKGNAME=		p5-${DISTNAME}
-PKGREVISION=		4
 CATEGORIES=		mail perl5
-MASTER_SITES=		${MASTER_SITE_PERL_CPAN:=Email/}
+MASTER_SITES=		${MASTER_SITE_PERL_CPAN:=../../authors/id/R/RJ/RJBS/}
 
 MAINTAINER=		pkgsrc-users@NetBSD.org
 HOMEPAGE=		https://metacpan.org/release/Email-MIME-ContentType
