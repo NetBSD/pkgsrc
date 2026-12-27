@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.30 2026/12/18 13:34:37 wiz Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/27 17:11:16 osa Exp $
 
-DISTNAME=	freenginx-1.31.5
+DISTNAME=	freenginx-1.31.7
 PKGNAME=	${DISTNAME:S/-/-devel-/1}
-PKGREVISION=	3
 CATEGORIES=	www
 MASTER_SITES=	https://freenginx.org/download/
 DISTFILES=	${DEFAULT_DISTFILES}
