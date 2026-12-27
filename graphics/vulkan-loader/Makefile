@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4 2026/10/02 21:19:56 kikadf Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/27 09:58:10 kikadf Exp $
 
 .include "../../graphics/vulkan-headers/Makefile.common"
 
@@ -35,6 +35,7 @@ PKGCONFIG_OVERRIDE+=	loader/vulkan.pc.in
 .include "../../sysutils/libpciaccess/buildlink3.mk"
 BUILDLINK_API_DEPENDS.vulkan-headers+=	vulkan-headers>=${SDK_VERSION}
 .include "../../graphics/vulkan-headers/buildlink3.mk"
+.include "../../mk/mesa.buildlink3.mk"
 .include "../../x11/libX11/buildlink3.mk"
 .include "../../x11/libxcb/buildlink3.mk"
 .include "../../x11/libXext/buildlink3.mk"

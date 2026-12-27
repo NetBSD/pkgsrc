@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.5 2026/10/02 21:19:56 kikadf Exp $
+$NetBSD: distinfo,v 1.6 2026/12/27 09:58:10 kikadf Exp $
 
-BLAKE2s (vulkan-loader-1.4.363.0.tar.gz) = bab49813eba5277429b5927381762c9022ceb905ad6ad53afe1ff3de00aebaeb
-SHA512 (vulkan-loader-1.4.363.0.tar.gz) = dc1884b0af24b94c974aa4526e3534625a187effe21088adfebeda94179ebe5ee789e7839765f20a1b1a460aa05a64bf1247310dc5649e61ba90dcb8647915b9
-Size (vulkan-loader-1.4.363.0.tar.gz) = 1866201 bytes
-SHA1 (patch-loader_loader__environment.c) = 13b7c1ec84f17c332faafaf5bfe7d75ca0ea79f6
+BLAKE2s (vulkan-loader-1.4.370.0.tar.gz) = 86e296e0d4722ef81c0a0c0ef55961c435fac43c76da170b8f672b5e1165a4bf
+SHA512 (vulkan-loader-1.4.370.0.tar.gz) = 9269ff01cb3cdb0a8db1794da55ca27906275bacb955b1164f5fe1ffe07ddc3e4286d820626fcda517673ec1cd8cff59b9c837ed85b16d5c4cc974d320113949
+Size (vulkan-loader-1.4.370.0.tar.gz) = 1864861 bytes
+SHA1 (patch-loader_loader__environment.c) = 87c379ec39c608f2d013b9c99de491f02f2f4ff6
