@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.97 2026/12/09 08:36:19 bsiegert Exp $
+# $NetBSD: Makefile,v 1.98 2026/12/27 07:14:35 adam Exp $
 
-DISTNAME=	lazygit-0.67.0
-PKGREVISION=	1
+DISTNAME=	lazygit-0.69.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jesseduffield/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -13,9 +12,6 @@ LICENSE=	mit
 
 INSTALLATION_DIRS+=	bin
 GO_BUILD_PATTERN=	.
-
-do-install:
-	${INSTALL_PROGRAM} ${WRKDIR}/.gopath/bin/lazygit ${DESTDIR}${PREFIX}/bin
 
 .include "go-modules.mk"
 
