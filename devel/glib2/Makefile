@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.323 2026/12/18 13:31:13 wiz Exp $
+# $NetBSD: Makefile,v 1.324 2026/12/27 07:01:47 adam Exp $
 
-PKGREVISION= 2
 .include "Makefile.common"
 
 CATEGORIES=	devel gnome
