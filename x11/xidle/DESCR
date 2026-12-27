@@ -1,7 +1,3 @@
-xidle uses the XScreenSaver(3) extension to receive inactivity events
-when a timeout is specified, running a specific program after the
-elapsed time.
-
-xidle also monitors the very corner of the given position for pointer
-activity and runs a program if the pointer sits there for more than the
-specified number of seconds.
+xidle(1) is a small X11 utility that runs a program when the mouse
+pointer enters a designated screen corner or when the X11 screen saver
+timeout expires.
