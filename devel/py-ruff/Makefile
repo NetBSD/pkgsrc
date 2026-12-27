@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.135 2026/12/10 18:59:07 adam Exp $
+# $NetBSD: Makefile,v 1.136 2026/12/27 11:51:11 wiz Exp $
 
-DISTNAME=	ruff-0.17.7
+DISTNAME=	ruff-0.17.8
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=r/ruff/}
