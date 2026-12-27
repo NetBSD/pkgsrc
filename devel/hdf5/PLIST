@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.34 2026/04/09 07:11:41 wiz Exp $
+@comment $NetBSD: PLIST,v 1.35 2026/12/27 07:37:27 adam Exp $
 bin/h5cc
 bin/h5clear
 bin/h5copy
@@ -7,8 +7,6 @@ bin/h5delete
 bin/h5diff
 bin/h5dump
 bin/h5format_convert
-bin/h5fuse
-${PLIST.hl}bin/h5hlcc
 bin/h5import
 bin/h5jam
 bin/h5ls
@@ -21,13 +19,7 @@ bin/h5repart
 bin/h5stat
 bin/h5unjam
 ${PLIST.hl}bin/h5watch
-bin/mirror_server
-bin/mirror_server_stop
 ${PLIST.mpi}bin/ph5diff
-cmake/hdf5-config-version.cmake
-cmake/hdf5-config.cmake
-cmake/hdf5-targets-noconfig.cmake
-cmake/hdf5-targets.cmake
 include/H5ACpublic.h
 include/H5Apublic.h
 include/H5Cpublic.h
@@ -52,7 +44,6 @@ include/H5FDmulti.h
 include/H5FDonion.h
 include/H5FDpublic.h
 include/H5FDros3.h
-include/H5FDs3comms.h
 include/H5FDsec2.h
 include/H5FDsplitter.h
 include/H5FDstdio.h
@@ -78,6 +69,7 @@ include/H5Rpublic.h
 include/H5Spublic.h
 ${PLIST.hl}include/H5TBpublic.h
 include/H5TSdevelop.h
+include/H5TSpublic.h
 include/H5Tdevelop.h
 include/H5Tpublic.h
 include/H5VLconnector.h
@@ -88,25 +80,35 @@ include/H5VLpublic.h
 include/H5Zdevelop.h
 include/H5Zpublic.h
 include/H5api_adpt.h
-include/H5encode.h
 include/H5overflow.h
 include/H5pubconf.h
 include/H5public.h
 include/H5version.h
 include/hdf5.h
 ${PLIST.hl}include/hdf5_hl.h
+lib/cmake/hdf5/Modules/FindZLIBNG.cmake
+lib/cmake/hdf5/Modules/Findlibaec.cmake
+lib/cmake/hdf5/hdf5-config-version.cmake
+lib/cmake/hdf5/hdf5-config.cmake
+lib/cmake/hdf5/hdf5-targets-release.cmake
+lib/cmake/hdf5/hdf5-targets.cmake
+lib/cmake/hdf5/hdf5_static-targets-release.cmake
+lib/cmake/hdf5/hdf5_static-targets.cmake
 lib/libhdf5.a
 lib/libhdf5.settings
 lib/libhdf5.so
-lib/libhdf5.so.310
-lib/libhdf5.so.310.5.1
+lib/libhdf5.so.320
+lib/libhdf5.so.320.3.1
 ${PLIST.hl}lib/libhdf5_hl.a
 ${PLIST.hl}lib/libhdf5_hl.so
-${PLIST.hl}lib/libhdf5_hl.so.310
-${PLIST.hl}lib/libhdf5_hl.so.310.0.6
+${PLIST.hl}lib/libhdf5_hl.so.320
+${PLIST.hl}lib/libhdf5_hl.so.320.0.5
 lib/libhdf5_tools.a
 lib/libhdf5_tools.so
-lib/libhdf5_tools.so.310
-lib/libhdf5_tools.so.310.0.6
+lib/libhdf5_tools.so.320
+lib/libhdf5_tools.so.320.0.5
 lib/pkgconfig/hdf5.pc
 ${PLIST.hl}lib/pkgconfig/hdf5_hl.pc
+share/LICENSE
+share/doc/HDF5/CHANGELOG.md
+share/doc/HDF5/USING_HDF5_CMake.md

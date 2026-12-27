@@ -1,20 +1,23 @@
-# $NetBSD: Makefile.common,v 1.30 2026/04/09 07:11:41 wiz Exp $
+# $NetBSD: Makefile.common,v 1.31 2026/12/27 07:37:27 adam Exp $
 # used by devel/hdf5/Makefile
 # used by devel/hdf5-c++/Makefile
 
-DISTNAME=	hdf5-1.14.6
+DISTNAME=	hdf5-2.3.1
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=HDFGroup/}
 # needed for hdf5-c++
 GITHUB_PROJECT=	hdf5
-GITHUB_TAG=	hdf5_${PKGVERSION_NOREV}
+GITHUB_RELEASE=	${PKGVERSION_NOREV}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.hdfgroup.org/HDF5/
 LICENSE=	original-bsd
 
-USE_TOOLS+=	bash:run pax tr
+USE_TOOLS+=	bash:run pax pkg-config tr
 TEST_TARGET=	test
+TEST_ENV+=	LD_LIBRARY_PATH=${WRKSRC}/${CMAKE_BUILD_DIR}/bin
+# For Darwin
+TEST_ENV+=	DYLD_LIBRARY_PATH=${WRKSRC}/${CMAKE_BUILD_DIR}/bin
 
 DISTINFO_FILE=	${.CURDIR}/../../devel/hdf5/distinfo
 PATCHDIR=	${.CURDIR}/../../devel/hdf5/patches
@@ -31,13 +34,5 @@ REPLACE_BASH+=			utils/subfiling_vfd/h5fuse.in
 # it appears that this file is informative only and is not actually
 # used by any installed tools
 CHECK_WRKREF_SKIP=	${PREFIX}/lib/libhdf5.settings
-
-#SUBST_CLASSES+=	unwrap
-#SUBST_STAGE.unwrap=	post-install
-#SUBST_SED.unwrap=	-e "s,${WRAPPER_BINDIR}/,,g"
-
-post-extract:
-	${CP} ${WRKSRC}/config/freebsd ${WRKSRC}/config/netbsd
-	${CP} ${WRKSRC}/config/freebsd ${WRKSRC}/config/netbsdelf
 
 .include "../../devel/cmake/build.mk"

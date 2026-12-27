@@ -1,8 +1,7 @@
-# $NetBSD: options.mk,v 1.15 2026/04/09 07:11:41 wiz Exp $
+# $NetBSD: options.mk,v 1.16 2026/12/27 07:37:27 adam Exp $
 
 PKG_OPTIONS_VAR=	PKG_OPTIONS.hdf5
-PKG_SUPPORTED_OPTIONS=	mpi szip threads hdf5-unsafe-threads
-PKG_SUGGESTED_OPTIONS=	szip
+PKG_SUPPORTED_OPTIONS=	mpi threads hdf5-unsafe-threads
 
 .include "../../mk/bsd.options.mk"
 
@@ -13,11 +12,6 @@ CMAKE_CONFIGURE_ARGS+=	-DHDF5_ENABLE_PARALLEL=ON
 .include "../../parallel/openmpi/buildlink3.mk"
 .else
 CMAKE_CONFIGURE_ARGS+=	-DHDF5_ENABLE_PARALLEL=OFF
-.endif
-
-.if !empty(PKG_OPTIONS:Mszip)
-CMAKE_CONFIGURE_ARGS+=	-DHDF5_ENABLE_SZIP_SUPPORT=ON
-.include "../../archivers/libaec/buildlink3.mk"
 .endif
 
 # Threadsafe API is incompatible with high-level and C++ APIs.
