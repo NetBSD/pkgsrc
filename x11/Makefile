@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1092 2026/11/24 11:09:39 nia Exp $
+# $NetBSD: Makefile,v 1.1093 2026/12/27 19:19:19 wiz Exp $
 #
 
 COMMENT=	Packages to support the X Window System
@@ -440,6 +440,7 @@ SUBDIR+=	worker2
 SUBDIR+=	wterm
 SUBDIR+=	wxGTK30
 SUBDIR+=	wxGTK32
+SUBDIR+=	wxGTK34
 SUBDIR+=	wxWindows-docs
 SUBDIR+=	x11perf
 SUBDIR+=	x11vnc
