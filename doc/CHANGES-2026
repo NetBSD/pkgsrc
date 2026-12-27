@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9380 2026/12/27 15:14:25 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9381 2026/12/27 15:15:24 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13809,3 +13809,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/chawan to 0.5.5 [drixter 2026-12-27]
 	Added net/td-system-tools version 3.0.2 [drixter 2026-12-27]
 	Updated devel/py-opentelemetry-api to 1.46.2 [wiz 2026-12-27]
+	Updated devel/py-opentelemetry-sdk to 1.46.2 [wiz 2026-12-27]
+	Updated devel/py-opentelemetry-semantic-conventions to 0.67b2 [wiz 2026-12-27]
+	Updated devel/py-opentelemetry-test-utils to 0.67b2 [wiz 2026-12-27]
