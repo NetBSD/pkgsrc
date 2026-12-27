@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9393 2026/12/27 18:09:10 kikadf Exp $
+$NetBSD: CHANGES-2026,v 1.9394 2026/12/27 18:35:39 vins Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13827,3 +13827,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-argcomplete to 3.9.3 [adam 2026-12-27]
 	Updated textproc/py-markdown to 3.11.5 [adam 2026-12-27]
 	Updated www/chromium to 159.0.8154.112 [kikadf 2026-12-27]
+	Updated x11/xidle to 0.1.1 [vins 2026-12-27]
