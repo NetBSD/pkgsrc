@@ -1,0 +1,7 @@
+$NetBSD: distinfo,v 1.1 2026/12/27 19:19:03 wiz Exp $
+
+BLAKE2s (wxWidgets-3.4.0.tar.bz2) = 72cc1e0afe003195bfeac75eccaba875bbebf821bff660670356688aaf0e127f
+SHA512 (wxWidgets-3.4.0.tar.bz2) = 84dd436e18938b35e855bbb21757252cc91d9c678f5fc83941bdbea61230995202819431b03d5f50718f95ac547ebe0ab7f0ae5b9529b3f054a01dd06da0c9ab
+Size (wxWidgets-3.4.0.tar.bz2) = 34162413 bytes
+SHA1 (patch-3rdparty_nanosvg_src_nanosvgrast.h) = 966ca8a68fbf504f5e081a6e2d9aed9bbe67e30a
+SHA1 (patch-configure) = 7d58c18e856d8829465ec7fd23e01f28dd727517

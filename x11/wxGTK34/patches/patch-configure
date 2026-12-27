@@ -1,0 +1,16 @@
+$NetBSD: patch-configure,v 1.1 2026/12/27 19:19:03 wiz Exp $
+
+Use standard sonames on SunOS.
+
+--- configure.orig	2026-12-11 18:38:36.000000000 +0000
++++ configure
+@@ -43350,7 +43350,8 @@ fi
+       *-*-solaris2* )
+         SONAME_FLAG="-h "
+         USE_SOVERSION=1
+-        USE_SOVERSOLARIS=1
++        USE_SOVERLINUX=1
++        USE_SOTWOSYMLINKS=1
+       ;;
+ 
+       *-*-darwin* )
