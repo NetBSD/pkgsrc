@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.27 2025/07/27 06:22:21 wiz Exp $
+$NetBSD: distinfo,v 1.28 2026/12/27 11:18:35 wiz Exp $
 
-BLAKE2s (Path-Tiny-0.150.tar.gz) = 9cc904a6169563d1058640bbd78d6ce03413b2bb2ea264defb8385156264252a
-SHA512 (Path-Tiny-0.150.tar.gz) = 638ff4bf9b2a13c68793be8201a5452392ce38408a9d561a2d58067b40e5d24d27912964972f3e49cb4a3bc829ff7a4a86b47bda6b884c6edae6a4381839dec2
-Size (Path-Tiny-0.150.tar.gz) = 105901 bytes
+BLAKE2s (Path-Tiny-0.152.tar.gz) = f9eef99e470858604d122822f2463bc2dc5e9344c8fd756c70385ced27db3ef0
+SHA512 (Path-Tiny-0.152.tar.gz) = e76338f03821084e1aab776c7dfaf8788643968427b8cd756bb872247a9c02286cfd0360c5718872cde140080462a633435001cd5fb4f7bfe9eba1a1072ead2b
+Size (Path-Tiny-0.152.tar.gz) = 106613 bytes
