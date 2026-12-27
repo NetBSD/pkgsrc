@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/11/22 18:59:20 wiz Exp $
+$NetBSD: distinfo,v 1.14 2026/12/27 15:59:14 wiz Exp $
 
-BLAKE2s (tree-sitter-php-0.25.2.tar.gz) = ec5327d9eecc154bbe0d244212e1837366502aa89b37bfa1cfe3df541cc14c9e
-SHA512 (tree-sitter-php-0.25.2.tar.gz) = 0db68fa388222227880567ca215fa2575b37b789dcee36ba3593ef2b9191b9aa5f6275fb5bfaef2e561ec4c36a85e5562cc84b0eb765679474cfe391ed780892
-Size (tree-sitter-php-0.25.2.tar.gz) = 782750 bytes
+BLAKE2s (tree-sitter-php-0.26.0.tar.gz) = a7ff1dd81eb3aabe0b75316903513089d3ef8d4e3b1a3dc4112a6cbff80ed22b
+SHA512 (tree-sitter-php-0.26.0.tar.gz) = 276d10ffa2f646fad26e2f6c2754b82df41724498be3cc59d3216a0ceb99b581e30386aa2f669bc95a3033edd0a7126223d99657dfe4f651d124c7a3ac0ca81c
+Size (tree-sitter-php-0.26.0.tar.gz) = 658036 bytes

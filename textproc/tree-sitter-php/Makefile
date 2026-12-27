@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2026/11/22 18:59:20 wiz Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/27 15:59:14 wiz Exp $
 
-DISTNAME=	tree-sitter-php-0.25.2
+DISTNAME=	tree-sitter-php-0.26.0
 CATEGORIES=	textproc devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tree-sitter/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
