@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.3 2026/05/01 10:11:05 fox Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/27 02:01:10 fox Exp $
 
-DISTNAME=	edit-2.0.0
+DISTNAME=	edit-2.1.0
 PKGNAME=	ms${DISTNAME}
 CATEGORIES=	editors
 MASTER_SITES=	${MASTER_SITE_GITHUB:=microsoft/}
