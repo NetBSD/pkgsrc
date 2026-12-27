@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9329 2026/12/27 07:14:54 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9330 2026/12/27 07:18:06 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13745,3 +13745,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/cmake-gui to 4.5.2 [adam 2026-12-27]
 	Updated devel/sccache to 0.23.0 [adam 2026-12-27]
 	Updated devel/lazygit to 0.69.0 [adam 2026-12-27]
+	Updated devel/pnpm to 12.31.0 [adam 2026-12-27]
+	Updated net/iperf3 to 3.22.2 [adam 2026-12-27]
