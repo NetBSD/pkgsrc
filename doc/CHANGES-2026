@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9339 2026/12/27 07:54:12 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9340 2026/12/27 08:37:39 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13764,3 +13764,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/keychain to 3.0.12 [vins 2026-12-27]
 	Updated devel/appstream to 1.2.4 [adam 2026-12-27]
 	Updated archivers/zziplib to 0.13.81 [adam 2026-12-27]
+	Updated emulators/qemu to 11.2.0 [adam 2026-12-27]
+	Updated sysutils/qemu-guest-agent to 11.2.0 [adam 2026-12-27]
