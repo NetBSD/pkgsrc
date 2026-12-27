@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9326 2026/12/27 07:03:14 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9327 2026/12/27 07:09:04 vins Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13738,3 +13738,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/glib2-introspection to 2.90.3 [adam 2026-12-27]
 	Updated devel/glib2-tools to 2.90.3 [adam 2026-12-27]
 	Updated devel/gdbus-codegen to 2.90.3 [adam 2026-12-27]
+	Updated sysutils/fastfetch to 2.73.1 [vins 2026-12-27]
