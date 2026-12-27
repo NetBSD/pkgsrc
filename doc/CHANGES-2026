@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9366 2026/12/27 11:18:42 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9367 2026/12/27 11:19:12 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13792,3 +13792,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/p5-Net to 3.19 [wiz 2026-12-27]
 	Updated devel/p5-PPI to 1.298 [wiz 2026-12-27]
 	Updated filesystems/p5-Path-Tiny to 0.152 [wiz 2026-12-27]
+	Updated time/p5-TimeDate to 2.40 [wiz 2026-12-27]
