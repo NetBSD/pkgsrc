@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.54 2026/12/18 13:32:57 wiz Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/27 02:44:10 nia Exp $
 
 DISTNAME=	jdk17u-${GITHUB_TAG:C/\+/-/}
 PKGNAME=	openjdk17-1.${GITHUB_TAG:C/\+/./:C/jdk-([.0-9]+).*/\1/}
@@ -29,8 +29,6 @@ TOOL_DEPENDS+=		mozilla-rootcerts>=1.0.20140820nb2:../../security/mozilla-rootce
 BUILDLINK_TRANSFORM+=		opt:-std=c99:-std=gnu99
 BUILDLINK_TRANSFORM+=		opt:-std=c++14:-std=gnu++14
 BUILDLINK_TRANSFORM+=		opt:-std=c++11:-std=gnu++11
-# For NetBSD
-BUILDLINK_TRANSFORM.NetBSD+=	rm:-ldl
 
 .include "../../mk/bsd.prefs.mk"
 
@@ -51,7 +49,10 @@ CONFIG_SUB_OVERRIDE+=	make/autoconf/build-aux/autoconf-config.sub
 CONFIG_GUESS_OVERRIDE+=	make/autoconf/build-aux/autoconf-config.guess
 USE_LANGUAGES=		c c++
 USE_CXX_FEATURES=	c++14
-USE_TOOLS+=		bash gmake pax pkg-config unzip:run zip:run autoconf automake
+USE_TOOLS+=		bash gmake pax pkg-config autoconf automake
+# Need zip/unzip as a host tool when cross-compiling _and_ as a runtime
+# dependency in the final JVM.
+USE_TOOLS+=		zip zip:run unzip unzip:run
 UNLIMIT_RESOURCES=	datasize stacksize virtualsize cputime
 
 BUILDLINK_PASSTHRU_DIRS+=	${ALT_BOOTDIR}
@@ -65,16 +66,16 @@ CONFIGURE_ARGS+=	--with-boot-jdk=${ALT_BOOTDIR}
 CONFIGURE_ARGS+=	--with-zlib=system
 CONFIGURE_ARGS+=	--with-giflib=bundled
 CONFIGURE_ARGS+=	--with-lcms=bundled
-CONFIGURE_ARGS+=	--with-cups-include=${BUILDLINK_PREFIX.libcups}/include
+CONFIGURE_ARGS+=	--with-cups-include=${BUILDLINK_DIR}/include
 CONFIGURE_ARGS+=	--with-freetype=system
-CONFIGURE_ARGS+=	--with-freetype-lib=${BUILDLINK_PREFIX.freetype2}/lib
-CONFIGURE_ARGS+=	--with-freetype-include=${BUILDLINK_PREFIX.freetype2}/include
+CONFIGURE_ARGS+=	--with-freetype-lib=${BUILDLINK_DIR}/lib
+CONFIGURE_ARGS+=	--with-freetype-include=${BUILDLINK_DIR}/include
 CONFIGURE_ARGS+=	--with-jobs=${MAKE_JOBS:U1}
 CONFIGURE_ARGS+=	--with-num-cores=${MAKE_JOBS:U1}
 CONFIGURE_ARGS+=	--disable-precompiled-headers
 CONFIGURE_ARGS+=	--disable-ccache
 CONFIGURE_ARGS+=	--disable-javac-server
-CONFIGURE_ARGS+=	--with-extra-ldflags="${COMPILER_RPATH_FLAG}${X11BASE}/lib"
+CONFIGURE_ARGS+=	--with-extra-ldflags="${COMPILER_RPATH_FLAG}${X11BASE}/lib ${LDFLAGS}"
 CONFIGURE_ARGS+=	--with-extra-cflags=${CFLAGS:Q}
 CONFIGURE_ARGS+=	--with-extra-cxxflags=${CXXFLAGS:Q}
 CONFIGURE_ARGS+=	--disable-warnings-as-errors
@@ -86,7 +87,7 @@ CONFIGURE_ARGS+=	USER=pkgsrc
 # Avoid build errors when JAVA_HOME and CLASSPATH are defined by user.
 MAKE_ENV+=	JAVA_HOME=
 MAKE_ENV+=	CLASSPATH=
-.if ${OPSYS} == "NetBSD" && ${OPSYS_VERSION} > 099980
+.if ${NATIVE_OPSYS} == "NetBSD" && ${NATIVE_OPSYS_VERSION} > 099980
 ALL_ENV+=	SED="sed -g"
 .endif
 
@@ -98,6 +99,20 @@ BUILDLINK_PASSTHRU_RPATHDIRS+=	${PREFIX}/java/${JAVA_NAME}/lib/server
 WRKSRC=				${WRKDIR}/${DISTNAME}
 
 .include "../../mk/compiler.mk"
+
+.if !empty(CROSS_DESTDIR)
+CONFIGURE_ARGS+=	--with-sysroot=${CROSS_DESTDIR:Q}
+CONFIGURE_ARGS+=	--with-toolchain-path=${TOOLDIR:Q}
+
+# Cross compiling, but also need a host toolchain in the build process.
+TOOL_DEPENDS+=		libffi-[0-9]*:../../devel/libffi
+
+# It is intentional to use CONFIGURE_ARGS instead of CONFIGURE_ENV here.
+CONFIGURE_ARGS+=	BUILD_CC="${NATIVE_CC} -I${TOOLBASE}/include -L${TOOLBASE}/lib ${COMPILER_RPATH_FLAG}${TOOLBASE}/lib"
+CONFIGURE_ARGS+=	BUILD_CXX="${NATIVE_CXX} -I${TOOLBASE}/include -L${TOOLBASE}/lib ${COMPILER_RPATH_FLAG}${TOOLBASE}/lib"
+CONFIGURE_ARGS+=	BUILD_AR="${NATIVE_AR}"
+CONFIGURE_ARGS+=	BUILD_STRIP="${NATIVE_STRIP}"
+.endif
 
 .if !empty(PKGSRC_COMPILER:Mclang)
 CONFIGURE_ARGS+=	--with-toolchain-type=clang
@@ -136,6 +151,17 @@ SUBST_FILES.fontpaths+=		src/java.desktop/unix/native/common/awt/fontpath.c
 SUBST_VARS.fontpaths=		PREFIX BUILDLINK_PREFIX.fontconfig
 
 .if ${OPSYS} == "NetBSD"
+SUBST_CLASSES+=			dl
+SUBST_STAGE.dl=			pre-configure
+SUBST_MESSAGE.dl=		Removing references to libdl
+SUBST_FILES.dl+=		make/modules/java.desktop/lib/Awt2dLibraries.gmk
+SUBST_FILES.dl+=		make/modules/jdk.incubator.foreign/Lib.gmk
+SUBST_FILES.dl+=		make/modules/jdk.jpackage/Lib.gmk
+SUBST_FILES.dl+=		make/test/JtregNativeHotspot.gmk
+SUBST_FILES.dl+=		make/test/JtregNativeJdk.gmk
+SUBST_FILES.dl+=		src/utils/hsdis/Makefile
+SUBST_SED.dl=			-e 's,-ldl,,g'
+
 # NetBSD's EVFILT_* EV_* are different from FreeBSD/OpenBSD's values.
 SUBST_CLASSES+=			kqueue
 SUBST_STAGE.kqueue=		pre-configure
@@ -153,7 +179,7 @@ PLIST.internal_vm_compiler=	yes
 PLIST.jvmci=			yes
 .endif
 
-.if ${OPSYS} == "NetBSD"
+.if ${NATIVE_OPSYS} == "NetBSD"
 TOOLS_PLATFORM.unzip=
 .endif
 
@@ -170,8 +196,9 @@ post-extract:
 pre-configure: ${WRKDIR}/cacerts.out
 
 ${WRKDIR}/cacerts.out:
+	# TODO: teach tools framework about mozilla-rootcerts
 	mkdir ${WRKDIR}/cacerts && cd ${WRKDIR}/cacerts && 		\
-		${PREFIX}/sbin/mozilla-rootcerts extract
+		${TOOLBASE}/sbin/mozilla-rootcerts extract
 	${_ULIMIT_CMD} for cert in ${WRKDIR}/cacerts/*.pem; do				\
 		${INFO_MSG} "Importing $$cert" &&			\
 		 ${SETENV} ${CONFIGURE_ENV} LC_ALL=C			\
