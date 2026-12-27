@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9384 2026/12/27 15:18:51 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9385 2026/12/27 16:01:53 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13815,3 +13815,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/libplist to 2.9.1 [wiz 2026-12-27]
 	Updated sysutils/fzf to 0.77.0 [wiz 2026-12-27]
 	Updated devel/ocaml-csexp to 1.6.0 [wiz 2026-12-27]
+	Updated textproc/tree-sitter-php to 0.26.0 [wiz 2026-12-27]
