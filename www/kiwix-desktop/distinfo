@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/01/12 21:43:52 wiz Exp $
+$NetBSD: distinfo,v 1.4 2026/12/27 10:17:42 wiz Exp $
 
-BLAKE2s (kiwix-desktop-2.5.1.tar.gz) = e0a2f1c333db94f3c9e7420af2789d9cfd04888da5d1229065e9c650f40845cb
-SHA512 (kiwix-desktop-2.5.1.tar.gz) = 36c16e01b6889a3c78ef73c449f1ba027c3aa53a07e2c84e53c760fe93d7080e96a0de1a6136861d5207842a4ca06f1a3ecbc740ae4307a7c8337f3123240c4d
-Size (kiwix-desktop-2.5.1.tar.gz) = 685967 bytes
+BLAKE2s (kiwix-desktop-2.6.0.tar.gz) = b088035f8b0ab11a0d36f7b15c85975690eb7c3a2c34691af9a29ebdc47ae152
+SHA512 (kiwix-desktop-2.6.0.tar.gz) = b7b24e0ebe7704e7d745821d95083abee5d8becec33c1b9c21384342b7041319b9e2d948c9fe5127cad7be79a8d59148284a4f8405db9b2cf12daa27f73af985
+Size (kiwix-desktop-2.6.0.tar.gz) = 725615 bytes

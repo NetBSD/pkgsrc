@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/12/18 13:34:37 wiz Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/27 10:17:42 wiz Exp $
 
-DISTNAME=	kiwix-desktop-2.5.1
-PKGREVISION=	9
+DISTNAME=	kiwix-desktop-2.6.0
 CATEGORIES=	www textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kiwix/}
 GITHUB_TAG=	${PKGVERSION_NOREV}
@@ -23,7 +22,7 @@ do-configure:
 .include "../../devel/qt6-qttools/buildlink3.mk"
 .include "../../graphics/hicolor-icon-theme/buildlink3.mk"
 .include "../../graphics/qt6-qtsvg/buildlink3.mk"
-.include "../../net/aria2/buildlink3.mk"
+.include "../../net/libtorrent-rasterbar/buildlink3.mk"
 .include "../../textproc/libzim/buildlink3.mk"
 .include "../../www/libkiwix/buildlink3.mk"
 .include "../../www/qt6-qtwebengine/buildlink3.mk"
