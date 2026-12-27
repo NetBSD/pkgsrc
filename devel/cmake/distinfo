@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.274 2026/11/20 06:33:58 adam Exp $
+$NetBSD: distinfo,v 1.275 2026/12/27 07:11:03 adam Exp $
 
-BLAKE2s (cmake-4.5.1.tar.gz) = 2fed57ca3e669adb14ff6c5bfac391e16edbf5faee42d6757a36a56dc4f26a7c
-SHA512 (cmake-4.5.1.tar.gz) = f1c1eeece7cad3ac92632460528a0d2fb53e3a4cc2c06dfabe9e237c5e337db637463a3418567f4b0a31278f7a65c3a5f0904e2e181a2b3477205444f59e6ee0
-Size (cmake-4.5.1.tar.gz) = 13897760 bytes
+BLAKE2s (cmake-4.5.2.tar.gz) = 0458da43670357e95259bbbfd548dc1ce5690410454dff39b8f1b8aa0c43b336
+SHA512 (cmake-4.5.2.tar.gz) = 8305c9aab06bf00316b94562b623a99dbd81180d001d471a9643c028600e1886128294a6a48f407b87b491a2ff04dfe4338dd3d040d816e5ee8921731947b078
+Size (cmake-4.5.2.tar.gz) = 13901766 bytes
 SHA1 (patch-Auxiliary_CMakeLists.txt) = 98a11bd91a09b344ccef2a7c6e883731ab345778
 SHA1 (patch-Modules_Compiler_GNU.cmake) = 745b3a5cd44b4a6eb2dc9452f78f9de3976f37b1
 SHA1 (patch-Modules_FindCurses.cmake) = 98cac805a6abafcfb8b61e441b50a1d6aec27ad0
