@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9340 2026/12/27 08:37:39 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9341 2026/12/27 09:38:56 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13766,3 +13766,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated archivers/zziplib to 0.13.81 [adam 2026-12-27]
 	Updated emulators/qemu to 11.2.0 [adam 2026-12-27]
 	Updated sysutils/qemu-guest-agent to 11.2.0 [adam 2026-12-27]
+	Updated shells/oh-my-posh to 33.6.1 [pin 2026-12-27]
