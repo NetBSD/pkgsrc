@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.53 2026/11/26 10:50:17 adam Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/27 17:49:38 adam Exp $
 
-DISTNAME=	markdown-3.11.4
+DISTNAME=	markdown-3.11.5
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=M/Markdown/}

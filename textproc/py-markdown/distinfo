@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.37 2026/11/26 10:50:17 adam Exp $
+$NetBSD: distinfo,v 1.38 2026/12/27 17:49:38 adam Exp $
 
-BLAKE2s (markdown-3.11.4.tar.gz) = e566501a3bb56d167a5aa283563587407c6060b788b2c26bcff6b8fd0e4063f1
-SHA512 (markdown-3.11.4.tar.gz) = 6542dc7bd4ed7379e8e3ec71e79d7c9af1495d0c34328f62044ea108b129fd528addb4e035d5837da59078a2ca432a149414e21d7400ede2070584b392c5ea42
-Size (markdown-3.11.4.tar.gz) = 505340 bytes
+BLAKE2s (markdown-3.11.5.tar.gz) = 294988ab4e584e8fcb0b7f4837ad0e320f5990cc98f31c271d2f1a3bb4e0fe80
+SHA512 (markdown-3.11.5.tar.gz) = 38ef18dad4ac8ff9eb0b2ada3915fb298efb45d0e54f46403f3aa814bfa1a92cd72b7054f9e23ebf454020ded04cede0766a9a10f5f00ca01b8e861bdecf3f1a
+Size (markdown-3.11.5.tar.gz) = 515751 bytes
