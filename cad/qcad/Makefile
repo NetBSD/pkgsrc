@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.143 2026/12/18 13:30:53 wiz Exp $
+# $NetBSD: Makefile,v 1.144 2026/12/27 23:51:22 gdt Exp $
 
 DISTNAME=		qcad-3.33.1.0
 PKGREVISION=		6
@@ -36,6 +36,8 @@ INSTALLATION_DIRS=	bin ${PKGMANDIR}/man1 share/applications \
 			share/icons/hicolor/64x64/apps \
 			lib/qcad/plugins/
 
+# The distfile contains files that arguably should not be installed.
+#  https://forum.qcad.org/t/qcad-3-33-1-0-sources-reference-external-files/12326
 do-install:
 	${INSTALL_PROGRAM} ${WRKSRC}/release/qcad \
 	    ${DESTDIR}${PREFIX}/bin
