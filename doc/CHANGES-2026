@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9327 2026/12/27 07:09:04 vins Exp $
+$NetBSD: CHANGES-2026,v 1.9328 2026/12/27 07:12:04 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13739,3 +13739,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/glib2-tools to 2.90.3 [adam 2026-12-27]
 	Updated devel/gdbus-codegen to 2.90.3 [adam 2026-12-27]
 	Updated sysutils/fastfetch to 2.73.1 [vins 2026-12-27]
+	Updated www/nghttp2 to 1.72.0 [adam 2026-12-27]
+	Updated www/nghttp2-tools to 1.72.0 [adam 2026-12-27]
+	Updated devel/cmake to 4.5.2 [adam 2026-12-27]
+	Updated devel/cmake-gui to 4.5.2 [adam 2026-12-27]
