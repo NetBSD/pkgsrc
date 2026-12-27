@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.12 2026/12/17 18:41:30 pin Exp $
+$NetBSD: distinfo,v 1.13 2026/12/27 09:40:45 pin Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -606,9 +606,9 @@ Size (webpki-roots-0.26.11.crate) = 15557 bytes
 BLAKE2s (webpki-roots-1.0.12.crate) = f9d3e280b8194a1f6cb950de9dd6f422336607ce3e1a608720c8bc54ee28dedd
 SHA512 (webpki-roots-1.0.12.crate) = ea0674bb657a0839be6c23b61b545a53ea4e41b01c30a7294bf4c8f8a094e22d124ec6c868c9b8e7b72c1f815f2d4f36c25f8758fa043d5a6d6232142b53645c
 Size (webpki-roots-1.0.12.crate) = 200391 bytes
-BLAKE2s (wikid-4.0.1.tar.gz) = 6cd6c15b2a73bbca49066216c2dff5d77264a9a4a392800b8edbe10b60f7fa0f
-SHA512 (wikid-4.0.1.tar.gz) = eb368faeea01f6f0039396130235917f58ffd8c2e87f199c7153a08c06ebbac1ca15e30c7992e2bcffcb28c2861c470e5cf8dab58ac6d429331895409da7cdc8
-Size (wikid-4.0.1.tar.gz) = 208968 bytes
+BLAKE2s (wikid-4.2.0.tar.gz) = b9654e6d40aae962bfb1de6a6760554cbf6014896fd3d00f36cf2556dcf88661
+SHA512 (wikid-4.2.0.tar.gz) = b65dfc785385404bffd646a5288110ee8e4ff934b21b9ae51c97289812818645717d03471e0cb84cb3c0fea6d058a4e541ec9d2872b7f34651be682863df70b3
+Size (wikid-4.2.0.tar.gz) = 233517 bytes
 BLAKE2s (winapi-0.3.9.crate) = 295083bd8c53c7decc4187da324a1284ad05cbccc9198d31facb6a42e34867ce
 SHA512 (winapi-0.3.9.crate) = ff8b7b78065f3d8999ec03c725a0460ebc059771bf071c7a3df3f0ecd733edf3b0a2450024d4e24e1aedddaecd9038ce1376c0d8bbf45132068cf45cf4a53a97
 Size (winapi-0.3.9.crate) = 1200382 bytes
