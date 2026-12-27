@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.385 2026/12/14 20:57:52 wiz Exp $
+# $NetBSD: Makefile,v 1.386 2026/12/27 02:03:09 nia Exp $
 #
 
 COMMENT=	Emulators for other machines and systems
@@ -188,6 +188,7 @@ SUBDIR+=	py-qemu.qmp
 SUBDIR+=	py-unicorn
 SUBDIR+=	qemu
 SUBDIR+=	qemu7
+SUBDIR+=	qemu10
 SUBDIR+=	quasi88
 SUBDIR+=	raine
 SUBDIR+=	realboy
