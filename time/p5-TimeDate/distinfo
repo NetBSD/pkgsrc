@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.17 2026/12/26 19:58:37 wiz Exp $
+$NetBSD: distinfo,v 1.18 2026/12/27 11:19:04 wiz Exp $
 
-BLAKE2s (TimeDate-2.39.tar.gz) = 9b1e7d3c2b6085064ee401e2700cc2f331837f25d821964e9e3fa5ccadf4ebe2
-SHA512 (TimeDate-2.39.tar.gz) = 37c2cb6401ac7583b6e8eadcaf09b6cbd329d5554b7e7682037c41627c6cb533be87089121fda502e607d29ffc16be5c520b4972ed83a37299f61686c7bd44a0
-Size (TimeDate-2.39.tar.gz) = 107993 bytes
+BLAKE2s (TimeDate-2.40.tar.gz) = a50796ad7ff927085a6ea290c9436ce61c9176aff51a30e4d1805daebc907e47
+SHA512 (TimeDate-2.40.tar.gz) = ca047e5fa5416a029b5fbdf466f9a70178f017db3862b4e1ecde4081403e592060e532004da420f8b5d9e9305222fa55a5b3a35789ec77ba49d021ec2302d170
+Size (TimeDate-2.40.tar.gz) = 110047 bytes
