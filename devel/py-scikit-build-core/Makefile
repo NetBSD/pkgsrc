@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.33 2026/12/27 11:24:54 wiz Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/27 15:07:29 wiz Exp $
 
 DISTNAME=	scikit_build_core-1.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
@@ -32,15 +32,21 @@ TEST_DEPENDS+=	${PYPKGPREFIX}-wheel>=0.40:../../devel/py-wheel
 # only needed for tests
 USE_LANGUAGES=	c c++
 
-# as of 1.2.1
-# 15 failed, 1290 passed, 91 skipped, 18 warnings
 .if make(test)
 ALLOW_NETWORK_ACCESS=	yes
 .endif
 
+# as of 1.2.1
+# 1304 passed, 92 skipped, 18 warnings
+
+# The test suite builds CMake projects in temporary directories. cwrappers
+# drop -I flags pointing outside of protected directories like ${WRKDIR},
+# which breaks those builds, so keep test files inside ${WRKDIR}.
+TEST_ENV+=		TMPDIR=${WRKDIR}/pytest-tmp
+pre-test:
+	${MKDIR} ${WRKDIR}/pytest-tmp
+
 PY_RENAME_BINARIES+=	scikit-build scikit-build-core
 
 .include "../../lang/python/wheel.mk"
-# only needed for testing, but this is not supported by buildlink3, so make it build dependency
-#.include "../../devel/py-pybind11/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"

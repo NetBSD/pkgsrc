@@ -1,5 +1,7 @@
-$NetBSD: distinfo,v 1.28 2026/12/27 11:24:54 wiz Exp $
+$NetBSD: distinfo,v 1.29 2026/12/27 15:07:29 wiz Exp $
 
 BLAKE2s (scikit_build_core-1.2.1.tar.gz) = 2cd514c502e783125a8673ab60df8641af45583992c9e77bd6ce637699207c8f
 SHA512 (scikit_build_core-1.2.1.tar.gz) = d04e31143f16429f665f40feac583c49b2b02223381dd81ed2d25d5be7d682a57111a1e5325d59f4256548ce3cb62413db43e1cb1420c4d4e34d9a293ad0790a
 Size (scikit_build_core-1.2.1.tar.gz) = 538508 bytes
+SHA1 (patch-tests_test_hatchling.py) = de5fda512d31dbf2f37f8418776a4247f684ea42
+SHA1 (patch-tests_test_pyproject_pep660.py) = 591da1928525f4d46ad3ba978b34c6b199281ad1
