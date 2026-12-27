@@ -1,0 +1,9 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/27 17:39:47 adam Exp $
+bin/hcxeiutool
+bin/hcxhash2cap
+bin/hcxhashtool
+bin/hcxpcapngtool
+bin/hcxpmktool
+bin/hcxpsktool
+bin/hcxwltool
+bin/wlancap2wpasec

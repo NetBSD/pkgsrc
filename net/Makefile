@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1689 2026/12/27 14:58:11 drixter Exp $
+# $NetBSD: Makefile,v 1.1690 2026/12/27 17:39:47 adam Exp $
 #
 
 COMMENT=	Networking tools
@@ -311,6 +311,7 @@ SUBDIR+=	jigdo
 SUBDIR+=	jumpgate
 SUBDIR+=	jwhois
 SUBDIR+=	k6
+SUBDIR+=	hcxtools
 SUBDIR+=	kdenetwork-filesharing
 SUBDIR+=	kdenetwork-strigi-analyzers
 SUBDIR+=	kdnssd

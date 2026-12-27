@@ -1,0 +1,9 @@
+$NetBSD: distinfo,v 1.1 2026/12/27 17:39:47 adam Exp $
+
+BLAKE2s (hcxtools-8.1.1.tar.gz) = ac5a99100dd97cd72e396f605895d8eadf0f92448106165ce0f837334008f4b6
+SHA512 (hcxtools-8.1.1.tar.gz) = 37773d0b4a0d94b8d669d889fe431cdc330e248c94cb28d103f5dfb184b40b2528abcd6e4d438ada58a2351a1236a62f830368bca05d4410552a0ce237cd4dfa
+Size (hcxtools-8.1.1.tar.gz) = 163825 bytes
+SHA1 (patch-hcxhashtool.c) = d09774868bcff99fd4cc96a5aabc1cb76fd919ca
+SHA1 (patch-hcxpcapngtool.c) = 609067528554b6f594f75cd7c761e33645e00630
+SHA1 (patch-hcxpmktool.c) = f2545e4c66325f9d6c3af43639845429dfc16a8a
+SHA1 (patch-include_hcxhashtool.h) = 8b1ac28cbdfcb1cd055d93825233000239fa860d

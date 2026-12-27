@@ -1,0 +1,4 @@
+The main purpose of hcxtools is to detect weak points within one's own WiFi
+network by analyzing the hashes. Therefore, the conversion of the dump file to
+WPA-PBKDF2-PMKID+EAPOL hash file allows the user to check if the WLAN-KEY or
+PMK was transmitted unencrypted.
