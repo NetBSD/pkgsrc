@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.15 2026/11/08 15:50:48 wiz Exp $
+$NetBSD: distinfo,v 1.16 2026/12/27 15:16:06 wiz Exp $
 
-BLAKE2s (libplist-2.8.1.tar.bz2) = b4c9c10428d27683d3d87a0e8f622bbe614c186e227fc4262fe59e80a2e57aff
-SHA512 (libplist-2.8.1.tar.bz2) = 5fac7f1a947b73053f41c6765e3225e822cf64a1defe73ffcadeec21c3af2b048de5a3981ccae44ef617932fe56778a470159d09b85ef0d196da160c70b2470f
-Size (libplist-2.8.1.tar.bz2) = 523602 bytes
+BLAKE2s (libplist-2.9.1.tar.bz2) = 5de10995993ef6c9eed4a22b227de5ccc86de81b5a7755efd63afa15f5d9ccb4
+SHA512 (libplist-2.9.1.tar.bz2) = 3eaff2fda7ef694c878a7bdcdbf4fd10b5340e5100f5874c98b92fa99152d21c6b1e3401ea06388174257f548c54620d849de973b26b97a8847a3637884109ae
+Size (libplist-2.9.1.tar.bz2) = 548348 bytes
