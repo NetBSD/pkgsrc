@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.33 2026/12/01 16:34:22 adam Exp $
+$NetBSD: distinfo,v 1.34 2026/12/27 11:59:22 adam Exp $
 
-BLAKE2s (libmikmod-3.3.17.tar.gz) = 3940842479765949d32a84e6c5eb825c291a27060bb53fd1d4dcdd811a0b3b2a
-SHA512 (libmikmod-3.3.17.tar.gz) = 2aea4a48c3a2db75b1be6e429eb6c9c406ea6dddd8ec6e6ea59a181dea337a0d8f3ea8729416dda7381f4bddbd58a7085e2f96e27b79d52fcc370d9441d11848
-Size (libmikmod-3.3.17.tar.gz) = 1317193 bytes
+BLAKE2s (libmikmod-3.3.18.tar.gz) = bc9f53374b4bcad7ec95ac7544fd8f78f203cf95221e8c17f62478ef969d4125
+SHA512 (libmikmod-3.3.18.tar.gz) = de55d039cd2c93dfbdac34558769c36b663baeb3eaa52486f2bbf6285df67b3bd3b5c5dac517dfd100ff7aff86bfe6beec734f30402735fb1420b0be99441008
+Size (libmikmod-3.3.18.tar.gz) = 1317223 bytes
 SHA1 (patch-ad) = 0ef9e921a60b3df30302168d913a7ade2b29b417

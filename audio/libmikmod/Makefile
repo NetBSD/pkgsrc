@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.91 2026/12/18 13:30:42 wiz Exp $
+# $NetBSD: Makefile,v 1.92 2026/12/27 11:59:22 adam Exp $
 
-DISTNAME=	libmikmod-3.3.17
-PKGREVISION=	2
+DISTNAME=	libmikmod-3.3.18
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=mikmod/}
 
