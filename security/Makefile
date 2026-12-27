@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1042 2026/12/13 23:03:10 leot Exp $
+# $NetBSD: Makefile,v 1.1043 2026/12/27 17:42:15 adam Exp $
 #
 
 COMMENT=	Security and cryptography tools and libraries
@@ -43,6 +43,7 @@ SUBDIR+=	avcheck
 SUBDIR+=	bcrypt
 SUBDIR+=	bearssl
 SUBDIR+=	beecrypt
+SUBDIR+=	bettercap
 SUBDIR+=	bitstir
 SUBDIR+=	botan1
 SUBDIR+=	botan2
