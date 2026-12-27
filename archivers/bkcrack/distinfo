@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/10/26 08:37:48 adam Exp $
+$NetBSD: distinfo,v 1.6 2026/12/27 07:44:29 adam Exp $
 
-BLAKE2s (bkcrack-1.8.1.tar.gz) = 1ee051057b8875c930c3463ee4e2bc156ece24e8a07e41e4159119911e55d9ae
-SHA512 (bkcrack-1.8.1.tar.gz) = 69e4646ff3c0ce23c7593c557f4e38640cf09ebcd756a13af1836db868d2ee8a7373663fa7a8bf95127870e06587e7340df6fc4e0fb89bd1cdd1a7d9bcf68c91
-Size (bkcrack-1.8.1.tar.gz) = 112701 bytes
+BLAKE2s (bkcrack-1.8.2.tar.gz) = c1db0c2967b6d8642f9ec1589eff998caeef0eea20d31d38bb42b8e478af7ea1
+SHA512 (bkcrack-1.8.2.tar.gz) = 6e73006471a30c0c168ee4c95f1182fcce90c0fc351041a4ceb166e087b6bc491d6f5c3d015781da7f94551658a31ff73f00affaa98b1e5b59f9110036697225
+Size (bkcrack-1.8.2.tar.gz) = 131348 bytes
