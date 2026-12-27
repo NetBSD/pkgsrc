@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/07/10 12:09:42 adam Exp $
+$NetBSD: distinfo,v 1.6 2026/12/27 07:28:52 adam Exp $
 
-BLAKE2s (discid-1.4.2.tar.gz) = d1124fa9ec921ea6793fd82eba7b48d1c736e03126b8d0f7c0ad4c15d5917f3b
-SHA512 (discid-1.4.2.tar.gz) = 0579fdf79e7e77322851ce23f0b3676276224ecb65a329dd4c0e6d858bf7c0ac18c58a2f853a115069aa0bb271686fd898937ebb7df0fe6c820c53a78d20fea7
-Size (discid-1.4.2.tar.gz) = 36763 bytes
+BLAKE2s (discid-1.5.0.tar.gz) = fe01dcfff0f3f8200edb2b649c2dc60352069cd17755335417213fd34140d6d4
+SHA512 (discid-1.5.0.tar.gz) = 91f7ce65ba9b473e7a31d4c079068a27571225f671937a7cc1c5147d313c2c3ea13206c064908b7f4dd1764c45a7eec4f3fb0be88d353d0ca6ad678789b2dc22
+Size (discid-1.5.0.tar.gz) = 34431 bytes

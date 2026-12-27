@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/07/10 12:09:42 adam Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/27 07:28:52 adam Exp $
 
-DISTNAME=	discid-1.4.2
+DISTNAME=	discid-1.5.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	audio python
 MASTER_SITES=	${MASTER_SITE_PYPI:=d/discid/}
@@ -10,8 +10,8 @@ HOMEPAGE=	https://python-discid.readthedocs.io/
 COMMENT=	Python binding of libdiscid
 LICENSE=	gnu-gpl-v3
 
-TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>=78:../../devel/py-setuptools
-DEPENDS+=	libdiscid-[0-9]*:../../audio/libdiscid
+TOOL_DEPENDS+=	${PYPKGPREFIX}-hatchling>=1.26:../../devel/py-hatchling
+DEPENDS+=	libdiscid>=0:../../audio/libdiscid
 
 USE_LANGUAGES=	# none
 
