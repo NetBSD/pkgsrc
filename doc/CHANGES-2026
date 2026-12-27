@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9377 2026/12/27 14:45:32 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9378 2026/12/27 14:49:55 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13806,3 +13806,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/R to 4.6.2 [mef 2026-12-27]
 	Updated security/adguardhome to 1.0.3 [adam 2026-12-27]
 	Updated net/nats-server to 2.15.4 [adam 2026-12-27]
+	Updated www/chawan to 0.5.5 [drixter 2026-12-27]
