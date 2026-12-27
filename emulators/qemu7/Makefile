@@ -1,14 +1,14 @@
-# $NetBSD: Makefile,v 1.21 2026/12/18 13:31:45 wiz Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/27 02:03:48 nia Exp $
 
 DISTNAME=	qemu-7.2.22
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	emulators
 MASTER_SITES=	https://download.qemu.org/
 EXTRACT_SUFX=	.tar.xz
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.qemu.org/
-COMMENT=	Machine emulator and virtualizer
+COMMENT=	Machine emulator and virtualizer (stable branch 7.2)
 LICENSE=	gnu-gpl-v2 AND gnu-lgpl-v2.1 AND mit AND modified-bsd
 
 TOOL_DEPENDS+=	ninja-build-[0-9]*:../../devel/ninja-build
