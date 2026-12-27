@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.8 2026/12/12 14:52:19 ktnb Exp $
+@comment $NetBSD: PLIST,v 1.9 2026/12/27 23:50:49 ktnb Exp $
 bin/slang
 bin/slangc
 bin/slangd
@@ -37,6 +37,7 @@ lib/slang-standard-module-${PKGVERSION}/slang/WaveMatrix.slang
 lib/slang-standard-module-${PKGVERSION}/slang/accelerate-vector-coopmat.slang
 lib/slang-standard-module-${PKGVERSION}/slang/activations.slang
 lib/slang-standard-module-${PKGVERSION}/slang/bindless-storage.slang
+lib/slang-standard-module-${PKGVERSION}/slang/collections.slang-module
 lib/slang-standard-module-${PKGVERSION}/slang/functional.slang-module
 lib/slang-standard-module-${PKGVERSION}/slang/hash-function.slang
 lib/slang-standard-module-${PKGVERSION}/slang/iactivation.slang
@@ -106,6 +107,7 @@ share/doc/slang/design/experimental.md
 share/doc/slang/design/interfaces.md
 share/doc/slang/design/ir-instruction-definition.md
 share/doc/slang/design/ir.md
+share/doc/slang/design/lexemes-and-tokens.md
 share/doc/slang/design/overview.md
 share/doc/slang/design/parsing.md
 share/doc/slang/design/semantic-checking.md
@@ -471,11 +473,11 @@ share/doc/slang/generated/tests/_meta/findings/resolved/cpu-get-string-hash-slan
 share/doc/slang/generated/tests/_meta/findings/resolved/generics-existentials-global-generic-param-constraint-sigsegv.yaml
 share/doc/slang/generated/tests/_meta/findings/resolved/ir-types-unorm-snorm-struct-field-sigsegv.yaml
 share/doc/slang/generated/tests/_meta/findings/resolved/metadata-unorm-structured-buffer-element-sigsegv.yaml
+share/doc/slang/generated/tests/_meta/findings/resolved/slangi-vm-matrix-mij-swizzle-working-set-oob.yaml
 share/doc/slang/generated/tests/_meta/findings/slangi-if-let-optional-parameter-binds-none.yaml
 share/doc/slang/generated/tests/_meta/findings/slangi-switch-in-function-vm-bytecode-crash.yaml
 share/doc/slang/generated/tests/_meta/findings/slangi-vm-get-string-hash-bytecode-unimplemented.yaml
 share/doc/slang/generated/tests/_meta/findings/slangi-vm-global-var-bytecode-unsupported.yaml
-share/doc/slang/generated/tests/_meta/findings/slangi-vm-matrix-mij-swizzle-working-set-oob.yaml
 share/doc/slang/generated/tests/_meta/findings/slangi-vm-narrow-int-return-not-sign-extended.yaml
 share/doc/slang/generated/tests/_meta/findings/slangi-vm-optional-none-arg-wrong-value.yaml
 share/doc/slang/generated/tests/_meta/findings/slangi-vm-swizzle-assign-bytecode-unimplemented.yaml
@@ -3302,7 +3304,7 @@ share/doc/slang/generated/tests/design/name-resolution/scopes/constraint-decl-no
 share/doc/slang/generated/tests/design/name-resolution/scopes/constraint-subject-assoctype-allowed.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/constraint-subject-this-rejected.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/deferred-body-resolves-at-declaration-site-scope.slang
-share/doc/slang/generated/tests/design/name-resolution/scopes/do-body-decl-without-block-leaks.slang
+share/doc/slang/generated/tests/design/name-resolution/scopes/do-body-decl-without-block-is-scoped.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/do-while-body-local-not-visible-outside.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/extension-body-reaches-extended-type-members.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/extension-method-callable-via-receiver.slang
@@ -3317,7 +3319,7 @@ share/doc/slang/generated/tests/design/name-resolution/scopes/function-scope-par
 share/doc/slang/generated/tests/design/name-resolution/scopes/generic-param-not-visible-in-sibling-decl.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/generic-param-visible-in-body.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/if-block-local-not-visible-outside.slang
-share/doc/slang/generated/tests/design/name-resolution/scopes/if-body-decl-without-block-leaks.slang
+share/doc/slang/generated/tests/design/name-resolution/scopes/if-body-decl-without-block-is-scoped.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/if-let-unwrapped-not-visible-after-if.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/if-let-unwrapped-visible-in-positive-branch.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/interface-constraint-keyword-form.slang
@@ -3347,7 +3349,7 @@ share/doc/slang/generated/tests/design/name-resolution/scopes/using-inside-names
 share/doc/slang/generated/tests/design/name-resolution/scopes/using-namespace-members-unqualified.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/using-non-namespace-rejected.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/using-reopened-namespace-members-unqualified.slang
-share/doc/slang/generated/tests/design/name-resolution/scopes/while-body-decl-without-block-leaks.slang
+share/doc/slang/generated/tests/design/name-resolution/scopes/while-body-decl-without-block-is-scoped.slang
 share/doc/slang/generated/tests/design/name-resolution/scopes/while-body-local-not-visible-outside.slang
 share/doc/slang/generated/tests/design/name-resolution/visibility/README.md
 share/doc/slang/generated/tests/design/name-resolution/visibility/_prompt.md
@@ -4414,8 +4416,8 @@ share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-on-immutable-st
 share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-on-runtime-bounded-index.slang
 share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-on-static-index-zero.slang
 share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-on-struct-per-field-runtime-bound.slang
-share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-pointer-element-left-unrewritten.slang
-share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-struct-with-pointer-field-unrewritten.slang
+share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-pointer-element-loads-through-uint64.slang
+share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-struct-with-pointer-field-gets-helper.slang
 share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-vector-with-cuda-vector-type.slang
 share/doc/slang/generated/tests/design/target-pipelines/cuda/ldg-vector-without-cuda-vector-type.slang
 share/doc/slang/generated/tests/design/target-pipelines/cuda/legalize-array-return-type.slang
