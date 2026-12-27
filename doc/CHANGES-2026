@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9371 2026/12/27 11:45:28 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9372 2026/12/27 11:51:24 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13798,3 +13798,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/libtorrent to 0.16.32 [adam 2026-12-27]
 	Updated net/rtorrent to 0.16.32 [adam 2026-12-27]
 	Updated multimedia/dav1d to 1.6.0 [wiz 2026-12-27]
+	Updated devel/py-ruff to 0.17.8 [wiz 2026-12-27]
