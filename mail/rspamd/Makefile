@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.156 2026/12/26 21:34:01 wiz Exp $
+# $NetBSD: Makefile,v 1.157 2026/12/27 09:07:54 wiz Exp $
 #
 # When updating this, run 'make cfgfiles'.
 
@@ -118,7 +118,8 @@ post-install:
 	${MV} ${DESTDIR}${PKG_SYSCONFDIR} ${DESTDIR}${PREFIX}/share/examples/rspamd
 
 # as of 4.3.4, after 'make install'
-# 2951 tests 2926 passed 11442 assertions 2 failed 0 errors 23 unassertive 0 pending
+# 2951 tests 2927 passed 11443 assertions 1 failed 0 errors 23 unassertive 0 pending
+# https://github.com/rspamd/rspamd/issues/6342
 
 TEST_ENV+=	LD_LIBRARY_PATH=${WRKSRC}/${CMAKE_BUILD_DIR}/src:${WRKSRC}/${CMAKE_BUILD_DIR}/contrib/replxx:${WRKSRC}/${CMAKE_BUILD_DIR}/contrib/aho-corasick:${WRKSRC}/${CMAKE_BUILD_DIR}/contrib/libev:${WRKSRC}/${CMAKE_BUILD_DIR}/contrib/kann
 
@@ -136,3 +137,4 @@ TEST_ENV+=	LD_LIBRARY_PATH=${WRKSRC}/${CMAKE_BUILD_DIR}/src:${WRKSRC}/${CMAKE_BU
 .include "../../sysutils/file/buildlink3.mk"
 .include "../../textproc/icu/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
+TEST_ENV+=	LC_ALL=en_US.UTF-8
