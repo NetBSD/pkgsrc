@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.2 2026/07/16 19:04:46 wiz Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/27 11:09:42 wiz Exp $
 
-DISTNAME=		Crypt-SysRandom-0.007
+DISTNAME=		Crypt-SysRandom-0.009
 PKGNAME=		p5-${DISTNAME}
-PKGREVISION=		1
 CATEGORIES=		security perl5
-MASTER_SITES=		${MASTER_SITE_PERL_CPAN:=Crypt/}
+MASTER_SITES=		${MASTER_SITE_PERL_CPAN:=../../authors/id/L/LE/LEONT/}
 
 MAINTAINER=		pkgsrc-users@NetBSD.org
 HOMEPAGE=		https://metacpan.org/pod/Crypt::SysRandom
