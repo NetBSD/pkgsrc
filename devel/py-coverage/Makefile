@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.106 2026/12/06 14:50:12 wiz Exp $
+# $NetBSD: Makefile,v 1.107 2026/12/27 19:44:55 adam Exp $
 
-DISTNAME=	coverage-7.18.0
+DISTNAME=	coverage-7.18.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=c/coverage/}

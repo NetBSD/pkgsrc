@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.91 2026/12/06 14:50:12 wiz Exp $
+$NetBSD: distinfo,v 1.92 2026/12/27 19:44:55 adam Exp $
 
-BLAKE2s (coverage-7.18.0.tar.gz) = c09d05b93a9f59db2a4b10c332e5b5a41b649d6e49e5133d12f9b7d70da13fe5
-SHA512 (coverage-7.18.0.tar.gz) = 690807494de1ca26fcaf6c77a5452bde014c03394d445fe8d0a3e1112333e873a229f01459b61c335351c6e6c7f9143297d10e8ee0f7425e12dfd9f0a0e44a48
-Size (coverage-7.18.0.tar.gz) = 1016051 bytes
-SHA1 (patch-pyproject.toml) = 1453450c45f9f6291c8edebe838cf2d4aa8189a4
+BLAKE2s (coverage-7.18.1.tar.gz) = c82544213e580fc3d717c27c3883b2dc36b15f811f577c28c982ded11bf635a1
+SHA512 (coverage-7.18.1.tar.gz) = c4a59f14ecb81d2d5ef9a888b35a772dd853650e149845e5b3e8c7b0750f6c7e1d4fc03918cedb7f80935d203af6c6651ad7c6abbcea9565872b46b034aff123
+Size (coverage-7.18.1.tar.gz) = 1015756 bytes
