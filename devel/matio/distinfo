@@ -1,7 +1,6 @@
-$NetBSD: distinfo,v 1.7 2023/08/31 14:13:42 adam Exp $
+$NetBSD: distinfo,v 1.8 2026/12/27 07:38:56 adam Exp $
 
-BLAKE2s (matio-1.5.23.tar.gz) = 1cc1e3035dd7e8243cd38b09c290dfcef32152eae0bee63ca9185625fd22a151
-SHA512 (matio-1.5.23.tar.gz) = e125278dcb25695affb7c576d0e2a86c0eff4225aa866b81536c9e4d7b2aea2c554f5389e96d534a8b559f5554b6cbecff4b44fe8915173cd64b2da6d1dc2629
-Size (matio-1.5.23.tar.gz) = 10115808 bytes
-SHA1 (patch-configure) = 884d581f2a03582553f352110130fba6cb5acc0d
+BLAKE2s (matio-1.5.30.tar.gz) = 20c66a50c86fcce1a197ab6ef79b69b8c922a885df2d6d126ca4bb9368aa519e
+SHA512 (matio-1.5.30.tar.gz) = 2d4481ca503e0ac17c445e08b1037f0885e5473ab214e85e234c380715b86d48639f306d788d248c714aaab996b5e79985faaeb7aa6a4de28d850d5039b6a534
+Size (matio-1.5.30.tar.gz) = 10185955 bytes
 SHA1 (patch-documentation_Makefile.in) = 0f31d828464a09d061e24482e432422f4e5003df
