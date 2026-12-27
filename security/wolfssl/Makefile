@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/12/23 05:32:31 fox Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/27 18:01:30 fox Exp $
 
 DISTNAME=	wolfssl-5.9.6
+PKGREVISION=	1
 CATEGORIES=	security
 MASTER_SITES=	https://www.wolfssl.com/
 EXTRACT_SUFX=	.zip
@@ -29,12 +30,25 @@ CONFIGURE_ARGS+=	--enable-static
 CONFIGURE_ARGS+=	--enable-tls13
 CONFIGURE_ARGS+=	--enable-tls13-draft18
 
+# The RNG fork handlers post their unnamed semaphores in the child.  On
+# NetBSD the child shares those with the parent, which breaks the RNG
+# locks in the parent after the first fork().
+CONFIGURE_ARGS.NetBSD+=	--disable-rng-autofork
+
 PKGCONFIG_OVERRIDE+=	support/wolfssl.pc.in
 
 USE_LIBTOOL=	yes
 
-# XXX: Mutex related test fails with error -9906 in NetBSD 7/8/9 but
-# this has been fixed in -current, libpthread in 9.99.46 
+# NetBSD's timeout(1) rejects signal names without the SIG prefix.
+SUBST_CLASSES+=		timeout
+SUBST_STAGE.timeout=	pre-configure
+SUBST_MESSAGE.timeout=	Fixing timeout(1) signal name in test scripts.
+SUBST_FILES.timeout=	scripts/*.test
+SUBST_SED.timeout=	-e 's,timeout -s KILL,timeout -s SIGKILL,g'
+
+# for testing
 TEST_TARGET=	check
+# as of 5.9.1
+# 5 pass, 2 skip
 
 .include "../../mk/bsd.pkg.mk"
