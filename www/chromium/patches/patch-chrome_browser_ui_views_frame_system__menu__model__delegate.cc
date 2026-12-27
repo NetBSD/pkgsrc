@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_views_frame_system__menu__model__delegate.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_frame_system__menu__model__delegate.cc,v 1.36 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/frame/system_menu_model_delegate.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/ui/views/frame/system_menu_model_delegate.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/ui/views/frame/system_menu_model_delegate.cc
 @@ -32,7 +32,7 @@
  #include "chromeos/ui/frame/desks/move_to_desks_menu_model.h"

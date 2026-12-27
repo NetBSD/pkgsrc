@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_net_profile__network__context__service__factory.cc,v 1.34 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_net_profile__network__context__service__factory.cc,v 1.35 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/net/profile_network_context_service_factory.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/net/profile_network_context_service_factory.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/net/profile_network_context_service_factory.cc
 @@ -29,7 +29,7 @@
  #include "chrome/browser/net/server_certificate_database_service_factory.h"  // nogncheck

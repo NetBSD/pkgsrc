@@ -1,10 +1,10 @@
-$NetBSD: patch-tools_gn_src_gn_args.cc,v 1.22 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-tools_gn_src_gn_args.cc,v 1.23 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- tools/gn/src/gn/args.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- tools/gn/src/gn/args.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ tools/gn/src/gn/args.cc
 @@ -389,7 +389,7 @@ const char* Args::GetHostCpu() {
      return kX86;

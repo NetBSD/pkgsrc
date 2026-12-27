@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_profiles_profile__impl.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_profiles_profile__impl.cc,v 1.36 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/profiles/profile_impl.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/profiles/profile_impl.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/profiles/profile_impl.cc
 @@ -274,7 +274,7 @@
  #include "chrome/browser/safe_browsing/safe_browsing_service.h"

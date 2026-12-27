@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_background_omnibox__everywhere_omnibox__everywhere__background__mode__manager.cc,v 1.7 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_background_omnibox__everywhere_omnibox__everywhere__background__mode__manager.cc,v 1.8 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/background/omnibox_everywhere/omnibox_everywhere_background_mode_manager.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/background/omnibox_everywhere/omnibox_everywhere_background_mode_manager.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/background/omnibox_everywhere/omnibox_everywhere_background_mode_manager.cc
 @@ -295,7 +295,7 @@ void OmniboxEverywhereBackgroundModeMana
  

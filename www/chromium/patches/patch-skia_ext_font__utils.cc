@@ -1,10 +1,10 @@
-$NetBSD: patch-skia_ext_font__utils.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-skia_ext_font__utils.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- skia/ext/font_utils.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- skia/ext/font_utils.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ skia/ext/font_utils.cc
 @@ -30,7 +30,7 @@
  #include "third_party/skia/include/ports/SkFontMgr_mac_ct.h"

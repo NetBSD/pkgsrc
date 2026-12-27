@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_base_dragdrop_os__exchange__data__provider__factory.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_base_dragdrop_os__exchange__data__provider__factory.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/base/dragdrop/os_exchange_data_provider_factory.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/base/dragdrop/os_exchange_data_provider_factory.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/base/dragdrop/os_exchange_data_provider_factory.cc
 @@ -7,7 +7,7 @@
  #include "base/notreached.h"

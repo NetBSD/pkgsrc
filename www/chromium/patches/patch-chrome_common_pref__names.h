@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_common_pref__names.h,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-chrome_common_pref__names.h,v 1.36 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/common/pref_names.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/common/pref_names.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/common/pref_names.h
 @@ -567,7 +567,7 @@ inline constexpr char kVoiceTypingHotkey
  inline constexpr char kAllowedDomainsForApps[] =
@@ -87,6 +87,15 @@ $NetBSD: patch-chrome_common_pref__names.h,v 1.35 2026/12/15 19:45:05 kikadf Exp
  // Defines administrator-set availability of Chrome for Testing.
  inline constexpr char kChromeForTestingAllowed[] = "chrome_for_testing.allowed";
  #endif
+@@ -2298,7 +2298,7 @@ inline constexpr char kNotifyWhenAppsKee
+ // Set to true if background mode is enabled on this browser.
+ inline constexpr char kBackgroundModeEnabled[] = "background_mode.enabled";
+ 
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+ // Set to true while the XDG Background portal has autostart enabled for the
+ // browser, so that a stale autostart entry can be removed on the next startup
+ // if there are no longer any background apps.
 @@ -2686,7 +2686,7 @@ inline constexpr char kScreenCaptureWith
  inline constexpr char kSandboxExternalProtocolBlocked[] =
      "profile.sandbox_external_protocol_blocked";

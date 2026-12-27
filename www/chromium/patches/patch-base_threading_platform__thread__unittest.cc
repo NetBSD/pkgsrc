@@ -1,12 +1,12 @@
-$NetBSD: patch-base_threading_platform__thread__unittest.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-base_threading_platform__thread__unittest.cc,v 1.36 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/threading/platform_thread_unittest.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- base/threading/platform_thread_unittest.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ base/threading/platform_thread_unittest.cc
-@@ -68,7 +68,7 @@ std::ostream& operator<<(std::ostream& o
+@@ -75,7 +75,7 @@ std::ostream& operator<<(std::ostream& o
  #include "base/time/time.h"
  #endif
  
@@ -15,7 +15,7 @@ $NetBSD: patch-base_threading_platform__thread__unittest.cc,v 1.35 2026/12/15 19
  #include <pthread.h>
  #include <sys/syscall.h>
  #include <sys/types.h>
-@@ -409,7 +409,7 @@ TEST(PlatformThreadTest,
+@@ -481,7 +481,7 @@ TEST(PlatformThreadTest,
  // and hardcodes what we know. Please inform scheduler-dev@chromium.org if this
  // proprerty changes for a given platform.
  TEST(PlatformThreadTest, CanChangeThreadType) {
@@ -24,7 +24,7 @@ $NetBSD: patch-base_threading_platform__thread__unittest.cc,v 1.35 2026/12/15 19
    // On Ubuntu, RLIMIT_NICE and RLIMIT_RTPRIO are 0 by default, so we won't be
    // able to increase priority to any level unless we are root (euid == 0).
    bool kCanIncreasePriority = false;
-@@ -657,12 +657,16 @@ INSTANTIATE_TEST_SUITE_P(
+@@ -729,12 +729,16 @@ INSTANTIATE_TEST_SUITE_P(
  
  #endif  // BUILDFLAG(IS_APPLE)
  

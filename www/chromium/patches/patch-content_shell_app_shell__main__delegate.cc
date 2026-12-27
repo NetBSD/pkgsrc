@@ -1,10 +1,10 @@
-$NetBSD: patch-content_shell_app_shell__main__delegate.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-content_shell_app_shell__main__delegate.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/shell/app/shell_main_delegate.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- content/shell/app/shell_main_delegate.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ content/shell/app/shell_main_delegate.cc
 @@ -305,7 +305,7 @@ void ShellMainDelegate::PreSandboxStartu
      // Reporting for sub-processes will be initialized in ZygoteForked.

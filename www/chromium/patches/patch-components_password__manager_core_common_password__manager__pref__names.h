@@ -1,10 +1,10 @@
-$NetBSD: patch-components_password__manager_core_common_password__manager__pref__names.h,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-components_password__manager_core_common_password__manager__pref__names.h,v 1.36 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/password_manager/core/common/password_manager_pref_names.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- components/password_manager/core/common/password_manager_pref_names.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ components/password_manager/core/common/password_manager_pref_names.h
 @@ -63,7 +63,7 @@ inline constexpr char kCredentialProvide
  #endif

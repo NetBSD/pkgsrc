@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_test__fonts_fontconfig_fontconfig__util__linux.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-third__party_test__fonts_fontconfig_fontconfig__util__linux.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/test_fonts/fontconfig/fontconfig_util_linux.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/test_fonts/fontconfig/fontconfig_util_linux.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/test_fonts/fontconfig/fontconfig_util_linux.cc
 @@ -2,6 +2,8 @@
  // Use of this source code is governed by a BSD-style license that can be

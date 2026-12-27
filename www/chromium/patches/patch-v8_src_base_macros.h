@@ -1,10 +1,10 @@
-$NetBSD: patch-v8_src_base_macros.h,v 1.17 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-v8_src_base_macros.h,v 1.18 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- v8/src/base/macros.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- v8/src/base/macros.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ v8/src/base/macros.h
 @@ -224,7 +224,7 @@ V8_INLINE constexpr Dest bit_cast(Source
  

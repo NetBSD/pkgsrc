@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_app_chrome__main__delegate.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_app_chrome__main__delegate.cc,v 1.36 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/app/chrome_main_delegate.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/app/chrome_main_delegate.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/app/chrome_main_delegate.cc
 @@ -95,7 +95,7 @@
  #include "ui/webui/buildflags.h"
@@ -15,7 +15,7 @@ $NetBSD: patch-chrome_app_chrome__main__delegate.cc,v 1.35 2026/12/15 19:45:04 k
  #include "components/webapps/isolated_web_apps/scheme.h"
  #endif
  
-@@ -163,16 +163,16 @@
+@@ -163,11 +163,11 @@
  #include "v8/include/v8.h"
  #endif
  
@@ -27,12 +27,6 @@ $NetBSD: patch-chrome_app_chrome__main__delegate.cc,v 1.35 2026/12/15 19:45:04 k
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
  #include "base/nix/scoped_xdg_activation_token_injector.h"
- #endif
- 
- #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_ANDROID) || \
--    BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
-+    BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_BSD)
- #include "components/crash/core/app/crashpad.h"
  #endif
  
 @@ -227,12 +227,12 @@

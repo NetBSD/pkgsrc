@@ -1,10 +1,10 @@
-$NetBSD: patch-components_signin_public_base_signin__switches.cc,v 1.34 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-components_signin_public_base_signin__switches.cc,v 1.35 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/signin/public/base/signin_switches.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- components/signin/public/base/signin_switches.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ components/signin/public/base/signin_switches.cc
 @@ -40,7 +40,7 @@ const char kForceFreFeatureShowcaseSteps
  #endif  // BUILDFLAG(ENABLE_DICE_SUPPORT)
@@ -121,7 +121,7 @@ $NetBSD: patch-components_signin_public_base_signin__switches.cc,v 1.34 2026/12/
  BASE_FEATURE(kFirstRunDesktopRevampSurvey, base::FEATURE_DISABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
-@@ -844,7 +844,7 @@ BASE_FEATURE(kOpenSystemAccountSettingsD
+@@ -852,7 +852,7 @@ BASE_FEATURE(kOpenSystemAccountSettingsD
               base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -130,7 +130,7 @@ $NetBSD: patch-components_signin_public_base_signin__switches.cc,v 1.34 2026/12/
  BASE_FEATURE(kPreFirstRunDesktopRefresh, base::FEATURE_DISABLED_BY_DEFAULT);
  bool IsPreFirstRunDesktopRefreshEnabled() {
    return base::FeatureList::IsEnabled(kFirstRunDesktopRefresh) &&
-@@ -854,17 +854,17 @@ bool IsPreFirstRunDesktopRefreshEnabled(
+@@ -862,17 +862,17 @@ bool IsPreFirstRunDesktopRefreshEnabled(
  }
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
@@ -151,7 +151,7 @@ $NetBSD: patch-components_signin_public_base_signin__switches.cc,v 1.34 2026/12/
  BASE_FEATURE(kProfileCreationDeclineSigninCTAExperiment,
               base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-@@ -919,7 +919,7 @@ BASE_FEATURE(kSigninInterceptGraphicUpda
+@@ -927,7 +927,7 @@ BASE_FEATURE(kSigninInterceptGraphicUpda
  BASE_FEATURE(kSigninLevelUpButton, base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -160,7 +160,7 @@ $NetBSD: patch-components_signin_public_base_signin__switches.cc,v 1.34 2026/12/
  BASE_FEATURE(kSignInPromoMaterialNextUI, base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
-@@ -986,7 +986,7 @@ BASE_FEATURE(kStableDeviceId, base::FEAT
+@@ -994,7 +994,7 @@ BASE_FEATURE(kStableDeviceId, base::FEAT
  BASE_FEATURE(kSupportAddSessionEmailPrefill, base::FEATURE_ENABLED_BY_DEFAULT);
  #endif
  

@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_agent__integration__configurator.cc,v 1.3 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-remoting_host_agent__integration__configurator.cc,v 1.4 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/agent_integration_configurator.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- remoting/host/agent_integration_configurator.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ remoting/host/agent_integration_configurator.cc
 @@ -16,7 +16,7 @@ AgentIntegrationConfigurator::AgentInteg
  

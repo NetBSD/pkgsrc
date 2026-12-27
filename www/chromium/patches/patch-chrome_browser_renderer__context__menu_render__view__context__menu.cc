@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_renderer__context__menu_render__view__context__menu.cc,v 1.27 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_renderer__context__menu_render__view__context__menu.cc,v 1.28 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/renderer_context_menu/render_view_context_menu.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/renderer_context_menu/render_view_context_menu.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/renderer_context_menu/render_view_context_menu.cc
 @@ -308,7 +308,7 @@
  #include "url/url_constants.h"

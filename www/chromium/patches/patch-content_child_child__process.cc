@@ -1,10 +1,10 @@
-$NetBSD: patch-content_child_child__process.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-content_child_child__process.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/child/child_process.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- content/child/child_process.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ content/child/child_process.cc
 @@ -37,7 +37,7 @@
  #include "content/common/android/cpu_time_metrics.h"

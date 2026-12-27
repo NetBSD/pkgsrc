@@ -1,10 +1,10 @@
-$NetBSD: patch-services_shape__detection_shape__detection__sandbox__hook.h,v 1.31 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-services_shape__detection_shape__detection__sandbox__hook.h,v 1.32 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/shape_detection/shape_detection_sandbox_hook.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- services/shape_detection/shape_detection_sandbox_hook.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ services/shape_detection/shape_detection_sandbox_hook.h
 @@ -5,7 +5,13 @@
  #ifndef SERVICES_SHAPE_DETECTION_SHAPE_DETECTION_SANDBOX_HOOK_H_

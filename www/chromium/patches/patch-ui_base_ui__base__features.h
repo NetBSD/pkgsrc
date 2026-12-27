@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_base_ui__base__features.h,v 1.21 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_base_ui__base__features.h,v 1.22 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/base/ui_base_features.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/base/ui_base_features.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/base/ui_base_features.h
 @@ -159,7 +159,7 @@ COMPONENT_EXPORT(UI_BASE_FEATURES)
  BASE_DECLARE_FEATURE(kWaylandExternalBeginFrameSource);

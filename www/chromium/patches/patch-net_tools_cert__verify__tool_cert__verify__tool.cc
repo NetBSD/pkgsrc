@@ -1,10 +1,10 @@
-$NetBSD: patch-net_tools_cert__verify__tool_cert__verify__tool.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-net_tools_cert__verify__tool_cert__verify__tool.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- net/tools/cert_verify_tool/cert_verify_tool.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- net/tools/cert_verify_tool/cert_verify_tool.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ net/tools/cert_verify_tool/cert_verify_tool.cc
 @@ -37,7 +37,7 @@
  #include "third_party/boringssl/src/pki/trust_store.h"

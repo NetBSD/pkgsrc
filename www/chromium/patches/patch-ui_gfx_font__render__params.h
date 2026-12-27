@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_gfx_font__render__params.h,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_gfx_font__render__params.h,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/gfx/font_render_params.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/gfx/font_render_params.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/gfx/font_render_params.h
 @@ -115,12 +115,12 @@ COMPONENT_EXPORT(GFX)
  FontRenderParams GetFontRenderParams(const FontRenderParamsQuery& query,

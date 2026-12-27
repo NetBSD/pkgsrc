@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_views_controls_prefix__selector.h,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_views_controls_prefix__selector.h,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/views/controls/prefix_selector.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/views/controls/prefix_selector.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/views/controls/prefix_selector.h
 @@ -91,7 +91,7 @@ class VIEWS_EXPORT PrefixSelector : publ
    ukm::SourceId GetClientSourceForMetrics() const override;

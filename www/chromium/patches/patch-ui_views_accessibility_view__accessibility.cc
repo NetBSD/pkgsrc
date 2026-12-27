@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_views_accessibility_view__accessibility.cc,v 1.34 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_views_accessibility_view__accessibility.cc,v 1.35 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/views/accessibility/view_accessibility.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/views/accessibility/view_accessibility.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/views/accessibility/view_accessibility.cc
 @@ -40,7 +40,7 @@
  #include "ui/views/accessibility/view_ax_platform_node_delegate_win.h"

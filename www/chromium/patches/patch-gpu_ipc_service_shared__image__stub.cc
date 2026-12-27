@@ -1,10 +1,10 @@
-$NetBSD: patch-gpu_ipc_service_shared__image__stub.cc,v 1.20 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-gpu_ipc_service_shared__image__stub.cc,v 1.21 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/ipc/service/shared_image_stub.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- gpu/ipc/service/shared_image_stub.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ gpu/ipc/service/shared_image_stub.cc
 @@ -90,7 +90,7 @@ SharedImageStub::SharedImageStub(GpuChan
        command_buffer_id_(

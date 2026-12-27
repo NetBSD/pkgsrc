@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_devtools-frontend_src_third__party_typescript_typescript.py,v 1.11 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-third__party_devtools-frontend_src_third__party_typescript_typescript.py,v 1.12 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/devtools-frontend/src/third_party/typescript/typescript.py.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/devtools-frontend/src/third_party/typescript/typescript.py.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/devtools-frontend/src/third_party/typescript/typescript.py
 @@ -18,6 +18,9 @@ def GetBinaryPath():
      relative = {

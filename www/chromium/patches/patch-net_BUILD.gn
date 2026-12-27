@@ -1,10 +1,10 @@
-$NetBSD: patch-net_BUILD.gn,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-net_BUILD.gn,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- net/BUILD.gn.orig	2026-12-02 00:03:02.000000000 +0000
+--- net/BUILD.gn.orig	2026-12-16 21:20:33.000000000 +0000
 +++ net/BUILD.gn
 @@ -104,7 +104,7 @@ net_configs = [
    "//build/config:precompiled_headers",
@@ -62,7 +62,7 @@ $NetBSD: patch-net_BUILD.gn,v 1.35 2026/12/15 19:45:06 kikadf Exp $
      sources += [
        "base/address_tracker_linux_test_util.cc",
        "base/address_tracker_linux_test_util.h",
-@@ -3337,7 +3350,7 @@ target(_test_target_type, "net_unittests
+@@ -3338,7 +3351,7 @@ target(_test_target_type, "net_unittests
      ]
    }
  
@@ -71,7 +71,7 @@ $NetBSD: patch-net_BUILD.gn,v 1.35 2026/12/15 19:45:06 kikadf Exp $
      sources += [
        "base/network_change_notifier_linux_unittest.cc",
        "proxy_resolution/linux/linux_system_proxy_resolution_service_unittest.cc",
-@@ -3345,7 +3358,7 @@ target(_test_target_type, "net_unittests
+@@ -3346,7 +3359,7 @@ target(_test_target_type, "net_unittests
      ]
    }
  
@@ -80,7 +80,7 @@ $NetBSD: patch-net_BUILD.gn,v 1.35 2026/12/15 19:45:06 kikadf Exp $
      sources += [
        "base/address_tracker_linux_unittest.cc",
        "base/network_interfaces_linux_unittest.cc",
-@@ -3491,6 +3504,10 @@ target(_test_target_type, "net_unittests
+@@ -3492,6 +3505,10 @@ target(_test_target_type, "net_unittests
      ]
    }
  
@@ -91,7 +91,7 @@ $NetBSD: patch-net_BUILD.gn,v 1.35 2026/12/15 19:45:06 kikadf Exp $
    if (enable_websockets) {
      sources += [
        "server/http_connection_unittest.cc",
-@@ -3549,7 +3566,7 @@ target(_test_target_type, "net_unittests
+@@ -3550,7 +3567,7 @@ target(_test_target_type, "net_unittests
    ]
    data_deps = [ "//testing/buildbot/filters:net_unittests_filters" ]
  
@@ -100,7 +100,7 @@ $NetBSD: patch-net_BUILD.gn,v 1.35 2026/12/15 19:45:06 kikadf Exp $
      sources += [ "tools/quic/quic_simple_server_test.cc" ]
    }
  
-@@ -3685,7 +3702,7 @@ target(_test_target_type, "net_unittests
+@@ -3686,7 +3703,7 @@ target(_test_target_type, "net_unittests
    }
  
    # Use getifaddrs() on POSIX platforms, except Linux.

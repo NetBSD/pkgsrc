@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_metrics_chrome__metrics__service__client.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_metrics_chrome__metrics__service__client.cc,v 1.36 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/metrics/chrome_metrics_service_client.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/metrics/chrome_metrics_service_client.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/metrics/chrome_metrics_service_client.cc
 @@ -214,7 +214,7 @@
  #include "chrome/browser/metrics/task_info_metrics_provider_mac.h"
@@ -84,7 +84,7 @@ $NetBSD: patch-chrome_browser_metrics_chrome__metrics__service__client.cc,v 1.35
    metrics_service_->RegisterMetricsProvider(
        metrics::CreateDesktopSessionMetricsProvider());
    metrics_service_->RegisterMetricsProvider(
-@@ -1302,7 +1304,7 @@ bool ChromeMetricsServiceClient::Registe
+@@ -1300,7 +1302,7 @@ bool ChromeMetricsServiceClient::Registe
    }
  #endif
  
@@ -93,7 +93,7 @@ $NetBSD: patch-chrome_browser_metrics_chrome__metrics__service__client.cc,v 1.35
    // This creates the DesktopProfileSessionDurationsServices if it didn't exist
    // already.
    metrics::DesktopProfileSessionDurationsServiceFactory::GetForBrowserContext(
-@@ -1747,7 +1749,7 @@ void ChromeMetricsServiceClient::CreateS
+@@ -1745,7 +1747,7 @@ void ChromeMetricsServiceClient::CreateS
    recorder =
        std::make_unique<metrics::structured::AshStructuredMetricsRecorder>(
            cros_system_profile_provider_.get());

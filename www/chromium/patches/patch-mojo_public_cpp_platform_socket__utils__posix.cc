@@ -1,10 +1,10 @@
-$NetBSD: patch-mojo_public_cpp_platform_socket__utils__posix.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-mojo_public_cpp_platform_socket__utils__posix.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- mojo/public/cpp/platform/socket_utils_posix.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- mojo/public/cpp/platform/socket_utils_posix.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ mojo/public/cpp/platform/socket_utils_posix.cc
 @@ -26,7 +26,7 @@ bool IsRecoverableError() {
  }

@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_views_tabs_dragging_tab__drag__controller.cc,v 1.34 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_tabs_dragging_tab__drag__controller.cc,v 1.35 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/tabs/dragging/tab_drag_controller.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/ui/views/tabs/dragging/tab_drag_controller.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/ui/views/tabs/dragging/tab_drag_controller.cc
 @@ -110,7 +110,7 @@
  #include "ui/wm/core/window_modality_controller.h"  // nogncheck
@@ -60,7 +60,7 @@ $NetBSD: patch-chrome_browser_ui_views_tabs_dragging_tab__drag__controller.cc,v 
    // `Browser::TabStripEmpty()` normally closes the window, which hides it
    // immediately. Since the close is deferred until the drag ends, hide the
    // window here so it doesn't linger on screen tabless for the rest of the
-@@ -1957,7 +1957,7 @@ TabDragController::DetachIntoNewBrowserA
+@@ -1960,7 +1960,7 @@ TabDragController::DetachIntoNewBrowserA
        current_state_ = DragState::kWaitingForWindowToShow;
        VisibilityWaiter waiter(dragged_widget);
  
@@ -69,7 +69,7 @@ $NetBSD: patch-chrome_browser_ui_views_tabs_dragging_tab__drag__controller.cc,v 
        // VisibilityWaiter runs a kNestableTasksAllowed loop while the user holds
        // the pointer button, before the move loop's own suppression scope is
        // established; suppress data drags for its duration as well.
-@@ -2634,7 +2634,7 @@ void TabDragController::CompleteDrag() {
+@@ -2637,7 +2637,7 @@ void TabDragController::CompleteDrag() {
      }
  
      // If source window was maximized - maximize the new window as well.
@@ -78,3 +78,12 @@ $NetBSD: patch-chrome_browser_ui_views_tabs_dragging_tab__drag__controller.cc,v 
      // Keeping maximized state breaks snap to Grid on Windows when dragging
      // tabs from maximized windows. TODO:(crbug.com/41321838) Explore doing this
      // for other desktop OS's. kMaximizedStateRetainedOnTabDrag in
+@@ -2845,7 +2845,7 @@ gfx::Size TabDragController::CalculateDr
+   }
+ 
+   if (source->GetWidget()->IsMaximized()) {
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+     // On Linux, window managers such as GNOME/Mutter auto-maximize newly mapped
+     // windows whose area exceeds 80% (MAX_UNMAXIMIZED_WINDOW_AREA) of the
+     // display's work area, and X11 may report the maximized work area as the

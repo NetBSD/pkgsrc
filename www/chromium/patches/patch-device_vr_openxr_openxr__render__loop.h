@@ -1,10 +1,10 @@
-$NetBSD: patch-device_vr_openxr_openxr__render__loop.h,v 1.9 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-device_vr_openxr_openxr__render__loop.h,v 1.10 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- device/vr/openxr/openxr_render_loop.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- device/vr/openxr/openxr_render_loop.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ device/vr/openxr/openxr_render_loop.h
 @@ -38,7 +38,7 @@
  #include "third_party/openxr/src/include/openxr/openxr.h"

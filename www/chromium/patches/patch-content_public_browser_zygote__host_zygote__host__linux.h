@@ -1,10 +1,10 @@
-$NetBSD: patch-content_public_browser_zygote__host_zygote__host__linux.h,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-content_public_browser_zygote__host_zygote__host__linux.h,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/public/browser/zygote_host/zygote_host_linux.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- content/public/browser/zygote_host/zygote_host_linux.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ content/public/browser/zygote_host/zygote_host_linux.h
 @@ -34,11 +34,13 @@ class ZygoteHost {
    // after the first render has been forked.

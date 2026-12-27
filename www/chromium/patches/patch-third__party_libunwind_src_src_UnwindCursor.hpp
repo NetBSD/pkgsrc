@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_libunwind_src_src_UnwindCursor.hpp,v 1.21 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-third__party_libunwind_src_src_UnwindCursor.hpp,v 1.22 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/libunwind/src/src/UnwindCursor.hpp.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/libunwind/src/src/UnwindCursor.hpp.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/libunwind/src/src/UnwindCursor.hpp
 @@ -125,6 +125,8 @@ extern "C" _Unwind_Reason_Code __libunwi
  

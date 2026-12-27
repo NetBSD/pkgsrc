@@ -1,10 +1,10 @@
-$NetBSD: patch-cc_raster_gpu__raster__buffer__provider.cc,v 1.3 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-cc_raster_gpu__raster__buffer__provider.cc,v 1.4 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- cc/raster/gpu_raster_buffer_provider.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- cc/raster/gpu_raster_buffer_provider.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ cc/raster/gpu_raster_buffer_provider.cc
 @@ -106,7 +106,7 @@ GpuRasterBufferProvider::GpuRasterBuffer
        pending_raster_queries_(pending_raster_queries),

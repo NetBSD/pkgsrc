@@ -1,10 +1,10 @@
-$NetBSD: patch-components_webauthn_core_browser_gpm__user__verification__policy.cc,v 1.22 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-components_webauthn_core_browser_gpm__user__verification__policy.cc,v 1.23 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/webauthn/core/browser/gpm_user_verification_policy.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- components/webauthn/core/browser/gpm_user_verification_policy.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ components/webauthn/core/browser/gpm_user_verification_policy.cc
 @@ -17,7 +17,7 @@ bool GpmWillDoUserVerification(device::U
      case device::UserVerificationRequirement::kPreferred:

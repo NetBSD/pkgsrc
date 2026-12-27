@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_webauthn_password__credential__ui__controller.cc,v 1.28 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-chrome_browser_webauthn_password__credential__ui__controller.cc,v 1.29 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/webauthn/password_credential_ui_controller.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/webauthn/password_credential_ui_controller.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/webauthn/password_credential_ui_controller.cc
 @@ -26,7 +26,7 @@ using content::WebContents;
  namespace {

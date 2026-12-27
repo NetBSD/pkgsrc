@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_send__tab__to__self_send__tab__to__self__sub__menu__model.cc,v 1.4 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_send__tab__to__self_send__tab__to__self__sub__menu__model.cc,v 1.5 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/send_tab_to_self/send_tab_to_self_sub_menu_model.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/ui/send_tab_to_self/send_tab_to_self_sub_menu_model.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/ui/send_tab_to_self/send_tab_to_self_sub_menu_model.cc
 @@ -142,7 +142,7 @@ bool ShouldShowSubmenu(ShareEntryPoint e
      case EntryPointDisplayReason::kOfferReauth:

@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_actions_chrome__action__id.h,v 1.35 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_actions_chrome__action__id.h,v 1.36 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/actions/chrome_action_id.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/ui/actions/chrome_action_id.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/ui/actions/chrome_action_id.h
 @@ -299,7 +299,7 @@
    E(kActionVisitDesktopOfLruUser4, IDC_VISIT_DESKTOP_OF_LRU_USER_4) \

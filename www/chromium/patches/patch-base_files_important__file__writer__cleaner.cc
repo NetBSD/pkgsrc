@@ -1,10 +1,10 @@
-$NetBSD: patch-base_files_important__file__writer__cleaner.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-base_files_important__file__writer__cleaner.cc,v 1.36 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/files/important_file_writer_cleaner.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- base/files/important_file_writer_cleaner.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ base/files/important_file_writer_cleaner.cc
 @@ -27,7 +27,8 @@ namespace base {
  namespace {

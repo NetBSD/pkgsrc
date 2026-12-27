@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_speech-dispatcher_src_speechd__types.h,v 1.3 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-third__party_speech-dispatcher_src_speechd__types.h,v 1.4 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/speech-dispatcher/src/speechd_types.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/speech-dispatcher/src/speechd_types.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/speech-dispatcher/src/speechd_types.h
 @@ -119,4 +119,139 @@ typedef struct {
  	SPDVoice voice;

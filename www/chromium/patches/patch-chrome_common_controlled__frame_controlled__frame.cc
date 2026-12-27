@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_common_controlled__frame_controlled__frame.cc,v 1.27 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-chrome_common_controlled__frame_controlled__frame.cc,v 1.28 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/common/controlled_frame/controlled_frame.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/common/controlled_frame/controlled_frame.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/common/controlled_frame/controlled_frame.cc
 @@ -18,7 +18,7 @@
  #include "third_party/blink/public/common/features.h"

@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_ozone_platform_headless_ozone__platform__headless.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_ozone_platform_headless_ozone__platform__headless.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/ozone/platform/headless/ozone_platform_headless.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/ozone/platform/headless/ozone_platform_headless.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/ozone/platform/headless/ozone_platform_headless.cc
 @@ -108,7 +108,7 @@ class OzonePlatformHeadlessImpl : public
    }

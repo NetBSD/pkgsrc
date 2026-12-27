@@ -1,10 +1,10 @@
-$NetBSD: patch-base_memory_reentrancy__guard.cc,v 1.3 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-base_memory_reentrancy__guard.cc,v 1.4 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/memory/reentrancy_guard.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- base/memory/reentrancy_guard.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ base/memory/reentrancy_guard.cc
 @@ -9,7 +9,7 @@
  

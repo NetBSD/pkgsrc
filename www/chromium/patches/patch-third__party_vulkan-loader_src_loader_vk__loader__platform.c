@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_vulkan-loader_src_loader_vk__loader__platform.c,v 1.3 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-third__party_vulkan-loader_src_loader_vk__loader__platform.c,v 1.4 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/vulkan-loader/src/loader/vk_loader_platform.c.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/vulkan-loader/src/loader/vk_loader_platform.c.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/vulkan-loader/src/loader/vk_loader_platform.c
 @@ -133,7 +133,29 @@ char* loader_platform_executable_path(co
  
@@ -15,14 +15,14 @@ $NetBSD: patch-third__party_vulkan-loader_src_loader_vk__loader__platform.c,v 1.
 +char *loader_platform_executable_path(const struct loader_instance *inst, bool *oom) {
 +    size_t size = 1024;
 +    char *buffer = loader_instance_heap_calloc(inst, size, VK_SYSTEM_ALLOCATION_SCOPE_COMMAND);
-+    if (NULL == buffer) {
++    if (NULL == buffer) { 
 +        *oom = true;
 +        return NULL;
 +    }
 +#if (OpenBSD >= 202610)
 +    char execpath[PATH_MAX];
 +    if (getexecpath(execpath, sizeof(execpath)) != 0) {
-+        return NULL;   
++        return NULL;
 +    }
 +    *buffer = execpath;
 +#else

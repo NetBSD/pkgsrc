@@ -1,10 +1,10 @@
-$NetBSD: patch-net_base_sockaddr__util__posix__unittest.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-net_base_sockaddr__util__posix__unittest.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- net/base/sockaddr_util_posix_unittest.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- net/base/sockaddr_util_posix_unittest.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ net/base/sockaddr_util_posix_unittest.cc
 @@ -77,7 +77,8 @@ TEST(FillUnixAddressTest, AbstractLinuxA
    SockaddrStorage storage;

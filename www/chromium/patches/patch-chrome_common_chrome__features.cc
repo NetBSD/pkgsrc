@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_common_chrome__features.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-chrome_common_chrome__features.cc,v 1.36 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/common/chrome_features.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/common/chrome_features.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/common/chrome_features.cc
 @@ -69,7 +69,7 @@ BASE_FEATURE(kKeychainKeyProviderUserDat
  #endif  // BUILDFLAG(IS_MAC)
@@ -24,7 +24,7 @@ $NetBSD: patch-chrome_common_chrome__features.cc,v 1.35 2026/12/15 19:45:05 kika
  // Controls whether Chrome Apps are supported. See https://crbug.com/40186761.
  // If the feature is disabled, Chrome Apps continue to work. If enabled, Chrome
  // Apps will not launch and will be marked in the UI as deprecated.
-@@ -1355,7 +1355,7 @@ BASE_FEATURE(kIsolatedWebAppUnmanagedIns
+@@ -1358,7 +1358,7 @@ BASE_FEATURE(kIsolatedWebAppUnmanagedIns
  BASE_FEATURE(kIsolatedWebAppBundleCache, base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
@@ -33,7 +33,7 @@ $NetBSD: patch-chrome_common_chrome__features.cc,v 1.35 2026/12/15 19:45:05 kika
  BASE_FEATURE(kLinuxLowMemoryMonitor, base::FEATURE_DISABLED_BY_DEFAULT);
  // Values taken from the low-memory-monitor documentation and also apply to the
  // portal API:
-@@ -1366,7 +1366,7 @@ constexpr base::FeatureParam<int> kLinux
+@@ -1369,7 +1369,7 @@ constexpr base::FeatureParam<int> kLinux
      &kLinuxLowMemoryMonitor, "critical_level", 255};
  #endif  // BUILDFLAG(IS_LINUX) && !BUILDFLAG(IS_CHROMEOS)
  

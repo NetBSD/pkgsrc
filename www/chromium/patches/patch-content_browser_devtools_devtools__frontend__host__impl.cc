@@ -1,10 +1,10 @@
-$NetBSD: patch-content_browser_devtools_devtools__frontend__host__impl.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-content_browser_devtools_devtools__frontend__host__impl.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/browser/devtools/devtools_frontend_host_impl.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- content/browser/devtools/devtools_frontend_host_impl.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ content/browser/devtools/devtools_frontend_host_impl.cc
 @@ -26,7 +26,7 @@
  #include "third_party/blink/public/common/associated_interfaces/associated_interface_provider.h"

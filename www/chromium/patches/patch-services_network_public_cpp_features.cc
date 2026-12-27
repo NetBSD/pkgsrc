@@ -1,10 +1,10 @@
-$NetBSD: patch-services_network_public_cpp_features.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-services_network_public_cpp_features.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/network/public/cpp/features.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- services/network/public/cpp/features.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ services/network/public/cpp/features.cc
 @@ -76,7 +76,7 @@ BASE_FEATURE(kSplitAuthCacheByNetworkIso
  // Enable usage of hardcoded DoH upgrade mapping for use in automatic mode.

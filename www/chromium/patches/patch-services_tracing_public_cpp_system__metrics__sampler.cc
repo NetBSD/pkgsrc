@@ -1,10 +1,10 @@
-$NetBSD: patch-services_tracing_public_cpp_system__metrics__sampler.cc,v 1.34 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-services_tracing_public_cpp_system__metrics__sampler.cc,v 1.35 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/tracing/public/cpp/system_metrics_sampler.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- services/tracing/public/cpp/system_metrics_sampler.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ services/tracing/public/cpp/system_metrics_sampler.cc
 @@ -177,8 +177,8 @@ void SystemMetricsSampler::ProcessSample
      TRACE_COUNTER(TRACE_DISABLED_BY_DEFAULT("system_metrics"),

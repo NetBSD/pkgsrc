@@ -1,10 +1,10 @@
-$NetBSD: patch-base_threading_platform__thread__bsd.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-base_threading_platform__thread__bsd.cc,v 1.36 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/threading/platform_thread_bsd.cc.orig	2026-12-15 15:39:47.556317438 +0000
+--- base/threading/platform_thread_bsd.cc.orig	2026-12-27 14:05:31.430704272 +0000
 +++ base/threading/platform_thread_bsd.cc
 @@ -0,0 +1,40 @@
 +// Copyright 2023 The Chromium Authors

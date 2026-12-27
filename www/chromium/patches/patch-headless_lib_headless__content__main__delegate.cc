@@ -1,10 +1,10 @@
-$NetBSD: patch-headless_lib_headless__content__main__delegate.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-headless_lib_headless__content__main__delegate.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- headless/lib/headless_content_main_delegate.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- headless/lib/headless_content_main_delegate.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ headless/lib/headless_content_main_delegate.cc
 @@ -405,7 +405,7 @@ void HeadlessContentMainDelegate::InitCr
    if (process_type != ::switches::kZygoteProcess) {

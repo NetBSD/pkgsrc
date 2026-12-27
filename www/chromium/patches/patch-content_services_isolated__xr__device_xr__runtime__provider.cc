@@ -1,10 +1,10 @@
-$NetBSD: patch-content_services_isolated__xr__device_xr__runtime__provider.cc,v 1.4 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-content_services_isolated__xr__device_xr__runtime__provider.cc,v 1.5 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/services/isolated_xr_device/xr_runtime_provider.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- content/services/isolated_xr_device/xr_runtime_provider.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ content/services/isolated_xr_device/xr_runtime_provider.cc
 @@ -21,7 +21,7 @@
  

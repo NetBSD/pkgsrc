@@ -1,10 +1,10 @@
-$NetBSD: patch-base_files_file__path__watcher__bsd.cc,v 1.35 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-base_files_file__path__watcher__bsd.cc,v 1.36 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/files/file_path_watcher_bsd.cc.orig	2026-12-15 15:39:47.545973763 +0000
+--- base/files/file_path_watcher_bsd.cc.orig	2026-12-27 14:05:31.417333388 +0000
 +++ base/files/file_path_watcher_bsd.cc
 @@ -0,0 +1,54 @@
 +// Copyright 2021 The Chromium Authors. All rights reserved.

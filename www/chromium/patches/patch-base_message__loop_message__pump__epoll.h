@@ -1,10 +1,10 @@
-$NetBSD: patch-base_message__loop_message__pump__epoll.h,v 1.33 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-base_message__loop_message__pump__epoll.h,v 1.34 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- base/message_loop/message_pump_epoll.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- base/message_loop/message_pump_epoll.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ base/message_loop/message_pump_epoll.h
 @@ -41,7 +41,11 @@ namespace base {
  // Caveat: Since both we and the kernel need to walk the list of all fds at

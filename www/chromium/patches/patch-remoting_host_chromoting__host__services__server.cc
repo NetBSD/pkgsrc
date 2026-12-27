@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_chromoting__host__services__server.cc,v 1.17 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-remoting_host_chromoting__host__services__server.cc,v 1.18 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/chromoting_host_services_server.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- remoting/host/chromoting_host_services_server.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ remoting/host/chromoting_host_services_server.cc
 @@ -17,7 +17,7 @@
  #include "remoting/host/mojo_caller_security_checker.h"

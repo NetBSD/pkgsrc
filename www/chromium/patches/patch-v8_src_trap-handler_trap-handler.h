@@ -1,10 +1,10 @@
-$NetBSD: patch-v8_src_trap-handler_trap-handler.h,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-v8_src_trap-handler_trap-handler.h,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- v8/src/trap-handler/trap-handler.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- v8/src/trap-handler/trap-handler.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ v8/src/trap-handler/trap-handler.h
 @@ -18,7 +18,7 @@ namespace v8::internal::trap_handler {
  // X64 on Linux, Windows, MacOS, FreeBSD.

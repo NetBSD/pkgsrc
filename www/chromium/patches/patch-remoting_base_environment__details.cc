@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_base_environment__details.cc,v 1.22 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-remoting_base_environment__details.cc,v 1.23 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/base/environment_details.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- remoting/base/environment_details.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ remoting/base/environment_details.cc
 @@ -9,7 +9,7 @@
  #include "build/build_config.h"

@@ -1,0 +1,17 @@
+$NetBSD: patch-chrome_app_settings__strings.grdp,v 1.16 2026/12/27 18:08:36 kikadf Exp $
+
+* Part of patchset to build chromium on NetBSD
+* Based on OpenBSD's chromium patches, and
+  pkgsrc's qt5-qtwebengine patches
+
+--- chrome/app/settings_strings.grdp.orig	2026-12-16 21:20:33.000000000 +0000
++++ chrome/app/settings_strings.grdp
+@@ -292,7 +292,7 @@
+     <message name="IDS_SETTINGS_RESET_TO_DEFAULT" desc="Name of the control which resets a browser setting back to the default value">
+       Reset to default
+     </message>
+-    <if expr="not is_linux">
++    <if expr="not is_posix">
+       <message name="IDS_SETTINGS_RESET_TO_DEFAULT_THEME" desc="Accessibility label of the button which resets the browser theme back to the default value">
+         Reset to default theme
+       </message>

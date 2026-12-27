@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_gl_gl__implementation.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_gl_gl__implementation.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/gl/gl_implementation.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/gl/gl_implementation.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/gl/gl_implementation.cc
 @@ -331,7 +331,7 @@ GetRequestedGLImplementationFromCommandL
      const base::CommandLine* command_line) {

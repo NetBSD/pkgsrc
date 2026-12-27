@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_base_x_x11__drag__context.h,v 1.17 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_base_x_x11__drag__context.h,v 1.18 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/base/x/x11_drag_context.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/base/x/x11_drag_context.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/base/x/x11_drag_context.h
 @@ -17,7 +17,7 @@
  #include "ui/gfx/x/event.h"

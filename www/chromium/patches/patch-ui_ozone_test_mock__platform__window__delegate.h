@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_ozone_test_mock__platform__window__delegate.h,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_ozone_test_mock__platform__window__delegate.h,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/ozone/test/mock_platform_window_delegate.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/ozone/test/mock_platform_window_delegate.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/ozone/test/mock_platform_window_delegate.h
 @@ -35,7 +35,7 @@ class MockPlatformWindowDelegate : publi
    MOCK_METHOD2(OnWindowStateChanged,

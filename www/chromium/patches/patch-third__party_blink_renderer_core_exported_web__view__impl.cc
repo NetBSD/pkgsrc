@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_blink_renderer_core_exported_web__view__impl.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-third__party_blink_renderer_core_exported_web__view__impl.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/blink/renderer/core/exported/web_view_impl.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/blink/renderer/core/exported/web_view_impl.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/blink/renderer/core/exported/web_view_impl.cc
 @@ -200,7 +200,7 @@
  #include "ui/gfx/geometry/skia_conversions.h"
@@ -33,6 +33,15 @@ $NetBSD: patch-third__party_blink_renderer_core_exported_web__view__impl.cc,v 1.
  void UpdateUseOverlayScrollbar(bool use_overlay_scrollbar) {
    ui::NativeTheme::GetInstanceForWeb()->set_use_overlay_scrollbar(
        use_overlay_scrollbar);
+@@ -1997,7 +1997,7 @@ void WebView::ApplyWebPreferences(const 
+ 
+ #if BUILDFLAG(IS_WIN)
+   RuntimeEnabledFeatures::SetMiddleClickAutoscrollEnabled(true);
+-#elif BUILDFLAG(IS_LINUX)
++#elif BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+   if (base::FeatureList::IsEnabled(features::kMiddleClickAutoscroll)) {
+     RuntimeEnabledFeatures::SetMiddleClickAutoscrollEnabled(true);
+   }
 @@ -3781,7 +3781,7 @@ void WebViewImpl::UpdateFontRenderingFro
        gfx::FontRenderParams::SUBPIXEL_RENDERING_NONE);
    WebFontRenderStyle::SetSubpixelPositioning(

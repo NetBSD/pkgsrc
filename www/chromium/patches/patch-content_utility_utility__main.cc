@@ -1,10 +1,10 @@
-$NetBSD: patch-content_utility_utility__main.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-content_utility_utility__main.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/utility/utility_main.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- content/utility/utility_main.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ content/utility/utility_main.cc
 @@ -45,22 +45,31 @@
  #include "services/tracing/public/cpp/trace_startup.h"
@@ -66,7 +66,14 @@ $NetBSD: patch-content_utility_utility__main.cc,v 1.35 2026/12/15 19:45:05 kikad
  std::vector<std::string> GetNetworkContextsParentDirectories() {
    base::MemoryMappedFile::Region region;
    base::ScopedFD read_pipe_fd = base::FileDescriptorStore::GetInstance().TakeFD(
-@@ -307,7 +316,7 @@ int UtilityMain(MainFunctionParams param
+@@ -301,13 +310,13 @@ int UtilityMain(MainFunctionParams param
+   // so the broker process can be safely forked before driver warming spawns
+   // threads. Any threads spawned by `PreSandboxInit()` are then covered by
+   // Seccomp-BPF via TSYNC.
+-#if !BUILDFLAG(IS_LINUX) && !BUILDFLAG(IS_CHROMEOS)
++#if !BUILDFLAG(IS_LINUX) && !BUILDFLAG(IS_CHROMEOS) && !BUILDFLAG(IS_BSD)
+   if (utility_sub_type == on_device_model::mojom::OnDeviceModelService::Name_) {
+     CHECK(on_device_model::PreSandboxInit());
    }
  #endif
  
@@ -86,7 +93,7 @@ $NetBSD: patch-content_utility_utility__main.cc,v 1.35 2026/12/15 19:45:05 kikad
  
    // Initializes the sandbox before any threads are created.
    // TODO(jorgelo): move this after GTK initialization when we enable a strict
-@@ -360,13 +372,13 @@ int UtilityMain(MainFunctionParams param
+@@ -363,13 +375,13 @@ int UtilityMain(MainFunctionParams param
                           parameters.command_line->GetSwitchValuePath(
                               speech::GetSodaBinaryPathSwitch()));
        break;
@@ -102,7 +109,7 @@ $NetBSD: patch-content_utility_utility__main.cc,v 1.35 2026/12/15 19:45:05 kikad
      case sandbox::mojom::Sandbox::kOnDeviceTranslation:
        pre_sandbox_hook = base::BindOnce(
            &on_device_translation::OnDeviceTranslationSandboxHook);
-@@ -383,7 +395,7 @@ int UtilityMain(MainFunctionParams param
+@@ -386,7 +398,7 @@ int UtilityMain(MainFunctionParams param
  #else
        NOTREACHED();
  #endif
@@ -111,7 +118,7 @@ $NetBSD: patch-content_utility_utility__main.cc,v 1.35 2026/12/15 19:45:05 kikad
      case sandbox::mojom::Sandbox::kShapeDetection:
        pre_sandbox_hook =
            base::BindOnce(&shape_detection::ShapeDetectionPreSandboxHook);
-@@ -412,11 +424,17 @@ int UtilityMain(MainFunctionParams param
+@@ -415,11 +427,17 @@ int UtilityMain(MainFunctionParams param
      default:
        break;
    }

@@ -1,10 +1,10 @@
-$NetBSD: patch-services_device_usb_usb__service.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-services_device_usb_usb__service.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/usb/usb_service.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- services/device/usb/usb_service.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ services/device/usb/usb_service.cc
 @@ -19,12 +19,16 @@
  

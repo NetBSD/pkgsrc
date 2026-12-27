@@ -1,10 +1,10 @@
-$NetBSD: patch-net_websockets_websocket__basic__stream__adapters__test.cc,v 1.34 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-net_websockets_websocket__basic__stream__adapters__test.cc,v 1.35 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- net/websockets/websocket_basic_stream_adapters_test.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- net/websockets/websocket_basic_stream_adapters_test.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ net/websockets/websocket_basic_stream_adapters_test.cc
 @@ -1158,10 +1158,10 @@ TEST_F(WebSocketSpdyStreamAdapterTest,
         OnCloseOkShouldBeTranslatedToConnectionClose) {

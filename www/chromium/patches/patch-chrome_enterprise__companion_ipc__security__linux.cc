@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_enterprise__companion_ipc__security__linux.cc,v 1.24 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-chrome_enterprise__companion_ipc__security__linux.cc,v 1.25 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/enterprise_companion/ipc_security_linux.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/enterprise_companion/ipc_security_linux.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/enterprise_companion/ipc_security_linux.cc
 @@ -15,7 +15,11 @@ namespace enterprise_companion {
  IpcTrustDecider CreateIpcTrustDecider() {

@@ -1,10 +1,10 @@
-$NetBSD: patch-gpu_ipc_client_client__shared__image__interface.cc,v 1.3 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-gpu_ipc_client_client__shared__image__interface.cc,v 1.4 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/ipc/client/client_shared_image_interface.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- gpu/ipc/client/client_shared_image_interface.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ gpu/ipc/client/client_shared_image_interface.cc
 @@ -168,7 +168,7 @@ scoped_refptr<ClientSharedImage> ClientS
    CHECK(!si_info.format.PrefersExternalSampler()) << si_info.format.ToString();

@@ -1,10 +1,10 @@
-$NetBSD: patch-content_app_initialize__mojo__core.cc,v 1.7 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-content_app_initialize__mojo__core.cc,v 1.8 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- content/app/initialize_mojo_core.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- content/app/initialize_mojo_core.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ content/app/initialize_mojo_core.cc
 @@ -48,7 +48,7 @@ void InitializeMojoCore() {
      config.force_direct_shared_memory_allocation = true;

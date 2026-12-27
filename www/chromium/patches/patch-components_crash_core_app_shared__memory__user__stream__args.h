@@ -1,10 +1,10 @@
-$NetBSD: patch-components_crash_core_app_shared__memory__user__stream__args.h,v 1.5 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-components_crash_core_app_shared__memory__user__stream__args.h,v 1.6 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/crash/core/app/shared_memory_user_stream_args.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- components/crash/core/app/shared_memory_user_stream_args.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ components/crash/core/app/shared_memory_user_stream_args.h
 @@ -15,7 +15,7 @@
  #include "build/build_config.h"

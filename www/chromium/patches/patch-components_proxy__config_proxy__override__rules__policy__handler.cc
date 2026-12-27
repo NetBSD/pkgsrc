@@ -1,10 +1,10 @@
-$NetBSD: patch-components_proxy__config_proxy__override__rules__policy__handler.cc,v 1.21 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-components_proxy__config_proxy__override__rules__policy__handler.cc,v 1.22 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/proxy_config/proxy_override_rules_policy_handler.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- components/proxy_config/proxy_override_rules_policy_handler.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ components/proxy_config/proxy_override_rules_policy_handler.cc
 @@ -45,7 +45,7 @@ bool ProxyOverrideRulesPolicyHandler::Ch
      const policy::PolicyMap& policies,

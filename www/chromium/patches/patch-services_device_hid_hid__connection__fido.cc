@@ -1,10 +1,10 @@
-$NetBSD: patch-services_device_hid_hid__connection__fido.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-services_device_hid_hid__connection__fido.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- services/device/hid/hid_connection_fido.cc.orig	2026-12-15 15:39:49.893894060 +0000
+--- services/device/hid/hid_connection_fido.cc.orig	2026-12-27 14:05:32.150980706 +0000
 +++ services/device/hid/hid_connection_fido.cc
 @@ -0,0 +1,216 @@
 +// Copyright 2014 The Chromium Authors

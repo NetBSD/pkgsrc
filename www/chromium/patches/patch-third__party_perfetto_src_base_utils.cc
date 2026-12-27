@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_perfetto_src_base_utils.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-third__party_perfetto_src_base_utils.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/perfetto/src/base/utils.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/perfetto/src/base/utils.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/perfetto/src/base/utils.cc
 @@ -43,11 +43,16 @@
  #include <mach/vm_page_size.h>

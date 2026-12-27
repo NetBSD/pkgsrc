@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_toolbar_app__menu__icon__controller.cc,v 1.15 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_toolbar_app__menu__icon__controller.cc,v 1.16 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/toolbar/app_menu_icon_controller.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/ui/toolbar/app_menu_icon_controller.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/ui/toolbar/app_menu_icon_controller.cc
 @@ -22,7 +22,7 @@
  #include "ui/gfx/paint_vector_icon.h"

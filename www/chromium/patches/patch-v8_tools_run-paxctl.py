@@ -1,10 +1,10 @@
-$NetBSD: patch-v8_tools_run-paxctl.py,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-v8_tools_run-paxctl.py,v 1.36 2026/12/27 18:08:40 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- v8/tools/run-paxctl.py.orig	2026-12-15 15:39:50.076755515 +0000
+--- v8/tools/run-paxctl.py.orig	2026-12-27 14:05:33.859104425 +0000
 +++ v8/tools/run-paxctl.py
 @@ -0,0 +1,16 @@
 +#!@PYTHONBIN@

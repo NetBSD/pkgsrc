@@ -1,10 +1,10 @@
-$NetBSD: patch-components_variations_service_variations__service.cc,v 1.35 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-components_variations_service_variations__service.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/variations/service/variations_service.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- components/variations/service/variations_service.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ components/variations/service/variations_service.cc
 @@ -166,7 +166,7 @@ std::string GetPlatformString() {
                                                    : "android";

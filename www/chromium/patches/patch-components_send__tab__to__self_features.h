@@ -1,10 +1,10 @@
-$NetBSD: patch-components_send__tab__to__self_features.h,v 1.5 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-components_send__tab__to__self_features.h,v 1.6 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/send_tab_to_self/features.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- components/send_tab_to_self/features.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ components/send_tab_to_self/features.h
 @@ -25,7 +25,7 @@ BASE_DECLARE_FEATURE(kSendTabToSelfPropa
  BASE_DECLARE_FEATURE(kSendTabToSelfSupportAutoOpenInTabGrid);

@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_libunwind_src_src_DwarfInstructions.hpp,v 1.21 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-third__party_libunwind_src_src_DwarfInstructions.hpp,v 1.22 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/libunwind/src/src/DwarfInstructions.hpp.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/libunwind/src/src/DwarfInstructions.hpp.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/libunwind/src/src/DwarfInstructions.hpp
 @@ -408,6 +408,23 @@ int DwarfInstructions<A, R>::stepWithDwa
        if (R::getArch() == REGISTERS_PPC64 && returnAddress != 0) {

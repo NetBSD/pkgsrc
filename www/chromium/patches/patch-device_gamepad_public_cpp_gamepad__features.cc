@@ -1,10 +1,10 @@
-$NetBSD: patch-device_gamepad_public_cpp_gamepad__features.cc,v 1.22 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-device_gamepad_public_cpp_gamepad__features.cc,v 1.23 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- device/gamepad/public/cpp/gamepad_features.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- device/gamepad/public/cpp/gamepad_features.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ device/gamepad/public/cpp/gamepad_features.cc
 @@ -41,7 +41,7 @@ BASE_FEATURE(kAndroidUnknownGamepadExtra
  BASE_FEATURE(kIgnorePS5GamepadsInWgi, base::FEATURE_ENABLED_BY_DEFAULT);

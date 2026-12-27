@@ -1,11 +1,20 @@
-$NetBSD: patch-gpu_ipc_service_gpu__init__2.cc,v 1.4 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-gpu_ipc_service_gpu__init__2.cc,v 1.5 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/ipc/service/gpu_init_2.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- gpu/ipc/service/gpu_init_2.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ gpu/ipc/service/gpu_init_2.cc
+@@ -39,7 +39,7 @@
+ #include "ui/gl/gpu_preference.h"
+ #include "ui/gl/init/gl_factory.h"
+ 
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+ #include <unistd.h>
+ #endif
+ 
 @@ -744,7 +744,7 @@ void GpuInit2::ConfigureGpuSelection() {
  }
  

@@ -1,10 +1,10 @@
-$NetBSD: patch-components_signin_public_base_signin__switches.h,v 1.34 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-components_signin_public_base_signin__switches.h,v 1.35 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/signin/public/base/signin_switches.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- components/signin/public/base/signin_switches.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ components/signin/public/base/signin_switches.h
 @@ -71,7 +71,7 @@ BASE_DECLARE_FEATURE(kAiSubscriptionAvat
  COMPONENT_EXPORT(SIGNIN_SWITCHES)

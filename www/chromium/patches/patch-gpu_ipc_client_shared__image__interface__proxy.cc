@@ -1,10 +1,10 @@
-$NetBSD: patch-gpu_ipc_client_shared__image__interface__proxy.cc,v 1.3 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-gpu_ipc_client_shared__image__interface__proxy.cc,v 1.4 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- gpu/ipc/client/shared_image_interface_proxy.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- gpu/ipc/client/shared_image_interface_proxy.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ gpu/ipc/client/shared_image_interface_proxy.cc
 @@ -261,7 +261,7 @@ Mailbox SharedImageInterfaceProxy::Creat
    // TODO(kylechar): Verify buffer_handle works for size+format.

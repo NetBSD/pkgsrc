@@ -1,10 +1,10 @@
-$NetBSD: patch-extensions_browser_api_api__browser__context__keyed__service__factories.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-extensions_browser_api_api__browser__context__keyed__service__factories.cc,v 1.36 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- extensions/browser/api/api_browser_context_keyed_service_factories.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- extensions/browser/api/api_browser_context_keyed_service_factories.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ extensions/browser/api/api_browser_context_keyed_service_factories.cc
 @@ -139,7 +139,7 @@ void EnsureApiBrowserContextKeyedService
    MediaPerceptionAPIManager::GetFactoryInstance();

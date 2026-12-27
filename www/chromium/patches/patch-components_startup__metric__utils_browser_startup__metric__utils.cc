@@ -1,10 +1,10 @@
-$NetBSD: patch-components_startup__metric__utils_browser_startup__metric__utils.cc,v 1.11 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-components_startup__metric__utils_browser_startup__metric__utils.cc,v 1.12 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- components/startup_metric_utils/browser/startup_metric_utils.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- components/startup_metric_utils/browser/startup_metric_utils.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ components/startup_metric_utils/browser/startup_metric_utils.cc
 @@ -35,11 +35,11 @@
  #elif BUILDFLAG(IS_MAC)

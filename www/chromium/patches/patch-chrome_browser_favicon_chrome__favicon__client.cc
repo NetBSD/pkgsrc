@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_favicon_chrome__favicon__client.cc,v 1.27 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_favicon_chrome__favicon__client.cc,v 1.28 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/favicon/chrome_favicon_client.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/favicon/chrome_favicon_client.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/favicon/chrome_favicon_client.cc
 @@ -15,7 +15,7 @@
  #include "url/gurl.h"

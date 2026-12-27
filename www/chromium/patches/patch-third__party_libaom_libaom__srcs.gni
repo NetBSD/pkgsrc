@@ -1,0 +1,16 @@
+$NetBSD: patch-third__party_libaom_libaom__srcs.gni,v 1.3 2026/12/27 18:08:39 kikadf Exp $
+
+* Part of patchset to build chromium on NetBSD
+* Based on OpenBSD's chromium patches, and
+  pkgsrc's qt5-qtwebengine patches
+
+--- third_party/libaom/libaom_srcs.gni.orig	2026-12-16 21:20:33.000000000 +0000
++++ third_party/libaom/libaom_srcs.gni
+@@ -211,6 +211,7 @@ aom_av1_encoder_intrin_sse2 = [
+   "//third_party/libaom/source/libaom/av1/encoder/x86/av1_quantize_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/encodetxb_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/error_intrin_sse2.c",
++  "//third_party/libaom/source/libaom/av1/encoder/x86/intra_mode_search_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/model_rd_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/reconinter_enc_sse2.c",
+   "//third_party/libaom/source/libaom/av1/encoder/x86/wedge_utils_sse2.c",

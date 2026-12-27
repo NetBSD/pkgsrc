@@ -1,10 +1,10 @@
-$NetBSD: patch-ipc_param__traits__utils.h,v 1.25 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-ipc_param__traits__utils.h,v 1.26 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ipc/param_traits_utils.h.orig	2026-12-02 00:03:02.000000000 +0000
+--- ipc/param_traits_utils.h.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ipc/param_traits_utils.h
 @@ -174,7 +174,7 @@ struct ParamTraits<unsigned int> {
  // Since we want to support Android 32<>64 bit IPC, as long as we don't have

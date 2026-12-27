@@ -1,10 +1,10 @@
-$NetBSD: patch-third__party_dawn_tools_python_cipd__deps.py,v 1.12 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-third__party_dawn_tools_python_cipd__deps.py,v 1.13 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/dawn/tools/python/cipd_deps.py.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/dawn/tools/python/cipd_deps.py.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/dawn/tools/python/cipd_deps.py
 @@ -49,7 +49,7 @@ def get_cipd_compatible_current_os() -> 
      The returned string is compatible with CIPD's package naming scheme.

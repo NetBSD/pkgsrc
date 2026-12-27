@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_enterprise_browser__management_management__identity.cc,v 1.19 2026/12/15 19:45:04 kikadf Exp $
+$NetBSD: patch-chrome_browser_enterprise_browser__management_management__identity.cc,v 1.20 2026/12/27 18:08:36 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/enterprise/browser_management/management_identity.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/enterprise/browser_management/management_identity.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/enterprise/browser_management/management_identity.cc
 @@ -86,7 +86,7 @@ std::optional<std::string> GetDeviceMana
        g_browser_process->platform_part()->browser_policy_connector_ash();

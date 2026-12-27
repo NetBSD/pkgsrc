@@ -1,10 +1,10 @@
-$NetBSD: patch-chrome_browser_ui_views_send__tab__to__self_send__tab__to__self__bubble__controller.cc,v 1.4 2026/12/15 19:45:05 kikadf Exp $
+$NetBSD: patch-chrome_browser_ui_views_send__tab__to__self_send__tab__to__self__bubble__controller.cc,v 1.5 2026/12/27 18:08:37 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- chrome/browser/ui/views/send_tab_to_self/send_tab_to_self_bubble_controller.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- chrome/browser/ui/views/send_tab_to_self/send_tab_to_self_bubble_controller.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ chrome/browser/ui/views/send_tab_to_self/send_tab_to_self_bubble_controller.cc
 @@ -49,7 +49,7 @@
  #include "chrome/browser/ui/views/send_tab_to_self/send_tab_to_self_promo_bubble_view.h"

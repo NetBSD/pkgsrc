@@ -1,10 +1,10 @@
-$NetBSD: patch-v8_src_libsampler_sampler.cc,v 1.34 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-v8_src_libsampler_sampler.cc,v 1.35 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- v8/src/libsampler/sampler.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- v8/src/libsampler/sampler.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ v8/src/libsampler/sampler.cc
 @@ -604,6 +604,16 @@ void SignalHandler::FillRegisterState(vo
    state->pc = reinterpret_cast<void*>(mcontext.__gregs[_REG_PC]);

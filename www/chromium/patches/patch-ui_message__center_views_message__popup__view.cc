@@ -1,10 +1,10 @@
-$NetBSD: patch-ui_message__center_views_message__popup__view.cc,v 1.35 2026/12/15 19:45:07 kikadf Exp $
+$NetBSD: patch-ui_message__center_views_message__popup__view.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- ui/message_center/views/message_popup_view.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- ui/message_center/views/message_popup_view.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ ui/message_center/views/message_popup_view.cc
 @@ -164,7 +164,7 @@ std::unique_ptr<views::Widget> MessagePo
        views::Widget::InitParams::CLIENT_OWNS_WIDGET,

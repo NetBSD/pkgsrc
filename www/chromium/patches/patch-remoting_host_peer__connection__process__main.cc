@@ -1,10 +1,10 @@
-$NetBSD: patch-remoting_host_peer__connection__process__main.cc,v 1.10 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-remoting_host_peer__connection__process__main.cc,v 1.11 2026/12/27 18:08:38 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- remoting/host/peer_connection_process_main.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- remoting/host/peer_connection_process_main.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ remoting/host/peer_connection_process_main.cc
 @@ -26,7 +26,7 @@
  #include "base/files/file_descriptor_watcher_posix.h"
@@ -15,6 +15,24 @@ $NetBSD: patch-remoting_host_peer__connection__process__main.cc,v 1.10 2026/12/1
  #include <unistd.h>
  
  #include <memory>
+@@ -46,7 +46,7 @@
+ 
+ namespace remoting {
+ 
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+ namespace {
+ 
+ // Restricts filesystem access of the peer connection process with Landlock.
+@@ -95,7 +95,7 @@ bool ApplyLandlockPolicy(int proc_fd) {
+ #endif  // BUILDFLAG(IS_LINUX)
+ 
+ int PeerConnectionProcessMain() {
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+   // SandboxBPF::StartSandbox() opens /proc (and crashes if that fails) unless
+   // it is given a file descriptor of /proc. The Landlock policy denies opening
+   // /proc, so open it first. The Seccomp-BPF sandbox closes it before
 @@ -152,7 +152,7 @@ int PeerConnectionProcessMain() {
      return kInitializationFailed;
    }

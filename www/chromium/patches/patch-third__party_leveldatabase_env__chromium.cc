@@ -1,12 +1,12 @@
-$NetBSD: patch-third__party_leveldatabase_env__chromium.cc,v 1.35 2026/12/15 19:45:06 kikadf Exp $
+$NetBSD: patch-third__party_leveldatabase_env__chromium.cc,v 1.36 2026/12/27 18:08:39 kikadf Exp $
 
 * Part of patchset to build chromium on NetBSD
 * Based on OpenBSD's chromium patches, and
   pkgsrc's qt5-qtwebengine patches
 
---- third_party/leveldatabase/env_chromium.cc.orig	2026-12-02 00:03:02.000000000 +0000
+--- third_party/leveldatabase/env_chromium.cc.orig	2026-12-16 21:20:33.000000000 +0000
 +++ third_party/leveldatabase/env_chromium.cc
-@@ -334,7 +334,8 @@ ChromiumWritableFile::ChromiumWritableFi
+@@ -338,7 +338,8 @@ ChromiumWritableFile::ChromiumWritableFi
  
  Status ChromiumWritableFile::SyncParent() {
    TRACE_EVENT0("leveldb", "SyncParent");
