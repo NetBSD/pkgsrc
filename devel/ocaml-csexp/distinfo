@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2023/11/05 21:03:35 jaapb Exp $
+$NetBSD: distinfo,v 1.6 2026/12/27 15:18:42 wiz Exp $
 
-BLAKE2s (csexp-1.5.2.tar.gz) = 645de211b47bb9728b700c61a0e08f7de4a7fec4e5f27ee15a4239337613ee61
-SHA512 (csexp-1.5.2.tar.gz) = 283bb9813e08b6f575e97bf612a398a46454916370d9e41b15f05663810676cb0419377c17490954b0ad681c02630332d300839ebdfab4e5b441fba226b861ac
-Size (csexp-1.5.2.tar.gz) = 12005 bytes
+BLAKE2s (csexp-1.6.0.tar.gz) = c4e23339e9c0b78c3a649e9b35c13c961978ed9d5eb4e4acc8bda6a8286d7594
+SHA512 (csexp-1.6.0.tar.gz) = d36ffa5b5e6e6300994214ed4050c4a6ce6e1b2d5a3657231d06343528084397deeef5cd762dea6e1fa0e0d45cd7eafac649c2502f68f80d8de82748007b22d6
+Size (csexp-1.6.0.tar.gz) = 13178 bytes
