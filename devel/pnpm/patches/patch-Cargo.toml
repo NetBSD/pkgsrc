@@ -1,15 +1,15 @@
-$NetBSD: patch-Cargo.toml,v 1.3 2026/12/18 12:45:45 adam Exp $
+$NetBSD: patch-Cargo.toml,v 1.4 2026/12/27 07:16:13 adam Exp $
 
 Add sub-path to libsql, as this is not currently handled by cargo.mk.
 
---- Cargo.toml.orig	2026-11-11 06:32:02.791137108 +0000
+--- Cargo.toml.orig	2026-12-25 00:23:39.000000000 +0000
 +++ Cargo.toml
-@@ -312,7 +312,7 @@ tar = { path = "vendor/tar" }
- # statements to a remote primary in one request and returns their rows. The
- # SQL metadata store sends each write transaction in two round trips with it;
- # no upstream release has an equivalent.
--libsql = { git = "https://github.com/pnpm/libsql", rev = "ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4" }
-+libsql = { path = "../libsql-ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4/libsql" }
+@@ -378,7 +378,7 @@ deno_task_shell = { path = "vendor/deno_
+ # Also renames its bundled SQLite's symbols to `libsql_sqlite3*`, so it links
+ # next to rusqlite's bundled SQLite, and backports SQLite's fix for
+ # CVE-2026-119375. Neither is upstream.
+-libsql = { git = "https://github.com/pnpm/libsql", rev = "f1163c94b50cb45670496caf9154436bfefa4625" }
++libsql = { path = "../libsql-f1163c94b50cb45670496caf9154436bfefa4625/libsql" }
  node-semver = { git = "https://github.com/pnpm/node-semver-rs", rev = "35c62d50b64e4a945d578c0b1687f0f5dc8dd209" }
  # Adds the `nightly` feature. Drop once an upstream release carries it.
  # See <https://github.com/pnpm/pnpm/pull/16951>.
