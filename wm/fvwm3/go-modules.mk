@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.5 2026/11/28 14:26:11 vins Exp $
+# $NetBSD: go-modules.mk,v 1.6 2026/12/27 07:27:54 vins Exp $
 
 GO_MODULE_FILES+=	github.com/ergochat/readline/@v/v0.1.3.mod
 GO_MODULE_FILES+=	github.com/ergochat/readline/@v/v0.1.3.zip
