@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9323 2026/12/27 02:01:31 fox Exp $
+$NetBSD: CHANGES-2026,v 1.9324 2026/12/27 02:04:09 nia Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13732,3 +13732,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/rumdl to 0.4.4 [wiz 2026-12-26]
 	Updated devel/why3 to 1.9.0 [alnsn 2026-12-26]
 	Updated editors/msedit to 2.1.0 [fox 2026-12-27]
+	Added emulators/qemu10 version 10.0.16 [nia 2026-12-27]
