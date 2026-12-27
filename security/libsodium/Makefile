@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.20 2026/04/10 09:54:49 adam Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/27 07:20:00 adam Exp $
 
-DISTNAME=	libsodium-1.0.22
+DISTNAME=	libsodium-1.0.23
 CATEGORIES=	security
 MASTER_SITES=	https://download.libsodium.org/libsodium/releases/
 

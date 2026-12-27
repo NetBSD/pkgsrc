@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.13 2026/04/10 09:54:49 adam Exp $
+@comment $NetBSD: PLIST,v 1.14 2026/12/27 07:20:00 adam Exp $
 include/sodium.h
 include/sodium/core.h
 include/sodium/crypto_aead_aegis128l.h
@@ -38,6 +38,8 @@ include/sodium/crypto_kem_xwing.h
 include/sodium/crypto_kx.h
 include/sodium/crypto_onetimeauth.h
 include/sodium/crypto_onetimeauth_poly1305.h
+include/sodium/crypto_pqsign_mldsa44.h
+include/sodium/crypto_pqsign_slhdsa_sha2128s.h
 include/sodium/crypto_pwhash.h
 include/sodium/crypto_pwhash_argon2i.h
 include/sodium/crypto_pwhash_argon2id.h

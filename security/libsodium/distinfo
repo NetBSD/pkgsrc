@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2026/04/10 09:54:49 adam Exp $
+$NetBSD: distinfo,v 1.24 2026/12/27 07:20:00 adam Exp $
 
-BLAKE2s (libsodium-1.0.22.tar.gz) = aa48fb176b76124d53f2e1171e4db8949a3cb8f4fbc8e73af4f49060b9d5ea4f
-SHA512 (libsodium-1.0.22.tar.gz) = 8f392de781f09578d9a32000a4198e8d199ab910743017af3b3c5cae8053f745bcc885a9417fcaffb03b832400d829aef3a93c065bbb77b92598d882b6dcf187
-Size (libsodium-1.0.22.tar.gz) = 2008529 bytes
+BLAKE2s (libsodium-1.0.23.tar.gz) = d514575d31791bc954217a93e7d09578edb7aedaee20abece49b558f0a61a24d
+SHA512 (libsodium-1.0.23.tar.gz) = ece29e3d8c5f671d483998a7c44f3b98def91430439c97ccf3f40c58aad891ed1e43e8520e093731f02ae2ec99d43003f914b5936156f8a7dce103e970391ac5
+Size (libsodium-1.0.23.tar.gz) = 2148616 bytes
