@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28668 2026/12/27 13:06:24 wiz Exp $
+$NetBSD: TODO,v 1.28669 2026/12/27 15:14:25 wiz Exp $
 
 Suggested new packages
 ======================
@@ -651,6 +651,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o fuse-ntfs-3g-2026.11.23
 	o fuse-sshfs-3.7.6
 	o fuse3-3.18.3
+	o fzf-0.77.0
 	o gallery3-3.0.9
 	o ganglia-3.7.5
 	o ganglia-webfrontend-3.7.5
@@ -865,6 +866,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o liboobs-2.32.0
 	o liboop-1.0.1
 	o libpgm-5.2.122
+	o libplist-2.9.1
 	o libquantum-1.1.0 [pkg/43728, development release]
 	o librdkafka-1.6.1
 	o librelp-2.0.0
@@ -986,6 +988,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o ocaml-5.5.0 [wip]
 	o ocaml-bz2-0.8.0
 	o ocaml-cppo-1.6.9
+	o ocaml-csexp-1.6.0
 	o ocaml-cudf-0.10
 	o ocaml-dune-3.25.0 [breaks coq-8]
 	o ocaml-encore-0.8
@@ -1134,7 +1137,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o py-hgview-1.9.0
 	o py-input-pad-1.4.2
 	o py-omniORBpy-3.7
-	o py-opentelemetry-api-1.46.2
 	o py-pdf-parser-0.7.4
 	o py-postgresql-5.1.2
 	o py-protobuf-7.37.1
@@ -1153,6 +1155,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o qore-2.2.0
 	o qt6-qtbase-6.12.0
 	o qtcreator-21.0.1
+	o quickjs-ng-0.19.0
 	o quodlibet-4.7.1
 	o qutebrowser-3.0.1
 	o rails-6.1.0
@@ -1300,6 +1303,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o torsocks-2.5.0 [wip]
 	o trafficserver-9.0.1
 	o transmission-4.1.1
+	o tree-sitter-php-0.26.0
 	o trimmomatic-0.39
 	o tripwire-2.3.1 [see also pkg/22362]
 	o ttftot42-0.4.1
