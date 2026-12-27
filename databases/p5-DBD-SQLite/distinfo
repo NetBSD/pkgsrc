@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.41 2026/01/11 04:47:18 wiz Exp $
+$NetBSD: distinfo,v 1.42 2026/12/27 11:10:29 wiz Exp $
 
-BLAKE2s (DBD-SQLite-1.78.tar.gz) = fc48b274a2d909e9872fce8a48e10ec833e07522dada74044b51238ac1fdb2ee
-SHA512 (DBD-SQLite-1.78.tar.gz) = 27f529fb11bce76b7fef4522213a2f784cf44074b0c0ef36793b31a4716493ae35f1c21a90d2e2c85438271235a2af94579c825cbe4c3e35a13703102ded68fb
-Size (DBD-SQLite-1.78.tar.gz) = 2832750 bytes
+BLAKE2s (DBD-SQLite-1.79.tar.gz) = 21a0b14e91c3d23dd7920ce0c5f242e35ad1f35d41318ccd07844d6b01169ac6
+SHA512 (DBD-SQLite-1.79.tar.gz) = 76f24c0b60d15afe0625cd74db0efadcfa77eda835bf82bcfb0355b4c626ec1057aa849ff2c50dcfcc3fc5f53813dfdc20045e449283f35b0b4386cfb4d4073f
+Size (DBD-SQLite-1.79.tar.gz) = 2962922 bytes
 SHA1 (patch-Makefile.PL) = 8caa350b9e380a0eeae5dea3ee3f3ab239f685ea
