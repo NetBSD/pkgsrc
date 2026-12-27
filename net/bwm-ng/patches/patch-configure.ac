@@ -1,0 +1,17 @@
+$NetBSD: patch-configure.ac,v 1.1 2026/12/27 06:58:09 vins Exp $
+
+Fix netstat type detection on NetBSD.
+
+--- configure.ac.orig	2026-12-27 07:52:54.994112020 +0000
++++ configure.ac
+@@ -828,8 +828,8 @@ if [ test "${EGREP}" ]; then
+ 							 INPUT_SYSTEM="$INPUT_SYSTEM netstat.$OBJEXT"
+ 							 NETSTAT_ADDED=1
+ 						 fi
+-                else 
+-                    net_test=`${NETSTAT_CMD} -ibd 2>/dev/null | ${EGREP} "Name +Mtu +Network +Address +Ibytes +Obytes +Drop"`
++                else
++                    net_test=`${NETSTAT_CMD} -ib 2>/dev/null | ${EGREP} "Name +Mtu +Network +Address +Ibytes +Obytes"`
+                     if [ test "${net_test}" ]; then
+                         AC_MSG_RESULT([Net/OpenBSD version found])
+                         AC_DEFINE_UNQUOTED([NETSTAT_NETBSD],[1],[Use Net/OpenBSD netstat])

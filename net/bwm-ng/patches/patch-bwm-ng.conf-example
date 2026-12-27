@@ -1,10 +1,10 @@
-$NetBSD: patch-bwm-ng.conf-example,v 1.1 2025/06/02 16:49:08 vins Exp $
+$NetBSD: patch-bwm-ng.conf-example,v 1.2 2026/12/27 06:58:09 vins Exp $
 
 Avoid non portable default settings.
 
---- bwm-ng.conf-example.orig	2025-06-02 13:55:16.911005498 +0000
+--- bwm-ng.conf-example.orig	2026-12-20 17:04:22.000000000 +0000
 +++ bwm-ng.conf-example
-@@ -1,16 +1,17 @@
+@@ -1,13 +1,13 @@
  DYNAMIC=1
  UNIT=bits
 -PROCFILE=/proc/net/dev
@@ -15,16 +15,10 @@ Avoid non portable default settings.
 +#PARTITIONSFILE=/proc/partitions
  LONGDISKNAMES=0
  ANSIOUT=0
--OUTPUT=plain
  TIMEOUT=666
  NETSTAT=netstat
 -INPUT=proc
 +#INPUT=proc
-+#INPUT=getifaddrs
  ALLIF=0
--INTERFACES=eth0
-+#INTERFACES=wm0
-+#OUTPUT=plain
+ #INTERFACES=eth0
  OUTPUT=curses
- CSVCHAR=;
- #OUTFILE=

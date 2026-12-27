@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2025/11/26 08:33:34 wiz Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/27 06:58:09 vins Exp $
 
-DISTNAME=	bwm-ng-0.6.3
-PKGREVISION=	1
+DISTNAME=	bwm-ng-0.7
 CATEGORIES=	net
 MASTER_SITES=	https://www.gropp.org/bwm-ng/
 
