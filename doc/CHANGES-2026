@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9331 2026/12/27 07:22:28 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9332 2026/12/27 07:27:58 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13749,3 +13749,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/iperf3 to 3.22.2 [adam 2026-12-27]
 	Updated security/libsodium to 1.0.23 [adam 2026-12-27]
 	Updated devel/libgsf to 1.14.62 [adam 2026-12-27]
+	Updated lang/tcl to 8.6.19 [adam 2026-12-27]
+	Updated x11/tk to 8.6.19 [adam 2026-12-27]
