@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.25 2026/12/18 10:18:28 adam Exp $
+# $NetBSD: Makefile,v 1.26 2026/12/27 07:43:27 adam Exp $
 
-DISTNAME=	fast_float-9.0.1
+DISTNAME=	fast_float-9.0.2
 CATEGORIES=	math devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=fastfloat/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
