@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/12/06 15:41:48 wiz Exp $
+$NetBSD: distinfo,v 1.3 2026/12/27 15:13:36 wiz Exp $
 
-BLAKE2s (opentelemetry_semantic_conventions-0.67b1.tar.gz) = 36bf82c4324c56b9c0eb5ee9e9c3eee774731463ae975f4d6b48305eae2b2cf1
-SHA512 (opentelemetry_semantic_conventions-0.67b1.tar.gz) = 6b9133470faa355ce0c68c7e4e5a1d4ecd76c68e795bd73b0fc559fcaa8b6bfc55ea0b161b18edfc7ad32d6516caeff8c26fa1d78083d3d6434718104b6aa879
-Size (opentelemetry_semantic_conventions-0.67b1.tar.gz) = 163101 bytes
+BLAKE2s (opentelemetry_semantic_conventions-0.67b2.tar.gz) = 3acf1cc8e81b6d1d68474cd6a38ace1856da414e6a150a7a8fdc5f643ab0ce88
+SHA512 (opentelemetry_semantic_conventions-0.67b2.tar.gz) = 8be2e98e4e2d78793f8a0765cc80aed93a632fa833bca60eddf5837dba19623170fc8fe4fded801709857dd125617cc3fc12791d0f44f28c064470d6150ab9d6
+Size (opentelemetry_semantic_conventions-0.67b2.tar.gz) = 163098 bytes
