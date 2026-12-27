@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9390 2026/12/27 17:24:27 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9391 2026/12/27 17:42:56 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13821,3 +13821,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/webkit-gtk60 to 2.54.6 [wiz 2026-12-27]
 	Updated www/freenginx to 1.30.4 [osa 2026-12-27]
 	Updated devel/p5-MooX-Cmd to 1.002 [wiz 2026-12-27]
+	Added net/hcxtools version 8.1.1 [adam 2026-12-27]
+	Added security/bettercap version 2.43.0 [adam 2026-12-27]
