@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.19 2026/10/02 21:18:21 kikadf Exp $
+$NetBSD: distinfo,v 1.20 2026/12/27 09:55:36 kikadf Exp $
 
-BLAKE2s (vulkan-headers-1.4.363.0.tar.gz) = fefc65243a6023f0ec337af639c1ed0b4c5a7c4f7e9ccd011b22a6d370447e89
-SHA512 (vulkan-headers-1.4.363.0.tar.gz) = 262e4fabdcea0e13c18aac831b2ad6d99d17c83ae0e740d658792a5f48985befe128e9cd6e69309b21580eda17aecf564359379344300bf2a352a95830f9f944
-Size (vulkan-headers-1.4.363.0.tar.gz) = 3416321 bytes
+BLAKE2s (vulkan-headers-1.4.370.0.tar.gz) = f8de4bb85ffd605ae7ff30a635937bbf702bb12e25ed801b0ecf1553d2792a84
+SHA512 (vulkan-headers-1.4.370.0.tar.gz) = 9240ff52138e910394de1d27093ed8a412decb5b5bbd3160d01a7e2a33bf3096b59ffadab86734d2a97b0bff86eb41b06ada0e23f4f88d36fcc4eb0d56cc2ed2
+Size (vulkan-headers-1.4.370.0.tar.gz) = 3463206 bytes
