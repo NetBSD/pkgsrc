@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.31 2026/11/28 07:08:20 vins Exp $
+$NetBSD: distinfo,v 1.32 2026/12/27 07:08:42 vins Exp $
 
-BLAKE2s (fastfetch-2.72.0.tar.gz) = 1a712b392249f922c7c081416a88548fba0fa6e97fde8d52f8eb78699cd2794f
-SHA512 (fastfetch-2.72.0.tar.gz) = 155cd0a3ceddb76ef2036640314e2b57c5184bc9379afbbc5764d5d041983c65849bb8ca6a5a096ffe34603c9a21f4571332d4514f0bb1e30347d56f7d3fad13
-Size (fastfetch-2.72.0.tar.gz) = 2039186 bytes
+BLAKE2s (fastfetch-2.73.1.tar.gz) = 20f62525c9c6fa28ef005aa3f1378f2058568acd26416db8899115b0e481b44b
+SHA512 (fastfetch-2.73.1.tar.gz) = 38a5f667197757a3fb43402ec038f92d86d2f08faa5cec9c5a05c864da015db801417deaaa442a78ffb8a76155291081c53b2bdc5ebbc174808823e9d4f53a6f
+Size (fastfetch-2.73.1.tar.gz) = 2085095 bytes
