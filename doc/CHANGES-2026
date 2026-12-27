@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9325 2026/12/27 06:58:33 vins Exp $
+$NetBSD: CHANGES-2026,v 1.9326 2026/12/27 07:03:14 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13734,3 +13734,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated editors/msedit to 2.1.0 [fox 2026-12-27]
 	Added emulators/qemu10 version 10.0.16 [nia 2026-12-27]
 	Updated net/bwm-ng to 0.7 [vins 2026-12-27]
+	Updated devel/glib2 to 2.90.3 [adam 2026-12-27]
+	Updated devel/glib2-introspection to 2.90.3 [adam 2026-12-27]
+	Updated devel/glib2-tools to 2.90.3 [adam 2026-12-27]
+	Updated devel/gdbus-codegen to 2.90.3 [adam 2026-12-27]
