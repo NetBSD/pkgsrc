@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.184 2026/12/18 13:32:22 wiz Exp $
+# $NetBSD: Makefile,v 1.185 2026/12/27 22:50:01 gdt Exp $
 
 DISTNAME=	geeqie-3.6
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=BestImageViewer/}
 EXTRACT_SUFX=	.tar.xz
@@ -14,6 +14,8 @@ COMMENT=	Image viewer
 LICENSE=	gnu-gpl-v2
 
 TOOL_DEPENDS+=	gettext-m4-[0-9]*:../../devel/gettext-m4
+TOOL_DEPENDS+=	yelp-tools-[0-9]*:../../textproc/yelp-tools
+
 DEPENDS+=	webp-pixbuf-loader-[0-9]*:../../graphics/webp-pixbuf-loader
 
 CONFLICTS=	geeqie-gtk3-[0-9]*
