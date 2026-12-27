@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.28 2026/11/20 10:12:33 adam Exp $
+$NetBSD: distinfo,v 1.29 2026/12/27 07:17:44 adam Exp $
 
-BLAKE2s (iperf-3.22.1.tar.gz) = 6bb6dbeb6df4c749600bd081e597046ab6888f4d12dfbcb59f4824cadb98dcf1
-SHA512 (iperf-3.22.1.tar.gz) = bf6d4983634bc64579b0addbe31e495428932a5468f20462edb960d9bfa177ad5580c7b52e431ebd1ddf0c7fac1d4fa481721c6698edcfb540c1c84fd1565126
-Size (iperf-3.22.1.tar.gz) = 851587 bytes
+BLAKE2s (iperf-3.22.2.tar.gz) = cc6f7592249c7db23ff174b508ebcfd8e8891ef2affcd6310e7264566d941825
+SHA512 (iperf-3.22.2.tar.gz) = bd454560c8628761f79832427a601218a8114914e77814e3ef579eb61043e2d1791e5fbac05fdea85c4c47c3129d69fc7a2cd2ad5afc88b635a3605afae6aae9
+Size (iperf-3.22.2.tar.gz) = 851679 bytes
