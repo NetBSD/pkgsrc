@@ -1,11 +1,11 @@
-$NetBSD: patch-pkgs_tdbcodbc1.1.13_configure,v 1.1 2026/06/04 09:53:00 adam Exp $
+$NetBSD: patch-pkgs_thread3.0.8_configure,v 1.1 2026/12/27 07:27:15 adam Exp $
 
 Honor LDFLAGS on NetBSD.
 https://core.tcl.tk/tcl/tktview/fed5069f8a8e59e97af0a784b534919f5b789b1e
 
---- pkgs/tdbcodbc1.1.13/configure.orig	2024-02-09 15:53:38.000000000 +0000
-+++ pkgs/tdbcodbc1.1.13/configure
-@@ -8131,20 +8131,18 @@ then :
+--- pkgs/thread3.0.8/configure.orig	2024-02-07 18:27:29.000000000 +0000
++++ pkgs/thread3.0.8/configure
+@@ -7667,20 +7667,18 @@ then :
  fi
  	    LD_SEARCH_FLAGS=${CC_SEARCH_FLAGS}
  	    SHARED_LIB_SUFFIX='${TCL_TRIM_DOTS}.so${SHLIB_VERSION}'

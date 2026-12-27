@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.65 2026/06/04 09:54:32 adam Exp $
+$NetBSD: distinfo,v 1.66 2026/12/27 07:27:15 adam Exp $
 
-BLAKE2s (tk8.6.18-src.tar.gz) = 068fd09f893c3a3155ddf4ff15bb91c7129038084d855bbda621735a38b6c4b8
-SHA512 (tk8.6.18-src.tar.gz) = 117993f8b7130d8c6cebffc49578f17eb6e8986f7bb165a8e541c4791f3091328acd61dd48dc57516607b02c321511a984fc4f17ad09fc06338db2b6d44e6f74
-Size (tk8.6.18-src.tar.gz) = 4600288 bytes
-SHA1 (patch-unix_Makefile.in) = 782d1396ea6729da9824e08a4ce26f882a8515b4
+BLAKE2s (tk8.6.19-src.tar.gz) = be428cfece5b83f8ac6420385360029491c3576d72b3f7a75c5b19aa0a65e8ac
+SHA512 (tk8.6.19-src.tar.gz) = 1011d6138312f3c9a306e451f2aa77b2a6ddb2c89bf94f2d08e138256f3cfa83b2b67a6aa79c65daf7b659ee5a58c815aa58de82f43c84c968f328e7d0c9770d
+Size (tk8.6.19-src.tar.gz) = 4738560 bytes
+SHA1 (patch-unix_Makefile.in) = 067c6a5ea578a7c326aaf7edb03f6e105418f972
 SHA1 (patch-unix_configure) = d79c6d3b828c8126c8486003826eab0445921dd9

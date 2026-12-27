@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.35 2026/06/04 09:52:59 adam Exp $
+@comment $NetBSD: PLIST,v 1.36 2026/12/27 07:27:15 adam Exp $
 bin/sqlite3_analyzer
 bin/tclsh
 bin/tclsh${BASEVER}
@@ -293,12 +293,12 @@ lib/tcl${BASEVER}/tclIndex
 lib/tcl${BASEVER}/tm.tcl
 lib/tcl${BASEVER}/word.tcl
 lib/tcl8/${BASEVER}/http-2.9.9.tm
-lib/tcl8/${BASEVER}/platform-1.1.0.tm
+lib/tcl8/${BASEVER}/platform-1.1.2.tm
 lib/tcl8/${BASEVER}/platform/shell-1.1.4.tm
 lib/tcl8/${BASEVER}/tdbc/sqlite3-${TDBC_VERSION}.tm
 lib/tcl8/${BASEVER}/tdbc/sqlite3-${TDBC_VERSION}.uuid
-lib/tcl8/8.5/msgcat-1.6.1.tm
-lib/tcl8/8.5/tcltest-2.5.11.tm
+lib/tcl8/8.5/msgcat-1.6.2.tm
+lib/tcl8/8.5/tcltest-2.6.2.tm
 lib/tclConfig.sh
 lib/tclooConfig.sh
 lib/tdbc${TDBC_VERSION}/libtdbc${TDBC_VERSION}.so
@@ -1082,6 +1082,12 @@ man/mann/my.n
 man/mann/namespace.n
 man/mann/next.n
 man/mann/nextto.n
+man/mann/oo::Slot.n
+man/mann/oo::class.n
+man/mann/oo::copy.n
+man/mann/oo::define.n
+man/mann/oo::objdefine.n
+man/mann/oo::object.n
 man/mann/oo_Slot.n
 man/mann/oo_class.n
 man/mann/oo_copy.n
@@ -1093,10 +1099,12 @@ man/mann/package.n
 man/mann/packagens.n
 man/mann/parray.n
 man/mann/pid.n
+man/mann/pkg::create.n
 man/mann/pkgMkIndex.n
 man/mann/pkg_create.n
 man/mann/pkg_mkIndex.n
 man/mann/platform.n
+man/mann/platform::shell.n
 man/mann/platform_shell.n
 man/mann/proc.n
 man/mann/puts.n
@@ -1123,6 +1131,7 @@ man/mann/string.n
 man/mann/subst.n
 man/mann/switch.n
 man/mann/tailcall.n
+man/mann/tcl::prefix.n
 man/mann/tcl_endOfWord.n
 man/mann/tcl_findLibrary.n
 man/mann/tcl_interactive.n

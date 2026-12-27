@@ -1,8 +1,8 @@
-$NetBSD: patch-unix_tclUnixInit.c,v 1.6 2025/01/25 21:29:26 adam Exp $
+$NetBSD: patch-unix_tclUnixInit.c,v 1.7 2026/12/27 07:27:15 adam Exp $
 
 Carried over from TCL 8.4
 
---- unix/tclUnixInit.c.orig	2024-11-27 15:56:57.000000000 +0000
+--- unix/tclUnixInit.c.orig	2026-12-18 09:15:05.000000000 +0000
 +++ unix/tclUnixInit.c
 @@ -22,7 +22,7 @@
  #    endif
@@ -26,16 +26,16 @@ Carried over from TCL 8.4
  
  #ifdef __CYGWIN__
  #ifdef __cplusplus
-@@ -393,7 +399,7 @@ TclpInitPlatform(void)
-     (void) signal(SIGPIPE, SIG_IGN);
- #endif /* SIGPIPE */
+@@ -399,7 +405,7 @@ TclpInitPlatform(void)
+     (void) signal(SIGXFSZ, SIG_IGN);
+ #endif /* SIGXFSZ */
  
 -#if defined(__FreeBSD__) && defined(__GNUC__)
 +#if (defined(__FreeBSD__) || defined(__DragonFly__)) && defined(__GNUC__)
      /*
       * Adjust the rounding mode to be more conventional. Note that FreeBSD
       * only provides the __fpsetreg() used by the following two for the GNU
-@@ -797,6 +803,11 @@ TclpSetVariables(
+@@ -807,6 +813,11 @@ TclpSetVariables(
      int unameOK;
      const char *p, *q;
      Tcl_Obj *pkgListObj = Tcl_NewObj();
@@ -47,7 +47,7 @@ Carried over from TCL 8.4
  
  #ifdef HAVE_COREFOUNDATION
      char tclLibPath[MAXPATHLEN + 1];
-@@ -947,8 +958,15 @@ TclpSetVariables(
+@@ -957,8 +968,15 @@ TclpSetVariables(
  
  #endif /* DJGPP */
  	}

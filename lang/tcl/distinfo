@@ -1,24 +1,24 @@
-$NetBSD: distinfo,v 1.92 2026/06/04 09:52:59 adam Exp $
+$NetBSD: distinfo,v 1.93 2026/12/27 07:27:15 adam Exp $
 
-BLAKE2s (tcl8.6.18-src.tar.gz) = a37cc7b533404aa380843207c2b63e24206db21ca5bd3a4fb7d164e2dc60cbb3
-SHA512 (tcl8.6.18-src.tar.gz) = 949a66a6db613f85fc84f1f60b1034812c15f6549786aca8143d938feaa81e7d84a155757d5a4e83671b148870dc67fea8435c3dbb14b6c94973c7a63358a001
-Size (tcl8.6.18-src.tar.gz) = 11816279 bytes
+BLAKE2s (tcl8.6.19-src.tar.gz) = 0a6e838b0323c7ac7bc4455700f75e86a7712c86d12e28dd5cacf1d21ff44dfa
+SHA512 (tcl8.6.19-src.tar.gz) = b421dd94c425940aa671c2624c19528675bcbc3f7273317d96ad8faba4b7698f8d6db0c428167ac5b3e1f182016d412e09a5a2feb62cb4d456ed3302ac042428
+Size (tcl8.6.19-src.tar.gz) = 12147677 bytes
 SHA1 (patch-generic_tclInt.h) = f41a50e6461d0afacd1c8656944403e438ea6baf
 SHA1 (patch-generic_tclPort.h) = 36ff05b22591d588952e55d0f13c2ef52e371d1e
 SHA1 (patch-generic_tclPosixStr.c) = 68da211865282fe7124cad71381658f8dfb986d6
-SHA1 (patch-pkgs_itcl4.3.7_configure) = e6b537541886ec1d8bc55ca55b17cc0827bde2f2
-SHA1 (patch-pkgs_sqlite3.53.0_Makefile.in) = 15ebdf41250f715edf648bae6ff1ffb8f9bd854d
-SHA1 (patch-pkgs_sqlite3.53.0_configure) = c9ebb3434232baf10e8ea45b490f22e4e1fcca6e
-SHA1 (patch-pkgs_tdbc1.1.13_configure) = f988d9614040427cc448d857bd3e0b6a3ea81f93
-SHA1 (patch-pkgs_tdbcmysql1.1.13_configure) = 3734fc81dbfcf1adb8b1ca943f8164b341325ad6
-SHA1 (patch-pkgs_tdbcodbc1.1.13_configure) = 50665f20ee61502bc8b35b49a643c157ad3279a3
-SHA1 (patch-pkgs_tdbcpostgres1.1.13_configure) = 98d78611d1cc0c45b319712e0dd19b51f11372ca
-SHA1 (patch-pkgs_thread2.8.13_configure) = a3e7e45330fcd6c7125c820081114fe332f9645e
+SHA1 (patch-pkgs_itcl4.3.9_configure) = fec3bd734ab196f17a7b8d3163d38e2f3060df49
+SHA1 (patch-pkgs_sqlite3.55.0_Makefile.in) = 292bfb366e4145d02f27aed68ba7cb4ae0220900
+SHA1 (patch-pkgs_sqlite3.55.0_configure) = 7594a22756f3b49aa1e2b6e771ed883e7b827e0d
+SHA1 (patch-pkgs_tdbc1.1.15_configure) = e3923c788efcc132ccbc01102cd363a727b7b0e4
+SHA1 (patch-pkgs_tdbcmysql1.1.15_configure) = 855a09aeda4bf94a746fc2a387f45f35bb24cc3b
+SHA1 (patch-pkgs_tdbcodbc1.1.15_configure) = 9ab1bb8e7b2ee181d931c6ad76860c4aa7b59ff8
+SHA1 (patch-pkgs_tdbcpostgres1.1.15_configure) = f01cba6f4c7c7dc02edbf73d5445c25c85b94e2c
+SHA1 (patch-pkgs_thread3.0.8_configure) = 91f1de91d2838689e2f37710c60ee5c6ce87bd08
 SHA1 (patch-tests_load.test) = 438695ab76e01646e49aadc01c44344a5495eabb
 SHA1 (patch-tests_pkgMkIndex.test) = 70d1042c1f4743052c5fa191fa7c4732a08e28a2
-SHA1 (patch-unix_Makefile.in) = e6ecbc7db3934ef4d7f0f24dd52c88ca0873289e
-SHA1 (patch-unix_configure) = 060a168ae3186e09c0afea41073de455eeb468b0
+SHA1 (patch-unix_Makefile.in) = 2e7fbec5971024992ca49ff18875a01eab2a4e72
+SHA1 (patch-unix_configure) = e017b3dd47f62c667a8fddb8c7b54d1026bed1fd
 SHA1 (patch-unix_tclConfig.sh.in) = 341ac4f1bbfb29551dea87ade98b3b7b59652a31
 SHA1 (patch-unix_tclUnixFCmd.c) = e715d9419a36a8414355252bb3da0ef48b07fe4f
-SHA1 (patch-unix_tclUnixInit.c) = 1ab04ae006bb300e1d0fba4d1c799b50147f733c
+SHA1 (patch-unix_tclUnixInit.c) = 4a1abb5479ace0f71d09da9efcb3138044c448bc
 SHA1 (patch-unix_tclUnixPort.h) = 9eff7a5d5842fe208b467fd2ad844192e2e6aec7

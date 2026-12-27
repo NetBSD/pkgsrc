@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.140 2026/11/11 11:54:18 wiz Exp $
+# $NetBSD: Makefile,v 1.141 2026/12/27 07:27:15 adam Exp $
 
 DISTNAME=	tcl${TCL_VERSION}-src
 PKGNAME=	tcl-${TCL_VERSION}
-PKGREVISION=	1
 CATEGORIES=	lang
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=tcl/}
 

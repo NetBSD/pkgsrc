@@ -1,10 +1,10 @@
-$NetBSD: patch-unix_Makefile.in,v 1.20 2023/06/26 15:51:56 adam Exp $
+$NetBSD: patch-unix_Makefile.in,v 1.21 2026/12/27 07:27:15 adam Exp $
 
 Honour LDFLAGS.
 
---- unix/Makefile.in.orig	2022-10-28 15:19:48.000000000 +0000
+--- unix/Makefile.in.orig	2026-12-18 09:15:04.000000000 +0000
 +++ unix/Makefile.in
-@@ -8,6 +8,7 @@ VERSION 		= @TCL_VERSION@
+@@ -8,6 +8,7 @@ VERSION			= @TCL_VERSION@
  MAJOR_VERSION		= @TCL_MAJOR_VERSION@
  MINOR_VERSION		= @TCL_MINOR_VERSION@
  PATCH_LEVEL		= @TCL_PATCH_LEVEL@
@@ -56,7 +56,7 @@ Honour LDFLAGS.
  #TCL_LIB_FILE		= libtcl.a
  
  # Generic lib name used in rules that apply to tcl and tk
-@@ -715,7 +719,7 @@ SRCS = $(GENERIC_SRCS) $(UNIX_SRCS) $(NO
+@@ -622,7 +626,7 @@ SRCS = $(GENERIC_SRCS) $(UNIX_SRCS) $(NO
  
  all: binaries libraries doc packages
  
@@ -65,7 +65,7 @@ Honour LDFLAGS.
  
  libraries:
  
-@@ -734,6 +738,11 @@ ${STUB_LIB_FILE}: ${STUB_LIB_OBJS}
+@@ -641,6 +645,11 @@ ${STUB_LIB_FILE}: ${STUB_LIB_OBJS}
  	rm -f $@
  	@MAKE_STUB_LIB@
  
@@ -77,11 +77,10 @@ Honour LDFLAGS.
  # Make target which outputs the list of the .o contained in the Tcl lib useful
  # to build a single big shared library containing Tcl and other extensions.
  # Used for the Tcl Plugin.  -- dl
-@@ -900,9 +909,16 @@ install-binaries: binaries
+@@ -833,8 +842,16 @@ install-binaries: binaries
  	done
  	@echo "Installing $(LIB_FILE) to $(DLL_INSTALL_DIR)/"
  	@@INSTALL_LIB@
--	@chmod 555 "$(DLL_INSTALL_DIR)/$(LIB_FILE)"
 +	@cd "$(DLL_INSTALL_DIR)" && if test "$(SHLIB_SUFFIX)" = ".dylib"; then \
 +		ln -sf libtcl$(MAJOR_VERSION)$(MINOR_VERSION)$(SHLIB_VERSION)$(SHLIB_SUFFIX) $(LIB_FILE) ; \
 +	else \
@@ -95,7 +94,7 @@ Honour LDFLAGS.
  	@echo "Installing tclConfig.sh to $(CONFIG_INSTALL_DIR)/"
  	@$(INSTALL_DATA) tclConfig.sh "$(CONFIG_INSTALL_DIR)/tclConfig.sh"
  	@echo "Installing tclooConfig.sh to $(CONFIG_INSTALL_DIR)/"
-@@ -1044,20 +1060,24 @@ install-doc: doc
+@@ -976,20 +993,24 @@ install-doc: doc
  	done
  
  install-headers:
@@ -127,7 +126,7 @@ Honour LDFLAGS.
  	done
  
  # Optional target to install private headers
-@@ -1814,7 +1834,7 @@ configure-packages:
+@@ -1755,7 +1776,7 @@ configure-packages:
  		    mkdir -p $(PKG_DIR)/$$pkg; \
  		    if [ ! -f $(PKG_DIR)/$$pkg/Makefile ] ; then \
  			( cd $(PKG_DIR)/$$pkg; \

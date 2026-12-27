@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.21 2025/01/25 21:32:11 adam Exp $
+@comment $NetBSD: PLIST,v 1.22 2026/12/27 07:27:15 adam Exp $
 bin/wish
 bin/wish${BASEVER}
 ${PLIST.aqua}include/X11/DECkeysym.h
@@ -124,6 +124,7 @@ lib/tk${BASEVER}/demos/paned1.tcl
 lib/tk${BASEVER}/demos/paned2.tcl
 lib/tk${BASEVER}/demos/pendulum.tcl
 lib/tk${BASEVER}/demos/plot.tcl
+lib/tk${BASEVER}/demos/popup.tcl
 lib/tk${BASEVER}/demos/puzzle.tcl
 lib/tk${BASEVER}/demos/radio.tcl
 lib/tk${BASEVER}/demos/rmt
