@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9391 2026/12/27 17:42:56 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9392 2026/12/27 17:50:30 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13823,3 +13823,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/p5-MooX-Cmd to 1.002 [wiz 2026-12-27]
 	Added net/hcxtools version 8.1.1 [adam 2026-12-27]
 	Added security/bettercap version 2.43.0 [adam 2026-12-27]
+	Updated net/ngtcp2 to 1.27.1 [adam 2026-12-27]
+	Updated devel/py-argcomplete to 3.9.3 [adam 2026-12-27]
+	Updated textproc/py-markdown to 3.11.5 [adam 2026-12-27]
