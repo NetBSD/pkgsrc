@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.54 2026/12/13 22:51:01 vins Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/27 07:45:27 vins Exp $
 
-DISTNAME=	keychain-3.0.11
-PKGREVISION=	1
+DISTNAME=	keychain-3.0.12
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=danielrobbins/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

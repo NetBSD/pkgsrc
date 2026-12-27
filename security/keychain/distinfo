@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.33 2026/12/09 19:25:14 vins Exp $
+$NetBSD: distinfo,v 1.34 2026/12/27 07:45:27 vins Exp $
 
-BLAKE2s (keychain-3.0.11.tar.gz) = 24a6a21548d58236cccbb3defc6824423b2e687e74cd0ca099132279161fe13b
-SHA512 (keychain-3.0.11.tar.gz) = 9ae57545532324b91876dddfefb01cf3a6ad977d985558fe796a0bc2acc0cd18f97641343761280363955d3d85374809ffa42b99859c5f86af8c377c9d836771
-Size (keychain-3.0.11.tar.gz) = 268292 bytes
+BLAKE2s (keychain-3.0.12.tar.gz) = aadbb40b1ace16833805c6cd9eab421b05a9495a7a96b5199637e1ffbd5bbb65
+SHA512 (keychain-3.0.12.tar.gz) = 2bb5c6e9aadc0e94dd502f4d69fab481aa4c5644c082fc2b2ec1186a83ec0d4ca80e088570bc080ab0dc593d468fbc77bec47a7c683cc794617b277dfc51eed2
+Size (keychain-3.0.12.tar.gz) = 272490 bytes
