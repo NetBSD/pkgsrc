@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2026/09/22 10:53:09 adam Exp $
+$NetBSD: distinfo,v 1.8 2026/12/27 07:29:43 adam Exp $
 
-BLAKE2s (ssh-audit-3.9.0/v3.9.0.tar.gz) = 5f3866b048a9cbba83f1077c5dc9a09ab7f813f70c63486ff93fceafe218a686
-SHA512 (ssh-audit-3.9.0/v3.9.0.tar.gz) = 97e671bb00abd37eef879e60a6011a56deaae4c89965696597693e5af9eb9bf62c44aa14b077193a5f251e6f7deb97bfebd0a02891200d5f6aaed8e1b151d00d
-Size (ssh-audit-3.9.0/v3.9.0.tar.gz) = 182593 bytes
+BLAKE2s (ssh-audit-4.0.0.tar.gz) = 4b60f702cb22198895847caa5a18c0bfc031652f0a49c081c63066d6b0a4f023
+SHA512 (ssh-audit-4.0.0.tar.gz) = 715ca216dda4028a896e042b1c593c3a60ec491a7c4236db68e0f095dcd2bdf95fccadfacee3331193c5b34c1ae8e49295b9c3a240a409174456928b7032c9fc
+Size (ssh-audit-4.0.0.tar.gz) = 194495 bytes
