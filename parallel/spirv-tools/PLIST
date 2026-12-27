@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2025/10/04 12:14:22 tnn Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/27 10:08:51 kikadf Exp $
 bin/spirv-as
 bin/spirv-cfg
 bin/spirv-diff
@@ -13,6 +13,7 @@ bin/spirv-val
 include/spirv-tools/libspirv.h
 include/spirv-tools/libspirv.hpp
 include/spirv-tools/linker.hpp
+include/spirv-tools/linter.hpp
 include/spirv-tools/optimizer.hpp
 lib/cmake/SPIRV-Tools-diff/SPIRV-Tools-diffConfig.cmake
 lib/cmake/SPIRV-Tools-diff/SPIRV-Tools-diffTargets-release.cmake
@@ -27,14 +28,14 @@ lib/cmake/SPIRV-Tools-opt/SPIRV-Tools-optConfig.cmake
 lib/cmake/SPIRV-Tools-opt/SPIRV-Tools-optTargets-release.cmake
 lib/cmake/SPIRV-Tools-opt/SPIRV-Tools-optTargets.cmake
 lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceConfig.cmake
-lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTarget-release.cmake
-lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTarget.cmake
+lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTargets-release.cmake
+lib/cmake/SPIRV-Tools-reduce/SPIRV-Tools-reduceTargets.cmake
 lib/cmake/SPIRV-Tools-tools/SPIRV-Tools-toolsConfig.cmake
 lib/cmake/SPIRV-Tools-tools/SPIRV-Tools-toolsTargets-release.cmake
 lib/cmake/SPIRV-Tools-tools/SPIRV-Tools-toolsTargets.cmake
 lib/cmake/SPIRV-Tools/SPIRV-ToolsConfig.cmake
-lib/cmake/SPIRV-Tools/SPIRV-ToolsTarget-release.cmake
-lib/cmake/SPIRV-Tools/SPIRV-ToolsTarget.cmake
+lib/cmake/SPIRV-Tools/SPIRV-ToolsTargets-release.cmake
+lib/cmake/SPIRV-Tools/SPIRV-ToolsTargets.cmake
 lib/libSPIRV-Tools-diff.a
 lib/libSPIRV-Tools-link.a
 lib/libSPIRV-Tools-lint.a

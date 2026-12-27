@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/10/02 21:29:19 kikadf Exp $
+$NetBSD: distinfo,v 1.10 2026/12/27 10:08:51 kikadf Exp $
 
-BLAKE2s (SPIRV-Tools-1.4.363.0.tar.gz) = 05d557cc9e0a6130e9f061d4fd77c3ff94b3bc7efc97d8d1f3ab6d3ec3b92fe0
-SHA512 (SPIRV-Tools-1.4.363.0.tar.gz) = 8237e02f950736ef8cff7a2cfaa4800f8beaf10e171624da02f0e73193da302afbba107e6d1840dbacebe81d1aeb0f22a69a20d504cd01371cc7302f83395ec0
-Size (SPIRV-Tools-1.4.363.0.tar.gz) = 3556753 bytes
+BLAKE2s (SPIRV-Tools-1.4.370.0.tar.gz) = 3c112d7d94c14028650a4df030fa7baed92c126b189084e8721e463209e5de3c
+SHA512 (SPIRV-Tools-1.4.370.0.tar.gz) = b8543d2255eabd5496016150eb661ac01142012a09b2599b4fa26ac9ff692a19f669bd73ecc687bc3accc28a0753204642adb64ba17e6276aab6cd4496b5533f
+Size (SPIRV-Tools-1.4.370.0.tar.gz) = 3619929 bytes
