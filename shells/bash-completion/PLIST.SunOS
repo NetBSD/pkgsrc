@@ -1,0 +1,2 @@
+@comment $NetBSD: PLIST.SunOS,v 1.1 2026/12/27 13:39:06 wiedi Exp $
+share/bash-completion/completions-core/pkgutil.bash
