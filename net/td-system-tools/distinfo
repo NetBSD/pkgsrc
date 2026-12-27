@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/27 14:58:11 drixter Exp $
+
+BLAKE2s (td-system-tools-3.0.2.tar.xz) = 48a3faeee067d2ea32c916bbda02fded1273ba550a6223c64edfb621fae25ed5
+SHA512 (td-system-tools-3.0.2.tar.xz) = 1d9d918f14ddd2acd8e680bc7cc20ff174c1ebbd8d00587c7d51f39dfc29bf4a320d95376f2646a087b3181e183793610b836d7a5a8d97515940291cea6c5061
+Size (td-system-tools-3.0.2.tar.xz) = 3258008 bytes

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1688 2026/12/16 20:35:15 drixter Exp $
+# $NetBSD: Makefile,v 1.1689 2026/12/27 14:58:11 drixter Exp $
 #
 
 COMMENT=	Networking tools
@@ -978,6 +978,7 @@ SUBDIR+=	tcpslice
 SUBDIR+=	tcptrace
 SUBDIR+=	tcptraceroute
 SUBDIR+=	tcptraceroute6
+SUBDIR+=	td-system-tools
 SUBDIR+=	teamspeak-client
 SUBDIR+=	teamspeak-server
 SUBDIR+=	tektoncd-cli
