@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9355 2026/12/27 11:04:36 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9356 2026/12/27 11:08:02 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13781,3 +13781,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/resterm to 1.20.0 [drixter 2026-12-27]
 	Updated www/miniflux to 2.3.7 [drixter 2026-12-27]
 	Updated devel/py-pydantic to 2.14.4nb1 [wiz 2026-12-27]
+	Updated devel/p5-Alien-Build to 2.90 [wiz 2026-12-27]
