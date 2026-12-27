@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.27 2026/12/15 12:36:30 wiz Exp $
+$NetBSD: distinfo,v 1.28 2026/12/27 11:24:54 wiz Exp $
 
-BLAKE2s (scikit_build_core-1.2.0.tar.gz) = 3fd569e036b3ddabf269b677021965c45e515c4fa2c6cf4a40ffbc1f090360f8
-SHA512 (scikit_build_core-1.2.0.tar.gz) = 845855eaa632f25d8d65da56be9d4205406dd07c1c8c34e049ca634ad9e9a7121679357184fa9765717fb561d9ff0c58822980924cbbb0788e28cb82ed593890
-Size (scikit_build_core-1.2.0.tar.gz) = 536281 bytes
+BLAKE2s (scikit_build_core-1.2.1.tar.gz) = 2cd514c502e783125a8673ab60df8641af45583992c9e77bd6ce637699207c8f
+SHA512 (scikit_build_core-1.2.1.tar.gz) = d04e31143f16429f665f40feac583c49b2b02223381dd81ed2d25d5be7d682a57111a1e5325d59f4256548ce3cb62413db43e1cb1420c4d4e34d9a293ad0790a
+Size (scikit_build_core-1.2.1.tar.gz) = 538508 bytes
