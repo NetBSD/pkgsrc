@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9322 2026/12/26 22:53:55 alnsn Exp $
+$NetBSD: CHANGES-2026,v 1.9323 2026/12/27 02:01:31 fox Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13731,3 +13731,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated shells/zsh to 5.9.3 [wiz 2026-12-26]
 	Updated textproc/rumdl to 0.4.4 [wiz 2026-12-26]
 	Updated devel/why3 to 1.9.0 [alnsn 2026-12-26]
+	Updated editors/msedit to 2.1.0 [fox 2026-12-27]
