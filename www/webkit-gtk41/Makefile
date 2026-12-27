@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.13 2026/12/18 13:34:42 wiz Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/27 17:21:11 wiz Exp $
 
 PLIST_SRC=	PLIST
 
-PKGREVISION= 2
 .include "Makefile.common"
 
 PKGNAME=	${DISTNAME:S/webkitgtk/webkit-gtk41/}

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile.common,v 1.15 2026/12/14 13:56:14 wiz Exp $
+# $NetBSD: Makefile.common,v 1.16 2026/12/27 17:21:11 wiz Exp $
 # used by www/webkit-gtk41/Makefile
 # used by www/webkit-gtk60/Makefile
 
-DISTNAME=	webkitgtk-2.54.5
+DISTNAME=	webkitgtk-2.54.6
 CATEGORIES=	www
 MASTER_SITES=	https://www.webkitgtk.org/releases/
 EXTRACT_SUFX=	.tar.xz
