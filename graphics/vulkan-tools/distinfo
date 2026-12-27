@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.9 2026/10/02 21:21:29 kikadf Exp $
+$NetBSD: distinfo,v 1.10 2026/12/27 10:04:02 kikadf Exp $
 
-BLAKE2s (vulkan-tools-1.4.363.0.tar.gz) = 69561f6cf410c9ebf812317827bc91d36bbe35c7a9577106763f07520bae65f7
-SHA512 (vulkan-tools-1.4.363.0.tar.gz) = 0a1b918e58da6b3453696618210ce08bedcb5c6b1340d700bd6368c0c45c3a65bb7beaa92a78cb76d640bee7ce67065cc19318b5da3fafe30b1dcb2837ea9923
-Size (vulkan-tools-1.4.363.0.tar.gz) = 821847 bytes
+BLAKE2s (vulkan-tools-1.4.370.0.tar.gz) = b5f4e6f417cafda91face375a4f657e99983cec605bf2ae49bd7c1d3c4797e34
+SHA512 (vulkan-tools-1.4.370.0.tar.gz) = cd89af6eda2a2c582305a9ca7e820924e57ec66bb2c36361ea46aa933b354b7272809f49ef0440821ab950fed292de02844d8b388782a06298b592ce53321bfb
+Size (vulkan-tools-1.4.370.0.tar.gz) = 837981 bytes
 SHA1 (patch-cube_cube.c) = d2a0013cc3a043ca697176bf2622169b8cf8832c
 SHA1 (patch-cube_cube.cpp) = dba20434678ce1caa15ff6cad60b99c1a4e52cdc

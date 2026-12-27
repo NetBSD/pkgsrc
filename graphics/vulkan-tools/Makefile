@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2026/11/25 21:03:12 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/27 10:04:02 kikadf Exp $
 
 .include "../../graphics/vulkan-headers/Makefile.common"
 
 DISTNAME=		vulkan-tools-${SDK_VERSION}
-PKGREVISION=		1
 CATEGORIES=		graphics
 GITHUB_PROJECT=		Vulkan-Tools
 
@@ -22,6 +21,7 @@ USE_TOOLS+=	pkg-config
 .include "../../devel/input-headers/buildlink3.mk"
 .include "../../devel/wayland/buildlink3.mk"
 .include "../../devel/wayland-protocols/buildlink3.mk"
+.include "../../graphics/hicolor-icon-theme/buildlink3.mk"
 BUILDLINK_API_DEPENDS.vulkan-headers+=	vulkan-headers>=${SDK_VERSION}
 .include "../../graphics/vulkan-headers/buildlink3.mk"
 .include "../../x11/libX11/buildlink3.mk"

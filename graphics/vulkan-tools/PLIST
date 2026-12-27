@@ -1,4 +1,8 @@
-@comment $NetBSD: PLIST,v 1.1 2025/03/08 22:57:40 jakllsch Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/27 10:04:02 kikadf Exp $
 bin/vkcube
 bin/vkcubepp
 bin/vulkaninfo
+share/applications/vkcube.desktop
+share/applications/vkcubepp.desktop
+share/icons/hicolor/256x256/apps/vkcube.png
+share/icons/hicolor/256x256/apps/vkcubepp.png
