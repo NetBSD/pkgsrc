@@ -1,6 +1,6 @@
-# $NetBSD: Makefile.common,v 1.5 2026/12/28 19:15:47 gdt Exp $
-# used by devel/guile-slib/Makefile
+# $NetBSD: Makefile.common,v 1.6 2026/12/28 21:48:31 wiz Exp $
 # used by devel/guile22-slib/Makefile
+# used by devel/guile30-slib/Makefile
 
 # This file exists to centralize maintainer documentation as much as logic.
 
