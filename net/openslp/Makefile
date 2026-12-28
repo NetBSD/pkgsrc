@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.50 2023/10/24 22:10:28 wiz Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/28 16:03:54 wiz Exp $
 
 DISTNAME=	openslp-1.2.1
 PKGREVISION=	11
@@ -16,6 +16,9 @@ CONFIGURE_ARGS+=	--sysconfdir=${PKG_SYSCONFDIR:Q}
 CONFIGURE_ARGS+=	--localstatedir=${VARBASE:Q}
 CONFIGURE_ARGS+=	--enable-slpv2-security
 INSTALL_MAKE_FLAGS=	${MAKE_FLAGS} sysconfdir=${EGDIR} DOC_DIR=${DOCDIR}
+
+# defaults to c23, but has its own 'bool'
+FORCE_C_STD=		c99
 
 DOCDIR=			${PREFIX}/share/doc/${PKGBASE}
 EGDIR=			${PREFIX}/share/examples/${PKGBASE}
