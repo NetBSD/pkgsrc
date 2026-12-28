@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/12/03 14:33:40 ktnb Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/28 00:02:14 ktnb Exp $
 
-DISTNAME=	unordered_dense-5.4.0
+DISTNAME=	unordered_dense-5.5.0
 PKGNAME=	${DISTNAME:S/_/-/}
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=martinus/}
