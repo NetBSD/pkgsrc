@@ -1,4 +1,4 @@
-# $NetBSD: Makefile.common,v 1.4 2026/08/14 15:33:54 gdt Exp $
+# $NetBSD: Makefile.common,v 1.5 2026/12/28 19:15:47 gdt Exp $
 # used by devel/guile-slib/Makefile
 # used by devel/guile22-slib/Makefile
 
@@ -12,7 +12,8 @@
 GUILE_VERSION=	guile${GUILE_MAJOR}${GUILE_MINOR}
 GUILE_DIR=	${GUILE_MAJOR}.${GUILE_MINOR}
 
-SLIBVERSION=	3.3.1
+# \todo Somehow get this from slib instead of open coding it.
+SLIBVERSION=	3.3.2
 
 DISTNAME=	guile-slib-${SLIBVERSION}
 PKGNAME?=	${DISTNAME:S/guile/${GUILE_VERSION}/}
@@ -21,7 +22,8 @@ MASTER_SITES=	# empty
 DISTFILES=	# empty
 
 MAINTAINER=	gdt@NetBSD.org
-HOMEPAGE=	https://people.csail.mit.edu/jaffer/SLIB
+# This is more about slib than it is about guile, so pick slib's HOMEPAGE.
+HOMEPAGE=	https://www.gnu.org/software/slib
 COMMENT=	SLIB glue files for ${GUILE_VERSION}
 #LICENSE=	[slib's license for the catalog]
 
@@ -35,50 +37,80 @@ WRKSRC=		${WRKDIR}
 # There are two places where slib installation is explained: slib and guile.
 #
 #   slib:
-#     https://people.csail.mit.edu/jaffer/slib/Installation.html
+#     https://www.gnu.org/software/slib/html/slib-3c4/Installation.html
 #
-#   guile (all 3 have the same content):
+#   guile (both have the same content):
 #     3.0	https://doc.guix.gnu.org/guile/latest/en/html_node/SLIB-installation.html
 #     2.2	https://doc.guix.gnu.org/guile/2.2.7/en/html_node/SLIB-installation.html
-#     2.0	https://doc.guix.gnu.org/guile/2.0.14/en/html_node/SLIB-installation.html
-#
-# Note that devel/slib installs slib itself, into
-# ${PREFIX}/share/slib (plus doc and info, not related to guile).
-# This corresponds to steps 1,2 out of 5 in the slib manual.
-# slib then lists steps 3-5:
-#   - Configure the Scheme implementation(s) to locate the SLIB
-#     directory and implementation directories.
-#   - Arrange for each Scheme implementation to load its SLIB
-#     initialization file.
-#   - Build the SLIB catalog for each Scheme implementation.
+
+# Key concepts in slib installation:
+#   (library-vicinity), initialized to (getenv "SCHEME_LIBBRARY_PATH")
+#   (implementation-vicinity), initialized (getenv "GUILE_IMPLEMENTATION_PATH")
+# "library" is the directory containing slib scm files.
+# "implmentation" is where the slib catalog should be written.
+# This is discussed further, but is mentioned early to reduce confusion.
+
+# Somewhat confusingly, the slib manual lists 5 steps, and that has
+# numbered sections that explain various parts of the steps, but the
+# section numbering does not correspond to the 5 steps.  We number the
+# steps according to the unnumbered bulleted list.
+
+# The devel/slib package installs slib into ${PREFIX}/share/slib (plus
+# doc and info, which are not related to guile).
+# This corresponds to steps 1 and 2 in the slib manual:
+#   - 1 Unpack the SLIB distribution.
+#       Reading 8.1.1, this is wget/tar x/configure/make install.
+#   - 2 Install documentation and slib script.
+#       This is unclear, as make install ought to have done that.  For now
+#       we consider it to have been done by devel/slib.
+
+# slib then lists steps 3, 4 and 5:
+#   - 3 Configure the Scheme implementation(s) to locate the SLIB
+#       directory and implementation directories.
+#   - 4 Arrange for each Scheme implementation to load its SLIB
+#       initialization file.
+#   - 5 Build the SLIB catalog for each Scheme implementation.
 # Step 3 is handled with a symlink from guile's site dir to slib.
 # Step 4 is not necessary as (ice-9 slib) is built in to guile.
 # Step 5 is handled by building the catalog into the right location.
 
 # slib says that with modern guile, people wanting to have slib
 # available in guile should invoke guile as
-#    guile -l ${SCHEME_LIBRARY_PATH}guile.init-l ${SCHEME_LIBRARY_PATH}guile.use
+#    guile -l ${SCHEME_LIBRARY_PATH}guile.init -l ${SCHEME_LIBRARY_PATH}/guile.use
 # but notes that guile has a different way.  We reject asking users to
 # invoke guile specially; they should be able to just type
 #   (use-modules (ice-9 slib))
 # in any guile invocation.
-#
+
 # guile says to either set SCHEME_LIBRARY_PATH in the environment, or
 # symlink slib:
 #   ln -s /usr/local/lib/slib /usr/local/share/guile/3.0/slib
 # (which of course should be ${PREFIX} instead of /usr/local).
-#
-# SCHEME_LIBARY_PATH is used by slib.  Both slib and guile imply that
-# the value of SCHEME_LIBRARY_PATH should be the pathname where slib
-# is installed, with a trailing /, e.g. `/usr/local/lib/slib/`.  If
-# SCHEME_LIBRARY_PATH is not defined, slib's guile-2.init constructs a
-# path from where guile-2.init was found.  Thus we do nots et
-# SCHEME_LIBRARY_PATH.
-#
+# Note that this is not the site directory; see below.
+
+# slib initalizes (library-vicinity) from SCHEME_LIBARY_PATH.  Both
+# slib and guile imply that the value of SCHEME_LIBRARY_PATH should be
+# the pathname where slib is installed, with a trailing /,
+# e.g. `/usr/local/lib/slib/`.  If SCHEME_LIBRARY_PATH is not defined,
+# slib's guile-2.init constructs a path from where guile-2.init was
+# found.  Thus we do not set SCHEME_LIBRARY_PATH.
+
 # guile documents that additional scheme files that are not part of
 # guile should be installed in the site directory:
 #   guile -c "(use-modules (ice-9 pretty-print)) (pretty-print (%site-dir))"
 #   "/usr/pkg/guile/3.0/share/guile/site/3.0"
+
+# The implementation of (ice-9 slib) finds and loads slib/guile.init,
+# with three approaches.
+#   - load from (assq-ref %guile-build-info 'datadir) which is typically
+#     /usr/pkg/guile/3.0/share.  This fails because we do not put a
+#     symlink there.
+#   - load from /usr/share.  That of course fails.
+#   - load using the normal load path.  Because there is a slib symlink
+#     in the version-specific site dir, this succeeds.
+
+# \todo In 3.3.4, slibs's (require) faults, failing to find provided?, which is
+# redefined to slib:provided.   Raise with upstream.
 
 SITE_DIR=		guile/${GUILE_DIR}/share/guile/site/${GUILE_DIR}
 INSTALLATION_DIRS=	${SITE_DIR}
@@ -86,9 +118,9 @@ INSTALLATION_DIRS=	${SITE_DIR}
 PRINT_PLIST_AWK+=	{ gsub(/^${SITE_DIR:S|/|\\/|g}/, "$${SITE_DIR}"); }
 PLIST_SUBST+=		SITE_DIR=${SITE_DIR}
 
-# Create symlink to slib from SITE_DIR, and build the catalog.
-# The RM commands are superfluous in the normal case, but needed if
-# install fails and one re-runs it.
+# Create symlink to slib from SITE_DIR, and build the catalog.  (The
+# RM commands are superfluous in the normal case, but needed if
+# install fails and one re-runs it.)
 # The GUILE_LOAD_PATH setting is necessary so that guile will find
 # slib in the destdir before it is installed.
 # The GUILE_IMPLEMENTATION_PATH setting is necessary so that slib
