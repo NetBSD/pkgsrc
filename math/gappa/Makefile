@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.6 2026/12/09 21:31:13 nros Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/28 20:17:03 alnsn Exp $
 
-DISTNAME=	gappa-1.6.1
+DISTNAME=	gappa-1.8.3
 CATEGORIES=	math
 MASTER_SITES=	https://gappa.gitlabpages.inria.fr/releases/
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
-HOMEPAGE=	http://gappa.gforge.inria.fr/
+HOMEPAGE=	https://gappa.gitlabpages.inria.fr/
 COMMENT=	Formal verification tool for numerical programs
 LICENSE=	cecill-2.1 OR gnu-gpl-v3
 
