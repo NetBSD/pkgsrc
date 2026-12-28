@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9402 2026/12/28 10:05:51 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9403 2026/12/28 10:06:09 kikadf Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13837,3 +13837,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/qlot to 1.8.12 [ktnb 2026-12-28]
 	Updated databases/p5-SQL-Abstract to 2.000004 [wiz 2026-12-28]
 	Updated devel/iaito to 6.2.6 [wiz 2026-12-28]
+	Updated wayland/wlroots to 0.20.3 [kikadf 2026-12-28]
