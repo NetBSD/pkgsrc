@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.17 2026/10/11 05:57:56 adam Exp $
+$NetBSD: distinfo,v 1.18 2026/12/28 11:50:37 wiz Exp $
 
-BLAKE2s (SPIRV-LLVM-Translator-22.1.7.tar.gz) = e67e4835b1c38cac99d275260c18ee6b53d0491ba36c8426cd28420048b145b4
-SHA512 (SPIRV-LLVM-Translator-22.1.7.tar.gz) = 5b6200944064ad32f0b1702c5485531f8a4607b806e2d76bfb724c4f3a4878a98c321dc0374e18201c803bf1ced6e76af673575d520029b43298ba42c6d8d736
-Size (SPIRV-LLVM-Translator-22.1.7.tar.gz) = 1892215 bytes
+BLAKE2s (SPIRV-LLVM-Translator-22.1.9.tar.gz) = a4e2cfb152881daffb7114f2831a781f6be72f4644927c46a0eaf992fb0f9399
+SHA512 (SPIRV-LLVM-Translator-22.1.9.tar.gz) = cfb32fa95c8fad27b5aeb8cfbb6d00f7569f7eb6555da53c35e71feabdadcfac98a1ad6c17c6d77ecbdabad55c2cfc85664e1606e227787b38b65fd5cf116578
+Size (SPIRV-LLVM-Translator-22.1.9.tar.gz) = 1909816 bytes
