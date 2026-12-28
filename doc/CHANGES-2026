@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9424 2026/12/28 20:20:24 morr Exp $
+$NetBSD: CHANGES-2026,v 1.9425 2026/12/28 21:19:21 alnsn Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13862,3 +13862,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/arping to 2.30 [drixter 2026-12-28]
 	Updated math/gappa to 1.8.3 [alnsn 2026-12-28]
 	Updated editors/vim-share to 9.2.1617 [morr 2026-12-28]
+	Added math/rocq-gappalib version 1.11.0 [alnsn 2026-12-28]
