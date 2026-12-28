@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9417 2026/12/28 15:23:46 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9418 2026/12/28 16:29:22 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13854,3 +13854,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-regex to 2026.12.31 [adam 2026-12-28]
 	Updated devel/kyua to 0.16.1 [adam 2026-12-28]
 	Updated textproc/utf8-cpp to 5.0.2 [adam 2026-12-28]
+	Updated devel/slib to 3.3.2 [gdt 2026-12-28]
