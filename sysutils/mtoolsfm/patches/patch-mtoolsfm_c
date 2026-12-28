@@ -1,0 +1,11 @@
+--- src/mtoolsfm.c.orig	2026-12-28 17:37:43.947401001 +0000
++++ src/mtoolsfm.c	2026-12-28 17:38:01.653852589 +0000
+@@ -171,7 +171,7 @@
+     gtk_main_iteration ();
+ }
+ 
+-void change_pixmap(mode) {
++void change_pixmap(int mode) {
+   /* This is called from the lexer er.l for diagnostics from subprocesses. It will
+    * change the pixmap in the middle of the window to the MToolsFM logo (mode=1)
+    * or to one of the three clock pixmaps which are used by the lexer to produce a 

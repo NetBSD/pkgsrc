@@ -1,0 +1,12 @@
+$NetBSD: patch-er_l,v 1.1 2026/12/28 18:44:38 is Exp $
+
+--- src/er.l.orig	2026-12-28 17:09:57.173016676 +0000
++++ src/er.l	2026-12-28 17:10:21.510478063 +0000
+@@ -41,6 +41,7 @@
+ #include <string.h>
+ #include <libintl.h>
+ #include <sys/types.h>
++#include <time.h>
+ #include <unistd.h>
+ #include <fcntl.h>
+ #define _(String) gettext (String)

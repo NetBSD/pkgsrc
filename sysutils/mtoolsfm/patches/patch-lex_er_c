@@ -1,0 +1,10 @@
+--- src/lex.er.c.orig	2026-12-28 17:17:26.581917053 +0000
++++ src/lex.er.c	2026-12-28 17:17:30.072978657 +0000
+@@ -1322,6 +1322,7 @@
+ #include <string.h>
+ #include <libintl.h>
+ #include <sys/types.h>
++#include <time.h>
+ #include <unistd.h>
+ #include <fcntl.h>
+ #define _(String) gettext (String)
