@@ -1,4 +1,4 @@
-# $NetBSD: options.mk,v 1.1 2026/12/26 22:52:41 alnsn Exp $
+# $NetBSD: options.mk,v 1.2 2026/12/28 14:28:57 alnsn Exp $
 
 PKG_OPTIONS_VAR=	PKG_OPTIONS.why3
 PKG_SUPPORTED_OPTIONS=	lablgtk rocq
@@ -21,6 +21,7 @@ CONFIGURE_ARGS+=	--enable-coq-libs
 PLIST.rocq=		yes
 .include "../../lang/rocq/library.mk"
 DEPENDS+=	rocq-stdlib>=9.2.0:../../lang/rocq-stdlib
+DEPENDS+=	rocq-flocq>=4.2.2:../../math/rocq-flocq
 .else
 CONFIGURE_ARGS+=	--disable-coq-libs
 .endif

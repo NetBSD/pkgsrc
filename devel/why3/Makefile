@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/12/26 22:52:41 alnsn Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/28 14:28:57 alnsn Exp $
 
 DISTNAME=	why3-1.9.0
+PKGREVISION=	1
 CATEGORIES=	devel
 MASTER_SITES=	https://why3.gitlabpages.inria.fr/releases/
 

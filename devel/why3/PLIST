@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2026/12/26 22:52:41 alnsn Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/28 14:28:57 alnsn Exp $
 bin/isabelle_client
 bin/why3
 lib/ocaml/site-lib/why3/META
@@ -1072,7 +1072,17 @@ ${PLIST.rocq}lib/why3/coq/WellFounded.vo
 ${PLIST.rocq}lib/why3/coq/bool/Bool.vo
 ${PLIST.rocq}lib/why3/coq/bv/BV_Gen.vo
 ${PLIST.rocq}lib/why3/coq/bv/Pow2int.vo
+${PLIST.rocq}lib/why3/coq/floating_point/Double.vo
+${PLIST.rocq}lib/why3/coq/floating_point/DoubleFormat.vo
+${PLIST.rocq}lib/why3/coq/floating_point/GenFloat.vo
+${PLIST.rocq}lib/why3/coq/floating_point/Rounding.vo
+${PLIST.rocq}lib/why3/coq/floating_point/Single.vo
+${PLIST.rocq}lib/why3/coq/floating_point/SingleFormat.vo
 ${PLIST.rocq}lib/why3/coq/for_drivers/ComputerOfEuclideanDivision.vo
+${PLIST.rocq}lib/why3/coq/ieee_float/Float32.vo
+${PLIST.rocq}lib/why3/coq/ieee_float/Float64.vo
+${PLIST.rocq}lib/why3/coq/ieee_float/GenericFloat.vo
+${PLIST.rocq}lib/why3/coq/ieee_float/RoundingMode.vo
 ${PLIST.rocq}lib/why3/coq/int/Abs.vo
 ${PLIST.rocq}lib/why3/coq/int/ComputerDivision.vo
 ${PLIST.rocq}lib/why3/coq/int/Div2.vo
@@ -1120,6 +1130,7 @@ ${PLIST.rocq}lib/why3/coq/real/PowerReal.vo
 ${PLIST.rocq}lib/why3/coq/real/Real.vo
 ${PLIST.rocq}lib/why3/coq/real/RealInfix.vo
 ${PLIST.rocq}lib/why3/coq/real/Square.vo
+${PLIST.rocq}lib/why3/coq/real/Truncate.vo
 ${PLIST.rocq}lib/why3/coq/set/Cardinal.vo
 ${PLIST.rocq}lib/why3/coq/set/Fset.vo
 ${PLIST.rocq}lib/why3/coq/set/FsetInduction.vo
