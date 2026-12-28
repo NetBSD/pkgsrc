@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/10/31 17:38:08 kikadf Exp $
+$NetBSD: distinfo,v 1.3 2026/12/28 11:13:55 kikadf Exp $
 
-BLAKE2s (labwc-tweaks-0.2.0.tar.gz) = b5a4d9cd29251d1a7a41c6785fd17c20fc8e0ba5f966edac72c9922e711ca1e7
-SHA512 (labwc-tweaks-0.2.0.tar.gz) = ebb3faa72b0fa8070ad1fc928e7ee0e2d32d56b80a0c6d3807695e55078a345ff55e3facabd28dbbc0f2984fc0f1936ecb61b025d617f47e634b3fa82077e246
-Size (labwc-tweaks-0.2.0.tar.gz) = 304511 bytes
+BLAKE2s (labwc-tweaks-0.3.0.tar.gz) = 49ae3ba8304945a6bc64a44862d3075997a75b6b8aa22a93fd7d66f1ff8014d8
+SHA512 (labwc-tweaks-0.3.0.tar.gz) = 16d3a2ccca816d9bbdf30e8dc27c481f4d306b7614db9f3d5a64615329407e3c607129f323d664285a749f4594cfc3a7060cde5b4fafdb06e37579ef754b8f8b
+Size (labwc-tweaks-0.3.0.tar.gz) = 582810 bytes

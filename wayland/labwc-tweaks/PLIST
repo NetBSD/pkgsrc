@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2026/11/01 16:53:35 kikadf Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/28 11:13:55 kikadf Exp $
 bin/labwc-tweaks
 share/applications/labwc_tweaks.desktop
 share/icons/hicolor/scalable/apps/labwc_tweaks.svg
@@ -28,6 +28,7 @@ share/labwc-tweaks/translations/labwc-tweaks_kab.qm
 share/labwc-tweaks/translations/labwc-tweaks_kk.qm
 share/labwc-tweaks/translations/labwc-tweaks_ko.qm
 share/labwc-tweaks/translations/labwc-tweaks_lt.qm
+share/labwc-tweaks/translations/labwc-tweaks_lv.qm
 share/labwc-tweaks/translations/labwc-tweaks_ms.qm
 share/labwc-tweaks/translations/labwc-tweaks_nl.qm
 share/labwc-tweaks/translations/labwc-tweaks_pa.qm
