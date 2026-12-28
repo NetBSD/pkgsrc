@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.1 2026/12/15 21:13:59 ktnb Exp $
+$NetBSD: distinfo,v 1.2 2026/12/28 01:58:41 ktnb Exp $
 
 BLAKE2s (qlot/alexandria-20261129-git.tgz) = 85383ac1420803c4b9cbcd4ddef1a1cd46dadf920386f0023af7e88329869b87
 SHA512 (qlot/alexandria-20261129-git.tgz) = 242135a95efa4d91a5806bc6813880686d2108f08ade173ef0ea4357bca58da637988ebd04da72c88b964cb239c289db03815f7cc9066660f56d6a8d3ef19030
@@ -81,9 +81,9 @@ Size (qlot/mk-string-metrics-20180131-git.tgz) = 5395 bytes
 BLAKE2s (qlot/proc-parse-20190813-git.tgz) = 973328a448cd98902b4bdff2f465107ff2ef8525d2116f37315965ddf37b53da
 SHA512 (qlot/proc-parse-20190813-git.tgz) = 2d4b10a0e7dc81fb3991ed9f2a7b90b9470ad4f2c192059bed78a854863622882bb9fb2bec73df41d5294a62dd0e602fba926afeeed2673262ea51507a3cd7a3
 Size (qlot/proc-parse-20190813-git.tgz) = 8695 bytes
-BLAKE2s (qlot/qlot-1.8.7.tar.gz) = dcfa03635022c4238d23210e226218f83e68aad8fd15c6ea735bc414dca87a5f
-SHA512 (qlot/qlot-1.8.7.tar.gz) = 2230007bb8f6410f020cf7c0acca92cd72e56106ce9fea5a2c4dd602db59643e98184dd42015e7722f38cd5eb96703e66365cb0ac7233a33a7cc9e66c504f26d
-Size (qlot/qlot-1.8.7.tar.gz) = 322919 bytes
+BLAKE2s (qlot/qlot-1.8.12.tar.gz) = ce3502616a642f2f1d38237fc536ae549b8d5e094fb94ad22170d40a67317eb0
+SHA512 (qlot/qlot-1.8.12.tar.gz) = e380cafb55e368a812fbb6314871d2c92d2c6626e582f87043e70a5ef6432025b4e503bd93ef7df7d3e5a43f16feaef458b4b90c7348c173f9d969cc262bc3f6
+Size (qlot/qlot-1.8.12.tar.gz) = 443774 bytes
 BLAKE2s (qlot/quri-20260101-git.tgz) = 0b3f2ef7eeb24c0e7a1e4548db5ea4ed6dfebb8c734926b18a443905849c8214
 SHA512 (qlot/quri-20260101-git.tgz) = 6dc6d7eacd5a0a7523ceab77141e33ed4e7acafa2435c7a2337e89c52f030f9583e631a337cf3b93dcf8e7e3a6e0c0920222ffde7cb27c3bb6a0826ac822b05d
 Size (qlot/quri-20260101-git.tgz) = 72078 bytes
