@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/28 12:40:35 alnsn Exp $
+
+BLAKE2s (flocq-4.2.2.tar.gz) = 93752377c2664cac372bca00935d3684213a9ceeec53d52c42c62a16b38793cf
+SHA512 (flocq-4.2.2.tar.gz) = 8afd91b74133dcce17a78aa923ad7fcedefeb46bf1f71b78e4e4c1900b936ebe5129924c7353c2728b4879601b44686ece98af89e2e779199bd3ccb77139c6f9
+Size (flocq-4.2.2.tar.gz) = 448013 bytes
