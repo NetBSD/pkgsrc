@@ -1,15 +1,15 @@
-# $NetBSD: Makefile,v 1.22 2025/11/17 11:01:26 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/28 18:08:07 is Exp $
 #
 
-DISTNAME=	MToolsFM-1.9-3
-PKGNAME=	mtoolsfm-1.9.3
-PKGREVISION=	6
+DISTNAME=	MToolsFM-1.9.5
+PKGNAME=	mtoolsfm-1.9.5
 CATEGORIES=	sysutils
-MASTER_SITES=	http://www.core-coutainville.org/MToolsFM/archive/SOURCES/
+MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=mtoolsfm/}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://mtoolsfm.sourceforge.net/
 COMMENT=	Easy MS-DOS disk access without learning MS-DOS commands
+LICENSE=	gnu-gpl-v2
 
 DEPENDS+=	mtools>=3.9.7:../../sysutils/mtools
 

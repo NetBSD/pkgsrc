@@ -1,5 +1,10 @@
-@comment $NetBSD: PLIST,v 1.1.1.1 2002/06/09 22:47:51 agc Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/28 18:08:07 is Exp $
 bin/MToolsFM
 man/man1/MToolsFM.1
 share/locale/de/LC_MESSAGES/MToolsFM.mo
+share/locale/en@boldquot/LC_MESSAGES/MToolsFM.mo
+share/locale/en@quot/LC_MESSAGES/MToolsFM.mo
 share/locale/fr/LC_MESSAGES/MToolsFM.mo
+share/locale/pt_BR/LC_MESSAGES/MToolsFM.mo
+share/locale/pt_PT/LC_MESSAGES/MToolsFM.mo
+share/locale/ru/LC_MESSAGES/MToolsFM.mo

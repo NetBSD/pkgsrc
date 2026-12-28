@@ -1,7 +1,9 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 11:19:52 nia Exp $
+$NetBSD: distinfo,v 1.8 2026/12/28 18:08:07 is Exp $
 
-BLAKE2s (MToolsFM-1.9-3.tar.gz) = a30c7a90345e9bff9f296f4c90cbb0e9a4118c4cd9a7f9166312d70ca3de5d97
-SHA512 (MToolsFM-1.9-3.tar.gz) = 5743fd93c23d56af78a0b7d64eb7e0c4fc548982e75ac8920a0e57e34b8b6536b3033aa48d99a96412d2f8c1baafe38a027f2b8b8ecfb6f74ec01b004756a0f9
-Size (MToolsFM-1.9-3.tar.gz) = 177388 bytes
+BLAKE2s (MToolsFM-1.9.5.tar.gz) = fa0004c877a00d67c55cbb602f8ada66c40477c7b50c15d95fea2d05b3cf1d96
+SHA512 (MToolsFM-1.9.5.tar.gz) = 7602ce3ac81bbdc31819aa2bc92b9dc6519dc42e38c3e84776e85cba304ec8565ec61899739c8a65c3f1269e98289b3e635107535cf7b26a96c72fbc39c566b3
+Size (MToolsFM-1.9.5.tar.gz) = 437683 bytes
 SHA1 (patch-aa) = fb08f6b930a48a4b289ddb78e0961488b0228efe
-SHA1 (patch-ab) = 8160e79d321c0c0b146791ae0b20ef0b64d2727e
+SHA1 (patch-er_l) = fbc3ddf25cf89706279732e9186f368df98cf703
+SHA1 (patch-lex_er_c) = 53e79601f61f5c6867e100ab155fc7600a5ccdba
+SHA1 (patch-mtoolsfm_c) = 84d0a37d583d647079702bab9ce2373479dc66c9
