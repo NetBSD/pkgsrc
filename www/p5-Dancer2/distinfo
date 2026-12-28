@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.61 2026/10/29 10:43:08 wen Exp $
+$NetBSD: distinfo,v 1.62 2026/12/28 13:08:12 wen Exp $
 
-BLAKE2s (Dancer2-2.3.0.tar.gz) = 31552ead93edac91ac2fd6c1afa0fb479cdecef065bf943231d5e3dfdba8b2e9
-SHA512 (Dancer2-2.3.0.tar.gz) = 17729cb0a390ff7cf427ebfbb6d32a79d0fc8321ce9660af8824710604ac43415654f5df46f98a6878d8e6c00f58ce4ec058f1d38e591d657ac03470672652b9
-Size (Dancer2-2.3.0.tar.gz) = 493689 bytes
+BLAKE2s (Dancer2-2.3.1.tar.gz) = 1f9e72cb1b9bfb74cc97786629dd269e08d503aa966e5fabb5ee7d4b3a422537
+SHA512 (Dancer2-2.3.1.tar.gz) = 9dacfa9a1d7719a65a5bc973d5a7d473447f60ea7613891320e978d014ff83484133489ae71fdcbee1670848b5c5094bd3881a0c996e16de3445447b57aec89c
+Size (Dancer2-2.3.1.tar.gz) = 497217 bytes
