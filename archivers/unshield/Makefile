@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2025/04/03 16:22:13 adam Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/28 18:45:36 wiz Exp $
 
-DISTNAME=	unshield-1.6.2
+DISTNAME=	unshield-1.7.0
 CATEGORIES=	archivers
 MASTER_SITES=	${MASTER_SITE_GITHUB:=twogood/}
 

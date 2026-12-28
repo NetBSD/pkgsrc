@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.16 2025/04/03 16:22:13 adam Exp $
+$NetBSD: distinfo,v 1.17 2026/12/28 18:45:36 wiz Exp $
 
-BLAKE2s (unshield-1.6.2.tar.gz) = 8c90994ef4a2a16c24f3e4b471ff9a3a2d0d59ec0f8d1b2fd13581142cddb09b
-SHA512 (unshield-1.6.2.tar.gz) = fd3b604e8aa3347a1dc58396d6b9a74b167718908a7f3419dce0a57caaa5d67c3e816da74f05d6690707d09348f9898ea321a80e85a01717eedbf18e60abb3d4
-Size (unshield-1.6.2.tar.gz) = 42833 bytes
+BLAKE2s (unshield-1.7.0.tar.gz) = 38f76d52a14b75ff64889efa6bedc391da7f99d699a9f6bc1dcce2cff6200a6a
+SHA512 (unshield-1.7.0.tar.gz) = 705f9cbfecdd1a69af5acbd74e5fe25e5f3bb272a4ceaa18814497bd6d9c2679128f58f3e283da8543f241dab09223f0e54a6f46f7b3e4648265fccaaf265a0a
+Size (unshield-1.7.0.tar.gz) = 53976 bytes
