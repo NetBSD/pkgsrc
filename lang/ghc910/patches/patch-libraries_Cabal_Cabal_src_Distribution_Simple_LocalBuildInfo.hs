@@ -1,4 +1,4 @@
-$NetBSD: patch-libraries_Cabal_Cabal_src_Distribution_Simple_LocalBuildInfo.hs,v 1.2 2026/12/28 12:31:01 pho Exp $
+$NetBSD: patch-libraries_Cabal_Cabal_src_Distribution_Simple_LocalBuildInfo.hs,v 1.3 2026/12/28 19:49:30 pho Exp $
 
 Fix a bug in the rpath handling in Cabal. The upstream has once attempted
 to fix it (https://github.com/haskell/cabal/pull/4033) but the fix turned
@@ -25,7 +25,12 @@ external dependency. This means "cabal build" links executables (and dyn
 libs) with rpaths to the build dir embedded, but it's fine because "cabal
 install" relinks them before installation.
 
-TODO: Upstream this patch. The fix is not pkgsrc-specific at all.
+While this is really an upstream bug, it is presumably not eligible for
+upstreaming. This is because Cabal now uses relative rpaths on most
+platforms (see
+patch-libraries_Cabal_Cabal_src_Distribution_Simple_GHC_Build_Link.hs) but
+we hate it, so we resurrect its now half-dead code. This bug probably won't
+rise up on surface in the upstream's setup.
 
 --- libraries/Cabal/Cabal/src/Distribution/Simple/LocalBuildInfo.hs.orig	2025-09-10 16:05:57.000000000 +0000
 +++ libraries/Cabal/Cabal/src/Distribution/Simple/LocalBuildInfo.hs
