@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/12/06 14:38:55 wiz Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/28 15:23:26 adam Exp $
 
-DISTNAME=	utf8-cpp-5.0.1
+DISTNAME=	utf8-cpp-5.0.2
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nemtrif/}
 GITHUB_PROJECT=	utfcpp
