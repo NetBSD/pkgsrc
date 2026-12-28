@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9409 2026/12/28 11:14:09 kikadf Exp $
+$NetBSD: CHANGES-2026,v 1.9410 2026/12/28 11:45:13 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13844,3 +13844,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated x11/modular-xorg-xephyr to 26.1.0 [wiz 2026-12-28]
 	Updated devel/wayland to 1.26.0 [wiz 2026-12-28]
 	Updated wayland/labwc-tweaks to 0.3.0 [kikadf 2026-12-28]
+	Updated wayland/xwayland to 26.1.0 [wiz 2026-12-28]

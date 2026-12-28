@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28678 2026/12/28 10:30:00 wiz Exp $
+$NetBSD: TODO,v 1.28679 2026/12/28 11:45:13 wiz Exp $
 
 Suggested new packages
 ======================
@@ -1390,7 +1390,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o xtux-20030306
 	o xu4-1.4
 	o xview-3.2.1.4.25.5
-	o xwayland-26.1.0
 	o xwrits-2.26
 	o yacas-1.6.1
 	o yafc-1.1
