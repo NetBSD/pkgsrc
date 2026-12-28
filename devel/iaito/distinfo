@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2025/01/31 12:34:10 wiz Exp $
+$NetBSD: distinfo,v 1.3 2026/12/28 10:05:43 wiz Exp $
 
-BLAKE2s (iaito-5.9.9.tar.gz) = b018d1216bb4f9ebe12a8c2f0a1b41231e9fb57660ebf75daedb7b5a0cd7fb8d
-SHA512 (iaito-5.9.9.tar.gz) = 8794f49a15b3a73ca7532d4297278975ce7c6e29b30be30736370bc7f9b2e328725fbbc02ac928bc7637bc4ed7693091787c58ca51acfac7aa0b1b36645cb35f
-Size (iaito-5.9.9.tar.gz) = 2865917 bytes
+BLAKE2s (iaito-6.2.6.tar.gz) = 91b9f4b85b0efea205fc75c25857ee30016ac6cc7380778326366a4ff0747a6c
+SHA512 (iaito-6.2.6.tar.gz) = 214a3b35556eee6f0ce0d2042107b03819d74ced581ff7a069d0d99424daf520c142b5811faa828733435ae39dc87b22994d0ded555bcd55c98b85b3ffa98c39
+Size (iaito-6.2.6.tar.gz) = 2672349 bytes

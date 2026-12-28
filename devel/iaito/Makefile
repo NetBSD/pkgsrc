@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.31 2026/12/18 13:31:14 wiz Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/28 10:05:43 wiz Exp $
 
-DISTNAME=	iaito-5.9.9
-PKGREVISION=	14
+DISTNAME=	iaito-6.2.6
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=radareorg/}
 
