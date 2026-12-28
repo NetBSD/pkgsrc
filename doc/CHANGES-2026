@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9419 2026/12/28 17:30:14 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9420 2026/12/28 18:45:45 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13857,3 +13857,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/slib to 3.3.2 [gdt 2026-12-28]
 	Updated www/py-httpcore2 to 2.18.3 [adam 2026-12-28]
 	Updated www/py-httpx2 to 2.18.3 [adam 2026-12-28]
+	Updated archivers/unshield to 1.7.0 [wiz 2026-12-28]
