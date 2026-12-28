@@ -1,10 +1,20 @@
-$NetBSD: patch-aa,v 1.1.1.1 2000/10/18 09:35:40 itojun Exp $
---- Makefile-	Wed Oct 18 18:24:04 2000
-+++ Makefile	Wed Oct 18 18:24:28 2000
-@@ -4,4 +4,5 @@
+$NetBSD: patch-aa,v 1.2 2026/12/28 16:00:37 wiz Exp $
+
+Honor CFLAGS and LDFLAGS.
+
+--- Makefile.orig	1995-11-22 15:13:54.000000000 +0000
++++ Makefile
+@@ -2,10 +2,11 @@ MANDIR=/usr/local/man/man$(MANEXT)
+ BINDIR=/usr/local/bin
+ MANEXT=1
  MANDIR=/usr/local/man/man$(MANEXT)
 -CFLAGS=-O
 +#CFLAGS=-O
  
 +all: untex
  untex: untex.c
+-	$(CC) $(CFLAGS) -o untex untex.c
++	$(CC) $(CFLAGS) $(LDFLAGS) -o untex untex.c
+ 
+ install: untex
+ 	cp untex $(BINDIR)
