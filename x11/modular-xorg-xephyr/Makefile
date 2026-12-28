@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.32 2026/06/03 13:13:05 wiz Exp $
+# $NetBSD: Makefile,v 1.33 2026/12/28 10:30:12 wiz Exp $
 
 DISTNAME=	xorg-server-${XORG_VERSION}
 PKGNAME=	modular-xorg-xephyr-${XORG_VERSION}
@@ -13,12 +13,10 @@ BROKEN_ON_PLATFORM+=	Darwin-*-*
 
 .include "../../x11/modular-xorg-server/Makefile.common"
 
-CONFIGURE_ARGS+=	--disable-xorg
-CONFIGURE_ARGS+=	--disable-xnest
-CONFIGURE_ARGS+=	--disable-xwayland
-CONFIGURE_ARGS+=	--enable-xephyr
-CONFIGURE_ARGS+=	--enable-kdrive
-CONFIGURE_ARGS+=	--disable-xvfb
+MESON_ARGS+=		-Dxorg=false
+MESON_ARGS+=		-Dxephyr=true
+MESON_ARGS+=		-Dxnest=false
+MESON_ARGS+=		-Dxvfb=false
 
 post-install:
 	${RM} ${DESTDIR}${PREFIX}/lib/xorg/protocol.txt
