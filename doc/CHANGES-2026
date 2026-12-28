@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9398 2026/12/27 23:51:30 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.9399 2026/12/28 00:02:36 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13833,3 +13833,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-coverage to 7.18.1 [adam 2026-12-27]
 	Updated audio/kew to 4.4.6 [ktnb 2026-12-27]
 	Updated graphics/shader-slang to 2026.24.2 [ktnb 2026-12-27]
+	Updated devel/unordered-dense to 5.5.0 [ktnb 2026-12-28]
