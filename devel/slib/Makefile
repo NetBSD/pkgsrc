@@ -1,19 +1,20 @@
-# $NetBSD: Makefile,v 1.45 2024/09/04 23:36:52 gdt Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/28 16:29:16 gdt Exp $
 
-DISTNAME=	slib-3c1
+DISTNAME=	slib-3c2
 #
-# Convert the version number as follows 2d2 -> 2.4.2, where the d is
-# changed to a 4, representing the 4th letter.
-# Thus, 3a1 -> 3.1.1
+# Convert the version number as follows 2d2 -> 2.4.2, where d is
+# treated as 4, letter - 'a' + 1
 #
-# Also update guile-slib and guile22-slib.
+# When updating, also update/test scheme-implementation-specific glue packages:
+#   guile*-slib
 #
-PKGNAME=	slib-3.3.1
+PKGNAME=	slib-3.3.2
 CATEGORIES=	devel
-MASTER_SITES=	http://groups.csail.mit.edu/mac/ftpdir/scm/
+MASTER_SITES=	${MASTER_SITE_GNU:=slib/}
+#http://groups.csail.mit.edu/mac/ftpdir/scm/
 
 MAINTAINER=	gdt@NetBSD.org
-HOMEPAGE=	https://people.csail.mit.edu/jaffer/SLIB.html
+HOMEPAGE=	https://www.gnu.org/software/slib
 COMMENT=	Portable Scheme library of compatibility and utility functions
 
 #LICENSE=	TODO: many licenses, all either PD or acceptable, in theory
@@ -37,6 +38,8 @@ SUBST_SED.scmpath=	-e "s|/usr/share/slib|${PREFIX}/share/slib|"
 # as a possible hint to my future self struggling with guile/slib.
 #	cd ${DESTDIR}${SLIBDIR} && ${LN} -s . slib
 
+# \todo Upstream instructions say to use make install.  Either do
+# that, or explain why not.
 do-install:
 	cd ${WRKSRC}; ${INSTALL_DATA} *.scm *.init ${DESTDIR}${SLIBDIR}
 	cd ${WRKSRC}; ${INSTALL_DATA} README FAQ ${DESTDIR}${DOCDIR}
