@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9416 2026/12/28 14:39:46 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9417 2026/12/28 15:23:46 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13852,3 +13852,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/mtools to 4.0.51 [is 2026-12-28]
 	Updated security/heimdal to 7.9.0 [adam 2026-12-28]
 	Updated textproc/py-regex to 2026.12.31 [adam 2026-12-28]
+	Updated devel/kyua to 0.16.1 [adam 2026-12-28]
+	Updated textproc/utf8-cpp to 5.0.2 [adam 2026-12-28]
