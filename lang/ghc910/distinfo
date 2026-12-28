@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.15 2026/11/13 14:26:06 pho Exp $
+$NetBSD: distinfo,v 1.16 2026/12/28 12:31:01 pho Exp $
 
 BLAKE2s (ghc-9.10.3-src.tar.xz) = 9df2bcc2c154a19012bbc68a86cc6ff350122982a1a400e776199b2960d8f3a5
 SHA512 (ghc-9.10.3-src.tar.xz) = 730a705d10795eb44783d39bc1a5b3ee0bbdc0ef85a6a0f2d60439159a8329856eeb4b2208fb5fe33385bafe7412af66f1ff50e0f98c2c1e6f83688789a8c224
@@ -40,7 +40,7 @@ SHA1 (patch-hadrian_src_Settings_Packages.hs) = e23eb2cf7fc96065a60a9d12bb5f4195
 SHA1 (patch-libraries_Cabal_Cabal-syntax_Cabal-syntax.cabal) = 239bfa58283d1ccea78afa7853cc4b12f66da86d
 SHA1 (patch-libraries_Cabal_Cabal_src_Distribution_Simple_GHC.hs) = 365abd84b9a2ac9ab3e325ffa769823b28d20696
 SHA1 (patch-libraries_Cabal_Cabal_src_Distribution_Simple_GHC_Build_Link.hs) = 1a25bd801ad3984b0e86dae5dcd30f0b36ab28f7
-SHA1 (patch-libraries_Cabal_Cabal_src_Distribution_Simple_LocalBuildInfo.hs) = a6c0a2934e0e2371635919b591d35b75da7f105a
+SHA1 (patch-libraries_Cabal_Cabal_src_Distribution_Simple_LocalBuildInfo.hs) = 6ea915fe28fa1dc7f35b8a2e48beac252a8d66b8
 SHA1 (patch-libraries_Cabal_Cabal_src_Distribution_Simple_Register.hs) = 7630d0170d7dc9b17f15b5eacc2c783e07adbd7f
 SHA1 (patch-libraries_base_src_System_CPUTime.hsc) = ec358676996072b18125c01f18d8c01a9934f726
 SHA1 (patch-libraries_base_src_System_CPUTime_Posix_Times.hsc) = 4c43abbdcfc35e35257acede8bbe47324f23ebcb

@@ -1,9 +1,10 @@
-# $NetBSD: Makefile,v 1.9 2026/11/13 14:26:06 pho Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/28 12:31:01 pho Exp $
 # -----------------------------------------------------------------------------
 # Package metadata
 #
 DISTNAME=	ghc-9.10.3-src
 PKGNAME=	${DISTNAME:S/-src$//}
+PKGREVISION=	1
 CATEGORIES=	lang
 MASTER_SITES=	https://downloads.haskell.org/~ghc/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.xz
