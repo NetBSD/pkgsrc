@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.42 2026/07/16 19:04:03 wiz Exp $
+# $NetBSD: Makefile,v 1.42.4.1 2026/12/28 22:52:23 maya Exp $
 
-DISTNAME=		Email-Simple-2.218
+DISTNAME=		Email-Simple-2.220
 PKGNAME=		p5-${DISTNAME}
-PKGREVISION=		4
 CATEGORIES=		mail perl5
-MASTER_SITES=		${MASTER_SITE_PERL_CPAN:=Email/}
+MASTER_SITES=		${MASTER_SITE_PERL_CPAN:=../../authors/id/R/RJ/RJBS/}
 
 MAINTAINER=		pkgsrc-users@NetBSD.org
 HOMEPAGE=		https://metacpan.org/release/Email-Simple
