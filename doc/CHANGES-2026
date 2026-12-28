@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9426 2026/12/28 21:47:08 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9427 2026/12/28 21:54:17 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13864,3 +13864,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated editors/vim-share to 9.2.1617 [morr 2026-12-28]
 	Added math/rocq-gappalib version 1.11.0 [alnsn 2026-12-28]
 	Updated textproc/p5-Search-Xapian to 1.2.25.7 [wiz 2026-12-28]
+	Updated net/rsync to 3.5.3 [wiz 2026-12-28]
