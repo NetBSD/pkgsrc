@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.36 2026/11/11 11:52:53 wiz Exp $
+# $NetBSD: Makefile,v 1.37 2026/12/28 10:55:21 wiz Exp $
 
-DISTNAME=	wayland-1.25.0
-PKGREVISION=	1
+DISTNAME=	wayland-1.26.0
 CATEGORIES=	devel
 MASTER_SITES=	https://gitlab.freedesktop.org/wayland/wayland/-/releases/${PKGVERSION_NOREV}/downloads/
 EXTRACT_SUFX=	.tar.xz
