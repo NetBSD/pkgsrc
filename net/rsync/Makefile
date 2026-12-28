@@ -1,8 +1,6 @@
-# $NetBSD: Makefile,v 1.138 2026/11/06 11:52:39 wiz Exp $
+# $NetBSD: Makefile,v 1.139 2026/12/28 21:54:07 wiz Exp $
 
 .include "Makefile.common"
-
-PKGREVISION=	1
 
 COMMENT=	Network file distribution/synchronisation utility
 
@@ -26,16 +24,17 @@ SUBST_FILES.paths=	rsync.1 rsyncd.conf.5
 SUBST_SED.paths=	-e 's|/etc/rsyncd|${PKG_SYSCONFDIR}/rsyncd|g'
 SUBST_SED.paths+=	-e 's|/usr/bin/rsync|${PREFIX}/bin/rsync|g'
 
-# test status as of 3.5.2
-# 242 passed
-# 6 failed
-# 129 skipped
+# test status as of 3.5.3
+# 289 passed
+#  34 failed
+#   2 skipped
+#  79 unsupported
+#  49 N/A
 
 .include "options.mk"
 
 .include "../../archivers/lz4/buildlink3.mk"
-# needed for testing
-#.include "../../lang/python/tool.mk"
+.include "../../lang/python/tool.mk"
 .include "../../converters/libiconv/buildlink3.mk"
 .include "../../devel/libidn2/buildlink3.mk"
 .include "../../devel/popt/buildlink3.mk"

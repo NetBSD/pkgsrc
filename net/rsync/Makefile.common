@@ -1,9 +1,9 @@
-# $NetBSD: Makefile.common,v 1.4 2026/11/04 16:56:24 wiz Exp $
+# $NetBSD: Makefile.common,v 1.5 2026/12/28 21:54:07 wiz Exp $
 #
 # used by net/rsync/Makefile
 # used by net/rrsync/Makefile
 
-DISTNAME=	rsync-3.5.2
+DISTNAME=	rsync-3.5.3
 CATEGORIES=	net
 MASTER_SITES=	http://rsync.samba.org/ftp/rsync/
 MASTER_SITES+=	http://rsync.samba.org/ftp/rsync/old-versions/
