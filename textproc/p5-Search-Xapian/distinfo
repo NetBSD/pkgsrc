@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2022/03/01 15:45:37 schmonz Exp $
+$NetBSD: distinfo,v 1.23 2026/12/28 21:47:00 wiz Exp $
 
-BLAKE2s (Search-Xapian-1.2.25.5.tar.gz) = 6baf30c9ca8786936b2e5786374de64ca554af91adf69cec042798aa999626e6
-SHA512 (Search-Xapian-1.2.25.5.tar.gz) = 3099ba3f8726029d7a5c916f6b05d2d7cea41534b0f364687c7d9e0212340dca2a313a1ac8e0f6531a7c1084c8833a0e6d45bcff8fec32e0a6e5922bc0bcb81f
-Size (Search-Xapian-1.2.25.5.tar.gz) = 74960 bytes
+BLAKE2s (Search-Xapian-1.2.25.7.tar.gz) = cad9602dbdeb79818b58bf7c4be9062c04d38b9326c891e2a57c0f48f08e959a
+SHA512 (Search-Xapian-1.2.25.7.tar.gz) = 100c0666c646a17b465b15be8ccce9076ce7d77ae3243c1dc4a42d958cf7f52d8670ed7d0ae2166ab853acebff7de8b123ec6cfb30e915e8b26916989da4016a
+Size (Search-Xapian-1.2.25.7.tar.gz) = 75863 bytes
