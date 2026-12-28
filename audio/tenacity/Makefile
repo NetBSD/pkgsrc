@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2026/12/18 13:30:49 wiz Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/28 10:06:20 wiz Exp $
 
 DISTNAME=		tenacity-v1.3.5
 PKGNAME=		${DISTNAME:S/-v/-/}
-PKGREVISION=		7
+PKGREVISION=		8
 CATEGORIES=		audio
 MASTER_SITES=		${MASTER_SITE_CODEBERG:=tenacityteam/}
 CODEBERG_PROJECT=	tenacity
@@ -49,6 +49,6 @@ CMAKE_CONFIGURE_ARGS+=	-DPCH=OFF
 .include "../../multimedia/libogg/buildlink3.mk"
 .include "../../textproc/expat/buildlink3.mk"
 .include "../../x11/gtk3/buildlink3.mk"
-.include "../../x11/wxGTK32/buildlink3.mk"
+.include "../../x11/wxGTK34/buildlink3.mk"
 .include "../../graphics/hicolor-icon-theme/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
