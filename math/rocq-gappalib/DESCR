@@ -1,0 +1,3 @@
+Gappa support library provides vernacular files so that the certificates
+Gappa generates can be imported by the Rocq proof assistant. It also
+provides a `gappa` tactic that calls Gappa on the current Rocq goal.

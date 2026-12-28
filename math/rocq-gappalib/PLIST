@@ -1,0 +1,26 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/28 21:17:33 alnsn Exp $
+${OCAML_SITELIB}/coq-gappa/META
+${OCAML_SITELIB}/coq-gappa/gappatac.cmo
+${PLIST.ocaml-opt}${OCAML_SITELIB}/coq-gappa/gappatac.cmxs
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_common.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_decimal.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_definitions.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_dyadic.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_fixed.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_float.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_library.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_obfuscate.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_pred_abs.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_pred_bnd.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_pred_fixflt.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_pred_lin.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_pred_nzr.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_pred_rel.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_real.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_rewriting.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_round.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_round_aux.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_round_def.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_tactic.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_tree.vo
+${OCAML_SITELIB}/coq/user-contrib/Gappa/Gappa_user.vo

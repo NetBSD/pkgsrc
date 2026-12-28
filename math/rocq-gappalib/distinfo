@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/28 21:17:33 alnsn Exp $
+
+BLAKE2s (gappalib-coq-1.11.0.tar.gz) = 0d544b212beaf95170c6e73237241ad327f0e7c1b578bbeadd22bb56ee370f78
+SHA512 (gappalib-coq-1.11.0.tar.gz) = 654d4787998ce085b8ce7e6f6c266e826e9581b34002c1c0995972a3927800e5732f8e6205ea63047aca84327413f4e2f774e2c5627fe7b98fba809250c0b857
+Size (gappalib-coq-1.11.0.tar.gz) = 130033 bytes
