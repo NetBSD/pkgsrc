@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9420 2026/12/28 18:45:45 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9421 2026/12/28 18:51:41 is Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13858,3 +13858,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-httpcore2 to 2.18.3 [adam 2026-12-28]
 	Updated www/py-httpx2 to 2.18.3 [adam 2026-12-28]
 	Updated archivers/unshield to 1.7.0 [wiz 2026-12-28]
+	Updated sysutils/mtoolsfm to 1.9.95 [is 2026-12-28]
