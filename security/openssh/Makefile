@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.301 2026/11/15 19:37:06 wiz Exp $
+# $NetBSD: Makefile,v 1.302 2026/12/28 22:09:44 wiz Exp $
 
-DISTNAME=		openssh-10.6p2
-PKGREVISION=		1
+DISTNAME=		openssh-10.7p1
 CATEGORIES=		security
 MASTER_SITES=		${MASTER_SITE_OPENBSD:=OpenSSH/portable/}
 
