@@ -1,17 +1,16 @@
-# $NetBSD: Makefile,v 1.174 2026/12/17 06:09:28 riastradh Exp $
+# $NetBSD: Makefile,v 1.175 2026/12/28 14:37:46 adam Exp $
 
-DISTNAME=	heimdal-7.8.0
-PKGREVISION=	16
+DISTNAME=	heimdal-7.9.0
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=heimdal/}
-GITHUB_RELEASE=	${DISTNAME}
+GITHUB_TAG=	${DISTNAME}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	http://www.h5l.org/
 COMMENT=	Kerberos 5 implementation
 LICENSE=	modified-bsd
 
-TOOL_DEPENDS+=	p5-JSON-[0-9]*:../../converters/p5-JSON
+TOOL_DEPENDS+=	p5-JSON>=0:../../converters/p5-JSON
 
 CONFLICTS+=	arla-[0-9]*
 CONFLICTS+=	mit-krb5-[0-9]*
@@ -19,7 +18,7 @@ CONFLICTS+=	gss-[0-9]*
 CONFLICTS+=	kth-krb4-[0-9]*
 
 USE_LIBTOOL=		yes
-USE_TOOLS+=		autoconf automake bison flex:run perl
+USE_TOOLS+=		autoconf automake bison flex:run makeinfo perl
 PKGCONFIG_OVERRIDE+=	tools/heimdal-gssapi.pc.in
 MAKE_ENV+=		INSTALL_CATPAGES=no
 
@@ -81,20 +80,10 @@ INFO_FILES=		yes
 
 TEST_TARGET=		check
 
-# remove manpages conficting with OpenSSL keeping only the important ones
-pre-configure: pre-configure-man-conflicts
-pre-configure-man-conflicts: .PHONY
-	@${STEP_MSG} Removing OpenSSL man page conflicts
-	${RUN}cd ${WRKSRC}/doc/doxyout/hcrypto && \
-	${GREP} -e /hcrypto_ -e /page_ manpages > manpages.new && \
-	mv manpages.new manpages
-
 pre-configure: pre-configure-autoreconf
 pre-configure-autoreconf: .PHONY
 	@${STEP_MSG} Regenerating configure and Makefile.in
 	${RUN}cd ${WRKSRC} && autoreconf -fiv
-
-.include "../../databases/sqlite3/buildlink3.mk"
 
 # Linux does not have include/vis.h and expected include/glob.h.
 .if ${OPSYS} == "Linux"
@@ -109,6 +98,7 @@ PTHREAD_AUTO_VARS=	yes
 PTHREAD_AUTO_VARS=	yes
 .endif
 
+.include "../../databases/sqlite3/buildlink3.mk"
 .include "../../lang/python/pyversion.mk"
 .include "../../security/openssl/buildlink3.mk"
 # integrated editline configure script that always runs checks for this

@@ -1,4 +1,4 @@
-# $NetBSD: builtin.mk,v 1.23 2026/09/10 09:39:18 markd Exp $
+# $NetBSD: builtin.mk,v 1.24 2026/12/28 14:37:46 adam Exp $
 
 BUILTIN_PKG:=	heimdal
 
@@ -23,9 +23,9 @@ IS_BUILTIN.heimdal=	yes
 # heimdal in NetBSD<10 links against sqlite3, which might lead to linking
 # against multiple versions of sqlite3.
 # For that reason, do not accept that version as built-in.
-.if ${OPSYS} == "NetBSD" && ${OPSYS_VERSION} < 100000
+.  if ${OPSYS} == "NetBSD" && ${OPSYS_VERSION} < 100000
 IS_BUILTIN.heimdal=	no
-.endif
+.  endif
 .endif
 MAKEVARS+=		IS_BUILTIN.heimdal
 

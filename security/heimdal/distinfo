@@ -1,9 +1,8 @@
-$NetBSD: distinfo,v 1.60 2026/12/17 06:09:28 riastradh Exp $
+$NetBSD: distinfo,v 1.61 2026/12/28 14:37:46 adam Exp $
 
-BLAKE2s (heimdal-7.8.0.tar.gz) = 3f2654141605a1f54611c887ec8a7f55e45b00696983207d5779ad830e485cb8
-SHA512 (heimdal-7.8.0.tar.gz) = 0167345aca77d65b7a1113874eee5b65ec6e1fec1f196d57e571265409fa35ef95a673a4fd4aafbb0ab5fb5b246b97412353a68d6613a8aff6393a9f1e72999e
-Size (heimdal-7.8.0.tar.gz) = 10024936 bytes
-SHA1 (patch-aclocal.m4) = e84db12a9756e32deb929b0db40a09e4a7883621
+BLAKE2s (heimdal-7.9.0.tar.gz) = d2fba8b53f8241eccefe677a0341e763c3bdaa49bcff8e428a70d7db9578d71e
+SHA512 (heimdal-7.9.0.tar.gz) = 7a97ced08e7823f6190c1069b758f7899aa60ea6f054a72cb1a9e257540a0ed97abca3b2c620956c188346999d94b1b288c0e5b04fad6c8644938768feb2435d
+Size (heimdal-7.9.0.tar.gz) = 13190135 bytes
 SHA1 (patch-appl_gssmask_common.c) = 23b2d9d6248c68c7d7214b77ef01de273a7d557e
 SHA1 (patch-appl_gssmask_common.h) = 97895eb7ef337812dda343cc42cbd43becec852a
 SHA1 (patch-appl_gssmask_gssmaestro.c) = f67bd0a626211515c705923630e9ee3251f5a78c
