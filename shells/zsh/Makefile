@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.111 2026/08/16 08:40:34 wiz Exp $
+# $NetBSD: Makefile,v 1.111.4.1 2026/12/28 22:51:55 maya Exp $
 
-DISTNAME=	zsh-5.9.2
+DISTNAME=	zsh-5.9.3
 CATEGORIES=	shells
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=zsh/}
 EXTRACT_SUFX=	.tar.xz
