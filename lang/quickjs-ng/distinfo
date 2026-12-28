@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.3 2026/11/08 16:03:33 wiz Exp $
+$NetBSD: distinfo,v 1.4 2026/12/28 10:25:54 wiz Exp $
 
-BLAKE2s (quickjs-ng-0.18.0/quickjs-0.18.0.tar.gz) = cbf45290ba7b776ab4998bd92490cd99c8592b38f974bf10009840b61b95f380
-SHA512 (quickjs-ng-0.18.0/quickjs-0.18.0.tar.gz) = 8ed91ecca1a509dd67bdb57ca3fda237b1502710043dbbea1335a95e054e4bf1ef0c4c4eba7869d59e2b2bbf6faf2a1c1394a05f231ee78f6d981e9c5460cef0
-Size (quickjs-ng-0.18.0/quickjs-0.18.0.tar.gz) = 910210 bytes
+BLAKE2s (quickjs-ng-0.19.0/quickjs-0.19.0.tar.gz) = 7b8ed0d8274da894fa6c4b1776d0509705ddb573ad61d6514125f69259ac6ff3
+SHA512 (quickjs-ng-0.19.0/quickjs-0.19.0.tar.gz) = a2903cbdb484468f7784e8afa7e59d3d8af263735ca3c9c77f3cf593c0ec40e36ebbf87aa28cfba8839ed33cc3ef0ede5103e0255d920b5b6b7190c759127a33
+Size (quickjs-ng-0.19.0/quickjs-0.19.0.tar.gz) = 960839 bytes
 SHA1 (patch-CMakeLists.txt) = f3552638d4e6fad3969148622ec439496e86bb4b
