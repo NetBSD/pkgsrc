@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.8 2021/10/26 10:44:28 nia Exp $
+$NetBSD: distinfo,v 1.9 2026/12/28 01:52:26 nia Exp $
 
 BLAKE2s (tuxracer-0.61.tar.gz) = d347c5ed6fb21af88ebb7e8f000e775be84e3a5c9d7529cac9b689d787c97aae
 SHA512 (tuxracer-0.61.tar.gz) = 65b562889413f98f75dd3e2ec9acb68b1ccf3e87990da3cafe945b85924e7af0acb7459d197ef698c6f961eb596245ce8022146a205bb6cfd269d4d889d55f07
@@ -6,7 +6,8 @@ Size (tuxracer-0.61.tar.gz) = 636628 bytes
 BLAKE2s (tuxracer-data-0.61.tar.gz) = 7d986bffa1dcc9096ce8a5fd37c3060dd957869ccb986aa914509dbd7bc0fbd4
 SHA512 (tuxracer-data-0.61.tar.gz) = 26a17babe96441308323fa1afab7ebf2347b80748fb671922c487a549f01c95c6655e8491743d31e93a934cbcbbebf77da06ec6871e7cd7d157690a117e1a912
 Size (tuxracer-data-0.61.tar.gz) = 7402317 bytes
-SHA1 (patch-aa) = 834c16cb60690a2b3199dbe10e3350f67860e924
+SHA1 (patch-aa) = b1e0e307906432709fe1661d22cdf91d5373e987
 SHA1 (patch-ab) = 907c072d787221c1fa8b9135034b5751361895d5
-SHA1 (patch-ac) = 088562cd400265a2d782eddf8de24dfbadd261e5
+SHA1 (patch-ac) = 42e6e611abdae395b6da6f7790c9da4b7b061559
 SHA1 (patch-ad) = d9dd5f7a99e538ffeadbfc2f01a558f5a915ddb5
+SHA1 (patch-src_ui__mgr.c) = 2c35112336fe226c2c79ae90828b14e442537d40

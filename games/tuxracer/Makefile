@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.38 2025/11/17 11:00:53 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/28 01:52:26 nia Exp $
 #
 
 DISTNAME=	tuxracer-0.61
-PKGREVISION=	17
+PKGREVISION=	18
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=tuxracer/}
 DISTFILES=	${DISTNAME}${EXTRACT_SUFX} \
@@ -21,6 +21,11 @@ CONFIGURE_ENV+=		CFLAGS=${CFLAGS:M*:Q}
 USE_LANGUAGES=		c c++
 
 USE_TOOLS+=	pax
+
+.include "../../mk/compiler.mk"
+.if !${CC_VERSION:Mgcc-[3456789]*}
+CFLAGS+=		-Wno-incompatible-pointer-types
+.endif
 
 INSTALLATION_DIRS=	share/doc/tuxracer share/examples/tuxracer \
 			share/tuxracer

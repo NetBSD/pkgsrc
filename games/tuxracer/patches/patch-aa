@@ -1,8 +1,8 @@
-$NetBSD: patch-aa,v 1.1 2004/04/11 23:16:27 snj Exp $
+$NetBSD: patch-aa,v 1.2 2026/12/28 01:52:26 nia Exp $
 
---- src/game_config.c.orig	Sun Aug 17 17:59:46 2003
-+++ src/game_config.c	Sun Aug 17 18:02:15 2003
-@@ -114,26 +114,26 @@
+--- src/game_config.c.orig	2001-01-30 20:04:43.000000000 +0000
++++ src/game_config.c
+@@ -114,26 +114,26 @@ struct param {
   */
  
  #define INIT_PARAM( nam, val, typename, commnt ) \
@@ -37,7 +37,7 @@ $NetBSD: patch-aa,v 1.1 2004/04/11 23:16:27 snj Exp $
  
  
  /*
-@@ -310,13 +310,13 @@
+@@ -310,13 +310,13 @@ void set_param_bool( struct param *p, bool_t new_val )
   */
  #define FN_PARAM( name, typename, type ) \
      type getparam_ ## name() { \
@@ -55,3 +55,12 @@ $NetBSD: patch-aa,v 1.1 2004/04/11 23:16:27 snj Exp $
  
  #define FN_PARAM_STRING( name ) \
      FN_PARAM( name, string, char* )
+@@ -505,7 +505,7 @@ void init_game_configuration()
+         "# decreasing this number, at the cost of lower image quality." );
+ 
+     INIT_PARAM_BOOL( 
+-	fullscreen, True,
++	fullscreen, False,
+ 	"# If true then the game will run in full-screen mode." );
+ 
+     INIT_PARAM_INT( 
