@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.655 2026/11/16 22:59:34 alnsn Exp $
+# $NetBSD: Makefile,v 1.656 2026/12/28 12:41:26 alnsn Exp $
 
 COMMENT=	Mathematics
 
@@ -490,6 +490,7 @@ SUBDIR+=	qrupdate
 SUBDIR+=	quadpack
 SUBDIR+=	randlib
 SUBDIR+=	ranger
+SUBDIR+=	rocq-flocq
 SUBDIR+=	ruby-enumerable-statistics
 SUBDIR+=	ruby-narray
 SUBDIR+=	ruby-roo
