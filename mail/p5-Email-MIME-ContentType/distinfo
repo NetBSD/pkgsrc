@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2023/01/27 00:20:10 wen Exp $
+$NetBSD: distinfo,v 1.14.32.1 2026/12/28 22:52:59 maya Exp $
 
-BLAKE2s (Email-MIME-ContentType-1.028.tar.gz) = 92a10a28df5b861dbc3dfab0f4c8df752fcc4edc4855fa51c20233b25329a2d0
-SHA512 (Email-MIME-ContentType-1.028.tar.gz) = d6d06546fd12c238be431713d610478780866553acc6017963be0993a3796f43f39d5720b922f18cebb4e23b14f3ff03e3f3a5fee5dd9eed7afa75672fedebe5
-Size (Email-MIME-ContentType-1.028.tar.gz) = 24366 bytes
+BLAKE2s (Email-MIME-ContentType-1.029.tar.gz) = d8a77bb565423d8aaf217d2bd4ef473cfc99545430a915d3e1660e30603a350a
+SHA512 (Email-MIME-ContentType-1.029.tar.gz) = d553ff6404bae5104e1c9e9e445f856849c552d8d42b93efc6e7a66fc4912a66f611e3bdbf5a5993d5468b0edb179850b402b15c11a1f6f65791d9ea107cce08
+Size (Email-MIME-ContentType-1.029.tar.gz) = 28529 bytes
