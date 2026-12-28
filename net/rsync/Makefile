@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.139 2026/12/28 21:54:07 wiz Exp $
+# $NetBSD: Makefile,v 1.140 2026/12/28 23:24:13 wiz Exp $
 
 .include "Makefile.common"
 
@@ -24,12 +24,19 @@ SUBST_FILES.paths=	rsync.1 rsyncd.conf.5
 SUBST_SED.paths=	-e 's|/etc/rsyncd|${PKG_SYSCONFDIR}/rsyncd|g'
 SUBST_SED.paths+=	-e 's|/usr/bin/rsync|${PREFIX}/bin/rsync|g'
 
-# test status as of 3.5.3
+# test status as of 3.5.3, on tmpfs (better on ffs)
 # 289 passed
-#  34 failed
-#   2 skipped
-#  79 unsupported
-#  49 N/A
+#  61 failed
+#   7 unsupported
+#  96 N/A
+
+USE_TOOLS+=	git:test
+
+.include "../../mk/bsd.fast.prefs.mk"
+
+.if ${OPSYS} == "NetBSD"
+TEST_ENV+=	RSYNC_TEST_PROFILES=netbsd
+.endif
 
 .include "options.mk"
 
