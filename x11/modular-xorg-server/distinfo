@@ -1,21 +1,20 @@
-$NetBSD: distinfo,v 1.138 2026/11/12 21:25:48 wiz Exp $
+$NetBSD: distinfo,v 1.139 2026/12/28 10:29:52 wiz Exp $
 
-BLAKE2s (xorg-server-21.1.26.tar.xz) = 8409984e7cca3ad1d114f9ac852dc1678aad91aff5a9506d7dd01eab52c5a83a
-SHA512 (xorg-server-21.1.26.tar.xz) = dbf13bcfc3f6bcc0d2ad201d993003d0f4e583f1eae8e39f9a4c13418ac1ce459ba3f1f79a060b98f6731839048e1962b2f03e6aaf1b03b3fa83bdfc01eddd86
-Size (xorg-server-21.1.26.tar.xz) = 5091024 bytes
-SHA1 (patch-configure) = 5b4c26c402d15c6b72fc4c7a0ed3201a49ed2d79
+BLAKE2s (xorg-server-26.1.0.tar.xz) = 2770e4cd33d46232e2a2aef971bb50802bac2cf013c987ed8ce76656204e0c63
+SHA512 (xorg-server-26.1.0.tar.xz) = e78e6c3a149c0bddc000f7b00a7c06289fb7e6cf490ca422e4fff4362d823be05f8216eb12ad8e3f125daca02508e4ede307ee1245b239d96db7f9179ef43337
+Size (xorg-server-26.1.0.tar.xz) = 2890148 bytes
+SHA1 (patch-dix_meson.build) = 5822ac7e45319b3d9b440a28b9f0d6deeeccfb6b
 SHA1 (patch-hw_kdrive_ephyr_hostx.c) = b681ee28bc7af06774f10bc882d355d42ac965d3
-SHA1 (patch-hw_xfree86_common_xf86AutoConfig.c) = 70adf85be9fc6222a335686e7e9e9f385aca02f9
+SHA1 (patch-hw_xfree86_common_xf86AutoConfig.c) = 3d95b2db4f1a6f76289a8dff1be019deb43919db
 SHA1 (patch-hw_xfree86_common_xf86sbusBus.h) = f56f87336b2f669413ebb1005a2b64568a111f92
 SHA1 (patch-hw_xfree86_dri2_dri2.c) = 0bf58305059321e10f6f58186301dbb7cb858c2a
-SHA1 (patch-hw_xfree86_os-support_bsd_alpha__video.c) = deb410b82c461ce36c15651795bf62370a56d5a4
+SHA1 (patch-hw_xfree86_os-support_bsd_alpha__video.c) = 22836d0c5988a8ad51171085297b646173c92d61
 SHA1 (patch-hw_xfree86_os-support_bsd_arm__video.c) = 521cf3bf2bb0529b4546d5343f67388bc59bd68b
 SHA1 (patch-hw_xfree86_os-support_bsd_bsd__VTsw.c) = 90343f694c27a6fdd5070e1167687943bd056a99
 SHA1 (patch-hw_xfree86_os-support_bsd_bsd__init.c) = b58ce2005251c1b3f723ee87c759f75bcb27e230
-SHA1 (patch-hw_xfree86_os-support_bsd_i386__video.c) = e227a473f48f921c9c20bdc8b536c91ecc41a542
 SHA1 (patch-hw_xfree86_os-support_bus_Sbus.c) = 25a47f3249856f4c31b292ed82e0fba6fc10a86e
-SHA1 (patch-hw_xfree86_os-support_solaris_solaris-amd64.S) = 088a3118deb7567194e08dd46e34cb6edba38400
-SHA1 (patch-hw_xfree86_os-support_solaris_sun__init.c) = 6148072cfaf1cb8d0a2f465b51429563c8ea2c15
+SHA1 (patch-hw_xfree86_os-support_solaris_solaris-amd64.S) = 683ef7d0d4d97fd630347e1afbe4b685fb250aae
 SHA1 (patch-hw_xfree86_os-support_xf86_OSproc.h) = e1c049857893d2f050d5fb297a3e8ef86f0b1d7e
 SHA1 (patch-hw_xfree86_os_support_bus_xf86Sbus.h) = 0e0a243b737f8f762c9f8f24a2265d1b6aefb544
-SHA1 (patch-os_backtrace.c) = 8cf93febb737dd850706d140b467b73f61ecd3ad
+SHA1 (patch-include_Xserver.d) = 29be269d24581faa9b4ebb1bc481f3684d256717
+SHA1 (patch-include_meson.build) = 562a63fbe65124865aad08eb4b719b93e6f503a7

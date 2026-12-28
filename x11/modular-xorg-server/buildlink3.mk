@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.29 2026/11/25 14:42:21 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.30 2026/12/28 10:29:52 wiz Exp $
 
 BUILDLINK_TREE+=	modular-xorg-server
 

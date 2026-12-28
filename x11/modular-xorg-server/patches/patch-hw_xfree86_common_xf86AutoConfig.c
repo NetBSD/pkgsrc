@@ -1,13 +1,13 @@
-$NetBSD: patch-hw_xfree86_common_xf86AutoConfig.c,v 1.4 2019/12/10 17:27:05 nia Exp $
+$NetBSD: patch-hw_xfree86_common_xf86AutoConfig.c,v 1.5 2026/12/28 10:29:52 wiz Exp $
 
 https://github.com/NetBSD/xsrc/commit/38ac2ddeea11ea3a612c616447d191f685781f88.patch
 https://github.com/NetBSD/xsrc/commit/38ac2ddeea11ea3a612c616447d191f685781f88.patch
 
---- hw/xfree86/common/xf86AutoConfig.c.orig	2019-11-22 23:44:19.000000000 +0000
+--- hw/xfree86/common/xf86AutoConfig.c.orig	2026-08-20 01:02:10.000000000 +0000
 +++ hw/xfree86/common/xf86AutoConfig.c
-@@ -307,12 +307,22 @@ listPossibleVideoDrivers(XF86MatchedDriv
+@@ -306,12 +306,22 @@ listPossibleVideoDrivers(XF86MatchedDrivers *md)
+     xf86AddMatchedDriver(md, "scfb");
  #endif
- #endif                          /* !__sun */
  
 +#if defined(__NetBSD__) && \
 +    (defined(__aarch64__) || defined(__arm__) || \
@@ -25,6 +25,6 @@ https://github.com/NetBSD/xsrc/commit/38ac2ddeea11ea3a612c616447d191f685781f88.p
 +    xf86AddMatchedDriver(md, "wsfb");
 +#endif
 +
- }
  
- /* copy a screen section and enter the desired driver
+ #if defined(__NetBSD__) || defined(__OpenBSD__)
+     xf86AddMatchedDriver(md, "wsfb");

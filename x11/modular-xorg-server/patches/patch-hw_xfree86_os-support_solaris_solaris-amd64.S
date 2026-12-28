@@ -1,13 +1,13 @@
-$NetBSD: patch-hw_xfree86_os-support_solaris_solaris-amd64.S,v 1.1 2018/01/25 15:06:10 jperkin Exp $
+$NetBSD: patch-hw_xfree86_os-support_solaris_solaris-amd64.S,v 1.2 2026/12/28 10:29:52 wiz Exp $
 
 Make assembly work with clang.
 
---- hw/xfree86/os-support/solaris/solaris-amd64.S.orig	2017-12-20 20:32:33.000000000 +0000
+--- hw/xfree86/os-support/solaris/solaris-amd64.S.orig	2026-08-20 01:02:10.000000000 +0000
 +++ hw/xfree86/os-support/solaris/solaris-amd64.S
 @@ -1,3 +1,4 @@
 +#if 0
- / Copyright (c) 2005, Oracle and/or its affiliates. All rights reserved.
- / 
+ / Copyright (c) 2005, Oracle and/or its affiliates.
+ /
  / Permission is hereby granted, free of charge, to any person obtaining a
 @@ -18,6 +19,7 @@
  / LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.147 2026/06/03 13:11:56 wiz Exp $
+# $NetBSD: Makefile,v 1.148 2026/12/28 10:29:52 wiz Exp $
 
 DISTNAME=	xorg-server-${XORG_VERSION}
 PKGNAME=	modular-${DISTNAME}
@@ -12,9 +12,8 @@ NOT_FOR_PLATFORM=	Darwin-*-*
 
 .include "Makefile.common"
 
-CONFIGURE_ARGS+=	--enable-xorg
-CONFIGURE_ARGS+=	--disable-xephyr
-CONFIGURE_ARGS+=	--disable-kdrive
+MESON_ARGS+=		-Dxorg=true
+MESON_ARGS+=		-Dxephyr=false
 
 .include "options.mk"
 
