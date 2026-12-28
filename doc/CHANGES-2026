@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9421 2026/12/28 18:51:41 is Exp $
+$NetBSD: CHANGES-2026,v 1.9422 2026/12/28 19:57:52 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13859,3 +13859,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-httpx2 to 2.18.3 [adam 2026-12-28]
 	Updated archivers/unshield to 1.7.0 [wiz 2026-12-28]
 	Updated sysutils/mtoolsfm to 1.9.95 [is 2026-12-28]
+	Updated net/arping to 2.30 [drixter 2026-12-28]
