@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/12/18 13:31:37 wiz Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/28 20:19:49 morr Exp $
 
 PKGNAME=	vim-gtk4-${VIM_VERSION}.${VIM_PATCHLEVEL}
-PKGREVISION=	2
 
 COMMENT=	Vim editor (vi clone) with GTK4 GUI
 

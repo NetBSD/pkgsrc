@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.98 2026/11/09 23:44:35 morr Exp $
+@comment $NetBSD: PLIST,v 1.99 2026/12/28 20:19:49 morr Exp $
 bin/xxd
 man/man1/evim.1
 man/man1/vim.1
@@ -552,6 +552,7 @@ share/vim/${VIM_SUBDIR}/ftplugin/gleam.vim
 share/vim/${VIM_SUBDIR}/ftplugin/go.vim
 share/vim/${VIM_SUBDIR}/ftplugin/goaccess.vim
 share/vim/${VIM_SUBDIR}/ftplugin/gomod.vim
+share/vim/${VIM_SUBDIR}/ftplugin/gowork.vim
 share/vim/${VIM_SUBDIR}/ftplugin/gpg.vim
 share/vim/${VIM_SUBDIR}/ftplugin/gprof.vim
 share/vim/${VIM_SUBDIR}/ftplugin/graphql.vim
@@ -1026,6 +1027,7 @@ share/vim/${VIM_SUBDIR}/indent/sql.vim
 share/vim/${VIM_SUBDIR}/indent/sqlanywhere.vim
 share/vim/${VIM_SUBDIR}/indent/sshconfig.vim
 share/vim/${VIM_SUBDIR}/indent/stylus.vim
+share/vim/${VIM_SUBDIR}/indent/swift.vim
 share/vim/${VIM_SUBDIR}/indent/systemverilog.vim
 share/vim/${VIM_SUBDIR}/indent/tcl.vim
 share/vim/${VIM_SUBDIR}/indent/tcsh.vim
@@ -1109,7 +1111,6 @@ share/vim/${VIM_SUBDIR}/pack/dist/opt/editorconfig/autoload/editorconfig_core/in
 share/vim/${VIM_SUBDIR}/pack/dist/opt/editorconfig/autoload/editorconfig_core/util.vim
 share/vim/${VIM_SUBDIR}/pack/dist/opt/editorconfig/doc/editorconfig.txt
 share/vim/${VIM_SUBDIR}/pack/dist/opt/editorconfig/doc/tags
-share/vim/${VIM_SUBDIR}/pack/dist/opt/editorconfig/ftdetect/editorconfig.vim
 share/vim/${VIM_SUBDIR}/pack/dist/opt/editorconfig/plugin/editorconfig.vim
 share/vim/${VIM_SUBDIR}/pack/dist/opt/helpcurwin/autoload/helpcurwin.vim
 share/vim/${VIM_SUBDIR}/pack/dist/opt/helpcurwin/doc/helpcurwin.txt
