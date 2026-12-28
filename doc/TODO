@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28681 2026/12/28 21:34:26 wiz Exp $
+$NetBSD: TODO,v 1.28682 2026/12/28 21:46:05 wiz Exp $
 
 Suggested new packages
 ======================
@@ -774,6 +774,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o icinga-base-2.12.3
 	o idzebra-2.2.2
 	o ike-2.0.1 [pkg/37032]
+	o ikiwiki-3.20260201
 	o imp-6.2.12
 	o inadyn-2.8.1
 	o influxdb-2.0.4
@@ -1057,6 +1058,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o p5-RT-Authen-ExternalAuth-0.27
 	o p5-SMS-Send-1.08
 	o p5-Search-QueryParser-0.95
+	o p5-Search-Xapian-1.2.25.7
 	o p5-Spreadsheet-ReadSXC-0.34
 	o p5-Text-Markdown-Discount-0.19
 	o p5-perl-ldap-0.68
@@ -1361,7 +1363,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o wordwarvi-1.0.4
 	o wxRemind-101
 	o x2vnc-1.31
-	o xapian-2.1.0
+	o xapian-2.2.1 [breaks p5-Search-Xapian]
 	o xcoral-3.14
 	o xcursor-capitaine-4
 	o xerces-j-2.4.0 [pkg/21725]
