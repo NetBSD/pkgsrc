@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/12/18 09:28:32 adam Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/28 15:22:40 adam Exp $
 bin/kyua
 man/man1/kyua-about.1
 man/man1/kyua-config.1
@@ -166,6 +166,7 @@ ${PLIST.tests}tests/kyua/utils/process/Kyuafile
 ${PLIST.tests}tests/kyua/utils/process/child_test
 ${PLIST.tests}tests/kyua/utils/process/deadline_killer_test
 ${PLIST.tests}tests/kyua/utils/process/exceptions_test
+${PLIST.tests}tests/kyua/utils/process/executor_pid_test
 ${PLIST.tests}tests/kyua/utils/process/executor_test
 ${PLIST.tests}tests/kyua/utils/process/fdstream_test
 ${PLIST.tests}tests/kyua/utils/process/helpers
