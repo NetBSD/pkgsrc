@@ -1,10 +1,9 @@
-# $NetBSD: Makefile,v 1.74 2026/07/16 19:01:23 wiz Exp $
+# $NetBSD: Makefile,v 1.74.4.1 2026/12/28 22:50:05 maya Exp $
 
-DISTNAME=	Archive-Zip-1.68
+DISTNAME=	Archive-Zip-1.70
 PKGNAME=	p5-${DISTNAME}
-PKGREVISION=	6
 CATEGORIES=	archivers perl5
-MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=Archive/}
+MASTER_SITES=	${MASTER_SITE_PERL_CPAN:=../../authors/id/P/PH/PHRED/}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://metacpan.org/release/Archive-Zip
@@ -19,6 +18,9 @@ TOOL_DEPENDS+=	unzip-[0-9]*:../../archivers/unzip
 
 USE_LANGUAGES=		# empty
 PERL5_PACKLIST=		auto/Archive/Zip/.packlist
+
+# as of 1.70
+# Failed 1/30 test programs. 2/941 subtests failed.
 
 post-extract:
 	rm -rf ${WRKSRC}/PaxHeader ${WRKSRC}/*/PaxHeader ${WRKSRC}/*/*/PaxHeader
