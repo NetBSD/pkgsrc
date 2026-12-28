@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9414 2026/12/28 13:19:06 wen Exp $
+$NetBSD: CHANGES-2026,v 1.9415 2026/12/28 13:46:19 is Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13849,3 +13849,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added math/rocq-flocq version 4.2.2 [alnsn 2026-12-28]
 	Updated www/p5-Dancer2 to 2.3.1 [wen 2026-12-28]
 	Updated www/p5-Dancer to 1.3523 [wen 2026-12-28]
+	Updated sysutils/mtools to 4.0.51 [is 2026-12-28]

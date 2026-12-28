@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.31 2026/10/31 15:38:22 wiz Exp $
+$NetBSD: distinfo,v 1.32 2026/12/28 13:46:19 is Exp $
 
-BLAKE2s (mtools-4.0.50.tar.bz2) = b62386870089cfb1c2e01078ee2317b1dae2045a7afa9a393d459336973cc274
-SHA512 (mtools-4.0.50.tar.bz2) = 4c895b4d9d84d885c1dbcaf394712ed063298347f60fb5abe0fe518918eae5ca17397850c3b600dcc6df130c19fe3e83a16aa57d49dadf1e5c33f51429837d8d
-Size (mtools-4.0.50.tar.bz2) = 465818 bytes
+BLAKE2s (mtools-4.0.51.tar.bz2) = ba7235d81727325b947119ccf16725a7c2e15fa9201491ba2c5621b90c6b2831
+SHA512 (mtools-4.0.51.tar.bz2) = 01f112b7e9b28ce21b97ec7c2e0fcb4ba685d93c8789d5d84b1bf20469d298f9718acc74b46f74f95804f01ca8f5052f4e2dd0f61bbc866425bfcb898d3aae99
+Size (mtools-4.0.51.tar.bz2) = 464043 bytes
 SHA1 (patch-aa) = 1fa600780ecd37b7b0d7ca3f5df2dccf9664d3e5
 SHA1 (patch-ae) = 0142fa2fccfc81da0daab2a3caee2dbcb107f895
