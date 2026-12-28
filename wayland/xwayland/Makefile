@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/11/12 21:18:32 wiz Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/28 11:45:05 wiz Exp $
 
-DISTNAME=	xwayland-24.1.15
+DISTNAME=	xwayland-26.1.0
 CATEGORIES=	wayland
 MASTER_SITES=	${MASTER_SITE_XORG:=xserver/}
 EXTRACT_SUFX=	.tar.xz
@@ -10,16 +10,12 @@ HOMEPAGE=	https://xorg.freedesktop.org/
 COMMENT=	Server for running X clients under Wayland from modular X.org
 LICENSE=	mit AND modified-bsd AND x11 # with no-advertising clause
 
-USE_TOOLS+=	pkg-config
+DEPENDS+=	xkeyboard-config>=0:../../x11/xkeyboard-config
 
-.include "../../mk/bsd.prefs.mk"
+USE_TOOLS+=	bash pkg-config
 
-.if ${OPSYS} == "NetBSD"
-MESON_ARGS+=	-Dsecure-rpc=false
-.  if ${OPSYS_VERSION} < 100000
-CPPFLAGS+=	-D_OPENBSD_SOURCE # reallocarray
-.  endif
-.endif
+REPLACE_BASH+=	test/pyxtest/ensure-meson-tests.sh
+REPLACE_BASH+=	test/scripts/xwayland-piglit.sh
 
 .include "../../devel/wayland/platform.mk"
 
@@ -35,6 +31,7 @@ post-install:
 	fi
 
 .include "../../devel/input-headers/buildlink3.mk"
+BUILDLINK_API_DEPENDS.wayland+=	wayland>=1.26.0
 .include "../../devel/wayland/buildlink3.mk"
 .include "../../devel/wayland-protocols/buildlink3.mk"
 .include "../../x11/xorgproto/buildlink3.mk"

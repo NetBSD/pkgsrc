@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.7 2026/11/12 21:18:32 wiz Exp $
+$NetBSD: distinfo,v 1.8 2026/12/28 11:45:05 wiz Exp $
 
-BLAKE2s (xwayland-24.1.15.tar.xz) = 908629baadcf2db2581f70f12a9384dbf29c9aa99634dabfee9461f99758ed7e
-SHA512 (xwayland-24.1.15.tar.xz) = 15f1d64e1a1f8fb8469f4cea90c696eba19739e29c44edeb44c0052565158e6c5ea51dab6969412257a96f8769e77fd83a369835e00477a52e6ac3745457ac91
-Size (xwayland-24.1.15.tar.xz) = 1307812 bytes
+BLAKE2s (xwayland-26.1.0.tar.xz) = 75e46b20fae76730633a7cece9c87f8b5196c72abb77edb8e776629a342e834b
+SHA512 (xwayland-26.1.0.tar.xz) = fe3a3caedf82d2f7e7f7dc307ea7bb772021f3db5e3d42877839b24c36af4e566bbc79a6aa43c8ec4a01feb2ce29c469f9343beb969a9df4006e22aa3de538f8
+Size (xwayland-26.1.0.tar.xz) = 1391712 bytes
+SHA1 (patch-test_bigreq_request-length.c) = 75eef3e235c8fd5c461e742fbcca6c9bf12d3cac
