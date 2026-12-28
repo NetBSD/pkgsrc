@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.39 2026/04/30 17:20:45 wiz Exp $
+$NetBSD: distinfo,v 1.39.6.1 2026/12/28 23:55:06 maya Exp $
 
-BLAKE2s (Dancer-1.3522.tar.gz) = 977b876ec64dde4ec9a9572db945a20f955effc6ad863a509514a38fe543731b
-SHA512 (Dancer-1.3522.tar.gz) = d8d3e987f441df59f5de6873e962fa9308c83d6480048e292622b1868f98dee07f5c2730ead1ae95dfc5fdd90d527f3eaf92f1dfa6953deeb4b259f33b5e7afd
-Size (Dancer-1.3522.tar.gz) = 401926 bytes
+BLAKE2s (Dancer-1.3523.tar.gz) = aefb6fb85414797ccd77c0dda8af76eee314220f647265dd8d283706a8cb89fd
+SHA512 (Dancer-1.3523.tar.gz) = 12628cf56c4ee7c0dc22e850e4deea547bcee75e0f8b0f74115438b59656e5c3d31331d4fef9c36f3b76f963d178c7cb32ae350b9a1822d8527e2f9b7c165b30
+Size (Dancer-1.3523.tar.gz) = 409759 bytes
