@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.20 2026/11/13 14:39:13 pho Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/29 10:58:17 pho Exp $
 
-DISTNAME=	random-1.3.0
-PKGREVISION=	4
+DISTNAME=	random-1.3.1
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org

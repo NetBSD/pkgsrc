@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2025/01/29 16:56:33 pho Exp $
+$NetBSD: distinfo,v 1.12 2026/12/29 10:58:17 pho Exp $
 
-BLAKE2s (random-1.3.0.tar.gz) = 4620150d281372ca74059ec348d77f85e92fc507cd47870bd4185aae5df018d7
-SHA512 (random-1.3.0.tar.gz) = f6ee1fb9803ca3d4cfa630f552f8c7eeb9a8e438b7540e6bd1a52df5180718e5b525c8dd26b87893456a4ec90c46c36ea42fbc44b2aaf54bb4b52654c413fd04
-Size (random-1.3.0.tar.gz) = 63786 bytes
+BLAKE2s (random-1.3.1.tar.gz) = b8fa1a0c191a876b4469b350dbf56de133e612563595971653e10cfe8190f5b6
+SHA512 (random-1.3.1.tar.gz) = 89fdc918a18aa416bed3d6344f181f948e17279a85406c5324d05ad2d9b76012e364e63100b887b49596585171b8ee29c4fe85435934bfd394e4f972231bba1c
+Size (random-1.3.1.tar.gz) = 63846 bytes
