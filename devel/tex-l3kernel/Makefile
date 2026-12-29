@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.29 2026/04/03 00:38:44 markd Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/29 21:15:08 markd Exp $
 
 DISTNAME=	l3kernel
-PKGNAME=	tex-${DISTNAME}-2026
-TEXLIVE_REV=	78545
+PKGNAME=	tex-${DISTNAME}-2026.81580
+TEXLIVE_REV=	81580
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/l3kernel
@@ -15,7 +15,6 @@ DEPENDS+=	tex-enumitem-[0-9]*:../../print/tex-enumitem
 DEPENDS+=	tex-etex-pkg-[0-9]*:../../print/tex-etex-pkg
 DEPENDS+=	tex-fancyvrb-[0-9]*:../../print/tex-fancyvrb
 DEPENDS+=	tex-graphics-[0-9]*:../../print/tex-graphics
-DEPENDS+=	tex-l3backend-[0-9]*:../../devel/tex-l3backend
 DEPENDS+=	tex-latex-[0-9]*:../../print/tex-latex
 DEPENDS+=	tex-lm-[0-9]*:../../fonts/tex-lm
 DEPENDS+=	tex-lua-uni-algos-[0-9]*:../../print/tex-lua-uni-algos

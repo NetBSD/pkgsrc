@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.28 2026/04/03 00:38:44 markd Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/29 21:15:08 markd Exp $
 
 DISTNAME=	l3kernel.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2026
-TEXLIVE_REV=	78545
+PKGNAME=	tex-${DISTNAME:S/./-/}-2026.81580
+TEXLIVE_REV=	81580
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/l3kernel

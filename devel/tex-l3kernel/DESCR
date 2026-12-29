@@ -4,3 +4,4 @@ LaTeX2e. The interface provides the foundation on which the
 LaTeX3 kernel and other future code are built: it is an API for
 TeX programmers. The packages are set up so that the LaTeX3
 conventions can be used with regular LaTeX2e packages.
+Important: l3backend is now integrated in l3kernel!
