@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/12/02 08:42:25 adam Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/29 18:10:46 adam Exp $
 
-DISTNAME=	awscrt-0.38.2
+DISTNAME=	awscrt-0.38.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=a/awscrt/}

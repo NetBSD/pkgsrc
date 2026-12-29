@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.9 2026/12/02 08:42:25 adam Exp $
+$NetBSD: distinfo,v 1.10 2026/12/29 18:10:46 adam Exp $
 
-BLAKE2s (awscrt-0.38.2.tar.gz) = 2a969c4c514e59ee1576215e82900bdfe00eb250017568d2c852920d11be271f
-SHA512 (awscrt-0.38.2.tar.gz) = b62cde2dea1d0a0f843382c19dfcd0959f8efb51c976c545e6e2c3b9f3dcdb4c420043c0bdc351d39860f87b70e3707df875e1dd78641e6810231b4261ca0350
-Size (awscrt-0.38.2.tar.gz) = 38451307 bytes
+BLAKE2s (awscrt-0.38.3.tar.gz) = 6c82a419fb96b0c85a736c7c46b1e8d6926030851fe6ee8969a5c99ac073291b
+SHA512 (awscrt-0.38.3.tar.gz) = ee275901b00f0aa284209d5df058c207a072d5bef7e17ee740538c5e9f1c0b98ca3f823e623f0f475521009a64a75f4d2fa2b23a72259b72100c8aea72e7dc2b
+Size (awscrt-0.38.3.tar.gz) = 38493787 bytes
 SHA1 (patch-crt_aws-c-common_source_posix_thread.c) = 1fcfd2085e63992c9d1c57475f6005b8fdfde5ed
 SHA1 (patch-crt_aws-c-io_source_posix_host__resolver.c) = 4b5b8a30ba2a984673112eb190dc03a73514d230
