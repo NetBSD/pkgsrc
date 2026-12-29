@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.29 2026/12/29 06:24:59 adam Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/29 17:27:48 adam Exp $
 
-DISTNAME=	libatomic_ops-7.10.0
+DISTNAME=	libatomic_ops-7.10.2
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ivmai/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

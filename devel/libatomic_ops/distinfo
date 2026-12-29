@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.33 2025/11/30 14:17:58 wiz Exp $
+$NetBSD: distinfo,v 1.34 2026/12/29 17:27:48 adam Exp $
 
-BLAKE2s (libatomic_ops-7.10.0.tar.gz) = bf1cf59b792d075350873022e0ad2a2c4aafe74561990f37e5f404f112768931
-SHA512 (libatomic_ops-7.10.0.tar.gz) = 22f6b5253b4756cce1687015849558c3391593b8298bddc8ef1a2c037847f633fe1291c013034b1f720dafd599787d545fba473325561179e9eb1bbcd24eee61
-Size (libatomic_ops-7.10.0.tar.gz) = 543312 bytes
+BLAKE2s (libatomic_ops-7.10.2.tar.gz) = 91bd31e921ef1e7f7fbe4c6f710eabc0d1a331f1452bb184020d98cac9f87172
+SHA512 (libatomic_ops-7.10.2.tar.gz) = 79a2929a06b5adb2e2365e811aeb9a5e796f791894a7d1e20a8a1142019ec8d2b582bc132eaad341300ab0548273139b7467db33147b14613ae7249e8203efeb
+Size (libatomic_ops-7.10.2.tar.gz) = 553340 bytes
 SHA1 (patch-src_atomic__ops.h) = 244324fb2ecf738a9407c128fc33930eb81f26d8
