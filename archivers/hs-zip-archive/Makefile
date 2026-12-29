@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/11/13 14:38:40 pho Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/29 09:49:29 pho Exp $
 
-DISTNAME=	zip-archive-0.4.3.2
-PKGREVISION=	5
+DISTNAME=	zip-archive-0.5
 CATEGORIES=	archivers
 
 MAINTAINER=	zecrazytux@zecrazytux.net

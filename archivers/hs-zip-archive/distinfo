@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2024/04/29 04:04:12 pho Exp $
+$NetBSD: distinfo,v 1.7 2026/12/29 09:49:29 pho Exp $
 
-BLAKE2s (zip-archive-0.4.3.2.tar.gz) = 845b7469435379ac0015f6e0aa867d1a5f8e519db0d7fc739a31b27705cbc84c
-SHA512 (zip-archive-0.4.3.2.tar.gz) = 8062598d6403e4f6ebbbb9db09ea04ecb58d4223d38e8b017d5050847d5194fa64c6abeb3d518f1e3bec963b641be8d7bd949a562b69b59feffb8c1e3e69aff6
-Size (zip-archive-0.4.3.2.tar.gz) = 22806 bytes
+BLAKE2s (zip-archive-0.5.tar.gz) = c02890b3755e8e2c648f97e1bfc97808d635e9eb12fbcde3bcaea42f3330f330
+SHA512 (zip-archive-0.5.tar.gz) = dc2d43d306167fe92a7ad8045333cb74b2eb112a118bea9aef3cac3ad3672e1684776f6199ad100223f32718b8bd80e50d628ae3f58fe5a3c176ea1bdbe70f23
+Size (zip-archive-0.5.tar.gz) = 30724 bytes
