@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/12/17 03:51:57 markd Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/29 22:53:37 markd Exp $
 
 DISTNAME=	collection-luatex
-PKGNAME=	texlive-${DISTNAME}-2026pre2
+PKGNAME=	texlive-${DISTNAME}-2026pre3
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
 TEXLIVE_REV=	81518
@@ -87,7 +87,7 @@ DEPENDS+=	tex-lualibs-[0-9]*:../../devel/tex-lualibs
 # depend luamathaccents
 # depend luamathalign
 # depend luamaths
-# depend luamml
+DEPENDS+=	tex-luamml-[0-9]*:../../print/tex-luamml
 # depend luamodulartables
 # depend luamplib
 # depend luanumbers
