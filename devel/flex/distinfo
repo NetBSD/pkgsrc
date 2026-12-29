@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.37 2026/11/12 09:35:08 adam Exp $
+$NetBSD: distinfo,v 1.38 2026/12/29 22:00:55 wiz Exp $
 
-BLAKE2s (flex-2.6.4.tar.gz) = aee613459454ddfc528df0fd667fb3b5701b9d51f9aff6ce2f6a2f0adb303043
-SHA512 (flex-2.6.4.tar.gz) = e9785f3d620a204b7d20222888917dc065c2036cae28667065bf7862dfa1b25235095a12fd04efdbd09bfd17d3452e6b9ef953a8c1137862ff671c97132a082e
-Size (flex-2.6.4.tar.gz) = 1419096 bytes
+BLAKE2s (flex-2.7.27.tar.gz) = ead02460cfa00dc8bad9c1867547f478e05b13bdb26b54c086ceb9f28b57e997
+SHA512 (flex-2.7.27.tar.gz) = 0340e4936712152923adf7dc5c87e1a22c6c2684b5bf74bbbbc9bf058c9715bb9072542d9bf1d660d21a638dafe40f613c6bf9c88e5a87f74fecfad0379ef4ff
+Size (flex-2.7.27.tar.gz) = 1963992 bytes

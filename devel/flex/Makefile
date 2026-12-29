@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.68 2026/11/12 09:35:08 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/29 22:00:55 wiz Exp $
 
-DISTNAME=	flex-2.6.4
+DISTNAME=	flex-2.7.27
 CATEGORIES=	devel lang
 MASTER_SITES=	${MASTER_SITE_GITHUB:=westes/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}
@@ -17,12 +17,21 @@ USE_CC_FEATURES=	c99
 USE_LANGUAGES=		c c++
 USE_LIBTOOL=		yes
 USE_PKGLOCALEDIR=	yes
-USE_TOOLS+=		gm4:run	gmake makeinfo
+USE_TOOLS+=		gm4:run	gmake gsed:test makeinfo
 GNU_CONFIGURE=		yes
 INFO_FILES=		yes
 
+PKGCONFIG_OVERRIDE+=	src/libfl.pc.in
+
 TEST_TARGET=		check
 LIBS.SunOS+=		-lm
+
+# as of 2.7.27
+# TOTAL: 332
+# PASS:  328
+# SKIP:  3
+# XFAIL: 0
+# FAIL:  1
 
 .include "../../mk/bsd.prefs.mk"
 
