@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.8 2024/05/01 14:17:47 pho Exp $
+@comment $NetBSD: PLIST,v 1.9 2026/12/29 18:52:40 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID.1}/Data/Attoparsec/ByteString/Buffer.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID.1}/Data/Attoparsec/ByteString/Buffer.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID.1}/Data/Attoparsec/ByteString/Buffer.p_hi
@@ -75,26 +75,34 @@ lib/attoparsec-${PKGVERSION}/${HS_VERSION}/package-description/1
 lib/attoparsec-${PKGVERSION}/${HS_VERSION}/package-description/2
 lib/attoparsec-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/LICENSE
-${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-ByteString-Buffer.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-ByteString-Char8.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-ByteString-FastSet.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-ByteString-Lazy.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-ByteString.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Char8.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Combinator.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Internal-Compat.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Internal-Fhthagn.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Internal-Types.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Internal.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Lazy.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Number.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Text-Buffer.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Text-FastSet.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Text-Lazy.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Text.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Types.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec-Zepto.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/Data-Attoparsec.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/Data-Attoparsec-ByteString-Buffer.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/Data-Attoparsec-ByteString-FastSet.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/Data-Attoparsec-Internal-Compat.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/Data-Attoparsec-Internal-Fhthagn.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/Data-Attoparsec-Text-Buffer.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/Data-Attoparsec-Text-FastSet.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/attoparsec-internal.haddock
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/doc-index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/haddock-bundle.min.js
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/linuwial.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/meta.json
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/quick-jump.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec-internal/synopsis.png
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/attoparsec.haddock
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/doc-index.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/attoparsec-${PKGVERSION}/html/haddock-bundle.min.js
