@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9435 2026/12/29 06:54:37 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9436 2026/12/29 08:19:32 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13886,3 +13886,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/viu to 1.8.0 [pin 2026-12-29]
 	Updated shells/nushell to 0.118.0 [pin 2026-12-29]
 	Updated sysutils/mirador to 1.26.0 [pin 2026-12-29]
+	Updated graphics/jbig2enc to 0.33 [adam 2026-12-29]
+	Updated graphics/tesseract to 5.5.6 [adam 2026-12-29]
