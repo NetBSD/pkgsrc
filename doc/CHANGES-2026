@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9484 2026/12/29 15:36:55 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9485 2026/12/29 15:38:21 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13942,3 +13942,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/slib to 3.3.4 [gdt 2026-12-29]
 	Updated devel/guile30-slib to 3.3.4 [gdt 2026-12-29]
 	Updated devel/guile22-slib to 3.3.4 [gdt 2026-12-29]
+	Updated devel/hs-indexed-traversable to 0.1.5 [pho 2026-12-29]
