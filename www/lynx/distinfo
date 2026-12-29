@@ -1,7 +1,8 @@
-$NetBSD: distinfo,v 1.43 2024/06/08 20:31:23 nikita Exp $
+$NetBSD: distinfo,v 1.44 2026/12/29 10:25:21 wiz Exp $
 
 BLAKE2s (lynx2.9.2.tar.bz2) = 1365a0fdc942144abd262abeceffb0907930550b3f002ea72f7f82d5cc77c39f
 SHA512 (lynx2.9.2.tar.bz2) = bb9ed23a5f8664ca8bccd95cc55683849aa707f601e209d84e0acaed151b78cd772316f527881022ff120049c4fc586c05d579f9d616a2b108d9ddfaa5b2159d
 Size (lynx2.9.2.tar.bz2) = 2783769 bytes
 SHA1 (patch-aa) = 85e76c4b2708e01dd1abdc1af764a067bd83bcb9
 SHA1 (patch-ab) = 26fab3bd426a76df530e6780eefe36464059bc6a
+SHA1 (patch-src_LYCurses.c) = 060cfe146d1095fc21e49f908dc16ee36f9c2b4d

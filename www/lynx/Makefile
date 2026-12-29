@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.160 2026/11/11 11:56:19 wiz Exp $
+# $NetBSD: Makefile,v 1.161 2026/12/29 10:25:21 wiz Exp $
 
 DISTNAME=	lynx2.9.2
-PKGNAME=	${DISTNAME:S/lynx/lynx-/:S/rel//}
-PKGREVISION=	9
+PKGNAME=	${DISTNAME:S/lynx/lynx-/}
+PKGREVISION=	10
 CATEGORIES=	www
 MASTER_SITES=	https://invisible-mirror.net/archives/lynx/tarballs/
 EXTRACT_SUFX=	.tar.bz2
@@ -66,7 +66,7 @@ CONFIGURE_ARGS+=	--enable-nested-tables
 CONFIGURE_ARGS+=	--enable-prettysrc
 CONFIGURE_ARGS+=	--enable-read-eta
 
-.if !empty(USE_CROSS_COMPILE:M[yY][eE][sS])
+.if ${USE_CROSS_COMPILE:U:tl} == yes
 CONFIGURE_ENV+=		BUILD_CC=${NATIVE_CC:Q}
 .endif
 
