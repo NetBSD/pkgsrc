@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9458 2026/12/29 10:28:29 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9459 2026/12/29 10:44:52 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13911,3 +13911,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-hashable to 1.5.1.0 [pho 2026-12-29]
 	Updated www/lynx to 2.9.3 [wiz 2026-12-29]
 	Updated devel/hs-split to 0.2.5.1 [pho 2026-12-29]
+	Updated devel/hs-unordered-containers to 0.2.21.1 [pho 2026-12-29]
