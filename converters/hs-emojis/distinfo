@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2025/01/09 23:13:41 wiz Exp $
+$NetBSD: distinfo,v 1.7 2026/12/29 20:09:51 pho Exp $
 
-BLAKE2s (emojis-0.1.4.1.tar.gz) = 2257d483a9b0856934342fb3e34ae8da8e660e2816bc0ccef08c7f08776f6f91
-SHA512 (emojis-0.1.4.1.tar.gz) = 5b420ea2f91416790d1a9b11396dd30e841413ed211a0bdff70dd190eee3cd9a21b693d82055ec285a379dff6fd1d1b856159e21a9e76a72730d5a17064f0ab0
-Size (emojis-0.1.4.1.tar.gz) = 52794 bytes
+BLAKE2s (emojis-0.1.7.tar.gz) = 2d3009576707cd21b3d23418074bd8edc40e9f1b2164fb41fabdd06638d376d5
+SHA512 (emojis-0.1.7.tar.gz) = 41486569937b6d910639d2f2edfb19be50c52a585469ac2332d31c1ba40bdf68cadc060609813ca476b3191727ef9c2b312f9d93bbe8518da9bfe636af97cc44
+Size (emojis-0.1.7.tar.gz) = 54193 bytes
