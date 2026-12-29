@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.96 2026/11/10 10:23:15 pin Exp $
+# $NetBSD: Makefile,v 1.97 2026/12/29 06:53:09 pin Exp $
 
-DISTNAME=	nushell-0.117.0
+DISTNAME=	nushell-0.118.0
 CATEGORIES=	shells
 MASTER_SITES=	${MASTER_SITE_GITHUB:=nushell/}
 
@@ -9,7 +9,7 @@ HOMEPAGE=	https://www.nushell.sh/
 COMMENT=	New type of shell
 LICENSE=	mit
 
-RUST_REQ=	1.97.1
+RUST_REQ=	1.98
 USE_TOOLS+=	pkg-config
 
 PKG_SHELL=	bin/nu
