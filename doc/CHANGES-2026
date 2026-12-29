@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9439 2026/12/29 09:20:26 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9440 2026/12/29 09:21:22 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13892,3 +13892,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated archivers/bsdtar to 3.8.12 [adam 2026-12-29]
 	Added lang/ghc914 version 9.14.1 [pho 2026-12-29]
 	Updated devel/gitpane to 0.24.0 [pin 2026-12-29]
+	Updated misc/rozi to 0.5.2 [pin 2026-12-29]
