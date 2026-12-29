@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2023/04/01 11:29:36 markd Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/29 05:28:41 markd Exp $
 
 DISTNAME=	hopatch.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.5
-TEXLIVE_REV=	65491
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.5a
+TEXLIVE_REV=	81103
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/hopatch

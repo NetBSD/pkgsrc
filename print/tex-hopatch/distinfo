@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2023/04/01 11:29:36 markd Exp $
+$NetBSD: distinfo,v 1.5 2026/12/29 05:28:41 markd Exp $
 
-BLAKE2s (hopatch.r65491.tar.xz) = a2f2dd6dcc93b4bf6df788d5363519b4ebae875947a05e67b43bfb17f3d6e1ee
-SHA512 (hopatch.r65491.tar.xz) = 6c0f9549ce0321d9080cd0dfd3062eab47722bedac79293a14019c25edfdca7afd0cd6bd3b7be67a99a93ea0b347ac798a7b24909886d300e7085ca67d1a5c42
-Size (hopatch.r65491.tar.xz) = 2184 bytes
+BLAKE2s (hopatch.r81103.tar.xz) = 72577c4d45115c5ac63a33a183111f91fb73cddcc5f64c7e19231a6a1835752c
+SHA512 (hopatch.r81103.tar.xz) = 32b82321d0ba393c30b19a78be197d0fb20d63a7728d8ce1f6f04b0582020f93e003b853eb29448def95fe74a5c69240245ee18c02dc700472519c90f1a0583e
+Size (hopatch.r81103.tar.xz) = 2208 bytes
