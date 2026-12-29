@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.17 2025/05/12 12:25:37 markd Exp $
+$NetBSD: distinfo,v 1.18 2026/12/29 21:43:56 markd Exp $
 
-BLAKE2s (platex.doc.r73848.tar.xz) = 0b11ddb62fe4412d861ac280a29b3cf413eeb0f80f71e2759a0dcaf7772431d5
-SHA512 (platex.doc.r73848.tar.xz) = 4ad333feb0123a77db86604f897f97fe9622036d31b800c6a7f65b6150dd5677e12784f220cd4dccb7e93e997269cf7939fa904baf0a25dbe4cf9d3af98dca46
-Size (platex.doc.r73848.tar.xz) = 1984200 bytes
+BLAKE2s (platex.doc.r80015.tar.xz) = 3237626a4b0d715e69aa1c5241e590dd1c79174ea5ab26de21f01804b3f9fcce
+SHA512 (platex.doc.r80015.tar.xz) = 3d1418d833fcd878309a18ffc6e657b286b16ab3223c43131a2c022496b097c8c509b46eddebb11d408f9133afac5575b3471c631eb7222ad521e8e5c829bfb6
+Size (platex.doc.r80015.tar.xz) = 1984916 bytes
