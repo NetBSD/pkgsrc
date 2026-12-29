@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9541 2026/12/29 22:01:05 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9542 2026/12/29 22:01:41 fox Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14004,3 +14004,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-lens to 5.3.6 [pho 2026-12-29]
 	Updated math/mpfr to 4.2.2 [wiz 2026-12-29]
 	Updated devel/flex to 2.7.27 [wiz 2026-12-29]
+	Updated audio/fasttracker2 to 2.33 [fox 2026-12-29]
