@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/11/13 14:39:33 pho Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/29 15:55:23 pho Exp $
 
-DISTNAME=	contravariant-1.5.5
-PKGREVISION=	10
+DISTNAME=	contravariant-1.5.6
 CATEGORIES=	math
 
 MAINTAINER=	pho@cielonegro.org

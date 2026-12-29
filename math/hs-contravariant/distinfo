@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2022/02/12 05:15:54 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/29 15:55:23 pho Exp $
 
-BLAKE2s (contravariant-1.5.5.tar.gz) = f6e9c9197411fad38b29c385759057293f7eae512cbd31fc278e70deb874d09e
-SHA512 (contravariant-1.5.5.tar.gz) = c5e14525cb44fe24ddaa8b1b2b5eb983e602513887119a9fb9eaed3ec1d5af28b9e858a6e461caa8d3793d52ded135459bf95a15b43b2e07e15aea33d3634bc3
-Size (contravariant-1.5.5.tar.gz) = 13815 bytes
+BLAKE2s (contravariant-1.5.6.tar.gz) = e1f5807d3611e362e4fedf437a1f34454ca13bc4349abe0bd70cd2779e267452
+SHA512 (contravariant-1.5.6.tar.gz) = f6d6e7216fcbe21c0f7727ff7087e14547d383c8d8d021dc3c0e5898bfd0601d3917cf3d03234ada9737809cb4805508a7c2768881c731e2537e10982cbcf83a
+Size (contravariant-1.5.6.tar.gz) = 13438 bytes
