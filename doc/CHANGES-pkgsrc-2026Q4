@@ -1,3 +1,35 @@
-$NetBSD: CHANGES-pkgsrc-2026Q4,v 1.1.2.1 2026/12/26 15:38:42 maya Exp $
+$NetBSD: CHANGES-pkgsrc-2026Q4,v 1.1.2.2 2026/12/29 00:08:08 maya Exp $
 
 Changes to packages and infrastructure on the pkgsrc-2026Q4 branch:
+
+Pullup ticket #7439 - requested by taca
+mail/p5-MIME-Lite: Security fix
+
+Pullup ticket #7440 - requested by taca
+archivers/p5-Archivers-Zip: Security fix
+
+Pullup ticket #7441 - requested by taca
+shells/zsh: Security fix
+
+Pullup ticket #7442 - requested by taca
+mail/p5-Email-Simple: Security fix
+
+Pullup ticket #7443 - requested by taca
+mail/p5-Email-Mime-ContentType: Security fix
+
+Pullup ticket #7444 - requested by taca
+mail/p5-Email-MIME: Security fix
+
+Pullup ticket #7445 - requested by taca
+security/adguardhome: Security fix
+
+Pullup ticket #7446 - requested by taca
+www/p5-Dancer2: Security fix
+
+Pullup ticket #7447 - requested by taca
+www/p5-Dancer: Security fix
+
+Pullup ticket #7448 - requested by taca
+devel/glib2: Security fix
+devel/gdbus-codegen: Security fix
+devel/glib2-introspection: Security fix
