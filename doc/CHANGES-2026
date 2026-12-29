@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9537 2026/12/29 21:41:36 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9538 2026/12/29 21:42:48 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14000,3 +14000,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/hs-semigroups to 0.20.1 [pho 2026-12-29]
 	Updated math/hs-adjunctions to 4.4.4 [pho 2026-12-29]
 	Updated math/hs-invariant to 0.6.5 [pho 2026-12-29]
+	Updated math/hs-kan-extensions to 5.2.8 [pho 2026-12-29]
