@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9430 2026/12/29 00:43:10 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.9431 2026/12/29 00:45:44 ktnb Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13868,3 +13868,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/rrsync to 3.5.3 [wiz 2026-12-28]
 	Updated security/openssh to 10.7p1 [wiz 2026-12-28]
 	Updated lang/racket to 9.4 [ktnb 2026-12-29]
+	Updated lang/racket-textual to 9.4 [ktnb 2026-12-29]
