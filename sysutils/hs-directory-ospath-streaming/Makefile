@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.5 2026/11/13 14:39:44 pho Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/29 10:19:29 pho Exp $
 
-DISTNAME=	directory-ospath-streaming-0.2.1
-PKGREVISION=	4
+DISTNAME=	directory-ospath-streaming-0.3
 CATEGORIES=	sysutils
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
