@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.48 2023/09/09 20:15:54 wiz Exp $
+# $NetBSD: Makefile,v 1.49 2026/12/29 21:49:32 wiz Exp $
 
-DISTNAME=	mpfr-4.2.1
+DISTNAME=	mpfr-4.2.2
 CATEGORIES=	math
 MASTER_SITES=	http://www.mpfr.org/${DISTNAME}/
 EXTRACT_SUFX=	.tar.bz2
@@ -19,12 +19,17 @@ CONFIGURE_ARGS+=        --disable-float128
 TEST_TARGET=		check
 INFO_FILES=		yes
 
+# as of 4.2.2
+# TOTAL: 198
+# PASS:  195
+# SKIP:  3
+
 PKGCONFIG_OVERRIDE+=	mpfr.pc.in
 
 BUILDLINK_API_DEPENDS.gmp+=	gmp>=5.0
 .include "../../devel/gmp/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
 
-.if (${MACHINE_ARCH} == alpha)
+.if ${MACHINE_ARCH} == "alpha"
 CONFIGURE_ENV+=	CFLAGS="${CFLAGS:N-mieee}"
 .endif
