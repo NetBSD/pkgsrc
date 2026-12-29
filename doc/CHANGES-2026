@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9431 2026/12/29 00:45:44 ktnb Exp $
+$NetBSD: CHANGES-2026,v 1.9432 2026/12/29 05:48:49 markd Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13869,3 +13869,17 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/openssh to 10.7p1 [wiz 2026-12-28]
 	Updated lang/racket to 9.4 [ktnb 2026-12-29]
 	Updated lang/racket-textual to 9.4 [ktnb 2026-12-29]
+	Added print/tex-texlive-catalogue version 81740 [markd 2026-12-29]
+	Updated pkgtools/texlive2pkg to 1.16 [markd 2026-12-29]
+	Added print/tex-luacjk version 0.2.1 [markd 2026-12-29]
+	Added print/tex-luacjk-doc version 0.2.1 [markd 2026-12-29]
+	Updated fonts/tex-academicons to 1.9.63 [markd 2026-12-29]
+	Updated fonts/tex-academicons-doc to 1.9.63 [markd 2026-12-29]
+	Updated fonts/tex-allrunes to 2.1.2 [markd 2026-12-29]
+	Updated fonts/tex-allrunes-doc to 2.1.2 [markd 2026-12-29]
+	Updated print/tex-appendixnumberbeamer to 1.2.1 [markd 2026-12-29]
+	Updated print/tex-appendixnumberbeamer-doc to 1.2.1 [markd 2026-12-29]
+	Updated print/tex-hanging to 1.2c [markd 2026-12-29]
+	Updated print/tex-hanging-doc to 1.2c [markd 2026-12-29]
+	Updated print/tex-hopatch to 1.5a [markd 2026-12-29]
+	Updated print/tex-hopatch-doc to 1.5a [markd 2026-12-29]
