@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28690 2026/12/29 15:32:24 gdt Exp $
+$NetBSD: TODO,v 1.28691 2026/12/29 21:01:10 wiz Exp $
 
 Suggested new packages
 ======================
@@ -952,6 +952,7 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o mopher-0.6.0
 	o moserial-2.30.0
 	o motif-2.5.2 [https://github.com/thentenaar/motif]
+	o mpfr-4.2.2
 	o mserv-devel-0.41
 	o mtail-1.2.0
 	o mtools-4.0.51
