@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4759 2026/12/18 20:06:39 bsiegert Exp $
+# $NetBSD: Makefile,v 1.4760 2026/12/29 21:58:58 markd Exp $
 #
 
 COMMENT=	Development utilities
@@ -3727,10 +3727,6 @@ SUBDIR+=	tex-functional
 SUBDIR+=	tex-functional-doc
 SUBDIR+=	tex-inlinedef
 SUBDIR+=	tex-inlinedef-doc
-SUBDIR+=	tex-l3backend
-SUBDIR+=	tex-l3backend-dev
-SUBDIR+=	tex-l3backend-dev-doc
-SUBDIR+=	tex-l3backend-doc
 SUBDIR+=	tex-l3experimental
 SUBDIR+=	tex-l3experimental-doc
 SUBDIR+=	tex-l3kernel

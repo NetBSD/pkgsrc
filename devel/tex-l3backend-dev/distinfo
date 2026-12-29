@@ -1,5 +1,0 @@
-$NetBSD: distinfo,v 1.2 2026/03/28 22:33:29 markd Exp $
-
-BLAKE2s (l3backend-dev.r77954.tar.xz) = 44b422f5351317f5b55f3f694dc2bc353036df43caf16400e1ce706acea1b15a
-SHA512 (l3backend-dev.r77954.tar.xz) = 6aa8f6c0757048bd35e2aefcf4aeb9dc4a74512ce47021bbd67984a5ff2abdd9dc2bccc24cba087acefcacd9b313c2fbb009e8e1abe5be7b92024e7dbcf3af17
-Size (l3backend-dev.r77954.tar.xz) = 16424 bytes
