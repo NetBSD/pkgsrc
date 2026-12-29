@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9467 2026/12/29 12:02:56 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9468 2026/12/29 12:04:53 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13920,3 +13920,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-ansi-terminal to 1.1.5 [pho 2026-12-29]
 	Updated devel/hs-transformers-compat to 0.8 [pho 2026-12-29]
 	Updated textproc/hs-prettyprinter to 1.7.2 [pho 2026-12-29]
+	Updated textproc/hs-prettyprinter-ansi-terminal to 1.1.4 [pho 2026-12-29]
