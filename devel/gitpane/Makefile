@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.29 2026/12/13 09:36:20 pin Exp $
+# $NetBSD: Makefile,v 1.30 2026/12/29 09:20:03 pin Exp $
 
-DISTNAME=	gitpane-0.21.1
+DISTNAME=	gitpane-0.24.0
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=affromero/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -15,7 +15,7 @@ LICENSE=	mit
 
 .include "cargo-depends.mk"
 
-RUST_REQ=	1.91
+RUST_REQ=	1.95
 USE_LANGUAGES+=	c c++
 USE_TOOLS+=	pkg-config perl gmake
 
