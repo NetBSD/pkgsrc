@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2024/04/30 02:56:41 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/29 10:05:10 pho Exp $
 
-BLAKE2s (hslua-marshalling-2.3.1.tar.gz) = 651f3bc08d53ab279956f3b3b5e3f5d579b17fdcccaf2afebe29ac402a88b28a
-SHA512 (hslua-marshalling-2.3.1.tar.gz) = 4508ba27687eae44a2ebfa0935989aac917b52c73e428efce601caac29d9098faf1c42ea93c910cf93f5b66fee009a5f2bf6d93fc45b37ab917d2c8dbacfa6d3
-Size (hslua-marshalling-2.3.1.tar.gz) = 17266 bytes
+BLAKE2s (hslua-marshalling-2.3.2.tar.gz) = 495fd6c69e3a2c0882f147ad9d8b36cafd297efa8d5f691556bed4d0d5bdcae7
+SHA512 (hslua-marshalling-2.3.2.tar.gz) = ec38e2eb3263173a88dcdfeefe03f4dee83de9dcd550af3de2ec9cf31e070a284f8671eaab71c9060c6b7c0351875b77040eed110e7fd79696365a39a8319f9c
+Size (hslua-marshalling-2.3.2.tar.gz) = 17314 bytes
