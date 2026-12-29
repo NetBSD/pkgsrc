@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2025/01/30 05:04:55 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/29 17:38:10 pho Exp $
 
-BLAKE2s (criterion-measurement-0.2.3.0.tar.gz) = fe67d0367896cc6776e4566854d4117549cd12df71a1371c10f9884b8faf4fa8
-SHA512 (criterion-measurement-0.2.3.0.tar.gz) = 2cf6ff81a77b38098c9e797c99a2b72e4b837973f4e601f53a155eaaa07cc76b0c8c409225f958b760fac6671beff065ffd7115b09160de70fd967e012183174
-Size (criterion-measurement-0.2.3.0.tar.gz) = 17774 bytes
+BLAKE2s (criterion-measurement-0.2.5.0.tar.gz) = 19a8d47b353d782e2924244d18a315b61de7c486a426b9dd623af2185c213410
+SHA512 (criterion-measurement-0.2.5.0.tar.gz) = 5b2323ab940dcc9badd5f40fab30abe1cb6da1c54e8dd098f3b3440904cb5e9902b86a6cc8f58421933c5dff8059a4081f8d437b04a36209802e29db61386b83
+Size (criterion-measurement-0.2.5.0.tar.gz) = 18041 bytes
