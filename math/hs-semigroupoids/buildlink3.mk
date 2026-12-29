@@ -1,19 +1,18 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/11/13 14:39:36 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/29 15:57:26 pho Exp $
 
 BUILDLINK_TREE+=	hs-semigroupoids
 
 .if !defined(HS_SEMIGROUPOIDS_BUILDLINK3_MK)
 HS_SEMIGROUPOIDS_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-semigroupoids+=	hs-semigroupoids>=6.0.1
-BUILDLINK_ABI_DEPENDS.hs-semigroupoids+=	hs-semigroupoids>=6.0.1nb4
+BUILDLINK_API_DEPENDS.hs-semigroupoids+=	hs-semigroupoids>=6.0.2
+BUILDLINK_ABI_DEPENDS.hs-semigroupoids+=	hs-semigroupoids>=6.0.2
 BUILDLINK_PKGSRCDIR.hs-semigroupoids?=		../../math/hs-semigroupoids
 
 .include "../../devel/hs-base-orphans/buildlink3.mk"
 .include "../../math/hs-bifunctors/buildlink3.mk"
 .include "../../devel/hs-transformers-compat/buildlink3.mk"
 .include "../../math/hs-contravariant/buildlink3.mk"
-.include "../../math/hs-distributive/buildlink3.mk"
 .include "../../math/hs-comonad/buildlink3.mk"
 .include "../../devel/hs-tagged/buildlink3.mk"
 .include "../../devel/hs-hashable/buildlink3.mk"
