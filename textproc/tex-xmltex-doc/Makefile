@@ -1,10 +1,11 @@
-# $NetBSD: Makefile,v 1.7 2025/05/11 04:05:36 markd Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/29 21:53:09 markd Exp $
 
 DISTNAME=	xmltex.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.9.71362
-TEXLIVE_REV=	71362
+PKGNAME=	tex-${DISTNAME:S/./-/}-0.8
+TEXLIVE_REV=	80015
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/xmltex
 COMMENT=	Documentation for tex-xmltex
 LICENSE=	lppl-1.3c
 

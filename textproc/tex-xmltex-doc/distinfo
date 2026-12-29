@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/05/11 04:05:36 markd Exp $
+$NetBSD: distinfo,v 1.9 2026/12/29 21:53:09 markd Exp $
 
-BLAKE2s (xmltex.doc.r71362.tar.xz) = 97588b1ec90d19da85fe84fbd163f0a25dfcf514999c0c18f0cf901bdd8a7b5b
-SHA512 (xmltex.doc.r71362.tar.xz) = e17bd370e81bde0f0c8c76f55edf63a9b76b832807c22d7f9e7749a0179e420738a3d98e7e39bc1788175ce10d604a052054c064bc03c0ced379200588421c5d
-Size (xmltex.doc.r71362.tar.xz) = 17004 bytes
+BLAKE2s (xmltex.doc.r80015.tar.xz) = 7419f98af148fa6467dbf01c3cd024890e1bd24bda08d24d6d246de8d916624a
+SHA512 (xmltex.doc.r80015.tar.xz) = 1d8808155bfac627f0cfc4998e8ea918a9455fade6b019fc73311c8a9bf18399bb8b836afa3e65a7f8fc2273ab366706e1c111cc6c6326c6aee35c81a4285e54
+Size (xmltex.doc.r80015.tar.xz) = 17004 bytes
