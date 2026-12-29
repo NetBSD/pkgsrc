@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.41 2026/12/17 02:57:48 markd Exp $
+# $NetBSD: Makefile,v 1.42 2026/12/29 05:33:24 markd Exp $
 
 DISTNAME=	collection-fontsextra
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	81528
+TEXLIVE_REV=	81674
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -122,7 +122,6 @@ DEPENDS+=	tex-dancers-[0-9]*:../../fonts/tex-dancers
 DEPENDS+=	tex-dantelogo-[0-9]*:../../fonts/tex-dantelogo
 DEPENDS+=	tex-dejavu-[0-9]*:../../fonts/tex-dejavu
 # depend dejavu-otf
-# depend devicon
 DEPENDS+=	tex-dice-[0-9]*:../../fonts/tex-dice
 DEPENDS+=	tex-dictsym-[0-9]*:../../fonts/tex-dictsym
 DEPENDS+=	tex-dingbat-[0-9]*:../../fonts/tex-dingbat
@@ -266,6 +265,7 @@ DEPENDS+=	tex-lxfonts-[0-9]*:../../fonts/tex-lxfonts
 DEPENDS+=	tex-ly1-[0-9]*:../../fonts/tex-ly1
 # depend lydtype
 # depend magra
+# depend maplemono-otf
 # depend marcellus
 # depend margazhi
 DEPENDS+=	tex-mathabx-[0-9]*:../../fonts/tex-mathabx
@@ -321,6 +321,7 @@ DEPENDS+=	tex-phaistos-[0-9]*:../../fonts/tex-phaistos
 DEPENDS+=	tex-phonetic-[0-9]*:../../fonts/tex-phonetic
 # depend phosphoricons
 DEPENDS+=	tex-pigpen-[0-9]*:../../fonts/tex-pigpen
+# depend piuma
 # depend pl46-fonts
 DEPENDS+=	tex-playfair-[0-9]*:../../fonts/tex-playfair
 DEPENDS+=	tex-plex-[0-9]*:../../fonts/tex-plex
@@ -390,6 +391,7 @@ DEPENDS+=	tex-umtypewriter-[0-9]*:../../fonts/tex-umtypewriter
 DEPENDS+=	tex-universa-[0-9]*:../../fonts/tex-universa
 DEPENDS+=	tex-universalis-[0-9]*:../../fonts/tex-universalis
 # depend uppunctlm
+# depend uprightpi
 DEPENDS+=	tex-urwchancal-[0-9]*:../../fonts/tex-urwchancal
 # depend vazirmatn
 DEPENDS+=	tex-venturisadf-[0-9]*:../../fonts/tex-venturisadf
