@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.51 2026/12/08 10:01:54 adam Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/29 12:29:40 adam Exp $
 
-DISTNAME=	libksba-1.9.1
+DISTNAME=	libksba-1.9.3
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GNUPG:=libksba/}
 EXTRACT_SUFX=	.tar.bz2
@@ -15,7 +15,7 @@ GNU_CONFIGURE=		yes
 PKGCONFIG_OVERRIDE=	src/ksba.pc.in
 INFO_FILES=		yes
 TEST_TARGET=		check
-TEXINFO_REQD=		4.0
+TEXINFO_REQD+=		4.0
 
 .include "../../mk/bsd.prefs.mk"
 
