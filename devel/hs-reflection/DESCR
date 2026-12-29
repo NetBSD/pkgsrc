@@ -1,11 +1,20 @@
-This package provides an implementation of the ideas presented in the paper
+This package addresses the configuration problem which is propagating
+configurations that are available at run-time, allowing multiple
+configurations to coexist without resorting to mutable global variables or
+'System.IO.Unsafe.unsafePerformIO'.
+
+That package is an implementation of the ideas presented in the paper
 "Functional Pearl: Implicit Configurations" by Oleg Kiselyov and
-Chung-chieh Shan. However, the API has been streamlined to improve
-performance.
+Chung-chieh Shan (original paper: http://okmij.org/ftp/Haskell/tr-15-04.pdf).
+However, the API has been streamlined to improve performance.
 
-The original paper can be obtained from
-http://www.cs.rutgers.edu/~ccshan/prepose/prepose.pdf.
+There are a handful of tutorials on how to use this library:
 
-For a summary of the approach taken by this library, along with more
-motivating examples, see Austin Seipp's tutorial at
-https://www.fpcomplete.com/user/thoughtpolice/using-reflection.
+* Austin Seipp's tutorial
+  https://www.schoolofhaskell.com/user/thoughtpolice/using-reflection
+  Reflecting values to types and back> provides a summary of the approach
+  taken by this library, along with more motivating examples.
+
+* Arnaud Spiwack's tutorial All about reflection:
+  (https://www.tweag.io/posts/2017-12-21-reflection-tutorial.html) explains
+  how to use this library.
