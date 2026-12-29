@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.160 2026/12/18 08:56:20 adam Exp $
+$NetBSD: distinfo,v 1.161 2026/12/29 12:17:54 adam Exp $
 
-BLAKE2s (haproxy-3.5.1.tar.gz) = 2e672333bcead94fb457051adeccbbea06099d2b20d8e2b1a442c052e8984a12
-SHA512 (haproxy-3.5.1.tar.gz) = e5d51fa945c6126ab18716c9ddc84c641915726950b4a129d155178b90473afd95bd40f5a3ab7f8b7040287495de6664c93d0f4e29c59c17e6331126107d75c5
-Size (haproxy-3.5.1.tar.gz) = 6343304 bytes
+BLAKE2s (haproxy-3.5.2.tar.gz) = 2c5470d6939ac2e876f7b5243cd88a2c475a6b464c0adf31b14907e02a99643b
+SHA512 (haproxy-3.5.2.tar.gz) = 013e51684b5ae813351cb16aeca501517cfd7142a53965773c6a00ef2f60c184b8e2521d7fa8f76d63c9c3a7221385858a4e5f06c87672ad18c0d03763585c6d
+Size (haproxy-3.5.2.tar.gz) = 6347616 bytes
 SHA1 (patch-include_haproxy_proxy-t.h) = 7aab2e32aacff45e7a2a0d6a48550b72d1fe7619
 SHA1 (patch-include_haproxy_queue-t.h) = a9f41857d66037b3f66f8d43090dab2d06c7bfb2
 SHA1 (patch-include_haproxy_queue.h) = eed5ea43212462134fb60b50c2a32e619e104d51
