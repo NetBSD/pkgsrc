@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9482 2026/12/29 15:31:41 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9483 2026/12/29 15:36:39 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13940,3 +13940,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-OneTuple to 0.4.3 [pho 2026-12-29]
 	Updated devel/hs-QuickCheck to 2.19.0.0 [pho 2026-12-29]
 	Updated devel/slib to 3.3.4 [gdt 2026-12-29]
+	Updated devel/guile30-slib to 3.3.4 [gdt 2026-12-29]
