@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.11 2026/03/30 07:32:21 markd Exp $
+@comment $NetBSD: PLIST,v 1.12 2026/12/29 20:22:21 markd Exp $
 share/texmf-dist/doc/latex-dev/base/README.md
 share/texmf-dist/doc/latex-dev/base/alltt.pdf
 share/texmf-dist/doc/latex-dev/base/bugs.txt
@@ -11,6 +11,8 @@ share/texmf-dist/doc/latex-dev/base/clsguide-historic.pdf
 share/texmf-dist/doc/latex-dev/base/clsguide-historic.tex
 share/texmf-dist/doc/latex-dev/base/clsguide.pdf
 share/texmf-dist/doc/latex-dev/base/clsguide.tex
+share/texmf-dist/doc/latex-dev/base/cmdguide.pdf
+share/texmf-dist/doc/latex-dev/base/cmdguide.tex
 share/texmf-dist/doc/latex-dev/base/cmfonts.pdf
 share/texmf-dist/doc/latex-dev/base/cyrguide.pdf
 share/texmf-dist/doc/latex-dev/base/cyrguide.tex
@@ -29,8 +31,6 @@ share/texmf-dist/doc/latex-dev/base/ifthen.pdf
 share/texmf-dist/doc/latex-dev/base/inputenc.pdf
 share/texmf-dist/doc/latex-dev/base/lamport-manual.err
 share/texmf-dist/doc/latex-dev/base/lamport-manual.pdf
-share/texmf-dist/doc/latex-dev/base/latex-cmds.pdf
-share/texmf-dist/doc/latex-dev/base/latex-cmds.tex
 share/texmf-dist/doc/latex-dev/base/latexrelease.pdf
 share/texmf-dist/doc/latex-dev/base/latexsym.pdf
 share/texmf-dist/doc/latex-dev/base/lb2.err
@@ -149,6 +149,10 @@ share/texmf-dist/doc/latex-dev/base/ltnews42.pdf
 share/texmf-dist/doc/latex-dev/base/ltnews42.tex
 share/texmf-dist/doc/latex-dev/base/ltnews43.pdf
 share/texmf-dist/doc/latex-dev/base/ltnews43.tex
+share/texmf-dist/doc/latex-dev/base/ltnews44.pdf
+share/texmf-dist/doc/latex-dev/base/ltnews44.tex
+share/texmf-dist/doc/latex-dev/base/ltnews45.pdf
+share/texmf-dist/doc/latex-dev/base/ltnews45.tex
 share/texmf-dist/doc/latex-dev/base/ltpara-code.pdf
 share/texmf-dist/doc/latex-dev/base/ltpara-code.tex
 share/texmf-dist/doc/latex-dev/base/ltpara-doc.pdf

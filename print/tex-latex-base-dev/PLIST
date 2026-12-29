@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.6 2026/03/30 07:32:21 markd Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/29 20:22:21 markd Exp $
 share/texmf-dist/tex/latex-dev/base/alltt.sty
 share/texmf-dist/tex/latex-dev/base/ansinew.def
 share/texmf-dist/tex/latex-dev/base/applemac.def
@@ -40,6 +40,7 @@ share/texmf-dist/tex/latex-dev/base/fontmath.cfg
 share/texmf-dist/tex/latex-dev/base/fontmath.ltx
 share/texmf-dist/tex/latex-dev/base/fonttext.cfg
 share/texmf-dist/tex/latex-dev/base/fonttext.ltx
+share/texmf-dist/tex/latex-dev/base/glyphtounicode-cmex.tex
 share/texmf-dist/tex/latex-dev/base/graphpap.sty
 share/texmf-dist/tex/latex-dev/base/hyphen.ltx
 share/texmf-dist/tex/latex-dev/base/idx.tex

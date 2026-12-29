@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.12 2026/03/30 07:32:21 markd Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/29 20:22:21 markd Exp $
 
 DISTNAME=	latex-base-dev.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-20260601pre1
-TEXLIVE_REV=	77483
+PKGNAME=	tex-${DISTNAME:S/./-/}-20270601pre1
+TEXLIVE_REV=	81718
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/latex-base-dev
