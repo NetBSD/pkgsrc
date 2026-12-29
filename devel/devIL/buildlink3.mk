@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.40 2025/08/30 22:44:48 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.41 2026/12/29 12:37:26 adam Exp $
 
 BUILDLINK_TREE+=	devIL
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	devIL
 DEVIL_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.devIL+=	devIL>=1.7.8
-BUILDLINK_ABI_DEPENDS.devIL+=	devIL>=1.7.8nb21
+BUILDLINK_ABI_DEPENDS.devIL+=	devIL>=1.7.8nb22
 BUILDLINK_PKGSRCDIR.devIL?=	../../devel/devIL
 
 pkgbase := devIL

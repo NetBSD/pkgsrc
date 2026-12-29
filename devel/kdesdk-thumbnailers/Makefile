@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.69 2026/12/18 13:31:16 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/29 12:37:27 adam Exp $
 
 DISTNAME=	kdesdk-thumbnailers-${_KDE_VERSION}
-PKGREVISION=	60
+PKGREVISION=	61
 CATEGORIES=	devel
 COMMENT=	Plugins for the KDE thumbnailing system
 

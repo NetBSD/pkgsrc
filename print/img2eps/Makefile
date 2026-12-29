@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.39 2025/08/30 22:46:10 wiz Exp $
+# $NetBSD: Makefile,v 1.40 2026/12/29 12:37:31 adam Exp $
 
 DISTNAME=	img2eps-0.2
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	print graphics
 MASTER_SITES=	https://www.nih.at/img2eps/
 

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.102 2026/12/18 13:34:50 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.103 2026/12/29 12:37:32 adam Exp $
 
 BUILDLINK_TREE+=	kdelibs
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kdelibs
 KDELIBS_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kdelibs+=	kdelibs4>=4.0.0
-BUILDLINK_ABI_DEPENDS.kdelibs+=	kdelibs4>=4.14.38nb58
+BUILDLINK_ABI_DEPENDS.kdelibs+=	kdelibs4>=4.14.38nb59
 BUILDLINK_PKGSRCDIR.kdelibs?=	../../x11/kdelibs4
 
 .include "../../archivers/bzip2/buildlink3.mk"

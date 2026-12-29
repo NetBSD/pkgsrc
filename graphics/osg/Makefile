@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.221 2026/12/18 13:32:34 wiz Exp $
+# $NetBSD: Makefile,v 1.222 2026/12/29 12:37:29 adam Exp $
 
 DISTNAME=	osg-3.6.5
-PKGREVISION=	93
+PKGREVISION=	94
 CATEGORIES=	graphics devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=openscenegraph/}
 GITHUB_PROJECT=	OpenSceneGraph

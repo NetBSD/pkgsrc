@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.113 2026/12/18 13:33:16 wiz Exp $
+# $NetBSD: Makefile,v 1.114 2026/12/29 12:37:30 adam Exp $
 
 DISTNAME=	kstars-3.8.2
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_KDE:=kstars/${PKGVERSION_NOREV}/}
 

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.141 2026/12/18 13:32:09 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.142 2026/12/29 12:37:28 adam Exp $
 
 BUILDLINK_TREE+=	simgear
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	simgear
 SIMGEAR_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.simgear+=	simgear>=2018.2.2nb7
-BUILDLINK_ABI_DEPENDS.simgear+=	simgear>=2020.3.11nb82
+BUILDLINK_ABI_DEPENDS.simgear+=	simgear>=2020.3.11nb83
 BUILDLINK_PKGSRCDIR.simgear?=	../../games/simgear
 
 .include "../../audio/openal-soft/buildlink3.mk"

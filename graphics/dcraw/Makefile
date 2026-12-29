@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.51 2025/12/04 13:01:50 wiz Exp $
+# $NetBSD: Makefile,v 1.52 2026/12/29 12:37:28 adam Exp $
 #
 # Changes can be found in the RCS file at
 # http://www.cybercom.net/~dcoffin/dcraw/RCS/dcraw.c,v
 
 DISTNAME=	dcraw-9.28.0
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	graphics
 MASTER_SITES=	https://dechifro.org/dcraw/archive/
 

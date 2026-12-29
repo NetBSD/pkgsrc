@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.212 2026/12/18 13:32:09 wiz Exp $
+# $NetBSD: Makefile,v 1.213 2026/12/29 12:37:28 adam Exp $
 
 DISTNAME=	simgear-2020.3.11
-PKGREVISION=	82
+PKGREVISION=	83
 CATEGORIES=	games devel
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=flightgear/release-${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.bz2

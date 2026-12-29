@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.174 2026/12/18 13:32:22 wiz Exp $
+# $NetBSD: Makefile,v 1.175 2026/12/29 12:37:28 adam Exp $
 
 DISTNAME=	gegl-0.4.72
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	graphics
 MASTER_SITES=	https://download.gimp.org/pub/gegl/${PKGVERSION_NOREV:R}/
 EXTRACT_SUFX=	.tar.xz

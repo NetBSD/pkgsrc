@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.262 2026/11/11 11:53:52 wiz Exp $
+# $NetBSD: Makefile,v 1.263 2026/12/29 12:37:29 adam Exp $
 
 DISTNAME=	netpbm-11.02.09
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_LOCAL}
 # manually created from svn checkout of
