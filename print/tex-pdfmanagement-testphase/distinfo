@@ -1,5 +1,0 @@
-$NetBSD: distinfo,v 1.12 2026/03/31 07:47:30 markd Exp $
-
-BLAKE2s (pdfmanagement-testphase.r77467.tar.xz) = 52224287135734577b2ef35f0fa9bf04c29f47ecaec5f5ccfcdf2de3fc496bbc
-SHA512 (pdfmanagement-testphase.r77467.tar.xz) = ca39d8aff81909cab6d86ab67e4542b8e8eb24811d0197477b5ae7696e18c811a51079b1505fb3fd3ba22a43540b68e51d4b872e5a854a7fa5ad84c10f6c1a92
-Size (pdfmanagement-testphase.r77467.tar.xz) = 58988 bytes

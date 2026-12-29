@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.978 2026/12/29 20:56:41 markd Exp $
+# $NetBSD: Makefile,v 1.979 2026/12/29 21:05:48 markd Exp $
 #
 
 COMMENT=	Desktop publishing
@@ -1340,8 +1340,6 @@ SUBDIR+=	tex-pdflscape
 SUBDIR+=	tex-pdflscape-doc
 SUBDIR+=	tex-pdfmanagement
 SUBDIR+=	tex-pdfmanagement-doc
-SUBDIR+=	tex-pdfmanagement-testphase
-SUBDIR+=	tex-pdfmanagement-testphase-doc
 SUBDIR+=	tex-pdfpages
 SUBDIR+=	tex-pdfpages-doc
 SUBDIR+=	tex-pdfrender
