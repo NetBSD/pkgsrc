@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.16 2026/12/17 18:38:48 pin Exp $
+$NetBSD: distinfo,v 1.17 2026/12/29 06:54:17 pin Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -306,9 +306,9 @@ Size (miniz_oxide-0.9.1.crate) = 70519 bytes
 BLAKE2s (mio-1.2.3.crate) = d9a5d2f4520a01ed8725e519847f9a2294c9a03ded7c370133ec501c69031859
 SHA512 (mio-1.2.3.crate) = 5b5bcff74dc9b1d7ad2d322d5237be4bc323ad915fb20a1a6e4814c809888d6e0c37d3e89d5586fff1dde628b9780e03c04748eefb29f6091df6bdc2f60adfc5
 Size (mio-1.2.3.crate) = 110455 bytes
-BLAKE2s (mirador-1.24.0.tar.gz) = 32d38b50bca5ff1637ea26d1412679ab722fe0e55ad322aff508a7b09a7de6fd
-SHA512 (mirador-1.24.0.tar.gz) = 7b76ae8b2180dac33075583ab86299b0d3941a4af699d0942d28e9a724163472d1b0786d2881986debf7b79652b887fd53e2921625af0dd7ca2844892cccf5b1
-Size (mirador-1.24.0.tar.gz) = 1882055 bytes
+BLAKE2s (mirador-1.26.0.tar.gz) = fc4902a14865c5d23de533fcb971211ca20942bfa51c6652f77c3caf9c1a3197
+SHA512 (mirador-1.26.0.tar.gz) = e7e7eb7ad6ccb87f1f8f268b9e14a438217fc95c04ba8cb7469744a42b5c8056da8df467a6a1e7d3f50ffc1aad680257b03f6271e22c47dda135e767146899f2
+Size (mirador-1.26.0.tar.gz) = 1867332 bytes
 BLAKE2s (nix-0.29.0.crate) = 084b04649afac1124562c8c1c209ec5e206278e462f736f3cc9a2b848be8970f
 SHA512 (nix-0.29.0.crate) = 86c05084aa0e6238f8d48df0f5ce6e6d7661b589f4f3fbdad43387c59c0d6afafea4badf25d31db1611615de19a0b9ef18ce614846b79a47cad4e2c9367dbe7f
 Size (nix-0.29.0.crate) = 318248 bytes
