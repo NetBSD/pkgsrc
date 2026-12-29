@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2025/01/29 19:19:35 pho Exp $
+$NetBSD: distinfo,v 1.11 2026/12/29 15:45:27 pho Exp $
 
-BLAKE2s (th-abstraction-0.7.1.0.tar.gz) = 6ae08e7a437aaf0816843130d6a9994327933ac8ec813f6cca0dfa0717d27e50
-SHA512 (th-abstraction-0.7.1.0.tar.gz) = 72d20f24ba63724e0b50882498910d97722c59a83d1d752d11121d9c67380588b424d724116a1ef4b98c2f41130e23eb7482b893a3381698c668acc2378f63df
-Size (th-abstraction-0.7.1.0.tar.gz) = 45428 bytes
+BLAKE2s (th-abstraction-0.7.2.0.tar.gz) = f484aea61cee7a4bdd180bc3a8e029d2bc2defdfee922180a3a86d0b20a6c32e
+SHA512 (th-abstraction-0.7.2.0.tar.gz) = efd64e297fb3705c55c4df8f754f91bb90a8a0636eee1f6279f48231b9b390d115ca9ff63c7bf7d7b43d1b955ced078ef16634f1bcb1cbc22327d742f811c56d
+Size (th-abstraction-0.7.2.0.tar.gz) = 45532 bytes

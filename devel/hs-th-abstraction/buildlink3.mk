@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.19 2026/11/13 14:39:20 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.20 2026/12/29 15:45:27 pho Exp $
 
 BUILDLINK_TREE+=	hs-th-abstraction
 
 .if !defined(HS_TH_ABSTRACTION_BUILDLINK3_MK)
 HS_TH_ABSTRACTION_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-th-abstraction+=	hs-th-abstraction>=0.7.1
-BUILDLINK_ABI_DEPENDS.hs-th-abstraction+=	hs-th-abstraction>=0.7.1.0nb4
+BUILDLINK_API_DEPENDS.hs-th-abstraction+=	hs-th-abstraction>=0.7.2
+BUILDLINK_ABI_DEPENDS.hs-th-abstraction+=	hs-th-abstraction>=0.7.2.0
 BUILDLINK_PKGSRCDIR.hs-th-abstraction?=		../../devel/hs-th-abstraction
 .endif	# HS_TH_ABSTRACTION_BUILDLINK3_MK
 
