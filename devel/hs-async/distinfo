@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2024/04/29 12:11:10 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/29 18:18:20 pho Exp $
 
-BLAKE2s (async-2.2.5.tar.gz) = c5803a3fa9d2a55389f6e759725bfd27c2773b85462959011fbf375b586b26c9
-SHA512 (async-2.2.5.tar.gz) = bf525cebe9d5f67140f7648683704d0f5ec5d63c78ac9e3b14870652f355d1b4afc3922bd1afce2182d06024ec04b30536407f29d526b05f2ae4a36cba3a518a
-Size (async-2.2.5.tar.gz) = 15742 bytes
+BLAKE2s (async-2.2.6.tar.gz) = 5f8d33d2a5b2466d2009dbda8958a1c7304227e59dfa3e0983ce30c08072beb2
+SHA512 (async-2.2.6.tar.gz) = eecbb9b44ae2a04716d0e6029637eb01b58c58d29e2e5daefc148f634d202f14c2cb06e68d0e0a4a9b9382bf49be57dcb424e37cd783ee879baa604848bf1ce1
+Size (async-2.2.6.tar.gz) = 18996 bytes
