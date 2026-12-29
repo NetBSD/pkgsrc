@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9531 2026/12/29 21:10:04 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9532 2026/12/29 21:10:55 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13994,3 +13994,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/quickjs-ng to 0.19.0nb1 [wiz 2026-12-29]
 	Updated devel/hs-syb to 0.7.4 [pho 2026-12-29]
 	Updated mail/p5-MIME-Lite to 3.040 [wiz 2026-12-29]
+	Updated time/p5-DateTime to 1.6900 [wiz 2026-12-29]
