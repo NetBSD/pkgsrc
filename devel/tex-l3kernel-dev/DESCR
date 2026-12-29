@@ -1,3 +1,4 @@
 This is a pre-release version of the l3kernel package. It
 accompanies the pre-testing kernel code (latex-base-dev), and
-is intended for testing by knowledgeable users.
+is intended for testing by knowledgeable users. Important:
+l3backend-dev is now integrated in l3kernel-dev!

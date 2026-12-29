@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/03/28 22:39:12 markd Exp $
+$NetBSD: distinfo,v 1.3 2026/12/29 21:19:30 markd Exp $
 
-BLAKE2s (l3kernel-dev.r78446.tar.xz) = 9a153c7713e17cfbb4baa3b862febbe7075647e99b1eb638b4bed12b956bc285
-SHA512 (l3kernel-dev.r78446.tar.xz) = d6c7785bfc277093a99642fd71b9e46f947afd69f93c7cc74a972c404f70606693c4afb2759e25ab048a113071c2933937a350b870110ad3a43b29381512765f
-Size (l3kernel-dev.r78446.tar.xz) = 190736 bytes
+BLAKE2s (l3kernel-dev.r81488.tar.xz) = 1df23b825c760107b67f27c734f7ec9ff440e63457dc210e536a5197316024ad
+SHA512 (l3kernel-dev.r81488.tar.xz) = 50b644bfe61415adda32d93317b7db6d5b9124af6a438355490290b0f512be29a5cf40ec3e170f0e923d312b3bbdeaa502f09fafb32157b224a3b7dd86b40b9f
+Size (l3kernel-dev.r81488.tar.xz) = 207404 bytes
