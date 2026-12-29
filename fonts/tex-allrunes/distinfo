@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 10:27:27 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/29 05:14:09 markd Exp $
 
-BLAKE2s (tex-allrunes-42221/allrunes.tar.xz) = 6c43b4343adb80a74c1a4dc61aabedb52c6ba785d99d465e1e0412517ba9b85d
-SHA512 (tex-allrunes-42221/allrunes.tar.xz) = b2ae160169026ea8d3dc7585689690e4064c4c9fefa16afa66a694e50deea39c2908959222c403e5f0822de59d2e82f80b0c82244d998f2399f3792dc20b826c
-Size (tex-allrunes-42221/allrunes.tar.xz) = 8035580 bytes
+BLAKE2s (allrunes.r81107.tar.xz) = 1045fa9267dfc9f3f56c10e06551fa4e195ca40ea55510dbd30f140173ffc6fd
+SHA512 (allrunes.r81107.tar.xz) = b589a8d86730f80ab39b5321a35355d5fccbe03a0d7e7b518f44bc98b296b7ae16623d88859e59b3afc6e6e777c9dce15501bc246a4c34b9cdb518a945e96c8e
+Size (allrunes.r81107.tar.xz) = 8035772 bytes
