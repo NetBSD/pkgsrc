@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.38 2026/12/17 08:23:11 markd Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/29 05:40:10 markd Exp $
 
 DISTNAME=	collection-mathscience
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	81506
+TEXLIVE_REV=	81661
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -122,9 +122,11 @@ DEPENDS+=	tex-ebproof-[0-9]*:../../print/tex-ebproof
 # depend euclideangeometry
 # depend extarrows
 # depend extpfeil
+# depend factpin
 # depend faktor
 # depend fascicules
 # depend fddiagram
+# depend feynmangraphz
 # depend fitch
 # depend fits-astro
 # depend fixdif
@@ -176,6 +178,7 @@ DEPENDS+=	tex-ebproof-[0-9]*:../../print/tex-ebproof
 # depend kvmap
 # depend lc-visualizer
 # depend leanify
+# depend leanref
 # depend letterswitharrows
 # depend lie-hasse
 # depend linearregression
@@ -346,6 +349,8 @@ DEPENDS+=	tex-tensind-[0-9]*:../../print/tex-tensind
 # depend thmbox
 DEPENDS+=	tex-thmtools-[0-9]*:../../print/tex-thmtools
 # depend tikz-chemlab
+# depend tikz-feynhand
+# depend tikz-feynman
 # depend tikz-tensor-networks
 # depend tikzphysics
 # depend tiscreen
