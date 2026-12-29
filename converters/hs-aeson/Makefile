@@ -1,18 +1,14 @@
-# $NetBSD: Makefile,v 1.40 2026/11/13 14:38:40 pho Exp $
+# $NetBSD: Makefile,v 1.41 2026/12/29 16:59:31 pho Exp $
 
-DISTNAME=	aeson-2.2.3.0
-PKGREVISION=	4
+DISTNAME=	aeson-2.3.3.0
 CATEGORIES=	converters
 
 MAINTAINER=	szptvlfn@NetBSD.org
 COMMENT=	Fast JSON parsing and encoding
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	ghc-prim	\
-	hashable
+HASKELL_UNRESTRICT_DEPENDENCIES+=	tagged
 
-.include "../../devel/hs-generically/buildlink3.mk"
 .include "../../time/hs-time-compat/buildlink3.mk"
 .include "../../devel/hs-character-ps/buildlink3.mk"
 .include "../../devel/hs-data-fix/buildlink3.mk"

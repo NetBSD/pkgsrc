@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2025/01/30 04:50:51 pho Exp $
+@comment $NetBSD: PLIST,v 1.10 2026/12/29 16:59:31 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Aeson.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Aeson.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Aeson.p_hi
@@ -116,7 +116,9 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/Data-Aeson-TH.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/Data-Aeson-Text.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/Data-Aeson-Types.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/Data-Aeson.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/README.markdown
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/aeson.haddock
+${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/changelog.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/doc-index-33.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/doc-index-46.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-${PKGVERSION}/html/doc-index-60.html
