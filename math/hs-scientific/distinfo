@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2025/01/30 04:35:20 pho Exp $
+$NetBSD: distinfo,v 1.13 2026/12/29 16:11:08 pho Exp $
 
-BLAKE2s (scientific-0.3.8.0.tar.gz) = 3355b1008759331f10d0dc4dce684ee5385290c7548bb71563f5591a7124d1fb
-SHA512 (scientific-0.3.8.0.tar.gz) = 7d56ffb6806d2fc8d771bb666dc417a0256b618e2d530f41065cdf94ae7842f4d24bc9323a5bab006dd5d50ffff5fc899b25b7361c51d62aeb73a2a0ac0195d4
-Size (scientific-0.3.8.0.tar.gz) = 24314 bytes
+BLAKE2s (scientific-0.3.10.0.tar.gz) = 9c3a3d3b6a3acd766b91d78080c3f43f35f2c4faaba838fcfc88065d212851fc
+SHA512 (scientific-0.3.10.0.tar.gz) = f6de29006f9b3726f8ec3477a2e1d25b59bf982a4097027794329df037c45e5335ac17965e8e9cb9b05b63c61cab42842a88c6741c8fa8924875b01a8aef86a9
+Size (scientific-0.3.10.0.tar.gz) = 25767 bytes
