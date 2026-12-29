@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9535 2026/12/29 21:36:13 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9536 2026/12/29 21:40:30 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13998,3 +13998,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-transformers-base to 0.4.6.1 [pho 2026-12-29]
 	Updated math/hs-profunctors to 5.6.3 [pho 2026-12-29]
 	Updated math/hs-semigroups to 0.20.1 [pho 2026-12-29]
+	Updated math/hs-adjunctions to 4.4.4 [pho 2026-12-29]
