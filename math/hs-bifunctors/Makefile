@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/11/13 14:39:32 pho Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/29 15:53:42 pho Exp $
 
-DISTNAME=	bifunctors-5.6.2
-PKGREVISION=	5
+DISTNAME=	bifunctors-5.6.3
 CATEGORIES=	math
 
 MAINTAINER=	szptvlfn@NetBSD.org
