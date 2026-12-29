@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2024/05/01 17:01:35 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/29 10:09:08 pho Exp $
 
-BLAKE2s (hslua-objectorientation-2.3.1.tar.gz) = 5165591d435cc29350a5578262c5530c316e1a545a46177634cc698179233d00
-SHA512 (hslua-objectorientation-2.3.1.tar.gz) = 216b0947dded784f9ba5911082fd4316a0d87f80066b3a2cfcd91894c1b38ee186528fd01358b04352c82374090b044d0c3751e55334c7c9770802ae5da8f047
-Size (hslua-objectorientation-2.3.1.tar.gz) = 16673 bytes
+BLAKE2s (hslua-objectorientation-2.5.0.tar.gz) = 4e32666cd21beed68a7e36747a040bcf1e10bc34078fc097ce5ae3bd5f340680
+SHA512 (hslua-objectorientation-2.5.0.tar.gz) = c63fb79bd61fbf436f8d1b22c8f60f74cf354671e859c64a84a6fa82a1fdfc87bca255673f0f39201465b4368090dc62ce18e1cd878cbb4b250d2477e2fc09c2
+Size (hslua-objectorientation-2.5.0.tar.gz) = 18183 bytes

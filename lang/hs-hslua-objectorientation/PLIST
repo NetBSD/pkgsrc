@@ -1,16 +1,25 @@
-@comment $NetBSD: PLIST,v 1.4 2024/05/01 17:01:35 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/29 10:09:08 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation/Generic.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation/Generic.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation/Generic.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation/ListType.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation/ListType.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation/ListType.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation/Operation.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation/Operation.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/ObjectOrientation/Operation.p_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/include/hslobj.h
 lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/hslua-objectorientation-${PKGVERSION}/${HS_VERSION}/package-description
 lib/hslua-objectorientation-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/hslua-objectorientation-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-objectorientation-${PKGVERSION}/html/HsLua-ObjectOrientation-Generic.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-objectorientation-${PKGVERSION}/html/HsLua-ObjectOrientation-ListType.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-objectorientation-${PKGVERSION}/html/HsLua-ObjectOrientation-Operation.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-objectorientation-${PKGVERSION}/html/HsLua-ObjectOrientation.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-objectorientation-${PKGVERSION}/html/doc-index.html
