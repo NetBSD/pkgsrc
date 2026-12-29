@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.10 2025/05/11 04:02:21 markd Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/29 21:50:26 markd Exp $
 
 DISTNAME=	xetex.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2025
-TEXLIVE_REV=	73850
+PKGNAME=	tex-${DISTNAME:S/./-/}-2026
+TEXLIVE_REV=	80015
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/xetex

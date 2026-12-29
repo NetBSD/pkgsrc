@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2025/05/11 04:02:21 markd Exp $
+$NetBSD: distinfo,v 1.12 2026/12/29 21:50:26 markd Exp $
 
-BLAKE2s (xetex.r73850.tar.xz) = 8c8d80c48259e496f1af0fb3a94e4d47ec6dc11d5464e1480f3bbe7f46d6e45f
-SHA512 (xetex.r73850.tar.xz) = 3450276a0ac8f6595e9293507b886df706f00989542d1eba9351c56cec1927efdba05d83389294d0473da977bbe7984950b006ca394e47a5c8555a3dd6a4cd88
-Size (xetex.r73850.tar.xz) = 7996 bytes
+BLAKE2s (xetex.r80015.tar.xz) = e8d964e6e3865e68bca5d8704d5f60978f9d82f547ab36eeffd2146c25d68518
+SHA512 (xetex.r80015.tar.xz) = 72d91a2f4b89926d30a2c9e6b230eb71bc4cf300614dfe6287123de2807b06c4e02aeb6a74b3132d5eec6d2a8c96abd289c316a5ec151c2ac718e3d2ecca2589
+Size (xetex.r80015.tar.xz) = 7988 bytes

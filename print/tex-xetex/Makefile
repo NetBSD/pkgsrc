@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.18 2025/05/11 04:02:21 markd Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/29 21:50:26 markd Exp $
 
 DISTNAME=	xetex
-PKGNAME=	tex-${DISTNAME}-2025
-TEXLIVE_REV=	73850
+PKGNAME=	tex-${DISTNAME}-2026
+TEXLIVE_REV=	80015
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/xetex
@@ -13,7 +13,6 @@ DEPENDS+=	tex-babel-[0-9]*:../../print/tex-babel
 DEPENDS+=	tex-etex-[0-9]*:../../print/tex-etex
 DEPENDS+=	tex-graphics-def-[0-9]*:../../print/tex-graphics-def
 DEPENDS+=	tex-knuth-lib-[0-9]*:../../fonts/tex-knuth-lib
-DEPENDS+=	tex-l3backend-[0-9]*:../../devel/tex-l3backend
 DEPENDS+=	tex-l3kernel-[0-9]*:../../devel/tex-l3kernel
 DEPENDS+=	tex-latex-[0-9]*:../../print/tex-latex
 DEPENDS+=	tex-lm-[0-9]*:../../fonts/tex-lm
