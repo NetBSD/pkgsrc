@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/11/13 14:38:40 pho Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/29 09:37:44 pho Exp $
 
-DISTNAME=	zlib-0.7.1.0
-PKGREVISION=	5
+DISTNAME=	zlib-0.7.1.1
 CATEGORIES=	archivers
 
 MAINTAINER=	pho@cielonegro.org

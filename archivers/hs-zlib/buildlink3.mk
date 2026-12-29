@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.18 2026/11/13 14:38:40 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.19 2026/12/29 09:37:44 pho Exp $
 
 BUILDLINK_TREE+=	hs-zlib
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	hs-zlib
 HS_ZLIB_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.hs-zlib+=	hs-zlib>=0.7.1
-BUILDLINK_ABI_DEPENDS.hs-zlib+=	hs-zlib>=0.7.1.0nb5
+BUILDLINK_ABI_DEPENDS.hs-zlib+=	hs-zlib>=0.7.1.1
 BUILDLINK_PKGSRCDIR.hs-zlib?=	../../archivers/hs-zlib
 
 .include "../../devel/zlib/buildlink3.mk"
