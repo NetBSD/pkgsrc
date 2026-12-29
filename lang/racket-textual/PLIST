@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.23 2026/08/17 15:35:43 ktnb Exp $
+@comment $NetBSD: PLIST,v 1.24 2026/12/29 00:45:23 ktnb Exp $
 bin/racket
 bin/raco
 include/racket/chezscheme.h
@@ -127,6 +127,8 @@ lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/objc_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/objc_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/unsafe_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/unsafe_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/vcruntime_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/vcruntime_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/vector_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/vector_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/winapi_rkt.dep
@@ -1462,6 +1464,7 @@ share/racket/collects/ffi/unsafe/schedule.rkt
 share/racket/collects/ffi/unsafe/static.rkt
 share/racket/collects/ffi/unsafe/try-atomic.rkt
 share/racket/collects/ffi/unsafe/vm.rkt
+share/racket/collects/ffi/vcruntime.rkt
 share/racket/collects/ffi/vector.rkt
 share/racket/collects/ffi/winapi.rkt
 share/racket/collects/file/cache.rkt

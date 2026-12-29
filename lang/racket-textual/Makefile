@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.50 2026/08/17 15:35:43 ktnb Exp $
+# $NetBSD: Makefile,v 1.51 2026/12/29 00:45:23 ktnb Exp $
 
-DISTNAME=		racket-minimal-9.3-src
+DISTNAME=		racket-minimal-9.4-src
 PKGNAME=		${DISTNAME:S/-src$//}
 CATEGORIES=		lang
 MASTER_SITES_PLT=	https://mirror.racket-lang.org/installers/${PKGVERSION_NOREV}/

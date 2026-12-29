@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.31 2026/08/17 15:35:43 ktnb Exp $
+$NetBSD: distinfo,v 1.32 2026/12/29 00:45:23 ktnb Exp $
 
-BLAKE2s (racket-minimal-9.3-src.tgz) = 2d3abe8b82f21d24b96c3d988ae30362084662d73b4b30ab0ddb8da593616dfb
-SHA512 (racket-minimal-9.3-src.tgz) = bd9c74d6d0582e379711d5e21692a3b56237381b97d8cf4d2bd6461805bec6c3ae54d69f6c4b5e4f6befc6f6dbde1c49227026aa48ec201e722e98bff3d1963d
-Size (racket-minimal-9.3-src.tgz) = 17179789 bytes
+BLAKE2s (racket-minimal-9.4-src.tgz) = 0e2e67352ef8c5ca44e3136ce1d83ddea9cea75c12860f1d459f32d27d0ffce5
+SHA512 (racket-minimal-9.4-src.tgz) = 83be66bdcf1f5a2e90665a58b46a78714e72d038cfb502f06b75558137a2c656bbc497f8a9ae48cbb7287e47ff48f7f6fedcefb1b8d46db73bb6181803330761
+Size (racket-minimal-9.4-src.tgz) = 17212430 bytes
 SHA1 (patch-src_ChezScheme_c_prim5.c) = 93d016e4e7b0542e8c9ad13db04441f4484dda67
 SHA1 (patch-src_ChezScheme_c_self-exe.c) = 3625cbcf6c7df2c5ee8968db127e1461eb500407
 SHA1 (patch-src_bc_configure) = 9c9e996e24fbfe38ee98e857f72af8e7fda724f8
