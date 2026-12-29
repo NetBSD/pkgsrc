@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9442 2026/12/29 09:49:36 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9443 2026/12/29 09:59:04 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13895,3 +13895,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/rozi to 0.5.2 [pin 2026-12-29]
 	Updated archivers/hs-zlib to 0.7.1.1 [pho 2026-12-29]
 	Updated archivers/hs-zip-archive to 0.5 [pho 2026-12-29]
+	Updated databases/p5-DBD-mysql to 5.015 [wiz 2026-12-29]
