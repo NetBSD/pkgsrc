@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.24 2026/12/07 11:03:14 pin Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/29 13:07:23 adam Exp $
 
-DISTNAME=	xfr-0.15.1
+DISTNAME=	xfr-0.16.0
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lance0/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -13,7 +13,7 @@ LICENSE=	apache-2.0 OR mit
 # See, https://github.com/briansmith/ring/issues/1999
 .include "../../mk/compiler/i386-sse2.mk"
 
-TOOL_DEPENDS+=	cmake-[0-9]*:../../devel/cmake
+TOOL_DEPENDS+=	cmake>=0:../../devel/cmake
 
 .include "cargo-depends.mk"
 
