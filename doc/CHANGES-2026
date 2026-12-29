@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9540 2026/12/29 21:49:43 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9541 2026/12/29 22:01:05 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14003,3 +14003,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/hs-kan-extensions to 5.2.8 [pho 2026-12-29]
 	Updated devel/hs-lens to 5.3.6 [pho 2026-12-29]
 	Updated math/mpfr to 4.2.2 [wiz 2026-12-29]
+	Updated devel/flex to 2.7.27 [wiz 2026-12-29]

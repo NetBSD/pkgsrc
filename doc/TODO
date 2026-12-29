@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28692 2026/12/29 21:49:43 wiz Exp $
+$NetBSD: TODO,v 1.28693 2026/12/29 22:01:05 wiz Exp $
 
 Suggested new packages
 ======================
@@ -628,7 +628,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o filerunner-14.06.18.10
 	o firefox-162.0
 	o flashplayer-0.4.13
-	o flex-2.7.27
 	o flops-2.2
 	o flow-tools-0.411
 	o fluent-bit-1.7.4
