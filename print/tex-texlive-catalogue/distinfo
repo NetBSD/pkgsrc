@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/29 04:33:53 markd Exp $
+
+BLAKE2s (texlive-scripts.r81740.tar.xz) = 07f8c53f9cac54ed690e49c13fa39dcd5237ef2cc708db3f008652e317e64b5b
+SHA512 (texlive-scripts.r81740.tar.xz) = ca7fb81e19c95a542a3b1a76ed3afc5f6ee94fd4d1869fc5a193acc2f8ca046fd420a26027c7fb06cdbd3457149792e6b6ee469a00157051a24655ea83777a68
+Size (texlive-scripts.r81740.tar.xz) = 779980 bytes

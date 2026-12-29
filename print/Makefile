@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.972 2026/11/22 14:58:08 wiz Exp $
+# $NetBSD: Makefile,v 1.973 2026/12/29 04:33:52 markd Exp $
 #
 
 COMMENT=	Desktop publishing
@@ -1646,6 +1646,7 @@ SUBDIR+=	tex-texdoc-doc
 SUBDIR+=	tex-texdoctk
 SUBDIR+=	tex-texdoctk-doc
 SUBDIR+=	tex-texinfo
+SUBDIR+=	tex-texlive-catalogue
 SUBDIR+=	tex-texlive-common-doc
 SUBDIR+=	tex-texlive-en-doc
 SUBDIR+=	tex-texlive-scripts
