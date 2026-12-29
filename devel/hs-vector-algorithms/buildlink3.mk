@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.23 2026/11/13 14:39:25 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.24 2026/12/29 15:13:31 pho Exp $
 
 BUILDLINK_TREE+=	hs-vector-algorithms
 
 .if !defined(HS_VECTOR_ALGORITHMS_BUILDLINK3_MK)
 HS_VECTOR_ALGORITHMS_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-vector-algorithms+=	hs-vector-algorithms>=0.9.0
-BUILDLINK_ABI_DEPENDS.hs-vector-algorithms+=	hs-vector-algorithms>=0.9.0.3nb4
+BUILDLINK_API_DEPENDS.hs-vector-algorithms+=	hs-vector-algorithms>=0.9.1
+BUILDLINK_ABI_DEPENDS.hs-vector-algorithms+=	hs-vector-algorithms>=0.9.1.2
 BUILDLINK_PKGSRCDIR.hs-vector-algorithms?=	../../devel/hs-vector-algorithms
 
 .include "../../devel/hs-bitvec/buildlink3.mk"

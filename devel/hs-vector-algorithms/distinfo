@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2025/01/29 17:24:18 pho Exp $
+$NetBSD: distinfo,v 1.10 2026/12/29 15:13:31 pho Exp $
 
-BLAKE2s (vector-algorithms-0.9.0.3.tar.gz) = cc41d5443aa9a490cda22a596aa878f4934022c2f35fedca36a0c880a9ba0adb
-SHA512 (vector-algorithms-0.9.0.3.tar.gz) = 5f6bddce7d0ebc6ff79c0cbe2f3e48af3f51ee70dfde6e3f20905b49789a51c654d27c27dfc73e1e9f3b6a1bd716a247cb7dacde7714de8f11fbd984c82712fd
-Size (vector-algorithms-0.9.0.3.tar.gz) = 29395 bytes
+BLAKE2s (vector-algorithms-0.9.1.2.tar.gz) = bc72b666893aafda96c967ee8f460446de7b7a8ed045bc21aef2689de22caba5
+SHA512 (vector-algorithms-0.9.1.2.tar.gz) = 0f1cb2837c31fe6363635a22a377ae5a7e7eb3eb1e5c3e6bcec98e54b1f1ffa40359f3dd2a2aa6cd066998bda1f40e8e45a997ac300a72a5dbe6153b17a1a3f8
+Size (vector-algorithms-0.9.1.2.tar.gz) = 39257 bytes
