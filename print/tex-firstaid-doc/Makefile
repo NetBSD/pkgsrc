@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.10 2026/03/29 03:25:55 markd Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/29 20:16:52 markd Exp $
 
 DISTNAME=	firstaid.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-20251101a
-TEXLIVE_REV=	76740
+PKGNAME=	tex-${DISTNAME:S/./-/}-20261101a
+TEXLIVE_REV=	80868
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/latex-firstaid
