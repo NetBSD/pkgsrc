@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.161 2026/12/29 10:25:21 wiz Exp $
+# $NetBSD: Makefile,v 1.162 2026/12/29 10:27:55 wiz Exp $
 
-DISTNAME=	lynx2.9.2
+DISTNAME=	lynx2.9.3
 PKGNAME=	${DISTNAME:S/lynx/lynx-/}
-PKGREVISION=	10
 CATEGORIES=	www
 MASTER_SITES=	https://invisible-mirror.net/archives/lynx/tarballs/
 EXTRACT_SUFX=	.tar.bz2
