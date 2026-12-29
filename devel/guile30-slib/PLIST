@@ -1,3 +1,2 @@
-@comment $NetBSD: PLIST,v 1.2 2026/08/14 15:15:16 gdt Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/29 15:36:31 gdt Exp $
 ${SITE_DIR}/slib
-${SITE_DIR}/slibcat
