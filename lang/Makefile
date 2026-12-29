@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.811 2026/12/26 22:01:13 alnsn Exp $
+# $NetBSD: Makefile,v 1.812 2026/12/29 09:20:22 pho Exp $
 #
 
 COMMENT=	Programming languages
@@ -116,6 +116,7 @@ SUBDIR+=	gcc9-libs
 SUBDIR+=	gerbil
 SUBDIR+=	gforth
 SUBDIR+=	ghc910
+SUBDIR+=	ghc914
 SUBDIR+=	ghc92
 SUBDIR+=	ghc94
 SUBDIR+=	ghc96
