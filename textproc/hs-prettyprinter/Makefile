@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:39:54 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/29 12:02:48 pho Exp $
 
-DISTNAME=	prettyprinter-1.7.1
-PKGREVISION=	10
+DISTNAME=	prettyprinter-1.7.2
 CATEGORIES=	textproc
 
 MAINTAINER=	pho@cielonegro.org

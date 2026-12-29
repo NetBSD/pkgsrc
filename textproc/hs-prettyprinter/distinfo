@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2022/02/11 09:19:43 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/29 12:02:48 pho Exp $
 
-BLAKE2s (prettyprinter-1.7.1.tar.gz) = 40c9c3287e4989940ecb6e409c0ea5dbcb7a7dddc53e0dce22c47cb61b4eb1ab
-SHA512 (prettyprinter-1.7.1.tar.gz) = 26289e579cc1a2826dc11daedbdfd5ce31acf4a2382f827c20194d910f05201e3f332a6544aa0c3f941188d9eaee8d6dee3cf3d319dc3c5a7bfe4f35d77b4dd9
-Size (prettyprinter-1.7.1.tar.gz) = 56907 bytes
+BLAKE2s (prettyprinter-1.7.2.tar.gz) = 658867f09633e2162e7beb9771d192edaa5f50035cdbc624514ab2a60c22735e
+SHA512 (prettyprinter-1.7.2.tar.gz) = 1f6e9dad42ed80067b9b8ffffaeac730d0b1c16eebd371a48bb42a3944eb33c3d03055a7a0ace0d68cb0dfa9f85ed03d51a8f97cf24b656e58721db17ba34df7
+Size (prettyprinter-1.7.2.tar.gz) = 57434 bytes
