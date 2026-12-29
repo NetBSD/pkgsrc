@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.6 2024/04/29 03:33:52 pho Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/29 15:30:32 pho Exp $
 lib/QuickCheck-${PKGVERSION}/${HS_VERSION}/package-description
 lib/QuickCheck-${PKGVERSION}/${HS_VERSION}/package-id
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck.dyn_hi
@@ -10,6 +10,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/All.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Arbitrary.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Arbitrary.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Arbitrary.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Compat.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Compat.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Compat.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Exception.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Exception.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Exception.p_hi
@@ -31,6 +34,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Modifiers.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Monadic.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Monadic.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Monadic.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Monoids.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Monoids.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Monoids.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Poly.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Poly.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/QuickCheck/Poly.p_hi
@@ -56,11 +62,13 @@ share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/QuickCheck.haddock
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-All.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-Arbitrary.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-Compat.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-Function.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-Gen-Unsafe.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-Gen.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-Modifiers.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-Monadic.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-Monoids.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck-Poly.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/Test-QuickCheck.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/QuickCheck-${PKGVERSION}/html/doc-index-46.html

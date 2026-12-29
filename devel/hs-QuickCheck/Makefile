@@ -1,15 +1,11 @@
-# $NetBSD: Makefile,v 1.21 2026/11/13 14:38:46 pho Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/29 15:30:32 pho Exp $
 
-DISTNAME=	QuickCheck-2.15.0.1
-PKGREVISION=	4
+DISTNAME=	QuickCheck-2.19.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
 COMMENT=	Random testing of program properties
 LICENSE=	modified-bsd
-
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	random
 
 .include "../../devel/hs-random/buildlink3.mk"
 .include "../../devel/hs-splitmix/buildlink3.mk"
