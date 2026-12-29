@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/06/28 20:01:11 adam Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/29 08:10:11 adam Exp $
 
-DISTNAME=	jbig2enc-0.32
+DISTNAME=	jbig2enc-0.33
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=agl/}
 GITHUB_TAG=	${PKGVERSION_NOREV}
@@ -15,6 +15,7 @@ USE_LANGUAGES=		c c++
 USE_LIBTOOL=		yes
 USE_TOOLS+=		aclocal autoconf autoheader automake pkg-config
 GNU_CONFIGURE=		yes
+TEST_TARGET=		check
 
 REPLACE_PYTHON=		jbig2topdf.py
 

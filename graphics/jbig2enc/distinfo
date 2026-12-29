@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.7 2026/06/28 20:01:11 adam Exp $
+$NetBSD: distinfo,v 1.8 2026/12/29 08:10:11 adam Exp $
 
-BLAKE2s (jbig2enc-0.32.tar.gz) = 70bafadd01143a60128b3699b575793293ddc742b6437cdba73efc2bedbaacca
-SHA512 (jbig2enc-0.32.tar.gz) = 16b002cd11cfddceaf831b4a2ebb6ced59c7cc48e68a04b72fe893e66f854a28007e6d41292408097706bf18a38b63d777c8ccf7ba81427162fbb8f30719947a
-Size (jbig2enc-0.32.tar.gz) = 2031465 bytes
-SHA1 (patch-src_Makefile.am) = 4a757a78c15c2a979e168d3052a857632b61e21b
+BLAKE2s (jbig2enc-0.33.tar.gz) = 04ef96140db7a385d2a4567739f42ec5adf0b58171e2aab23badf80d5430fee6
+SHA512 (jbig2enc-0.33.tar.gz) = 36ab0c8f8f57eb962c886f58ec037ccabf77f5d669fa90e2a79929ab74e482e1a78c3c3edfbb65e500e9b3e967f04360b72e0c13109365d277d884f5dc53672d
+Size (jbig2enc-0.33.tar.gz) = 2048279 bytes
