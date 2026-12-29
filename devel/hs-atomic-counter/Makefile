@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.5 2026/11/13 14:38:47 pho Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/29 10:18:02 pho Exp $
 
-DISTNAME=	atomic-counter-0.1.2.3
-PKGREVISION=	4
+DISTNAME=	atomic-counter-0.1.2.4
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
