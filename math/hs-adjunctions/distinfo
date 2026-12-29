@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2023/01/27 16:19:17 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/29 21:40:23 pho Exp $
 
-BLAKE2s (adjunctions-4.4.2.tar.gz) = 50729a690854986c7a070ce02e985b8f00839defff57e1831d7ccd8bf2a3da3c
-SHA512 (adjunctions-4.4.2.tar.gz) = 3785268bd3971f16dc0f2517556127590e8fb87f8e2cb8dfc74c356a8496ac1f2a46115097c4750d1d92eb21f25e0beec0a248d3442da2c8f6eb9da8cc4c51e3
-Size (adjunctions-4.4.2.tar.gz) = 17201 bytes
+BLAKE2s (adjunctions-4.4.4.tar.gz) = da0407b040b0b35239bf4d403bbdf86823ba6615d42bcf247d67e8e23ee3e960
+SHA512 (adjunctions-4.4.4.tar.gz) = ca65f5e637900d8767f6cc59fdc48584479ebe8a3fc67de7540827bf8052ec4ff6a156cc4b0e9dcc78b41d6f7dacd5c21110fba7fee5c9115f9613b7dc42ec53
+Size (adjunctions-4.4.4.tar.gz) = 16778 bytes
