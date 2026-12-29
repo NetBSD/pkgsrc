@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/11/13 14:39:34 pho Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/29 16:09:19 pho Exp $
 
-DISTNAME=	integer-logarithms-1.0.4
-PKGREVISION=	4
+DISTNAME=	integer-logarithms-1.0.5
 CATEGORIES=	math
 
 MAINTAINER=	pho@cielonegro.org

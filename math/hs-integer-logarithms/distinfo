@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2025/01/30 04:33:39 pho Exp $
+$NetBSD: distinfo,v 1.10 2026/12/29 16:09:19 pho Exp $
 
-BLAKE2s (integer-logarithms-1.0.4.tar.gz) = d1c24797cfc6b6a9226b9e9f4a9d80540a0600a9c383d42b6be7ebcb6a140668
-SHA512 (integer-logarithms-1.0.4.tar.gz) = aa9eddff5bc8db9f1cca8a9250388d6d84498b1d443acecae116ac79ef50c7d5aa0ff3d018e8d999f0990d2862d5de87ec8971339bec571b417db6bbeaca8586
-Size (integer-logarithms-1.0.4.tar.gz) = 8948 bytes
+BLAKE2s (integer-logarithms-1.0.5.tar.gz) = f8956650316edbcb74c8e2a5491fe29b4ed203ca09aa966b97848f6bc526c07f
+SHA512 (integer-logarithms-1.0.5.tar.gz) = 9a3ffe8ad811d1ac743fcff9c4270e62d46e2c0dab11b0af381bd09edd627b6ef31933ae430e196f1009dfefd7819ee2bfa1a891a09ed78a2b93febc2d7a0e36
+Size (integer-logarithms-1.0.5.tar.gz) = 8925 bytes
