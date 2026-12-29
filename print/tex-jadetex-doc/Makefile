@@ -1,12 +1,13 @@
-# $NetBSD: Makefile,v 1.5 2025/05/07 20:43:08 markd Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/29 21:34:37 markd Exp $
 
 DISTNAME=	jadetex.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-3.13.71409
-TEXLIVE_REV=	71409
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.14
+TEXLIVE_REV=	80015
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/jadetex
 COMMENT=	Documentation for tex-jadetex
+LICENSE=	mit
 
 TEX_TEXMF_DIRS=	${PREFIX}/share/texmf-dist
 

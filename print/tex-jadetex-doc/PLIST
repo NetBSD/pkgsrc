@@ -1,15 +1,16 @@
-@comment $NetBSD: PLIST,v 1.2 2021/02/14 03:04:34 markd Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/29 21:34:37 markd Exp $
 man/man1/jadetex.1
 man/man1/pdfjadetex.1
 share/texmf-dist/doc/otherformats/jadetex/base/ChangeLog
 share/texmf-dist/doc/otherformats/jadetex/base/ChangeLog-old
-share/texmf-dist/doc/otherformats/jadetex/base/Makefile
+share/texmf-dist/doc/otherformats/jadetex/base/README.md
 share/texmf-dist/doc/otherformats/jadetex/base/demo.sgm
 share/texmf-dist/doc/otherformats/jadetex/base/docbook.dsl
 share/texmf-dist/doc/otherformats/jadetex/base/index.html
 share/texmf-dist/doc/otherformats/jadetex/base/index.xml
 share/texmf-dist/doc/otherformats/jadetex/base/index.xsl
 share/texmf-dist/doc/otherformats/jadetex/base/jadetex.cfg
+share/texmf-dist/doc/otherformats/jadetex/base/jadetex.pdf
 share/texmf-dist/doc/otherformats/jadetex/base/logo.png
 share/texmf-dist/doc/otherformats/jadetex/base/releasenotes.dsl
 share/texmf-dist/doc/otherformats/jadetex/base/releasenotes.xml

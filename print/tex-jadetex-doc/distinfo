@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/05/07 20:43:08 markd Exp $
+$NetBSD: distinfo,v 1.8 2026/12/29 21:34:37 markd Exp $
 
-BLAKE2s (jadetex.doc.r71409.tar.xz) = 0bdc8b0bf4efaade0b0c020d735826e6e8da3eab36deee37b701940cff29b53f
-SHA512 (jadetex.doc.r71409.tar.xz) = 434181697678495f2c7832affe5969f773b466e3f72f8de7b968312d661a1422072d061e8560ded215b0882ab9cc5d5c3933a1ede2a0df8716240010941b9c3b
-Size (jadetex.doc.r71409.tar.xz) = 31792 bytes
+BLAKE2s (jadetex.doc.r80015.tar.xz) = f7968f92bc3e0d42e47459eb88f6363fcecd76fab8a375cb4a707b48f0ddde51
+SHA512 (jadetex.doc.r80015.tar.xz) = c569e009543fd07a0f56c15bcaefca18840d4399ea0c2b921757ef89d640d01f329da9f7f58b14dddd40b2d8b815dc0789c7018b24a825d0f632503461423ab3
+Size (jadetex.doc.r80015.tar.xz) = 239780 bytes

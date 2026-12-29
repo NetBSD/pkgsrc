@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.38 2025/05/07 20:43:08 markd Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/29 21:34:37 markd Exp $
 
 DISTNAME=	jadetex
-PKGNAME=	tex-${DISTNAME}-3.13.71409
-TEXLIVE_REV=	71409
+PKGNAME=	tex-${DISTNAME}-3.14
+TEXLIVE_REV=	80015
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/jadetex
@@ -19,6 +19,7 @@ DEPENDS+=	tex-graphics-cfg-[0-9]*:../../print/tex-graphics-cfg
 DEPENDS+=	tex-graphics-def-[0-9]*:../../print/tex-graphics-def
 DEPENDS+=	tex-hyperref-[0-9]*:../../print/tex-hyperref
 DEPENDS+=	tex-lambda-[0-9]*:../../print/tex-lambda
+DEPENDS+=	tex-l3kernel-[0-9]*:../../devel/tex-l3kernel
 DEPENDS+=	tex-latex-[0-9]*:../../print/tex-latex
 DEPENDS+=	tex-latex-bin-[0-9]*:../../print/tex-latex-bin
 DEPENDS+=	tex-marvosym-[0-9]*:../../fonts/tex-marvosym
