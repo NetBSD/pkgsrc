@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9454 2026/12/29 10:25:21 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9455 2026/12/29 10:25:30 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13907,3 +13907,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-atomic-counter to 0.1.2.4 [pho 2026-12-29]
 	Updated sysutils/hs-directory-ospath-streaming to 0.3 [pho 2026-12-29]
 	Updated archivers/hs-tar to 0.7.2.0 [pho 2026-12-29]
+	Updated www/lynx to 2.9.2nb10 [wiz 2026-12-29]
