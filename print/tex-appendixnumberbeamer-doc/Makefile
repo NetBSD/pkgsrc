@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2020/07/16 01:00:41 markd Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/29 05:17:33 markd Exp $
 
 DISTNAME=	appendixnumberbeamer.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.2
-TEXLIVE_REV=	46317
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.2.1
+TEXLIVE_REV=	79061
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/appendixnumberbeamer

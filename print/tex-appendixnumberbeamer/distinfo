@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 11:12:26 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/29 05:17:33 markd Exp $
 
-BLAKE2s (appendixnumberbeamer.r46317.tar.xz) = 596894c1ec3e8ae11050bb3031514621af9003e282fcfef6d460b6427cb1352a
-SHA512 (appendixnumberbeamer.r46317.tar.xz) = d5f4573a0f6c31be7e910512d86ee0443e713abea11e71694b58f1d1d65f4249f967aa5b873941e1d8b7686d408f411aad1a76009a3bbcb528693ae14dc60e63
-Size (appendixnumberbeamer.r46317.tar.xz) = 1596 bytes
+BLAKE2s (appendixnumberbeamer.r79061.tar.xz) = 5fff7cccef1e5463f5f8c2bd14bd668fe1a6b0ec3fafa3cc3626841c27f77485
+SHA512 (appendixnumberbeamer.r79061.tar.xz) = ee3d0c06d44a27497ad35aac59fe31aff065a38eb19cda9700ceea021d228969299d799f3be53d5777e67d45e6893ab468799ebaa71a65daf6fa97e9a808d1e2
+Size (appendixnumberbeamer.r79061.tar.xz) = 1592 bytes
