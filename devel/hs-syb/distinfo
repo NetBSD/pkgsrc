@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2023/10/27 03:29:32 pho Exp $
+$NetBSD: distinfo,v 1.10 2026/12/29 20:55:03 pho Exp $
 
-BLAKE2s (syb-0.7.2.4.tar.gz) = 0eba0dd479849e509075978a25575d62ba2194bb3751287f416b515af3eb527a
-SHA512 (syb-0.7.2.4.tar.gz) = 7a29ee78fe23e4f6eac6b85326b0ffaa62337703ed4ebbd464598bace1fac5c7ad180e1ed95561be957bba41adcd2bb8fd36a88e482b789290a171d2b7a59f85
-Size (syb-0.7.2.4.tar.gz) = 41809 bytes
+BLAKE2s (syb-0.7.4.tar.gz) = c843505d22febd52521aeac5e11d64f4d94ad866e5a5c0681507a810393f28f1
+SHA512 (syb-0.7.4.tar.gz) = 8b224828e039a91b2b86b6cb67608f963e15fe04f418e402e12b67e87540fe5a538d81eea17c32b6bc6567cf10203ec2ecfeae25d4b114296638e95f97b849aa
+Size (syb-0.7.4.tar.gz) = 42308 bytes
