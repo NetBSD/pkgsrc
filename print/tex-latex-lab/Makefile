@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/03/30 07:39:13 markd Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/29 21:02:49 markd Exp $
 
 DISTNAME=	latex-lab
-PKGNAME=	tex-${DISTNAME}-20251101a
-TEXLIVE_REV=	76739
+PKGNAME=	tex-${DISTNAME}-20261101
+TEXLIVE_REV=	80868
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/latex-lab
@@ -13,7 +13,8 @@ DEPENDS+=	tex-amsmath-[0-9]*:../../print/tex-amsmath
 DEPENDS+=	tex-bigfoot-[0-9]*:../../print/tex-bigfoot
 DEPENDS+=	tex-etoolbox-[0-9]*:../../devel/tex-etoolbox
 DEPENDS+=	tex-hyperref-[0-9]*:../../print/tex-hyperref
-DEPENDS+=	tex-pdfmanagement-testphase-[0-9]*:../../print/tex-pdfmanagement-testphase
+DEPENDS+=	tex-luamml-[0-9]*:../../print/tex-luamml
+DEPENDS+=	tex-pdfmanagement-[0-9]*:../../print/tex-pdfmanagement
 DEPENDS+=	tex-tagpdf-[0-9]*:../../print/tex-tagpdf
 
 .include "../../print/texlive/package.mk"

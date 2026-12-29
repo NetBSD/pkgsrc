@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2026/03/30 07:39:13 markd Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/29 21:02:49 markd Exp $
 
 DISTNAME=	latex-lab.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-20251101a
-TEXLIVE_REV=	76739
+PKGNAME=	tex-${DISTNAME:S/./-/}-20261101
+TEXLIVE_REV=	80868
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/latex-lab

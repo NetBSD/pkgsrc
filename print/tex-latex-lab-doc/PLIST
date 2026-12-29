@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2026/03/30 07:39:14 markd Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/29 21:02:49 markd Exp $
 share/texmf-dist/doc/latex/latex-lab/README.md
 share/texmf-dist/doc/latex/latex-lab/blocks-code.pdf
 share/texmf-dist/doc/latex/latex-lab/blocks-code.tex
@@ -12,6 +12,7 @@ share/texmf-dist/doc/latex/latex-lab/documentmetadata-support-doc.tex
 share/texmf-dist/doc/latex/latex-lab/latex-lab-amsmath.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-bib.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-context.pdf
+share/texmf-dist/doc/latex/latex-lab/latex-lab-enumitem.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-firstaid.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-float.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-footnotes.pdf
@@ -24,15 +25,16 @@ share/texmf-dist/doc/latex/latex-lab/latex-lab-mathpkg.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-mathtools.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-minipage.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-namespace.pdf
-share/texmf-dist/doc/latex/latex-lab/latex-lab-new-or-1.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-new-or-2.pdf
+share/texmf-dist/doc/latex/latex-lab/latex-lab-sec-template.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-sec.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-table.pdf
+share/texmf-dist/doc/latex/latex-lab/latex-lab-template.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-testphase.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-text.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-tikz.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-title.pdf
-share/texmf-dist/doc/latex/latex-lab/latex-lab-toc-hyperref-changes.pdf
+share/texmf-dist/doc/latex/latex-lab/latex-lab-titlesec.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-toc-kernel-changes.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-toc.pdf
 share/texmf-dist/doc/latex/latex-lab/latex-lab-unicode-math.pdf
