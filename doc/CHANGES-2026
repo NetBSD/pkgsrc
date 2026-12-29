@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9434 2026/12/29 06:53:30 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9435 2026/12/29 06:54:37 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13885,3 +13885,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated print/tex-hopatch-doc to 1.5a [markd 2026-12-29]
 	Updated graphics/viu to 1.8.0 [pin 2026-12-29]
 	Updated shells/nushell to 0.118.0 [pin 2026-12-29]
+	Updated sysutils/mirador to 1.26.0 [pin 2026-12-29]
