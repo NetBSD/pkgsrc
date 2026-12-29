@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2024/05/01 14:24:50 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/29 10:06:08 pho Exp $
 
-BLAKE2s (hslua-typing-0.1.1.tar.gz) = 7c97f743ec5455cc03f72060c3f22df54c294ec19187b172964b29a58ad4f4ef
-SHA512 (hslua-typing-0.1.1.tar.gz) = 8806b171a34ae397f60561dfa4bbac67767a74f4d19aaf6496d10b36d0c7dab6eb5159accc743eb3bf5a1eb467def06bd8c6989bea423fd5805ce9c6bad5767f
-Size (hslua-typing-0.1.1.tar.gz) = 6484 bytes
+BLAKE2s (hslua-typing-0.2.0.tar.gz) = bf3ce78d00e40d21738fdf32c6faaafd04ea5ece1e787d6a1dd6399f5f7540fc
+SHA512 (hslua-typing-0.2.0.tar.gz) = b904640c062d21fa77b379449e0b2b32e89ce27083e40260aa8599a0234468af16cf9da45dda6c22e35b8099dcb57a5429491908dfa2c18c40695ca0cdb9d8c5
+Size (hslua-typing-0.2.0.tar.gz) = 6181 bytes
