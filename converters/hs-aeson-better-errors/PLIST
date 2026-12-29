@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/05/02 11:16:29 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/29 19:41:52 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Aeson/BetterErrors.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Aeson/BetterErrors.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Aeson/BetterErrors.p_hi
@@ -14,8 +14,10 @@ ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/aeson-better-errors-${PKGVERSION}/${HS_VERSION}/package-description
 lib/aeson-better-errors-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/aeson-better-errors-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-better-errors-${PKGVERSION}/html/CHANGELOG.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-better-errors-${PKGVERSION}/html/Data-Aeson-BetterErrors-Internal.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-better-errors-${PKGVERSION}/html/Data-Aeson-BetterErrors.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-better-errors-${PKGVERSION}/html/README.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-better-errors-${PKGVERSION}/html/aeson-better-errors.haddock
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-better-errors-${PKGVERSION}/html/doc-index.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-better-errors-${PKGVERSION}/html/haddock-bundle.min.js

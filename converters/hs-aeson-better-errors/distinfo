@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.3 2023/10/30 13:31:38 pho Exp $
+$NetBSD: distinfo,v 1.4 2026/12/29 19:41:52 pho Exp $
 
-BLAKE2s (aeson-better-errors-0.9.1.1.tar.gz) = 0a1a2eab10d726175e96c3c0b4784ebad7c2a8c05181421f7c7a890fa853a124
-SHA512 (aeson-better-errors-0.9.1.1.tar.gz) = 9da060f700d1f62a43a2cde336e7440f684dff7e3859d9f4e4e6a318484373531add4da0b0fe63000450e606c37a95819eb5aed25c57fe31e35c9a20aee3f53a
-Size (aeson-better-errors-0.9.1.1.tar.gz) = 8585 bytes
-SHA1 (patch-src_Data_Aeson_BetterErrors_Internal.hs) = 3dad6b3aa90c7fc4e9d8c0b74a6017bb789ffebd
+BLAKE2s (aeson-better-errors-0.9.1.4.tar.gz) = c9a0657e8baf86bf107fbbe7a259b0e9921a3faef5b0555e8e416ad29794a6da
+SHA512 (aeson-better-errors-0.9.1.4.tar.gz) = dac5a8db2c4f660e1fdb9dc1e885cac8936a86de37b71741a408d600adc07562ffc8c3b6decd5f3fac448e8087dd3865b7ff1870447613a117f5b5cb5b5dc9ca
+Size (aeson-better-errors-0.9.1.4.tar.gz) = 8943 bytes
