@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9512 2026/12/29 18:18:29 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9513 2026/12/29 18:20:41 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13973,3 +13973,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/py-precis-i18n to 1.1.3 [adam 2026-12-29]
 	Updated www/py-soupsieve to 4.1.6 [adam 2026-12-29]
 	Updated devel/hs-async to 2.2.6 [pho 2026-12-29]
+	Updated devel/hs-parallel to 3.3.0.0 [pho 2026-12-29]
