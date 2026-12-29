@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2025/05/07 20:45:28 markd Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/29 21:41:28 markd Exp $
 
 DISTNAME=	mltex.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.2.71363
-TEXLIVE_REV=	71363
+PKGNAME=	tex-${DISTNAME:S/./-/}-2.2.80015
+TEXLIVE_REV=	80015
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/mltex

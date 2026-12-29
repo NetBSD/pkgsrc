@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.7 2025/05/07 20:45:28 markd Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/29 21:41:28 markd Exp $
 
 DISTNAME=	mltex
-PKGNAME=	tex-${DISTNAME}-2.2.71363
-TEXLIVE_REV=	71363
+PKGNAME=	tex-${DISTNAME}-2.2.80015
+TEXLIVE_REV=	80015
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/mltex
@@ -13,7 +13,6 @@ DEPENDS+=	tex-dehyph-[0-9]*:../../print/tex-dehyph
 DEPENDS+=	tex-firstaid-[0-9]*:../../print/tex-firstaid
 DEPENDS+=	tex-hyph-utf8-[0-9]*:../../print/tex-hyph-utf8
 DEPENDS+=	tex-hyphen-base-[0-9]*:../../print/tex-hyphen-base
-DEPENDS+=	tex-l3backend-[0-9]*:../../devel/tex-l3backend
 DEPENDS+=	tex-l3kernel-[0-9]*:../../devel/tex-l3kernel
 DEPENDS+=	tex-latex-[0-9]*:../../print/tex-latex
 DEPENDS+=	tex-plain-[0-9]*:../../print/tex-plain

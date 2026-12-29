@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/05/07 20:45:28 markd Exp $
+$NetBSD: distinfo,v 1.8 2026/12/29 21:41:28 markd Exp $
 
-BLAKE2s (mltex.doc.r71363.tar.xz) = 454596e1a6f4ca70dfa977507fe9af3a92dca3eb2b59e5b6254017434a3f01e2
-SHA512 (mltex.doc.r71363.tar.xz) = ead4b59d8910f1499f62c3fd9882be9390c0f2fd953ec38c6c91fcbad83b601f784c80edfd93aa5f937c9b44921f3ddca5281ffc058ef21ee83fb94e68ea82d9
-Size (mltex.doc.r71363.tar.xz) = 8676 bytes
+BLAKE2s (mltex.doc.r80015.tar.xz) = a1f5ed17377ab39461d628ab00519b515e2ed29c47d5873e19af042416838a51
+SHA512 (mltex.doc.r80015.tar.xz) = 5fae441b63315a481bd887f0d121f6322d8f0f01c0bab932db9ab053004c7c2a286d8fa27f60b0b00d02cb59038d8173e7a287dea3ff3fd797f3dac2af7c3a4b
+Size (mltex.doc.r80015.tar.xz) = 8676 bytes
