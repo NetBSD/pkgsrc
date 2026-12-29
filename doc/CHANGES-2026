@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9529 2026/12/29 20:52:20 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9530 2026/12/29 20:55:10 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13992,3 +13992,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated converters/hs-hslua-aeson to 2.3.2.1 [pho 2026-12-29]
 	Updated chat/eggdrop to 1.10.2 [drixter 2026-12-29]
 	Updated lang/quickjs-ng to 0.19.0nb1 [wiz 2026-12-29]
+	Updated devel/hs-syb to 0.7.4 [pho 2026-12-29]
