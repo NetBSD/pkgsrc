@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/03/30 07:36:15 markd Exp $
+$NetBSD: distinfo,v 1.10 2026/12/29 20:25:09 markd Exp $
 
-BLAKE2s (latex-firstaid-dev.r77483.tar.xz) = 67c0cf8247b3af7de4ca78a0da81b467ed3991dc47124bf208586d2daa1c071f
-SHA512 (latex-firstaid-dev.r77483.tar.xz) = eef3e63e8bb54da536c92864b0d7b67aa08c1a20194e6334204ea7dcf1bbf94b120b2ee35b85c4e64a922a1b927cf4b10989292f5e9c3935863c6588cb33a4d8
-Size (latex-firstaid-dev.r77483.tar.xz) = 4904 bytes
+BLAKE2s (latex-firstaid-dev.r81718.tar.xz) = f8c1e8804ff83867d79ef7c2b8811902598431ed7aa56a80cca0e903fb1d1292
+SHA512 (latex-firstaid-dev.r81718.tar.xz) = a8dee4cf9a67fcca324206e9071e9d1025ccee5c1499dfffbe92c19a747bf4c660c7a71b2855b96c49fee96c2f5a7ed37eb5f98589165171b485be6529ec3505
+Size (latex-firstaid-dev.r81718.tar.xz) = 5436 bytes
