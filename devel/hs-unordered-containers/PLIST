@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.8 2024/04/29 23:10:55 pho Exp $
+@comment $NetBSD: PLIST,v 1.9 2026/12/29 10:44:44 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal.hi
@@ -12,6 +12,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/Debug.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/List.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/List.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/List.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/ST.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/ST.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/ST.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/Strict.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/Strict.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Internal/Strict.p_hi
@@ -35,6 +38,7 @@ share/doc/${HS_PLATFORM}/unordered-containers-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/unordered-containers-${PKGVERSION}/html/Data-HashMap-Internal-Array.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/unordered-containers-${PKGVERSION}/html/Data-HashMap-Internal-Debug.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/unordered-containers-${PKGVERSION}/html/Data-HashMap-Internal-List.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/unordered-containers-${PKGVERSION}/html/Data-HashMap-Internal-ST.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/unordered-containers-${PKGVERSION}/html/Data-HashMap-Internal-Strict.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/unordered-containers-${PKGVERSION}/html/Data-HashMap-Internal.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/unordered-containers-${PKGVERSION}/html/Data-HashMap-Lazy.html

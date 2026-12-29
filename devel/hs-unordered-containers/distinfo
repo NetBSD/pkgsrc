@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2024/04/29 23:10:55 pho Exp $
+$NetBSD: distinfo,v 1.12 2026/12/29 10:44:44 pho Exp $
 
-BLAKE2s (unordered-containers-0.2.20.tar.gz) = d909927ed21af8403413bed5398c142661322ebbbdf7e67e862d06fbd167fa5d
-SHA512 (unordered-containers-0.2.20.tar.gz) = 836077c204dc5a8f12abd6bfe3de1b6334bcf35c43e0a81025bc154a5450d2c5e70c3ce1f1c8967d3601c1b972be1a4c1d573c92052bf13eae28ee76211a7a19
-Size (unordered-containers-0.2.20.tar.gz) = 59823 bytes
+BLAKE2s (unordered-containers-0.2.21.1.tar.gz) = d743d33061afae46cc7b6a9ef61175b6d0c9db98e37c5d8600c6ac59b916d842
+SHA512 (unordered-containers-0.2.21.1.tar.gz) = 3b85cde5f9c6dd0cf9515ad19a909a6317d7efdf8e34b0f4f7de3509eefa915aad1aa45264cb65d6a938ce3a92459cd8c21c288c783aa25b631ff9685c96d7c5
+Size (unordered-containers-0.2.21.1.tar.gz) = 72019 bytes
