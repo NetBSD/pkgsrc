@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.16 2026/11/13 14:39:04 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.17 2026/12/29 15:38:13 pho Exp $
 
 BUILDLINK_TREE+=	hs-indexed-traversable
 
 .if !defined(HS_INDEXED_TRAVERSABLE_BUILDLINK3_MK)
 HS_INDEXED_TRAVERSABLE_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-indexed-traversable+=	hs-indexed-traversable>=0.1.4
-BUILDLINK_ABI_DEPENDS.hs-indexed-traversable+=	hs-indexed-traversable>=0.1.4nb4
+BUILDLINK_API_DEPENDS.hs-indexed-traversable+=	hs-indexed-traversable>=0.1.5
+BUILDLINK_ABI_DEPENDS.hs-indexed-traversable+=	hs-indexed-traversable>=0.1.5
 BUILDLINK_PKGSRCDIR.hs-indexed-traversable?=	../../devel/hs-indexed-traversable
 .endif	# HS_INDEXED_TRAVERSABLE_BUILDLINK3_MK
 

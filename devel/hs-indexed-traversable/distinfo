@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2025/01/29 17:40:12 pho Exp $
+$NetBSD: distinfo,v 1.7 2026/12/29 15:38:13 pho Exp $
 
-BLAKE2s (indexed-traversable-0.1.4.tar.gz) = 6a53017735dc4e3b16cf6a5b55b6a845671818fe590885e2b53797c882555bfa
-SHA512 (indexed-traversable-0.1.4.tar.gz) = ade5a8a02d397f29623157caaacbe5053414f8a6fe82368dd27a5ba6e178b477d18aabdefe0a6099f72654d4abffe1c198393ba5828ccbe09cb61799130b15d1
-Size (indexed-traversable-0.1.4.tar.gz) = 9465 bytes
+BLAKE2s (indexed-traversable-0.1.5.tar.gz) = f64e1395011d49f80139b5f1f5ca79abcba49762890ea13a3202c371fe495afb
+SHA512 (indexed-traversable-0.1.5.tar.gz) = 54354f819258fe547e7857f6f0d7332f513eb29cce6f13e906495f4efbbd4a4ac4a7467629d7a2cc1cd8f77fb0012eb33997c505afac4d9d35955d17a31ba6ba
+Size (indexed-traversable-0.1.5.tar.gz) = 9532 bytes
