@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2025/10/16 14:36:06 adam Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/29 18:11:49 adam Exp $
 
-DISTNAME=	precis_i18n-1.1.2
+DISTNAME=	precis_i18n-1.1.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=p/precis-i18n/}

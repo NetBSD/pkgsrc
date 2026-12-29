@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2025/10/16 14:36:06 adam Exp $
+$NetBSD: distinfo,v 1.12 2026/12/29 18:11:49 adam Exp $
 
-BLAKE2s (precis_i18n-1.1.2.tar.gz) = 0ef17498b90c6f316b01d46b27f14de19531c9518c579de054b120645a2b3957
-SHA512 (precis_i18n-1.1.2.tar.gz) = 7cb9a7cf6c5999bc5940fe13e4d0192f8c7fb6c9dd885bc93f3cac9cf2d7cd3ac7ee3e4e8596826d9041cbf031635fd885dbfeca14085060d69703be469f329a
-Size (precis_i18n-1.1.2.tar.gz) = 69687 bytes
+BLAKE2s (precis_i18n-1.1.3.tar.gz) = 6872a41722a8bdec12b402df256e9bb1de88d334bcb64f1e385cdaaf29efcabf
+SHA512 (precis_i18n-1.1.3.tar.gz) = 77d457e24282bd56e1c2adfc0d871bdc54cc02a118b0947010346363453f8482bb9561f55ea62ae703ac832f0b6f3bb5b1108acd53a2de9230514c98d98c484b
+Size (precis_i18n-1.1.3.tar.gz) = 61095 bytes
