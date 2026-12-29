@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9518 2026/12/29 19:02:50 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9519 2026/12/29 19:38:34 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13981,3 +13981,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/hs-cassava to 0.5.4.1 [pho 2026-12-29]
 	Updated textproc/hs-microstache to 1.0.3.1 [pho 2026-12-29]
 	Updated benchmarks/hs-criterion to 1.6.5.0 [pho 2026-12-29]
+	Updated devel/hs-void to 0.7.4 [pho 2026-12-29]
