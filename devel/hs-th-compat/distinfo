@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/01/30 04:36:49 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/29 16:11:58 pho Exp $
 
-BLAKE2s (th-compat-0.1.6.tar.gz) = f9f8c057c75395be8df9269e72c5eae1519113b724fbf32be495ad0a50def1d3
-SHA512 (th-compat-0.1.6.tar.gz) = a86fce5880de94cb3c4fe2684cd7611cea356f5525e99610fd2fddaa530e9ffb1f8dc471291573158d70ec43ec35b408d5b8b0a31325b353b5254289c578bf2f
-Size (th-compat-0.1.6.tar.gz) = 14622 bytes
+BLAKE2s (th-compat-0.1.7.tar.gz) = 517dfda9be482932b6ab8ef781dd08393052aedb86ecde4b39a74a499311d611
+SHA512 (th-compat-0.1.7.tar.gz) = ce18d49f909353d97753d3d10025b1e2eec0452323b5d7c0b95904ba7c6b5506ab747ccfb0cc03a1379d52740c40eced1588b58b5cc093e2395da6ff534dc08e
+Size (th-compat-0.1.7.tar.gz) = 14763 bytes
