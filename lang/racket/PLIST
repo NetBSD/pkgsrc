@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.28 2026/08/17 13:27:14 ktnb Exp $
+@comment $NetBSD: PLIST,v 1.29 2026/12/29 00:42:43 ktnb Exp $
 bin/drracket
 bin/gracket
 bin/gracket-text
@@ -147,6 +147,8 @@ lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/objc_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/objc_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/unsafe_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/unsafe_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/vcruntime_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/vcruntime_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/vector_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/vector_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/collects/ffi/compiled/winapi_rkt.dep
@@ -2409,6 +2411,8 @@ lib/racket/compiled${PREFIX}/share/racket/pkgs/draw-lib/racket/draw/unsafe/compi
 lib/racket/compiled${PREFIX}/share/racket/pkgs/draw-lib/racket/draw/unsafe/compiled/glib_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/draw-lib/racket/draw/unsafe/compiled/jpeg_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/draw-lib/racket/draw/unsafe/compiled/jpeg_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/draw-lib/racket/draw/unsafe/compiled/pango-lib_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/draw-lib/racket/draw/unsafe/compiled/pango-lib_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/draw-lib/racket/draw/unsafe/compiled/pango_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/draw-lib/racket/draw/unsafe/compiled/pango_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/draw-lib/racket/draw/unsafe/compiled/png_rkt.dep
@@ -2549,6 +2553,8 @@ lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/privat
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/recon_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/rep_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/rep_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/run-module-language-program_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/run-module-language-program_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/stack-checkpoint_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/stack-checkpoint_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/stick-figures_rkt.dep
@@ -2573,6 +2579,8 @@ lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/privat
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/ts_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/unit_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/unit_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/user-in-separate-process_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/user-in-separate-process_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/wrap-tool-inputs_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/compiled/wrap-tool-inputs_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/drracket-core-lib/drracket/private/syncheck/compiled/blueboxes-gui_rkt.dep
@@ -4295,6 +4303,8 @@ lib/racket/compiled${PREFIX}/share/racket/pkgs/gui-lib/framework/private/compile
 lib/racket/compiled${PREFIX}/share/racket/pkgs/gui-lib/framework/private/compiled/mode_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/gui-lib/framework/private/compiled/notify_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/gui-lib/framework/private/compiled/notify_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/gui-lib/framework/private/compiled/number-snip-size_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/gui-lib/framework/private/compiled/number-snip-size_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/gui-lib/framework/private/compiled/number-snip_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/gui-lib/framework/private/compiled/number-snip_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/gui-lib/framework/private/compiled/panel_rkt.dep
@@ -7711,6 +7721,8 @@ lib/racket/compiled${PREFIX}/share/racket/pkgs/racket-doc/scribblings/foreign/co
 lib/racket/compiled${PREFIX}/share/racket/pkgs/racket-doc/scribblings/foreign/compiled/unexported_scrbl.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/racket-doc/scribblings/foreign/compiled/utils_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/racket-doc/scribblings/foreign/compiled/utils_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/racket-doc/scribblings/foreign/compiled/vcruntime_scrbl.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/racket-doc/scribblings/foreign/compiled/vcruntime_scrbl.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/racket-doc/scribblings/foreign/compiled/vector_scrbl.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/racket-doc/scribblings/foreign/compiled/vector_scrbl.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/racket-doc/scribblings/foreign/compiled/vm_scrbl.dep
@@ -9515,6 +9527,8 @@ lib/racket/compiled${PREFIX}/share/racket/pkgs/redex-pict-lib/redex/private/comp
 lib/racket/compiled${PREFIX}/share/racket/pkgs/redex-pict-lib/redex/private/compiled/derivation-pict_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/redex-pict-lib/redex/private/compiled/derivations-layout_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/redex-pict-lib/redex/private/compiled/derivations-layout_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/redex-pict-lib/redex/private/compiled/pict-interface_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/redex-pict-lib/redex/private/compiled/pict-interface_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/redex-pict-lib/redex/private/compiled/pict_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/redex-pict-lib/redex/private/compiled/pict_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/sandbox-lib/racket/compiled/sandbox_rkt.dep
@@ -9975,6 +9989,10 @@ lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/ta
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/tag_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/text-render_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/text-render_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/typst-properties_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/typst-properties_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/typst-render_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/typst-render_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/urls_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/urls_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/compiled/valid-blueboxes-info_rkt.dep
@@ -10073,6 +10091,8 @@ lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/private/com
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/private/compiled/render-utils_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/private/compiled/run-pdflatex_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/private/compiled/run-pdflatex_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/private/compiled/run-typst_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/private/compiled/run-typst_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/private/compiled/serialize_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/private/compiled/serialize_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scribble/private/compiled/tag_rkt.dep
@@ -10105,6 +10125,8 @@ lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scriblib/private/com
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scriblib/private/compiled/counter_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scriblib/private/compiled/gui-eval-exn_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scriblib/private/compiled/gui-eval-exn_rkt.zo
+lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scriblib/private/compiled/read-latex_rkt.dep
+lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-lib/scriblib/private/compiled/read-latex_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-text-lib/scribble/compiled/info_rkt.dep
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-text-lib/scribble/compiled/info_rkt.zo
 lib/racket/compiled${PREFIX}/share/racket/pkgs/scribble-text-lib/scribble/compiled/text_rkt.dep
@@ -12820,6 +12842,7 @@ share/doc/racket/foreign/stamp.sxref
 share/doc/racket/foreign/static-fun.html
 share/doc/racket/foreign/types.html
 share/doc/racket/foreign/unsafe-global.html
+share/doc/racket/foreign/vcruntime.html
 share/doc/racket/foreign/vm.html
 share/doc/racket/foreign/winapi.html
 share/doc/racket/framework/Application.html
@@ -14155,6 +14178,7 @@ share/doc/racket/pict/pict_251.png
 share/doc/racket/pict/pict_252.png
 share/doc/racket/pict/pict_253.png
 share/doc/racket/pict/pict_254.png
+share/doc/racket/pict/pict_255.png
 share/doc/racket/pict/pict_26.png
 share/doc/racket/pict/pict_27.png
 share/doc/racket/pict/pict_28.png
@@ -15279,6 +15303,7 @@ share/doc/racket/scribble/blueboxes.rktd
 share/doc/racket/scribble/bnf.html
 share/doc/racket/scribble/builtin-css.html
 share/doc/racket/scribble/builtin-latex.html
+share/doc/racket/scribble/builtin-typ.html
 share/doc/racket/scribble/config-style.html
 share/doc/racket/scribble/config.html
 share/doc/racket/scribble/core.html
@@ -16248,6 +16273,7 @@ share/racket/collects/ffi/unsafe/schedule.rkt
 share/racket/collects/ffi/unsafe/static.rkt
 share/racket/collects/ffi/unsafe/try-atomic.rkt
 share/racket/collects/ffi/unsafe/vm.rkt
+share/racket/collects/ffi/vcruntime.rkt
 share/racket/collects/ffi/vector.rkt
 share/racket/collects/ffi/winapi.rkt
 share/racket/collects/file/cache.rkt
@@ -17525,6 +17551,7 @@ share/racket/pkgs/draw-lib/racket/draw/unsafe/cairo.rkt
 share/racket/pkgs/draw-lib/racket/draw/unsafe/callback.rkt
 share/racket/pkgs/draw-lib/racket/draw/unsafe/glib.rkt
 share/racket/pkgs/draw-lib/racket/draw/unsafe/jpeg.rkt
+share/racket/pkgs/draw-lib/racket/draw/unsafe/pango-lib.rkt
 share/racket/pkgs/draw-lib/racket/draw/unsafe/pango.rkt
 share/racket/pkgs/draw-lib/racket/draw/unsafe/png.rkt
 share/racket/pkgs/draw-lib/racket/draw/xbm.rkt
@@ -17608,6 +17635,7 @@ share/racket/pkgs/drracket-core-lib/drracket/private/pict-snip.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/profile-drs.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/recon.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/rep.rkt
+share/racket/pkgs/drracket-core-lib/drracket/private/run-module-language-program.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/stack-checkpoint.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/stick-figures.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/suffix.rkt
@@ -17625,6 +17653,7 @@ share/racket/pkgs/drracket-core-lib/drracket/private/tooltip.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/tracing.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/ts.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/unit.rkt
+share/racket/pkgs/drracket-core-lib/drracket/private/user-in-separate-process.rkt
 share/racket/pkgs/drracket-core-lib/drracket/private/wrap-tool-inputs.rkt
 share/racket/pkgs/drracket-core-lib/drracket/sprof.rkt
 share/racket/pkgs/drracket-core-lib/drracket/syncheck-drracket-button.rkt
@@ -19032,6 +19061,7 @@ share/racket/pkgs/gui-lib/framework/private/mapdesc.rkt
 share/racket/pkgs/gui-lib/framework/private/menu.rkt
 share/racket/pkgs/gui-lib/framework/private/mode.rkt
 share/racket/pkgs/gui-lib/framework/private/notify.rkt
+share/racket/pkgs/gui-lib/framework/private/number-snip-size.rkt
 share/racket/pkgs/gui-lib/framework/private/number-snip.rkt
 share/racket/pkgs/gui-lib/framework/private/panel.rkt
 share/racket/pkgs/gui-lib/framework/private/pasteboard.rkt
@@ -21367,6 +21397,7 @@ share/racket/pkgs/racket-doc/scribblings/foreign/try-atomic.scrbl
 share/racket/pkgs/racket-doc/scribblings/foreign/types.scrbl
 share/racket/pkgs/racket-doc/scribblings/foreign/unexported.scrbl
 share/racket/pkgs/racket-doc/scribblings/foreign/utils.rkt
+share/racket/pkgs/racket-doc/scribblings/foreign/vcruntime.scrbl
 share/racket/pkgs/racket-doc/scribblings/foreign/vector.scrbl
 share/racket/pkgs/racket-doc/scribblings/foreign/vm.scrbl
 share/racket/pkgs/racket-doc/scribblings/foreign/winapi.scrbl
@@ -21631,6 +21662,7 @@ share/racket/pkgs/racket-doc/scribblings/reference/exns.scrbl
 share/racket/pkgs/racket-doc/scribblings/reference/extflonums.scrbl
 share/racket/pkgs/racket-doc/scribblings/reference/extras.css
 share/racket/pkgs/racket-doc/scribblings/reference/extras.tex
+share/racket/pkgs/racket-doc/scribblings/reference/extras.typ
 share/racket/pkgs/racket-doc/scribblings/reference/fasl.scrbl
 share/racket/pkgs/racket-doc/scribblings/reference/file-ports.scrbl
 share/racket/pkgs/racket-doc/scribblings/reference/filesystem.scrbl
@@ -21880,6 +21912,8 @@ share/racket/pkgs/racket-index/scribblings/main/private/prev.svg
 share/racket/pkgs/racket-index/scribblings/main/private/release.rkt
 share/racket/pkgs/racket-index/scribblings/main/private/root-info.css
 share/racket/pkgs/racket-index/scribblings/main/private/root-info.js
+share/racket/pkgs/racket-index/scribblings/main/private/root-info.tex
+share/racket/pkgs/racket-index/scribblings/main/private/root-info.typ
 share/racket/pkgs/racket-index/scribblings/main/private/search-context.html
 share/racket/pkgs/racket-index/scribblings/main/private/search-merge.js
 share/racket/pkgs/racket-index/scribblings/main/private/search.css
@@ -22385,6 +22419,7 @@ share/racket/pkgs/redex-pict-lib/redex/private/arrow.rkt
 share/racket/pkgs/redex-pict-lib/redex/private/core-layout.rkt
 share/racket/pkgs/redex-pict-lib/redex/private/derivation-pict.rkt
 share/racket/pkgs/redex-pict-lib/redex/private/derivations-layout.rkt
+share/racket/pkgs/redex-pict-lib/redex/private/pict-interface.rkt
 share/racket/pkgs/redex-pict-lib/redex/private/pict.rkt
 share/racket/pkgs/redex/info.rkt
 share/racket/pkgs/sandbox-lib/LICENSE
@@ -22527,6 +22562,7 @@ share/racket/pkgs/scribble-doc/scribblings/scribble/how-to.scrbl
 share/racket/pkgs/scribble-doc/scribblings/scribble/html.scrbl
 share/racket/pkgs/scribble-doc/scribblings/scribble/inbox.css
 share/racket/pkgs/scribble-doc/scribblings/scribble/inbox.tex
+share/racket/pkgs/scribble-doc/scribblings/scribble/inbox.typ
 share/racket/pkgs/scribble-doc/scribblings/scribble/info.rkt
 share/racket/pkgs/scribble-doc/scribblings/scribble/internals.scrbl
 share/racket/pkgs/scribble-doc/scribblings/scribble/jfp.scrbl
@@ -22537,6 +22573,7 @@ share/racket/pkgs/scribble-doc/scribblings/scribble/lp-ex.rkt
 share/racket/pkgs/scribble-doc/scribblings/scribble/lp.css
 share/racket/pkgs/scribble-doc/scribblings/scribble/lp.scrbl
 share/racket/pkgs/scribble-doc/scribblings/scribble/lp.tex
+share/racket/pkgs/scribble-doc/scribblings/scribble/lp.typ
 share/racket/pkgs/scribble-doc/scribblings/scribble/manual-stub.scrbl
 share/racket/pkgs/scribble-doc/scribblings/scribble/manual.scrbl
 share/racket/pkgs/scribble-doc/scribblings/scribble/plt.scrbl
@@ -22693,12 +22730,14 @@ share/racket/pkgs/scribble-lib/scribble/private/provide-structs.rkt
 share/racket/pkgs/scribble-lib/scribble/private/qsloc.rkt
 share/racket/pkgs/scribble-lib/scribble/private/render-utils.rkt
 share/racket/pkgs/scribble-lib/scribble/private/run-pdflatex.rkt
+share/racket/pkgs/scribble-lib/scribble/private/run-typst.rkt
 share/racket/pkgs/scribble-lib/scribble/private/serialize.rkt
 share/racket/pkgs/scribble-lib/scribble/private/tag.rkt
 share/racket/pkgs/scribble-lib/scribble/provide-doc-transform.rkt
 share/racket/pkgs/scribble-lib/scribble/racket.css
 share/racket/pkgs/scribble-lib/scribble/racket.rkt
 share/racket/pkgs/scribble-lib/scribble/racket.tex
+share/racket/pkgs/scribble-lib/scribble/racket.typ
 share/racket/pkgs/scribble-lib/scribble/render-struct.rkt
 share/racket/pkgs/scribble-lib/scribble/render.rkt
 share/racket/pkgs/scribble-lib/scribble/report/lang.rkt
@@ -22710,11 +22749,14 @@ share/racket/pkgs/scribble-lib/scribble/scribble-load-replace.tex
 share/racket/pkgs/scribble-lib/scribble/scribble-load.tex
 share/racket/pkgs/scribble-lib/scribble/scribble-prefix.html
 share/racket/pkgs/scribble-lib/scribble/scribble-prefix.tex
+share/racket/pkgs/scribble-lib/scribble/scribble-prefix.typ
 share/racket/pkgs/scribble-lib/scribble/scribble-skull.tex
 share/racket/pkgs/scribble-lib/scribble/scribble-style.css
 share/racket/pkgs/scribble-lib/scribble/scribble-style.tex
+share/racket/pkgs/scribble-lib/scribble/scribble-style.typ
 share/racket/pkgs/scribble-lib/scribble/scribble.css
 share/racket/pkgs/scribble-lib/scribble/scribble.tex
+share/racket/pkgs/scribble-lib/scribble/scribble.typ
 share/racket/pkgs/scribble-lib/scribble/search.rkt
 share/racket/pkgs/scribble-lib/scribble/sigplan.rkt
 share/racket/pkgs/scribble-lib/scribble/sigplan/lang.rkt
@@ -22727,12 +22769,15 @@ share/racket/pkgs/scribble-lib/scribble/srcdoc.rkt
 share/racket/pkgs/scribble-lib/scribble/struct.rkt
 share/racket/pkgs/scribble-lib/scribble/tag.rkt
 share/racket/pkgs/scribble-lib/scribble/text-render.rkt
+share/racket/pkgs/scribble-lib/scribble/typst-properties.rkt
+share/racket/pkgs/scribble-lib/scribble/typst-render.rkt
 share/racket/pkgs/scribble-lib/scribble/urls.rkt
 share/racket/pkgs/scribble-lib/scribble/valid-blueboxes-info.rkt
 share/racket/pkgs/scribble-lib/scribble/xref.rkt
 share/racket/pkgs/scribble-lib/scriblib/autobib.css
 share/racket/pkgs/scribble-lib/scriblib/autobib.rkt
 share/racket/pkgs/scribble-lib/scriblib/autobib.tex
+share/racket/pkgs/scribble-lib/scriblib/autobib.typ
 share/racket/pkgs/scribble-lib/scriblib/bibtex.rkt
 share/racket/pkgs/scribble-lib/scriblib/book-index.rkt
 share/racket/pkgs/scribble-lib/scriblib/book-index.tex
@@ -22740,13 +22785,16 @@ share/racket/pkgs/scribble-lib/scriblib/figure.css
 share/racket/pkgs/scribble-lib/scriblib/figure.js
 share/racket/pkgs/scribble-lib/scriblib/figure.rkt
 share/racket/pkgs/scribble-lib/scriblib/figure.tex
+share/racket/pkgs/scribble-lib/scriblib/figure.typ
 share/racket/pkgs/scribble-lib/scriblib/footnote.css
 share/racket/pkgs/scribble-lib/scriblib/footnote.rkt
 share/racket/pkgs/scribble-lib/scriblib/footnote.tex
+share/racket/pkgs/scribble-lib/scriblib/footnote.typ
 share/racket/pkgs/scribble-lib/scriblib/gui-eval.rkt
 share/racket/pkgs/scribble-lib/scriblib/info.rkt
 share/racket/pkgs/scribble-lib/scriblib/private/counter.rkt
 share/racket/pkgs/scribble-lib/scriblib/private/gui-eval-exn.rkt
+share/racket/pkgs/scribble-lib/scriblib/private/read-latex.rkt
 share/racket/pkgs/scribble-lib/scriblib/render-cond.rkt
 share/racket/pkgs/scribble-text-lib/info.rkt
 share/racket/pkgs/scribble-text-lib/scribble/info.rkt
