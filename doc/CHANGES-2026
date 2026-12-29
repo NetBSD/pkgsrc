@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9469 2026/12/29 12:07:29 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9470 2026/12/29 12:18:19 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13923,3 +13923,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/hs-prettyprinter-ansi-terminal to 1.1.4 [pho 2026-12-29]
 	Updated textproc/py-xlsxwriter to 3.3.7 [adam 2026-12-29]
 	Updated misc/py-vermin to 1.9.3 [adam 2026-12-29]
+	Updated mail/exim to 4.100.4 [adam 2026-12-29]
+	Updated mail/exim-html to 4.100.4 [adam 2026-12-29]
+	Updated net/haproxy to 3.5.2 [adam 2026-12-29]
