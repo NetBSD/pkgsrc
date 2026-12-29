@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2024/05/02 11:15:40 pho Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/29 19:47:09 pho Exp $
 bin/aeson-pretty
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Aeson/Encode/Pretty.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Aeson/Encode/Pretty.hi
@@ -9,6 +9,7 @@ ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/aeson-pretty-${PKGVERSION}/${HS_VERSION}/package-description
 lib/aeson-pretty-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/aeson-pretty-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-pretty-${PKGVERSION}/html/CHANGELOG.markdown
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-pretty-${PKGVERSION}/html/Data-Aeson-Encode-Pretty.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-pretty-${PKGVERSION}/html/aeson-pretty.haddock
 ${PLIST.doc}share/doc/${HS_PLATFORM}/aeson-pretty-${PKGVERSION}/html/doc-index.html

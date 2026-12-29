@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2023/10/30 13:29:01 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/29 19:47:09 pho Exp $
 
-BLAKE2s (aeson-pretty-0.8.10.tar.gz) = 02ebd3f2fc720c952d8ee3e2b33694cf94c7598b7ed0fcc26151c081eff266fa
-SHA512 (aeson-pretty-0.8.10.tar.gz) = 9eb39f5d70fe841d10c4e9fcacc3b380aa2a377590e8165f11c11318f7cdacb26757713efbb2b8324b57d1d5d89a1b210094ac6ab385a4dd32a9f6591847c4ac
-Size (aeson-pretty-0.8.10.tar.gz) = 5894 bytes
+BLAKE2s (aeson-pretty-0.8.11.tar.gz) = 1bdc1f8f09d23b2c10ced3a6b4f7044ea8e96a2cb22c7b94a7956f2fd70bf274
+SHA512 (aeson-pretty-0.8.11.tar.gz) = bb8ac1ae06e3f3f6f5cb99602d69aca82be9f5808e9d75f92f15734701c0ff3b149e9b1a22abbe8938c9e971e71a7a4ed06d0f767ba9d15329ae76137a8ab691
+Size (aeson-pretty-0.8.11.tar.gz) = 5937 bytes

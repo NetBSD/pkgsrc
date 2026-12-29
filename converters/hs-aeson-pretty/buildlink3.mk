@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/11/13 14:38:41 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/29 19:47:09 pho Exp $
 
 BUILDLINK_TREE+=	hs-aeson-pretty
 
 .if !defined(HS_AESON_PRETTY_BUILDLINK3_MK)
 HS_AESON_PRETTY_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-aeson-pretty+=	hs-aeson-pretty>=0.8.10
-BUILDLINK_ABI_DEPENDS.hs-aeson-pretty+=	hs-aeson-pretty>=0.8.10nb6
+BUILDLINK_API_DEPENDS.hs-aeson-pretty+=	hs-aeson-pretty>=0.8.11
+BUILDLINK_ABI_DEPENDS.hs-aeson-pretty+=	hs-aeson-pretty>=0.8.11
 BUILDLINK_PKGSRCDIR.hs-aeson-pretty?=	../../converters/hs-aeson-pretty
 
 .include "../../converters/hs-aeson/buildlink3.mk"
