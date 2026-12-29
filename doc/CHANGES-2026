@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9495 2026/12/29 16:05:35 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9496 2026/12/29 16:09:26 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13953,3 +13953,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/hs-semigroupoids to 6.0.2 [pho 2026-12-29]
 	Updated devel/hs-semialign to 1.4 [pho 2026-12-29]
 	Updated devel/hs-uuid-types to 1.0.6.1 [pho 2026-12-29]
+	Updated math/hs-integer-logarithms to 1.0.5 [pho 2026-12-29]
