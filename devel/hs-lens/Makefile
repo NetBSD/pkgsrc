@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/11/13 14:39:05 pho Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/29 21:46:25 pho Exp $
 
-DISTNAME=	lens-5.3.3
-PKGREVISION=	4
+DISTNAME=	lens-5.3.6
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -28,7 +27,6 @@ LICENSE=	2-clause-bsd
 .include "../../devel/hs-tagged/buildlink3.mk"
 .include "../../devel/hs-th-abstraction/buildlink3.mk"
 .include "../../devel/hs-these/buildlink3.mk"
-.include "../../devel/hs-transformers-compat/buildlink3.mk"
 .include "../../devel/hs-unordered-containers/buildlink3.mk"
 .include "../../devel/hs-vector/buildlink3.mk"
 .include "../../mk/haskell.mk"

@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.13 2026/11/13 14:39:05 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.14 2026/12/29 21:46:25 pho Exp $
 
 BUILDLINK_TREE+=	hs-lens
 
 .if !defined(HS_LENS_BUILDLINK3_MK)
 HS_LENS_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-lens+=	hs-lens>=5.3.3
-BUILDLINK_ABI_DEPENDS.hs-lens+=	hs-lens>=5.3.3nb4
+BUILDLINK_API_DEPENDS.hs-lens+=	hs-lens>=5.3.6
+BUILDLINK_ABI_DEPENDS.hs-lens+=	hs-lens>=5.3.6
 BUILDLINK_PKGSRCDIR.hs-lens?=	../../devel/hs-lens
 
 .include "../../devel/hs-assoc/buildlink3.mk"
@@ -29,7 +29,6 @@ BUILDLINK_PKGSRCDIR.hs-lens?=	../../devel/hs-lens
 .include "../../devel/hs-tagged/buildlink3.mk"
 .include "../../devel/hs-th-abstraction/buildlink3.mk"
 .include "../../devel/hs-these/buildlink3.mk"
-.include "../../devel/hs-transformers-compat/buildlink3.mk"
 .include "../../devel/hs-unordered-containers/buildlink3.mk"
 .include "../../devel/hs-vector/buildlink3.mk"
 .endif	# HS_LENS_BUILDLINK3_MK
