@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2026/11/13 14:39:10 pho Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/29 14:32:57 pho Exp $
 
-DISTNAME=	optparse-applicative-0.18.1.0
-PKGREVISION=	6
+DISTNAME=	optparse-applicative-0.19.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org

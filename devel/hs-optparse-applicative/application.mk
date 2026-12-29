@@ -1,4 +1,4 @@
-# $NetBSD: application.mk,v 1.5 2026/08/09 18:47:57 wiz Exp $
+# $NetBSD: application.mk,v 1.6 2026/12/29 14:32:57 pho Exp $
 #
 # Generate shell completion scripts automatically.
 #
@@ -39,6 +39,7 @@ _USE_VARS.optparse-applicative=			\
 	DESTDIR					\
 	PKGBASE					\
 	PREFIX					\
+	RUN					\
 	WRKSRC
 _IGN_VARS.optparse-applicative=			\
 	OA.script.bash				\
