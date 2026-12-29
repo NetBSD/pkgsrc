@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9520 2026/12/29 19:42:00 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9521 2026/12/29 19:47:16 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13983,3 +13983,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated benchmarks/hs-criterion to 1.6.5.0 [pho 2026-12-29]
 	Updated devel/hs-void to 0.7.4 [pho 2026-12-29]
 	Updated converters/hs-aeson-better-errors to 0.9.1.4 [pho 2026-12-29]
+	Updated converters/hs-aeson-pretty to 0.8.11 [pho 2026-12-29]
