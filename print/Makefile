@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.973 2026/12/29 04:33:52 markd Exp $
+# $NetBSD: Makefile,v 1.974 2026/12/29 05:00:30 markd Exp $
 #
 
 COMMENT=	Desktop publishing
@@ -1115,6 +1115,8 @@ SUBDIR+=	tex-lua-uni-algos
 SUBDIR+=	tex-lua-uni-algos-doc
 SUBDIR+=	tex-luabidi
 SUBDIR+=	tex-luabidi-doc
+SUBDIR+=	tex-luacjk
+SUBDIR+=	tex-luacjk-doc
 SUBDIR+=	tex-luacode
 SUBDIR+=	tex-luacode-doc
 SUBDIR+=	tex-luacolor

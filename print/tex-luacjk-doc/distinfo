@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/29 05:00:30 markd Exp $
+
+BLAKE2s (luacjk.doc.r81617.tar.xz) = b7d6ddcd4a58edd6b8fd3babb61d9584522cfcbe75a3a7c046db657b965b58da
+SHA512 (luacjk.doc.r81617.tar.xz) = bbafefa3ac33981dc1decf6526dac6cdc4aefd3e66f727794419287eb0d052bfd843e4c63f70a0ba3372780418b06c22d848e3cb28d66ab3ba1a3bfe74214ae6
+Size (luacjk.doc.r81617.tar.xz) = 3346484 bytes

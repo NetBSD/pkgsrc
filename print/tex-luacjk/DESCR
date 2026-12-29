@@ -1,0 +1,4 @@
+LuaCJK is a package for typesetting documents in Chinese, Japanese
+or Korean with LuaTEX. It provides separate font families for CJK
+and Latin scripts, CJK-specific glue, punctuation compression and
+line-breaking prohibitions, and tagged-PDF output.
