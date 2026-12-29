@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9489 2026/12/29 15:50:43 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9490 2026/12/29 15:52:19 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13947,3 +13947,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-base-orphans to 0.9.4 [pho 2026-12-29]
 	Updated devel/hs-th-abstraction to 0.7.2.0 [pho 2026-12-29]
 	Updated math/hs-distributive to 0.6.3 [pho 2026-12-29]
+	Updated math/hs-comonad to 5.0.10 [pho 2026-12-29]
