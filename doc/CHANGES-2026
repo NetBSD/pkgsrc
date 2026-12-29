@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9470 2026/12/29 12:18:19 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9471 2026/12/29 12:30:32 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13926,3 +13926,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated mail/exim to 4.100.4 [adam 2026-12-29]
 	Updated mail/exim-html to 4.100.4 [adam 2026-12-29]
 	Updated net/haproxy to 3.5.2 [adam 2026-12-29]
+	Updated graphics/jasper to 4.3.0 [adam 2026-12-29]
+	Updated security/libksba to 1.9.3 [adam 2026-12-29]
