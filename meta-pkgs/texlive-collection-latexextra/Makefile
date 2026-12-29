@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.104 2026/09/09 10:54:39 markd Exp $
+# $NetBSD: Makefile,v 1.105 2026/12/29 22:44:44 markd Exp $
 
 DISTNAME=	collection-latexextra
-PKGNAME=	texlive-${DISTNAME}-2026pre2
+PKGNAME=	texlive-${DISTNAME}-2026pre3
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	78578
+TEXLIVE_REV=	81726
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -20,9 +20,9 @@ DEPENDS+=	tex-a5comb-[0-9]*:../../print/tex-a5comb
 # depend abraces
 # depend abspos
 DEPENDS+=	tex-abstract-[0-9]*:../../print/tex-abstract
-# depend accessibility
 DEPENDS+=	tex-accsupp-[0-9]*:../../print/tex-accsupp
 # depend achemso
+# depend acousticintervals
 # depend acro
 DEPENDS+=	tex-acronym-[0-9]*:../../print/tex-acronym
 # depend acroterm
@@ -36,6 +36,7 @@ DEPENDS+=	tex-adrconv-[0-9]*:../../print/tex-adrconv
 DEPENDS+=	tex-advdate-[0-9]*:../../print/tex-advdate
 # depend affilauthor
 # depend afperpack
+# depend aidisclose
 # depend akktex
 # depend akletter
 # depend alchemist
@@ -57,12 +58,14 @@ DEPENDS+=	tex-appendixnumberbeamer-[0-9]*:../../print/tex-appendixnumberbeamer
 # depend apptools
 DEPENDS+=	tex-arabicfront-[0-9]*:../../print/tex-arabicfront
 # depend arcs
+# depend arcs2
 # depend argumentation
 # depend arraycols
 # depend arrayjobx
 # depend arraysort
 DEPENDS+=	tex-arydshln-[0-9]*:../../print/tex-arydshln
 # depend arydshln
+# depend ascii-emoticon
 # depend asciilist
 DEPENDS+=	tex-askinclude-[0-9]*:../../print/tex-askinclude
 # depend assignment
@@ -70,11 +73,13 @@ DEPENDS+=	tex-askinclude-[0-9]*:../../print/tex-askinclude
 # depend association-matrix
 DEPENDS+=	tex-atenddvi-[0-9]*:../../print/tex-atenddvi
 # depend atendofenv
+# depend atsresume
 # depend attachfile
 # depend aurl
 # depend authoraftertitle
 # depend authorarchive
 # depend authorindex
+# depend autoaffil
 # depend autofancyhdr
 DEPENDS+=	tex-autonum-[0-9]*:../../print/tex-autonum
 # depend autopdf
@@ -82,6 +87,7 @@ DEPENDS+=	tex-autonum-[0-9]*:../../print/tex-autonum
 # depend avremu
 # depend awesomebox
 # depend axessibility
+# depend babelbidi
 DEPENDS+=	tex-background-[0-9]*:../../print/tex-background
 # depend bankstatement
 # depend bashful
@@ -89,18 +95,21 @@ DEPENDS+=	tex-background-[0-9]*:../../print/tex-background
 # depend bchart
 # depend beamer-reveal
 # depend beamer-rl
+# depend beamer-textbox-emph
 # depend beamer-theme-albi
 # depend beamer-varbox
 # depend beamer2thesis
 # depend beamerappendixnote
 # depend beameraudience
 # depend beamerauxtheme
+# depend beamercolortheme-chalkboard
 # depend beamercolorthemeowl
 # depend beamerdarkthemes
 DEPENDS+=	tex-beamerposter-[0-9]*:../../print/tex-beamerposter
 # depend beamersubframe
 # depend beamertheme-arguelles
 # depend beamertheme-bilkent-econ
+# depend beamertheme-cityscape
 # depend beamertheme-cleaneasy
 # depend beamertheme-csh
 DEPENDS+=	tex-beamertheme-cuerna-[0-9]*:../../print/tex-beamertheme-cuerna
@@ -108,14 +117,17 @@ DEPENDS+=	tex-beamertheme-detlevcm-[0-9]*:../../print/tex-beamertheme-detlevcm
 # depend beamertheme-durham
 DEPENDS+=	tex-beamertheme-epyt-[0-9]*:../../print/tex-beamertheme-epyt
 DEPENDS+=	tex-beamertheme-focus-[0-9]*:../../print/tex-beamertheme-focus
+# depend beamertheme-geode
 # depend beamertheme-gotham
 DEPENDS+=	tex-beamertheme-light-[0-9]*:../../print/tex-beamertheme-light
 DEPENDS+=	tex-beamertheme-metropolis-[0-9]*:../../print/tex-beamertheme-metropolis
 # depend beamertheme-mirage
+# depend beamertheme-niederrhein
 DEPENDS+=	tex-beamertheme-npbt-[0-9]*:../../print/tex-beamertheme-npbt
 DEPENDS+=	tex-beamertheme-phnompenh-[0-9]*:../../print/tex-beamertheme-phnompenh
 # depend beamertheme-pure-minimalistic
 # depend beamertheme-rainbow
+# depend beamertheme-saiku
 DEPENDS+=	tex-beamertheme-saintpetersburg-[0-9]*:../../print/tex-beamertheme-saintpetersburg
 # depend beamertheme-simpledarkblue
 # depend beamertheme-simpleplus
@@ -155,6 +167,7 @@ DEPENDS+=	tex-block-[0-9]*:../../print/tex-block
 # depend boites
 DEPENDS+=	tex-bold-extra-[0-9]*:../../print/tex-bold-extra
 # depend book-of-common-prayer
+# depend bookaspro
 # depend bookcover
 # depend bookest
 # depend booklet
@@ -162,6 +175,7 @@ DEPENDS+=	tex-bold-extra-[0-9]*:../../print/tex-bold-extra
 # depend booktabstabular
 # depend boolexpr
 # depend bophook
+# depend boustrophedon
 DEPENDS+=	tex-boxedminipage-[0-9]*:../../print/tex-boxedminipage
 # depend boxhandler
 # depend bracketkey
@@ -181,6 +195,7 @@ DEPENDS+=	tex-braket-[0-9]*:../../print/tex-braket
 # depend calctab
 # depend calculator
 # depend calculatoritems
+# depend calendar-grid
 DEPENDS+=	tex-calrsfs-[0-9]*:../../print/tex-calrsfs
 # depend cals
 # depend calxxxx-yyyy
@@ -216,6 +231,7 @@ DEPENDS+=	tex-changepage-[0-9]*:../../print/tex-changepage
 DEPENDS+=	tex-changes-[0-9]*:../../print/tex-changes
 DEPENDS+=	tex-chappg-[0-9]*:../../print/tex-chappg
 # depend chapterfolder
+# depend chatui
 # depend cheatsheet
 DEPENDS+=	tex-checkend-[0-9]*:../../print/tex-checkend
 # depend chet
@@ -232,6 +248,7 @@ DEPENDS+=	tex-chngcntr-[0-9]*:../../print/tex-chngcntr
 # depend cistercian
 # depend classics
 DEPENDS+=	tex-classpack-[0-9]*:../../print/tex-classpack
+# depend clawxiv
 # depend clefval
 DEPENDS+=	tex-cleveref-[0-9]*:../../print/tex-cleveref
 # depend cleveref-forward
@@ -249,12 +266,16 @@ DEPENDS+=	tex-cmsd-[0-9]*:../../fonts/tex-cmsd
 # depend cnltx
 # depend cntformats
 # depend cntperchap
+# depend code-link
 # depend codebox
 # depend codedescribe
 # depend codedoc
 # depend codehigh
+# depend codehighlight
+# depend codemwe
 # depend codepage
 # depend codesection
+# depend codeverbatim
 # depend collcell
 DEPENDS+=	tex-collectbox-[0-9]*:../../print/tex-collectbox
 # depend colophon
@@ -281,11 +302,13 @@ DEPENDS+=	tex-comment-[0-9]*:../../print/tex-comment
 # depend competences
 # depend concepts
 DEPENDS+=	tex-concprog-[0-9]*:../../print/tex-concprog
+# depend concrete-vec
 # depend conditext
 # depend constants
 DEPENDS+=	tex-continue-[0-9]*:../../print/tex-continue
 DEPENDS+=	tex-contour-[0-9]*:../../graphics/tex-contour
 # depend contracard
+# depend contributor-credits
 # depend conv-xkv
 DEPENDS+=	tex-cooking-[0-9]*:../../print/tex-cooking
 # depend cooking-units
@@ -318,6 +341,7 @@ DEPENDS+=	tex-count1to-[0-9]*:../../print/tex-count1to
 # depend crumbs
 DEPENDS+=	tex-csquotes-[0-9]*:../../print/tex-csquotes
 # depend css-colors
+# depend cssyntax
 # depend csvmerge
 DEPENDS+=	tex-csvsimple-[0-9]*:../../textproc/tex-csvsimple
 DEPENDS+=	tex-cuisine-[0-9]*:../../print/tex-cuisine
@@ -343,6 +367,7 @@ DEPENDS+=	tex-datatool-[0-9]*:../../print/tex-datatool
 # depend datatool-regions
 # depend datax
 # depend dateiliste
+# depend datemultical
 DEPENDS+=	tex-datenumber-[0-9]*:../../time/tex-datenumber
 # depend datestamp
 DEPENDS+=	tex-datetime-[0-9]*:../../print/tex-datetime
@@ -408,9 +433,11 @@ DEPENDS+=	tex-diagbox-[0-9]*:../../print/tex-diagbox
 # depend dimnum
 DEPENDS+=	tex-dinbrief-[0-9]*:../../print/tex-dinbrief
 # depend directory
+# depend dirtreex
 # depend dirtytalk
 # depend dlfltxb
 # depend dnaseq
+# depend docext
 DEPENDS+=	tex-doclicense-[0-9]*:../../devel/tex-doclicense
 # depend docmfp
 # depend docmute
@@ -431,15 +458,18 @@ DEPENDS+=	tex-dotlessi-[0-9]*:../../print/tex-dotlessi
 DEPENDS+=	tex-draftcopy-[0-9]*:../../print/tex-draftcopy
 # depend draftfigure
 DEPENDS+=	tex-draftwatermark-[0-9]*:../../print/tex-draftwatermark
+# depend drawmgr
 # depend dtk
 # depend dtxdescribe
 # depend dtxgallery
 # depend ducksay
 # depend duckuments
 # depend dvdcoll
+# depend dvisirule
 # depend dynamicnumber
 # depend dynblocks
 DEPENDS+=	tex-ean13isbn-[0-9]*:../../graphics/tex-ean13isbn
+# depend easter
 # depend easy
 DEPENDS+=	tex-easy-todo-[0-9]*:../../print/tex-easy-todo
 # depend easybook
@@ -489,6 +519,7 @@ DEPENDS+=	tex-enotez-[0-9]*:../../print/tex-enotez
 DEPENDS+=	tex-enumitem-[0-9]*:../../print/tex-enumitem
 # depend enumitem-zref
 # depend enumsub
+# depend enumtable
 # depend envbig
 # depend envelope-letter
 # depend enverb
@@ -521,13 +552,16 @@ DEPENDS+=	tex-etoc-[0-9]*:../../print/tex-etoc
 # depend eulerpx
 # depend euromoney
 DEPENDS+=	tex-europasscv-[0-9]*:../../print/tex-europasscv
+# depend europasscv2025
 DEPENDS+=	tex-europecv-[0-9]*:../../print/tex-europecv
 DEPENDS+=	tex-everyhook-[0-9]*:../../print/tex-everyhook
 DEPENDS+=	tex-everypage-[0-9]*:../../print/tex-everypage
 DEPENDS+=	tex-exam-[0-9]*:../../print/tex-exam
 # depend exam-lite
+# depend exam-ltr
 # depend exam-n
 # depend exam-randomizechoices
+# depend exam-rtl
 # depend examdesign
 # depend example
 # depend examplep
@@ -579,6 +613,7 @@ DEPENDS+=	tex-filemod-[0-9]*:../../print/tex-filemod
 # depend fillwith
 # depend fink
 # depend finstrut
+# depend firstindexletter
 # depend fistrum
 # depend fithesis
 # depend fixcmex
@@ -619,6 +654,7 @@ DEPENDS+=	tex-fontaxes-[0-9]*:../../print/tex-fontaxes
 DEPENDS+=	tex-footmisc-[0-9]*:../../print/tex-footmisc
 # depend footmisx
 DEPENDS+=	tex-footnotebackref-[0-9]*:../../print/tex-footnotebackref
+# depend footnotenosplit
 # depend footnoterange
 DEPENDS+=	tex-footnpag-[0-9]*:../../print/tex-footnpag
 # depend forarray
@@ -630,6 +666,7 @@ DEPENDS+=	tex-forloop-[0-9]*:../../print/tex-forloop
 # depend fox-listings
 # depend fragments
 # depend frame
+# depend framecite
 DEPENDS+=	tex-framed-[0-9]*:../../print/tex-framed
 # depend framedsyntax
 # depend frankenstein
@@ -643,7 +680,7 @@ DEPENDS+=	tex-ftcap-[0-9]*:../../print/tex-ftcap
 DEPENDS+=	tex-functional-[0-9]*:../../devel/tex-functional
 DEPENDS+=	tex-fundus-calligra-[0-9]*:../../print/tex-fundus-calligra
 # depend fundus-cyr
-# depend fundus-sueterlin
+# depend fundus-suetterlin
 # depend futharksymb
 DEPENDS+=	tex-fvextra-[0-9]*:../../print/tex-fvextra
 DEPENDS+=	tex-fwlw-[0-9]*:../../print/tex-fwlw
@@ -658,6 +695,7 @@ DEPENDS+=	tex-g-brief-[0-9]*:../../print/tex-g-brief
 DEPENDS+=	tex-gensymb-[0-9]*:../../print/tex-gensymb
 # depend getfiledate
 # depend getitems
+# depend getitems3
 # depend gindex
 # depend ginpenc
 # depend gitfile-info
@@ -700,6 +738,7 @@ DEPENDS+=	tex-glossaries-extra-[0-9]*:../../print/tex-glossaries-extra
 # depend graphicscache
 # depend graphicx-psmin
 # depend graphicxbox
+# depend graphicxpdf
 # depend graphpaper
 # depend gratzer-color-scheme
 # depend grayhints
@@ -717,6 +756,7 @@ DEPENDS+=	tex-glossaries-extra-[0-9]*:../../print/tex-glossaries-extra
 # depend handin
 # depend handout
 # depend handoutwithnotes
+# depend handstroke
 DEPENDS+=	tex-hang-[0-9]*:../../print/tex-hang
 DEPENDS+=	tex-hanging-[0-9]*:../../print/tex-hanging
 DEPENDS+=	tex-hardwrap-[0-9]*:../../print/tex-hardwrap
@@ -726,8 +766,10 @@ DEPENDS+=	tex-hardwrap-[0-9]*:../../print/tex-hardwrap
 # depend he-she
 # depend hebdomon
 # depend hep-acronym
+# depend hep-cv
 # depend hep-float
 # depend hep-math
+# depend hep-talk
 # depend hep-text
 # depend hep-title
 # depend hereapplies
@@ -756,7 +798,6 @@ DEPENDS+=	tex-hypdoc-[0-9]*:../../print/tex-hypdoc
 # depend hypdvips
 DEPENDS+=	tex-hyper-[0-9]*:../../print/tex-hyper
 # depend hyperbar
-DEPENDS+=	tex-hypernat-[0-9]*:../../print/tex-hypernat
 # depend hyperxmp
 DEPENDS+=	tex-hyphenat-[0-9]*:../../print/tex-hyphenat
 # depend identkey
@@ -803,6 +844,7 @@ DEPENDS+=	tex-inputenx-[0-9]*:../../print/tex-inputenx
 # depend isotope
 # depend issuulinks
 # depend iwonamath
+# depend jiffy
 # depend jlabels
 # depend jmsdelim
 # depend jobname-suffix
@@ -812,6 +854,7 @@ DEPENDS+=	tex-inputenx-[0-9]*:../../print/tex-inputenx
 # depend jumplines
 # depend jvlisting
 # depend kalendarium
+# depend kanban-board
 # depend kantlipsum
 # depend kerntest
 DEPENDS+=	tex-keycommand-[0-9]*:../../print/tex-keycommand
@@ -831,9 +874,7 @@ DEPENDS+=	tex-kix-[0-9]*:../../print/tex-kix
 # depend korigamik
 # depend ktbox
 # depend ktv-texdata
-DEPENDS+=	tex-l3backend-dev-[0-9]*:../../devel/tex-l3backend-dev
 # depend l3build
-DEPENDS+=	tex-l3kernel-dev-[0-9]*:../../devel/tex-l3kernel-dev
 # depend labbook
 DEPENDS+=	tex-labels-[0-9]*:../../print/tex-labels
 # depend labels4easylist
@@ -910,6 +951,7 @@ DEPENDS+=	tex-longfbox-[0-9]*:../../print/tex-longfbox
 # depend lt3rawobjects
 # depend ltablex
 DEPENDS+=	tex-ltabptch-[0-9]*:../../print/tex-ltabptch
+# depend ltmermaid
 # depend ltxdockit
 # depend ltxguidex
 # depend ltxkeys
@@ -918,6 +960,8 @@ DEPENDS+=	tex-ltabptch-[0-9]*:../../print/tex-ltabptch
 # depend lua-check-hyphen
 # depend lua-physical
 # depend luatodonotes
+# depend lucidcv
+# depend lucide-admonitions
 # depend macrolist
 # depend macroswap
 DEPENDS+=	tex-magaz-[0-9]*:../../print/tex-magaz
@@ -945,12 +989,14 @@ DEPENDS+=	tex-manfnt-[0-9]*:../../fonts/tex-manfnt
 DEPENDS+=	tex-marginfix-[0-9]*:../../print/tex-marginfix
 DEPENDS+=	tex-marginnote-[0-9]*:../../print/tex-marginnote
 DEPENDS+=	tex-markdown-[0-9]*:../../textproc/tex-markdown
+# depend mathaidisclose
 DEPENDS+=	tex-mathalpha-[0-9]*:../../fonts/tex-mathalpha
 # depend mathastext
 # depend mathexam
 # depend mathfam256
 # depend mathfont
 # depend mathgreeks
+# depend mayanumber
 # depend maybemath
 # depend mcaption
 # depend mceinleger
@@ -960,9 +1006,9 @@ DEPENDS+=	tex-mathalpha-[0-9]*:../../fonts/tex-mathalpha
 DEPENDS+=	tex-mdframed-[0-9]*:../../print/tex-mdframed
 # depend media4svg
 DEPENDS+=	tex-media9-[0-9]*:../../print/tex-media9
+# depend media9nf
 # depend medstarbeamer
 # depend meetingmins
-# depend memexsupp
 # depend memoize-ext
 # depend memory
 # depend mensa-tex
@@ -997,6 +1043,7 @@ DEPENDS+=	tex-mleftright-[0-9]*:../../print/tex-mleftright
 # depend mlist
 # depend mmap
 # depend mnotes
+# depend modernclassnotes
 DEPENDS+=	tex-moderncv-[0-9]*:../../print/tex-moderncv
 # depend modernposter
 # depend modernruler
@@ -1013,6 +1060,7 @@ DEPENDS+=	tex-morefloats-[0-9]*:../../print/tex-morefloats
 # depend moresize
 DEPENDS+=	tex-moreverb-[0-9]*:../../print/tex-moreverb
 DEPENDS+=	tex-morewrites-[0-9]*:../../print/tex-morewrites
+# depend morse-simple
 # depend movement-arrows
 # depend movie15
 DEPENDS+=	tex-mparhack-[0-9]*:../../print/tex-mparhack
@@ -1026,6 +1074,7 @@ DEPENDS+=	tex-mparhack-[0-9]*:../../print/tex-mparhack
 # depend multibbl
 # depend multicap
 # depend multicolrule
+# depend multicoltab
 # depend multidef
 # depend multienv
 # depend multiexpand
@@ -1040,11 +1089,15 @@ DEPENDS+=	tex-mwe-[0-9]*:../../print/tex-mwe
 # depend mycv
 # depend mylatex
 # depend mylatexformat
+# depend na-cover
+# depend na-list
 DEPENDS+=	tex-nag-[0-9]*:../../print/tex-nag
 # depend nameauth
+# depend namedoverlays
 # depend namespc
 # depend ncclatex
 DEPENDS+=	tex-ncctools-[0-9]*:../../print/tex-ncctools
+# depend ncolumn
 DEPENDS+=	tex-needspace-[0-9]*:../../print/tex-needspace
 # depend nestquot
 # depend newcommand
@@ -1111,6 +1164,7 @@ DEPENDS+=	tex-outlines-[0-9]*:../../print/tex-outlines
 DEPENDS+=	tex-overpic-[0-9]*:../../print/tex-overpic
 # depend packdoc
 # depend padcount
+# depend page-canons
 # depend pagecolor
 # depend pagecont
 # depend pagegrid
@@ -1126,6 +1180,7 @@ DEPENDS+=	tex-pageslts-[0-9]*:../../print/tex-pageslts
 # depend papermas
 # depend papertex
 DEPENDS+=	tex-paracol-[0-9]*:../../print/tex-paracol
+# depend paracolrule
 # depend parades
 DEPENDS+=	tex-paralist-[0-9]*:../../print/tex-paralist
 # depend paramcalc
@@ -1187,11 +1242,13 @@ DEPENDS+=	tex-picture-[0-9]*:../../print/tex-picture
 # depend piff
 # depend pkginfograb
 # depend pkgloader
+# depend pkgmeta
 DEPENDS+=	tex-placeins-[0-9]*:../../print/tex-placeins
 # depend plantslabels
 # depend plates
 # depend plweb
 DEPENDS+=	tex-pmboxdraw-[0-9]*:../../print/tex-pmboxdraw
+# depend podium
 # depend polynom
 # depend polynomial
 DEPENDS+=	tex-polytable-[0-9]*:../../print/tex-polytable
@@ -1209,7 +1266,10 @@ DEPENDS+=	tex-preprint-[0-9]*:../../print/tex-preprint
 # depend prettyref
 # depend prettytok
 DEPENDS+=	tex-preview-[0-9]*:../../print/tex-preview
+# depend printcolormanager
+# depend printfilelist
 DEPENDS+=	tex-printlen-[0-9]*:../../print/tex-printlen
+# depend problib
 DEPENDS+=	tex-probsoln-[0-9]*:../../print/tex-probsoln
 # depend profmaquette
 DEPENDS+=	tex-program-[0-9]*:../../print/tex-program
@@ -1265,6 +1325,7 @@ DEPENDS+=	tex-realscripts-[0-9]*:../../print/tex-realscripts
 DEPENDS+=	tex-regexpatch-[0-9]*:../../print/tex-regexpatch
 # depend register
 # depend regstats
+# depend relatese
 # depend relenc
 DEPENDS+=	tex-relsize-[0-9]*:../../print/tex-relsize
 # depend repeatindex
@@ -1273,6 +1334,7 @@ DEPENDS+=	tex-relsize-[0-9]*:../../print/tex-relsize
 # depend resmes
 # depend responsive
 # depend returntogrid
+# depend revbadge
 # depend rgltxdoc
 # depend rjlparshap
 # depend rlepsf
@@ -1309,12 +1371,15 @@ DEPENDS+=	tex-scalerel-[0-9]*:../../print/tex-scalerel
 # depend schooldocs
 # depend scontents
 # depend scrambledenvs
+# depend scrdate
 # depend scrhack
 # depend scrlayer-fancyhdr
 # depend scrlttr2copy
+# depend scrtime
 # depend scrwfile
 # depend sdaps
 # depend sdrt
+# depend seasonalletters
 DEPENDS+=	tex-secdot-[0-9]*:../../print/tex-secdot
 # depend secnum
 # depend secretx
@@ -1374,8 +1439,10 @@ DEPENDS+=	tex-silence-[0-9]*:../../print/tex-silence
 # depend slixte
 # depend smalltableof
 # depend smart-eqn
+# depend smartnotes
 # depend smartref
 # depend smartunits
+# depend smileghost
 DEPENDS+=	tex-snapshot-[0-9]*:../../print/tex-snapshot
 # depend snaptodo
 # depend snotez
@@ -1400,6 +1467,7 @@ DEPENDS+=	tex-stackengine-[0-9]*:../../print/tex-stackengine
 DEPENDS+=	tex-standalone-[0-9]*:../../print/tex-standalone
 # depend standardsectioning
 # depend starray
+# depend statusstamp
 DEPENDS+=	tex-stdclsdv-[0-9]*:../../print/tex-stdclsdv
 # depend stdpage
 # depend stealcaps
@@ -1413,6 +1481,7 @@ DEPENDS+=	tex-sttools-[0-9]*:../../print/tex-sttools
 # depend studenthandouts
 # depend styledcmd
 # depend styleitems
+# depend subcaptionlite
 # depend subdepth
 DEPENDS+=	tex-subdocs-[0-9]*:../../print/tex-subdocs
 # depend subeqn
@@ -1453,15 +1522,20 @@ DEPENDS+=	tex-tabu-[0-9]*:../../print/tex-tabu
 # depend tabularborder
 # depend tabularcalc
 # depend tabularew
+# depend tabularht
 DEPENDS+=	tex-tabularray-[0-9]*:../../print/tex-tabularray
 DEPENDS+=	tex-tabulary-[0-9]*:../../print/tex-tabulary
 # depend tagging
 # depend tagpair
 # depend talk
+# depend talkpal
 # depend tamefloats
 # depend tangocolors
 # depend tasks
+# depend tblnotes
 # depend tblr-extras
+# depend tcbnestbreak
+# depend tcbpagefootnote
 # depend tcldoc
 DEPENDS+=	tex-tcolorbox-[0-9]*:../../print/tex-tcolorbox
 # depend tdclock
@@ -1477,6 +1551,7 @@ DEPENDS+=	tex-testhyphens-[0-9]*:../../print/tex-testhyphens
 # depend testidx
 # depend tex-label
 # depend tex-locale
+# depend texecole
 # depend texlogos
 DEPENDS+=	tex-texmate-[0-9]*:../../print/tex-texmate
 # depend texments
@@ -1484,6 +1559,7 @@ DEPENDS+=	tex-texpower-[0-9]*:../../print/tex-texpower
 # depend texshade
 # depend texsurgery
 # depend textcsc
+# depend textdate
 DEPENDS+=	tex-textfit-[0-9]*:../../print/tex-textfit
 DEPENDS+=	tex-textmerg-[0-9]*:../../print/tex-textmerg
 DEPENDS+=	tex-textpos-[0-9]*:../../print/tex-textpos
@@ -1525,6 +1601,7 @@ DEPENDS+=	tex-todonotes-[0-9]*:../../print/tex-todonotes
 DEPENDS+=	tex-totpages-[0-9]*:../../print/tex-totpages
 # depend traffic-light-protocol
 # depend tramlines
+# depend transcript
 DEPENDS+=	tex-translations-[0-9]*:../../print/tex-translations
 DEPENDS+=	tex-transparent-[0-9]*:../../print/tex-transparent
 # depend treesvr
@@ -1553,6 +1630,7 @@ DEPENDS+=	tex-ucs-[0-9]*:../../print/tex-ucs
 # depend underlin
 # depend underoverlap
 DEPENDS+=	tex-undolabl-[0-9]*:../../print/tex-undolabl
+# depend unhook
 # depend uni-titlepage
 # depend unicode-math-input
 # depend unicodefonttable
@@ -1566,6 +1644,7 @@ DEPENDS+=	tex-units-[0-9]*:../../print/tex-units
 DEPENDS+=	tex-upquote-[0-9]*:../../print/tex-upquote
 # depend uri
 # depend useclass
+# depend user-persona
 # depend ushort
 # depend uspace
 # depend utf8add
@@ -1573,6 +1652,7 @@ DEPENDS+=	tex-upquote-[0-9]*:../../print/tex-upquote
 # depend variablelm
 # depend varindex
 # depend varsfromjobname
+# depend varvar
 DEPENDS+=	tex-varwidth-[0-9]*:../../print/tex-varwidth
 # depend vcell
 # depend vdmlisting
@@ -1607,10 +1687,12 @@ DEPENDS+=	tex-was-[0-9]*:../../print/tex-was
 # depend widows-and-orphans
 # depend williams
 # depend willowtreebook
+# depend wiseref
 # depend withargs
 # depend wordcount
 # depend wordlike
 # depend worksheet
+# depend wrapblock
 DEPENDS+=	tex-wrapfig-[0-9]*:../../print/tex-wrapfig
 # depend wrapfig2
 # depend wrapstuff
@@ -1619,6 +1701,7 @@ DEPENDS+=	tex-wrapfig-[0-9]*:../../print/tex-wrapfig
 DEPENDS+=	tex-xargs-[0-9]*:../../print/tex-xargs
 # depend xassoccnt
 # depend xbmks
+# depend xcm-unicode
 # depend xcntperchap
 # depend xcolor-material
 # depend xcolor-solarized
@@ -1627,6 +1710,7 @@ DEPENDS+=	tex-xcomment-[0-9]*:../../print/tex-xcomment
 # depend xcpdftips
 # depend xdoc
 # depend xellipsis
+# depend xeroemoji
 # depend xfakebold
 DEPENDS+=	tex-xfor-[0-9]*:../../print/tex-xfor
 # depend xhfill
@@ -1636,12 +1720,12 @@ DEPENDS+=	tex-xint-[0-9]*:../../math/tex-xint
 DEPENDS+=	tex-xint-regression-[0-9]*:../../math/tex-xint-regression
 # depend xkcdcolors
 # depend xkeymask
+# depend xlistings
 # depend xltabular
 # depend xmeaning
 # depend xmpincl
 # depend xnewcommand
 # depend xoptarg
-DEPENDS+=	tex-xpatch-[0-9]*:../../print/tex-xpatch
 # depend xpeek
 # depend xpeekahead
 # depend xprintlen
