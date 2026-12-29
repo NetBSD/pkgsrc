@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9497 2026/12/29 16:11:14 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9498 2026/12/29 16:12:05 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13955,3 +13955,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-uuid-types to 1.0.6.1 [pho 2026-12-29]
 	Updated math/hs-integer-logarithms to 1.0.5 [pho 2026-12-29]
 	Updated math/hs-scientific to 0.3.10.0 [pho 2026-12-29]
+	Updated devel/hs-th-compat to 0.1.7 [pho 2026-12-29]
