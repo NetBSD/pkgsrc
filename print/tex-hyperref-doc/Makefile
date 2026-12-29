@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.26 2026/03/29 11:00:49 markd Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/29 20:50:05 markd Exp $
 
 DISTNAME=	hyperref.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-7.01p
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME:S/./-/}-7.01u
+TEXLIVE_REV=	81394
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/hyperref

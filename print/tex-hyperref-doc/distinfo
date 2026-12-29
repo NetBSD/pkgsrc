@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.27 2026/03/29 11:00:49 markd Exp $
+$NetBSD: distinfo,v 1.28 2026/12/29 20:50:05 markd Exp $
 
-BLAKE2s (hyperref.doc.r77682.tar.xz) = a243db7dfde1545138b841651a6d6e72ca435018171d802938b51ac8237082a6
-SHA512 (hyperref.doc.r77682.tar.xz) = 43f81867d9e53252df5fee140642e5ca4bcd7e6251cc6387e4541804db03113d04ea5e52966df281f284d7ec7066ac6b48a495567483825056526b600e13de81
-Size (hyperref.doc.r77682.tar.xz) = 3524976 bytes
+BLAKE2s (hyperref.doc.r81394.tar.xz) = 3b206559484c195404e4e56c570c0741ea2eebf8403666cbf55f727e9350d1c1
+SHA512 (hyperref.doc.r81394.tar.xz) = a6a59780fe3a8ad46343617707c59183ee4b2a1005e0e426a72a3b409ad4f702acdf376c9cbaec9c957a9e4f8c93ba6acffc74072404826ace2d22ac48515a5b
+Size (hyperref.doc.r81394.tar.xz) = 3289172 bytes

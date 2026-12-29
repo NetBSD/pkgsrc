@@ -1,5 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2023/06/11 06:42:07 markd Exp $
-share/texmf-dist/tex/latex/hyperref/backref.sty
+@comment $NetBSD: PLIST,v 1.10 2026/12/29 20:50:05 markd Exp $
 share/texmf-dist/tex/latex/hyperref/hdvipdfm.def
 share/texmf-dist/tex/latex/hyperref/hdvips.def
 share/texmf-dist/tex/latex/hyperref/hdvipson.def
@@ -17,7 +16,6 @@ share/texmf-dist/tex/latex/hyperref/hyperref-patches.sty
 share/texmf-dist/tex/latex/hyperref/hyperref.sty
 share/texmf-dist/tex/latex/hyperref/hypertex.def
 share/texmf-dist/tex/latex/hyperref/minitoc-hyper.sty
-share/texmf-dist/tex/latex/hyperref/nameref.sty
 share/texmf-dist/tex/latex/hyperref/nohyperref.sty
 share/texmf-dist/tex/latex/hyperref/ntheorem-hyper.sty
 share/texmf-dist/tex/latex/hyperref/pd1enc.def

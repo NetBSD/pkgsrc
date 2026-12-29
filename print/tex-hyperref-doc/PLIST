@@ -1,7 +1,6 @@
-@comment $NetBSD: PLIST,v 1.11 2025/05/10 00:33:04 markd Exp $
+@comment $NetBSD: PLIST,v 1.12 2026/12/29 20:50:05 markd Exp $
 share/texmf-dist/doc/latex/hyperref/ChangeLog.txt
 share/texmf-dist/doc/latex/hyperref/README.md
-share/texmf-dist/doc/latex/hyperref/backref.pdf
 share/texmf-dist/doc/latex/hyperref/hyperref-doc.css
 share/texmf-dist/doc/latex/hyperref/hyperref-doc.html
 share/texmf-dist/doc/latex/hyperref/hyperref-doc.pdf
@@ -18,7 +17,6 @@ share/texmf-dist/doc/latex/hyperref/hyperref-linktarget.pdf
 share/texmf-dist/doc/latex/hyperref/hyperref-patches.pdf
 share/texmf-dist/doc/latex/hyperref/hyperref.pdf
 share/texmf-dist/doc/latex/hyperref/manifest.txt
-share/texmf-dist/doc/latex/hyperref/nameref.pdf
 share/texmf-dist/doc/latex/hyperref/paper.pdf
 share/texmf-dist/doc/latex/hyperref/slides.pdf
 share/texmf-dist/doc/latex/hyperref/xr-hyper.pdf
