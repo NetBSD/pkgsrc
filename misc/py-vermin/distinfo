@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/11/25 10:29:44 adam Exp $
+$NetBSD: distinfo,v 1.2 2026/12/29 12:06:37 adam Exp $
 
-BLAKE2s (vermin-1.9.2.tar.gz) = c758f06921a8cac900771d6677739fceedbf12a6dca6175db935d3952dfc0801
-SHA512 (vermin-1.9.2.tar.gz) = 94aec0742b7333a1366216f9529c1a408ed61dd76a7d8de41983f98db7c790d5c3aa03444939aaa2c31c985877f3f17fc8d3965a812d30bd83d4a77ac4baef7d
-Size (vermin-1.9.2.tar.gz) = 223209 bytes
+BLAKE2s (vermin-1.9.3.tar.gz) = 81d22845c3afe2a2f4a2241fd43fe368fe312e5bbb71875ad9f5a4d65d848529
+SHA512 (vermin-1.9.3.tar.gz) = 6f9f7a02693c6b4b361d393e0132eaac95d6319d4fda9d866250e405867e3ced1406feb1c9d8bc4f62df20b50e4b80d7c0d6bb6a2d464a9faa22e80970444df7
+Size (vermin-1.9.3.tar.gz) = 227815 bytes

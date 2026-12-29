@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.1 2026/11/25 10:29:44 adam Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/29 12:06:37 adam Exp $
 
-DISTNAME=	vermin-1.9.2
+DISTNAME=	vermin-1.9.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	misc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=v/vermin/}
