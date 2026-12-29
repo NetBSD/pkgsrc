@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 11:13:31 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/29 05:24:57 markd Exp $
 
-BLAKE2s (tex-hanging-15878/hanging.doc.tar.xz) = dbac890aa465e6b4e4c197d9785bd60d44925332b924669f0d968386cfd5849d
-SHA512 (tex-hanging-15878/hanging.doc.tar.xz) = ca214d4f9a618277c2f4e0e97a309d0d33f00181f8aac84fea9979a11f97f5e768d3af8f12dde5cc187e89427389e97fba07d07646e8886c151a4121a9bb99c7
-Size (tex-hanging-15878/hanging.doc.tar.xz) = 145540 bytes
+BLAKE2s (hanging.doc.r81066.tar.xz) = e7f8a0f5afd23987cb3b4dd0af142da30c6074b68604cfbaf82e271b0856a0a5
+SHA512 (hanging.doc.r81066.tar.xz) = 0a6518bbe5bcf891ae52238e85be7cdde89e101aa66fbc8c85d9a1743f0f3a485a2a622dd28c6d8df74f78fe3f6ad907865b7aebd569408dc334102480f78e79
+Size (hanging.doc.r81066.tar.xz) = 231180 bytes
