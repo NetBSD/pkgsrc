@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2024/02/03 03:00:57 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/29 21:29:51 markd Exp $
 
-BLAKE2s (bookmark.doc.r69084.tar.xz) = e69b62422eb27e25efb729876ed33bc385b2d5a00082acad30dc015092f20951
-SHA512 (bookmark.doc.r69084.tar.xz) = 1c6a24efbee2e8734955b40b9908a8f5af95d6d4b8aa330c72ae7dde5c9fa374af6bbe7651f46c87bdc11f69a38b5d81d03152eb10d0eddc334b87276fddf252
-Size (bookmark.doc.r69084.tar.xz) = 475876 bytes
+BLAKE2s (bookmark.doc.r80800.tar.xz) = 29324d5ecf85a01ea8f58ef14aff35c8c7c3e58b027d6ec0ec2a5ad0e0fda9f2
+SHA512 (bookmark.doc.r80800.tar.xz) = b4737fe05299a31792e683e62f3d9b6743b05e29fbcd1dfb9322eded8c888fbc4cfda20663e28c1428e24067f318af4b5d927156c4a9110bff944d2cc6b87ceb
+Size (bookmark.doc.r80800.tar.xz) = 626404 bytes

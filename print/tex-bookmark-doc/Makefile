@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.3 2024/02/03 03:00:57 markd Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/29 21:29:51 markd Exp $
 
 DISTNAME=	bookmark.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.31
-TEXLIVE_REV=	69084
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.33
+TEXLIVE_REV=	80800
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/bookmark
