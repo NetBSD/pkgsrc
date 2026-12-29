@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.354 2026/11/26 06:35:27 adam Exp $
+$NetBSD: distinfo,v 1.354.2.1 2026/12/29 00:06:05 maya Exp $
 
-BLAKE2s (glib-2.90.2.tar.xz) = 2ad5798c24c64777bd1e1bc70052dd6e72fa24f4d73f05b6b9dfb34f6cc98ed8
-SHA512 (glib-2.90.2.tar.xz) = a696dff41555d67fba4dd9f9105253886394852b2f4f654e016da87d3c0986592c6994dee3ba6c788c73769814dc5a22fec507145d54612298215144f3397dbf
-Size (glib-2.90.2.tar.xz) = 5880164 bytes
+BLAKE2s (glib-2.90.3.tar.xz) = eb6e85fe626de5e267b9f820b7a9907f24ba3d8d7d1154087f2ceb6f443ed901
+SHA512 (glib-2.90.3.tar.xz) = 8914f78f21b9e3b2114713de60d5d13bc5fbe04b99b4c19a46bf0d9bf76757da42f4cb453a4a252b0e4eb86bb0f2646b9a32a8ef57466a13610df67abe33b5c5
+Size (glib-2.90.3.tar.xz) = 5874344 bytes
 SHA1 (patch-gio_gcredentialsprivate.h) = f719ae41a9eb1d2f04d866b246fa5176543f2df9
 SHA1 (patch-gio_gdbus-2.0_codegen_meson.build) = 9bd0befe0dd547f6f2d818e52bee14e31a017ac7
 SHA1 (patch-gio_glib-compile-schemas.c) = 4fc8e8ba62bef01762007ebf21569053374808d0
