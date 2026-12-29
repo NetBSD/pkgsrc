@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/01/30 04:23:20 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/29 16:01:41 pho Exp $
 
-BLAKE2s (semialign-1.3.1.tar.gz) = 7ff106ce83e4d1a0cd7a58c845b644aea368cadfd485bd50c1506216a57ad3e6
-SHA512 (semialign-1.3.1.tar.gz) = 049100871cf65d36f9b0f3746cf7375ad7e0a32070df50a977eae3243795b5641b40c0e48d33d531104e8c6647fca83172725d3562de23f2e33f8a21ed9f66c8
-Size (semialign-1.3.1.tar.gz) = 10117 bytes
+BLAKE2s (semialign-1.4.tar.gz) = 893b026f1b9028059977ade1df3c2bc1e2659fc2328444ec0581a1d89f57325c
+SHA512 (semialign-1.4.tar.gz) = cb19e324268d163da5a5bd17e9dfae89265919d30944a0df1e28855412104f256cddeacbb2e76818d06da60e07a08bc5635aae4171e7386aad3d8d099db6966d
+Size (semialign-1.4.tar.gz) = 10752 bytes
