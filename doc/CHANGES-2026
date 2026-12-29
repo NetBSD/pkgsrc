@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9479 2026/12/29 15:20:00 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9480 2026/12/29 15:24:22 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13937,3 +13937,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-bitvec to 1.1.6.0 [pho 2026-12-29]
 	Updated devel/hs-vector-algorithms to 0.9.1.2 [pho 2026-12-29]
 	Updated devel/hs-conduit to 1.3.6.1 [pho 2026-12-29]
+	Updated devel/hs-OneTuple to 0.4.3 [pho 2026-12-29]
