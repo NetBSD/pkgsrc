@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2025/01/29 17:00:33 pho Exp $
+$NetBSD: distinfo,v 1.14 2026/12/29 11:56:11 pho Exp $
 
-BLAKE2s (ansi-terminal-1.1.2.tar.gz) = 05741d87416e4c02ec50c8109ed879f0ae1d7e7b7563e63d1e3e69ec69d54f67
-SHA512 (ansi-terminal-1.1.2.tar.gz) = d9071659b6a62b3cf2255669bf98a28609fff56fff740dc8c755107c7d22a0f3a6e62a5d1160954941a247a08a2cfdf5e45788a2c12c41877d66ea70026eb90e
-Size (ansi-terminal-1.1.2.tar.gz) = 36259 bytes
+BLAKE2s (ansi-terminal-1.1.5.tar.gz) = 422b54dd2275f727b1210980f53653dde81d9e6189f07ba7f5403b2c01e1db12
+SHA512 (ansi-terminal-1.1.5.tar.gz) = d9eb833fc5e876dd0dc07aef47cacb4c05d1847ddc36fc01881c0370aa7efdb9d973de7963b77faec8979faafa403a9cc2c10298a23f46d4b9eca4d08098e3c9
+Size (ansi-terminal-1.1.5.tar.gz) = 33344 bytes

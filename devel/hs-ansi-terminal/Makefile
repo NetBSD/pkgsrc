@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.23 2026/11/13 14:38:46 pho Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/29 11:56:11 pho Exp $
 
-DISTNAME=	ansi-terminal-1.1.2
-PKGREVISION=	4
+DISTNAME=	ansi-terminal-1.1.5
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org

@@ -1,10 +1,7 @@
-@comment $NetBSD: PLIST,v 1.8 2025/01/29 17:00:33 pho Exp $
+@comment $NetBSD: PLIST,v 1.9 2026/12/29 11:56:11 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI.p_hi
-${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Codes.dyn_hi
-lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Codes.hi
-${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Codes.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Internal.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Internal.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Internal.p_hi
@@ -14,7 +11,6 @@ ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/ansi-terminal-${PKGVERSION}/${HS_VERSION}/package-description
 lib/ansi-terminal-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/ansi-terminal-${PKGVERSION}/LICENSE
-${PLIST.doc}share/doc/${HS_PLATFORM}/ansi-terminal-${PKGVERSION}/html/System-Console-ANSI-Codes.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ansi-terminal-${PKGVERSION}/html/System-Console-ANSI.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ansi-terminal-${PKGVERSION}/html/ansi-terminal.haddock
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ansi-terminal-${PKGVERSION}/html/doc-index-All.html
