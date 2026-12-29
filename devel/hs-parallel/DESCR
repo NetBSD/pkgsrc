@@ -1,1 +1,10 @@
-This package provides a library for parallel programming in Haskell.
+This package provides a library for parallel programming.
+
+For documentation, start from the Control.Parallel.Strategies module below.
+
+For more tutorial documentation, see the book Parallel and Concurrent
+Programming in Haskell (https://simonmar.github.io/pages/pcph.html).
+
+To understand the principles behind the library, see Seq no more: Better
+Strategies for Parallel Haskell
+(https://simonmar.github.io/bib/papers/strategies.pdf).

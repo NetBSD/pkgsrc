@@ -1,17 +1,13 @@
-# $NetBSD: Makefile,v 1.13 2026/11/13 14:39:10 pho Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/29 18:20:34 pho Exp $
 
-DISTNAME=	parallel-3.2.2.0
-PKGREVISION=	9
+DISTNAME=	parallel-3.3.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Parallel programming library
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base \
-	containers	\
-	deepseq
+HASKELL_UNRESTRICT_DEPENDENCIES+=	base
 
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"

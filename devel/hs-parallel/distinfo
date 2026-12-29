@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2023/01/24 17:22:04 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/29 18:20:34 pho Exp $
 
-BLAKE2s (parallel-3.2.2.0.tar.gz) = 107ac84d6a18f5de87a2c6afc1920130cf3472cb20327c10bb190c345ef2687b
-SHA512 (parallel-3.2.2.0.tar.gz) = ca1fe3fc5f9478dd52b42243d1191a2327c22946eb11d2d3426b9da2d833a61f182c20af9d15f7ceda6b58a28ee03de8837b6ca5bdd34e7306894db97f37f7bc
-Size (parallel-3.2.2.0.tar.gz) = 14681 bytes
+BLAKE2s (parallel-3.3.0.0.tar.gz) = c3520588e9adc748150260eaf6c0058e2fde2ad72bd3923f087ea7bab58fe2a1
+SHA512 (parallel-3.3.0.0.tar.gz) = 61ef3341c5f213f3998b31759815960b30f171802c8c4c210d6a8798badbd1d08620f5da045e2d2ed702a13eb0adaa0f8f187f0258079810611d3d6d868501fe
+Size (parallel-3.3.0.0.tar.gz) = 15309 bytes
