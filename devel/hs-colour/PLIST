@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/04/28 20:36:03 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/29 11:12:59 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour.p_hi
@@ -23,6 +23,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/Matrix.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/Names.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/Names.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/Names.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/Ok.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/Ok.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/Ok.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/RGB.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/RGB.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Colour/RGB.p_hi
@@ -52,6 +55,7 @@ share/doc/${HS_PLATFORM}/colour-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/colour-${PKGVERSION}/html/Data-Colour-CIE-Illuminant.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/colour-${PKGVERSION}/html/Data-Colour-CIE.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/colour-${PKGVERSION}/html/Data-Colour-Names.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/colour-${PKGVERSION}/html/Data-Colour-Ok.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/colour-${PKGVERSION}/html/Data-Colour-RGBSpace-HSL.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/colour-${PKGVERSION}/html/Data-Colour-RGBSpace-HSV.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/colour-${PKGVERSION}/html/Data-Colour-RGBSpace.html

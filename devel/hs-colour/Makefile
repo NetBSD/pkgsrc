@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/11/13 14:38:52 pho Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/29 11:12:59 pho Exp $
 
-DISTNAME=	colour-2.3.6
-PKGREVISION=	10
+DISTNAME=	colour-2.3.7
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org

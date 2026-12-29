@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2022/02/11 09:36:53 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/29 11:12:59 pho Exp $
 
-BLAKE2s (colour-2.3.6.tar.gz) = 77e3ccdb5101b5bfafe6b5ce26a2e83708ce6db34df26d83563a12e2f0f136a6
-SHA512 (colour-2.3.6.tar.gz) = 82f7d92e46f7235706832be9d3a981bc09f729ef4e7f891dae85bf808f342e498aa152bc106f9c011ab0e79e5cc2d57067de596d774ad5010e9845df521ed275
-Size (colour-2.3.6.tar.gz) = 20675 bytes
+BLAKE2s (colour-2.3.7.tar.gz) = a902d36a75e65862ba558a372aab5930882eed965c3087bdf3bbf9592214caff
+SHA512 (colour-2.3.7.tar.gz) = 97b3ed3239699a77b2f7aeea5d408ca2433dc6e672715f8896d12ac47fee1fdd5e0cf37ab747247f0bbb47e3c37768eaff9971974d0de82988c4c6692861e4ed
+Size (colour-2.3.7.tar.gz) = 22506 bytes
