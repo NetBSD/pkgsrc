@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/01/29 19:17:28 pho Exp $
+$NetBSD: distinfo,v 1.9 2026/12/29 15:43:27 pho Exp $
 
-BLAKE2s (base-orphans-0.9.3.tar.gz) = 9610c6521942762b298b21d881afb823995e85b0149a31d9de63cff95895f915
-SHA512 (base-orphans-0.9.3.tar.gz) = cdafbf6734234d18c1a81852691172ea3e274e5c3c3a27a22a21bbfd3e0a16a3b57099f5a80371e5103f407622575bebbfbba351292dfafd4ced939e557bc75e
-Size (base-orphans-0.9.3.tar.gz) = 19923 bytes
+BLAKE2s (base-orphans-0.9.4.tar.gz) = 783328e9df3aa3721d4547de2083b20a7406d550a18aa403924359682de5949d
+SHA512 (base-orphans-0.9.4.tar.gz) = 32af9cf55fd126621bea6d704ab4be8b6b09625e3b47e9e669bdc6fbe968390927e5d32926a72dee66d7e99c546f9795b873fd866af7ad6fa648e1947088ec97
+Size (base-orphans-0.9.4.tar.gz) = 19999 bytes

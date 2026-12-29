@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/11/13 14:38:48 pho Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/29 15:43:27 pho Exp $
 
-DISTNAME=	base-orphans-0.9.3
-PKGREVISION=	4
+DISTNAME=	base-orphans-0.9.4
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
