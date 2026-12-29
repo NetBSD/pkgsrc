@@ -1,0 +1,5 @@
+LuaMML is an experimental package to automatically generate a
+MathML representation of mathematical expressions written in
+LuaLaTeX documents. These MathML representations can be used
+for improving accessibility or to ease conversion into new
+output formats like HTML.

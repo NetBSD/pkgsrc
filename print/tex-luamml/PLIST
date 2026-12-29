@@ -1,0 +1,20 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/29 20:42:32 markd Exp $
+share/texmf-dist/tex/lualatex/luamml/luamml-amsmath.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-array.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-convert.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-data-combining.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-data-stretchy.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-flattened-mathgroup.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-legacy-mappings.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-lr.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-mathflatten.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-patches-amsmath.sty
+share/texmf-dist/tex/lualatex/luamml/luamml-patches-kernel.sty
+share/texmf-dist/tex/lualatex/luamml/luamml-pdf-escape.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-pdf.sty
+share/texmf-dist/tex/lualatex/luamml/luamml-structelemwriter.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-table.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-tex-annotate.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-tex.lua
+share/texmf-dist/tex/lualatex/luamml/luamml-xmlwriter.lua
+share/texmf-dist/tex/lualatex/luamml/luamml.sty

@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/29 20:42:32 markd Exp $
+
+BLAKE2s (luamml.r80875.tar.xz) = b097c61951275d6c56c23b997fdf0d4dea9511c68095ea59ebe4724b6d53a424
+SHA512 (luamml.r80875.tar.xz) = fd8778d41be583e21c34906f5e4defdaddbedeae947b7c12b0bae3e5ad9220e095015f29cb66b34f8c971967c81a8e4a302a00b5255caa8e77a866578cba0cac
+Size (luamml.r80875.tar.xz) = 25728 bytes
