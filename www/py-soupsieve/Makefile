@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.33 2026/12/14 13:04:08 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/29 18:13:06 adam Exp $
 
-DISTNAME=	soupsieve-4.1.5
+DISTNAME=	soupsieve-4.1.6
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	www python
 MASTER_SITES=	${MASTER_SITE_PYPI:=s/soupsieve/}
