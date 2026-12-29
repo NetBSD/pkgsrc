@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2024/05/02 11:21:59 pho Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/29 18:33:20 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Autocorrelation.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Autocorrelation.hi
@@ -114,6 +114,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Sample/Normalize.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Sample/Powers.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Sample/Powers.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Sample/Powers.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/Bartlett.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/Bartlett.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/Bartlett.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/ChiSquared.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/ChiSquared.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/ChiSquared.p_hi
@@ -126,6 +129,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/KolmogorovSmirnov.p_
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/KruskalWallis.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/KruskalWallis.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/KruskalWallis.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/Levene.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/Levene.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/Levene.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/MannWhitneyU.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/MannWhitneyU.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Statistics/Test/MannWhitneyU.p_hi
@@ -188,15 +194,18 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Sa
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Sample-Normalize.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Sample-Powers.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Sample.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Test-Bartlett.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Test-ChiSquared.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Test-KolmogorovSmirnov.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Test-KruskalWallis.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Test-Levene.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Test-MannWhitneyU.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Test-StudentT.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Test-Types.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Test-WilcoxonT.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Transform.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/Statistics-Types.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/changelog.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/doc-index-A.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/doc-index-All.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/statistics-${PKGVERSION}/html/doc-index-B.html

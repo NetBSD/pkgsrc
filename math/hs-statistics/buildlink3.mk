@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.8 2026/11/13 14:39:36 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.9 2026/12/29 18:33:20 pho Exp $
 
 BUILDLINK_TREE+=	hs-statistics
 
 .if !defined(HS_STATISTICS_BUILDLINK3_MK)
 HS_STATISTICS_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-statistics+=	hs-statistics>=0.16.3
-BUILDLINK_ABI_DEPENDS.hs-statistics+=	hs-statistics>=0.16.3.0nb4
+BUILDLINK_API_DEPENDS.hs-statistics+=	hs-statistics>=0.16.5
+BUILDLINK_ABI_DEPENDS.hs-statistics+=	hs-statistics>=0.16.5.0
 BUILDLINK_PKGSRCDIR.hs-statistics?=	../../math/hs-statistics
 
 .include "../../converters/hs-aeson/buildlink3.mk"
