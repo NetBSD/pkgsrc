@@ -1,4 +1,7 @@
-@comment $NetBSD: PLIST,v 1.2 2024/04/28 20:37:47 pho Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/29 11:51:24 pho Exp $
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Codes.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Codes.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Codes.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Types.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Types.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/System/Console/ANSI/Types.p_hi
@@ -8,6 +11,7 @@ ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/ansi-terminal-types-${PKGVERSION}/${HS_VERSION}/package-description
 lib/ansi-terminal-types-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/ansi-terminal-types-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/ansi-terminal-types-${PKGVERSION}/html/System-Console-ANSI-Codes.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ansi-terminal-types-${PKGVERSION}/html/System-Console-ANSI-Types.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ansi-terminal-types-${PKGVERSION}/html/ansi-terminal-types.haddock
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ansi-terminal-types-${PKGVERSION}/html/doc-index.html

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/11/13 14:38:46 pho Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/29 11:51:24 pho Exp $
 
-DISTNAME=	ansi-terminal-types-1.1
-PKGREVISION=	5
+DISTNAME=	ansi-terminal-types-1.1.3
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
