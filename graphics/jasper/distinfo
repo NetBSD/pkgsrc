@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.62 2026/03/09 16:37:33 wiz Exp $
+$NetBSD: distinfo,v 1.63 2026/12/29 12:22:02 adam Exp $
 
-BLAKE2s (jasper-4.2.9.tar.gz) = 0b2b191a57dbb1e60740c53f14ebbc96d273c951ab4613047746348052088b70
-SHA512 (jasper-4.2.9.tar.gz) = 0ea07a187a28df45abe067c765b5ce5e96f8ed8d26ab243e18bf711ce861db24e5cb4fb416e641b6d6fd3d2f717ec46f3b7d0e47e5db9a8eff4ad0820c6d94b3
-Size (jasper-4.2.9.tar.gz) = 2127186 bytes
+BLAKE2s (jasper-4.3.0.tar.gz) = dbf4286b0e748035df10cb43313b26377006fde0dec0adc73d137c8842456e91
+SHA512 (jasper-4.3.0.tar.gz) = 694bb200e0ac259e28f734190011fe3c33c5f3fec4ea5c3d062455fabc1b8745211ba2a5d6d242cfbbbcfd1418e9c6d908f386baa1e9dfcbb54701f066f3999e
+Size (jasper-4.3.0.tar.gz) = 2158400 bytes
 SHA1 (patch-CMakeLists.txt) = f60e98b33f6e36903fe589d3ae04b8b2b61230de
 SHA1 (patch-src_libjasper_pnm_pnm__enc.c) = a2d5d53cd28f653f9e6e302f76c187fba50b1ce2

@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.15 2023/04/11 05:43:24 adam Exp $
+@comment $NetBSD: PLIST,v 1.16 2026/12/29 12:22:02 adam Exp $
 bin/imgcmp
 bin/imginfo
 bin/jasper
@@ -27,8 +27,8 @@ include/jasper/jas_types.h
 include/jasper/jas_version.h
 include/jasper/jasper.h
 lib/libjasper.so
-lib/libjasper.so.7
-lib/libjasper.so.7.0.0
+lib/libjasper.so.8
+lib/libjasper.so.8.0.0
 lib/pkgconfig/jasper.pc
 man/man1/imgcmp.1
 man/man1/imginfo.1
