@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9514 2026/12/29 18:29:38 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9515 2026/12/29 18:33:29 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13977,3 +13977,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated databases/py-psycopg to 3.3.11 [adam 2026-12-29]
 	Updated textproc/py-bracex to 3.4 [adam 2026-12-29]
 	Updated textproc/py-wcmatch to 13.0.2 [adam 2026-12-29]
+	Updated math/hs-statistics to 0.16.5.0 [pho 2026-12-29]
