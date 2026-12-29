@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/11/13 14:38:48 pho Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/29 17:05:06 pho Exp $
 
-DISTNAME=	base-compat-0.14.1
-PKGREVISION=	4
+DISTNAME=	base-compat-0.15.0
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
