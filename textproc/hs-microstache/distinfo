@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2025/01/30 06:49:15 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/29 18:59:05 pho Exp $
 
-BLAKE2s (microstache-1.0.3.tar.gz) = 866478cf555cb6cad4d05224a0b1327755399cd26d4200335ed2c1e78831b2cb
-SHA512 (microstache-1.0.3.tar.gz) = a1497e9c297ab5a5da86a9d01e76d268bf854419749c1ca47f21b03114b5f5851d4470c2073cc38aeaaf5f6d7853178d2a0e8427c332fe8108fdf6679d5f47c5
-Size (microstache-1.0.3.tar.gz) = 22197 bytes
+BLAKE2s (microstache-1.0.3.1.tar.gz) = c55120ac3279dc313cd50792aa182dfc03d41d89eb495dd8bb63d787450b5761
+SHA512 (microstache-1.0.3.1.tar.gz) = 7f78ac20323695edca39d5706289926a4a552c2276e9292d4fa12940adb7e8dfc5fdb9e89248cdc5410fc046bf264abd75edd2d1d2d029dbd311f00ddb01a9a3
+Size (microstache-1.0.3.1.tar.gz) = 22189 bytes
