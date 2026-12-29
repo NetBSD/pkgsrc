@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.23 2022/03/07 07:28:45 nia Exp $
+$NetBSD: distinfo,v 1.24 2026/12/29 20:38:59 drixter Exp $
 
-BLAKE2s (eggdrop-1.9.2.tar.gz) = 2c5a37d649f5550a68f2047ffb2fcf62a399901c200415b6fecae0bfca37127c
-SHA512 (eggdrop-1.9.2.tar.gz) = 67c8053a79ab5c4c418164e4e12f89a6e111b06b4e6dfdc69c52913b2f3b9a58b065a7601165112071c9ca2a778269aeb95c749a9da787c1932e6471a23146ce
-Size (eggdrop-1.9.2.tar.gz) = 2296300 bytes
-SHA1 (patch-Makefile.in) = c2c51e1a57889feab043fad4c4d17850fe11449e
+BLAKE2s (eggdrop-1.10.2.tar.gz) = b2cf59e3e7bb9864ff7cf6d55418d6ecb2b37940e926ff89aa3dd917a86fd2a7
+SHA512 (eggdrop-1.10.2.tar.gz) = b1294b60797a3605b15ad84f4b0e2fa9d39ccaebc366d52fb730f97b407d3d3474a90b621e8e3732a4ef278c03f577ae599cb4790fb1be530a34a0a4a7471da1
+Size (eggdrop-1.10.2.tar.gz) = 2317680 bytes
+SHA1 (patch-Makefile.in) = 1fa94d70091b29a465252c846fd6773af255ff75
 SHA1 (patch-src_eggdrop.h) = de7a4ee2f51a325542e22ebdf69cc75295b0b8de

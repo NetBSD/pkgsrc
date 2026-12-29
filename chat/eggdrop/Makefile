@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.45 2026/08/04 20:28:46 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/29 20:38:59 drixter Exp $
 
-DISTNAME=	eggdrop-1.9.2
-PKGREVISION=	1
+DISTNAME=	eggdrop-1.10.2
 CATEGORIES=	chat
 MASTER_SITES=	https://ftp.eggheads.org/pub/eggdrop/source/${PKGVERSION_NOREV:R}/
 
@@ -12,6 +11,8 @@ LICENSE=	gnu-gpl-v2
 
 GNU_CONFIGURE=	yes
 USE_TOOLS+=	pax
+
+CFLAGS.SunOS+=	-D_POSIX_PTHREAD_SEMANTICS
 
 .include "../../mk/bsd.prefs.mk"
 
