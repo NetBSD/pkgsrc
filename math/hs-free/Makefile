@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:39:33 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/29 21:35:13 pho Exp $
 
 DISTNAME=	free-5.2
 PKGREVISION=	6
@@ -8,10 +8,10 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Monads for free
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	containers		\
-	semigroupoids		\
-	template-haskell	\
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	containers \
+	semigroupoids \
+	template-haskell \
 	th-abstraction
 
 .include "../../math/hs-comonad/buildlink3.mk"
