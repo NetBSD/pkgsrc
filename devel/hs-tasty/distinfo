@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/01/29 17:12:11 pho Exp $
+$NetBSD: distinfo,v 1.9 2026/12/29 14:52:02 pho Exp $
 
-BLAKE2s (tasty-1.5.3.tar.gz) = 69d41a4dcfed4389cc39db1e5a4363540083e6fd39284dbd78f68f14ef00e44a
-SHA512 (tasty-1.5.3.tar.gz) = c551d3a9a1d73993931b8d710f7e4ce2ae8b3b90b85a0ec8ee87943f5309df1915901dee6f9a493e0428262c15c277a927893a574f630d0819be1511741a2b73
-Size (tasty-1.5.3.tar.gz) = 66548 bytes
+BLAKE2s (tasty-1.5.5.tar.gz) = f97548b2fcc4cd78cc9cad4d9ee488645f3f9d0d072becb1d7f361b912a8cb9b
+SHA512 (tasty-1.5.5.tar.gz) = 0c7bc92413dea9455def5d8ad99e405e524950bac9759a5c53c9d988c43e7dee5279e917fa4d0411923c535bcc18d4144b4ab757a4f7a62483279c14772cff8c
+Size (tasty-1.5.5.tar.gz) = 68698 bytes
