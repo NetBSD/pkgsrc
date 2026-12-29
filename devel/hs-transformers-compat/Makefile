@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.20 2026/11/13 14:39:22 pho Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/29 12:00:58 pho Exp $
 
-DISTNAME=	transformers-compat-0.7.2
-PKGREVISION=	9
+DISTNAME=	transformers-compat-0.8
 CATEGORIES=	devel
 
 MAINTAINER=	szptvlfn@NetBSD.org
