@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.12 2026/11/13 14:39:34 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.13 2026/12/29 21:42:40 pho Exp $
 
 BUILDLINK_TREE+=	hs-kan-extensions
 
 .if !defined(HS_KAN_EXTENSIONS_BUILDLINK3_MK)
 HS_KAN_EXTENSIONS_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-kan-extensions+=	hs-kan-extensions>=5.2.6
-BUILDLINK_ABI_DEPENDS.hs-kan-extensions+=	hs-kan-extensions>=5.2.6nb4
+BUILDLINK_API_DEPENDS.hs-kan-extensions+=	hs-kan-extensions>=5.2.8
+BUILDLINK_ABI_DEPENDS.hs-kan-extensions+=	hs-kan-extensions>=5.2.8
 BUILDLINK_PKGSRCDIR.hs-kan-extensions?=		../../math/hs-kan-extensions
 
 .include "../../math/hs-adjunctions/buildlink3.mk"
@@ -17,7 +17,6 @@ BUILDLINK_PKGSRCDIR.hs-kan-extensions?=		../../math/hs-kan-extensions
 .include "../../math/hs-invariant/buildlink3.mk"
 .include "../../math/hs-profunctors/buildlink3.mk"
 .include "../../math/hs-semigroupoids/buildlink3.mk"
-.include "../../devel/hs-tagged/buildlink3.mk"
 .endif	# HS_KAN_EXTENSIONS_BUILDLINK3_MK
 
 BUILDLINK_TREE+=	-hs-kan-extensions
