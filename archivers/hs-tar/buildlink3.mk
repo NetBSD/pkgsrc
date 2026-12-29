@@ -1,16 +1,15 @@
-# $NetBSD: buildlink3.mk,v 1.16 2026/11/13 14:38:39 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.17 2026/12/29 10:25:12 pho Exp $
 
 BUILDLINK_TREE+=	hs-tar
 
 .if !defined(HS_TAR_BUILDLINK3_MK)
 HS_TAR_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-tar+=	hs-tar>=0.6.4
-BUILDLINK_ABI_DEPENDS.hs-tar+=	hs-tar>=0.6.4.0nb5
+BUILDLINK_API_DEPENDS.hs-tar+=	hs-tar>=0.7.2
+BUILDLINK_ABI_DEPENDS.hs-tar+=	hs-tar>=0.7.2.0
 BUILDLINK_PKGSRCDIR.hs-tar?=	../../archivers/hs-tar
 
 .include "../../sysutils/hs-directory-ospath-streaming/buildlink3.mk"
-.include "../../devel/hs-file-io/buildlink3.mk"
 .endif	# HS_TAR_BUILDLINK3_MK
 
 BUILDLINK_TREE+=	-hs-tar
