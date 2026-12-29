@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.979 2026/12/29 21:05:48 markd Exp $
+# $NetBSD: Makefile,v 1.980 2026/12/29 22:50:30 markd Exp $
 #
 
 COMMENT=	Desktop publishing
@@ -877,8 +877,6 @@ SUBDIR+=	tex-hypdoc
 SUBDIR+=	tex-hypdoc-doc
 SUBDIR+=	tex-hyper
 SUBDIR+=	tex-hyper-doc
-SUBDIR+=	tex-hypernat
-SUBDIR+=	tex-hypernat-doc
 SUBDIR+=	tex-hyperref
 SUBDIR+=	tex-hyperref-doc
 SUBDIR+=	tex-hyperxmp
