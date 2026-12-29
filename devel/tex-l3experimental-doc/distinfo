@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/04/03 00:43:21 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/29 21:25:10 markd Exp $
 
-BLAKE2s (l3experimental.doc.r78549.tar.xz) = 23f88f12d3efb5bfed9f82246b4a213e49f4a4f3445e3a5ce3ce6c7292ffe525
-SHA512 (l3experimental.doc.r78549.tar.xz) = 78fa37d03d629ac11b69d33cb4ffed3823d56edcc98e3195b7b980bfa5aa0cb13350d638f73c24b8da6c0fad6964f7550459033c415e75a522a28834dc108a75
-Size (l3experimental.doc.r78549.tar.xz) = 1455892 bytes
+BLAKE2s (l3experimental.doc.r81461.tar.xz) = 9629d5eaee9959b8926063a517eb6d5f35e3bfea3f007d37fd97a5af900d53f2
+SHA512 (l3experimental.doc.r81461.tar.xz) = f98400f9304c8bd494c2802fbdc9b2a3d9beb7dc3ca8b4a19d3fc287129a724895343ecfdf01592dfe19f5b02d8c7795e2fa2eae039a4200099cda024781e9a7
+Size (l3experimental.doc.r81461.tar.xz) = 1468800 bytes
