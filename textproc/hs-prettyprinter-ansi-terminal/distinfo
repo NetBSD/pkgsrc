@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2022/02/11 13:22:37 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/29 12:04:47 pho Exp $
 
-BLAKE2s (prettyprinter-ansi-terminal-1.1.3.tar.gz) = 0f775bc79c78c250d69f62435ddb41e30fec3b536c645efcd15fa8fda095fbdc
-SHA512 (prettyprinter-ansi-terminal-1.1.3.tar.gz) = 985e965f78c767234b9f30e9cc1590d037e00d211385ebfa833b96f9b9aa092840e2587236d848c66ff1c58c97748f6ae9bd5cc02ea5175aa66d2654392ea1b6
-Size (prettyprinter-ansi-terminal-1.1.3.tar.gz) = 8879 bytes
+BLAKE2s (prettyprinter-ansi-terminal-1.1.4.tar.gz) = 89d414d5eda292459a0f11915886c3f50121dea389b1c85e44a62791d447d602
+SHA512 (prettyprinter-ansi-terminal-1.1.4.tar.gz) = 82d51b570e1a4ab61bab3d062196b9386f71e405910b23b96e86e37d7899155653816c1ea091473f5c491c3e910b5e61699c9e1909881c120bad40577d2b1f2e
+Size (prettyprinter-ansi-terminal-1.1.4.tar.gz) = 9918 bytes
