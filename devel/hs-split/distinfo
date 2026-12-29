@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2024/04/29 02:59:18 pho Exp $
+$NetBSD: distinfo,v 1.11 2026/12/29 10:28:21 pho Exp $
 
-BLAKE2s (split-0.2.5.tar.gz) = 78fba401696f9e3f74f4fa2bce4e9992cbbecf19dc813a27c03aad60d62d20c3
-SHA512 (split-0.2.5.tar.gz) = 3904b4ad27766f136377bbf4be223e0f701b01dfceadb008be8e05fc3617f6795515b931bff2ca94321a02bb46cefb931696d66cb3628cd7fececf13ed9caeb0
-Size (split-0.2.5.tar.gz) = 16008 bytes
+BLAKE2s (split-0.2.5.1.tar.gz) = 8b2195a5b69988f5d1a829d9d666bf5baa1b3b40fbfe54f010f18ccdf75b4567
+SHA512 (split-0.2.5.1.tar.gz) = dea68f487db4c25950d6380662506af74fe64fa2a86274cd5c9e5ad9c0c75c7e5b34e8501fccc55ab6928a18cbdd4ed1f2a91c12b3ab9e0a0ea7ba9ff57bc366
+Size (split-0.2.5.1.tar.gz) = 16004 bytes
