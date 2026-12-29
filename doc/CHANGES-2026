@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9448 2026/12/29 10:06:16 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9449 2026/12/29 10:09:26 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13901,3 +13901,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/hs-hslua-marshalling to 2.3.2 [pho 2026-12-29]
 	Updated textproc/glow to 3.1.1 [wiz 2026-12-29]
 	Updated lang/hs-hslua-typing to 0.2.0 [pho 2026-12-29]
+	Updated lang/hs-hslua-objectorientation to 2.5.0 [pho 2026-12-29]
