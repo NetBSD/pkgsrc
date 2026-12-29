@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9492 2026/12/29 15:55:31 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9493 2026/12/29 15:57:34 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13950,3 +13950,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/hs-comonad to 5.0.10 [pho 2026-12-29]
 	Updated math/hs-bifunctors to 5.6.3 [pho 2026-12-29]
 	Updated math/hs-contravariant to 1.5.6 [pho 2026-12-29]
+	Updated math/hs-semigroupoids to 6.0.2 [pho 2026-12-29]
