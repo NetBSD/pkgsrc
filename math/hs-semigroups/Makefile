@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.26 2026/11/13 14:39:36 pho Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/29 21:36:05 pho Exp $
 
-DISTNAME=	semigroups-0.20
-PKGREVISION=	10
+DISTNAME=	semigroups-0.20.1
 CATEGORIES=	math
 
 MAINTAINER=	pho@cielonegro.org
