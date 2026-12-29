@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.974 2026/12/29 05:00:30 markd Exp $
+# $NetBSD: Makefile,v 1.975 2026/12/29 20:32:18 markd Exp $
 #
 
 COMMENT=	Desktop publishing
@@ -342,6 +342,8 @@ SUBDIR+=	tex-babelbib
 SUBDIR+=	tex-babelbib-doc
 SUBDIR+=	tex-background
 SUBDIR+=	tex-background-doc
+SUBDIR+=	tex-backref
+SUBDIR+=	tex-backref-doc
 SUBDIR+=	tex-bagpipe
 SUBDIR+=	tex-bagpipe-doc
 SUBDIR+=	tex-bbm-macros
