@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.20 2026/11/13 14:39:18 pho Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/29 10:53:25 pho Exp $
 
-DISTNAME=	splitmix-0.1.1
-PKGREVISION=	4
+DISTNAME=	splitmix-0.1.3.2
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
