@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.19 2026/04/03 06:03:44 markd Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/29 21:39:01 markd Exp $
 
 DISTNAME=	latex-bin
-PKGNAME=	tex-${DISTNAME}-2026
-TEXLIVE_REV=	78282
+PKGNAME=	tex-${DISTNAME}-2026.80015
+TEXLIVE_REV=	80015
 
 MAINTAINER=	minskim@NetBSD.org
 COMMENT=	LaTeX executables
@@ -17,7 +17,6 @@ DEPENDS+=	tex-graphics-[0-9]*:../../print/tex-graphics
 DEPENDS+=	tex-hyph-utf8-[0-9]*:../../print/tex-hyph-utf8
 DEPENDS+=	tex-hyphen-base-[0-9]*:../../print/tex-hyphen-base
 DEPENDS+=	tex-knuth-lib-[0-9]*:../../fonts/tex-knuth-lib
-DEPENDS+=	tex-l3backend-[0-9]*:../../devel/tex-l3backend
 DEPENDS+=	tex-l3kernel-[0-9]*:../../devel/tex-l3kernel
 DEPENDS+=	tex-latex>=2012:../../print/tex-latex
 DEPENDS+=	tex-latex-fonts-[0-9]*:../../fonts/tex-latex-fonts

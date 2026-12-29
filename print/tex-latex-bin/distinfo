@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/04/03 06:03:44 markd Exp $
+$NetBSD: distinfo,v 1.14 2026/12/29 21:39:01 markd Exp $
 
-BLAKE2s (latex-bin.r78282.tar.xz) = 22c47685f713aac5c7f8457562f5bef47d99bbedd249f3ce87ed6accc90cc966
-SHA512 (latex-bin.r78282.tar.xz) = ed4ce34055a5c568413d6dd80b1b7434ebe7e54ff8718ad118fdb8adfb34064e7a15de47726f53a846e1f6f61ddefa3d0b8712597e32cebabe7467f477227f18
-Size (latex-bin.r78282.tar.xz) = 612 bytes
+BLAKE2s (latex-bin.r80015.tar.xz) = 28be3347b176617017bbf04814252df5bd881e71abc1a3175d2f0e3da662c5c0
+SHA512 (latex-bin.r80015.tar.xz) = 57ed9a48fb17ccb9bdf2edbe533aca8863cf8cf934714df0c5554f591aa3f8d4eadaff14df7ccb6210372d9268623fe52022ab6dab3056ebbffdf6e73768e87c
+Size (latex-bin.r80015.tar.xz) = 604 bytes

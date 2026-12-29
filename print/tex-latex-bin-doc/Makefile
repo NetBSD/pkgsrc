@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.11 2026/04/03 06:03:44 markd Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/29 21:39:01 markd Exp $
 
 DISTNAME=	latex-bin.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2026
-TEXLIVE_REV=	78282
+PKGNAME=	tex-${DISTNAME:S/./-/}-2026.80015
+TEXLIVE_REV=	80015
 
 MAINTAINER=	minskim@NetBSD.org
 COMMENT=	Documentation for tex-latex-bin
