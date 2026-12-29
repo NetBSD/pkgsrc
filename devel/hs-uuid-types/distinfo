@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/01/30 04:27:04 pho Exp $
+$NetBSD: distinfo,v 1.9 2026/12/29 16:05:27 pho Exp $
 
-BLAKE2s (uuid-types-1.0.6.tar.gz) = 39656b2bd05706f11b984b8fa7d41e3d4e3a4a03c478b7880a6883b14934a131
-SHA512 (uuid-types-1.0.6.tar.gz) = 9d5cd688cee15f8210aeaceb8884144bbd679e9556ca43e4c61a9ce4115809dbc30aaace013daa8f1bc6774a07e70e9d478c4f7c5599724ac5ee1ae0cae013da
-Size (uuid-types-1.0.6.tar.gz) = 11222 bytes
+BLAKE2s (uuid-types-1.0.6.1.tar.gz) = 25c2424e9fa3f3cd6c5e4f532b03c965ec503a341b2dacefed4f341e973e9d2e
+SHA512 (uuid-types-1.0.6.1.tar.gz) = 9f67801b6bebd29c7c6e305c322e13c7c702a3b290a1aa436eeaa7d32b51337a9746f086496e8c11cdc9149bb575aa9b8d5a2f075121525909b3f123ee33c453
+Size (uuid-types-1.0.6.1.tar.gz) = 11231 bytes

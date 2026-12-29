@@ -1,16 +1,11 @@
-# $NetBSD: Makefile,v 1.20 2026/11/13 14:39:25 pho Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/29 16:05:27 pho Exp $
 
-DISTNAME=	uuid-types-1.0.6
-PKGREVISION=	4
+DISTNAME=	uuid-types-1.0.6.1
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
 COMMENT=	Type definitions for Universally Unique Identifiers
 LICENSE=	modified-bsd
-
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	hashable	\
-	random
 
 .include "../../devel/hs-hashable/buildlink3.mk"
 .include "../../devel/hs-random/buildlink3.mk"
