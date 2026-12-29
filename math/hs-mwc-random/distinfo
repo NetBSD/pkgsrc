@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2025/01/30 05:24:44 pho Exp $
+$NetBSD: distinfo,v 1.10 2026/12/29 18:11:23 pho Exp $
 
-BLAKE2s (mwc-random-0.15.2.0.tar.gz) = 6cc6f5d796d5679fae56413724c253fd9b1700a9b311073b20ba8c11e5453815
-SHA512 (mwc-random-0.15.2.0.tar.gz) = d20687aaa34084587e5e294505dcb7ce3d12da1ce09a6e70b7d1f6070298da956aedb56419ab83d0539be2946d79cf0ea0389d6c7610640e75cbbe84f214e92b
-Size (mwc-random-0.15.2.0.tar.gz) = 43086 bytes
+BLAKE2s (mwc-random-0.15.3.0.tar.gz) = 4aee99f2737a92d381852284bce2d13bb7d93f9d2a2f1819e60704b76d98dabd
+SHA512 (mwc-random-0.15.3.0.tar.gz) = 1b15c47a7ce4bd5e0ff7d608992f379d0494ff31e3ff824e65860980b96c7eb9825f2dd79f36d2d5b1679b1a3fda6aaac97aec51666a80ca67ee5d68d07d0a42
+Size (mwc-random-0.15.3.0.tar.gz) = 44850 bytes

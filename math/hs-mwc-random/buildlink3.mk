@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.22 2026/11/13 14:39:35 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.23 2026/12/29 18:11:23 pho Exp $
 
 BUILDLINK_TREE+=	hs-mwc-random
 
 .if !defined(HS_MWC_RANDOM_BUILDLINK3_MK)
 HS_MWC_RANDOM_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-mwc-random+=	hs-mwc-random>=0.15.2
-BUILDLINK_ABI_DEPENDS.hs-mwc-random+=	hs-mwc-random>=0.15.2.0nb4
+BUILDLINK_API_DEPENDS.hs-mwc-random+=	hs-mwc-random>=0.15.3
+BUILDLINK_ABI_DEPENDS.hs-mwc-random+=	hs-mwc-random>=0.15.3.0
 BUILDLINK_PKGSRCDIR.hs-mwc-random?=	../../math/hs-mwc-random
 
 .include "../../math/hs-math-functions/buildlink3.mk"

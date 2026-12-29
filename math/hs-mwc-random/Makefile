@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/11/13 14:39:35 pho Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/29 18:11:23 pho Exp $
 
-DISTNAME=	mwc-random-0.15.2.0
-PKGREVISION=	4
+DISTNAME=	mwc-random-0.15.3.0
 CATEGORIES=	math
 
 MAINTAINER=	szptvlfn@NetBSD.org
