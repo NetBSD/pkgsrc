@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/11/13 14:38:49 pho Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/29 17:50:43 pho Exp $
 
-DISTNAME=	binary-orphans-1.0.5
-PKGREVISION=	4
+DISTNAME=	binary-orphans-1.0.6
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
