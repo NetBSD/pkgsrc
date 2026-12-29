@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/11/13 14:39:22 pho Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/29 21:32:45 pho Exp $
 
-DISTNAME=	transformers-base-0.4.6
-PKGREVISION=	10
+DISTNAME=	transformers-base-0.4.6.1
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
