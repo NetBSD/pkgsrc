@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2025/05/12 12:27:56 markd Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/29 21:46:22 markd Exp $
 
 DISTNAME=	uplatex.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2025
-TEXLIVE_REV=	73848
+PKGNAME=	tex-${DISTNAME:S/./-/}-2026
+TEXLIVE_REV=	80015
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/uplatex

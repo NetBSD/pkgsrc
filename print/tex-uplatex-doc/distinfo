@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/05/12 12:27:56 markd Exp $
+$NetBSD: distinfo,v 1.8 2026/12/29 21:46:22 markd Exp $
 
-BLAKE2s (uplatex.doc.r73848.tar.xz) = d60d528a1bd6361584851123e15b1c6b2e41f2d9330e51e10915f9a659a04203
-SHA512 (uplatex.doc.r73848.tar.xz) = cdfb588796ff6e99418fccf0f408db810a46ad127319e6a916f2547e98b7a08fb4dd83fcc4fb9789c330d645e4b452c4595e96a71a2a143bf9f520b1235a43a4
-Size (uplatex.doc.r73848.tar.xz) = 777756 bytes
+BLAKE2s (uplatex.doc.r80015.tar.xz) = f482940de8e4c92b2f1ef4039207b0f9ccefdb795617e2241091f3a0fe5bd2d9
+SHA512 (uplatex.doc.r80015.tar.xz) = 7d700eb118bbaf7ed819c8baf65992123400b7c682bb234e333ba1fd9a810baa7d750efb0c7dfb384b6272953a1351e8b2c9fddae907754ea79fa9728c0d3bf0
+Size (uplatex.doc.r80015.tar.xz) = 778504 bytes
