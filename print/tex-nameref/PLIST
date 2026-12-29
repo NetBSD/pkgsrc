@@ -1,0 +1,2 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/29 20:37:13 markd Exp $
+share/texmf-dist/tex/latex/nameref/nameref.sty

@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/29 20:37:13 markd Exp $
+
+BLAKE2s (nameref.r80948.tar.xz) = 5ffc075f86277502d3a59744d8f5dcc57885985e00cb5b8375cec9299e745f50
+SHA512 (nameref.r80948.tar.xz) = 97d7174b09c07b207704063107fc2282b7b2533f14cf3ffc24db02e1d173084f238eb3b840fff81c952f3ba212913074aebae42dc1bf98c707930dc42a47f91a
+Size (nameref.r80948.tar.xz) = 3412 bytes

@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.975 2026/12/29 20:32:18 markd Exp $
+# $NetBSD: Makefile,v 1.976 2026/12/29 20:37:13 markd Exp $
 #
 
 COMMENT=	Desktop publishing
@@ -1231,6 +1231,8 @@ SUBDIR+=	tex-na-box
 SUBDIR+=	tex-na-box-doc
 SUBDIR+=	tex-nag
 SUBDIR+=	tex-nag-doc
+SUBDIR+=	tex-nameref
+SUBDIR+=	tex-nameref-doc
 SUBDIR+=	tex-natbib
 SUBDIR+=	tex-natbib-doc
 SUBDIR+=	tex-ncctools
