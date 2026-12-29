@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.12 2026/02/15 18:22:31 gdt Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/29 18:48:01 gdt Exp $
 
 DISTNAME=	rebar-2.6.4
 PKGREVISION=	2
@@ -6,9 +6,15 @@ CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rebar/}
 
 MAINTAINER=	reinoud@NetBSD.org
+# MAINTAINER+=	gdt@NetBSD.org
 HOMEPAGE=	https://github.com/rebar/rebar/
 COMMENT=	Rebar is an Erlang build tool
 LICENSE=	apache-2.0
+
+# See also a continuation fork:
+#   https://github.com/okeuday/rebar2/
+# which perhaps should be used, perhaps packaged separately, perhaps
+# just noted.
 
 USE_TOOLS+=	gmake
 AUTO_MKDIRS=	yes
