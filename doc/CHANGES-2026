@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9477 2026/12/29 15:05:58 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9478 2026/12/29 15:13:38 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13935,3 +13935,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-tasty to 1.5.5 [pho 2026-12-29]
 	Updated devel/hs-vector to 0.13.2.0nb4 [pho 2026-12-29]
 	Updated devel/hs-bitvec to 1.1.6.0 [pho 2026-12-29]
+	Updated devel/hs-vector-algorithms to 0.9.1.2 [pho 2026-12-29]
