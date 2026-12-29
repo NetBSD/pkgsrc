@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.26 2026/12/17 03:01:14 markd Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/29 05:35:07 markd Exp $
 
 DISTNAME=	collection-games
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	81407
+TEXLIVE_REV=	81641
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -45,6 +45,7 @@ DEPENDS+=	tex-go-[0-9]*:../../print/tex-go
 # depend magicthegathering
 # depend mahjong
 # depend mahjonggame
+# depend mahjongkit
 # depend mathador
 # depend maze
 # depend multi-sudoku
