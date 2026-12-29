@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/29 20:56:41 markd Exp $
+
+BLAKE2s (pdfmanagement.r81619.tar.xz) = 0fccf276bc88c1997b27eaa0f61668b03a9fae43dc06715ba46ca672be412187
+SHA512 (pdfmanagement.r81619.tar.xz) = 296b889cf1786fa274f02687ec66df3853cda2b51adf66a5434d28c4d26179b21516c96fb7fc878bee016c7649da520336c3f0cc8a7d6195acf113c55ab1a226
+Size (pdfmanagement.r81619.tar.xz) = 63528 bytes

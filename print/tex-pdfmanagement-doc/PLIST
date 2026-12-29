@@ -1,0 +1,24 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/29 20:56:41 markd Exp $
+share/texmf-dist/doc/latex/pdfmanagement/CHANGELOG.md
+share/texmf-dist/doc/latex/pdfmanagement/README.md
+share/texmf-dist/doc/latex/pdfmanagement/hyperref-generic.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3backend-pdfmanagement.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdfannot.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdfdict.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdffield-action.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdffield-checkbox.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdffield-choice.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdffield-pushbutton.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdffield-radiobutton.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdffield-textfield.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdffield.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdffile.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdfmanagement.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdfmeta.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdfoutline.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdftools.pdf
+share/texmf-dist/doc/latex/pdfmanagement/l3pdfxform.pdf
+share/texmf-dist/doc/latex/pdfmanagement/latex-lab-bookmark.pdf
+share/texmf-dist/doc/latex/pdfmanagement/ltdocinit.pdf
+share/texmf-dist/doc/latex/pdfmanagement/pdfmanagement-firstaid.pdf
+share/texmf-dist/doc/latex/pdfmanagement/pdfmanagement.pdf

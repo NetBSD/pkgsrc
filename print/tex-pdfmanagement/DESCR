@@ -1,0 +1,9 @@
+This package is used to load LaTeX's PDF management code. The
+PDF management code offers backend independent interfaces to
+central PDF dictionaries, tools to create annotations,
+outlines, form Xobjects, form fields, to embed files, and to
+handle PDF standards. The code is currently provided as
+independent package. It is automatically loaded if a document
+uses \DocumentMetadata. It can also be loaded as a package. At
+a later stage it will be integrated into the LaTeX kernel (or
+in parts into permanent support packages).
