@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9507 2026/12/29 17:50:51 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9508 2026/12/29 17:54:20 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13966,3 +13966,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated benchmarks/hs-criterion-measurement to 0.2.5.0 [pho 2026-12-29]
 	Updated devel/hs-base-compat-batteries to 0.15.0 [pho 2026-12-29]
 	Updated devel/hs-binary-orphans to 1.0.6 [pho 2026-12-29]
+	Updated sysutils/proc-cli to 2.6.1 [drixter 2026-12-29]
