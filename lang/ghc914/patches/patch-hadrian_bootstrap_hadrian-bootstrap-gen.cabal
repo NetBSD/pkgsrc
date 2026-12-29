@@ -1,0 +1,30 @@
+$NetBSD: patch-hadrian_bootstrap_hadrian-bootstrap-gen.cabal,v 1.1 2026/12/29 09:19:59 pho Exp $
+
+Do not specify any versions, otherwise cabal-install will resolve them to
+conflicting versions and fail. Dunno why the upstream does this. Probably
+not eligible for upstreaming?
+
+--- hadrian/bootstrap/hadrian-bootstrap-gen.cabal.orig	2026-11-13 17:38:37.543128904 +0000
++++ hadrian/bootstrap/hadrian-bootstrap-gen.cabal
+@@ -8,13 +8,13 @@ executable hadrian-bootstrap-gen
+   ghc-options:      -Wall
+   main-is:          Main.hs
+   build-depends:
+-    , aeson                  ^>=1.5.2.0
++    , aeson
+     , base
+-    , bytestring             ^>=0.10.8.2
++    , bytestring
+     , Cabal
+-    , cabal-install-parsers  ^>=0.4.0.1
+-    , cabal-plan             ^>=0.7.0.0
+-    , containers             ^>=0.6.0.1
+-    , text                   ^>=1.2.3.0
+-    , topograph              ^>=1.0.0.1
+-    , transformers           ^>=0.5.6.2
++    , cabal-install-parsers
++    , cabal-plan
++    , containers
++    , text
++    , topograph
++    , transformers

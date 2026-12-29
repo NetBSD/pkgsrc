@@ -1,0 +1,39 @@
+$NetBSD: patch-libraries_Cabal_Cabal-syntax_Cabal-syntax.cabal,v 1.1 2026/12/29 09:19:59 pho Exp $
+
+Add a way to remove tool dependency on alex, otherwise it cannot be built
+without having devel/alex preinstalled, which is impossible because
+devel/alex cannot be built without GHC.
+
+The problem is that bootstrap plan file does not always contain alex as a
+dependency. It only does so when Cabal-syntax bundled with the host GHC is
+too old, and a newer version is required.
+
+TODO: Upstream this, or maybe fetching and installing alex in our Makefile
+is easier...?
+
+--- libraries/Cabal/Cabal-syntax/Cabal-syntax.cabal.orig	2025-12-18 11:41:20.000000000 +0000
++++ libraries/Cabal/Cabal-syntax/Cabal-syntax.cabal
+@@ -23,6 +23,13 @@ source-repository head
+   location: https://github.com/haskell/cabal/
+   subdir:   Cabal-syntax
+ 
++-- Hadrian is supposed to disable this flag because the user may be
++-- building from a source distribution where the parser has already been
++-- generated. Alex might not exist on the system yet.
++Flag build-tool-depends
++    Description: Use build-tool-depends
++    Default: True
++
+ library
+   default-language: Haskell2010
+   hs-source-dirs: src
+@@ -59,7 +66,8 @@ library
+   if impl(ghc >= 8.0) && impl(ghc < 8.8)
+     ghc-options: -Wnoncanonical-monadfail-instances
+ 
+-  build-tool-depends: alex:alex
++  if flag(build-tool-depends)
++    build-tool-depends: alex:alex
+ 
+   exposed-modules:
+     Distribution.Backpack
