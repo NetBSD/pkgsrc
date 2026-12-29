@@ -1,4 +1,8 @@
-$NetBSD: patch-aa,v 1.6 2009/09/09 22:56:13 wiz Exp $
+$NetBSD: patch-aa,v 1.7 2026/12/29 15:31:37 gdt Exp $
+
+Accomodate random Unix systems not enumerated.
+
+Not yet reported upstream.
 
 --- guile.init.orig	2008-04-10 01:29:27.000000000 +0000
 +++ guile.init

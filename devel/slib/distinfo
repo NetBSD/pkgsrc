@@ -1,6 +1,7 @@
-$NetBSD: distinfo,v 1.25 2026/12/29 00:10:55 gdt Exp $
+$NetBSD: distinfo,v 1.26 2026/12/29 15:31:36 gdt Exp $
 
-BLAKE2s (slib-3c2.tar.gz) = 976cb1a0d513ce0cb7dd00cef11cf8bc6cfebcfbc763bc2763b6bb791d8f36d2
-SHA512 (slib-3c2.tar.gz) = fa2d5feae78578686aa94777aeea746b5db7ddcfd83b5d527bf6a08db59a72da4fc6cde7e908aedd07b2b221ec095c30a5598271c83f08ee8f1285e0394dd559
-Size (slib-3c2.tar.gz) = 984338 bytes
-SHA1 (patch-aa) = 15d2eecb09101b0605f21455e7ba318e76308aa8
+BLAKE2s (slib-3c4.tar.gz) = 0c7287bbe6f3ef2084b2cfd2220fd0d7b565d08545f3e9d09daa99713f552de1
+SHA512 (slib-3c4.tar.gz) = 6d326f35e952b21db1d538c9c83ee41d99e96f29615a78be451f0da168a98f33142113400cd74b0006acd1fb3d50644a363a965255ba5db5be62ede802ace2c1
+Size (slib-3c4.tar.gz) = 1011292 bytes
+SHA1 (patch-Makefile) = 435993cbfb1a543e741de6893ac1c3428470cbbb
+SHA1 (patch-aa) = 9ea40b2d1a787e211093c4ceb9a753de67484b0d

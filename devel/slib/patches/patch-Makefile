@@ -1,0 +1,30 @@
+$NetBSD: patch-Makefile,v 1.1 2026/12/29 15:31:37 gdt Exp $
+
+Change slib location to share not lib.  Reported upstream  by email 20261228.
+
+Fix slibcat rule to avoid incorrect firing because we patched Makefile.
+Not yet reported upstream.
+
+--- Makefile.orig	2026-12-23 03:11:30.000000000 +0000
++++ Makefile
+@@ -40,7 +40,7 @@ Makefile: config.status
+ include config.status
+ 
+ prevdocsdir = prevdocs/
+-libslibdir = $(libdir)slib/
++libslibdir = $(datadir)slib/
+ windistdir = /c/Voluntocracy/dist/
+ rpm_prefix = $(HOME)/rpmbuild/
+ 
+@@ -127,7 +127,10 @@ installdirs:
+ 	mkdir -p $(DESTDIR)$(pdfdir)
+ 	mkdir -p $(DESTDIR)$(dvidir)
+ 
+-slibcat: mklibcat.scm Makefile
++# Drop dependency on Makefile as a bug; when you change Makefile,
++# anything could happen, and this rule fails except in the development
++# environment.
++slibcat: mklibcat.scm
+ 	$(SCHEME) -f $<
+ 
+ $(txifiles): slib.texi $(txiscms) schmooz.scm

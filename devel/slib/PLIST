@@ -1,8 +1,13 @@
-@comment $NetBSD: PLIST,v 1.19 2022/03/10 14:20:16 gdt Exp $
-info/slib.info
+@comment $NetBSD: PLIST,v 1.20 2026/12/29 15:31:36 gdt Exp $
+bin/slib
+info/slib.info.gz
+man/man1/slib.1
+share/doc/slib/ANNOUNCE
+share/doc/slib/COPYING
 share/doc/slib/FAQ
 share/doc/slib/README
 share/slib/Bev2slib.scm
+share/slib/Makefile
 share/slib/RScheme.init
 share/slib/STk.init
 share/slib/Template.scm
@@ -12,12 +17,17 @@ share/slib/array.scm
 share/slib/arraymap.scm
 share/slib/batch.scm
 share/slib/bigloo.init
+share/slib/binsearch.scm
 share/slib/break.scm
 share/slib/byte.scm
 share/slib/bytenumb.scm
 share/slib/chap.scm
 share/slib/charplot.scm
 share/slib/chez.init
+share/slib/cie1931.xyz
+share/slib/cie1964.xyz
+share/slib/ciesia.dat
+share/slib/ciesid65.dat
 share/slib/clrnamdb.scm
 share/slib/cltime.scm
 share/slib/coerce.scm
@@ -28,6 +38,7 @@ share/slib/colornam.scm
 share/slib/colorspc.scm
 share/slib/comlist.scm
 share/slib/comparse.scm
+share/slib/configure
 share/slib/crc.scm
 share/slib/cring.scm
 share/slib/cvs.scm
@@ -44,7 +55,6 @@ share/slib/determ.scm
 share/slib/dft.scm
 share/slib/differ.scm
 share/slib/dirs.scm
-share/slib/dwindtst.scm
 share/slib/dynamic.scm
 share/slib/dynwind.scm
 share/slib/elk.init
@@ -53,20 +63,23 @@ share/slib/factor.scm
 share/slib/fluid-let.scm
 share/slib/fluidlet.scm
 share/slib/format.scm
-share/slib/formatst.scm
 share/slib/gambit.init
 share/slib/genwrite.scm
 share/slib/getopt.scm
 share/slib/getparam.scm
 share/slib/glob.scm
+share/slib/grapheps.ps
 share/slib/grapheps.scm
 share/slib/guile-2.init
+share/slib/guile-3.init
 share/slib/guile.init
+share/slib/guile.use
 share/slib/hash.scm
 share/slib/hashtab.scm
 share/slib/html4each.scm
 share/slib/htmlform.scm
 share/slib/http-cgi.scm
+share/slib/i18n.scm
 share/slib/iso8601.scm
 share/slib/jscheme.init
 share/slib/kawa.init
@@ -74,7 +87,6 @@ share/slib/limit.scm
 share/slib/lineio.scm
 share/slib/linterp.scm
 share/slib/logical.scm
-share/slib/macrotst.scm
 share/slib/macscheme.init
 share/slib/macwork.scm
 share/slib/manifest.scm
@@ -94,6 +106,7 @@ share/slib/mwdenote.scm
 share/slib/mwexpand.scm
 share/slib/mwsynrul.scm
 share/slib/mzscheme.init
+share/slib/nbs-iscc.txt
 share/slib/ncbi-dna.scm
 share/slib/null.scm
 share/slib/obj2str.scm
@@ -122,9 +135,11 @@ share/slib/recobj.scm
 share/slib/record.scm
 share/slib/repl.scm
 share/slib/require.scm
+share/slib/resenecolours.txt
 share/slib/rmdsff.scm
 share/slib/root.scm
 share/slib/s7.init
+share/slib/saturate.txt
 share/slib/sc2.scm
 share/slib/sc4opt.scm
 share/slib/sc4sc3.scm
@@ -144,6 +159,10 @@ share/slib/selfset.scm
 share/slib/sierpinski.scm
 share/slib/simetrix.scm
 share/slib/sisc.init
+share/slib/slib.nsi
+share/slib/slib.sh
+share/slib/slib.spec
+share/slib/slibcat
 share/slib/solid.scm
 share/slib/sort.scm
 share/slib/soundex.scm
@@ -162,6 +181,7 @@ share/slib/strport.scm
 share/slib/strsrch.scm
 share/slib/structure.scm
 share/slib/subarray.scm
+share/slib/syncase.sh
 share/slib/synchk.scm
 share/slib/synclo.scm
 share/slib/synrul.scm
@@ -177,6 +197,7 @@ share/slib/tsort.scm
 share/slib/tzfile.scm
 share/slib/umbscheme.init
 share/slib/uri.scm
+share/slib/utf-8.scm
 share/slib/values.scm
 share/slib/vet.scm
 share/slib/vscm.init

@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.46 2026/12/28 16:29:16 gdt Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/29 15:31:36 gdt Exp $
 
-DISTNAME=	slib-3c2
+DISTNAME=	slib-3c4
 #
 # Convert the version number as follows 2d2 -> 2.4.2, where d is
 # treated as 4, letter - 'a' + 1
@@ -8,10 +8,9 @@ DISTNAME=	slib-3c2
 # When updating, also update/test scheme-implementation-specific glue packages:
 #   guile*-slib
 #
-PKGNAME=	slib-3.3.2
+PKGNAME=	slib-3.3.4
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_GNU:=slib/}
-#http://groups.csail.mit.edu/mac/ftpdir/scm/
 
 MAINTAINER=	gdt@NetBSD.org
 HOMEPAGE=	https://www.gnu.org/software/slib
@@ -19,33 +18,40 @@ COMMENT=	Portable Scheme library of compatibility and utility functions
 
 #LICENSE=	TODO: many licenses, all either PD or acceptable, in theory
 
-NO_CONFIGURE=	yes
+# Not documented.
+# Reported upstream by email 20261228.
+USE_TOOLS+=	gmake makeinfo
+
+# Not GNU, but in part derived from GNU autoconf.  Works mostly like
+# GNU, but objects to --build.
+HAS_CONFIGURE=	yes
+
+# No build phase; make errors instead of silently succeeding.
+# Reported upstream by email 20261228.
 NO_BUILD=	yes
 
-SLIBDIR=	${PREFIX}/share/slib
-DOCDIR=		${PREFIX}/share/doc/slib
+CONFIGURE_ARGS+=	--prefix=${PREFIX}
+CONFIGURE_ARGS+=	--mandir=${PREFIX}/${PKGMANDIR}
+CONFIGURE_ARGS+=	--infodir=${PREFIX}/${PKGINFODIR}
+
+DOCDIR=			share/doc/slib
+INSTALLATION_DIRS=	${PKGINFODIR} share/slib ${DOCDIR}
+
 INFO_FILES=	yes
 
-INSTALLATION_DIRS=	${PKGINFODIR} share/slib share/doc/slib
+# Upstream Makefile installs itself; this seems incorrect.
+# \todo Report upstream.
 
+# Upstream configure/make does not substitutde prefix into a fixed path.
+# Not yet reported upstream.
 SUBST_CLASSES+=		scmpath
 SUBST_STAGE.scmpath=	post-extract
 SUBST_FILES.scmpath=	guile.init
 SUBST_SED.scmpath=	-e "s|/usr/share/slib|${PREFIX}/share/slib|"
 
-# Previously, a symlink was created is a workaround for guile-slib
-# with guile 2.0.12.  No one understands why, and this comment is left
-# as a possible hint to my future self struggling with guile/slib.
-#	cd ${DESTDIR}${SLIBDIR} && ${LN} -s . slib
-
-# \todo Upstream instructions say to use make install.  Either do
-# that, or explain why not.
-do-install:
-	cd ${WRKSRC}; ${INSTALL_DATA} *.scm *.init ${DESTDIR}${SLIBDIR}
-	cd ${WRKSRC}; ${INSTALL_DATA} README FAQ ${DESTDIR}${DOCDIR}
-	cd ${WRKSRC}; for f in slib.info slib.info-[0-9]*; do		\
-		${TEST} ! -f "$$f" ||					\
-		${INSTALL_DATA} "$$f" ${DESTDIR}${PREFIX}/${PKGINFODIR};\
-	done
+# Upstream has docfiles that are not installed by Makefile.
+SLIB_DOCFILES=		ANNOUNCE README COPYING FAQ
+post-install:
+	cd ${WRKSRC}; ${INSTALL_DATA} ${SLIB_DOCFILES} ${DESTDIR}${PREFIX}/${DOCDIR}
 
 .include "../../mk/bsd.pkg.mk"
