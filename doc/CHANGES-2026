@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9502 2026/12/29 16:59:40 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9503 2026/12/29 17:05:14 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13960,3 +13960,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated time/hs-time-compat to 1.9.9 [pho 2026-12-29]
 	Updated time/hs-text-iso8601 to 0.2.0.0 [pho 2026-12-29]
 	Updated converters/hs-aeson to 2.3.3.0 [pho 2026-12-29]
+	Updated devel/hs-base-compat to 0.15.0 [pho 2026-12-29]
