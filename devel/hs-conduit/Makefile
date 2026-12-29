@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/11/13 14:38:52 pho Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/29 15:19:54 pho Exp $
 
-DISTNAME=	conduit-1.3.6
-PKGREVISION=	4
+DISTNAME=	conduit-1.3.6.1
 CATEGORIES=	devel
 
 MAINTAINER=	szptvlfn@NetBSD.org
