@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:55:44 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/29 21:33:50 pho Exp $
 
-BLAKE2s (profunctors-5.6.2.tar.gz) = d0e4cbc8c3f078e586ba9a3aa5a82a6127371cea1d3b9d34a519f51e765b1211
-SHA512 (profunctors-5.6.2.tar.gz) = ddf33426fdf52dbe0ffea5c9124e1d35b79696564b8e88bcd7a015b8361634566e5d35135cee69c6dc2fa2bbb870d9f624710f98e122078f7f3a82bbdacad690
-Size (profunctors-5.6.2.tar.gz) = 28522 bytes
+BLAKE2s (profunctors-5.6.3.tar.gz) = 3b8bc88eb5ad7a3d726879a4ebcde194daccdafbc545a3244c9a03cbf36fb71c
+SHA512 (profunctors-5.6.3.tar.gz) = 2d1e52faa014041fb35749fe6a5a70e9e7cddfbd8df1bb23811b0ece03a96885e3542a59a85a9beac5b2499aa385400ea2a5124e439e4ec26244d7ce875a564d
+Size (profunctors-5.6.3.tar.gz) = 28146 bytes

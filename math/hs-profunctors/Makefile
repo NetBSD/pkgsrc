@@ -1,16 +1,11 @@
-# $NetBSD: Makefile,v 1.15 2026/11/13 14:39:35 pho Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/29 21:33:50 pho Exp $
 
-DISTNAME=	profunctors-5.6.2
-PKGREVISION=	12
+DISTNAME=	profunctors-5.6.3
 CATEGORIES=	math
 
 MAINTAINER=	szptvlfn@NetBSD.org
 COMMENT=	Profunctors
 LICENSE=	modified-bsd
-
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base-orphans	\
-	transformers
 
 .include "../../devel/hs-base-orphans/buildlink3.mk"
 .include "../../math/hs-bifunctors/buildlink3.mk"
