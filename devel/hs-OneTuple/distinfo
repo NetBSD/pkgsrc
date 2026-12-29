@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2025/01/29 17:34:52 pho Exp $
+$NetBSD: distinfo,v 1.4 2026/12/29 15:24:14 pho Exp $
 
-BLAKE2s (OneTuple-0.4.2.tar.gz) = a5a51622b5b77bdebf9bff084fef3b271d010c24c30ab02912fa2c1f761e83e4
-SHA512 (OneTuple-0.4.2.tar.gz) = 9d4ffcafbec042c2b1fb63c824055b676a11b5dfeb37f9dfabd10d5bc2b098f2b89617163ae3fc64c86dc9702dd54b740d59073e4d38cf08a6ad181f0370d461
-Size (OneTuple-0.4.2.tar.gz) = 5207 bytes
+BLAKE2s (OneTuple-0.4.3.tar.gz) = 108cbbca9bf736d25c1086903652a5c7229b9e450d430c262b78691788599628
+SHA512 (OneTuple-0.4.3.tar.gz) = ac5b4c6c74c83a936ffb6bcf9f061bee08cf2c8047d49280530644cbf1d7c44755c9d50451963c269fa16ba1c62ca72fea8d7e5481bbf74f030f73d0ba22d482
+Size (OneTuple-0.4.3.tar.gz) = 5299 bytes
