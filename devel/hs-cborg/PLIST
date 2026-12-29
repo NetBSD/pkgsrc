@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/04/29 12:44:07 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/29 20:01:23 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Codec/CBOR.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Codec/CBOR.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Codec/CBOR.p_hi
@@ -41,6 +41,7 @@ ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/cborg-${PKGVERSION}/${HS_VERSION}/package-description
 lib/cborg-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/cborg-${PKGVERSION}/LICENSE.txt
+${PLIST.doc}share/doc/${HS_PLATFORM}/cborg-${PKGVERSION}/html/ChangeLog.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/cborg-${PKGVERSION}/html/Codec-CBOR-ByteArray-Sliced.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/cborg-${PKGVERSION}/html/Codec-CBOR-ByteArray.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/cborg-${PKGVERSION}/html/Codec-CBOR-Decoding.html

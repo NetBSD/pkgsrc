@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2024/04/29 12:44:07 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/29 20:01:23 pho Exp $
 
-BLAKE2s (cborg-0.2.10.0.tar.gz) = 6b38e5081389b314f5fe0c97e1c3566328351e49fe90de8c845b0cf6d1918926
-SHA512 (cborg-0.2.10.0.tar.gz) = 57c375123e36b662d65b9c477a84a8f55bfa8dce0018410ee023080890a107e0b0ba854f89cd64333eeb93d508ab35e5da9f6fb77bd129bb2d0fcc5f27bce0b0
-Size (cborg-0.2.10.0.tar.gz) = 92122 bytes
+BLAKE2s (cborg-0.3.0.0.tar.gz) = 5b770182d94bdb968f88c2e0a33406085c80335bae11cdac9fe057fb2e7d13de
+SHA512 (cborg-0.3.0.0.tar.gz) = fd0245dd0cc4fdee0289e3735e95acffae53389de1eb211e196438098b46c0f7b540f2a862234aa78ae7e9ff9af5cac6edee818e5e2f56d0733a63deabd18bb3
+Size (cborg-0.3.0.0.tar.gz) = 97514 bytes
