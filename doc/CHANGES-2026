@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9472 2026/12/29 13:12:18 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9473 2026/12/29 14:33:06 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13930,3 +13930,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/libksba to 1.9.3 [adam 2026-12-29]
 	Updated net/xfr to 0.16.0 [adam 2026-12-29]
 	Updated devel/py-evalidate to 2.2.0 [adam 2026-12-29]
+	Updated devel/hs-optparse-applicative to 0.19.0.0 [pho 2026-12-29]
