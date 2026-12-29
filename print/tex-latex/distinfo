@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.27 2026/03/28 00:18:11 markd Exp $
+$NetBSD: distinfo,v 1.28 2026/12/29 20:12:01 markd Exp $
 
-BLAKE2s (latex.r76924.tar.xz) = b266ab869b38e610b2a5f908c13a80cb1aa86cf0c66afe5e9533ff15503e2504
-SHA512 (latex.r76924.tar.xz) = 4ac48b1a1d59365d5efe06897bb7db085931ceffc77b6076d74d664ba7af1bf171b0af4e9408ebff236c29b80c9567dcb25ff81020a035ccd2f2e1b9ca31cd46
-Size (latex.r76924.tar.xz) = 260056 bytes
+BLAKE2s (latex.r80868.tar.xz) = 06c16572eeff75068bc5b0298d5c5a5dd879c17cf7ce18a49d56a25ccc126a3f
+SHA512 (latex.r80868.tar.xz) = 325f77d78d93be245e53943808a2020ef926688527e36151f45f3c7dc7087ad251c2dd1db0096cd58f049bd5df972b2303aa92d6bb5ed396572430c02813f341
+Size (latex.r80868.tar.xz) = 266540 bytes

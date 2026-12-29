@@ -8,7 +8,7 @@ contributed packages and third-party documentation (elsewhere
 on the archive), the distribution includes: a number of
 required packages, which LaTeX authors may assume will be
 present on any system running LaTeX; and a minimal set of
-documentation detailing differences from the 'old' version of
+documentation detailing differences from the old version of
 LaTeX in the areas of user commands, font selection and
 control, class and package writing, font encodings,
 configuration options and modification of LaTeX. For

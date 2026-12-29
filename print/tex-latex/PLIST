@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.11 2025/01/09 09:51:56 markd Exp $
+@comment $NetBSD: PLIST,v 1.12 2026/12/29 20:12:01 markd Exp $
 share/texmf-dist/makeindex/latex/gglo.ist
 share/texmf-dist/makeindex/latex/gind.ist
 share/texmf-dist/tex/latex/base/alltt.sty
@@ -42,11 +42,13 @@ share/texmf-dist/tex/latex/base/fontmath.cfg
 share/texmf-dist/tex/latex/base/fontmath.ltx
 share/texmf-dist/tex/latex/base/fonttext.cfg
 share/texmf-dist/tex/latex/base/fonttext.ltx
+share/texmf-dist/tex/latex/base/glyphtounicode-cmex.tex
 share/texmf-dist/tex/latex/base/graphpap.sty
 share/texmf-dist/tex/latex/base/hyphen.ltx
 share/texmf-dist/tex/latex/base/idx.tex
 share/texmf-dist/tex/latex/base/ifthen.sty
 share/texmf-dist/tex/latex/base/inputenc.sty
+share/texmf-dist/tex/latex/base/l3in2edoc.cls
 share/texmf-dist/tex/latex/base/lablst.tex
 share/texmf-dist/tex/latex/base/latex.ltx
 share/texmf-dist/tex/latex/base/latex209.def
@@ -69,6 +71,7 @@ share/texmf-dist/tex/latex/base/ltluatex.lua
 share/texmf-dist/tex/latex/base/ltluatex.tex
 share/texmf-dist/tex/latex/base/ltnews.cls
 share/texmf-dist/tex/latex/base/ltxcheck.tex
+share/texmf-dist/tex/latex/base/ltxdoc-extra.ltx
 share/texmf-dist/tex/latex/base/ltxdoc.cfg
 share/texmf-dist/tex/latex/base/ltxdoc.cls
 share/texmf-dist/tex/latex/base/ltxguide.cls
