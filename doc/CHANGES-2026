@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9475 2026/12/29 14:52:09 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9476 2026/12/29 15:00:37 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13933,3 +13933,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-optparse-applicative to 0.19.0.0 [pho 2026-12-29]
 	Updated devel/hs-tagged to 0.9 [pho 2026-12-29]
 	Updated devel/hs-tasty to 1.5.5 [pho 2026-12-29]
+	Updated devel/hs-vector to 0.13.2.0nb4 [pho 2026-12-29]
