@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.28 2025/11/30 14:17:58 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/29 06:24:59 adam Exp $
 
 DISTNAME=	libatomic_ops-7.10.0
 CATEGORIES=	devel
@@ -6,7 +6,7 @@ MASTER_SITES=	${MASTER_SITE_GITHUB:=ivmai/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
-HOMEPAGE=	https://github.com/ivmai/libatomic_ops
+HOMEPAGE=	https://github.com/bdwgc/libatomic_ops
 COMMENT=	Multi-platform library of atomic operations by Hans Boehm
 LICENSE=	gnu-gpl-v2
 
