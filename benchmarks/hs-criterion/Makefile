@@ -1,12 +1,13 @@
-# $NetBSD: Makefile,v 1.8 2026/11/13 14:38:40 pho Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/29 19:02:42 pho Exp $
 
-DISTNAME=	criterion-1.6.4.0
-PKGREVISION=	4
+DISTNAME=	criterion-1.6.5.0
 CATEGORIES=	benchmarks
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Robust, reliable performance measurement and analysis
 LICENSE=	modified-bsd
+
+HASKELL_UNRESTRICT_DEPENDENCIES+=	aeson
 
 # lib:criterion
 .include "../../converters/hs-aeson/buildlink3.mk"
@@ -25,7 +26,6 @@ LICENSE=	modified-bsd
 .include "../../math/hs-statistics/buildlink3.mk"
 .include "../../devel/hs-transformers-compat/buildlink3.mk"
 .include "../../devel/hs-vector/buildlink3.mk"
-.include "../../devel/hs-vector-algorithms/buildlink3.mk"
 
 # exe:criterion-report
 OPTPARSE_APPLICATIVE_EXECUTABLES+=	criterion-report

@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.8 2026/11/13 14:38:40 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.9 2026/12/29 19:02:42 pho Exp $
 
 BUILDLINK_TREE+=	hs-criterion
 
 .if !defined(HS_CRITERION_BUILDLINK3_MK)
 HS_CRITERION_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-criterion+=	hs-criterion>=1.6.4
-BUILDLINK_ABI_DEPENDS.hs-criterion+=	hs-criterion>=1.6.4.0nb4
+BUILDLINK_API_DEPENDS.hs-criterion+=	hs-criterion>=1.6.5
+BUILDLINK_ABI_DEPENDS.hs-criterion+=	hs-criterion>=1.6.5.0
 BUILDLINK_PKGSRCDIR.hs-criterion?=	../../benchmarks/hs-criterion
 
 .include "../../converters/hs-aeson/buildlink3.mk"
@@ -25,7 +25,6 @@ BUILDLINK_PKGSRCDIR.hs-criterion?=	../../benchmarks/hs-criterion
 .include "../../math/hs-statistics/buildlink3.mk"
 .include "../../devel/hs-transformers-compat/buildlink3.mk"
 .include "../../devel/hs-vector/buildlink3.mk"
-.include "../../devel/hs-vector-algorithms/buildlink3.mk"
 .endif	# HS_CRITERION_BUILDLINK3_MK
 
 BUILDLINK_TREE+=	-hs-criterion
