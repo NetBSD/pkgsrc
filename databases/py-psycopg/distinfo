@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2026/12/08 11:19:53 adam Exp $
+$NetBSD: distinfo,v 1.11 2026/12/29 18:26:42 adam Exp $
 
-BLAKE2s (psycopg-3.3.10.tar.gz) = 794117d71b60228627a176a65f3fa5c2339d63adea012d63da9f7edece19eaba
-SHA512 (psycopg-3.3.10.tar.gz) = 1385390efec56859479a2ee86943064ad899496a3a506b18a635c2491c1999317f08245233656563596372aff91e0de6246b798517c3b8a0a1fe56d8d970d8c0
-Size (psycopg-3.3.10.tar.gz) = 179912 bytes
+BLAKE2s (psycopg-3.3.11.tar.gz) = f17ed7c5ea2526d0945080a5abbdd9e344e8be66ee1f6c236d98f5cf3af414cb
+SHA512 (psycopg-3.3.11.tar.gz) = 078c9e729387bc59dba63c66a53104f9ef95deff7930c5c7cf65e3ebaa1bb0bc157531b8d6ea8d77a5323fe76bfb90268787b4b0dea7299a639ec389cdbe9e35
+Size (psycopg-3.3.11.tar.gz) = 181017 bytes
