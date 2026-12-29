@@ -1,5 +1,5 @@
 # -*- sh -*-
-# $NetBSD: DEINSTALL.in,v 1.4 2024/04/28 08:55:37 pho Exp $
+# $NetBSD: DEINSTALL.in,v 1.5 2026/12/29 09:06:40 pho Exp $
 #
 HASKELL_GLOBAL_PKG_DB="@HASKELL_GLOBAL_PKG_DB@"
 HASKELL_PKG_BIN="@HASKELL_PKG_BIN@"
@@ -20,12 +20,22 @@ case ${STAGE} in
                                 print lines[j--] }' "${HASKELL_PKG_ID_FILE}" |
                 while read pkg_id; do
                     ${ECHO} "Unregistering \`$pkg_id'..."
-                    ${HASKELL_PKG_BIN} \
-                        --package-db="${HASKELL_GLOBAL_PKG_DB}" \
-                        --force \
-                        --ipid \
-                        unregister "$pkg_id"
+                    if [ -x "${HASKELL_PKG_BIN}" ]; then
+                        ${HASKELL_PKG_BIN} \
+                            --package-db="${HASKELL_GLOBAL_PKG_DB}" \
+                            --force \
+                            --ipid \
+                            unregister "$pkg_id"
+                    else
+                        # ghc-pkg is missing. We have presumably deleted it
+                        # with `pkg_delete -f' first. Attempt a manual
+                        # cleanup.
+                        ${RM} -f "${HASKELL_GLOBAL_PKG_DB}/${pkg_id}.conf"
+                    fi
                 done
+            # Delete the database directory tree if they are empty. This
+            # can happen when GHC is already deleted.
+            ${RMDIR} -p "${HASKELL_GLOBAL_PKG_DB}" 2>/dev/null || ${TRUE}
         fi
         ;;
 esac
