@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:39:30 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/29 10:11:18 pho Exp $
 
-DISTNAME=	hslua-packaging-2.3.1
-PKGREVISION=	5
+DISTNAME=	hslua-packaging-2.4.1
 CATEGORIES=	lang
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

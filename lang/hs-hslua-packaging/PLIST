@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/05/02 06:41:01 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/29 10:11:18 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging.p_hi
@@ -14,9 +14,6 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Function.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Module.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Module.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Module.p_hi
-${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Rendering.dyn_hi
-lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Rendering.hi
-${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Rendering.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Types.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Types.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HsLua/Packaging/Types.p_hi
@@ -33,10 +30,33 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/HsLua-Pa
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/HsLua-Packaging-Documentation.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/HsLua-Packaging-Function.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/HsLua-Packaging-Module.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/HsLua-Packaging-Rendering.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/HsLua-Packaging-Types.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/HsLua-Packaging-UDType.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/HsLua-Packaging.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-35.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-60.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-61.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-A.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-All.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-B.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-C.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-D.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-E.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-F.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-G.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-H.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-I.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-L.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-M.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-N.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-O.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-P.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-R.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-S.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-T.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-U.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-V.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index-W.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/doc-index.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/haddock-bundle.min.js
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hslua-packaging-${PKGVERSION}/html/hslua-packaging.haddock
