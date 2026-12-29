@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.51 2026/12/01 16:38:51 adam Exp $
+$NetBSD: distinfo,v 1.52 2026/12/29 12:16:29 adam Exp $
 
-BLAKE2s (exim-html-4.100.3.tar.xz) = d9213b25bd5bb9da13522d8b5fcc40cbd5ee37dc771aebb4ef72bb973a37bdf6
-SHA512 (exim-html-4.100.3.tar.xz) = 273b7fd5e889390281c5a606dc72f887d8233bc294ab4d2a282d55db8473b5fe2bbc07ca82fc470e908ca3da024d12e69c4eb405ba22877f952b9cf9bc756a72
-Size (exim-html-4.100.3.tar.xz) = 640120 bytes
+BLAKE2s (exim-html-4.100.4.tar.xz) = af579c6b3b5821ecb2b61c63c75663b8df1786bea6ee9eb55038f97569f37ee8
+SHA512 (exim-html-4.100.4.tar.xz) = 3fb47041d36fde4a3da5180a1d482f81beb09c92f02f6ae0d6928032934c5573ced30af009a9debf41c8a86fa7a3d730fbeb06a1e7ef9a298a029fe3e1861b28
+Size (exim-html-4.100.4.tar.xz) = 640420 bytes
