@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.46 2026/12/15 11:53:02 wiz Exp $
+$NetBSD: distinfo,v 1.47 2026/12/29 17:23:09 adam Exp $
 
-BLAKE2s (enchant-2.8.22.tar.gz) = 2feeac023bb1edf88461a887e502a7595a3c25f24c679c1625690d2c24ea2a3e
-SHA512 (enchant-2.8.22.tar.gz) = b9c4920b47ff68f19e04395e5088bb96bc0e3f7c8a5149c30456c59ce85888fd66f2c34bab063d150ac26c2b8f0c3b70354bfc5f4fe231f1eb04c77d5eea20ea
-Size (enchant-2.8.22.tar.gz) = 1348499 bytes
+BLAKE2s (enchant-2.8.23.tar.gz) = d398bad87b312dc97198002a50b89b25997acd323538ad65b3a1e5bb896664e3
+SHA512 (enchant-2.8.23.tar.gz) = ddfc320c7140731eaf7cf1b0a89cc160fc874a83c8a094c0001b2087eb389aa6182a751c31dca723f354a4da489380f24737c5eb4cf29ca72801177a2c0e8f0e
+Size (enchant-2.8.23.tar.gz) = 1340898 bytes
 SHA1 (patch-config.h.in) = ac10b6900034acb0e961d73b1f9cf1a39bb00775

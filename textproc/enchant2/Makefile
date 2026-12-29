@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/12/18 13:34:21 wiz Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/29 17:23:09 adam Exp $
 
-DISTNAME=	enchant-2.8.22
+DISTNAME=	enchant-2.8.23
 PKGNAME=	${DISTNAME:S/enchant/enchant2/}
-PKGREVISION=	2
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rrthomas/}
 GITHUB_PROJECT=	enchant
