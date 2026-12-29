@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/01/30 04:41:09 pho Exp $
+$NetBSD: distinfo,v 1.9 2026/12/29 16:15:13 pho Exp $
 
-BLAKE2s (time-compat-1.9.8.tar.gz) = 8e2add186425a6318f281d1f1fecaf32cd744b8c1d7971e9255f13d806ca9dc8
-SHA512 (time-compat-1.9.8.tar.gz) = 148c2eab0edb626b447d63c77c00ce6b38a1a37459f29d7204ed5101031bf8d1675021f59b47ece11899350325c05c1f37116aa76178742e04c5da2519a5b504
-Size (time-compat-1.9.8.tar.gz) = 63414 bytes
+BLAKE2s (time-compat-1.9.9.tar.gz) = 1d0e35265e2f0f2778c0e272cac1061306ba106f57a58aa475209810b2e69d40
+SHA512 (time-compat-1.9.9.tar.gz) = cf4926f53448580ec8452ecdf12e31a9dc5f4641ca82690d66a210deef04cc6f3f37482cdc48eb19f06cd35f467c02b955b208b35a2756ccfb4c9e93ccbf072a
+Size (time-compat-1.9.9.tar.gz) = 64400 bytes

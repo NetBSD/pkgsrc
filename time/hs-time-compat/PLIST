@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2024/04/29 16:21:55 pho Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/29 16:15:13 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Format.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Format.hi
@@ -6,6 +6,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Format.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Time/Calendar/Compat.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Time/Calendar/Compat.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Time/Calendar/Compat.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Time/Calendar/DayPeriod.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/Time/Calendar/DayPeriod.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Time/Calendar/DayPeriod.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Time/Calendar/Easter/Compat.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Time/Calendar/Easter/Compat.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Time/Calendar/Easter/Compat.p_hi
