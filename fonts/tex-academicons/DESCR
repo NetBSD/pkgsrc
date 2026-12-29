@@ -1,12 +1,12 @@
 The academicons package provides access in (La)TeX to 146 high
 quality icons of online academic profiles included in the free
-"Academicons" font. This package works with both Xe(La)TeX or
+Academicons font. This package works with both Xe(La)TeX or
 Lua(La)TeX by using fontspec to load the included font, as well
 as with pdf(La)TeX by loading a Type 1 converted format of the
-original font. The "Academicons" font was designed by James
-Walsh and released (see http://jpswalsh.github.io/academicons/)
-under the open SIL Open Font License. This package is a
-redistribution of the free "Academicons" font with specific
+original font. The Academicons font was designed by James Walsh
+and released (see http://jpswalsh.github.io/academicons/) under
+the open SIL Open Font License. This package is a
+redistribution of the free Academicons font with specific
 bindings for (La)TeX. It is inspired and based on the
 fontawesome package. The generic \aiicon macro takes as
 mandatory argument the [?]name[?] of the desired icon. Icons

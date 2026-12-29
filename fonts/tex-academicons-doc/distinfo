@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2026/03/26 08:25:18 markd Exp $
+$NetBSD: distinfo,v 1.13 2026/12/29 05:10:58 markd Exp $
 
-BLAKE2s (academicons.doc.r77682.tar.xz) = 90e906ef3aeab05ba886e37b9b18475d2c9f18e7a25b7b0c2a4748488b048f4f
-SHA512 (academicons.doc.r77682.tar.xz) = 3c90f15d2be1227b43cffcdacefe61e99e2f30f6f6cbe332f08331146696d97d2a2bb93ad92b2a9ce8314865de614713b5cad878615bc87c97b7cef6507c7a30
-Size (academicons.doc.r77682.tar.xz) = 104764 bytes
+BLAKE2s (academicons.doc.r80218.tar.xz) = b2cf7e27c960405e31aeee72d57f36fc7f536973aa1a6a63452ecff8b8b26a92
+SHA512 (academicons.doc.r80218.tar.xz) = a0839d14348ee16941337f8b2d75d6241eb3e5c64c43b7dc102b4dd708205e37a8f53bd88240432d4bc3974abddda086a8552145a5df3d4d4ca9b053a3b566b9
+Size (academicons.doc.r80218.tar.xz) = 135756 bytes
