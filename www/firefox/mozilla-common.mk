@@ -1,4 +1,4 @@
-# $NetBSD: mozilla-common.mk,v 1.329 2026/12/01 18:26:23 tsutsui Exp $
+# $NetBSD: mozilla-common.mk,v 1.330 2026/12/29 06:00:32 pho Exp $
 #
 # common Makefile fragment for mozilla packages based on gecko 2.0.
 #
@@ -208,13 +208,7 @@ OBJDIR=			../build
 CONFIGURE_DIRS=		${OBJDIR}
 CONFIGURE_SCRIPT=	${WRKSRC}/configure
 
-PLIST_VARS+=	v4l2_decode ffvpx
-
-.if ${MACHINE_ARCH} == "aarch64" || \
-    ${MACHINE_ARCH:M*arm*} || \
-    ${MACHINE_ARCH} == riscv64
-PLIST.v4l2_decode=	yes	# see toolkit/moz.configure
-.endif
+PLIST_VARS+=	ffvpx
 
 .if ${MACHINE_ARCH} == "aarch64" || \
     ${MACHINE_ARCH:M*arm*} || \
