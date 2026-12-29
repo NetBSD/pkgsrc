@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.34 2026/11/13 14:39:00 pho Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/29 10:27:30 pho Exp $
 
-DISTNAME=	hashable-1.5.0.0
-PKGREVISION=	4
+DISTNAME=	hashable-1.5.1.0
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
