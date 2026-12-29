@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/01/30 05:06:40 pho Exp $
+$NetBSD: distinfo,v 1.9 2026/12/29 17:46:04 pho Exp $
 
-BLAKE2s (base-compat-batteries-0.14.1.tar.gz) = 55eab009c50bf32a0bbf87ec1f7fdb03e2c8de8f1dfb7d96bc02e4e8aaa11ccf
-SHA512 (base-compat-batteries-0.14.1.tar.gz) = a463057a69da3d950dd1fc18c9b4f4bb062d893a68b02b3f5be8931683f3aa53ac30b343f46a8589e1fe414f0173fee8d87d3b497bd9e02a64c8197ac4c20190
-Size (base-compat-batteries-0.14.1.tar.gz) = 18163 bytes
+BLAKE2s (base-compat-batteries-0.15.0.tar.gz) = c0597bd51941414ca51762f7ec574e382bb2f5322ff309795d1997a6993ea6ea
+SHA512 (base-compat-batteries-0.15.0.tar.gz) = 3647a4a418e1ed33e6cc9c3b9b7838e7d237be3bf84f52cfad44c05ceb5ee5484ceb9a34774d12c1e12275b182681dba8af42df474e14b5d11dc9777c6b8b3f7
+Size (base-compat-batteries-0.15.0.tar.gz) = 18201 bytes
