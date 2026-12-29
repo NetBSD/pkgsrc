@@ -1,9 +1,11 @@
 #!/usr/pkg/bin/perl
-# $NetBSD: texlive.pkg,v 1.13 2026/05/26 20:35:53 markd Exp $
+# $NetBSD: texlive.pkg,v 1.14 2026/12/29 04:47:51 markd Exp $
 
-$version = "2026";
+$default_version = "2026";
 $pkgname = $shortdesc = $revision = $license = $longdesc = $depend = $homepage = "";
 $plist = $other = $maps = "";
+
+$pkgs = parse_catalogue_tlpdb('@PREFIX@/share/tlpkg/texlive-catalogue-only.tlpdb');
 
 while (<>) {
       $pkgname = $1,next if (/^name (\S+)/);
@@ -30,6 +32,12 @@ while (<>) {
       $other .= "# " . $_;
 }
 
+$shortdesc = $pkgs->{$pkgname}{shortdesc} if (!$shortdesc);
+$longdesc = $pkgs->{$pkgname}{longdesc} if (!$longdesc);
+$license = $pkgs->{$pkgname}{license} if (!$license);
+$version = $pkgs->{$pkgname}{version} if (!$version);
+$version = $default_version if (!$version);
+
 $shortdesc =~ s/\.$//;
 $version =~ s:/::g;
 $version =~ s: :_:g; # 5th edition
@@ -47,6 +55,7 @@ $license =~ s: gpl2\+ : gnu-gpl-v2 :;
 $license =~ s: gpl3 : gnu-gpl-v3 :;
 $license =~ s: gpl3\+ : gnu-gpl-v3 :;
 $license =~ s: lppl1 : lppl-1.0 :;
+$license =~ s: lppl1.1 : lppl-1.2 :;
 $license =~ s: lppl1.2 : lppl-1.2 :;
 $license =~ s: lppl : lppl-1.3c :;
 $license =~ s: lppl1.3 : lppl-1.3c :;
@@ -101,3 +110,31 @@ close(MAKE);
 
 print STDERR "$pkgname $version rev $revision ($license) $shortdesc $homepage \n\n";
 print "PKG=$pkgname VERSION=$version REV=$revision LICENSE=\"$license\" HOMEPAGE=$homepage\n";
+
+sub parse_catalogue_tlpdb {
+    my ($file_path) = @_;
+    open my $fh, $file_path
+        or die "Cannot open $file_path: $!";
+
+    local $/ = ""; # Read file in blank-line-delimited paragraphs
+    my %packages;
+
+    while (my $record = <$fh>) {
+        my ($pkg_name, %fields);
+
+        $fields{shortdesc} = $fields{license} = $fields{version} = $fields{longdesc} = "";
+        for my $line (split /\R/, $record) {
+            $pkg_name = $1,next if ($line =~ /^name (\S+)/);
+            $fields{shortdesc} = $1,next if ($line =~ /^shortdesc +(.+)/);
+            $fields{license} = " $1 ",next if ($line =~ /^catalogue-license +(.+)/);
+            $fields{version} = $1,next if ($line =~ /^catalogue-version +(.+)/);
+            $fields{longdesc} .= "$1\n",next if ($line =~ /^longdesc +(.+)/);
+        }
+
+        $packages{$pkg_name} = \%fields if defined $pkg_name;
+    }
+
+    close $fh;
+    return \%packages;
+}
+

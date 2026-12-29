@@ -1,12 +1,14 @@
-# $NetBSD: Makefile,v 1.23 2026/05/26 20:35:53 markd Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/29 04:47:51 markd Exp $
 
-PKGNAME=	texlive2pkg-1.15
+PKGNAME=	texlive2pkg-1.16
 CATEGORIES=	pkgtools
 
 MAINTAINER=	markd@NetBSD.org
 HOMEPAGE=	# none
 COMMENT=	Tool to automate initial steps in building a texlive package
 LICENSE=	modified-bsd
+
+DEPENDS+=		tex-texlive-catalogue>=81740:../../print/tex-texlive-catalogue
 
 WRKSRC=			${WRKDIR}
 NO_CHECKSUM=		yes
@@ -17,7 +19,7 @@ USE_TOOLS+=		ftp:run perl:run xzcat:run
 SUBST_CLASSES+=		tools
 SUBST_STAGE.tools=	pre-configure
 SUBST_MESSAGE.tools=	Substituting tool locations.
-SUBST_FILES.tools=	texlive2pkg.sh
+SUBST_FILES.tools=	texlive2pkg.sh texlive.pkg
 SUBST_VARS.tools=	DISTDIR MAKE PREFIX
 SUBST_SED.tools=	-e 's,@FTP@,${TOOLS_PATH.ftp},g'
 
