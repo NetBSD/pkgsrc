@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.23 2026/04/03 02:53:10 markd Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/29 22:02:29 markd Exp $
 
 DISTNAME=	collection-latex
-PKGNAME=	texlive-${DISTNAME}-2026
+PKGNAME=	texlive-${DISTNAME}-2026.80953
 CATEGORIES=	meta-pkgs
-TEXLIVE_REV=	78568
+TEXLIVE_REV=	80953
 MASTER_SITES=	# empty
 
 MAINTAINER=	minskim@NetBSD.org
@@ -21,6 +21,7 @@ DEPENDS+=	tex-auxhook-[0-9]*:../../print/tex-auxhook
 DEPENDS+=	tex-babel>=3.8lnb2:../../print/tex-babel
 DEPENDS+=	tex-babel-english>=3.3p:../../print/tex-babel-english
 DEPENDS+=	tex-babelbib>=1.29:../../print/tex-babelbib
+DEPENDS+=	tex-backref-[0-9]*:../../print/tex-backref
 DEPENDS+=	tex-bigintcalc-[0-9]*:../../print/tex-bigintcalc
 DEPENDS+=	tex-bitset-[0-9]*:../../print/tex-bitset
 DEPENDS+=	tex-bookmark-[0-9]*:../../print/tex-bookmark
@@ -45,7 +46,6 @@ DEPENDS+=	tex-intcalc-[0-9]*:../../print/tex-intcalc
 DEPENDS+=	tex-kvdefinekeys-[0-9]*:../../print/tex-kvdefinekeys
 DEPENDS+=	tex-kvoptions-[0-9]*:../../print/tex-kvoptions
 DEPENDS+=	tex-kvsetkeys-[0-9]*:../../print/tex-kvsetkeys
-DEPENDS+=	tex-l3backend-[0-9]*:../../devel/tex-l3backend
 DEPENDS+=	tex-l3kernel-[0-9]*:../../devel/tex-l3kernel
 DEPENDS+=	tex-l3packages-[0-9]*:../../devel/tex-l3packages
 DEPENDS+=	tex-latex>=2010:../../print/tex-latex
@@ -59,11 +59,12 @@ DEPENDS+=	tex-ltxmisc>=2010:../../print/tex-ltxmisc
 DEPENDS+=	tex-lua-uni-algos-[0-9]*:../../print/tex-lua-uni-algos
 DEPENDS+=	tex-mfnfss>=2009:../../print/tex-mfnfss
 DEPENDS+=	tex-mptopdf>=2010:../../graphics/tex-mptopdf
+DEPENDS+=	tex-nameref-[0-9]*::../../print/tex-nameref
 DEPENDS+=	tex-natbib>=8.31b:../../print/tex-natbib
 DEPENDS+=	tex-oberdiek>=2009nb2:../../print/tex-oberdiek
 DEPENDS+=	tex-pagesel-[0-9]*:../../print/tex-pagesel
 DEPENDS+=	tex-pdfescape-[0-9]*:../../print/tex-pdfescape
-DEPENDS+=	tex-pdfmanagement-testphase-[0-9]*:../../print/tex-pdfmanagement-testphase
+DEPENDS+=	tex-pdfmanagement-[0-9]*:../../print/tex-pdfmanagement
 DEPENDS+=	tex-pdftexcmds-[0-9]*:../../print/tex-pdftexcmds
 DEPENDS+=	tex-pslatex-[0-9]*:../../print/tex-pslatex
 DEPENDS+=	tex-psnfss>=9.2anb1:../../fonts/tex-psnfss
