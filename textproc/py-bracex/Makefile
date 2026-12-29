@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/12/16 07:06:47 adam Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/29 18:28:09 adam Exp $
 
-DISTNAME=	bracex-3.3
+DISTNAME=	bracex-3.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=b/bracex/}
