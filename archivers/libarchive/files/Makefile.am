@@ -414,6 +414,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_archive_read_add_passphrase.c \
 	libarchive/test/test_archive_read_append_filter.c \
 	libarchive/test/test_archive_read_close_twice.c \
+	libarchive/test/test_archive_read_format_capabilities.c \
 	libarchive/test/test_archive_read_multiple_data_objects.c \
 	libarchive/test/test_archive_read_next_header_empty.c \
 	libarchive/test/test_archive_read_next_header_raw.c \
@@ -478,17 +479,20 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_read_disk.c \
 	libarchive/test/test_read_disk_directory_traversals.c \
 	libarchive/test/test_read_disk_entry_from_file.c \
+	libarchive/test/test_read_error_state.c \
 	libarchive/test/test_read_extract.c \
 	libarchive/test/test_read_file_nonexistent.c \
 	libarchive/test/test_read_files_compressed.c \
 	libarchive/test/test_read_filter_compress.c \
 	libarchive/test/test_read_filter_grzip.c \
 	libarchive/test/test_read_filter_gzip_recursive.c \
+	libarchive/test/test_read_filter_gzip_trailer.c \
 	libarchive/test/test_read_filter_lrzip.c \
 	libarchive/test/test_read_filter_lz4_raw.c \
 	libarchive/test/test_read_filter_lzop.c \
 	libarchive/test/test_read_filter_lzop_multiple_parts.c \
 	libarchive/test/test_read_filter_program.c \
+	libarchive/test/test_read_filter_program_early_close.c \
 	libarchive/test/test_read_filter_program_signature.c \
 	libarchive/test/test_read_filter_zstd_raw.c \
 	libarchive/test/test_read_filter_uudecode.c \
@@ -503,11 +507,14 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_read_format_7zip_issue2765.c \
 	libarchive/test/test_read_format_7zip_malformed.c \
 	libarchive/test/test_read_format_7zip_packinfo_digests.c \
+	libarchive/test/test_read_format_7zip_packinfo_oom.c \
+	libarchive/test/test_read_format_7zip_ppmd_oom.c \
 	libarchive/test/test_read_format_ar.c \
 	libarchive/test/test_read_format_cab.c \
 	libarchive/test/test_read_format_cab_filename.c \
 	libarchive/test/test_read_format_cab_lzx_16bit.c \
 	libarchive/test/test_read_format_cab_lzx_e8.c \
+	libarchive/test/test_read_format_cab_lzx_empty_huffman.c \
 	libarchive/test/test_read_format_cab_lzx_invalid_history.c \
 	libarchive/test/test_read_format_cab_lzx_oob.c \
 	libarchive/test/test_read_format_cab_mszip_oob.c \
@@ -543,6 +550,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_read_format_gtar_sparse_skip_entry.c \
 	libarchive/test/test_read_format_huge_rpm.c \
 	libarchive/test/test_read_format_iso_Z.c \
+	libarchive/test/test_read_format_iso_bad_block_size.c \
 	libarchive/test/test_read_format_iso_joliet_utf16be_cycle.c \
 	libarchive/test/test_read_format_iso_joliet_utf16be_overflow.c \
 	libarchive/test/test_read_format_iso_multi_extent.c \
@@ -562,6 +570,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_read_format_iso_rockridge_sl_leak.c \
 	libarchive/test/test_read_format_iso_rockridge_zf_overflow.c \
 	libarchive/test/test_read_format_iso_zisofs_overflow.c \
+	libarchive/test/test_read_format_iso_zisofs_truncated.c \
 	libarchive/test/test_read_format_lha.c \
 	libarchive/test/test_read_format_lha_amiga_script.c \
 	libarchive/test/test_read_format_lha_bugfix_0.c \
@@ -587,22 +596,30 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_read_format_rar5_bad_tables.c \
 	libarchive/test/test_read_format_rar5_block_hdr_fail_loop.c \
 	libarchive/test/test_read_format_rar5_extra_field_underflow.c \
+	libarchive/test/test_read_format_rar5_extra_record_toosmall.c \
+	libarchive/test/test_read_format_rar5_failed_table.c \
 	libarchive/test/test_read_format_rar5_header_size_wraparound.c \
 	libarchive/test/test_read_format_rar5_loop_bug.c \
 	libarchive/test/test_read_format_rar5_redir_overflow.c \
+	libarchive/test/test_read_format_rar5_solid_window_grow.c \
+	libarchive/test/test_read_format_rar5_solid_window_history.c \
 	libarchive/test/test_read_format_rar5_truncated_htime.c \
 	libarchive/test/test_read_format_rar5_varint_near_eof.c \
 	libarchive/test/test_read_format_raw.c \
 	libarchive/test/test_read_format_tar.c \
+	libarchive/test/test_read_format_tar_acl_entry_limit.c \
 	libarchive/test/test_read_format_tar_acl_oob_read.c \
 	libarchive/test/test_read_format_tar_V_negative_size.c \
 	libarchive/test/test_read_format_tar_concatenated.c \
 	libarchive/test/test_read_format_tar_empty_pax.c \
 	libarchive/test/test_read_format_tar_empty_filename.c \
 	libarchive/test/test_read_format_tar_empty_with_gnulabel.c \
+	libarchive/test/test_read_format_tar_nodata_size.c \
 	libarchive/test/test_read_format_tar_filename.c \
 	libarchive/test/test_read_format_tar_gnu_sparse_map.c \
+	libarchive/test/test_read_format_tar_sparse_remainder.c \
 	libarchive/test/test_read_format_tar_invalid_pax_size.c \
+	libarchive/test/test_read_format_tar_linkname_on_file.c \
 	libarchive/test/test_read_format_tar_mac_metadata.c \
 	libarchive/test/test_read_format_tar_pax_g_large.c \
 	libarchive/test/test_read_format_tar_pax_global_header.c \
@@ -611,6 +628,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_read_format_tar_pax_sun_holesdata.c \
 	libarchive/test/test_read_format_tar_pax_timestamps.c \
 	libarchive/test/test_read_format_tar_timestamp_overflow.c \
+	libarchive/test/test_read_format_tar_trailing_slash_size.c \
 	libarchive/test/test_read_format_tbz.c \
 	libarchive/test/test_read_format_tgz.c \
 	libarchive/test/test_read_format_tlz.c \
@@ -620,8 +638,10 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_read_format_warc.c \
 	libarchive/test/test_read_format_xar.c \
 	libarchive/test/test_read_format_xar_doublelink.c \
+	libarchive/test/test_read_format_xar_toc_checksum_size.c \
 	libarchive/test/test_read_format_zip.c \
 	libarchive/test/test_read_format_zip_7075_utf8_paths.c \
+	libarchive/test/test_read_format_zip_7855_short.c \
 	libarchive/test/test_read_format_zip_ambiguous_timestamps.c \
 	libarchive/test/test_read_format_zip_comment_stored.c \
 	libarchive/test/test_read_format_zip_dos_mtime_precedence.c \
@@ -645,7 +665,10 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_read_format_zip_padded.c \
 	libarchive/test/test_read_format_zip_sfx.c \
 	libarchive/test/test_read_format_zip_size_exceeds_declared.c \
+	libarchive/test/test_read_format_zip_streamable_length_at_end.c \
 	libarchive/test/test_read_format_zip_streamable_skip.c \
+	libarchive/test/test_read_format_zip_streamable_size_mismatch.c \
+	libarchive/test/test_read_format_zip_streamable_symlink.c \
 	libarchive/test/test_read_format_zip_symlink_unsupported_compression.c \
 	libarchive/test/test_read_format_zip_traditional_encryption_data.c \
 	libarchive/test/test_read_format_zip_uncompressed_size_off_by_4gib.c \
@@ -676,6 +699,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_warn_missing_hardlink_target.c \
 	libarchive/test/test_write_disk.c \
 	libarchive/test/test_write_disk_appledouble.c \
+	libarchive/test/test_write_disk_appledouble_dotdot.c \
 	libarchive/test/test_write_disk_failures.c \
 	libarchive/test/test_write_disk_fixup.c \
 	libarchive/test/test_write_disk_hardlink.c \
@@ -712,6 +736,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_write_format_7zip_large.c \
 	libarchive/test/test_write_format_ar.c \
 	libarchive/test/test_write_format_cpio.c \
+	libarchive/test/test_write_format_cpio_bin_uid.c \
 	libarchive/test/test_write_format_cpio_empty.c \
 	libarchive/test/test_write_format_cpio_newc.c \
 	libarchive/test/test_write_format_cpio_odc.c \
@@ -725,6 +750,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_write_format_iso9660_empty.c \
 	libarchive/test/test_write_format_iso9660_filename.c \
 	libarchive/test/test_write_format_iso9660_joliet_id.c \
+	libarchive/test/test_write_format_iso9660_out_of_range_time.c \
 	libarchive/test/test_write_format_iso9660_rockridge.c \
 	libarchive/test/test_write_format_iso9660_rockridge_overflow.c \
 	libarchive/test/test_write_format_iso9660_rr_moved_notdir.c \
@@ -738,6 +764,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_write_format_mtree_dotdot.c \
 	libarchive/test/test_write_format_mtree_fflags.c \
 	libarchive/test/test_write_format_mtree_no_separator.c \
+	libarchive/test/test_write_format_mtree_duplicate_type.c \
 	libarchive/test/test_write_format_mtree_preset_digests.c \
 	libarchive/test/test_write_format_mtree_quoted_filename.c\
 	libarchive/test/test_write_format_mtree_null_deref.c \
@@ -748,6 +775,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_write_format_raw.c \
 	libarchive/test/test_write_format_raw_b64.c \
 	libarchive/test/test_write_format_shar_empty.c \
+	libarchive/test/test_write_format_shar_quoting.c \
 	libarchive/test/test_write_format_tar.c \
 	libarchive/test/test_write_format_tar_empty_dirname.c \
 	libarchive/test/test_write_format_tar_empty.c \
@@ -756,6 +784,7 @@ libarchive_test_SOURCES= \
 	libarchive/test/test_write_format_tar_v7tar.c \
 	libarchive/test/test_write_format_warc.c \
 	libarchive/test/test_write_format_warc_empty.c \
+	libarchive/test/test_write_format_warc_long_pathname.c \
 	libarchive/test/test_write_format_xar.c \
 	libarchive/test/test_write_format_xar_bugs.c \
 	libarchive/test/test_write_format_xar_empty.c \
@@ -792,10 +821,12 @@ libarchive_test_LDADD= $(LTLIBICONV)
 
 # The "list.h" file just lists all of the tests defined in all of the sources.
 # Building it automatically provides a sanity-check on libarchive_test_SOURCES
-# above.
-libarchive/test/list.h: $(libarchive_test_SOURCES)
+# above.  Also rebuild it if Makefile might have added/removed a test source.
+libarchive/test/list.h: $(libarchive_test_SOURCES) Makefile
 	@$(MKDIR_P) libarchive/test
 	$(AM_V_GEN)grep -h '^DEFINE_TEST(' $^ | LC_COLLATE=C sort > $@
+# `list.h` is required for test_main.c, even on the first build
+test_utils/libarchive_test-test_main.$(OBJEXT): libarchive/test/list.h
 
 libarchive_TESTS_ENVIRONMENT= LIBARCHIVE_TEST_FILES=`cd $(top_srcdir);/bin/pwd`/libarchive/test LRZIP=NOCONFIG
 
@@ -969,11 +1000,14 @@ libarchive_test_EXTRA_DIST=\
 	libarchive/test/test_read_format_7zip_malformed3.7z.uu \
 	libarchive/test/test_read_format_7zip_malformed4.7z.uu \
 	libarchive/test/test_read_format_7zip_malformed_numfiles_oom.7z.uu \
+	libarchive/test/test_read_format_7zip_malformed_unpack_streams.7z.uu \
 	libarchive/test/test_read_format_7zip_null_client_next.7z.uu \
 	libarchive/test/test_read_format_7zip_packinfo_digests.7z.uu \
+	libarchive/test/test_read_format_7zip_packinfo_oom.7z.uu \
 	libarchive/test/test_read_format_7zip_ppmd.7z.uu \
 	libarchive/test/test_read_format_7zip_ppmd_arm64.7z.uu \
 	libarchive/test/test_read_format_7zip_ppmd_bcj.7z.uu \
+	libarchive/test/test_read_format_7zip_ppmd_oom.7z.uu \
 	libarchive/test/test_read_format_7zip_ppmd_small_block.7z.uu \
 	libarchive/test/test_read_format_7zip_sfx_boundary_elf.elf.uu \
 	libarchive/test/test_read_format_7zip_sfx_boundary_pe.exe.uu \
@@ -1056,7 +1090,9 @@ libarchive_test_EXTRA_DIST=\
 	libarchive/test/test_read_format_iso_zisofs_overflow.iso.uu \
 	libarchive/test/test_read_format_lha_amiga_script.lha.uu \
 	libarchive/test/test_read_format_lha_bugfix_0.lzh.uu \
+	libarchive/test/test_read_format_lha_dirname_invalid.lzh.uu \
 	libarchive/test/test_read_format_lha_filename_cp932.lzh.uu \
+	libarchive/test/test_read_format_lha_filename_invalid.lzh.uu \
 	libarchive/test/test_read_format_lha_filename_utf16.lzh.uu \
 	libarchive/test/test_read_format_lha_header0.lzh.uu \
 	libarchive/test/test_read_format_lha_header1.lzh.uu \
@@ -1126,6 +1162,10 @@ libarchive_test_EXTRA_DIST=\
 	libarchive/test/test_read_format_rar5_extra_data_size_toolong.rar.Z.uu \
 	libarchive/test/test_read_format_rar5_extra_field_underflow.rar.uu \
 	libarchive/test/test_read_format_rar5_extra_field_version.rar.uu \
+	libarchive/test/test_read_format_rar5_extra_record_toosmall.rar.uu \
+	libarchive/test/test_read_format_rar5_extra_record_toosmall_htime.rar.uu \
+	libarchive/test/test_read_format_rar5_failed_table_nonsolid.rar.uu \
+	libarchive/test/test_read_format_rar5_failed_table_solid.rar.uu \
 	libarchive/test/test_read_format_rar5_fileattr.rar.uu \
 	libarchive/test/test_read_format_rar5_group_name_toolong.rar.uu \
 	libarchive/test/test_read_format_rar5_hardlink.rar.uu \
@@ -1134,6 +1174,9 @@ libarchive_test_EXTRA_DIST=\
 	libarchive/test/test_read_format_rar5_leftshift2.rar.uu \
 	libarchive/test/test_read_format_rar5_loop_bug.rar.uu \
 	libarchive/test/test_read_format_rar5_redir_overflow.rar.uu \
+	libarchive/test/test_read_format_rar5_solid_window_grow.rar.uu \
+	libarchive/test/test_read_format_rar5_solid_window_history.rar.uu \
+	libarchive/test/test_read_format_rar5_solid_window_shrink.rar.uu \
 	libarchive/test/test_read_format_rar5_multiarchive.part01.rar.uu \
 	libarchive/test/test_read_format_rar5_multiarchive.part02.rar.uu \
 	libarchive/test/test_read_format_rar5_multiarchive.part03.rar.uu \
@@ -1185,6 +1228,7 @@ libarchive_test_EXTRA_DIST=\
 	libarchive/test/test_read_format_tar_filename_koi8r.tar.Z.uu \
 	libarchive/test/test_read_format_tar_gnu_sparse_map_invalid.tar.uu \
 	libarchive/test/test_read_format_tar_gnu_sparse_map_overflow.tar.uu \
+	libarchive/test/test_read_format_tar_sparse_remainder.tar.uu \
 	libarchive/test/test_read_format_tar_invalid_pax_size.tar.uu \
 	libarchive/test/test_read_format_tar_mac_metadata_1.tar.uu \
 	libarchive/test/test_read_format_tar_pax_g_large.tar.uu \
@@ -1213,6 +1257,7 @@ libarchive_test_EXTRA_DIST=\
 	libarchive/test/test_read_format_xar_toc_premature_stream_end_control.xar.uu \
 	libarchive/test/test_read_format_zip.zip.uu \
 	libarchive/test/test_read_format_zip_7075_utf8_paths.zip.uu \
+	libarchive/test/test_read_format_zip_7075_versions.zip.uu \
 	libarchive/test/test_read_format_zip_7z_deflate.zip.uu \
 	libarchive/test/test_read_format_zip_7z_lzma.zip.uu \
 	libarchive/test/test_read_format_zip_bz2_hang.zip.uu \
@@ -1232,6 +1277,7 @@ libarchive_test_EXTRA_DIST=\
 	libarchive/test/test_read_format_zip_filename_utf8_ru2.zip.uu \
 	libarchive/test/test_read_format_zip_high_compression.zip.uu \
 	libarchive/test/test_read_format_zip_length_at_end.zip.uu \
+	libarchive/test/test_read_format_zip_streamable_length_at_end.zip.uu \
 	libarchive/test/test_read_format_zip_lzma.zipx.uu \
 	libarchive/test/test_read_format_zip_lzma_alone_large_size.zip.uu \
 	libarchive/test/test_read_format_zip_lzma_alone_leak.zipx.uu \
@@ -1255,6 +1301,8 @@ libarchive_test_EXTRA_DIST=\
 	libarchive/test/test_read_format_zip_sfx.uu \
 	libarchive/test/test_read_format_zip_size_exceeds_declared_deflate.zip.uu \
 	libarchive/test/test_read_format_zip_size_exceeds_declared_stored.zip.uu \
+	libarchive/test/test_read_format_zip_streamable_size_mismatch.zip.uu \
+	libarchive/test/test_read_format_zip_streamable_symlink.zip.uu \
 	libarchive/test/test_read_format_zip_symlink.zip.uu \
 	libarchive/test/test_read_format_zip_symlink_unsupported_compression.zip.uu \
 	libarchive/test/test_read_format_zip_traditional_encryption_data.zip.uu \
@@ -1275,6 +1323,7 @@ libarchive_test_EXTRA_DIST=\
 	libarchive/test/test_read_format_zip_zip64b.zip.uu \
 	libarchive/test/test_read_format_zip_zipx_lzma_oom.zipx.uu \
 	libarchive/test/test_read_format_zip_zstd.zipx.uu \
+	libarchive/test/test_read_format_zip_zstd_full_buffer.zip.uu \
 	libarchive/test/test_read_format_zip_zstd_multi.zipx.uu \
 	libarchive/test/test_read_large_splitted_rar_aa.uu \
 	libarchive/test/test_read_large_splitted_rar_ab.uu \
@@ -1404,6 +1453,7 @@ noinst_HEADERS+= \
 bsdtar_test_SOURCES= \
 	$(test_utils_SOURCES) \
 	tar/test/test_0.c \
+	tar/test/test_bad_header_checksum.c \
 	tar/test/test_basic.c \
 	tar/test/test_copy.c \
 	tar/test/test_copy_data_warning.c \
@@ -1487,9 +1537,12 @@ bsdtar_test_CPPFLAGS=\
 	-I$(top_builddir)/tar/test \
 	$(PLATFORMCPPFLAGS)
 
-tar/test/list.h: $(bsdtar_test_SOURCES)
+# Depend on Makefile so we rebuild list.h if a test source is added/removed.
+tar/test/list.h: $(bsdtar_test_SOURCES) Makefile
 	@$(MKDIR_P) tar/test
 	$(AM_V_GEN)grep -h '^DEFINE_TEST(' $^ | LC_COLLATE=C sort > $@
+# `list.h` is required for test_main.c, even on the first build
+test_utils/bsdtar_test-test_main.$(OBJEXT): tar/test/list.h
 
 if BUILD_BSDTAR
 bsdtar_test_programs= bsdtar_test
@@ -1501,6 +1554,7 @@ endif
 
 bsdtar_test_EXTRA_DIST= \
 	tar/test/list.h \
+	tar/test/test_bad_header_checksum.tar.uu \
 	tar/test/test_copy_data_warning.lzh.uu \
 	tar/test/test_extract.tar.Z.uu \
 	tar/test/test_extract.tar.bz2.uu \
@@ -1648,9 +1702,12 @@ bsdcpio_test_CPPFLAGS= \
 	$(PLATFORMCPPFLAGS)
 bsdcpio_test_LDADD=libarchive_fe.la
 
-cpio/test/list.h: $(bsdcpio_test_SOURCES)
+# Depend on Makefile so we rebuild list.h if a test source is added/removed.
+cpio/test/list.h: $(bsdcpio_test_SOURCES) Makefile
 	@$(MKDIR_P) cpio/test
 	$(AM_V_GEN)grep -h '^DEFINE_TEST(' $^ | LC_COLLATE=C sort > $@
+# `list.h` is required for test_main.c, even on the first build
+test_utils/bsdcpio_test-test_main.$(OBJEXT): cpio/test/list.h
 
 if BUILD_BSDCPIO
 bsdcpio_test_programs= bsdcpio_test
@@ -1771,9 +1828,12 @@ bsdcat_test_CPPFLAGS= \
 	$(PLATFORMCPPFLAGS)
 bsdcat_test_LDADD=libarchive_fe.la
 
-cat/test/list.h: $(bsdcat_test_SOURCES)
+# Depend on Makefile so we rebuild list.h if a test source is added/removed.
+cat/test/list.h: $(bsdcat_test_SOURCES) Makefile
 	@$(MKDIR_P) cat/test
 	$(AM_V_GEN)grep -h '^DEFINE_TEST(' $^ | LC_COLLATE=C sort > $@
+# `list.h` is required for test_main.c, even on the first build
+test_utils/bsdcat_test-test_main.$(OBJEXT): cat/test/list.h
 
 if BUILD_BSDCAT
 bsdcat_test_programs= bsdcat_test
@@ -1883,6 +1943,7 @@ bsdunzip_test_SOURCES= \
 	unzip/test/test_d.c \
 	unzip/test/test_j.c \
 	unzip/test/test_L.c \
+	unzip/test/test_list.c \
 	unzip/test/test_n.c \
 	unzip/test/test_o.c \
 	unzip/test/test_q.c \
@@ -1906,9 +1967,12 @@ bsdunzip_test_CPPFLAGS= \
 	$(PLATFORMCPPFLAGS)
 bsdunzip_test_LDADD=libarchive_fe.la
 
-unzip/test/list.h: $(bsdunzip_test_SOURCES)
+# Depend on Makefile so we rebuild list.h if a test source is added/removed.
+unzip/test/list.h: $(bsdunzip_test_SOURCES) Makefile
 	@$(MKDIR_P) unzip/test
 	$(AM_V_GEN)grep -h '^DEFINE_TEST(' $^ | LC_COLLATE=C sort > $@
+# `list.h` is required for test_main.c, even on the first build
+test_utils/bsdunzip_test-test_main.$(OBJEXT): unzip/test/list.h
 
 if BUILD_BSDUNZIP
 bsdunzip_test_programs= bsdunzip_test

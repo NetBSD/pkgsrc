@@ -1,4 +1,5 @@
 DEFINE_TEST(test_0)
+DEFINE_TEST(test_bad_header_checksum)
 DEFINE_TEST(test_basic)
 DEFINE_TEST(test_copy)
 DEFINE_TEST(test_copy_data_warning)

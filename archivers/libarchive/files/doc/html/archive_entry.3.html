@@ -1,5 +1,5 @@
 <!-- Creator     : groff version 1.23.0 -->
-<!-- CreationDate: Fri Oct 30 20:36:35 2026 -->
+<!-- CreationDate: Tue Dec 22 14:34:32 2026 -->
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 "http://www.w3.org/TR/html4/loose.dtd">
 <html>
@@ -170,6 +170,16 @@ object will transparently convert formats using the current
 locale. Similarly, if you store a wide string and then store
 a narrow string for the same data, the previously-set wide
 string will be discarded in favor of the new data.</p>
+
+<p style="margin-left:9%; margin-top: 1em">Strings returned
+by the accessor functions are owned by the struct
+archive_entry object. They remain valid until the
+corresponding field is changed, until the object is cleared
+with <b>archive_entry_clear</b>(), or until the object is
+freed with <b>archive_entry_free</b>(). The caller must not
+free them. An application that needs to keep a string after
+the entry is modified or released must make its own
+copy.</p>
 
 <p style="margin-top: 1em"><b>SEE ALSO</b></p>
 
