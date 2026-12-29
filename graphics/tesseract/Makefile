@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.103 2026/12/18 13:32:41 wiz Exp $
+# $NetBSD: Makefile,v 1.104 2026/12/29 08:19:13 adam Exp $
 
-DISTNAME=	tesseract-5.5.5
-PKGREVISION=	2
+DISTNAME=	tesseract-5.5.6
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tesseract-ocr/}
 DISTFILES=	${DEFAULT_DISTFILES}
