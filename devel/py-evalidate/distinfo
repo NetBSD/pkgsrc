@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/11/25 14:03:48 adam Exp $
+$NetBSD: distinfo,v 1.6 2026/12/29 13:12:01 adam Exp $
 
-BLAKE2s (evalidate-2.1.9.tar.gz) = 342991b3f7aa94fd9b1ac3fc8fb13f0851d408139d76e79b74b585cfe4f1b0a4
-SHA512 (evalidate-2.1.9.tar.gz) = 379294f6a4c4f679119cbc2ffaae9207e590aaa54add8a178e750d23eced0c2e7d9e337ba0bec372c969d2264f1e884e557812f2d84bc8b0ebae8a9743e33f24
-Size (evalidate-2.1.9.tar.gz) = 15630 bytes
+BLAKE2s (evalidate-2.2.0.tar.gz) = b8d7daf443a059f7473c55fb65b4bad33cbda90659ee8a82289a817eb1d711e0
+SHA512 (evalidate-2.2.0.tar.gz) = cd74547503474fa5e9314b669ea7270ec0d3e1f2af2fd0c1bfd636e172d352eaf463cc152b711b644fc272d68473c361c19c501056a727f260935bed0b5e8340
+Size (evalidate-2.2.0.tar.gz) = 20033 bytes
