@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9503 2026/12/29 17:05:14 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9504 2026/12/29 17:28:05 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13961,3 +13961,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated time/hs-text-iso8601 to 0.2.0.0 [pho 2026-12-29]
 	Updated converters/hs-aeson to 2.3.3.0 [pho 2026-12-29]
 	Updated devel/hs-base-compat to 0.15.0 [pho 2026-12-29]
+	Updated textproc/enchant2 to 2.8.23 [adam 2026-12-29]
+	Updated devel/libatomic_ops to 7.10.2 [adam 2026-12-29]
