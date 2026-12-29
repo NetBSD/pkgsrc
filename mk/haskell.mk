@@ -1,4 +1,4 @@
-# $NetBSD: haskell.mk,v 1.74 2026/06/13 14:37:38 wiz Exp $
+# $NetBSD: haskell.mk,v 1.75 2026/12/29 08:17:48 pho Exp $
 #
 # This Makefile fragment handles Haskell Cabal packages. Package
 # configuration, building, installation, registration and unregistration
@@ -131,6 +131,7 @@ _DEF_VARS.haskell= \
 	_HASKELL_PKG_BIN \
 	_HASKELL_PKG_DESCR_FILE_OR_DIR \
 	_HASKELL_PKG_ID_FILE \
+	_HASKELL_TMPDIR \
 	_HASKELL_VERSION
 _USE_VARS.haskell= \
 	DISTNAME \
@@ -331,8 +332,9 @@ CONFIGURE_ARGS+=	--ghc-options=-optlm\ -r
 # ones via "-L/tmp/ghc_XXXX -Wl,-rpath,/tmp/ghc_XXXX -lghc_XX". This means
 # /tmp/ghc_* must be protected from getting removed by our wrappers. We
 # also want to be explicit about the path to be chosen for temporary files.
-CONFIGURE_ARGS+=		--ghc-options=-tmpdir\ ${TMPDIR:U/tmp:Q}
-BUILDLINK_PASSTHRU_DIRS+=	${TMPDIR:U/tmp:S,/$$,,}
+_HASKELL_TMPDIR=		${WRKDIR}/.ghc-tmp
+CONFIGURE_ARGS+=		--ghc-options=-tmpdir\ ${_HASKELL_TMPDIR:Q}
+BUILDLINK_PASSTHRU_DIRS+=	${_HASKELL_TMPDIR:Q}
 
 # Some packages lack PLIST but they may have things like PLIST.common.
 .if empty(PLIST_SRC)
@@ -426,6 +428,13 @@ WARNINGS+=	"[haskell.mk] The PLIST format is outdated."
 WARNINGS+=	"[haskell.mk] Set HS_UPDATE_PLIST=yes to update it automatically."
 .  endif
 .endif
+
+# The temporary directory must be created before GHC is invoked. The
+# earliest stage it would run is configure.
+.PHONY: mk-haskell-tmpdir
+pre-configure: mk-haskell-tmpdir
+mk-haskell-tmpdir:
+	${RUN}${MKDIR} ${_HASKELL_TMPDIR:Q}
 
 # Define configure target. There are 3 ways to run Setup.hs: [1] interpret
 # it with runghc, [2] compile it dynamically, and [3] compile it
