@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9465 2026/12/29 11:56:19 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9466 2026/12/29 12:01:07 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -13918,3 +13918,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-colour to 2.3.7 [pho 2026-12-29]
 	Updated devel/hs-ansi-terminal-types to 1.1.3 [pho 2026-12-29]
 	Updated devel/hs-ansi-terminal to 1.1.5 [pho 2026-12-29]
+	Updated devel/hs-transformers-compat to 0.8 [pho 2026-12-29]
