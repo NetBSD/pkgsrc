@@ -1,15 +1,11 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:38:41 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/29 19:54:31 pho Exp $
 
-DISTNAME=	base64-1.0
-PKGREVISION=	5
+DISTNAME=	base64-2.1
 CATEGORIES=	converters
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Modern RFC 4648-compliant Base64 library
 LICENSE=	modified-bsd
-
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base
 
 .include "../../textproc/hs-text-short/buildlink3.mk"
 .include "../../mk/haskell.mk"
