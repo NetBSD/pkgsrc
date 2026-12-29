@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/01/30 05:39:44 pho Exp $
+$NetBSD: distinfo,v 1.9 2026/12/29 18:57:58 pho Exp $
 
-BLAKE2s (cassava-0.5.3.2.tar.gz) = 077afb7f1ea85bdc9a866ae43db6844f59ca222c63ac5072455fa51a270a5f32
-SHA512 (cassava-0.5.3.2.tar.gz) = e0a73f196740aeb46a914602ddfe28a091a7fcbcc7f1aca28a5f25f31969684f06463c9cee8c05f0597d2318863d29faa6cecee9d9e9f7ebe070ef3e056f9e5e
-Size (cassava-0.5.3.2.tar.gz) = 37741 bytes
+BLAKE2s (cassava-0.5.4.1.tar.gz) = 3211901e849507b02a8e25566ae2e4ae31d53a109e98d532e15dc1d39ff528d3
+SHA512 (cassava-0.5.4.1.tar.gz) = dba0e13e36456e7509106e5b9f57e3e41ffbd6298af1118d5e0654d038a9221563f14a40120c4e1552d8d9943b452e7f6936183af0afa75a31023116db9a176f
+Size (cassava-0.5.4.1.tar.gz) = 38097 bytes

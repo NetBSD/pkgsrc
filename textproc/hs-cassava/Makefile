@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.20 2026/11/13 14:39:48 pho Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/29 18:57:58 pho Exp $
 
-DISTNAME=	cassava-0.5.3.2
-PKGREVISION=	4
+DISTNAME=	cassava-0.5.4.1
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

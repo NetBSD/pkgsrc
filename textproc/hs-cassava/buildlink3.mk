@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/11/13 14:39:48 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/29 18:57:58 pho Exp $
 
 BUILDLINK_TREE+=	hs-cassava
 
 .if !defined(HS_CASSAVA_BUILDLINK3_MK)
 HS_CASSAVA_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-cassava+=	hs-cassava>=0.5.3
-BUILDLINK_ABI_DEPENDS.hs-cassava+=	hs-cassava>=0.5.3.2nb4
+BUILDLINK_API_DEPENDS.hs-cassava+=	hs-cassava>=0.5.4
+BUILDLINK_ABI_DEPENDS.hs-cassava+=	hs-cassava>=0.5.4.1
 BUILDLINK_PKGSRCDIR.hs-cassava?=	../../textproc/hs-cassava
 
 .include "../../textproc/hs-attoparsec/buildlink3.mk"
