@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.54 2026/12/17 08:34:29 markd Exp $
+# $NetBSD: Makefile,v 1.55 2026/12/29 05:41:30 markd Exp $
 
 DISTNAME=	collection-pictures
 PKGNAME=	texlive-${DISTNAME}-2026pre1
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	81368
+TEXLIVE_REV=	81661
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -230,8 +230,6 @@ DEPENDS+=	tex-tikz-cd-[0-9]*:../../graphics/tex-tikz-cd
 # depend tikz-dependency
 # depend tikz-dimline
 # depend tikz-ext
-# depend tikz-feynhand
-# depend tikz-feynman
 # depend tikz-imagelabels
 # depend tikz-inet
 # depend tikz-kalender
