@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 10:15:04 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/29 19:38:26 pho Exp $
 
-BLAKE2s (void-0.7.3.tar.gz) = 76ea89abdd352ee3a5ec5d2d3a0f398058d9d72be437e96500dfc57b3d7aa1ff
-SHA512 (void-0.7.3.tar.gz) = d9ecf726c6f7806d25d7d3f759a94d8b82c21c348b1cb7943c48d799bbdfdc01d9d729f1a64aebbf66d52275f2e69fa2b060db2fcb408b83a23ccff2730d8a11
-Size (void-0.7.3.tar.gz) = 6741 bytes
+BLAKE2s (void-0.7.4.tar.gz) = 6e6ea55f80925f520826643b08538ed7f97b557b8f7b0f7969a2bb166d298809
+SHA512 (void-0.7.4.tar.gz) = a24fa4aeeae68d93916c03a88afd2d75e41028fda90e0232468debecb515b67e66ca9ba591efd8d508f427f306d8c4e6b72c09c1817228dc334e8d5747e5f7a0
+Size (void-0.7.4.tar.gz) = 3550 bytes
