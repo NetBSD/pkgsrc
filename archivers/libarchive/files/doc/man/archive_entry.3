@@ -121,6 +121,18 @@ using the current locale.
 Similarly, if you store a wide string and then store a
 narrow string for the same data, the previously-set wide string will
 be discarded in favor of the new data.
+.PP
+Strings returned by the accessor functions are owned by the
+Tn struct archive_entry
+object.
+They remain valid until the corresponding field is changed,
+until the object is cleared with
+\fB\%archive_entry_clear\fP(),
+or until the object is freed with
+\fB\%archive_entry_free\fP().
+The caller must not free them.
+An application that needs to keep a string after the entry is modified
+or released must make its own copy.
 .SH SEE ALSO
 .ad l
 \fBarchive_entry_acl\fP(3),

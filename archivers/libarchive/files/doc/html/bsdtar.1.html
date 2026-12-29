@@ -1,5 +1,5 @@
 <!-- Creator     : groff version 1.23.0 -->
-<!-- CreationDate: Fri Oct 30 20:36:38 2026 -->
+<!-- CreationDate: Tue Dec 22 14:34:35 2026 -->
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 "http://www.w3.org/TR/html4/loose.dtd">
 <html>
@@ -112,6 +112,15 @@ the archive is opened. The pathnames or patterns on the
 command line indicate which items in the archive should be
 processed. Patterns are shell-style globbing patterns as
 documented in <i>tcsh</i>(1).</p>
+
+<p style="margin-left:9%; margin-top: 1em">If <b>tar</b>
+receives a SIGINFO signal (see the <b>status</b> argument
+for <i>stty</i>(1)) or a SIGUSR1 signal while writing
+entries in <b>-c</b>, <b>-r</b>, or <b>-u</b> mode, or while
+extracting entries to disk in <b>-x</b> mode, it writes a
+progress report to standard error. The report shows the
+number of files and bytes processed so far and the name of
+the current entry.</p>
 
 <p style="margin-top: 1em"><b>OPTIONS</b></p>
 
@@ -1491,11 +1500,12 @@ format and the output device. For tar and cpio formats, the
 last block of output is padded to a full block size if the
 output is being written to standard output or to a character
 or block device such as a tape drive. If the output is being
-written to a regular file, the last block will not be
-padded. Many compressors, including <i>gzip</i>(1) and
-<i>bzip2</i>(1), complain about the null padding when
-decompressing an archive created by <b>tar</b>, although
-they still extract it correctly.</p>
+written to a regular file, the last block will not be padded
+by default. Specifying <b>-b</b> explicitly pads the last
+block to the requested block size. Many compressors,
+including <i>gzip</i>(1) and <i>bzip2</i>(1), complain about
+the null padding when decompressing an archive created by
+<b>tar</b>, although they still extract it correctly.</p>
 
 <p style="margin-left:9%; margin-top: 1em">The compression
 and decompression are implemented internally, so there may

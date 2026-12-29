@@ -1,5 +1,5 @@
 <!-- Creator     : groff version 1.23.0 -->
-<!-- CreationDate: Fri Oct 30 20:36:36 2026 -->
+<!-- CreationDate: Tue Dec 22 14:34:33 2026 -->
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 "http://www.w3.org/TR/html4/loose.dtd">
 <html>
@@ -260,6 +260,15 @@ get accessor function.</p>
 
 <p style="margin-left:9%; margin-top: 1em"><b>archive_entry_set_XXX</b>()
 is an alias for <b>archive_entry_copy_XXX</b>().</p>
+
+<p style="margin-top: 1em"><b>RETURN VALUES</b></p>
+
+
+<p style="margin-left:9%;"><b>archive_entry_update_pathname_utf8</b>()
+returns 1 if the pathname was successfully converted to both
+multibyte and wide character strings in the current locale,
+or if NULL was passed to clear the pathname. It returns 0 if
+either conversion fails.</p>
 
 <p style="margin-top: 1em"><b>SEE ALSO</b></p>
 

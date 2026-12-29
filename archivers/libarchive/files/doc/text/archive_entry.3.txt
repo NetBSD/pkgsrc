@@ -79,6 +79,13 @@
        then store a narrow string for the same data, the  previously-set  wide
        string will be discarded in favor of the new data.
 
+       Strings	returned  by  the  accessor  functions are owned by the struct
+       archive_entry object.  They remain valid until the corresponding	 field
+       is  changed, until the object is cleared with 1marchive_entry_clear22m(), or
+       until the object is freed with 1marchive_entry_free22m().  The  caller  must
+       not  free  them.	  An application that needs to keep a string after the
+       entry is modified or released must make its own copy.
+
 1mSEE ALSO0m
        4marchive_entry_acl24m(3),  4marchive_entry_paths24m(3),	 4marchive_entry_perms24m(3),
        4marchive_entry_time24m(3), 4mlibarchive24m(3)

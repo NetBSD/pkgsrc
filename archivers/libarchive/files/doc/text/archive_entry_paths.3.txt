@@ -133,6 +133,12 @@
 
        1marchive_entry_set_XXX22m() is an alias for 1marchive_entry_copy_XXX22m().
 
+1mRETURN VALUES0m
+       1marchive_entry_update_pathname_utf822m() returns 1 if the pathname was suc‐
+       cessfully converted to both multibyte and wide character strings in the
+       current	locale,	 or  if NULL was passed to clear the pathname.	It re‐
+       turns 0 if either conversion fails.
+
 1mSEE ALSO0m
        4marchive_entry24m(3), 4mlibarchive24m(3)
 

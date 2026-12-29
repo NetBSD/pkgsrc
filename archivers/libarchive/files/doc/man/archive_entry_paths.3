@@ -182,6 +182,14 @@ It doesn't have a corresponding get accessor function.
 \fB\%archive_entry_set_XXX\fP()
 is an alias for
 \fB\%archive_entry_copy_XXX\fP().
+.SH RETURN VALUES
+.ad l
+\fB\%archive_entry_update_pathname_utf8\fP()
+returns 1 if the pathname was successfully converted to both multibyte
+and wide character strings in the current locale, or if
+.BR NULL
+was passed to clear the pathname.
+It returns 0 if either conversion fails.
 .SH SEE ALSO
 .ad l
 \fBarchive_entry\fP(3),
