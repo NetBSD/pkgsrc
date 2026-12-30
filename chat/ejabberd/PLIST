@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.70 2026/12/23 14:51:19 gdt Exp $
+@comment $NetBSD: PLIST,v 1.71 2026/12/30 20:04:40 gdt Exp $
 lib/${PKGNAME}/COPYING
 lib/${PKGNAME}/ebin/ELDAPv3.beam
 lib/${PKGNAME}/ebin/acl.beam
@@ -114,7 +114,10 @@ lib/${PKGNAME}/ebin/mod_antispam_dump.beam
 lib/${PKGNAME}/ebin/mod_antispam_files.beam
 lib/${PKGNAME}/ebin/mod_antispam_filter.beam
 lib/${PKGNAME}/ebin/mod_antispam_opt.beam
+lib/${PKGNAME}/ebin/mod_antispam_report.beam
 lib/${PKGNAME}/ebin/mod_antispam_rtbl.beam
+lib/${PKGNAME}/ebin/mod_antispam_rtbl_muc.beam
+lib/${PKGNAME}/ebin/mod_antispam_util.beam
 lib/${PKGNAME}/ebin/mod_auth_fast.beam
 lib/${PKGNAME}/ebin/mod_auth_fast_mnesia.beam
 lib/${PKGNAME}/ebin/mod_auth_fast_opt.beam
@@ -124,6 +127,7 @@ lib/${PKGNAME}/ebin/mod_avatar_opt.beam
 lib/${PKGNAME}/ebin/mod_block_strangers.beam
 lib/${PKGNAME}/ebin/mod_block_strangers_opt.beam
 lib/${PKGNAME}/ebin/mod_blocking.beam
+lib/${PKGNAME}/ebin/mod_blocking_opt.beam
 lib/${PKGNAME}/ebin/mod_bosh.beam
 lib/${PKGNAME}/ebin/mod_bosh_mnesia.beam
 lib/${PKGNAME}/ebin/mod_bosh_opt.beam

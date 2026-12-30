@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.81 2026/10/08 15:26:08 gdt Exp $
+$NetBSD: distinfo,v 1.82 2026/12/30 20:04:40 gdt Exp $
 
-BLAKE2s (ejabberd-26.09.tar.gz) = a42fabec811c138b615c56c85232a0718c33e941182b220c1209a5b6e93f1cdf
-SHA512 (ejabberd-26.09.tar.gz) = fe6afe8696dbe848b7820d21bae4833d3ad5ab05e0f715218d4fb8232e2fcd637cb546aba870fd075c09d782079e1ac455ecf99e635c73aa4e476e1536ede703
-Size (ejabberd-26.09.tar.gz) = 3026563 bytes
+BLAKE2s (ejabberd-26.12.tar.gz) = ad33c75c745cb24d37764d04623befb67ac5fac02638274d71d4ecfe20500c8b
+SHA512 (ejabberd-26.12.tar.gz) = 7de1fc53eb2c6c80ca2a37a4601c69ee633359da348afbbec6fcd5f27812144e57401f16ed842c04257900dafe1b673e2b28003b2bb2dd160ad3d71ce1669713
+Size (ejabberd-26.12.tar.gz) = 3097861 bytes
 SHA1 (patch-aa) = a0a21134adae1f2bbad58a001fb527ea18b70c99
 SHA1 (patch-src_mod__mam__sql.erl) = 54bc142dc4daa09da576a3f818e427f40d8b671b

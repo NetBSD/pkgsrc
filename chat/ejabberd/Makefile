@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.121 2026/12/23 14:51:19 gdt Exp $
+# $NetBSD: Makefile,v 1.122 2026/12/30 20:04:40 gdt Exp $
 
-DISTNAME=	ejabberd-26.09
-PKGREVISION=	1
+DISTNAME=	ejabberd-26.12
 CATEGORIES=	chat
 MASTER_SITES=	${MASTER_SITE_GITHUB:=processone/}
 
@@ -59,26 +58,27 @@ DEPENDS+=	erlang-epam>=1.0.14:../../security/erlang-epam
 # pkgsrc eredis is too old, so no redis for now
 #DEPENDS+=	erlang-eredis>=1.7.1:../../databases/erlang-eredis
 DEPENDS+=	erlang-erlydtl>=0.14.0:../../textproc/erlang-erlydtl
-DEPENDS+=	erlang-esip>=1.0.59:../../net/erlang-esip
+DEPENDS+=	erlang-esip>=1.0.62:../../net/erlang-esip
 DEPENDS+=	erlang-ezlib>=1.0.16:../../devel/erlang-ezlib
-DEPENDS+=	erlang-fast_tls>=1.1.25:../../security/erlang-fast_tls
-DEPENDS+=	erlang-fast_xml>=1.1.60:../../textproc/erlang-fast_xml
+DEPENDS+=	erlang-fast_tls>=1.1.27:../../security/erlang-fast_tls
+DEPENDS+=	erlang-fast_xml>=1.1.62:../../textproc/erlang-fast_xml
 DEPENDS+=	erlang-fast_yaml>=1.0.39:../../textproc/erlang-fast_yaml
-DEPENDS+=	erlang-idna>=7.1:../../net/erlang-idna
-DEPENDS+=	erlang-jose>=1.11.12:../../security/erlang-jose
+DEPENDS+=	erlang-idna>=8.0:../../net/erlang-idna
+DEPENDS+=	erlang-jose>=1.11.13:../../security/erlang-jose
 # --enable-lua, default off (used for importing from prosody)
 #DEPENDS+=	erlang-luerl>=1.2.0:../../lang/erlang-luerl
 DEPENDS+=	erlang-mqtree>=1.0.19:../../devel/erlang-mqtree
-DEPENDS+=	erlang-p1_acme>=1.0.30:../../security/erlang-p1_acme
+DEPENDS+=	erlang-p1_acme>=1.0.32:../../security/erlang-p1_acme
 DEPENDS+=	erlang-p1_mysql>=1.0.28:../../databases/erlang-p1_mysql
 DEPENDS+=	erlang-p1_oauth2>=0.6.14:../../security/erlang-p1_oauth2
-DEPENDS+=	erlang-p1_pgsql>=1.1.40:../../databases/erlang-p1_pgsql
+DEPENDS+=	erlang-p1_pgsql>=1.1.41:../../databases/erlang-p1_pgsql
 DEPENDS+=	erlang-p1_utils>=1.0.28:../../misc/erlang-p1_utils
 DEPENDS+=	erlang-pkix>=1.0.10:../../security/erlang-pkix
 # sqlite3: options.mk
 DEPENDS+=	erlang-stringprep>=1.0.33:../../textproc/erlang-stringprep
-DEPENDS+=	erlang-stun>=1.2.21:../../net/erlang-stun
-DEPENDS+=	erlang-xmpp>=1.13.4:../../net/erlang-xmpp
+DEPENDS+=	erlang-stun>=1.2.24:../../net/erlang-stun
+DEPENDS+=	erlang-uuid>=2.0.7:../../devel/erlang-uuid
+DEPENDS+=	erlang-xmpp>=1.14.0:../../net/erlang-xmpp
 DEPENDS+=	erlang-yconf>=1.0.22:../../textproc/erlang-yconf
 
 BUILD_DEFS+=		EJABBERD_USER EJABBERD_GROUP EJABBERD_LOGDIR
