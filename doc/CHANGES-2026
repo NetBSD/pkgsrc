@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9545 2026/12/30 04:19:02 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9546 2026/12/30 04:28:36 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14055,3 +14055,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Removed print/tex-hypernat [markd 2026-12-29]
 	Removed print/tex-hypernat-doc [markd 2026-12-29]
 	Updated converters/hs-microaeson to 0.1.0.3 [pho 2026-12-30]
+	Updated devel/hs-ipynb to 0.3 [pho 2026-12-30]
