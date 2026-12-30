@@ -1,11 +1,10 @@
-# $NetBSD: Makefile,v 1.128 2026/11/11 11:52:29 wiz Exp $
+# $NetBSD: Makefile,v 1.129 2026/12/30 12:23:34 adam Exp $
 
 BOOST_PACKAGE=		libs
 BOOST_COMMENT=		(binary libraries)
 BOOST_CONFIG=		installed
 BOOST_INSTALL_LIBS=	yes
 
-PKGREVISION= 1
 .include "../../meta-pkgs/boost/Makefile.common"
 
 INSTALLATION_DIRS+=	lib

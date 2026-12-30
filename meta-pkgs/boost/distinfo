@@ -1,10 +1,9 @@
-$NetBSD: distinfo,v 1.165 2026/08/24 07:41:50 adam Exp $
+$NetBSD: distinfo,v 1.166 2026/12/30 12:23:35 adam Exp $
 
-BLAKE2s (boost_1_92_0.tar.bz2) = 6f3402e35816533deda29fca748fdeab3d9d03e405b079ed08a679d79178d907
-SHA512 (boost_1_92_0.tar.bz2) = 408d1d96996e576d74dabfa43b01c94d46c1eff7452015c4c4eb75e89b70502bb29fea0c08b54a64dd24cc14ffe50cf30f423279524f4a820e864f5da9a8331c
-Size (boost_1_92_0.tar.bz2) = 199030664 bytes
-SHA1 (patch-boost_archive_basic__archive.hpp) = 1f809170538f83252dc2f368825622f7a9df96f9
-SHA1 (patch-boost_asio_detail_config.hpp) = 493de647c6832027bac563549653ba2b8f75b83c
+BLAKE2s (boost_1_93_0.tar.bz2) = 21cf2c83d8a5411f07f826133d46a5161f000e8f48a58eba4f8a865739a330ea
+SHA512 (boost_1_93_0.tar.bz2) = e0afeb3cd303506a10e9e30702e6cec5c21a819f209ff378983b868a890ece4e83ec6b0002e95203d0c1a3574df7f9b2acae86d7d84d0e0b9bbc1fd6ab6285c8
+Size (boost_1_93_0.tar.bz2) = 234106379 bytes
+SHA1 (patch-boost_archive_basic__archive.hpp) = 946c7edadaf5e5532e9f02a4bc1fef055aa3f4c7
 SHA1 (patch-boost_config_detail_posix__features.hpp) = 7d310574e7020c79c8bfa87cff4db0a2edc5b0bc
 SHA1 (patch-boost_config_detail_suffix.hpp) = 12e22085e7c292b2451ea8bc581beaddcb936252
 SHA1 (patch-boost_config_platform_bsd.hpp) = 7fb633809dcb4ac1c76d9f43fb4e9e288a83ff34

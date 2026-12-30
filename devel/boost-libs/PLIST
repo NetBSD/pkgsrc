@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.54 2026/08/24 07:41:49 adam Exp $
+@comment $NetBSD: PLIST,v 1.55 2026/12/30 12:23:34 adam Exp $
 lib/cmake/Boost-${PKGVERSION}/BoostConfig.cmake
 lib/cmake/Boost-${PKGVERSION}/BoostConfigVersion.cmake
 lib/cmake/BoostDetectToolset-${PKGVERSION}.cmake
@@ -24,8 +24,6 @@ ${PLIST.cobalt}lib/cmake/boost_cobalt_io-${PKGVERSION}/libboost_cobalt_io-varian
 ${PLIST.cobalt}lib/cmake/boost_cobalt_io-${PKGVERSION}/libboost_cobalt_io-variant-static.cmake
 lib/cmake/boost_container-${PKGVERSION}/boost_container-config-version.cmake
 lib/cmake/boost_container-${PKGVERSION}/boost_container-config.cmake
-lib/cmake/boost_container-${PKGVERSION}/libboost_container-variant-shared.cmake
-lib/cmake/boost_container-${PKGVERSION}/libboost_container-variant-static.cmake
 ${PLIST.context}lib/cmake/boost_context-${PKGVERSION}/boost_context-config-version.cmake
 ${PLIST.context}lib/cmake/boost_context-${PKGVERSION}/boost_context-config.cmake
 ${PLIST.context}lib/cmake/boost_context-${PKGVERSION}/libboost_context-variant-shared.cmake
@@ -207,9 +205,6 @@ ${PLIST.cobalt}lib/libboost_cobalt.so.${PKGVERSION}
 ${PLIST.cobalt}lib/libboost_cobalt_io.a
 ${PLIST.cobalt}lib/libboost_cobalt_io.so
 ${PLIST.cobalt}lib/libboost_cobalt_io.so.${PKGVERSION}
-lib/libboost_container.a
-lib/libboost_container.so
-lib/libboost_container.so.${PKGVERSION}
 ${PLIST.context}lib/libboost_context.a
 ${PLIST.context}lib/libboost_context.so
 ${PLIST.context}lib/libboost_context.so.${PKGVERSION}

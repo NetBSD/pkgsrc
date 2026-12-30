@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.26 2026/08/24 07:41:50 adam Exp $
+# $NetBSD: buildlink3.mk,v 1.27 2026/12/30 12:23:34 adam Exp $
 
 BUILDLINK_TREE+=	boost-mpi
 
@@ -6,8 +6,8 @@ BUILDLINK_TREE+=	boost-mpi
 BOOST_MPI_BUILDLINK3_MK:=
 
 # Use a dependency pattern that guarantees the proper ABI.
-BUILDLINK_API_DEPENDS.boost-mpi+=	boost-mpi-1.92.*
-BUILDLINK_ABI_DEPENDS.boost-mpi+=	boost-mpi>=1.92.0
+BUILDLINK_API_DEPENDS.boost-mpi+=	boost-mpi-1.93.*
+BUILDLINK_ABI_DEPENDS.boost-mpi+=	boost-mpi>=1.93.0
 BUILDLINK_PKGSRCDIR.boost-mpi?=		../../devel/boost-mpi
 
 .include "../../devel/boost-libs/buildlink3.mk"
