@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2024/02/03 03:05:31 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/30 05:34:56 markd Exp $
 
-BLAKE2s (bxjalipsum.r67620.tar.xz) = d3de4fbeaf4b427f53875ba20afdea43a3d6de5ac8a4e866cd42d8529427f55c
-SHA512 (bxjalipsum.r67620.tar.xz) = a3c635eff092be08bb99f882a18fd477aba3b9b25666defa4cf872806dce666ab8b931cc5b85ee217dfbfd453a066461ba169f830236ad55f75a28a81a157e0b
-Size (bxjalipsum.r67620.tar.xz) = 26344 bytes
+BLAKE2s (bxjalipsum.r79277.tar.xz) = c2893fb44ca31bf3fa9f813d44dc17a5c47ed079c92f522d89edd4c9377a505d
+SHA512 (bxjalipsum.r79277.tar.xz) = 6d553adbc3efe4ae48b3cdf837d12ce58e7cf7d03f0ea4385082fbf6ab9a95ed265a23455176b5fefa64ac713d66aea89d1603bc3a47828843a9c292b5fc97f7
+Size (bxjalipsum.r79277.tar.xz) = 26436 bytes
