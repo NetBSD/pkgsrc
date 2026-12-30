@@ -1,0 +1,7 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 08:20:19 cp Exp $
+
+RMD160 (uuid-1.6.2.tar.gz) = f9cd513577557c4f1d7de869f80035b8844b56d7
+SHA512 (uuid-1.6.2.tar.gz) = 16c7e016ce08d7679cc6ee7dec43a886a8c351960acdde99f8f9b590c7232d521bc6e66e4766d969d22c3f835dcc2814fdecc44eef1cd11e7b9b0f9c41b5c03e
+Size (uuid-1.6.2.tar.gz) = 397048 bytes
+SHA1 (patch-perl_Makefile.PL) = 23f059f4324283f26d3cd6fd1056964ea7753811
+SHA1 (patch-perl_uuid.xs) = 075b1bb78ef625c6df333dd4c1b38d7d2770c91a
