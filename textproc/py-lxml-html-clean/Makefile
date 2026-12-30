@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/12/18 12:47:50 adam Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/30 11:39:45 adam Exp $
 
-DISTNAME=	lxml_html_clean-0.4.8
+DISTNAME=	lxml_html_clean-0.4.9
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/g}
 CATEGORIES=	textproc python
 MASTER_SITES=	${MASTER_SITE_PYPI:=l/lxml-html-clean/}
