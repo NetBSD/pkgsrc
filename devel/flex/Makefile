@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.69 2026/12/29 22:00:55 wiz Exp $
+# $NetBSD: Makefile,v 1.70 2026/12/30 21:48:16 wiz Exp $
 
-DISTNAME=	flex-2.7.27
+DISTNAME=	flex-2.7.28
 CATEGORIES=	devel lang
 MASTER_SITES=	${MASTER_SITE_GITHUB:=westes/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}
