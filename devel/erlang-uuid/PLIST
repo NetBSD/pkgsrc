@@ -1,0 +1,4 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/30 16:31:50 gdt Exp $
+lib/erlang/lib/uuid-${PKGVERSION}/ebin/uuid.app
+lib/erlang/lib/uuid-${PKGVERSION}/ebin/uuid.beam
+lib/erlang/lib/uuid-${PKGVERSION}/include/uuid.hrl

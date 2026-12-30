@@ -1,0 +1,6 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 16:31:50 gdt Exp $
+
+BLAKE2s (uuid-2.0.7.1.tar.gz) = 4091379097c8f2aff621b0368875e3d8f930229fe360755ab26d2c4efb8492bf
+SHA512 (uuid-2.0.7.1.tar.gz) = 6a954c17b550cda014ae176b03e35c22c916b1719a2aabc97d940c6cf5dfd84e9ebcefeb04870a96322f2f6d1841b3345c8c1b5915b1c2776ad35e865f5d2675
+Size (uuid-2.0.7.1.tar.gz) = 80334 bytes
+SHA1 (patch-rebar.config) = 1c2fac48e641180367613378eea4f17d13d4a4ef
