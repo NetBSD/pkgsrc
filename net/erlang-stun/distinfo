@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2026/02/07 00:51:22 gdt Exp $
+$NetBSD: distinfo,v 1.23 2026/12/30 17:48:08 gdt Exp $
 
-BLAKE2s (stun-1.2.21.tar.gz) = eb66e417eb68e2072b0b8cd9bfe3be144a0f8da4fb9cda4e20629c39eca17c35
-SHA512 (stun-1.2.21.tar.gz) = 9a0474f959c93e5d80af6c6b8983fe2f8f1b08c7ff2706e8893ce6439f4870e6498b0524b67a569c96e073c1a87d2fd6943707817bba0bbd592558410f316848
-Size (stun-1.2.21.tar.gz) = 41981 bytes
+BLAKE2s (stun-1.2.24.tar.gz) = 92793e8490aabe61ba388d94ef37b4ee26983b07921e5e2b9fdaaa26b2d51b1b
+SHA512 (stun-1.2.24.tar.gz) = 5ab409d9f658f39309fe0e8d73330a27f28ae23abc3647cbfb7bf0a677245eb2f5b52704fa58ddd30c2dc841f0bf4c56aa11cc985acccd9138decb473168ffce
+Size (stun-1.2.24.tar.gz) = 240430 bytes

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.23 2026/02/15 18:22:32 gdt Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/30 17:48:08 gdt Exp $
 
-DISTNAME=	stun-1.2.21
-PKGREVISION=	1
+DISTNAME=	stun-1.2.24
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=processone/}
 GITHUB_PROJECT=	stun
