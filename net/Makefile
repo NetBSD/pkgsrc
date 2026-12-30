@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1692 2026/12/30 08:28:14 cp Exp $
+# $NetBSD: Makefile,v 1.1693 2026/12/30 13:59:23 wiz Exp $
 #
 
 COMMENT=	Networking tools
@@ -243,6 +243,7 @@ SUBDIR+=	gupnp-igd
 SUBDIR+=	gupnp-tools
 SUBDIR+=	gvproxy
 SUBDIR+=	haproxy
+SUBDIR+=	hcxtools
 SUBDIR+=	hdl-dump
 SUBDIR+=	helm
 SUBDIR+=	hercules4sdl-telnet
@@ -312,7 +313,6 @@ SUBDIR+=	jigdo
 SUBDIR+=	jumpgate
 SUBDIR+=	jwhois
 SUBDIR+=	k6
-SUBDIR+=	hcxtools
 SUBDIR+=	kdenetwork-filesharing
 SUBDIR+=	kdenetwork-strigi-analyzers
 SUBDIR+=	kdnssd
@@ -558,8 +558,8 @@ SUBDIR+=	p5-MaxMind-DB-Common
 SUBDIR+=	p5-MaxMind-DB-Reader
 SUBDIR+=	p5-MaxMind-DB-Writer
 SUBDIR+=	p5-Net
-SUBDIR+=	p5-Net-ARP
 SUBDIR+=	p5-Net-AMQP
+SUBDIR+=	p5-Net-ARP
 SUBDIR+=	p5-Net-Akismet
 SUBDIR+=	p5-Net-Amazon
 SUBDIR+=	p5-Net-Amazon-S3
