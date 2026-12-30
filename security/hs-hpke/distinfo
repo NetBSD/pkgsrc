@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 15:00:32 pho Exp $
+
+BLAKE2s (hpke-0.4.0.tar.gz) = 9754f70c7963e5a57fd2df0038d62cf7cbd52c4bebc17adf7cf8544304324276
+SHA512 (hpke-0.4.0.tar.gz) = 91ae0840f83dcb488119b1bfaecea181606d892d0bacece01cbcf8e811f4e6fed91bfb8e6c307680cd13c6fdb00774d1228bd08f1139dc505165f52bc08eaf1d
+Size (hpke-0.4.0.tar.gz) = 32750 bytes
