@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 14:19:24 pho Exp $
+
+BLAKE2s (crypton-pem-0.3.0.tar.gz) = 9ab879d70e35c9b7409f2f9e972625d3d0a0aea10d51bfe591cb057ef926fee8
+SHA512 (crypton-pem-0.3.0.tar.gz) = cb6d230e5a13db9a40b77114774ec796764bef2ab35671f5d35ed1ac9cdfda39bd43a2e3e66e0542fdef5d96b63b0ff503ad3ea3e8ce2e5f1d10b2bac763f213
+Size (crypton-pem-0.3.0.tar.gz) = 5789 bytes
