@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4765 2026/12/30 16:33:05 gdt Exp $
+# $NetBSD: Makefile,v 1.4766 2026/12/30 23:47:32 pho Exp $
 #
 
 COMMENT=	Development utilities
@@ -707,6 +707,7 @@ SUBDIR+=	hs-implicit-hie
 SUBDIR+=	hs-indexed-traversable
 SUBDIR+=	hs-indexed-traversable-instances
 SUBDIR+=	hs-infer-license
+SUBDIR+=	hs-insert-ordered-containers
 SUBDIR+=	hs-io-streams
 SUBDIR+=	hs-ipynb
 SUBDIR+=	hs-isocline
