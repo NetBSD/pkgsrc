@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2024/02/03 03:11:14 markd Exp $
+$NetBSD: distinfo,v 1.5 2026/12/30 05:51:30 markd Exp $
 
-BLAKE2s (bxwareki.r67594.tar.xz) = 2663b8175539b066f104df5ca37be045868be30db112149c80520de44d2e2aee
-SHA512 (bxwareki.r67594.tar.xz) = 6a7b89540c662871ad9799b00a8e17d0cae301366ac6651d9a9e7ba995f6d2de6b2149f6eb5795af0d58c5de454aeb94d0ade0026520a4e54594f93fd4470b3d
-Size (bxwareki.r67594.tar.xz) = 6516 bytes
+BLAKE2s (bxwareki.r79312.tar.xz) = c47ab392e2d887bf371d8f56ce4e25d07904f25147eb3ed242bfc2ca6e3491dc
+SHA512 (bxwareki.r79312.tar.xz) = 8b0b28c3bf796ba4c4d0c36200f11122c24c2973eb76735e824ba953de90c8f1aa0970b478f995d5cfbc87abc0be503957bb729154aef3d0664325cb583cb675
+Size (bxwareki.r79312.tar.xz) = 7456 bytes

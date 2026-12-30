@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2024/02/03 03:11:14 markd Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/30 05:51:30 markd Exp $
 
 DISTNAME=	bxwareki
-PKGNAME=	tex-${DISTNAME}-0.7
-TEXLIVE_REV=	67594
+PKGNAME=	tex-${DISTNAME}-0.8
+TEXLIVE_REV=	79312
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/bxwareki
