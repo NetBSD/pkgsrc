@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/03/29 10:33:08 markd Exp $
+$NetBSD: distinfo,v 1.5 2026/12/30 22:14:03 markd Exp $
 
-BLAKE2s (gckanbun.doc.r77307.tar.xz) = 0db3c84c28e7b79993a8822e68d58e9e82c796793cbc37dba2c31ac163d35f04
-SHA512 (gckanbun.doc.r77307.tar.xz) = b7626ac98089712bd22fa96c35cf12dd653d216967a9db2df745ab709934dd0e95d74eed97ee2650f0beaad7502667470d5170e9160779fc9fbb01966aadeec0
-Size (gckanbun.doc.r77307.tar.xz) = 379672 bytes
+BLAKE2s (gckanbun.doc.r79444.tar.xz) = 0406b7db7fbf3375866e44f6a74f6cd397d86e711ecd21539a3ece2828bc3092
+SHA512 (gckanbun.doc.r79444.tar.xz) = 039f061ee1d1bd8dd2b1cecc5df926930863df2468691fccef999ed23c1a8d5a6b8731acadbfac4ae30937e35987056e976e6bce92e9b687d019fdc65523e5ac
+Size (gckanbun.doc.r79444.tar.xz) = 526540 bytes

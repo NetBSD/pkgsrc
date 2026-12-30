@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2026/03/29 10:33:08 markd Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/30 22:14:03 markd Exp $
 
 DISTNAME=	gckanbun
-PKGNAME=	tex-${DISTNAME}-2.2.7
-TEXLIVE_REV=	77307
+PKGNAME=	tex-${DISTNAME}-2.6.0
+TEXLIVE_REV=	79444
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/gckanbun
