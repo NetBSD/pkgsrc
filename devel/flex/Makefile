@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.70 2026/12/30 21:48:16 wiz Exp $
+# $NetBSD: Makefile,v 1.71 2026/12/30 21:55:17 wiz Exp $
 
 DISTNAME=	flex-2.7.28
 CATEGORIES=	devel lang
@@ -26,9 +26,9 @@ PKGCONFIG_OVERRIDE+=	src/libfl.pc.in
 TEST_TARGET=		check
 LIBS.SunOS+=		-lm
 
-# as of 2.7.27
-# TOTAL: 332
-# PASS:  328
+# as of 2.7.28
+# TOTAL: 337
+# PASS:  333
 # SKIP:  3
 # XFAIL: 0
 # FAIL:  1
@@ -42,12 +42,6 @@ LDFLAGS.SCO_SV+=	-lsocket
 .endif
 
 .include "options.mk"
-
-# https://github.com/westes/flex/issues/219
-CONFIGURE_ENV.NetBSD+=	ac_cv_func_reallocarray=no
-
-# https://github.com/westes/flex/issues/241
-CFLAGS.Linux+=		-D_GNU_SOURCE
 
 .include "../../devel/gettext-lib/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"
