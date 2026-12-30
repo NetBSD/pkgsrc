@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.146 2026/10/29 10:48:16 wen Exp $
+$NetBSD: distinfo,v 1.147 2026/12/30 17:11:03 wiz Exp $
 
-BLAKE2s (Mojolicious-9.53.tar.gz) = 86e7dcc930d5f5ad03ae7fad4d7b5f3f5fdcd48f8de6152ab81401cc10f792c0
-SHA512 (Mojolicious-9.53.tar.gz) = 8ed00a4eed93b855ea97a887688052f024865d1aa8cc108761ef6330c4214d8df2ace947dc9ba5afee2dd6a308eb5ba7f08148b5fbdb5351631470c980d7c190
-Size (Mojolicious-9.53.tar.gz) = 981804 bytes
+BLAKE2s (Mojolicious-9.57.tar.gz) = 9ded810caf32db8eca064499bfb7faedc93bfb1d65d03e93dc5a2a8d57285016
+SHA512 (Mojolicious-9.57.tar.gz) = 9ed452f74f94c67fbcf84237ce82468751a18c8d23b3ab78bf94b677bd9f3371830c0834c084a50fbad4586206f506c36af5c95673c11a09e9fe38cc44d90a99
+Size (Mojolicious-9.57.tar.gz) = 933077 bytes
