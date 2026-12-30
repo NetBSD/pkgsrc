@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.706 2026/12/15 06:06:25 kim Exp $
+# $NetBSD: Makefile,v 1.707 2026/12/30 13:19:08 leot Exp $
 #
 
 COMMENT=	Miscellaneous utilities
@@ -245,6 +245,7 @@ SUBDIR+=	omm
 SUBDIR+=	open2300
 SUBDIR+=	open2300-mysql
 SUBDIR+=	open2300-pgsql
+SUBDIR+=	opentmux
 SUBDIR+=	orca
 SUBDIR+=	p5-App-MrShell
 SUBDIR+=	p5-Array-PrintCols
