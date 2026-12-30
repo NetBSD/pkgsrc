@@ -1,10 +1,11 @@
-@comment $NetBSD: PLIST,v 1.17 2026/11/18 12:23:20 adam Exp $
+@comment $NetBSD: PLIST,v 1.18 2026/12/30 11:02:31 adam Exp $
 bin/zensical-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
 ${PYSITELIB}/${WHEEL_INFODIR}/entry_points.txt
 ${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE.md
+${PYSITELIB}/zensical/.gitignore
 ${PYSITELIB}/zensical/__init__.py
 ${PYSITELIB}/zensical/__init__.pyc
 ${PYSITELIB}/zensical/__init__.pyo
@@ -36,6 +37,9 @@ ${PYSITELIB}/zensical/collectors/snippets.pyo
 ${PYSITELIB}/zensical/compat/__init__.py
 ${PYSITELIB}/zensical/compat/__init__.pyc
 ${PYSITELIB}/zensical/compat/__init__.pyo
+${PYSITELIB}/zensical/compat/jupyter.py
+${PYSITELIB}/zensical/compat/jupyter.pyc
+${PYSITELIB}/zensical/compat/jupyter.pyo
 ${PYSITELIB}/zensical/compat/literate_nav.py
 ${PYSITELIB}/zensical/compat/literate_nav.pyc
 ${PYSITELIB}/zensical/compat/literate_nav.pyo
@@ -45,6 +49,12 @@ ${PYSITELIB}/zensical/compat/llmstxt.pyo
 ${PYSITELIB}/zensical/compat/mkdocstrings.py
 ${PYSITELIB}/zensical/compat/mkdocstrings.pyc
 ${PYSITELIB}/zensical/compat/mkdocstrings.pyo
+${PYSITELIB}/zensical/compat/notebook.py
+${PYSITELIB}/zensical/compat/notebook.pyc
+${PYSITELIB}/zensical/compat/notebook.pyo
+${PYSITELIB}/zensical/compat/notebook_templates/notebook/notebook.html.j2
+${PYSITELIB}/zensical/compat/notebook_templates/notebook/notebook_mathjax.html.j2
+${PYSITELIB}/zensical/compat/notebook_templates/notebook/notebook_widgets.html.j2
 ${PYSITELIB}/zensical/compat/privacy.py
 ${PYSITELIB}/zensical/compat/privacy.pyc
 ${PYSITELIB}/zensical/compat/privacy.pyo

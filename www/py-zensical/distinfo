@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.26 2026/12/11 08:01:00 adam Exp $
+$NetBSD: distinfo,v 1.27 2026/12/30 11:02:31 adam Exp $
 
 BLAKE2s (adler2-2.0.1.crate) = 4d391e0fcde91c7435ee9a5503fee4a5346f549f1b45e482ce3e1e151d90f8f5
 SHA512 (adler2-2.0.1.crate) = 555b2b7ba6f8116acccd0bcd16ed34cc78162c81023cff31a8566ffcd456c03832089fca2d5b668ceaac4fe8f922d31aa9c487f226a36cace294ff4a219bd91d
@@ -1113,9 +1113,9 @@ Size (yoke-0.8.4.crate) = 33270 bytes
 BLAKE2s (yoke-derive-0.8.4.crate) = c6cdb19f96c8933b7f24d9a46e6788497c3ccd74a7d60bc217b65934ba117bb7
 SHA512 (yoke-derive-0.8.4.crate) = 63882fa14bd002832d867b9c2ed870a87570da85e286b1eb72fca188f18840b1a79d44ce4a1e1a8d9459c8d2b7b13e2b114c6682686774c74ba40f87bec7adbf
 Size (yoke-derive-0.8.4.crate) = 15054 bytes
-BLAKE2s (zensical-0.1.6.tar.gz) = 56c3fdbbc3debf33ef9a4c84c450189bb3f4c9b23b92f2e15964d996226a3d98
-SHA512 (zensical-0.1.6.tar.gz) = 8834d74a7d111de827a1e7b35cbf4779941d5b98a14f7c3a68fe7c63ec998ef08abd92a222d6017ca3605a67829914a874381357fc13de3d151273898fe76174
-Size (zensical-0.1.6.tar.gz) = 561110 bytes
+BLAKE2s (zensical-0.1.8.tar.gz) = 44e7674e16213f564fb311f04973a3ccd61fd0358e359a4da5b3042e1eba7017
+SHA512 (zensical-0.1.8.tar.gz) = 1c61a6932312aecc9221246635c660840248527557b0a9d39c11299740d73fd3ead2ad6c8c8dbae9f908ea0447df0cd054caaf2e26cc1cbecf14954050431695
+Size (zensical-0.1.8.tar.gz) = 585493 bytes
 BLAKE2s (zerocopy-0.8.66.crate) = e1acb3a8409bea0dcf424802e3afb71f39db12841619d150db07952deb933e7e
 SHA512 (zerocopy-0.8.66.crate) = fe715e939ac94f1cb521b8a323ad77b639894301255c539a5930a9b76344490140eff25ea75c098f3aaa95bd6e3f34c28c7dee5e1f3bea13932c45c39a441c1a
 Size (zerocopy-0.8.66.crate) = 339592 bytes
