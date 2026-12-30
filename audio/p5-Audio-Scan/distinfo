@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.19 2026/12/10 13:25:43 wen Exp $
+$NetBSD: distinfo,v 1.20 2026/12/30 17:00:03 wiz Exp $
 
-BLAKE2s (Audio-Scan-1.14.tar.gz) = 328ba7d44f337ba4137fb959d2f7b56d34eb50d78b34149013b1b5798b32cb35
-SHA512 (Audio-Scan-1.14.tar.gz) = 07a3e3e89ca9ce56f470569c72d36203cf99d1ce2cbd2d67925588bf54a02d470e99ffac57da14b95276b89c6771f71912870c5f418d75bd2871d223d50db744
-Size (Audio-Scan-1.14.tar.gz) = 7912637 bytes
+BLAKE2s (Audio-Scan-1.15.tar.gz) = 734f0b68515be050beb881d36d0b29ab85c291c4aad12e1154c0560be107d891
+SHA512 (Audio-Scan-1.15.tar.gz) = d5dda478772289acee3a5db117c30020d931b6d638b1a9d5ed51cf2ff2e498079352a1543b3b698a6409cf27e1cb54b6deffbd4a8c5b7b2eab221d61ad288423
+Size (Audio-Scan-1.15.tar.gz) = 7912762 bytes
