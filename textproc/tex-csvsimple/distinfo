@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2025/05/08 12:03:33 markd Exp $
+$NetBSD: distinfo,v 1.11 2026/12/30 09:27:27 markd Exp $
 
-BLAKE2s (csvsimple.r72484.tar.xz) = 53130b9254d8da4e636d96e548c05e3cc0cfebb0bc6c6efb7b729fd46c9b45da
-SHA512 (csvsimple.r72484.tar.xz) = 7443a9d17b93fee846d9ac9d8389ac360da0c50940f47d1bfb7317537768bd9fe4214ae3f40ccf3b9bc28206e6267a1ab5564732a16a8992d1aea9f30ed55069
-Size (csvsimple.r72484.tar.xz) = 11900 bytes
+BLAKE2s (csvsimple.r79527.tar.xz) = 23a0b1a94504680ca77d75dd8b6ee85704b81d2ca5f2ae9074f36bc83bc12d78
+SHA512 (csvsimple.r79527.tar.xz) = 2623fb1aebc5617631a35fb502f9cca47010d484b2841437363aec645104c9fbf64a7ca5df1156d8cf1b3cea3db84e14e15766ecc050b966508c12f8b1587c07
+Size (csvsimple.r79527.tar.xz) = 11988 bytes
