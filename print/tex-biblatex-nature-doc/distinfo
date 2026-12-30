@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:12:39 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/30 09:19:37 markd Exp $
 
-BLAKE2s (biblatex-nature.doc.r57262.tar.xz) = facd83c10fd1cc996701448519aaffe5fe5c2bc9d7d11c751002e73e0e473a7b
-SHA512 (biblatex-nature.doc.r57262.tar.xz) = c5169189b1225dba8631a0f7f5ceb5bdb5267888b2817716e23aa79bd4516665965b4343ed5e1a8e5099eb59ca64cea9edbd31613f7cb02f161b8ba561c6d4e5
-Size (biblatex-nature.doc.r57262.tar.xz) = 385524 bytes
+BLAKE2s (biblatex-nature.doc.r79105.tar.xz) = b54483d5703126cd81f5f60047d24111a3c98d7eef05830c3af3b42068d66122
+SHA512 (biblatex-nature.doc.r79105.tar.xz) = 868f392dd6366f817f83071b79120afe084a5312811186ae112d57c941f6e753a74ccaab2a5bc1a8ec1f24048757375b479e7dfa716e650f254b5861f70ca562
+Size (biblatex-nature.doc.r79105.tar.xz) = 407992 bytes
