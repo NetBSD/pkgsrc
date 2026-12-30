@@ -1,12 +1,11 @@
-# $NetBSD: Makefile,v 1.9 2026/12/18 13:34:30 wiz Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/30 11:12:14 kikadf Exp $
 
-DISTNAME=	swappy-1.8.0
-PKGREVISION=	7
+DISTNAME=	swappy-1.9.0
 CATEGORIES=	wayland
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jtheoof/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
 
-MAINTAINER=	kikadf.01@gmail.com
+MAINTAINER=	kikadf@NetBSD.org
 HOMEPAGE=	https://github.com/jtheoof/swappy
 COMMENT=	Screenshot tool for Wayland
 LICENSE=	mit
