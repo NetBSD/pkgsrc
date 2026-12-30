@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.16 2026/11/13 14:39:04 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.17 2026/12/30 04:28:27 pho Exp $
 
 BUILDLINK_TREE+=	hs-ipynb
 
 .if !defined(HS_IPYNB_BUILDLINK3_MK)
 HS_IPYNB_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-ipynb+=	hs-ipynb>=0.2
-BUILDLINK_ABI_DEPENDS.hs-ipynb+=	hs-ipynb>=0.2nb11
+BUILDLINK_API_DEPENDS.hs-ipynb+=	hs-ipynb>=0.3
+BUILDLINK_ABI_DEPENDS.hs-ipynb+=	hs-ipynb>=0.3
 BUILDLINK_PKGSRCDIR.hs-ipynb?=		../../devel/hs-ipynb
 
 .include "../../converters/hs-aeson/buildlink3.mk"

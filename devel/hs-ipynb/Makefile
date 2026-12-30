@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/11/13 14:39:04 pho Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/30 04:28:27 pho Exp $
 
-DISTNAME=	ipynb-0.2
-PKGREVISION=	11
+DISTNAME=	ipynb-0.3
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
