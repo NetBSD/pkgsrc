@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.11 2024/02/03 04:45:08 markd Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/30 09:56:22 markd Exp $
 
 DISTNAME=	etoc
-PKGNAME=	tex-${DISTNAME}-1.2d
-TEXLIVE_REV=	69343
+PKGNAME=	tex-${DISTNAME}-1.2f
+TEXLIVE_REV=	81090
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/etoc

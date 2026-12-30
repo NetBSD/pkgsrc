@@ -1,5 +1,6 @@
-@comment $NetBSD: PLIST,v 1.4 2023/04/08 10:12:36 markd Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/30 09:56:22 markd Exp $
 share/texmf-dist/doc/latex/etoc/README.md
+share/texmf-dist/doc/latex/etoc/etoc.out.ps
 share/texmf-dist/doc/latex/etoc/etoc.pdf
 share/texmf-dist/doc/latex/etoc/etoc.tex
 share/texmf-dist/doc/latex/etoc/etocsnippet-01.tex
