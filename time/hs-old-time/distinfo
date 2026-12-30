@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2024/04/29 02:20:52 pho Exp $
+$NetBSD: distinfo,v 1.7 2026/12/30 14:51:57 pho Exp $
 
-BLAKE2s (old-time-1.1.0.4.tar.gz) = a3d2abda3aaea83433b7f460f46dcd999e32da2d1c49e4e75dbf688912d809cb
-SHA512 (old-time-1.1.0.4.tar.gz) = ec2386eb6276beadf0bec7fbf1f199ae514919c505308374c2935a2581deb7719a07553e53df0179642cb339b32b06365c000c1c9d6980f1e371dc02e2a172a3
-Size (old-time-1.1.0.4.tar.gz) = 75542 bytes
+BLAKE2s (old-time-1.1.1.0.tar.gz) = c82e767c8dee90e88e3d389ac9a87f2536c975d426c987dc5693917f0ef5b2ee
+SHA512 (old-time-1.1.1.0.tar.gz) = 0b302b9ed45060ecca69f72533e2407b2c5609f206ba3c36f0fd8718f04adc892f6b4f9e67b19d2c32d207ce462df23bd13edbd0e38be05ee1a6ef0abde549d4
+Size (old-time-1.1.1.0.tar.gz) = 77182 bytes

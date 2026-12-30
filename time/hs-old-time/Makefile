@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.15 2026/11/13 14:40:00 pho Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/30 14:51:57 pho Exp $
 
-DISTNAME=	old-time-1.1.0.4
-PKGREVISION=	5
+DISTNAME=	old-time-1.1.1.0
 CATEGORIES=	time
 
 MAINTAINER=	pho@cielonegro.org

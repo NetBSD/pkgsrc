@@ -1,3 +1,2 @@
-This package provides the old time library.
-
-For new projects, the newer time library is recommended.
+This is a legacy package, please migrate away to time
+(http://hackage.haskell.org/package/time) or elsewhere.
