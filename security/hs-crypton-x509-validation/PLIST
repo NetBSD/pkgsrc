@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2024/05/02 11:38:47 pho Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/30 14:46:50 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation.p_hi
@@ -8,6 +8,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Cache.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Fingerprint.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Fingerprint.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Fingerprint.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Internal.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Internal.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Internal.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Signature.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Signature.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/X509/Validation/Signature.p_hi
