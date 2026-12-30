@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.56 2026/12/30 13:30:32 drixter Exp $
+# $NetBSD: Makefile,v 1.57 2026/12/30 13:57:33 wiz Exp $
 
 PKGREVISION=	3 
 .include "../../meta-pkgs/lxqt/Makefile.common"
@@ -17,7 +17,7 @@ CMAKE_CONFIGURE_ARGS+=	-DCMAKE_INSTALL_PREFIX=${PREFIX}
 
 TOOL_DEPENDS+=	lxqt-build-tools>=2.5.0:../../devel/lxqt-build-tools
 TOOL_DEPENDS+=	qt6-qttools-[0-9]*:../../devel/qt6-qttools
-TOOL_DEPENDS+=	p7zip>=16.02:../../archivers/p7zip
+DEPENDS+=	p7zip>=16.02:../../archivers/p7zip
 
 BUILDLINK_API_DEPENDS.qt6-qtbase+=      qt6-qtbase>=6.10.0
 .include "../../x11/qt6-qtbase/buildlink3.mk"
