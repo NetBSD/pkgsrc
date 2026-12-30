@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9596 2026/12/30 17:00:14 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9597 2026/12/30 17:08:48 leot Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14179,3 +14179,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated misc/usbids to 20261225 [drixter 2026-12-30]
 	Updated misc/pciids to 20261227 [drixter 2026-12-30]
 	Updated audio/p5-Audio-Scan to 1.15 [wiz 2026-12-30]
+	Updated net/opentofu112 to 1.12.6 [leot 2026-12-30]
