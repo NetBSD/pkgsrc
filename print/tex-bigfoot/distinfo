@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 11:12:40 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/30 05:25:10 markd Exp $
 
-BLAKE2s (tex-bigfoot-38248/bigfoot.tar.xz) = f296b91b71fb4013bed35351ee25a81b235fd6562c801feb8125fd5de0a29a71
-SHA512 (tex-bigfoot-38248/bigfoot.tar.xz) = 6f3379574fec76402a368d394b695b4496f8c3eafcff8e9fb134afa86c5ee17ab1b14721bccef525b0b2a9ae71841d5befe3c62e5619e7cce897a32adc909997
-Size (tex-bigfoot-38248/bigfoot.tar.xz) = 11368 bytes
+BLAKE2s (bigfoot.r81690.tar.xz) = dfc7ead4a5c8f4fbf8878cba515c17bd22eecd466a345c6198936161ec0c3bb5
+SHA512 (bigfoot.r81690.tar.xz) = 87b8444a1c3a818ac9e406a44d94a172c397f5e7c9bfb3aa5a73c90f79b178a1d7408ccecaa21f321ac2fbca4ca1a13045b0b2ab3fe276d2c545751a95cc1330
+Size (bigfoot.r81690.tar.xz) = 10988 bytes
