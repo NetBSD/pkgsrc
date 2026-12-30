@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.119 2026/11/18 08:16:26 wiz Exp $
+$NetBSD: distinfo,v 1.120 2026/12/30 04:36:19 taca Exp $
 
-BLAKE2s (IO-Socket-SSL-2.099.tar.gz) = 1a8585baeaf3646b2dda007b5d217eef829e1eeb7a8867268a0e7843517fccf2
-SHA512 (IO-Socket-SSL-2.099.tar.gz) = 6e83451806ffdeb843099046ff13250fb1b66f5233f74d807b1a159f2387fab577928967f320d453507821a678bb8e87762f1cdb65aecba358ffa692d8993cfe
-Size (IO-Socket-SSL-2.099.tar.gz) = 282192 bytes
-SHA1 (patch-lib_IO_Socket_SSL_PublicSuffix.pm) = 34d70077e9cb52968ee4204390973bc46102288e
+BLAKE2s (IO-Socket-SSL-2.100.tar.gz) = c62154d428148ba219ffaec28f5ed4d3bfd8aec0de4dbb95c21b2a29f15183fa
+SHA512 (IO-Socket-SSL-2.100.tar.gz) = af97de1c23457f2f04e391323abcbfeafc101778b3caf95b56dbf44cac78c6592e6feafaa3c96b8c888257baf19a87e7c5d2b2eca6e4e6ab8f1bafb7f436347f
+Size (IO-Socket-SSL-2.100.tar.gz) = 289186 bytes
