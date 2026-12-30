@@ -1,0 +1,8 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 08:01:58 cp Exp $
+
+BLAKE2s (Net-ARP-1.0.12.tar.gz) = 8a9e842f4c0886e2a389dfcdc65b595a0a53ac6421facc5fe3b2035dcea47918
+SHA512 (Net-ARP-1.0.12.tar.gz) = 554ff00e86b5e3bb83be1f3e1803cd35aad22330c75ee088c04c537ede76f5de34f9f1dd5ae011843ff652567a034b3f2946919f7968482b759e78c31cb2b689
+Size (Net-ARP-1.0.12.tar.gz) = 16984 bytes
+SHA1 (patch-ARP.xs) = c545ba9f10cb4d0f422fc5736f70055460db40b5
+SHA1 (patch-arp__lookup__bsd.c) = f291d4f5e64308684927fa804dcfa54a5174a778
+SHA1 (patch-get__mac__bsd.c) = 97a6094bd2fd0215c9b615f7671ed35cbae31801
