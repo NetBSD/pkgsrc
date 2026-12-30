@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2024/10/22 20:50:11 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/30 09:45:58 markd Exp $
 
-BLAKE2s (electrumadf.r72484.tar.xz) = a5a0c96867250299605a46968ec513a585b99968aeeb33a9d20fa70073dc15e9
-SHA512 (electrumadf.r72484.tar.xz) = 875ff39b9d507bf8551bc0307ab62ffbaaa32da05e0df4d493ef90b3bda6c831c310ae6c285ec4c67740e3f8a120b146cbfd8a9e47d6492ccbb90a55041e2aeb
-Size (electrumadf.r72484.tar.xz) = 726996 bytes
+BLAKE2s (electrumadf.r81011.tar.xz) = 4e97efd6af4cf28a0797f64bcc88b2092a8f11d8f5d3a61194a3b05352aff36d
+SHA512 (electrumadf.r81011.tar.xz) = f417c0fb3de04db5a81b061ff581b447ac83799f4f8737fc5593996180219a1e743480dbdc243032461e4a577e4c0538c9c92d6750b19dc0da250c73b29434cf
+Size (electrumadf.r81011.tar.xz) = 727220 bytes
