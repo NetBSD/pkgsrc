@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2020/05/03 05:30:37 markd Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/30 22:26:54 markd Exp $
 
 DISTNAME=	gettitlestring.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.6
-TEXLIVE_REV=	53170
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.6a
+TEXLIVE_REV=	81207
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/gettitlestring

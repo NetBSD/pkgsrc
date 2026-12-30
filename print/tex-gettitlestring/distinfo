@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 11:13:28 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/30 22:26:54 markd Exp $
 
-BLAKE2s (gettitlestring.r53170.tar.xz) = f632dbf8cfd0bcc39d968233157d41b318bcdc2c9ac912657fb037dbccf7190b
-SHA512 (gettitlestring.r53170.tar.xz) = 101ad92c2fba5c43321d8e12754190e09b0442508799dbb6bac23d5cbe96c470425a4cc10a28441408ac5a1c406e18aab7567f2464e48c2692fa38af1e23a16f
-Size (gettitlestring.r53170.tar.xz) = 2780 bytes
+BLAKE2s (gettitlestring.r81207.tar.xz) = 5e8ade0cf558ed975e1c821da3c00e444504f36efdbbd4910ff249216e565fcb
+SHA512 (gettitlestring.r81207.tar.xz) = d74d33f5e21dfaa8c5445b6b49c7039da05298cfde8b3e66ec56f423d17aeee1cd8f3b266670331c9c5169848d3e28ac8b26d46e391923aa6b0b7f64de417afa
+Size (gettitlestring.r81207.tar.xz) = 2820 bytes
