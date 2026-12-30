@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.24 2026/03/26 09:09:26 markd Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/30 10:40:24 markd Exp $
 
 DISTNAME=	fontspec
-PKGNAME=	tex-${DISTNAME}-2.9g
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME}-2.9h
+TEXLIVE_REV=	79934
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/fontspec
