@@ -1,16 +1,11 @@
-# $NetBSD: Makefile,v 1.17 2026/11/13 14:39:16 pho Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/30 14:48:55 pho Exp $
 
-DISTNAME=	serialise-0.2.6.1
-PKGREVISION=	5
+DISTNAME=	serialise-0.3.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Binary serialisation library for Haskell values
 LICENSE=	modified-bsd
-
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base	\
-	ghc-prim
 
 .include "../../devel/hs-cborg/buildlink3.mk"
 .include "../../devel/hs-half/buildlink3.mk"

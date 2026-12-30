@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/04/30 13:36:24 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/30 14:48:55 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Codec/Serialise.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Codec/Serialise.hi
@@ -29,6 +29,7 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
 lib/serialise-${PKGVERSION}/${HS_VERSION}/package-description
 lib/serialise-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/LICENSE.txt
+${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/ChangeLog.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/Codec-Serialise-Class.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/Codec-Serialise-Decoding.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/Codec-Serialise-Encoding.html
@@ -46,6 +47,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/doc-index-G.ht
 ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/doc-index-H.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/doc-index-I.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/doc-index-N.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/doc-index-O.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/doc-index-P.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/doc-index-R.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/serialise-${PKGVERSION}/html/doc-index-S.html

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2024/04/30 13:36:24 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/30 14:48:55 pho Exp $
 
-BLAKE2s (serialise-0.2.6.1.tar.gz) = d337951be408b3cedd45c612f21414c681e6bae33038e9d4ef9613ba009e446d
-SHA512 (serialise-0.2.6.1.tar.gz) = ffe43d96f0427fe1f1da47a01df7c7f86157b61180adf420bd698ee9ed3186cc545a313968d21e8217dbc9b105fcd0f908f210a0055c19ff14398ac9b1734cf8
-Size (serialise-0.2.6.1.tar.gz) = 75106 bytes
+BLAKE2s (serialise-0.3.0.0.tar.gz) = da019e287d1cc9423a7e693567d7338cc0958cac678d42a71cb4a470ff017750
+SHA512 (serialise-0.3.0.0.tar.gz) = 4ef4e1482f31c755ea158c3b51d70a80789e471a9a12ccaf5c3c11771895687de71587464bf44cfb2b1b6e66f54891fb6934ca1cb6ac3e0057abfccff9f1243f
+Size (serialise-0.3.0.0.tar.gz) = 41766 bytes

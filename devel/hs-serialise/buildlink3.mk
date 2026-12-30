@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.13 2026/11/13 14:39:16 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.14 2026/12/30 14:48:55 pho Exp $
 
 BUILDLINK_TREE+=	hs-serialise
 
 .if !defined(HS_SERIALISE_BUILDLINK3_MK)
 HS_SERIALISE_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-serialise+=	hs-serialise>=0.2.6
-BUILDLINK_ABI_DEPENDS.hs-serialise+=	hs-serialise>=0.2.6.1nb5
+BUILDLINK_API_DEPENDS.hs-serialise+=	hs-serialise>=0.3.0
+BUILDLINK_ABI_DEPENDS.hs-serialise+=	hs-serialise>=0.3.0.0
 BUILDLINK_PKGSRCDIR.hs-serialise?=	../../devel/hs-serialise
 
 .include "../../devel/hs-cborg/buildlink3.mk"
