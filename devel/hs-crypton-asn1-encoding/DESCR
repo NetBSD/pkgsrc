@@ -1,0 +1,3 @@
+A library providing readers and writers of data following the Abstract
+Syntax Notation One (ASN.1) standard in raw form or in the high-level forms
+of Basic Encoding Rules (BER) and Distinguished Encoding Rules (DER).
