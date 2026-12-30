@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.292 2026/11/05 09:37:38 taca Exp $
+# $NetBSD: Makefile,v 1.293 2026/12/30 05:58:14 pho Exp $
 #
 
 COMMENT=	Clocks, calendars, daily planners and other time related applications
@@ -51,6 +51,7 @@ SUBDIR+=	hs-hourglass
 SUBDIR+=	hs-old-time
 SUBDIR+=	hs-text-iso8601
 SUBDIR+=	hs-time-compat
+SUBDIR+=	hs-time-hourglass
 SUBDIR+=	hs-time-locale-compat
 SUBDIR+=	hs-time-manager
 SUBDIR+=	hs-timezone-olson
