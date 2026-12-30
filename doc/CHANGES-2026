@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9590 2026/12/30 16:25:13 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9591 2026/12/30 16:27:17 leot Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14173,3 +14173,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated archivers/lzma to 26.07 [drixter 2026-12-30]
 	Updated www/resterm to 1.20.1 [drixter 2026-12-30]
 	Added devel/erlang-quickrand version 2.0.7 [gdt 2026-12-30]
+	Updated net/py-mitmproxy_rs to 0.12.16 [leot 2026-12-30]
