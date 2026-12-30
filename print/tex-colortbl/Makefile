@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.15 2026/03/29 02:53:34 markd Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/30 06:43:21 markd Exp $
 
 DISTNAME=	colortbl
-PKGNAME=	tex-${DISTNAME}-1.0k
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME}-1.0l
+TEXLIVE_REV=	79618
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/colortbl
