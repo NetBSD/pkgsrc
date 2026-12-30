@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.16 2026/03/29 03:23:07 markd Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/30 10:04:06 markd Exp $
 
 DISTNAME=	fancyvrb.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-4.6
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME:S/./-/}-5.0
+TEXLIVE_REV=	81380
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/fancyvrb

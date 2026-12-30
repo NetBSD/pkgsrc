@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.16 2026/03/29 03:23:07 markd Exp $
+$NetBSD: distinfo,v 1.17 2026/12/30 10:04:06 markd Exp $
 
-BLAKE2s (fancyvrb.doc.r77682.tar.xz) = 8e809c06375ec13d50dab4a4e78434ed5adc74f1552e27954afe74207dc04bc2
-SHA512 (fancyvrb.doc.r77682.tar.xz) = 5a4db5440575da26a429f635a97a6f0a50448723768e91ada0b97e7e55a34602452ce837fb55cdd4a5e87aa042ffeb2c70c5edce65b18a9466a06192b99c30c6
-Size (fancyvrb.doc.r77682.tar.xz) = 179368 bytes
+BLAKE2s (fancyvrb.doc.r81380.tar.xz) = c645ee167559a2dbed52b99493651934ee6e49be3e91dbca4f94a286540d7557
+SHA512 (fancyvrb.doc.r81380.tar.xz) = fdbe230c63b23776df2dc6bb95281a9655c070427f80c48a579087adda126f7233f10e845a589c6ee9841cdd18f91513fb5f29ea3c66cd6c2e4a0fb585bfc90b
+Size (fancyvrb.doc.r81380.tar.xz) = 318956 bytes
