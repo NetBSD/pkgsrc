@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9566 2026/12/30 12:41:05 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9567 2026/12/30 13:19:24 leot Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14149,3 +14149,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated databases/py-apsw to 3.55.0.0 [adam 2026-12-30]
 	Updated meta-pkgs/boost to 1.93.0 [adam 2026-12-30]
 	Updated inputmethod/librime to 1.19.0 [adam 2026-12-30]
+	Added misc/opentmux version 0.2 [leot 2026-12-30]
