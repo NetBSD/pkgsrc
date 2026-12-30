@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2026/03/29 03:48:24 markd Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/30 22:08:18 markd Exp $
 
 DISTNAME=	fragoli
-PKGNAME=	tex-${DISTNAME}-1.2.3
-TEXLIVE_REV=	76924
+PKGNAME=	tex-${DISTNAME}-1.3.4
+TEXLIVE_REV=	79228
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/fragoli

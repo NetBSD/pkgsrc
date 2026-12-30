@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/03/29 03:48:24 markd Exp $
+$NetBSD: distinfo,v 1.3 2026/12/30 22:08:18 markd Exp $
 
-BLAKE2s (fragoli.r76924.tar.xz) = a89627ba6dc926730bf13948adc268ba5fd44db9ad54b9ceb19ba1b23323c456
-SHA512 (fragoli.r76924.tar.xz) = 771fc50ea7dec0b8437fed42e208422491fee367198e2cb1c50d1109dd94217d765fc7497e4d3c9c1c28cafef500f4b1b73eb537faba28cb9f87598f22a67bbf
-Size (fragoli.r76924.tar.xz) = 14752 bytes
+BLAKE2s (fragoli.r79228.tar.xz) = 37b5645755a4bdfb0b326a2d0e24a3813a5ad6952962941148c19203ec4bcfb9
+SHA512 (fragoli.r79228.tar.xz) = 611110dac67d58e200dcfb92c23bcf9a21c093dae86d6f1ec8e1525f006a5e16784d6d0fc61ff4182e4e8a5423ddce0adcf155bb2abad8d4b754a560b1c6ba2b
+Size (fragoli.r79228.tar.xz) = 16940 bytes
