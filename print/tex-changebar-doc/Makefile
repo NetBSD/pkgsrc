@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.9 2024/11/12 22:52:04 markd Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/30 06:10:35 markd Exp $
 
 DISTNAME=	changebar.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-3.7e
-TEXLIVE_REV=	71847
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.7g
+TEXLIVE_REV=	79719
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/changebar

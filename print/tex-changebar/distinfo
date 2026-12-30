@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2024/11/12 22:52:04 markd Exp $
+$NetBSD: distinfo,v 1.9 2026/12/30 06:10:35 markd Exp $
 
-BLAKE2s (changebar.r71847.tar.xz) = 2dc7405cbd11798ae65fa2b58ec4aa1afe17699964797fded9601d8ecf191079
-SHA512 (changebar.r71847.tar.xz) = f8dadbd0ab0c5c49d1b140aa13d0e3a95d0baf1a8c78a9a26e15feac1e2e866f1e45b9f0571a581f9a6a84365656b3e634dac09d9cfdd9d286a13259de11d04d
-Size (changebar.r71847.tar.xz) = 7136 bytes
+BLAKE2s (changebar.r79719.tar.xz) = 157d6ddc4e1eea1758c143a92fd1dce1d32acdcdf83834221c35668bf3d98bdb
+SHA512 (changebar.r79719.tar.xz) = 26faae5989ce0b1d2f1dedafc3d9c43f86de8a37f0c0ee1a0ed05d4d23e43c0a3dffcd15a64799ff1dacffe69e1c4283cadbfd5e418e25ebbe900f432517e0c0
+Size (changebar.r79719.tar.xz) = 7396 bytes
