@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9585 2026/12/30 15:10:09 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9586 2026/12/30 15:16:35 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14168,3 +14168,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/hs-network-byte-order to 0.1.10 [pho 2026-12-30]
 	Added security/hs-ech-config version 0.0.2 [pho 2026-12-30]
 	Updated security/hs-tls to 2.7.3 [pho 2026-12-30]
+	Added print/pdfcraft version 0.23.2 [pin 2026-12-30]
