@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/01/30 10:19:35 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/30 14:54:02 pho Exp $
 
-BLAKE2s (unix-time-0.4.16.tar.gz) = 8b09ec10b822d33b116ee4da4ac3aa582a753c646b7a6f50c70e421041ccf42b
-SHA512 (unix-time-0.4.16.tar.gz) = 1fc6119d095c87621eeb4eb9fc6e5cf16c0071680b089c487f9e0a6cb8f74afeaa1c372f9a2615b7eb5fe18af341b95475266c3e74c75e4d1e98cb472d711766
-Size (unix-time-0.4.16.tar.gz) = 52594 bytes
+BLAKE2s (unix-time-0.6.0.tar.gz) = e9f7a401cc7567a82445c14ee4b2a27a6c6928767661277052b8063ba0fe81f7
+SHA512 (unix-time-0.6.0.tar.gz) = 2d0f65ce4ebe59606e620a51b046da319742946dc375a75857033c639631e171000b02d47ab4c40a7ec7d040969b78638d92214aac8afa06d820ce8bdf0d00c7
+Size (unix-time-0.6.0.tar.gz) = 57894 bytes
