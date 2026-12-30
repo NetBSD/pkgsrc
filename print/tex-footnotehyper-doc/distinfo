@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2026/03/29 03:45:57 markd Exp $
+$NetBSD: distinfo,v 1.8 2026/12/30 22:01:42 markd Exp $
 
-BLAKE2s (footnotehyper.doc.r77682.tar.xz) = e42ae92aa9d16866a1e60884600b551c8bc1d89d880110959c9ddb1228ddad4d
-SHA512 (footnotehyper.doc.r77682.tar.xz) = 0ea37ca86ff7439f8bd5ccdf792295ee868084cb92ab91dee1b29cc06be1d0923e9a27f1a3456533fc8d5128eae8565c013b1e08b11f8738b1f4864190aeb313
-Size (footnotehyper.doc.r77682.tar.xz) = 83692 bytes
+BLAKE2s (footnotehyper.doc.r81104.tar.xz) = 09d26a21e86a4f739c492f6fdb75012840c269a179ecc465437d04736be54247
+SHA512 (footnotehyper.doc.r81104.tar.xz) = 699298ca3fd3135a5dc56911cce050f9759f4b3730c495468c498d834d2c6c406c692f6afb9bee77524a9e4644fbbba9a8826ff2c13b11e44b261e450b874e41
+Size (footnotehyper.doc.r81104.tar.xz) = 98940 bytes
