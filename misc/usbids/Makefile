@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.9 2026/12/08 21:40:00 drixter Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/30 16:32:16 drixter Exp $
 #
 
-DISTNAME=	usbids-20261125
+DISTNAME=	usbids-20261225
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=usbids/}
 GITHUB_PROJECT=	usbids
-GITHUB_TAG=	ccc5a57d84913b05486abf86696d36f7574ba483
+GITHUB_TAG=	1db7614e9a896ff26041f2d4a1e2b0fe022e9101
 
 MAINTAINER=	drixter@e-utp.net
 HOMEPAGE=	http://www.linux-usb.org/
