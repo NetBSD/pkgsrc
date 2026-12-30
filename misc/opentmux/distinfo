@@ -1,0 +1,10 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 13:18:43 leot Exp $
+
+BLAKE2s (opentmux-0.2.tar.gz) = 8f76c0993545d1d73686eeb7fcff1863e1d2bc559e706ede57b64dfff4f61e32
+SHA512 (opentmux-0.2.tar.gz) = b0271656bb01ea2e8167d5d2546d101c998f9fa5102b3ea263921d2edc3283ce45b3fb8fee3ac50ebed282f9de8f496658ef02d37edf47819a89d81941023d8e
+Size (opentmux-0.2.tar.gz) = 1392510 bytes
+SHA1 (patch-client.c) = 5fe1e0c82665b805573dab59c7f3faa5fc2c8abe
+SHA1 (patch-compat_imsg-buffer.c) = a4946b98414a0fbd8d3799f2622c5e736bb90833
+SHA1 (patch-compat_queue.h) = a65435dedb40f653f3c2650a6d2189743f5a6dcd
+SHA1 (patch-proc.c) = 500f9f7d33fdd7a554e77ec0a04358aac0eb0521
+SHA1 (patch-tmux.c) = 9d7901d4f8e2be49d542f294d0eda92e3a9c9a07
