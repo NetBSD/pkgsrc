@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.24 2026/12/29 22:02:29 markd Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/30 19:40:25 prlw1 Exp $
 
 DISTNAME=	collection-latex
 PKGNAME=	texlive-${DISTNAME}-2026.80953
@@ -59,7 +59,7 @@ DEPENDS+=	tex-ltxmisc>=2010:../../print/tex-ltxmisc
 DEPENDS+=	tex-lua-uni-algos-[0-9]*:../../print/tex-lua-uni-algos
 DEPENDS+=	tex-mfnfss>=2009:../../print/tex-mfnfss
 DEPENDS+=	tex-mptopdf>=2010:../../graphics/tex-mptopdf
-DEPENDS+=	tex-nameref-[0-9]*::../../print/tex-nameref
+DEPENDS+=	tex-nameref-[0-9]*:../../print/tex-nameref
 DEPENDS+=	tex-natbib>=8.31b:../../print/tex-natbib
 DEPENDS+=	tex-oberdiek>=2009nb2:../../print/tex-oberdiek
 DEPENDS+=	tex-pagesel-[0-9]*:../../print/tex-pagesel
