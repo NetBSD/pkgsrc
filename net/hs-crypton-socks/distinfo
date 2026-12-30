@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 23:29:03 pho Exp $
+
+BLAKE2s (crypton-socks-0.6.2.tar.gz) = a0617515701a0c04e1642817aace79dcff2f0a24c3cf383903afa5207921c243
+SHA512 (crypton-socks-0.6.2.tar.gz) = 4276487545e7e59253cc73a183af11f40676b2243b49ea485ffb16b7dd8c34f551072b30efc0fabe2860696c6dd22459cbff50bb25107fb6c49f7920f590696f
+Size (crypton-socks-0.6.2.tar.gz) = 11908 bytes
