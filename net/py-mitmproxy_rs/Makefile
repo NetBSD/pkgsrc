@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.15 2026/10/22 11:04:54 leot Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/30 16:27:10 leot Exp $
 #
 # When updating this, make sure that net/mitmproxy still
 # works - usually it also needs to be updated.
 
-DISTNAME=	mitmproxy_rs-0.12.15
+DISTNAME=	mitmproxy_rs-0.12.16
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	net python
 MASTER_SITES=	${MASTER_SITE_PYPI:=m/mitmproxy_rs/}
