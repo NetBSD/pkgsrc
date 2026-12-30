@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 15:04:41 pho Exp $
+
+BLAKE2s (ech-config-0.0.2.tar.gz) = cd7cb3ce773930f1b72cb04259b97a7ef774e52eb407d57ca1fb3cd30bbff8a1
+SHA512 (ech-config-0.0.2.tar.gz) = 572ceb766e8c36e041bef8911261e4f16971c82d602b61f7e58cc57c3c33df67a3c5c0631c5b65aeab16d40836c6f09356bc2c824ae860be38ccd7fbeb8c9627
+Size (ech-config-0.0.2.tar.gz) = 5830 bytes

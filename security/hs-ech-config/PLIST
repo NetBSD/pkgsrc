@@ -1,0 +1,19 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/30 15:04:41 pho Exp $
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/TLS/ECH/Config.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Network/TLS/ECH/Config.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/TLS/ECH/Config.p_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
+${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
+lib/ech-config-${PKGVERSION}/${HS_VERSION}/package-description
+lib/ech-config-${PKGVERSION}/${HS_VERSION}/package-id
+share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/html/Network-TLS-ECH-Config.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/html/doc-index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/html/ech-config.haddock
+${PLIST.doc}share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/html/haddock-bundle.min.js
+${PLIST.doc}share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/html/index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/html/linuwial.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/html/meta.json
+${PLIST.doc}share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/html/quick-jump.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/ech-config-${PKGVERSION}/html/synopsis.png
