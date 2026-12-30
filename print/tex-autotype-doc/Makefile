@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2024/03/21 19:49:09 markd Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/30 04:31:00 markd Exp $
 
 DISTNAME=	autotype.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-0.5
-TEXLIVE_REV=	69309
+PKGNAME=	tex-${DISTNAME:S/./-/}-0.6
+TEXLIVE_REV=	78931
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/autotype

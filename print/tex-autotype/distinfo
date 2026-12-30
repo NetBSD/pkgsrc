@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2024/03/21 19:49:09 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/30 04:30:59 markd Exp $
 
-BLAKE2s (autotype.r69309.tar.xz) = ec25ec1b3998d267b5175c56031c87d44a4c2a753fd7cfe5f0509420357866f2
-SHA512 (autotype.r69309.tar.xz) = f7bbb705f28bd5f546125118c48fcb2e02043ddec76ace5866206a3b047448740db06537d969584197de375bc195a8ac5712eda8bc00633befc102eee7c4e538
-Size (autotype.r69309.tar.xz) = 456844 bytes
+BLAKE2s (autotype.r78931.tar.xz) = f1a149104506ab1f3256087c8716075c15609e208ab1c04525b5ae1fc936887e
+SHA512 (autotype.r78931.tar.xz) = 7fe2ce2901f6960bd97dcfe73f82d05dffaadc703d9cb7385b6c7c1d568f923896f19be83593b95294c299cd4e7d6e068315be2eec57c56e5f47d31972de0ca0
+Size (autotype.r78931.tar.xz) = 459952 bytes
