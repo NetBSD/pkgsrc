@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 08:44:06 cp Exp $
+
+BLAKE2s (asbru-cm-6.4.1.tar.gz) = 39c14ae9ea4a76152657b2e1fc156d7a63fa7ae552b8643510c450be7696fbaf
+SHA512 (asbru-cm-6.4.1.tar.gz) = 9d282fe2d83570bf67c4d146cc70fe15a8db37bf7bc234cf442a9a1daa033c91b26eeb063c53500b44b923f0fc7ee220954aa28ffa8330f94dcca6a2ce2ef391
+Size (asbru-cm-6.4.1.tar.gz) = 5324558 bytes
