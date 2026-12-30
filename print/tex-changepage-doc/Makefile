@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2026/12/17 10:16:25 markd Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/30 06:16:10 markd Exp $
 
 DISTNAME=	changepage.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.0b
-TEXLIVE_REV=	80279
+PKGNAME=	tex-${DISTNAME:S/./-/}-2.0c
+TEXLIVE_REV=	81700
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/changepage
