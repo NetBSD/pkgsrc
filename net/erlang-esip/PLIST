@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2022/10/14 19:35:38 triaxx Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/30 17:49:29 gdt Exp $
 lib/erlang/lib/esip-${PKGVERSION}/ebin/esip.app
 lib/erlang/lib/esip-${PKGVERSION}/ebin/esip.beam
 lib/erlang/lib/esip-${PKGVERSION}/ebin/esip_app.beam
@@ -15,4 +15,4 @@ lib/erlang/lib/esip-${PKGVERSION}/ebin/esip_transport.beam
 lib/erlang/lib/esip-${PKGVERSION}/ebin/esip_udp_sup.beam
 lib/erlang/lib/esip-${PKGVERSION}/include/esip.hrl
 lib/erlang/lib/esip-${PKGVERSION}/include/esip_lib.hrl
-lib/erlang/lib/esip-${PKGVERSION}/priv/lib/esip_drv.so
+lib/erlang/lib/esip-${PKGVERSION}/priv/lib/esip_codec.so
