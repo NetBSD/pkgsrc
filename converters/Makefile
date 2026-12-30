@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.223 2026/08/30 07:38:30 bouyer Exp $
+# $NetBSD: Makefile,v 1.224 2026/12/30 05:33:09 pho Exp $
 #
 
 COMMENT=	Document format and character code converters
@@ -38,6 +38,7 @@ SUBDIR+=	help2man
 SUBDIR+=	hs-aeson
 SUBDIR+=	hs-aeson-better-errors
 SUBDIR+=	hs-aeson-pretty
+SUBDIR+=	hs-base16
 SUBDIR+=	hs-base16-bytestring
 SUBDIR+=	hs-base64
 SUBDIR+=	hs-base64-bytestring
