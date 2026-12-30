@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9588 2026/12/30 16:09:53 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9589 2026/12/30 16:14:43 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14171,3 +14171,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added print/pdfcraft version 0.23.2 [pin 2026-12-30]
 	Updated geography/libgeotiff to 1.7.5nb10 [gdt 2026-12-30]
 	Updated archivers/lzma to 26.07 [drixter 2026-12-30]
+	Updated www/resterm to 1.20.1 [drixter 2026-12-30]
