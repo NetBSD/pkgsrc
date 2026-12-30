@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4761 2026/12/30 08:22:41 cp Exp $
+# $NetBSD: Makefile,v 1.4762 2026/12/30 14:13:02 pho Exp $
 #
 
 COMMENT=	Development utilities
@@ -626,6 +626,7 @@ SUBDIR+=	hs-constraints-extras
 SUBDIR+=	hs-contiguous
 SUBDIR+=	hs-control-monad-free
 SUBDIR+=	hs-cpphs
+SUBDIR+=	hs-crypton-asn1-types
 SUBDIR+=	hs-data-array-byte
 SUBDIR+=	hs-data-default
 SUBDIR+=	hs-data-default-class
@@ -2055,6 +2056,7 @@ SUBDIR+=	p5-Net-LDAP-Server-Test
 SUBDIR+=	p5-Net-Netmask
 SUBDIR+=	p5-OLE-Storage_Lite
 SUBDIR+=	p5-OOTools
+SUBDIR+=	p5-OSSP-uuid
 SUBDIR+=	p5-Object-Accessor
 SUBDIR+=	p5-Object-Declare
 SUBDIR+=	p5-Object-Event
@@ -2063,7 +2065,6 @@ SUBDIR+=	p5-Object-Pluggable
 SUBDIR+=	p5-Object-Realize-Later
 SUBDIR+=	p5-Object-Signature
 SUBDIR+=	p5-Ouch
-SUBDIR+=	p5-OSSP-uuid
 SUBDIR+=	p5-Overload-FileCheck
 SUBDIR+=	p5-PAR
 SUBDIR+=	p5-PAR-Dist
