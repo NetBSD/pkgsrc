@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/11/13 14:39:01 pho Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/30 04:36:32 pho Exp $
 
-DISTNAME=	haskell-lexer-1.1.2
-PKGREVISION=	4
+DISTNAME=	haskell-lexer-1.2.1
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
