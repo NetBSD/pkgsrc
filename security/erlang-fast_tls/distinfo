@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.24 2026/08/06 11:31:05 gdt Exp $
+$NetBSD: distinfo,v 1.25 2026/12/30 17:33:37 gdt Exp $
 
-BLAKE2s (fast_tls-1.1.26.tar.gz) = de78d806b6b0eadf56610ef5698962ac9f46cff47fa7e71383f685ebe93d26fa
-SHA512 (fast_tls-1.1.26.tar.gz) = 52bffb71f981be9d659fb3f0837bf106381859a5f54466fd00cc5525efafd649166b434bb3efcb9956ac37a310771d68237c8faa5e97b8fd984d3f8067910b64
-Size (fast_tls-1.1.26.tar.gz) = 86023 bytes
+BLAKE2s (fast_tls-1.1.27.tar.gz) = 6331527eace2e6015b1a82b690f0bcd6e17aba5b145b338dae311cc3208a9832
+SHA512 (fast_tls-1.1.27.tar.gz) = da75d7ef980f618aa8481604cafb49e95b57806ef438fe02dd352bf795d9dc4e1325b5e3471a1c2caad0e6d952476fb1b9409bd2e15b5bdfac084dcec7b8b72c
+Size (fast_tls-1.1.27.tar.gz) = 86032 bytes
