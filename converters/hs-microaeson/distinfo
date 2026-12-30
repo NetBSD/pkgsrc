@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2025/01/30 08:40:00 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/30 04:18:53 pho Exp $
 
-BLAKE2s (microaeson-0.1.0.2.tar.gz) = 037f33e15d8a3976c462dc8b733cbd77088f570b7af9cf75ade1e195660a575f
-SHA512 (microaeson-0.1.0.2.tar.gz) = 9c882815db28006c15a3c9e47bd023d2b0f1ee59b3aa4d8bf5476a5c6f035820a01dd44762a36cd83b163f2a8f6a4656fa8e23d5662b06bf92977fab309d402e
-Size (microaeson-0.1.0.2.tar.gz) = 20662 bytes
+BLAKE2s (microaeson-0.1.0.3.tar.gz) = 7b32a65b742500db9f4ff40ac0414b9dd5924d7f44198d0351fa9214b7eaba47
+SHA512 (microaeson-0.1.0.3.tar.gz) = acd519ab2e1c73d63117e34e741f425f704344b0b44d367f6addacd7699e8cba3cfc4b05dd8eead4214167958bf9d8c86967f1486ee2e1f987a05e0ce412e180
+Size (microaeson-0.1.0.3.tar.gz) = 20569 bytes

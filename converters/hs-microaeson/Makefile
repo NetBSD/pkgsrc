@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/11/13 14:38:42 pho Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/30 04:18:53 pho Exp $
 
-DISTNAME=	microaeson-0.1.0.2
-PKGREVISION=	4
+DISTNAME=	microaeson-0.1.0.3
 CATEGORIES=	converters
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -10,6 +9,5 @@ LICENSE=	gnu-gpl-v3
 
 USE_TOOLS+=	alex
 
-.include "../../devel/hs-fail/buildlink3.mk"
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"
