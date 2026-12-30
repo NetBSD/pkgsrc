@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/01/30 09:50:50 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/30 04:48:34 pho Exp $
 
-BLAKE2s (JuicyPixels-3.3.9.tar.gz) = 9daf35de6f41c6e8b1223b76c062ec8812f8ceb63c704b563974f3f42367858d
-SHA512 (JuicyPixels-3.3.9.tar.gz) = 59e6c51de0d565d4d3c4cfa6cf3cda9977f159c09ada24bf5b5d7faa215298bb1a056299e5bb8107b5660faaa463354ddb55c8836620d451edb2faac89859d70
-Size (JuicyPixels-3.3.9.tar.gz) = 137971 bytes
+BLAKE2s (JuicyPixels-3.3.10.tar.gz) = 103e6c8bc2a961555481579b663ea51b01c35f5587e5f266f73bf5a58db5117a
+SHA512 (JuicyPixels-3.3.10.tar.gz) = 76750727e4cee37bef05d31cbee6f99bfc5e4044811b6dfd40284d0501935bbc59d270c5ba118672eb1202612a105a2d66d06843b8bc02a3eabcec5f0b5096d4
+Size (JuicyPixels-3.3.10.tar.gz) = 37015195 bytes

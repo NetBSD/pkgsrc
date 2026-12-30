@@ -1,12 +1,15 @@
-# $NetBSD: Makefile,v 1.19 2026/11/13 14:39:28 pho Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/30 04:48:34 pho Exp $
 
-DISTNAME=	JuicyPixels-3.3.9
-PKGREVISION=	4
+DISTNAME=	JuicyPixels-3.3.10
 CATEGORIES=	graphics
 
 MAINTAINER=	pho@cielonegro.org
 COMMENT=	Picture loading/serialization
 LICENSE=	modified-bsd
+
+# JuicyPixels unconditionally installs an example program "toPng", which we
+# don't want.
+HASKELL_DISABLE_EXECUTABLES=	toPng
 
 .include "../../archivers/hs-zlib/buildlink3.mk"
 .include "../../devel/hs-vector/buildlink3.mk"
