@@ -1,11 +1,11 @@
-# $NetBSD: Makefile,v 1.72 2026/10/24 22:49:12 js Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/30 13:19:53 leot Exp $
 
 DISTNAME=	tmux-3.8
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tmux/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}
 
-MAINTAINER=	leot@NetBSD.org
+MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://tmux.github.io/
 COMMENT=	BSD-licensed terminal multiplexer (GNU Screen alternative)
 LICENSE=	modified-bsd
