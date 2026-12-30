@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2024/10/22 22:16:06 markd Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/30 05:19:03 markd Exp $
 share/texmf-dist/fonts/afm/arkandis/berenisadf/ybdb.afm
 share/texmf-dist/fonts/afm/arkandis/berenisadf/ybdbc.afm
 share/texmf-dist/fonts/afm/arkandis/berenisadf/ybdbci.afm
@@ -222,13 +222,6 @@ share/texmf-dist/fonts/type1/arkandis/berenisadf/ybdr.pfb
 share/texmf-dist/fonts/type1/arkandis/berenisadf/ybdrc.pfb
 share/texmf-dist/fonts/type1/arkandis/berenisadf/ybdrci.pfb
 share/texmf-dist/fonts/type1/arkandis/berenisadf/ybdri.pfb
-share/texmf-dist/fonts/type1/arkandis/berenisadf/yrdd8a.pfb
-share/texmf-dist/fonts/type1/arkandis/berenisadf/yrddc8a.pfb
-share/texmf-dist/fonts/type1/arkandis/berenisadf/yrddi8a.pfb
-share/texmf-dist/fonts/type1/arkandis/berenisadf/yrdr8a.pfb
-share/texmf-dist/fonts/type1/arkandis/berenisadf/yrdrc8a.pfb
-share/texmf-dist/fonts/type1/arkandis/berenisadf/yrdri8a.pfb
-share/texmf-dist/fonts/type1/arkandis/berenisadf/yrdriw8a.pfb
 share/texmf-dist/tex/latex/berenisadf/berenis.sty
 share/texmf-dist/tex/latex/berenisadf/ly1ybd.fd
 share/texmf-dist/tex/latex/berenisadf/ly1ybd0.fd
@@ -256,3 +249,13 @@ share/texmf-dist/tex/latex/berenisadf/ts1ybd2w.fd
 share/texmf-dist/tex/latex/berenisadf/ts1ybdj.fd
 share/texmf-dist/tex/latex/berenisadf/ts1ybdjw.fd
 share/texmf-dist/tex/latex/berenisadf/ts1ybdw.fd
+share/texmf-dist/tex/latex/berenisadf/tuybd.fd
+share/texmf-dist/tex/latex/berenisadf/tuybd0.fd
+share/texmf-dist/tex/latex/berenisadf/tuybd1.fd
+share/texmf-dist/tex/latex/berenisadf/tuybd2.fd
+share/texmf-dist/tex/latex/berenisadf/tuybd2j.fd
+share/texmf-dist/tex/latex/berenisadf/tuybd2jw.fd
+share/texmf-dist/tex/latex/berenisadf/tuybd2w.fd
+share/texmf-dist/tex/latex/berenisadf/tuybdj.fd
+share/texmf-dist/tex/latex/berenisadf/tuybdjw.fd
+share/texmf-dist/tex/latex/berenisadf/tuybdw.fd

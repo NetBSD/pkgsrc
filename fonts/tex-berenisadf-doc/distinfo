@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2024/10/22 22:16:07 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/30 05:19:03 markd Exp $
 
-BLAKE2s (berenisadf.doc.r72484.tar.xz) = 8b2766aa83f75fe957e7fb7e05f698a8d96bedbc8cc39d34cca2ba63b7cfdc02
-SHA512 (berenisadf.doc.r72484.tar.xz) = 16abd183b2adf7f8612cf97775d22a972e72bbb4f66fd3616b58c9094aad4de46cb455e41cc45331a483bfd6913561cbe963c02256333353760c35925e140561
-Size (berenisadf.doc.r72484.tar.xz) = 2296956 bytes
+BLAKE2s (berenisadf.doc.r80371.tar.xz) = 27d83eee7fb83c16c1e6a164704d801169dfc3e8353a30f26c264743e3e2e1e1
+SHA512 (berenisadf.doc.r80371.tar.xz) = d7defa5b93268bd60df7fea034679956ab249166c46b9a0dfa81f3c01879e25d6ab06224a1f85ccfbbff86cf0ea9771e3a5a2ea3aa30a02d8929c336005b5012
+Size (berenisadf.doc.r80371.tar.xz) = 2169916 bytes

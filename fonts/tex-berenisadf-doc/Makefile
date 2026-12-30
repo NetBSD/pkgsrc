@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.4 2024/10/22 22:16:07 markd Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/30 05:19:03 markd Exp $
 
 DISTNAME=	berenisadf.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.1
-TEXLIVE_REV=	72484
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.0
+TEXLIVE_REV=	80371
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/berenisadf

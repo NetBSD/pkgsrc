@@ -1,9 +1,8 @@
-@comment $NetBSD: PLIST,v 1.2 2024/10/22 22:16:07 markd Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/30 05:19:03 markd Exp $
 share/texmf-dist/doc/fonts/berenisadf/COPYING
 share/texmf-dist/doc/fonts/berenisadf/NOTICE.txt
 share/texmf-dist/doc/fonts/berenisadf/README.md
 share/texmf-dist/doc/fonts/berenisadf/berenisadf-tables.pdf
-share/texmf-dist/doc/fonts/berenisadf/berenisadf-tables.tex
 share/texmf-dist/doc/fonts/berenisadf/berenisadf.pdf
 share/texmf-dist/doc/fonts/berenisadf/ff-ybd.pe
 share/texmf-dist/doc/fonts/berenisadf/manifest.txt
