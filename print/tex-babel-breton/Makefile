@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.4 2026/03/28 23:35:36 markd Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/30 04:58:58 markd Exp $
 
 DISTNAME=	babel-breton
-PKGNAME=	tex-${DISTNAME}-1.0i
-TEXLIVE_REV=	77470
+PKGNAME=	tex-${DISTNAME}-2.0.1
+TEXLIVE_REV=	79363
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/babel-breton

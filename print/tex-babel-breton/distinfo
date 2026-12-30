@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/03/28 23:35:36 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/30 04:58:58 markd Exp $
 
-BLAKE2s (babel-breton.r77470.tar.xz) = f2e287fce56ca45fb82af0059baa0f087cfca17f823ed51f3f0af65d10f459c9
-SHA512 (babel-breton.r77470.tar.xz) = a4f6b618904355d98c7344d9099d11e19890e524988ca53e6ec18952945777c6bfbc535e3473ed82382466384c45c1c2fbbfc50c86e34b2bb16115deb3f3c92a
-Size (babel-breton.r77470.tar.xz) = 2500 bytes
+BLAKE2s (babel-breton.r79363.tar.xz) = 96e60efaa591350bc4b5ba3364ae3b2f580db95ddaa08ab3ef64a2d07f6ce935
+SHA512 (babel-breton.r79363.tar.xz) = 5fa80d92372b641f310fb9ec9c881000a5cb86b189b95db25a391f8d5a345c7a5b1a5ae044dd9dd5e7a2e8ea3821da439378021a946c9ef62b60a198ccdb796c
+Size (babel-breton.r79363.tar.xz) = 3900 bytes
