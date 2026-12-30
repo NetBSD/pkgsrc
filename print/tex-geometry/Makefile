@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.11 2026/03/29 10:36:34 markd Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/30 22:19:33 markd Exp $
 
 DISTNAME=	geometry
-PKGNAME=	tex-${DISTNAME}-6.0
-TEXLIVE_REV=	78315
+PKGNAME=	tex-${DISTNAME}-6.3a
+TEXLIVE_REV=	81301
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/geometry

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2026/03/29 10:36:34 markd Exp $
+$NetBSD: distinfo,v 1.11 2026/12/30 22:19:33 markd Exp $
 
-BLAKE2s (geometry.doc.r78315.tar.xz) = db3c52957f46293a3b196581bd1ea24fe0349425f55f7e91d4be0cd6ccdfa61a
-SHA512 (geometry.doc.r78315.tar.xz) = 54a32f1b7850715b56b0c8f11a8bdd094bf3013bb6b11dd8067c16aff3327de603d89eee801849b6774297dff5d7b20439a746068ec775ce0ff236907c0d6827
-Size (geometry.doc.r78315.tar.xz) = 871240 bytes
+BLAKE2s (geometry.doc.r81301.tar.xz) = bba9464ec644c80fe7859af7106b02a221fe737ef4309614af8e197c15699956
+SHA512 (geometry.doc.r81301.tar.xz) = b8605333e9b19bcd1c006946444ae7b0921a2d02ee78e8e42a0f83e506d63fe878f2b48d00d9743c47630d1a948d1648d4ca2c3b084254f91134fe4cb41ec57d
+Size (geometry.doc.r81301.tar.xz) = 533148 bytes
