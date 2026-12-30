@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:12:52 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/30 06:37:09 markd Exp $
 
-BLAKE2s (tex-cjkpunct-41119/cjkpunct.tar.xz) = 17beedcb32375109c2ab23cbad97d4f9f51a22dba294ec604540b3b5f6f72cb7
-SHA512 (tex-cjkpunct-41119/cjkpunct.tar.xz) = 023a920a320ff5a537ca76394a495d509d176a7a3a90aacbe9be92c1433b823410589d0548df5996b94c9efa15537037d757950c56b9539527e024197d9f9803
-Size (tex-cjkpunct-41119/cjkpunct.tar.xz) = 4056 bytes
+BLAKE2s (cjkpunct.r81623.tar.xz) = b00cf4e1ec262175f319c74b03745e7a94e2c8eb1fad2edbbe4f436e3432143e
+SHA512 (cjkpunct.r81623.tar.xz) = 245804145e5579f1c974f67db53422996197175c3fd1b352568552fcd6c8bf4af7b6958ff71b46866ba3f2697e8828d04f987dcbaa87ce1eafab6a4e0e303862
+Size (cjkpunct.r81623.tar.xz) = 4388 bytes
