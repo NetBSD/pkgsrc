@@ -1,0 +1,26 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/30 23:47:15 pho Exp $
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/InsOrd/Internal.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/InsOrd/Internal.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/InsOrd/Internal.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Strict/InsOrd.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Strict/InsOrd.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashMap/Strict/InsOrd.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashSet/InsOrd.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashSet/InsOrd.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/HashSet/InsOrd.p_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
+${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
+lib/insert-ordered-containers-${PKGVERSION}/${HS_VERSION}/package-description
+lib/insert-ordered-containers-${PKGVERSION}/${HS_VERSION}/package-id
+share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/Data-HashMap-Strict-InsOrd.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/Data-HashSet-InsOrd.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/doc-index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/haddock-bundle.min.js
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/insert-ordered-containers.haddock
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/linuwial.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/meta.json
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/quick-jump.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/insert-ordered-containers-${PKGVERSION}/html/synopsis.png

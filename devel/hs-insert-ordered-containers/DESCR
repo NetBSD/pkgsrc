@@ -1,0 +1,7 @@
+Associative containers retaining insertion order for traversals.
+
+The implementation is based on `unordered-containers`.
+
+Instances for the lens and optics type classes live in the companion
+packages insert-ordered-containers-lens and
+insert-ordered-containers-optics.

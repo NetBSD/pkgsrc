@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 23:47:15 pho Exp $
+
+BLAKE2s (insert-ordered-containers-0.4.tar.gz) = 63883e55b01d14f2801fbde5aa8741f879df720d2e23927fc8b235f26f049d25
+SHA512 (insert-ordered-containers-0.4.tar.gz) = 9e5f0419edecdf2eea3f02d6b8008bd9afb876502c9ca5a5c71a8321f8550e0e404843e7dc4393e3ee81b2aa215d158e95b647633fe34ee91896f3ae836c4104
+Size (insert-ordered-containers-0.4.tar.gz) = 15163 bytes
