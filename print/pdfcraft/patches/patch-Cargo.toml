@@ -1,0 +1,168 @@
+$NetBSD: patch-Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Work around unpublished crates.
+Use gtk3 instead of xdg-portal.
+
+--- Cargo.toml.orig
++++ Cargo.toml
+@@ -13,57 +13,57 @@
+ 
+ [workspace.dependencies]
+ # The framework facade: every framework crate is reached through it (contract head); its features pick the crates.
+-craft = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e", default-features = false }
+-craft-markdown = { version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/craft", version = "0.1.0", default-features = false }
++craft-markdown = { version = "0.1.0", path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/markdown" }
+ # Small, revision-bound UI drafts; the existing engine remains the owner of PDF edits/history.
+ edit-session = { path = "vendor/edit-session", version = "=0.1.0-alpha.2" }
+ # Shared frontend components; engines remain independent of egui.
+-craft-ui = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-ui = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/ui", version = "0.1.0" }
+ # Quit the macOS way (#1136): ⌘Q asks about unsaved changes, and closing quits through `terminate:`.
+-craft-quit = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-quit = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/quit", version = "0.1.0" }
+ # One menu definition for the native macOS menu bar and the in-window bar elsewhere.
+-craft-menu = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-keymap = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e", default-features = false }
++craft-menu = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/menu", version = "0.1.0" }
++craft-keymap = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/keymap", version = "0.1.0", default-features = false }
+ # Interface translations: lookup, fallback, CLDR plurals and language names over the craft-i18n
+ # catalogs that `crates/ui-egui/build.rs` embeds from `CRAFT_I18N_DIR` (storytold/craft-i18n, at
+ # the commit in `craft-i18n.rev`). Already in the tree through craft-ui.
+-craft-i18n = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-i18n = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/i18n", version = "0.1.0" }
+ # Shared system spooler; document composition remains in pdfcraft-print.
+-craft-print = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-print = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/print", version = "0.1.0" }
+ # ICC transforms for app-managed print colour; at craft-print's commit, so one craft-libs checkout.
+-craft-cms = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-zip = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-cms = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/cms", version = "0.1.0" }
++craft-zip = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/zip", version = "0.1.0" }
+ # Whether a path stored in a document may be opened (GoToR link targets).
+-craft-docpath = { version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-docpath = { version = "0.1.0", path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/docpath" }
+ # The installed-font catalog the engine reads faces from (Edit ▸ Add text, font embedding).
+-craft-font-catalog = { version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e", default-features = false }
++craft-font-catalog = { version = "0.1.0", path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/font-catalog", default-features = false }
+ # The craft-fonts manifest parser and `EmbeddedFace`, the face table the interface font stack takes; already in the
+ # tree through craft-ui.
+-craft-fonts-build = { version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-fonts-build = { version = "0.1.0", path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/fonts-build" }
+ # craft-update: app-specific pretend versions apply to startup and manual checks.
+-craft-update = { git = "https://github.com/storytold/craft-libs", version = "=0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e", features = ["ui"] }
+-craft-pdf = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e", features = ["cos", "crypt", "filters", "fonts"] }
++craft-update = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/update", version = "=0.1.0", features = ["ui"] }
++craft-pdf = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/pdf", version = "0.1.0", features = ["cos", "crypt", "filters", "fonts"] }
+ # The writers the Word and RTF exports map onto (storytold/craft-libs#793), at storytold/craft-libs#1467:
+ # its font and colour lookups take constant time, as PdfCraft's own writer did. craft-rtf, craft-wordmodel and
+ # craft-docx move together: craft_rtf::doc::export takes its own revision's Document.
+-craft-rtf = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-rtf = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/rtf", version = "0.1.0" }
+ # Shared Base64 encoder; use the existing RTF revision to reuse its codepage dependency.
+-craft-mime = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-csv = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-xml = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-image-codecs = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-tiff = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-jpeg = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-docx = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-wordmodel = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-pptx = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-drawingml = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-opc = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-mime = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/mime", version = "0.1.0" }
++craft-csv = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/csv", version = "0.1.0" }
++craft-xml = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/xml", version = "0.1.0" }
++craft-image-codecs = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/image-codecs", version = "0.1.0" }
++craft-tiff = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/tiff", version = "0.1.0" }
++craft-jpeg = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/jpeg", version = "0.1.0" }
++craft-docx = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/docx", version = "0.1.0" }
++craft-wordmodel = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/wordmodel", version = "0.1.0" }
++craft-pptx = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/pptx", version = "0.1.0" }
++craft-drawingml = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/drawingml", version = "0.1.0" }
++craft-opc = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/opc", version = "0.1.0" }
+ # Shared MCP stdio framing and JSON-RPC 2.0 envelopes (storytold/craft-libs#778).
+-craft-mcp-server = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-jsonrpc = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-mcp-server = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/mcp-server", version = "0.1.0" }
++craft-jsonrpc = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/jsonrpc", version = "0.1.0" }
+ # Nightly profile isolation, launch protocol, and security fence.
+-craft-nightly = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "8945bdb09b36245a1d442438ce8876377ef430d0" }
++craft-nightly = { path = "../craft-libs-8945bdb09b36245a1d442438ce8876377ef430d0/crates/nightly", version = "0.1.0" }
+ # internal
+ pdfcraft-geom = { path = "crates/geom", version = "0.23.2" }
+ pdfcraft-filters = { path = "crates/filters", version = "0.23.2" }
+@@ -98,8 +98,8 @@
+ pdfcraft-platform = { path = "crates/platform", version = "0.23.2" }
+ pdfcraft-ui-egui = { path = "crates/ui-egui", version = "0.23.2" }
+ pdfcraft-automation = { path = "crates/automation", version = "0.23.2", default-features = false }
+-pdfcraft-prc = { package = "craft-prc", git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-craft-prc = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++pdfcraft-prc = { package = "craft-prc", path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/prc", version = "0.1.0" }
++craft-prc = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/prc", version = "0.1.0" }
+ pdfcraft-prc-render = { path = "crates/prc-render", version = "0.23.2" }
+ 
+ # pdf
+@@ -139,7 +139,7 @@
+ egui_extras = { version = "0.37", default-features = false, features = ["svg"] }
+ eframe = { version = "0.37", default-features = false }
+ egui_kittest = "0.37"
+-rfd = "0.17"
++rfd = { version = "0.17", default-features = false, features = ["gtk3"] }
+ # Monotonic time for logic-only work on native and web (`App::logic` runs without a UI pass).
+ web-time = "1.1"
+ 
+@@ -182,29 +182,29 @@
+ 
+ # BEGIN port-kit framework patch
+ [patch.crates-io]
+-krilla = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-hayro = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-hayro-interpret = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-hayro-syntax = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-hayro-jbig2 = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-hayro-cmap = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-hayro-postscript = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-linesweeper = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
+-ecolor = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-emath = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-epaint = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-epaint_default_fonts = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui-winit = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui-wgpu = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_glow = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_extras = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_kittest = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_system_font_provider = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-eframe = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_demo_lib = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_inspection = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-winit = { git = "https://github.com/storytold/winit.git", rev = "0dfcec0eb62fda5904137a63a6dd0c3d83295f45" }
++krilla = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/vendor/krilla" }
++hayro = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/vendor/hayro" }
++hayro-interpret = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/vendor/hayro-interpret" }
++hayro-syntax = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/vendor/hayro-syntax" }
++hayro-jbig2 = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/vendor/hayro-jbig2" }
++hayro-cmap = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/vendor/hayro-cmap" }
++hayro-postscript = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/vendor/hayro-postscript" }
++linesweeper = { path = "../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/vendor/linesweeper" }
++ecolor = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/ecolor" }
++emath = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/emath" }
++epaint = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/epaint" }
++epaint_default_fonts = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/epaint_default_fonts" }
++egui = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui" }
++egui-winit = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui-winit" }
++egui-wgpu = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui-wgpu" }
++egui_glow = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_glow" }
++egui_extras = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_extras" }
++egui_kittest = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_kittest" }
++egui_system_font_provider = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_system_font_provider" }
++eframe = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/eframe" }
++egui_demo_lib = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_demo_lib" }
++egui_inspection = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_inspection" }
++winit = { path = "../winit-0dfcec0eb62fda5904137a63a6dd0c3d83295f45" }
+ lopdf = { path = "vendor/lopdf" }
+ vello_common = { path = "vendor/vello_common" }
+ vello_cpu = { path = "vendor/vello_cpu" }

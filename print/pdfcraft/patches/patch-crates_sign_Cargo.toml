@@ -1,0 +1,15 @@
+$NetBSD: patch-crates_sign_Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Work around unpublished crates.
+
+--- crates/sign/Cargo.toml.orig
++++ crates/sign/Cargo.toml
+@@ -12,7 +12,7 @@
+ 
+ [dependencies]
+ # Existing shared ASN.1 codec; PDF signature policy remains local.
+-craft-pkcs7 = { version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-pkcs7 = { version = "0.1.0", path = "../../../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/pkcs7" }
+ pdfcraft-cos = { workspace = true }
+ pdfcraft-annot = { workspace = true }
+ pdfcraft-content = { workspace = true }

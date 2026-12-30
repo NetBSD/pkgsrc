@@ -1,0 +1,15 @@
+$NetBSD: patch-crates_print_Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Work around unpublished crates.
+
+--- crates/print/Cargo.toml.orig
++++ crates/print/Cargo.toml
+@@ -18,7 +18,7 @@
+ thiserror = { workspace = true }
+ 
+ [target.'cfg(windows)'.dependencies]
+-winprint = { version = "0.2.1", git = "https://github.com/storytold/winprint.rs", rev = "5f80b9baf6b58937c401656634e42d33f00ddf49", default-features = false }
++winprint = { version = "0.2.1", path = "../../../winprint.rs-8ae097ef941b432b0e7671b1ec3a506800e65e57", default-features = false }
+ 
+ [dev-dependencies]
+ pdfcraft-render = { workspace = true }

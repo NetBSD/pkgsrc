@@ -1,0 +1,4 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/30 15:14:44 pin Exp $
+bin/pdfcraft
+share/applications/ai.storyteller.pdfcraft.desktop
+share/icons/hicolor/scalable/apps/ai.storyteller.pdfcraft.svg

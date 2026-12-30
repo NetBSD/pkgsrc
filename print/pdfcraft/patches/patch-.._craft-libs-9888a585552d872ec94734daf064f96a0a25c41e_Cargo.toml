@@ -1,0 +1,56 @@
+$NetBSD: patch-.._craft-libs-9888a585552d872ec94734daf064f96a0a25c41e_Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Work around unpublished crates.
+
+--- ../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/Cargo.toml.orig
++++ ../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/Cargo.toml
+@@ -104,10 +104,10 @@
+ craft-elf = { path = "crates/elf" }
+ craft-file-formats = { path = "crates/file-formats" }
+ craft-file-import = { path = "crates/file-import" }
+-vectorcraft-doc = { git = "https://github.com/storytold/vectorcraft.git", rev = "6b3a6b8788ebcb420d69449199cbdf323888d27e" }
+-vectorcraft-eps = { git = "https://github.com/storytold/vectorcraft.git", rev = "6b3a6b8788ebcb420d69449199cbdf323888d27e" }
+-vectorcraft-geom = { git = "https://github.com/storytold/vectorcraft.git", rev = "6b3a6b8788ebcb420d69449199cbdf323888d27e" }
+-vectorcraft-pathops = { git = "https://github.com/storytold/vectorcraft.git", rev = "6b3a6b8788ebcb420d69449199cbdf323888d27e" }
++vectorcraft-doc = { path = "../vectorcraft-6b3a6b8788ebcb420d69449199cbdf323888d27e/crates/doc" }
++vectorcraft-eps = { path = "../vectorcraft-6b3a6b8788ebcb420d69449199cbdf323888d27e/crates/eps" }
++vectorcraft-geom = { path = "../vectorcraft-6b3a6b8788ebcb420d69449199cbdf323888d27e/crates/geom" }
++vectorcraft-pathops = { path = "../vectorcraft-6b3a6b8788ebcb420d69449199cbdf323888d27e/crates/pathops" }
+ craft-doc = { path = "crates/doc" }
+ craft-docpath = { path = "crates/docpath" }
+ craft-dpx = { path = "crates/dpx" }
+@@ -313,20 +313,20 @@
+ linesweeper = { path = "vendor/linesweeper" }
+ vello_common = { path = "vendor/vello_common" }
+ vello_cpu = { path = "vendor/vello_cpu" }
+-ecolor = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-emath = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-epaint = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-epaint_default_fonts = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui-winit = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui-wgpu = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_glow = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_extras = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_kittest = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_system_font_provider = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-eframe = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_demo_lib = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+-egui_inspection = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
++ecolor = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/ecolor" }
++emath = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/emath" }
++epaint = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/epaint" }
++epaint_default_fonts = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/epaint_default_fonts" }
++egui = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui" }
++egui-winit = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui-winit" }
++egui-wgpu = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui-wgpu" }
++egui_glow = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_glow" }
++egui_extras = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_extras" }
++egui_kittest = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_kittest" }
++egui_system_font_provider = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_system_font_provider" }
++eframe = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/eframe" }
++egui_demo_lib = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_demo_lib" }
++egui_inspection = { path = "../egui-f5025284445ea19c35f746d96fc0b75468b3f560/crates/egui_inspection" }
+ winit = { git = "https://github.com/storytold/winit.git", rev = "a517b3846ee8457d84ee4975110bfda6797c44dc" }
+ 
+ # symphonia's FLAC decoder restores LPC samples as `residual + (prediction as i32)`. In a valid

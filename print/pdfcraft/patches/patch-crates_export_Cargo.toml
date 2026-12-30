@@ -1,0 +1,15 @@
+$NetBSD: patch-crates_export_Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Work around unpublished crates.
+
+--- crates/export/Cargo.toml.orig
++++ crates/export/Cargo.toml
+@@ -16,7 +16,7 @@
+ craft-rtf = { workspace = true, features = ["doc"] }
+ craft-wordmodel.workspace = true
+ craft-docx.workspace = true
+-craft-html = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e", version = "0.1.0", features = ["standalone"] }
++craft-html = { path = "../../../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/html", version = "0.1.0", features = ["standalone"] }
+ image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+ craft-pptx.workspace = true
+ craft-xml.workspace = true

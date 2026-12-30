@@ -1,0 +1,24 @@
+$NetBSD: patch-.._craft-libs-9888a585552d872ec94734daf064f96a0a25c41e_crates_print_Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Work around unpublished crates.
+
+--- ../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/print/Cargo.toml.orig
++++ ../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/print/Cargo.toml
+@@ -34,7 +34,7 @@
+ # Keep the public rgb re-export at main's GDI revision: a different Git rev gives
+ # downstream GDI values a different Rust type identity even when the code is unchanged.
+ # PDF loader updates below are independent of this public transport API.
+-craft-winprint-gdi = { git = "https://github.com/storytold/winprint.rs", rev = "64e7afd4d1483512385012c340ecaaaf0f3beb7f" }
++craft-winprint-gdi = { path = "../../../winprint.rs-64e7afd4d1483512385012c340ecaaaf0f3beb7f/crates/gdi" }
+ # Says why the printer list is empty when lpstat can't run (e.g. a Flatpak without CUPS tools),
+ # and why a job went on with the paper the request names while the driver reported only one side
+ # of it (storytold/craft-libs#7230).
+@@ -59,7 +59,7 @@
+ # review before bumping. The settings chosen in a driver's own dialog become a ticket through
+ # `PrintTicket::from_dev_mode` (winprint.rs#24, pinned at its merge commit on winprint.rs's
+ # `main`).
+-winprint = { git = "https://github.com/storytold/winprint.rs", rev = "8ae097ef941b432b0e7671b1ec3a506800e65e57", default-features = false }
++winprint = { path = "../../../winprint.rs-8ae097ef941b432b0e7671b1ec3a506800e65e57", default-features = false }
+ # GetDefaultPrinter (MIT).
+ winsafe = { version = "0.0.29", default-features = false, features = ["winspool"] }
+ # The job file's private folder.

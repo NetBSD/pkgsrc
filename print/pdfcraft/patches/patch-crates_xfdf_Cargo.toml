@@ -1,0 +1,15 @@
+$NetBSD: patch-crates_xfdf_Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Work around unpublished crates.
+
+--- crates/xfdf/Cargo.toml.orig
++++ crates/xfdf/Cargo.toml
+@@ -9,7 +9,7 @@
+ workspace = true
+ 
+ [dependencies]
+-craft-xfdf = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e", version = "0.1.0" }
++craft-xfdf = { path = "../../../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/xfdf", version = "0.1.0" }
+ pdfcraft-cos = { workspace = true }
+ pdfcraft-annot = { workspace = true }
+ pdfcraft-forms = { workspace = true }

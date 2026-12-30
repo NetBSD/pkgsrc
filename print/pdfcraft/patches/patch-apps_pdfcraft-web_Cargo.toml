@@ -1,0 +1,17 @@
+$NetBSD: patch-apps_pdfcraft-web_Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Work around unpublished crates.
+
+--- apps/pdfcraft-web/Cargo.toml.orig
++++ apps/pdfcraft-web/Cargo.toml
+@@ -15,8 +15,8 @@
+ craft = { workspace = true, features = ["automation", "platform-browser", "ui", "window"] }
+ # The host messages (storytold/craft-libs): one contract and one bridge for the web builds.
+ # The page command API (storytold/craft-libs#413): window.pdfcraft over the UI control channel.
+-craft-web-api = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e", version = "0.1.0" }
+-craft-web-host = { git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e", version = "0.1.0" }
++craft-web-api = { path = "../../../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/web-api", version = "0.1.0" }
++craft-web-host = { path = "../../../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/web-host", version = "0.1.0" }
+ eframe = { workspace = true, features = ["default_fonts", "glow", "persistence", "accesskit"] }
+ egui = { workspace = true, features = ["default_fonts", "monochrome_emoji_fonts"] }
+ serde_json = { workspace = true }

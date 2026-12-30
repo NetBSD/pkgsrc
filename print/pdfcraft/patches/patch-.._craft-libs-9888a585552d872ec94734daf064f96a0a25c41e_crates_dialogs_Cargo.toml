@@ -1,0 +1,15 @@
+$NetBSD: patch-.._craft-libs-9888a585552d872ec94734daf064f96a0a25c41e_crates_dialogs_Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Use gtk3 instead of xdg-portal.
+
+--- ../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/dialogs/Cargo.toml.orig
++++ ../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/dialogs/Cargo.toml
+@@ -28,7 +28,7 @@
+ raw-window-handle = "0.6.2"
+ # `ui`: the file chooser's automation fields are JSON (craft-ui does not re-export serde_json).
+ serde_json = { workspace = true, optional = true }
+-rfd = { version = "0.17.2", default-features = false, features = ["xdg-portal"] }
++rfd = { version = "0.17.2", default-features = false, features = ["gtk3"] }
+ 
+ # The file-dialog probe asks the session bus whether the desktop portal offers a file chooser.
+ # The free-standing Open and Folder panel (`beginWithCompletionHandler:`). rfd and winit already

@@ -1,0 +1,15 @@
+$NetBSD: patch-crates_preflight_Cargo.toml,v 1.1 2026/12/30 15:14:44 pin Exp $
+
+Work around unpublished crates.
+
+--- crates/preflight/Cargo.toml.orig
++++ crates/preflight/Cargo.toml
+@@ -11,7 +11,7 @@
+ workspace = true
+ 
+ [dependencies]
+-craft-cms-v2 = { package = "craft-cms", version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "9888a585552d872ec94734daf064f96a0a25c41e" }
++craft-cms-v2 = { package = "craft-cms", version = "0.1.0", path = "../../../craft-libs-9888a585552d872ec94734daf064f96a0a25c41e/crates/cms" }
+ craft-xml = { workspace = true }
+ pdfcraft-content = { workspace = true }
+ pdfcraft-cos = { workspace = true }
