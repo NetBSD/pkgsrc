@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.19 2026/03/28 23:33:58 markd Exp $
+@comment $NetBSD: PLIST,v 1.20 2026/12/30 04:56:59 markd Exp $
 share/texmf-dist/makeindex/babel/bbglo.ist
 share/texmf-dist/makeindex/babel/bbind.ist
 share/texmf-dist/tex/generic/babel/UKenglish.sty
@@ -14,6 +14,7 @@ share/texmf-dist/tex/generic/babel/babel-ca-chinese.tex
 share/texmf-dist/tex/generic/babel/babel-ca-coptic.tex
 share/texmf-dist/tex/generic/babel/babel-ca-ethiopic.tex
 share/texmf-dist/tex/generic/babel/babel-ca-hebrew.tex
+share/texmf-dist/tex/generic/babel/babel-ca-indian.tex
 share/texmf-dist/tex/generic/babel/babel-ca-islamic.tex
 share/texmf-dist/tex/generic/babel/babel-ca-julian.tex
 share/texmf-dist/tex/generic/babel/babel-ca-persian.tex
@@ -32,6 +33,7 @@ share/texmf-dist/tex/generic/babel/british.sty
 share/texmf-dist/tex/generic/babel/bulgarian.sty
 share/texmf-dist/tex/generic/babel/catalan.sty
 share/texmf-dist/tex/generic/babel/croatian.sty
+share/texmf-dist/tex/generic/babel/cyrl2uni.def
 share/texmf-dist/tex/generic/babel/czech.sty
 share/texmf-dist/tex/generic/babel/danish.sty
 share/texmf-dist/tex/generic/babel/dutch.sty
@@ -329,8 +331,13 @@ share/texmf-dist/tex/generic/babel/locale/eu/babel-basque.tex
 share/texmf-dist/tex/generic/babel/locale/eu/babel-eu.ini
 share/texmf-dist/tex/generic/babel/locale/ewo/babel-ewo.ini
 share/texmf-dist/tex/generic/babel/locale/ewo/babel-ewondo.tex
+share/texmf-dist/tex/generic/babel/locale/fa/babel-dari.tex
+share/texmf-dist/tex/generic/babel/locale/fa/babel-fa-AF.ini
+share/texmf-dist/tex/generic/babel/locale/fa/babel-fa-Latn.ini
 share/texmf-dist/tex/generic/babel/locale/fa/babel-fa.ini
+share/texmf-dist/tex/generic/babel/locale/fa/babel-farsi-latin.tex
 share/texmf-dist/tex/generic/babel/locale/fa/babel-farsi.tex
+share/texmf-dist/tex/generic/babel/locale/fa/babel-persian-latin.tex
 share/texmf-dist/tex/generic/babel/locale/fa/babel-persian.tex
 share/texmf-dist/tex/generic/babel/locale/ff/babel-ff.ini
 share/texmf-dist/tex/generic/babel/locale/ff/babel-fulah.tex
@@ -996,6 +1003,7 @@ share/texmf-dist/tex/generic/babel/locale/zh/babel-chinese-hans.tex
 share/texmf-dist/tex/generic/babel/locale/zh/babel-chinese-hant-hk.tex
 share/texmf-dist/tex/generic/babel/locale/zh/babel-chinese-hant-mo.tex
 share/texmf-dist/tex/generic/babel/locale/zh/babel-chinese-hant.tex
+share/texmf-dist/tex/generic/babel/locale/zh/babel-chinese-pinyin.tex
 share/texmf-dist/tex/generic/babel/locale/zh/babel-chinese-simplified-hongkongsarchina.tex
 share/texmf-dist/tex/generic/babel/locale/zh/babel-chinese-simplified-macausarchina.tex
 share/texmf-dist/tex/generic/babel/locale/zh/babel-chinese-simplified-singapore.tex
@@ -1011,6 +1019,7 @@ share/texmf-dist/tex/generic/babel/locale/zh/babel-zh-Hans.ini
 share/texmf-dist/tex/generic/babel/locale/zh/babel-zh-Hant-HK.ini
 share/texmf-dist/tex/generic/babel/locale/zh/babel-zh-Hant-MO.ini
 share/texmf-dist/tex/generic/babel/locale/zh/babel-zh-Hant.ini
+share/texmf-dist/tex/generic/babel/locale/zh/babel-zh-Latn-pinyin.ini
 share/texmf-dist/tex/generic/babel/locale/zh/babel-zh.ini
 share/texmf-dist/tex/generic/babel/locale/zu/babel-zu.ini
 share/texmf-dist/tex/generic/babel/locale/zu/babel-zulu.tex
@@ -1034,6 +1043,7 @@ share/texmf-dist/tex/generic/babel/slovene.sty
 share/texmf-dist/tex/generic/babel/spanish.sty
 share/texmf-dist/tex/generic/babel/swedish.sty
 share/texmf-dist/tex/generic/babel/switch.def
+share/texmf-dist/tex/generic/babel/tagbabel.def
 share/texmf-dist/tex/generic/babel/tests-babel-bidi-basic.lua
 share/texmf-dist/tex/generic/babel/turkish.sty
 share/texmf-dist/tex/generic/babel/txtbabel.def

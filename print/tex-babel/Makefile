@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.30 2026/03/28 23:33:58 markd Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/30 04:56:59 markd Exp $
 
 DISTNAME=	babel
-PKGNAME=	tex-${DISTNAME}-26.5
-TEXLIVE_REV=	78485
+PKGNAME=	tex-${DISTNAME}-26.17
+TEXLIVE_REV=	81680
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/babel

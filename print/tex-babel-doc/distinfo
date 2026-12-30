@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.30 2026/03/28 23:33:59 markd Exp $
+$NetBSD: distinfo,v 1.31 2026/12/30 04:56:59 markd Exp $
 
-BLAKE2s (babel.doc.r78485.tar.xz) = b004e81cff524b4aa74a8c6ce15eea54da9fdb3cc64f555f648b68fea36323fa
-SHA512 (babel.doc.r78485.tar.xz) = dd263a6bfc9433eb87b2db0399f0d4e1bdca18b9e32322aec1a14aa9373926ce519cccd9cd390f214cafb333cea10b3168e8be5ee1bbb8a5e2600712016e1cfa
-Size (babel.doc.r78485.tar.xz) = 1170084 bytes
+BLAKE2s (babel.doc.r81680.tar.xz) = 3e005a0224c16353acc276c2dc2356da566ddd5307e53f5586342901ecf17af3
+SHA512 (babel.doc.r81680.tar.xz) = 084cd99aad67f39ab00f921b8bcf4c9a85e3454996f03a0b4d0103d9a55c73f4ae9ed22ef15a36e3b06c96b1297f1582e02ab85daf8d106ee35156c2f7b05da4
+Size (babel.doc.r81680.tar.xz) = 1722416 bytes

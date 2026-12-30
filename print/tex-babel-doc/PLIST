@@ -1,4 +1,5 @@
-@comment $NetBSD: PLIST,v 1.6 2023/06/11 05:15:17 markd Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/30 04:56:59 markd Exp $
 share/texmf-dist/doc/latex/babel/README.md
 share/texmf-dist/doc/latex/babel/babel-code.pdf
+share/texmf-dist/doc/latex/babel/babel-plain.pdf
 share/texmf-dist/doc/latex/babel/babel.pdf
