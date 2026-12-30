@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9575 2026/12/30 14:29:36 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9576 2026/12/30 14:38:32 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14158,3 +14158,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added security/hs-crypton-pem version 0.3.0 [pho 2026-12-30]
 	Updated security/hs-crypton-x509 to 1.11.1 [pho 2026-12-30]
 	Updated security/hs-crypton-x509-store to 1.10.2 [pho 2026-12-30]
+	Updated security/hs-crypton-x509-system to 1.10.3 [pho 2026-12-30]
