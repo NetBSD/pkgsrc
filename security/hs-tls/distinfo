@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.10 2025/03/08 05:10:17 pho Exp $
+$NetBSD: distinfo,v 1.11 2026/12/30 15:09:32 pho Exp $
 
-BLAKE2s (tls-2.1.7.tar.gz) = 0faee6a2b1fb6820de750e99fe3f4658a8a6a80600d6fe8f8338e29c4ffae743
-SHA512 (tls-2.1.7.tar.gz) = 0cb83f3220be33564c48a248633a5dae1c6b4c78134e465a397f0894f3e4e0134577bf5936fbabf4412cfcb9415d7fe36be3f057cd16e37da3dc1c186edb61ee
-Size (tls-2.1.7.tar.gz) = 172969 bytes
+BLAKE2s (tls-2.7.3.tar.gz) = dc867e9947381d6fc95f3a0cd54c685b57ebf11501eb836619d9eb3f9c70d84a
+SHA512 (tls-2.7.3.tar.gz) = 7b4e89997c76d7bbea919cc3593d31dbe0ca1733d001e4ce9cab38b70bca62515e7967c5671422e2a5ee9ecaecee223a053d7c1b452cd06067f3e1b8e72f9eca
+Size (tls-2.7.3.tar.gz) = 293766 bytes
 SHA1 (patch-Network_TLS_Parameters.hs) = 12ae291a7306f9392b4216d361b6b2bb603e1874
