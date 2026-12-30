@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/11/25 12:06:45 adam Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/30 11:07:46 adam Exp $
 
-DISTNAME=	wand-0.7.3
+DISTNAME=	wand-0.7.4
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	graphics python
 MASTER_SITES=	${MASTER_SITE_PYPI:=W/Wand/}
