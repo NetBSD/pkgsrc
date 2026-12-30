@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 16:25:01 gdt Exp $
+
+BLAKE2s (quickrand-2.0.7.tar.gz) = 1e3419acc25e8872f4d08f96019fdd4978eac943cb4d44d93219b8da4d8741ed
+SHA512 (quickrand-2.0.7.tar.gz) = 1106e6483a61b3b2c1ba7fe83b650001624017ec9e4a5bdecc2773b47160e9666222e4dc4cb4b0cf32755d503cf00be2f1c0ce27641c57425378ae3df7b14ba5
+Size (quickrand-2.0.7.tar.gz) = 31317 bytes

@@ -1,0 +1,9 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/30 16:25:01 gdt Exp $
+lib/erlang/lib/quickrand-${PKGVERSION}/ebin/quickrand.app
+lib/erlang/lib/quickrand-${PKGVERSION}/ebin/quickrand.beam
+lib/erlang/lib/quickrand-${PKGVERSION}/ebin/quickrand_cache.beam
+lib/erlang/lib/quickrand-${PKGVERSION}/ebin/quickrand_cache_normal.beam
+lib/erlang/lib/quickrand-${PKGVERSION}/ebin/quickrand_hash.beam
+lib/erlang/lib/quickrand-${PKGVERSION}/ebin/quickrand_normal.beam
+lib/erlang/lib/quickrand-${PKGVERSION}/ebin/random_wh06_int.beam
+lib/erlang/lib/quickrand-${PKGVERSION}/ebin/random_wh82.beam
