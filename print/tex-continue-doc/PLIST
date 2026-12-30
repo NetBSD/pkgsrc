@@ -1,5 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2017/06/22 10:53:01 markd Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/30 06:53:47 markd Exp $
 share/texmf-dist/doc/latex/continue/README
 share/texmf-dist/doc/latex/continue/continue.pdf
-share/texmf-dist/doc/latex/continue/trycontinue.pdf
 share/texmf-dist/doc/latex/continue/trycontinue.tex

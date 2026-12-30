@@ -1,5 +1,4 @@
-The package is an amalgam of Donald Arseneau's fwlw package and
-Luca Merciadri's turnthepage package. For multipage twoside
-documents it puts a `continuation' mark near the foot of each
-odd-numbered page that is followed by another page. The
-position and form of the continuation mark may be altered.
+This package provides for a variety of continuation indicators
+on pages when the text continues on the following page. The
+default is to only mark odd pages, but all pages can be marked
+and the marking can be stopped or started at any point.

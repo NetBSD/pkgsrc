@@ -1,16 +1,16 @@
-# $NetBSD: Makefile,v 1.4 2020/01/18 23:33:56 rillig Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/30 06:53:47 markd Exp $
 
 DISTNAME=	continue
-PKGNAME=	tex-${DISTNAME}-0.2
-TEXLIVE_REV=	49449
+PKGNAME=	tex-${DISTNAME}-0.2a
+TEXLIVE_REV=	80545
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/continue
-COMMENT=	Prints 'continuation' marks on recto pages of multipage documents
+COMMENT=	Prints continuation marks on pages of multipage documents
 LICENSE=	lppl-1.3c
 
-DEPENDS+=	tex-oberdiek-[0-9]*:../../print/tex-oberdiek
+DEPENDS+=	tex-atbegshi-[0-9]*:../../print/tex-atbegshi
+DEPENDS+=	tex-zref-[0-9]*:../../print/tex-zref
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"
