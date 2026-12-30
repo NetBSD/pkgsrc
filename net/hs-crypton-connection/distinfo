@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2025/01/30 11:20:42 pho Exp $
+$NetBSD: distinfo,v 1.4 2026/12/30 23:31:15 pho Exp $
 
-BLAKE2s (crypton-connection-0.4.3.tar.gz) = 7ae31380b56f3401cb2128b2349b05d2e6cd861e65215191381a2c4e4ba8ebd9
-SHA512 (crypton-connection-0.4.3.tar.gz) = 5716e9314d9d8ba50e4ccd19a0fc9cddf7e3a2d84904a940194119b03be97bdd9d11ad7bfb6d1666ec7e015f103c480b173b57c7461b9159522af43deb69072b
-Size (crypton-connection-0.4.3.tar.gz) = 9322 bytes
+BLAKE2s (crypton-connection-0.4.6.tar.gz) = 654fd78895a94e531d1dc41b7dd4eac22b39167d43caf5eed7ac80e418331df2
+SHA512 (crypton-connection-0.4.6.tar.gz) = 19dac49ecfaaf5e7046aabacee3367ba415c631c18de16568c8769de946e2dd6425b86088237338bbaf5f00016376b0946815fd5f00a51f4524d6dc023516a40
+Size (crypton-connection-0.4.6.tar.gz) = 9382 bytes
