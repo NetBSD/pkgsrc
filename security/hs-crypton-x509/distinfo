@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2025/01/30 10:05:56 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/30 14:25:22 pho Exp $
 
-BLAKE2s (crypton-x509-1.7.7.tar.gz) = d32ffb117fc66f222ca7a1fea3631f62fc1ba3c210e069604f197a2f190d053d
-SHA512 (crypton-x509-1.7.7.tar.gz) = 7463efc7420656d48d4c86fea17b437497ef5b74beb681481073a6fe57b6ce52f1d5d4e21040c5094bdf1d6faf757143236a39d2c13c5f3b7d96d41c1fb027dd
-Size (crypton-x509-1.7.7.tar.gz) = 21547 bytes
+BLAKE2s (crypton-x509-1.11.1.tar.gz) = 4a0f1f23fb5faf379851293f008d065a5cd9ea2aaf25b9d91abb412940f69cdd
+SHA512 (crypton-x509-1.11.1.tar.gz) = 29d583da1ba01e6e8070deb0a1228b4796b7acc6c7397b7610f82222adeed4293b6f7f3c5e0566e13e5c0497027937321b01af714ed2b05b3891c4ebc42bb0df
+Size (crypton-x509-1.11.1.tar.gz) = 68103 bytes
