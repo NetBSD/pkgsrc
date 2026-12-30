@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9621 2026/12/30 23:33:11 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9622 2026/12/30 23:36:28 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14221,3 +14221,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/ca-certificates to 20261130 [kim 2026-12-30]
 	Updated net/hs-crypton-connection to 0.4.6 [pho 2026-12-30]
 	Updated net/hs-mime-types to 0.1.2.2 [pho 2026-12-30]
+	Updated devel/hs-blaze-builder to 0.4.4.1 [pho 2026-12-30]
