@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9554 2026/12/30 06:57:23 markd Exp $
+$NetBSD: CHANGES-2026,v 1.9555 2026/12/30 08:14:18 cp Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14105,3 +14105,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated print/tex-colortbl-doc to 1.0l [markd 2026-12-30]
 	Updated print/tex-continue to 0.2a [markd 2026-12-30]
 	Updated print/tex-continue-doc to 0.2a [markd 2026-12-30]
+	Added net/asbru-cm version 6.4.1 [cp 2026-12-30]
