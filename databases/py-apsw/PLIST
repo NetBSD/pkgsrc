@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.14 2026/10/19 05:40:37 adam Exp $
+@comment $NetBSD: PLIST,v 1.15 2026/12/30 11:41:33 adam Exp $
 bin/apsw-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -64,6 +64,9 @@ ${PYSITELIB}/apsw/tests/ftstests.pyo
 ${PYSITELIB}/apsw/tests/jsonb.py
 ${PYSITELIB}/apsw/tests/jsonb.pyc
 ${PYSITELIB}/apsw/tests/jsonb.pyo
+${PYSITELIB}/apsw/tests/large.py
+${PYSITELIB}/apsw/tests/large.pyc
+${PYSITELIB}/apsw/tests/large.pyo
 ${PYSITELIB}/apsw/tests/sessiontests.py
 ${PYSITELIB}/apsw/tests/sessiontests.pyc
 ${PYSITELIB}/apsw/tests/sessiontests.pyo
