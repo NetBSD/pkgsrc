@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9586 2026/12/30 15:16:35 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9587 2026/12/30 15:32:54 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14169,3 +14169,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added security/hs-ech-config version 0.0.2 [pho 2026-12-30]
 	Updated security/hs-tls to 2.7.3 [pho 2026-12-30]
 	Added print/pdfcraft version 0.23.2 [pin 2026-12-30]
+	Updated geography/libgeotiff to 1.7.5nb10 [gdt 2026-12-30]
