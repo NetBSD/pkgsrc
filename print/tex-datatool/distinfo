@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/03/29 03:05:04 markd Exp $
+$NetBSD: distinfo,v 1.14 2026/12/30 09:38:37 markd Exp $
 
-BLAKE2s (datatool.r77021.tar.xz) = e404d8671a314db6b87e2d90a7a36c3bdfaa420d8ed49d7f20566321b9629048
-SHA512 (datatool.r77021.tar.xz) = 22f56b4513cac4d3934c4c6ce4be47407d547daaec85f585a6d933595675bf927fea6e175f72d6477cb056e6e1a4441b423c468e548b2850517011dab6649165
-Size (datatool.r77021.tar.xz) = 163456 bytes
+BLAKE2s (datatool.r80133.tar.xz) = b4fae49fe4e4ab3d8ccbbda7f6b372baeb73cd8dddef600f55b10980422f9389
+SHA512 (datatool.r80133.tar.xz) = 4296e54bccfb8cdc3732653d126f25744f1c1ea22dc1337dcd4d716563bcf9d131d1bc698b09f67508b750ee50e3a1c7b6a00c298241ee00b3cb031c63818fe0
+Size (datatool.r80133.tar.xz) = 163460 bytes

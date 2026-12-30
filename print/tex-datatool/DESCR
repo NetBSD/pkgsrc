@@ -26,7 +26,7 @@ datatool database, and manipulated there before being printed
 formats for which no BibTeX style is available, although
 biblatex is now the better route); and person.sty: provides
 support for displaying a person's name and pronoun in a
-document, thus avoiding cumbersome use of "he/she", etc. The
+document, thus avoiding cumbersome use of he/she, etc. The
 drawing packages make use of PGF/TikZ for their output.
 Localisation support needs to be installed separately. See
 datatool-regions and datatool-english. The bundle supersedes

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.12 2026/03/29 03:05:04 markd Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/30 09:38:37 markd Exp $
 
 DISTNAME=	datatool
-PKGNAME=	tex-${DISTNAME}-3.4.3
-TEXLIVE_REV=	77021
+PKGNAME=	tex-${DISTNAME}-3.4.5
+TEXLIVE_REV=	80133
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/datatool
