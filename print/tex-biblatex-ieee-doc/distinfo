@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2026/03/29 01:22:43 markd Exp $
+$NetBSD: distinfo,v 1.13 2026/12/30 09:17:52 markd Exp $
 
-BLAKE2s (biblatex-ieee.doc.r75952.tar.xz) = 197d3d2afb1093e27cfeecb0bb816427045a4d6aaa80b43def2e4f6f2884f4a6
-SHA512 (biblatex-ieee.doc.r75952.tar.xz) = 36f64a0f5e3c204123f86be466b8c3adcd82f966dcb834f1d789027b068d9cb5db1634a2ed262be16bfc0be287b5ee175709c22e33f03eda085339e752fea5c0
-Size (biblatex-ieee.doc.r75952.tar.xz) = 574240 bytes
+BLAKE2s (biblatex-ieee.doc.r80967.tar.xz) = 3c2118713c79aa80b39e03288ccd4b791a058609a67380145e86e8e9f6ca86a4
+SHA512 (biblatex-ieee.doc.r80967.tar.xz) = 35f81103f0e71e4f1476149eb06005ce48f5fbce04ebfae2c44a71b6d29aaf4df86e8d0bf1a2afdf48b6539279657a07cd07e128a2c6e08bdaae8ddf844dd995
+Size (biblatex-ieee.doc.r80967.tar.xz) = 573856 bytes

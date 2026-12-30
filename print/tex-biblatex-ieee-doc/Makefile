@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.12 2026/03/29 01:22:43 markd Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/30 09:17:52 markd Exp $
 
 DISTNAME=	biblatex-ieee.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.4f
-TEXLIVE_REV=	75952
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.4g
+TEXLIVE_REV=	80967
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/biblatex-ieee
