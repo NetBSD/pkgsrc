@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/01/30 11:37:08 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/30 23:53:24 pho Exp $
 
-BLAKE2s (th-lift-0.8.6.tar.gz) = 6da60ab4eab47532c3dea454e3e21cb3d2570a290e325c6c6355cbfeeea1e478
-SHA512 (th-lift-0.8.6.tar.gz) = 88164a8805bb5a3036b796b485ff5fc9b76b3b3b2b71b0fe57bc0206751575aad2787c368f6769e1d7309ad0e3e50963c80a356096906e01d31c6bd1872897b8
-Size (th-lift-0.8.6.tar.gz) = 14310 bytes
+BLAKE2s (th-lift-0.8.7.tar.gz) = 6308cfaa5f09dfcb42ce4e5bd9a39a429a4d9ca56ca4c32c0f0bc05b4e0b0e51
+SHA512 (th-lift-0.8.7.tar.gz) = f40bec10ed03594f7e7ec9f197b4a520110cbfec332c0440232bac08c0696b373460f4781d598bc6abfcdc38cd9038bb44f76f2e02d6cb1dd7725787e83582fd
+Size (th-lift-0.8.7.tar.gz) = 14356 bytes

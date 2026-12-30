@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2026/11/13 14:39:21 pho Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/30 23:53:24 pho Exp $
 
-DISTNAME=	th-lift-0.8.6
-PKGREVISION=	4
+DISTNAME=	th-lift-0.8.7
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
