@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9564 2026/12/30 11:12:30 kikadf Exp $
+$NetBSD: CHANGES-2026,v 1.9565 2026/12/30 11:42:19 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14145,3 +14145,5 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/py-zensical to 0.1.8 [adam 2026-12-30]
 	Updated graphics/py-wand to 0.7.4 [adam 2026-12-30]
 	Updated wayland/swappy to 1.9.0 [kikadf 2026-12-30]
+	Updated textproc/py-lxml-html-clean to 0.4.9 [adam 2026-12-30]
+	Updated databases/py-apsw to 3.55.0.0 [adam 2026-12-30]
