@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/03/29 10:42:15 markd Exp $
+$NetBSD: distinfo,v 1.21 2026/12/30 22:37:33 markd Exp $
 
-BLAKE2s (glossaries.r78288.tar.xz) = e26aa3ac7cd9c1e652336d3348373c1d4bbe6d830b7ff5b0dc7d826ddd42e74a
-SHA512 (glossaries.r78288.tar.xz) = 99d5ef080fd65d489c4d92adca162538cb352bb6ca8bffe7bb1185e2404bd2275dfadfdb8735e67f2d362d7f3c54f363907158c9dba5db5dafed28f1e6efb5f3
-Size (glossaries.r78288.tar.xz) = 107616 bytes
+BLAKE2s (glossaries.r78800.tar.xz) = 52e762a02a9dc5fd98eb95eb75da99c983ec070ec0ae1b5a450b619e7a97bb38
+SHA512 (glossaries.r78800.tar.xz) = 52074c495960382f9436532aa2add8e578adb23595d5ce5b9f34fcfa16f4b339c7fa936de7f72a4c7481ff16c2b03e55c6426af9f272ddc1d3d1d8944a71ab6c
+Size (glossaries.r78800.tar.xz) = 108376 bytes

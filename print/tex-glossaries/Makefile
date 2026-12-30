@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.34 2026/03/29 10:42:15 markd Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/30 22:37:33 markd Exp $
 
 DISTNAME=	glossaries
-PKGNAME=	tex-${DISTNAME}-5.0
-TEXLIVE_REV=	78288
+PKGNAME=	tex-${DISTNAME}-5.1
+TEXLIVE_REV=	78800
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/glossaries

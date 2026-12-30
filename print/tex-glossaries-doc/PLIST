@@ -1,8 +1,9 @@
-@comment $NetBSD: PLIST,v 1.9 2026/03/29 10:42:16 markd Exp $
+@comment $NetBSD: PLIST,v 1.10 2026/12/30 22:37:34 markd Exp $
 man/man1/makeglossaries-lite.1
 man/man1/makeglossaries.1
 share/texmf-dist/doc/latex/glossaries/CHANGES
 share/texmf-dist/doc/latex/glossaries/DEPENDS.txt
+share/texmf-dist/doc/latex/glossaries/INSTALL
 share/texmf-dist/doc/latex/glossaries/README.md
 share/texmf-dist/doc/latex/glossaries/glossaries-code.pdf
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example001.pdf
@@ -35,6 +36,12 @@ share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-e
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example010.pdf
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example010.png
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example010.tex
+share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example022.pdf
+share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example022.png
+share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example022.tex
+share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example023.pdf
+share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example023.png
+share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example023.tex
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example024.pdf
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example024.png
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example024.tex
@@ -47,6 +54,9 @@ share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-e
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example027.pdf
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example027.png
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example027.tex
+share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example030.pdf
+share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example030.png
+share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example030.tex
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example032.pdf
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example032.png
 share/texmf-dist/doc/latex/glossaries/glossaries-user-examples/glossaries-user-example032.tex
