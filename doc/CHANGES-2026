@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9609 2026/12/30 17:58:52 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9610 2026/12/30 17:59:46 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14196,3 +14196,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/erlang-esip to 1.0.62 [gdt 2026-12-30]
 	Updated textproc/erlang-fast_xml to 1.1.62 [gdt 2026-12-30]
 	Updated net/erlang-idna to 8.0.0 [gdt 2026-12-30]
+	Updated security/erlang-jose to 1.11.13 [gdt 2026-12-30]
