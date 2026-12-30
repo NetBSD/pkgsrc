@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2026/03/29 10:45:56 markd Exp $
+$NetBSD: distinfo,v 1.23 2026/12/30 22:43:06 markd Exp $
 
-BLAKE2s (graphics.doc.r78282.tar.xz) = eba377a6366930f95edb1064fa04cf025fb62db42b51e8e1b89b2fa77564b554
-SHA512 (graphics.doc.r78282.tar.xz) = eee0743bf05e44dd29bbfdce00d84acc871e301f99399b9f07ef9f8aaeb9e72b243a412ed96cef95554185ef238e64ca984694f470624bc797bdb0b6f9c959fb
-Size (graphics.doc.r78282.tar.xz) = 2475552 bytes
+BLAKE2s (graphics.doc.r80868.tar.xz) = 7227a5f856a7e802a7571fd6d79957751439b4d56330d2235dd03063e96628db
+SHA512 (graphics.doc.r80868.tar.xz) = 4be05f5b4067f6c0bc92f46c25b7a7b0bb7e0d587ff9bddbd1dd8a302888a0f3c749385bf9f9795de2c72db23be6258da6102c9dbeb45927232b4ad113b85490
+Size (graphics.doc.r80868.tar.xz) = 2477600 bytes
