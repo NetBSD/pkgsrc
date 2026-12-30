@@ -1,5 +1,6 @@
-@comment $NetBSD: PLIST,v 1.1 2015/05/08 11:27:34 wiz Exp $
-share/texmf-dist/fonts/enc/dvips/ccicons/ccicons-u.enc
+@comment $NetBSD: PLIST,v 1.2 2026/12/30 05:57:48 markd Exp $
+share/texmf-dist/fonts/afm/public/ccicons/ccicons.afm
+share/texmf-dist/fonts/enc/dvips/ccicons/ccicons.enc
 share/texmf-dist/fonts/map/dvips/ccicons/ccicons.map
 share/texmf-dist/fonts/opentype/public/ccicons/ccicons.otf
 share/texmf-dist/fonts/tfm/public/ccicons/ccicons.tfm

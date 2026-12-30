@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 10:27:39 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/30 05:57:48 markd Exp $
 
-BLAKE2s (tex-ccicons-45646/ccicons.tar.xz) = 371bed6573236c648ee05601fe30dab312ab649d1a62def74d591367e08c7619
-SHA512 (tex-ccicons-45646/ccicons.tar.xz) = bfb807e2140e4e0a65c6c43b62cd2c99cf80bb596ec8365685d1a81f7057f423935e2a57e70814d9fb092d8c1b4a7d3f47301e4db31bb51352f5d266572791db
-Size (tex-ccicons-45646/ccicons.tar.xz) = 15556 bytes
+BLAKE2s (ccicons.r81610.tar.xz) = b14494a3b591cf885e383f54f5ef8ba7497b8ea8a49e95b7ead2f1231ec26972
+SHA512 (ccicons.r81610.tar.xz) = 8fa662632867f548033846a5844ca15f01f86b0b947ab9bdc3f7b23b2b05d924a050a1166c4ddfc9e0f473e349affd13e8a371e8efe3ae4345bef6c31b55f731
+Size (ccicons.r81610.tar.xz) = 16048 bytes
