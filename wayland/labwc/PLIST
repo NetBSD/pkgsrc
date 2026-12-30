@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2026/10/31 23:29:09 wiz Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/30 10:53:03 kikadf Exp $
 bin/lab-sensible-terminal
 bin/labnag
 bin/labwc
@@ -21,6 +21,7 @@ share/examples/labwc/themerc
 share/icons/hicolor/scalable/apps/labwc-symbolic.svg
 share/icons/hicolor/scalable/apps/labwc.svg
 share/locale/ar/LC_MESSAGES/labwc.mo
+share/locale/az/LC_MESSAGES/labwc.mo
 share/locale/ca/LC_MESSAGES/labwc.mo
 share/locale/cs/LC_MESSAGES/labwc.mo
 share/locale/da/LC_MESSAGES/labwc.mo
@@ -45,6 +46,7 @@ share/locale/kab/LC_MESSAGES/labwc.mo
 share/locale/kk/LC_MESSAGES/labwc.mo
 share/locale/ko/LC_MESSAGES/labwc.mo
 share/locale/lt/LC_MESSAGES/labwc.mo
+share/locale/lv/LC_MESSAGES/labwc.mo
 share/locale/ms/LC_MESSAGES/labwc.mo
 share/locale/nl/LC_MESSAGES/labwc.mo
 share/locale/pa/LC_MESSAGES/labwc.mo
