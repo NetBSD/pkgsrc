@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9593 2026/12/30 16:32:00 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9594 2026/12/30 16:32:33 drixter Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14176,3 +14176,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/py-mitmproxy_rs to 0.12.16 [leot 2026-12-30]
 	Updated net/mitmproxy to 12.3.2 [leot 2026-12-30]
 	Added devel/erlang-uuid version 2.0.7.1 [gdt 2026-12-30]
+	Updated misc/usbids to 20261225 [drixter 2026-12-30]
