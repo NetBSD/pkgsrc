@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2024/05/02 11:03:52 pho Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/30 23:51:23 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Paths_pandoc_types.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Paths_pandoc_types.hi
@@ -18,6 +18,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Generic.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/JSON.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/JSON.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/JSON.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/MetaFields.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/MetaFields.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/MetaFields.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Walk.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Walk.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Walk.p_hi
@@ -31,7 +34,9 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/Text-Pandoc
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/Text-Pandoc-Definition.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/Text-Pandoc-Generic.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/Text-Pandoc-JSON.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/Text-Pandoc-MetaFields.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/Text-Pandoc-Walk.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/changelog.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-60.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-A.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-All.html
@@ -42,6 +47,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-E
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-F.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-H.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-I.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-K.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-L.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-M.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-types-${PKGVERSION}/html/doc-index-N.html
