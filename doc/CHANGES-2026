@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9581 2026/12/30 14:54:09 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9582 2026/12/30 15:00:40 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14164,3 +14164,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-serialise to 0.3.0.0 [pho 2026-12-30]
 	Updated time/hs-old-time to 1.1.1.0 [pho 2026-12-30]
 	Updated time/hs-unix-time to 0.6.0 [pho 2026-12-30]
+	Added security/hs-hpke version 0.4.0 [pho 2026-12-30]
