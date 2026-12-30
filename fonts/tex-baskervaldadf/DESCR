@@ -5,6 +5,6 @@ and heavy weights. All fonts include the slashed zero and
 additional non-standard ligatures. The support package renames
 them according to the Karl Berry fontname scheme and defines
 two families. One of these primarily provides access to the
-"standard" or default characters while the other supports
+standard or default characters while the other supports
 additional ligatures. The included package files provide access
 to these features in LaTeX.

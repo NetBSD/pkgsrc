@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2024/10/22 20:46:46 markd Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/30 04:34:59 markd Exp $
 
 DISTNAME=	baskervaldadf
-PKGNAME=	tex-${DISTNAME}-1.1
-TEXLIVE_REV=	72484
+PKGNAME=	tex-${DISTNAME}-1.1.81011
+TEXLIVE_REV=	81011
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/baskervaldadf
