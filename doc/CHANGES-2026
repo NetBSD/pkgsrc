@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9618 2026/12/30 23:29:11 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9619 2026/12/30 23:29:20 kim Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14218,3 +14218,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/nginx-devel to 1.31.11 [kim 2026-12-30]
 	Updated security/lynis to 3.1.7 [kim 2026-12-30]
 	Added net/hs-crypton-socks version 0.6.2 [pho 2026-12-30]
+	Updated security/ca-certificates to 20261130 [kim 2026-12-30]
