@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9559 2026/12/30 08:43:46 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9560 2026/12/30 09:41:46 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14110,3 +14110,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Added net/p5-Net-ARP version 1.0.12 [cp 2026-12-30]
 	Updated devel/cargo-nextest to 0.9.155 [adam 2026-12-30]
 	Updated graphics/jasper to 4.3.1 [adam 2026-12-30]
+	Updated devel/pkgconf to 3.0.12 [adam 2026-12-30]
+	Updated net/libtorrent to 0.16.33 [adam 2026-12-30]
+	Updated net/rtorrent to 0.16.33 [adam 2026-12-30]
