@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/04/03 23:30:35 markd Exp $
+$NetBSD: distinfo,v 1.14 2026/12/30 05:04:20 markd Exp $
 
-BLAKE2s (babel-german.r78579.tar.xz) = ebe6cb4d82c4703e455e13251ed3e6f07cf6786c53eb31b7021cbad0dff1a1d3
-SHA512 (babel-german.r78579.tar.xz) = 99158d51375d856b9a9569ee1a21ac304a7f5acc36b45ffbbf912780331ccb4a0b6a91d3f28396eccc00093b89ce231943d930548218a33a33f33f4e5a42c7a2
-Size (babel-german.r78579.tar.xz) = 6740 bytes
+BLAKE2s (babel-german.r78737.tar.xz) = 1a762069232454c55935c848d4d815490105c132a313b4ffb809fbcf4046d357
+SHA512 (babel-german.r78737.tar.xz) = 8c8bd80b2942d6117a159528b6034fa1df41848a68c8145b5006e960e348c457f603340d538ed57fa76b97050dd3ed3442a9c816522f0905d746772a2643fe1c
+Size (babel-german.r78737.tar.xz) = 6820 bytes

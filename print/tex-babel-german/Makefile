@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.12 2026/04/03 23:30:35 markd Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/30 05:04:20 markd Exp $
 
 DISTNAME=	babel-german
-PKGNAME=	tex-${DISTNAME}-3.2
-TEXLIVE_REV=	78579
+PKGNAME=	tex-${DISTNAME}-3.3
+TEXLIVE_REV=	78737
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/babel-german
