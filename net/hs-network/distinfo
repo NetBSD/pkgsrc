@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.11 2025/01/30 09:56:49 pho Exp $
+$NetBSD: distinfo,v 1.12 2026/12/30 05:01:19 pho Exp $
 
-BLAKE2s (network-3.2.7.0.tar.gz) = b1af182caeb02f7e8b29022b4680da180f82ab1da892d108d188af9efbfd4397
-SHA512 (network-3.2.7.0.tar.gz) = 2cb3af58a6a24be76aeae8ebbec2d586e161a9e7ddaac1606b33a71921ece48f9860fa4cf485dcbf4d6537c80caab52fc3f2ffb485a2ae30a35640a7ee21d301
-Size (network-3.2.7.0.tar.gz) = 145714 bytes
-SHA1 (patch-Network_Socket_Syscall.hs) = 4a934a45ccd7ef04e9cfad4ef72c644e0bdb4f66
+BLAKE2s (network-4.0.3.0.tar.gz) = 098aaddf8a7ca03a12fedb9425a6dfc14488d781292fd2c0c5465a48164a838d
+SHA512 (network-4.0.3.0.tar.gz) = 3dbca3ee1016c3813f3dc0bea1da126ad47a1fe494f194c56c0b58e40172f179233f34ce82128962587407b30d34ebe4ecad3167019107cf3390b493ae72ad5e
+Size (network-4.0.3.0.tar.gz) = 120513 bytes
+SHA1 (patch-Network_Socket_Syscall.hs) = 7811b0076c3de1c43dd4740332b6edfa3d7c82a4

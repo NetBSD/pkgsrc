@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.30 2026/11/13 14:39:38 pho Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/30 05:01:19 pho Exp $
 
-DISTNAME=	network-3.2.7.0
-PKGREVISION=	4
+DISTNAME=	network-4.0.3.0
 CATEGORIES=	net
 
 MAINTAINER=	pho@cielonegro.org
