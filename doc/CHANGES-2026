@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9599 2026/12/30 17:31:59 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9600 2026/12/30 17:33:40 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14182,3 +14182,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/opentofu112 to 1.12.6 [leot 2026-12-30]
 	Updated www/p5-Mojolicious to 9.57 [wiz 2026-12-30]
 	Updated textproc/erlang-fast_xml to 1.1.62 [gdt 2026-12-30]
+	Updated security/erlang-fast_tls to 1.1.27 [gdt 2026-12-30]
