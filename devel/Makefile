@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4763 2026/12/30 14:16:02 pho Exp $
+# $NetBSD: Makefile,v 1.4764 2026/12/30 14:17:44 pho Exp $
 #
 
 COMMENT=	Development utilities
@@ -627,6 +627,7 @@ SUBDIR+=	hs-contiguous
 SUBDIR+=	hs-control-monad-free
 SUBDIR+=	hs-cpphs
 SUBDIR+=	hs-crypton-asn1-encoding
+SUBDIR+=	hs-crypton-asn1-parse
 SUBDIR+=	hs-crypton-asn1-types
 SUBDIR+=	hs-data-array-byte
 SUBDIR+=	hs-data-default
