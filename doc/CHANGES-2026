@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9560 2026/12/30 09:41:46 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9561 2026/12/30 10:42:40 markd Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14113,3 +14113,31 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/pkgconf to 3.0.12 [adam 2026-12-30]
 	Updated net/libtorrent to 0.16.33 [adam 2026-12-30]
 	Updated net/rtorrent to 0.16.33 [adam 2026-12-30]
+	Updated print/tex-biblatex to 3.23 [markd 2026-12-30]
+	Updated print/tex-biblatex-doc to 3.23 [markd 2026-12-30]
+	Updated print/tex-biblatex-apa to 9.21 [markd 2026-12-30]
+	Updated print/tex-biblatex-apa-doc to 9.21 [markd 2026-12-30]
+	Updated print/tex-biblatex-ieee to 1.4g [markd 2026-12-30]
+	Updated print/tex-biblatex-ieee-doc to 1.4g [markd 2026-12-30]
+	Updated print/tex-biblatex-nature to 1.3f [markd 2026-12-30]
+	Updated print/tex-biblatex-nature-doc to 1.3f [markd 2026-12-30]
+	Updated textproc/tex-csvsimple to 3.0.0 [markd 2026-12-30]
+	Updated textproc/tex-csvsimple-doc to 3.0.0 [markd 2026-12-30]
+	Updated print/tex-datatool to 3.4.5 [markd 2026-12-30]
+	Updated print/tex-datatool-doc to 3.4.5 [markd 2026-12-30]
+	Updated fonts/tex-electrumadf to 1.1.81011 [markd 2026-12-30]
+	Updated fonts/tex-electrumadf-doc to 1.1.81011 [markd 2026-12-30]
+	Updated print/tex-eso-pic to 3.0e [markd 2026-12-30]
+	Updated print/tex-eso-pic-doc to 3.0e [markd 2026-12-30]
+	Updated print/tex-etoc to 1.2f [markd 2026-12-30]
+	Updated print/tex-etoc-doc to 1.2f [markd 2026-12-30]
+	Updated print/tex-fancyvrb to 5.0 [markd 2026-12-30]
+	Updated print/tex-fancyvrb-doc to 5.0 [markd 2026-12-30]
+	Updated print/tex-fmtcount to 3.13 [markd 2026-12-30]
+	Updated print/tex-fmtcount-doc to 3.13 [markd 2026-12-30]
+	Updated fonts/tex-fontools to 2026.79613 [markd 2026-12-30]
+	Updated fonts/tex-fontools-doc to 2026.79613 [markd 2026-12-30]
+	Updated fonts/tex-fonts-tlwg to 0.7.4 [markd 2026-12-30]
+	Updated fonts/tex-fonts-tlwg-doc to 0.7.4 [markd 2026-12-30]
+	Updated fonts/tex-fontspec to 2.9h [markd 2026-12-30]
+	Updated fonts/tex-fontspec-doc to 2.9h [markd 2026-12-30]
