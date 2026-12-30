@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4764 2026/12/30 14:17:44 pho Exp $
+# $NetBSD: Makefile,v 1.4765 2026/12/30 16:33:05 gdt Exp $
 #
 
 COMMENT=	Development utilities
@@ -404,6 +404,8 @@ SUBDIR+=	erlang-cache_tab
 SUBDIR+=	erlang-ezlib
 SUBDIR+=	erlang-fs
 SUBDIR+=	erlang-mqtree
+SUBDIR+=	erlang-quickrand
+SUBDIR+=	erlang-uuid
 SUBDIR+=	errcheck
 SUBDIR+=	error
 SUBDIR+=	etrace
