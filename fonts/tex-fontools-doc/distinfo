@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.24 2026/04/03 00:29:25 markd Exp $
+$NetBSD: distinfo,v 1.25 2026/12/30 10:24:17 markd Exp $
 
-BLAKE2s (fontools.doc.r78567.tar.xz) = a4c59a01e40c3df411e58942e88133134c278db34e06bd8736192f83bf03d088
-SHA512 (fontools.doc.r78567.tar.xz) = 8c9c620db7a6badb0096d64de31a59bea047317c171f77cc0d92a539276bed04aca70e54c6648225fcfd55845a147af60cdc8e52678f55093795ec663a4fbbc5
-Size (fontools.doc.r78567.tar.xz) = 134408 bytes
+BLAKE2s (fontools.doc.r79613.tar.xz) = c1cf19c40a0a2c14ef8c2fff7a0f8a28956b6ef17ea683770e4c9755e03ca81e
+SHA512 (fontools.doc.r79613.tar.xz) = e43d24793db3a8cb3d78f781ffebbe84e4982ffa1fb949db0d9e925ef2f201753205e36995c5ab1115f28da39064c028923402cf22ac72e2d032eb064dc0b0f4
+Size (fontools.doc.r79613.tar.xz) = 137792 bytes
