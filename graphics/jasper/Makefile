@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.90 2026/12/29 12:22:02 adam Exp $
+# $NetBSD: Makefile,v 1.91 2026/12/30 08:42:45 adam Exp $
 
-DISTNAME=	jasper-4.3.0
+DISTNAME=	jasper-4.3.1
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jasper-software/}
 GITHUB_RELEASE=	version-${PKGVERSION_NOREV}
