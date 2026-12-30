@@ -1,0 +1,6 @@
+A simple and efficient time library.
+
+A key part of the library is the Timeable and Time type classes.
+
+Types representing time values that are instances of the classes allow easy
+conversion between values of one time type and another.
