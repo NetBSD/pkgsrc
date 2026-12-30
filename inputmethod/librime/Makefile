@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.46 2026/08/24 08:42:25 adam Exp $
+# $NetBSD: Makefile,v 1.47 2026/12/30 12:40:37 adam Exp $
 
-DISTNAME=	librime-1.17.0
-PKGREVISION=	1
+DISTNAME=	librime-1.19.0
 CATEGORIES=	inputmethod chinese
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rime/}
 
@@ -14,6 +13,9 @@ USE_CXX_FEATURES=	c++17 filesystem
 USE_LANGUAGES=		c c++
 USE_TOOLS+=		pkg-config
 PKGCONFIG_OVERRIDE+=	rime.pc.in
+
+# Required static spdlog
+CMAKE_CONFIGURE_ARGS+=	-DENABLE_LOGGING=OFF
 
 LDFLAGS+=	-lsnappy
 

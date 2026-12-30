@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.20 2026/06/06 05:23:15 adam Exp $
+$NetBSD: distinfo,v 1.21 2026/12/30 12:40:37 adam Exp $
 
-BLAKE2s (librime-1.17.0.tar.gz) = 1197ad3d2afc314ba8e11827508914f8e525da1c1cbd5a89730ff61fe12030fb
-SHA512 (librime-1.17.0.tar.gz) = 0d4a689c5efdf2589d63118d72833329259d5b1ce48eea6590c5317d88b22281b933663df1cf858cad36dd48745be11d117d8ff5fac4813c2e49aca6282eaa44
-Size (librime-1.17.0.tar.gz) = 2652464 bytes
+BLAKE2s (librime-1.19.0.tar.gz) = 1e357ba7a92bc3c9a4c47c4b7f5563128c4df2775b0faf31283224e2f91b19c5
+SHA512 (librime-1.19.0.tar.gz) = a45bf45b8164fdc7f899d1070ee0bf61ee5f04e1e71fa0e743f18c394c53b70abcc8f2276a379d8a1479eb686fff56d73e48a9692b6afe798730337224eb7d25
+Size (librime-1.19.0.tar.gz) = 2786866 bytes
 SHA1 (patch-CMakeLists.txt) = dc01d9f1d34d4d1ece83da133dac8efe46089830
 SHA1 (patch-plugins_CMakeLists.txt) = ab0b528c0a9219c52d0a8ca596209799db9de14a
 SHA1 (patch-src_rime_config_config__data.cc) = e9035ce0684f43fc281f8cb2b78fe72449a36f91
