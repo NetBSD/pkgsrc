@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1044 2026/12/30 14:19:41 pho Exp $
+# $NetBSD: Makefile,v 1.1045 2026/12/30 15:00:47 pho Exp $
 #
 
 COMMENT=	Security and cryptography tools and libraries
@@ -167,6 +167,7 @@ SUBDIR+=	hs-digest
 SUBDIR+=	hs-ed25519
 SUBDIR+=	hs-entropy
 SUBDIR+=	hs-hackage-security
+SUBDIR+=	hs-hpke
 SUBDIR+=	hs-pem
 SUBDIR+=	hs-securemem
 SUBDIR+=	hs-skein
