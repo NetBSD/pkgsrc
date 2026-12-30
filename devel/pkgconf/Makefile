@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.47 2026/11/15 11:49:41 wiz Exp $
+# $NetBSD: Makefile,v 1.48 2026/12/30 09:34:30 adam Exp $
 
-DISTNAME=	pkgconf-3.0.11
+DISTNAME=	pkgconf-3.0.12
 CATEGORIES=	devel
 MASTER_SITES=	https://distfiles.dereferenced.org/pkgconf/
 
