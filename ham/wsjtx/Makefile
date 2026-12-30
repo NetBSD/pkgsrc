@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.15 2026/12/18 13:32:46 wiz Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/30 12:43:29 adam Exp $
 
 DISTNAME=	wsjtx-2.5.4
-PKGREVISION=	14
+PKGREVISION=	15
 CATEGORIES=	ham
 MASTER_SITES=	https://sourceforge.net/projects/wsjt/files/wsjtx-2.5.4/wsjtx-2.5.4.tgz/
 # for 2.6.1

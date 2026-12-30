@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.95 2026/12/18 13:30:56 wiz Exp $
+# $NetBSD: Makefile,v 1.96 2026/12/30 12:43:16 adam Exp $
 
 DISTNAME=	mumble-1.4.287
-PKGREVISION=	33
+PKGREVISION=	34
 CATEGORIES=	chat audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=mumble-voip/}
 GITHUB_PROJECT=	mumble

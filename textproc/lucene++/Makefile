@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.31 2026/08/24 08:42:31 adam Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/30 12:43:36 adam Exp $
 
 DISTNAME=	lucene++-3.0.9
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=luceneplusplus/}
 GITHUB_PROJECT=	LucenePlusPlus

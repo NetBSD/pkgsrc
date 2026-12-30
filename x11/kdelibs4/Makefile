@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.165 2026/12/29 12:37:32 adam Exp $
+# $NetBSD: Makefile,v 1.166 2026/12/30 12:43:38 adam Exp $
 
 DISTNAME=	kdelibs-4.14.38
 PKGNAME=	${DISTNAME:S/-4/4-4/}
-PKGREVISION=	59
+PKGREVISION=	60
 CATEGORIES=	x11
 COMMENT=	Support libraries for the KDE integrated X11 desktop
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/17.08.3/src/}

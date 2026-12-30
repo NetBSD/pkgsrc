@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/11/11 11:55:56 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/30 12:43:36 adam Exp $
 
 DISTNAME=	libkolabxml-1.1.6
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	textproc
 MASTER_SITES=	https://mirror.kolabenterprise.com/pub/releases/
 

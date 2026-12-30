@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.121 2026/12/18 13:34:17 wiz Exp $
+# $NetBSD: Makefile,v 1.122 2026/12/30 12:43:35 adam Exp $
 
 DISTNAME=	strigi-0.7.8
-PKGREVISION=	75
+PKGREVISION=	76
 CATEGORIES=	sysutils
 MASTER_SITES=	https://www.vandenoever.info/software/strigi/
 EXTRACT_SUFX=	.tar.bz2

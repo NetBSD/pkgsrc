@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.33 2026/08/24 08:42:10 adam Exp $
+# $NetBSD: Makefile,v 1.34 2026/12/30 12:43:15 adam Exp $
 
 DISTNAME=	canu-2.2
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	biology java
 MASTER_SITES=	${MASTER_SITE_GITHUB:=marbl/}
 EXTRACT_SUFX=	.tar.xz

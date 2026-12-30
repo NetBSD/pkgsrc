@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.79 2026/12/29 12:37:30 adam Exp $
+# $NetBSD: Makefile,v 1.80 2026/12/30 12:43:32 adam Exp $
 
 DISTNAME=	mplayerthumbs-16.04.0
-PKGREVISION=	56
+PKGREVISION=	57
 CATEGORIES=	multimedia
 COMMENT=	thumbnail generator for all KDE file managers
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/16.04.0/src/}

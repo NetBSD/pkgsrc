@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.63 2026/08/24 08:42:15 adam Exp $
+# $NetBSD: Makefile,v 1.64 2026/12/30 12:43:21 adam Exp $
 
 DISTNAME=	mdds-3.1.0
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	devel
 MASTER_SITES=	https://dev-www.libreoffice.org/src/
 EXTRACT_SUFX=	.tar.xz

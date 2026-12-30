@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.185 2026/12/18 13:31:33 wiz Exp $
+# $NetBSD: Makefile,v 1.186 2026/12/30 12:43:22 adam Exp $
 
-PKGREVISION=	10
+PKGREVISION=	11
 .include	"../../editors/abiword/Makefile.common"
 
 PKGNAME=	abiword-plugins-${ABIVERSION}

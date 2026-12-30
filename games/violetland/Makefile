@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.35 2026/08/24 08:42:19 adam Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/30 12:43:24 adam Exp $
 
 DISTNAME=	violetland-0.5-source-with-dependencies
 PKGNAME=	${DISTNAME:S/-source-with-dependencies//}
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ooxi/}
 GITHUB_RELEASE=	${PKGVERSION_NOREV}

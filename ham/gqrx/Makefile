@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/12/18 13:32:46 wiz Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/30 12:43:29 adam Exp $
 
 DISTNAME=	gqrx-2.17.7
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	ham
 MASTER_SITES=	${MASTER_SITE_GITHUB:=gqrx-sdr/}
 GITHUB_TAG=	refs/tags/v${PKGVERSION_NOREV}

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.44 2026/08/24 08:42:31 adam Exp $
+# $NetBSD: Makefile,v 1.45 2026/12/30 12:43:36 adam Exp $
 
 DISTNAME=	libodfgen-0.1.7
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	textproc
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libwpd/libodfgen/libodfgen-${PKGVERSION_NOREV}/}
 EXTRACT_SUFX=	.tar.xz

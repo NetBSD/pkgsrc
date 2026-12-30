@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.110 2026/12/25 00:15:16 wiz Exp $
+# $NetBSD: Makefile,v 1.111 2026/12/30 12:43:28 adam Exp $
 
 PKGNAME=	gnuradio-qtgui-${VERSION}
-PKGREVISION=	19
+PKGREVISION=	20
 COMMENT=	Qt GUI module of GNU Radio
 
 DEPENDS+=	${PYPKGPREFIX}-qt5-[0-9]*:../../x11/py-qt5

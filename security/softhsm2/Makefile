@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.38 2026/11/11 11:55:34 wiz Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/30 12:43:35 adam Exp $
 
 VERSION=	2.6.1
 DISTNAME=	softhsm-${VERSION}
 PKGNAME=	softhsm2-${VERSION}
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	security
 MASTER_SITES=	http://www.opendnssec.org/files/source/
 

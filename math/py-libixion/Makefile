@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.27 2026/08/24 08:42:25 adam Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/30 12:43:30 adam Exp $
 
-PKGREVISION= 4
+PKGREVISION= 5
 .include "../../math/libixion/Makefile.common"
 
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}

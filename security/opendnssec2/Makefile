@@ -1,9 +1,9 @@
-# $NetBSD: Makefile,v 1.45 2026/11/11 11:55:30 wiz Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/30 12:43:35 adam Exp $
 #
 
 DISTNAME=	opendnssec-2.1.14
 PKGNAME=	${DISTNAME:S/opendnssec/opendnssec2/}
-PKGREVISION=	11
+PKGREVISION=	12
 CATEGORIES=	security net
 MASTER_SITES=	https://www.opendnssec.org/files/source/
 

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.44 2026/11/11 11:55:48 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.45 2026/12/30 12:43:35 adam Exp $
 
 BUILDLINK_TREE+=	strigi
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	strigi
 STRIGI_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.strigi+=	strigi>=0.6.2
-BUILDLINK_ABI_DEPENDS.strigi+=	strigi>=0.7.8nb73
+BUILDLINK_ABI_DEPENDS.strigi+=	strigi>=0.7.8nb76
 BUILDLINK_PKGSRCDIR.strigi?=	../../sysutils/strigi
 
 .include "../../archivers/bzip2/buildlink3.mk"

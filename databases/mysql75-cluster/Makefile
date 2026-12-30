@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.15 2026/08/24 08:42:14 adam Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/30 12:43:19 adam Exp $
 
 PKGNAME=		${DISTNAME:S/-gpl//}
-PKGREVISION=		12
+PKGREVISION=		13
 #PKGREVISION=		7
 COMMENT=		MySQL Cluster 7.5, a free SQL clustered database
 

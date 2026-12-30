@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.42 2026/11/11 11:51:52 wiz Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/30 12:43:15 adam Exp $
 
 DISTNAME=	ncmpcpp-0.10.1
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ncmpcpp/}
 

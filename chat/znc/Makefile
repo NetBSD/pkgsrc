@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/11/11 11:52:04 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/30 12:43:16 adam Exp $
 
 DISTNAME=	znc-1.10.1
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	chat
 MASTER_SITES=	https://znc.in/releases/archive/
 DISTFILES=	${DEFAULT_DISTFILES} znc-palaver-1.2.2.tar.gz

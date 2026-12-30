@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.30 2026/08/24 08:42:30 adam Exp $
+# $NetBSD: buildlink3.mk,v 1.31 2026/12/30 12:43:35 adam Exp $
 
 BUILDLINK_TREE+=	libclucene
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libclucene
 LIBCLUCENE_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libclucene+=	libclucene>=2.2.0
-BUILDLINK_ABI_DEPENDS.libclucene+=	libclucene>=2.3.3.4nb30
+BUILDLINK_ABI_DEPENDS.libclucene+=	libclucene>=2.3.3.4nb31
 BUILDLINK_PKGSRCDIR.libclucene?=	../../textproc/libclucene
 
 # boost-libs sets GCC_REQD, so we need to ensure we are in sync otherwise

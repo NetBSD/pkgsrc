@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.18 2026/11/03 21:03:58 riastradh Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/30 12:43:34 adam Exp $
 
 DISTNAME=	Botan-2.19.5
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	4
+PKGREVISION=	5
 CATEGORIES=	security
 MASTER_SITES=	https://botan.randombit.net/releases/
 EXTRACT_SUFX=	.tar.xz

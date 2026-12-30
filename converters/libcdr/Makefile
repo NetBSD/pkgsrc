@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.77 2026/11/11 11:52:07 wiz Exp $
+# $NetBSD: Makefile,v 1.78 2026/12/30 12:43:16 adam Exp $
 
 DISTNAME=	libcdr-0.1.9
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	converters
 MASTER_SITES=	https://dev-www.libreoffice.org/src/libcdr/
 EXTRACT_SUFX=	.tar.xz

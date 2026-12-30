@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.28 2026/12/16 20:54:17 nros Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/30 12:43:34 adam Exp $
 
-PKGREVISION= 2
+PKGREVISION= 3
 .include "Makefile.common"
 
 PKGNAME=	${DISTNAME:S/Botan/botan3/}

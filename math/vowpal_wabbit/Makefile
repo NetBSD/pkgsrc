@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.28 2026/08/24 08:42:25 adam Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/30 12:43:30 adam Exp $
 
 DISTNAME=		vowpal_wabbit-8.2.0
-PKGREVISION=		25
+PKGREVISION=		26
 CATEGORIES=		math
 MASTER_SITES=		${MASTER_SITE_GITHUB:=JohnLangford/}
 

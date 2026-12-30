@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.112 2026/12/29 12:37:29 adam Exp $
+# $NetBSD: Makefile,v 1.113 2026/12/30 12:43:26 adam Exp $
 
 PKGNAME=		koverartist-0.7.6
 DISTNAME=		38195-koverartist_0.7.6.orig
-PKGREVISION=		91
+PKGREVISION=		92
 CATEGORIES=		graphics kde
 MASTER_SITES=		http://kde-apps.org/CONTENT/content-files/
 EXTRACT_SUFX=		.tar.bz2

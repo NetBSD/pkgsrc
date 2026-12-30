@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.73 2026/11/30 23:13:04 perseant Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/30 12:43:35 adam Exp $
 
 DISTNAME=	opensaml-3.3.2
+PKGREVISION=	1
 CATEGORIES=	security
 MASTER_SITES=	http://shibboleth.net/downloads/c++-opensaml/${PKGVERSION_NOREV}/
 

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.142 2026/12/18 13:31:16 wiz Exp $
+# $NetBSD: Makefile,v 1.143 2026/12/30 12:43:20 adam Exp $
 
 DISTNAME=	kdiff3-1.12.6
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	devel
 MASTER_SITES=	${MASTER_SITE_KDE:=kdiff3/}
 EXTRACT_SUFX=	.tar.xz

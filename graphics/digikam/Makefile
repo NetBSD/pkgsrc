@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.296 2026/12/29 12:37:28 adam Exp $
+# $NetBSD: Makefile,v 1.297 2026/12/30 12:43:25 adam Exp $
 
 DISTNAME=	digiKam-9.2.0
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_KDE:=digikam/${PKGVERSION_NOREV}/}
 

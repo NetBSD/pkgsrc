@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.71 2026/11/11 11:52:08 wiz Exp $
+# $NetBSD: Makefile,v 1.72 2026/12/30 12:43:17 adam Exp $
 
 DISTNAME=	libmspub-0.1.4
-PKGREVISION=	39
+PKGREVISION=	40
 CATEGORIES=	converters
 MASTER_SITES=	http://dev-www.libreoffice.org/src/libmspub/
 EXTRACT_SUFX=	.tar.xz

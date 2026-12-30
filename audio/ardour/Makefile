@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.118 2026/12/18 13:30:32 wiz Exp $
+# $NetBSD: Makefile,v 1.119 2026/12/30 12:43:15 adam Exp $
 
 DISTNAME=	Ardour-8.10.0
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	22
+PKGREVISION=	23
 CATEGORIES=	audio
 MASTER_SITES=	https://community.ardour.org/src/
 EXTRACT_SUFX=	.tar.bz2

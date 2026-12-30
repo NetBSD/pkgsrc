@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.35 2026/08/24 08:07:02 adam Exp $
+# $NetBSD: Makefile,v 1.36 2026/12/30 12:43:17 adam Exp $
 
 DISTNAME=	librevenge-0.0.6
+PKGREVISION=	1
 CATEGORIES=	converters
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libwpd/}
 EXTRACT_SUFX=	.tar.xz

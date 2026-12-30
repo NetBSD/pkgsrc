@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.222 2026/12/29 12:37:27 adam Exp $
+# $NetBSD: Makefile,v 1.223 2026/12/30 12:43:23 adam Exp $
 
 DISTNAME=	flightgear-2020.3.11
-PKGREVISION=	87
+PKGREVISION=	88
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=flightgear/release-${PKGVERSION_NOREV:R}/}
 EXTRACT_SUFX=	.tar.bz2

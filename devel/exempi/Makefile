@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/08/24 08:42:14 adam Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/30 12:43:19 adam Exp $
 
 DISTNAME=	exempi-2.5.2
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	devel graphics
 MASTER_SITES=	https://libopenraw.pages.freedesktop.org/download/
 EXTRACT_SUFX=	.tar.bz2

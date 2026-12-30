@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.76 2026/10/16 19:44:00 adam Exp $
+# $NetBSD: Makefile,v 1.77 2026/12/30 12:43:29 adam Exp $
 
 DISTNAME=	gr-osmosdr-0.2.6
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	ham
 # main git repo doesn't allow snapshots to be downloaded
 #MASTER_SITES=	https://git.osmocom.org/gr-osmosdr/snapshot/

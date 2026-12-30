@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.49 2026/11/11 11:52:08 wiz Exp $
+# $NetBSD: Makefile,v 1.50 2026/12/30 12:43:18 adam Exp $
 
 DISTNAME=	libzmf-0.0.2
-PKGREVISION=	41
+PKGREVISION=	42
 CATEGORIES=	converters
 MASTER_SITES=	http://dev-www.libreoffice.org/src/libzmf/
 EXTRACT_SUFX=	.tar.xz

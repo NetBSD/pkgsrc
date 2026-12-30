@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.53 2026/08/24 08:42:25 adam Exp $
+# $NetBSD: buildlink3.mk,v 1.54 2026/12/30 12:43:30 adam Exp $
 
 BUILDLINK_TREE+=	cgal
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	cgal
 CGAL_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.cgal+=	cgal>=5.1
-BUILDLINK_ABI_DEPENDS.cgal+=	cgal>=5.6.2nb9
+BUILDLINK_ABI_DEPENDS.cgal+=	cgal>=5.6.2nb16
 BUILDLINK_PKGSRCDIR.cgal?=	../../math/cgal
 
 BUILDLINK_DEPMETHOD.cgal?=	build

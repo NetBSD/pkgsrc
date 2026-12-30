@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.45 2026/11/24 06:37:20 adam Exp $
+# $NetBSD: Makefile,v 1.46 2026/12/30 12:43:33 adam Exp $
 
 DISTNAME=	libtorrent-rasterbar-2.1.3
+PKGREVISION=	1
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=arvidn/}
 GITHUB_PROJECT=	libtorrent

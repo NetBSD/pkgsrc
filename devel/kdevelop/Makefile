@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.116 2026/12/18 13:31:16 wiz Exp $
+# $NetBSD: Makefile,v 1.117 2026/12/30 12:43:20 adam Exp $
 
 DISTNAME=	kdevelop-${KAPPSVER}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	devel
 
 HOMEPAGE=	https://www.kdevelop.org/

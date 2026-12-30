@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.17 2026/12/27 10:17:42 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/30 12:43:37 adam Exp $
 
 DISTNAME=	kiwix-desktop-2.6.0
+PKGREVISION=	1
 CATEGORIES=	www textproc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=kiwix/}
 GITHUB_TAG=	${PKGVERSION_NOREV}

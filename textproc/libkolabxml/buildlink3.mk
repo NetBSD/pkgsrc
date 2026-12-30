@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.28 2026/11/11 11:55:56 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.29 2026/12/30 12:43:36 adam Exp $
 
 BUILDLINK_TREE+=	libkolabxml
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libkolabxml
 LIBKOLABXML_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libkolabxml+=	libkolabxml>=1.1.6
-BUILDLINK_ABI_DEPENDS.libkolabxml+=	libkolabxml>=1.1.6nb30
+BUILDLINK_ABI_DEPENDS.libkolabxml+=	libkolabxml>=1.1.6nb31
 BUILDLINK_PKGSRCDIR.libkolabxml?=	../../textproc/libkolabxml
 
 .include "../../devel/boost-libs/buildlink3.mk"

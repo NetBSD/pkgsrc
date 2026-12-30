@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.280 2026/12/18 13:33:29 wiz Exp $
+# $NetBSD: Makefile,v 1.281 2026/12/30 12:43:32 adam Exp $
 
 DISTNAME=	mkvtoolnix-104.0
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	multimedia
 MASTER_SITES=	https://mkvtoolnix.download/sources/
 EXTRACT_SUFX=	.tar.xz

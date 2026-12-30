@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.73 2026/11/11 11:54:43 wiz Exp $
+# $NetBSD: Makefile,v 1.74 2026/12/30 12:43:31 adam Exp $
 #
 
 DISTNAME=	sword-1.9.0
-PKGREVISION=	28
+PKGREVISION=	29
 CATEGORIES=	misc
 MASTER_SITES=	http://www.crosswire.org/ftpmirror/pub/sword/source/v${PKGVERSION_NOREV:R}/
 

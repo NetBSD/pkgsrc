@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.30 2026/08/24 08:42:12 adam Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/30 12:43:17 adam Exp $
 
 DISTNAME=	libpagemaker-0.0.4
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	converters
 MASTER_SITES=	http://dev-www.libreoffice.org/src/libpagemaker/
 

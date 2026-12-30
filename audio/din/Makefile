@@ -1,6 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/11/25 14:42:00 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/30 12:43:15 adam Exp $
 
 DISTNAME=	din-66.2
+PKGREVISION=	1
 CATEGORIES=	audio
 MASTER_SITES=	https://dinisnoise.org/files/
 

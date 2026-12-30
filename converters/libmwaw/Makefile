@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.42 2026/08/24 08:42:12 adam Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/30 12:43:17 adam Exp $
 
 DISTNAME=	libmwaw-0.3.21
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	converters
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libmwaw/}
 EXTRACT_SUFX=	.tar.xz

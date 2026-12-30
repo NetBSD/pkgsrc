@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2026/08/24 08:42:16 adam Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/30 12:43:21 adam Exp $
 
 COMMENT=	Portable FPGA place and route tool
 
-PKGREVISION=	3
+PKGREVISION=	4
 
 NEXTPNR_TARGET=		himbaechel
 NEXTPNR_TARGET_ARGS=	-DICESTORM_INSTALL_PREFIX=${PREFIX}

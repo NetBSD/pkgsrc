@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.7 2026/08/24 08:42:19 adam Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/30 12:43:25 adam Exp $
 
 DISTNAME=		apngasm-3.1.10
-PKGREVISION=		6
+PKGREVISION=		7
 CATEGORIES=		graphics
 MASTER_SITES=		${MASTER_SITE_GITHUB:=apngasm/}
 GITHUB_PROJECT=		${DISTNAME:S/-${PKGVERSION_NOREV}//}

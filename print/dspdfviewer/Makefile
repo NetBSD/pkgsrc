@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.94 2026/12/18 13:33:49 wiz Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/30 12:43:34 adam Exp $
 
 DISTNAME=	dspdfviewer-1.15.1
-PKGREVISION=	89
+PKGREVISION=	90
 CATEGORIES=	print
 MASTER_SITES=	${MASTER_SITE_GITHUB:=dannyedel/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

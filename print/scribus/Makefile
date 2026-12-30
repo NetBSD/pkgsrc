@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.135 2026/12/29 12:37:31 adam Exp $
+# $NetBSD: Makefile,v 1.136 2026/12/30 12:43:34 adam Exp $
 
 DISTNAME=	scribus-1.7.0.20260624
-PKGREVISION=	12
+PKGREVISION=	13
 CATEGORIES=	print
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=scribus/}
 #EXTRACT_SUFX=	.tar.xz

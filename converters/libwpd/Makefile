@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.68 2026/08/24 08:42:13 adam Exp $
+# $NetBSD: Makefile,v 1.69 2026/12/30 12:43:18 adam Exp $
 
 DISTNAME=	libwpd-0.10.3
-PKGREVISION=	13
+PKGREVISION=	14
 CATEGORIES=	converters
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=libwpd/}
 EXTRACT_SUFX=	.tar.bz2

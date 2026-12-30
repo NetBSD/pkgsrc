@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.81 2026/12/18 13:33:30 wiz Exp $
+# $NetBSD: Makefile,v 1.82 2026/12/30 12:43:32 adam Exp $
 
 DISTNAME=	olive-editor-0.2.0pre20230924
-PKGREVISION=	45
+PKGREVISION=	46
 CATEGORIES=	multimedia
 MASTER_SITES=	${MASTER_SITE_GITHUB:=olive-editor/}
 GITHUB_PROJECT=	olive

@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.29 2026/12/18 13:33:13 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.30 2026/12/30 12:43:31 adam Exp $
 
 BUILDLINK_TREE+=	kdepim-runtime
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	kdepim-runtime
 KDEPIM_RUNTIME_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.kdepim-runtime+=	kdepim-runtime>=20.04.1
-BUILDLINK_ABI_DEPENDS.kdepim-runtime?=	kdepim-runtime>=26.08.0nb6
+BUILDLINK_ABI_DEPENDS.kdepim-runtime?=	kdepim-runtime>=26.08.0nb7
 BUILDLINK_PKGSRCDIR.kdepim-runtime?=	../../misc/kdepim-runtime
 
 .include "../../devel/kf6-knotifyconfig/buildlink3.mk"

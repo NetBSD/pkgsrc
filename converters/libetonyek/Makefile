@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.65 2026/12/18 13:31:02 wiz Exp $
+# $NetBSD: Makefile,v 1.66 2026/12/30 12:43:17 adam Exp $
 
 DISTNAME=	libetonyek-0.1.10
-PKGREVISION=	30
+PKGREVISION=	31
 CATEGORIES=	converters
 MASTER_SITES=	http://dev-www.libreoffice.org/src/
 EXTRACT_SUFX=	.tar.xz

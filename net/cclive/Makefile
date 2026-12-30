@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.62 2026/11/11 11:54:56 wiz Exp $
+# $NetBSD: Makefile,v 1.63 2026/12/30 12:43:32 adam Exp $
 
 DISTNAME=		cclive-0.7.16
-PKGREVISION=		55
+PKGREVISION=		56
 CATEGORIES=		net multimedia www
 MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=cclive/}
 EXTRACT_SUFX=		.tar.xz

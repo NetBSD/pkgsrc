@@ -1,0 +1,28 @@
+$NetBSD: patch-CMakeLists.txt,v 1.1 2026/12/30 12:43:33 adam Exp $
+
+Fix linking against Boost 1.93.
+https://github.com/arvidn/libtorrent/issues/9340
+
+--- CMakeLists.txt.orig	2026-12-28 19:46:18.344077703 +0000
++++ CMakeLists.txt
+@@ -690,7 +690,6 @@ if (APPLE)
+ 	target_link_libraries(torrent-rasterbar PRIVATE "-framework CoreFoundation" "-framework SystemConfiguration")
+ endif()
+ 
+-# check if we need to link with libatomic (not needed on MSVC)
+ if (NOT MSVC)
+ 	# TODO: migrate to CheckSourceCompiles in CMake >= 3.19
+ 	include(CheckCXXSourceCompiles)
+@@ -898,6 +897,12 @@ if (Boost_MAJOR_VERSION LESS_EQUAL 1 AND
+ 	find_public_dependency(Boost REQUIRED COMPONENTS system)
+ 	target_link_libraries(torrent-rasterbar PUBLIC Boost::system)
+ endif()
++if (Boost_VERSION VERSION_GREATER_EQUAL 1.93)
++	find_public_dependency(Boost REQUIRED COMPONENTS charconv)
++	target_link_libraries(torrent-rasterbar PUBLIC Boost::charconv)
++endif()
++
++# check if we need to link with libatomic (not needed on MSVC)
+ 
+ if (exceptions)
+ 	if (MSVC)

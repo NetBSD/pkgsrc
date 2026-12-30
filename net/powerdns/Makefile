@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.98 2026/11/11 11:55:09 wiz Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/30 12:43:33 adam Exp $
 
 
-PKGREVISION= 2
+PKGREVISION= 3
 .include "Makefile.common"
 
 PKGNAME=	${DISTNAME:S/pdns/powerdns/}

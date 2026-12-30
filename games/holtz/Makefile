@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.88 2026/12/18 13:31:58 wiz Exp $
+# $NetBSD: Makefile,v 1.89 2026/12/30 12:43:23 adam Exp $
 
 DISTNAME=	holtz-1.5.0
-PKGREVISION=	27
+PKGREVISION=	28
 CATEGORIES=	games
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=holtz/}
 

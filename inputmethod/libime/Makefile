@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/08/24 08:42:24 adam Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/30 12:43:30 adam Exp $
 
 DISTNAME=	libime-1.1.5
-PKGREVISION=	5
+PKGREVISION=	6
 CATEGORIES=	inputmethod
 MASTER_SITES=	https://download.fcitx-im.org/fcitx5/libime/
 EXTRACT_SUFX=	.tar.xz

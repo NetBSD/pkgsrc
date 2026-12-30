@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.53 2026/11/11 11:52:08 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.54 2026/12/30 12:43:18 adam Exp $
 
 BUILDLINK_TREE+=	libvisio
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	libvisio
 LIBVISIO_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.libvisio+=	libvisio>=0.0.15
-BUILDLINK_ABI_DEPENDS.libvisio+=	libvisio>=0.1.9nb1
+BUILDLINK_ABI_DEPENDS.libvisio+=	libvisio>=0.1.9nb2
 BUILDLINK_PKGSRCDIR.libvisio?=		../../converters/libvisio
 
 .include "../../converters/librevenge/buildlink3.mk"

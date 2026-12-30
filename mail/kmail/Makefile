@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.34 2026/12/18 13:33:01 wiz Exp $
+# $NetBSD: Makefile,v 1.35 2026/12/30 12:43:30 adam Exp $
 
 DISTNAME=	kmail-${KAPPSVER}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	mail
 
 HOMEPAGE=	https://kontact.kde.org/

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/12/18 13:34:28 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/30 12:43:36 adam Exp $
 
 DISTNAME=	korganizer-${KAPPSVER}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	time
 
 HOMEPAGE=	https://kontact.kde.org/

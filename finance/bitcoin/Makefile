@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.119 2026/12/18 13:31:48 wiz Exp $
+# $NetBSD: Makefile,v 1.120 2026/12/30 12:43:22 adam Exp $
 
 DISTNAME=	bitcoin-32.1
-PKGREVISION=	3
+PKGREVISION=	4
 CATEGORIES=	finance
 MASTER_SITES=	https://bitcoincore.org/bin/bitcoin-core-${PKGVERSION_NOREV}/
 

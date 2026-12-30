@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.127 2026/12/18 13:33:19 wiz Exp $
+# $NetBSD: Makefile,v 1.128 2026/12/30 12:43:31 adam Exp $
 
 DISTNAME=	rocs-${KAPPSVER}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	misc
 
 HOMEPAGE=	https://kde.org/applications/education/rocs/

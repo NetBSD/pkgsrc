@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.89 2026/12/29 12:37:29 adam Exp $
+# $NetBSD: Makefile,v 1.90 2026/12/30 12:43:31 adam Exp $
 
 DISTNAME=	kaccessible-16.12.0
-PKGREVISION=	56
+PKGREVISION=	57
 CATEGORIES=	misc
 COMMENT=	Provides accessibility services like focus tracking for KDE
 MASTER_SITES=	${MASTER_SITE_KDE:=applications/16.12.0/src/}

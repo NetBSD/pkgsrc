@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.111 2026/12/18 13:30:44 wiz Exp $
+# $NetBSD: Makefile,v 1.112 2026/12/30 12:43:15 adam Exp $
 
 DISTNAME=	MP3Diags-unstable-1.5.01
 PKGNAME=	${DISTNAME:S/MP3D/mp3d/:C/-unsable//}
-PKGREVISION=	47
+PKGREVISION=	48
 CATEGORIES=	audio
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=mp3diags/}
 

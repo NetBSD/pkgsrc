@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.23 2026/08/24 08:42:17 adam Exp $
+# $NetBSD: Makefile,v 1.24 2026/12/30 12:43:22 adam Exp $
 
 DISTNAME=	QuantLib-1.40
-PKGREVISION=	2
+PKGREVISION=	3
 CATEGORIES=	finance
 MASTER_SITES=	${MASTER_SITE_GITHUB:=lballabio/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}

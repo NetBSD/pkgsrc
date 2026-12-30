@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.94 2026/12/29 12:37:27 adam Exp $
+# $NetBSD: Makefile,v 1.95 2026/12/30 12:43:20 adam Exp $
 
 DISTNAME=	kdesdk-kioslaves-${_KDE_VERSION}
-PKGREVISION=	81
+PKGREVISION=	82
 CATEGORIES=	devel
 COMMENT=	KIO-Slaves for subversion and perldoc
 

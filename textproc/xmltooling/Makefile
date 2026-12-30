@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.74 2026/11/11 11:56:02 wiz Exp $
+# $NetBSD: Makefile,v 1.75 2026/12/30 12:43:36 adam Exp $
 
 DISTNAME=	xmltooling-3.3.0
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	textproc
 MASTER_SITES=	http://shibboleth.net/downloads/c++-opensaml/${PKGVERSION_NOREV}/
 

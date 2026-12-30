@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.99 2026/11/11 11:52:08 wiz Exp $
+# $NetBSD: Makefile,v 1.100 2026/12/30 12:43:18 adam Exp $
 
 DISTNAME=	libvisio-0.1.9
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	converters
 MASTER_SITES=	http://dev-www.libreoffice.org/src/libvisio/
 EXTRACT_SUFX=	.tar.xz

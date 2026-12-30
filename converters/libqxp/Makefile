@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.43 2026/11/11 11:52:08 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2026/12/30 12:43:17 adam Exp $
 
 DISTNAME=	libqxp-0.0.3
-PKGREVISION=	1
+PKGREVISION=	2
 CATEGORIES=	converters
 MASTER_SITES=	http://dev-www.libreoffice.org/src/
 EXTRACT_SUFX=	.tar.xz

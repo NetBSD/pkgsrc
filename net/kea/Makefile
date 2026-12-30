@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.31 2026/12/18 13:33:39 wiz Exp $
+# $NetBSD: Makefile,v 1.32 2026/12/30 12:43:33 adam Exp $
 
 DISTNAME=	kea-3.1.9
-PKGREVISION=	8
+PKGREVISION=	9
 CATEGORIES=	net
 MASTER_SITES=	https://ftp.isc.org/isc/kea/${PKGVERSION_NOREV}/
 EXTRACT_SUFX=	.tar.xz

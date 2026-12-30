@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.98 2026/11/08 15:43:58 wiz Exp $
+# $NetBSD: Makefile,v 1.99 2026/12/30 12:43:25 adam Exp $
 
 DISTNAME=	enblend-enfuse-4.2
-PKGREVISION=	56
+PKGREVISION=	57
 CATEGORIES=	graphics
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=enblend/}
 

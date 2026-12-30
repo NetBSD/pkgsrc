@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.42 2026/12/18 13:33:13 wiz Exp $
+# $NetBSD: Makefile,v 1.43 2026/12/30 12:43:31 adam Exp $
 
 DISTNAME=	kdepim-runtime-${KAPPSVER}
-PKGREVISION=	6
+PKGREVISION=	7
 CATEGORIES=	misc
 
 HOMEPAGE=	https://community.kde.org/KDE_PIM

@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.72 2026/11/11 11:52:24 wiz Exp $
+# $NetBSD: Makefile,v 1.73 2026/12/30 12:43:19 adam Exp $
 
 DISTNAME=	soci-4.0.3
-PKGREVISION=	16
+PKGREVISION=	17
 CATEGORIES=	databases
 MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=soci/}
 

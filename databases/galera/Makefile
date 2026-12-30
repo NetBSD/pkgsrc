@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.12 2026/08/24 08:42:13 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/30 12:43:18 adam Exp $
 
 DISTNAME=	galera-26.4.13
-PKGREVISION=	9
+PKGREVISION=	10
 CATEGORIES=	databases
 MASTER_SITES=	${MASTER_SITE_GITHUB:=codership/}
 GITHUB_TAG=	release_${PKGVERSION_NOREV}

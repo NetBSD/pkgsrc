@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.30 2026/08/24 08:42:16 adam Exp $
+# $NetBSD: Makefile,v 1.31 2026/12/30 12:43:21 adam Exp $
 
 DISTNAME=	mdds-1.3.1
 PKGNAME=	${DISTNAME:S/mdds/mdds1.2/}
-PKGREVISION=	19
+PKGREVISION=	20
 CATEGORIES=	devel
 MASTER_SITES=	https://kohei.us/files/mdds/src/
 EXTRACT_SUFX=	.tar.bz2
