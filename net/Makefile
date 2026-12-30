@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1690 2026/12/27 17:39:47 adam Exp $
+# $NetBSD: Makefile,v 1.1691 2026/12/30 08:04:59 cp Exp $
 #
 
 COMMENT=	Networking tools
@@ -557,6 +557,7 @@ SUBDIR+=	p5-MaxMind-DB-Common
 SUBDIR+=	p5-MaxMind-DB-Reader
 SUBDIR+=	p5-MaxMind-DB-Writer
 SUBDIR+=	p5-Net
+SUBDIR+=	p5-Net-ARP
 SUBDIR+=	p5-Net-AMQP
 SUBDIR+=	p5-Net-Akismet
 SUBDIR+=	p5-Net-Amazon
