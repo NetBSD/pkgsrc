@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2023/10/27 02:11:26 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/30 23:33:04 pho Exp $
 
-BLAKE2s (mime-types-0.1.2.0.tar.gz) = c017d605310aa83d83cafd1e88c487e4cf2ac887c635abc47258536cfeb0c7d9
-SHA512 (mime-types-0.1.2.0.tar.gz) = b7660c1f24155afd3479cc9651c4cd89bb82d8be4f2ee165838cfc6562a37cd55081022dfcaacb4ea0d0bd3b8c94fd510b2002a7c554c91c5158e7fc70910a8f
-Size (mime-types-0.1.2.0.tar.gz) = 12044 bytes
+BLAKE2s (mime-types-0.1.2.2.tar.gz) = ada795aa80b7ed5153445fa50b4db8df29f6c0435f7d82215198e6f18b46fa3d
+SHA512 (mime-types-0.1.2.2.tar.gz) = a06ae2eff8604a95faa780f7af9a12fd2f8a078b0e8a2ae7b539f4a8cec7d449187d19d2f425622fd9860a8191690ddcbdb4dd5784e2f7feb7eb83969573924f
+Size (mime-types-0.1.2.2.tar.gz) = 12220 bytes
