@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2025/05/10 00:15:52 markd Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/30 10:13:54 markd Exp $
 share/texmf-dist/scripts/fmtcount/fmtcount.perl
 share/texmf-dist/tex/latex/fmtcount/fc-UKenglish.def
 share/texmf-dist/tex/latex/fmtcount/fc-USenglish.def
@@ -10,6 +10,18 @@ share/texmf-dist/tex/latex/fmtcount/fc-english.def
 share/texmf-dist/tex/latex/fmtcount/fc-francais.def
 share/texmf-dist/tex/latex/fmtcount/fc-french.def
 share/texmf-dist/tex/latex/fmtcount/fc-frenchb.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-at-1901.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-at.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-austria-1901.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-austria.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-ch-1901.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-ch.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-de-1901.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-de.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-germany-1901.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-germany.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-switzerland-1901.def
+share/texmf-dist/tex/latex/fmtcount/fc-german-switzerland.def
 share/texmf-dist/tex/latex/fmtcount/fc-german.def
 share/texmf-dist/tex/latex/fmtcount/fc-germanb.def
 share/texmf-dist/tex/latex/fmtcount/fc-italian.def
