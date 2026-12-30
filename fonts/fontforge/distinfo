@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.82 2025/10/22 13:11:41 adam Exp $
+$NetBSD: distinfo,v 1.83 2026/12/30 20:09:38 wiz Exp $
 
 BLAKE2s (fontforge-20251009.tar.xz) = 540c89d154525c8ccfd1bc91d330baa00e0d2ee2431688200914c668b9cd1821
 SHA512 (fontforge-20251009.tar.xz) = 92e20d890c461550a49324334e0b5a386bd95dc8bef781761d9f183cf8f685a0e065ea091f13e305a662c26ca28dda8cd06f10755b8fe4a2df1e56930e5e1098
 Size (fontforge-20251009.tar.xz) = 14032824 bytes
 SHA1 (patch-fontforge_macenc.c) = 53725011c0083fa53af30d16b981ab292eac602d
-SHA1 (patch-fontforge_splinefont.h) = 3bce428758258a9970e545ab68d167a076b8f7e2
+SHA1 (patch-fontforge_splinefont.h) = fc7a403941eb6b42439a9c5316b6d5cbd2da000e
