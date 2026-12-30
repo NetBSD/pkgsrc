@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9613 2026/12/30 20:09:49 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9614 2026/12/30 21:48:24 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14200,3 +14200,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/erlang-p1_acme to 1.0.32 [gdt 2026-12-30]
 	Updated chat/ejabberd to 26.12 [gdt 2026-12-30]
 	Updated fonts/fontforge to 20251009nb11 [wiz 2026-12-30]
+	Updated devel/flex to 2.7.28 [wiz 2026-12-30]
