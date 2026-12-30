@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.73 2026/12/27 10:19:30 drixter Exp $
+$NetBSD: distinfo,v 1.74 2026/12/30 16:14:20 drixter Exp $
 
 BLAKE2s (github.com__make_now_just_heredoc_@v_v1.0.0.mod) = 6ac20d45dc73571467fbfa4fb284b576f5877808bb8938b2c883fc48fca05429
 SHA512 (github.com__make_now_just_heredoc_@v_v1.0.0.mod) = 283a7606aaa0d7463b9744a13a6c2064ca5d815077622a5d36e43be704c17403d80e6a5e106f544baaacf922b14d106843d99c1af174808960cc27a3fc26db91
@@ -684,9 +684,9 @@ Size (modernc.org_sqlite_@v_v1.53.0.mod) = 1061 bytes
 BLAKE2s (modernc.org_sqlite_@v_v1.53.0.zip) = 60010c522053887eea8fd5d22ebd32ca41a852d6d091f6f88d03374fcb7d217e
 SHA512 (modernc.org_sqlite_@v_v1.53.0.zip) = e68a2bd32c8f06bca3dab925f3d0f47021926902005dbec792aa852135c93c6223d192273862fde07dfbd849f1803465d73c06692df5eb177eb416c37f6f3944
 Size (modernc.org_sqlite_@v_v1.53.0.zip) = 22448529 bytes
-BLAKE2s (resterm-1.20.0.tar.gz) = 3f595d7e5b07ec42b5d949c54e629332fbd9f0a59d4c753c06fb364b2ba427eb
-SHA512 (resterm-1.20.0.tar.gz) = 7035739316fb49d67a0b749e89538b84ff8f193f62eaf6d3a5037fc06265ccee067ef2d04e502e53731d814626bf3cfdb29617a99ab0a0d04ccaedf992723401
-Size (resterm-1.20.0.tar.gz) = 8403214 bytes
+BLAKE2s (resterm-1.20.1.tar.gz) = c79cef9c4f16861248decafbb3e902db02651d6c8f966085e2cda9de5fd3928a
+SHA512 (resterm-1.20.1.tar.gz) = e3cf5e3ac900bad648a497b2724bcb6aca20c002f18c08b85bd880438eb6ecd5349a4e718dd3dfbfdedd81479e0f76677126bc4f83261e6aff072a1480d2f7e0
+Size (resterm-1.20.1.tar.gz) = 8442789 bytes
 BLAKE2s (sigs.k8s.io_json_@v_v0.0.0-20250730193827-2d320260d730.mod) = 0b1238d89c77686f02002092d6c14b461423ce7c2fa906f554deffefd727014d
 SHA512 (sigs.k8s.io_json_@v_v0.0.0-20250730193827-2d320260d730.mod) = ca8b000bb3d6dce184fd01445782fa95557ec7ff6328dcd225dc26a14fc1d2d69baacaebe9d8703c867c8902f846950f9aefcc80af4530735f4b4432b77e4490
 Size (sigs.k8s.io_json_@v_v0.0.0-20250730193827-2d320260d730.mod) = 33 bytes

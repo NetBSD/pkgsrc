@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.64 2026/12/27 10:19:30 drixter Exp $
+# $NetBSD: go-modules.mk,v 1.65 2026/12/30 16:14:20 drixter Exp $
 
 GO_MODULE_FILES+=	github.com/!make!now!just/heredoc/@v/v1.0.0.mod
 GO_MODULE_FILES+=	github.com/!make!now!just/heredoc/@v/v1.0.0.zip
