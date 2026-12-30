@@ -1,0 +1,3 @@
+RFC 4648-compliant Base16 encodings and decodings. This library provides
+performant encoding and decoding primitives, as well as support for textual
+values.
