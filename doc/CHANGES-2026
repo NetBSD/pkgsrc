@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9595 2026/12/30 16:35:17 drixter Exp $
+$NetBSD: CHANGES-2026,v 1.9596 2026/12/30 17:00:14 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14178,3 +14178,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added devel/erlang-uuid version 2.0.7.1 [gdt 2026-12-30]
 	Updated misc/usbids to 20261225 [drixter 2026-12-30]
 	Updated misc/pciids to 20261227 [drixter 2026-12-30]
+	Updated audio/p5-Audio-Scan to 1.15 [wiz 2026-12-30]
