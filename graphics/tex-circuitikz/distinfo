@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.19 2026/03/27 23:45:43 markd Exp $
+$NetBSD: distinfo,v 1.20 2026/12/30 06:23:43 markd Exp $
 
-BLAKE2s (circuitikz.r77600.tar.xz) = de234c0f1f054640e8ccbf8407fff310653366137bf0cbed7cff226928483f91
-SHA512 (circuitikz.r77600.tar.xz) = fb5d0d95e258ec3487b4a98055da1865ea87fd807ba837ca4b0780c172f818431e30d30a1d4f915ed0c534a974925ee8a86f91ae34692006fb98ce40742fac86
-Size (circuitikz.r77600.tar.xz) = 239116 bytes
+BLAKE2s (circuitikz.r80247.tar.xz) = 3abb402f1da719c4f0bfeb9416bc547f08b72971b3e92f51398a4dc89c51ca86
+SHA512 (circuitikz.r80247.tar.xz) = 380441d62ff6a717cff289a0b78e6ff0dca7983ac7117ca586a2e14e44bd7866e8b7f2eca9b9555e8ed78e3de5f512759512d44d7a8e22fefeab7cf7d08fff8b
+Size (circuitikz.r80247.tar.xz) = 240936 bytes

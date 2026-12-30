@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.18 2026/03/27 23:45:44 markd Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/30 06:23:43 markd Exp $
 
 DISTNAME=	circuitikz.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.8.5
-TEXLIVE_REV=	77600
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.8.7
+TEXLIVE_REV=	80247
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/circuitikz
