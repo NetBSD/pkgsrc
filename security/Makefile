@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1045 2026/12/30 15:00:47 pho Exp $
+# $NetBSD: Makefile,v 1.1046 2026/12/30 15:04:58 pho Exp $
 #
 
 COMMENT=	Security and cryptography tools and libraries
@@ -164,6 +164,7 @@ SUBDIR+=	hs-crypton-x509-store
 SUBDIR+=	hs-crypton-x509-system
 SUBDIR+=	hs-crypton-x509-validation
 SUBDIR+=	hs-digest
+SUBDIR+=	hs-ech-config
 SUBDIR+=	hs-ed25519
 SUBDIR+=	hs-entropy
 SUBDIR+=	hs-hackage-security
