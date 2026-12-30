@@ -1,9 +1,17 @@
-# $NetBSD: module.mk,v 1.6 2023/06/06 12:41:41 riastradh Exp $
+# $NetBSD: module.mk,v 1.7 2026/12/30 16:23:30 gdt Exp $
 #
 # Simple Erlang module package framework
 #
 
 PKGNAME?=	erlang-${DISTNAME}
+
+# There are at least 4 ways to build erlang programs:
+#   rebar(2), rebar3, gmake/erlang.mk, mix
+
+# This fragment supports only the gmake version, while providing
+# rebar(2) (default) or rebar3 (if declared, presumably for use by
+# gmake.  It should be extended to support running rebar in the build
+# phase.
 
 .if defined(REBAR3_BUILD)
 TOOL_DEPENDS+=	rebar3-[0-9]*:../../devel/rebar3
