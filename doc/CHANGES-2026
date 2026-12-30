@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9611 2026/12/30 18:00:47 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9612 2026/12/30 20:04:44 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14198,3 +14198,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/erlang-idna to 8.0.0 [gdt 2026-12-30]
 	Updated security/erlang-jose to 1.11.13 [gdt 2026-12-30]
 	Updated security/erlang-p1_acme to 1.0.32 [gdt 2026-12-30]
+	Updated chat/ejabberd to 26.12 [gdt 2026-12-30]
