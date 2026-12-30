@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.20 2026/03/29 01:17:37 markd Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/30 09:13:52 markd Exp $
 
 DISTNAME=	biblatex
-PKGNAME=	tex-${DISTNAME}-3.21
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME}-3.23
+TEXLIVE_REV=	81371
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/biblatex
