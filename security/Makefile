@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1043 2026/12/27 17:42:15 adam Exp $
+# $NetBSD: Makefile,v 1.1044 2026/12/30 14:19:41 pho Exp $
 #
 
 COMMENT=	Security and cryptography tools and libraries
@@ -158,6 +158,7 @@ SUBDIR+=	hs-cryptohash-sha1
 SUBDIR+=	hs-cryptohash-sha256
 SUBDIR+=	hs-crypton
 SUBDIR+=	hs-crypton-conduit
+SUBDIR+=	hs-crypton-pem
 SUBDIR+=	hs-crypton-x509
 SUBDIR+=	hs-crypton-x509-store
 SUBDIR+=	hs-crypton-x509-system
