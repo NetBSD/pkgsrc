@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.145 2026/12/27 11:33:00 adam Exp $
+# $NetBSD: Makefile,v 1.146 2026/12/30 09:41:23 adam Exp $
 
-DISTNAME=	rtorrent-0.16.32
+DISTNAME=	rtorrent-0.16.33
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=rakshasa/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

@@ -1,7 +1,7 @@
-$NetBSD: distinfo,v 1.83 2026/12/27 11:33:00 adam Exp $
+$NetBSD: distinfo,v 1.84 2026/12/30 09:41:23 adam Exp $
 
-BLAKE2s (libtorrent-0.16.32.tar.gz) = a6a4a2a781de0d9dbd9ea9a3b65b82267ce9f06f134b42eb7e5ac32c7cbefccb
-SHA512 (libtorrent-0.16.32.tar.gz) = 9a90e856161e11d0c65b2724a8491e4d04a198ac33e55a23f0a242a6e23fe2b50dd60a44e76540c8b23b84bfcff365078ff4bda89700003d0f0bf4f2f4a3c158
-Size (libtorrent-0.16.32.tar.gz) = 590345 bytes
+BLAKE2s (libtorrent-0.16.33.tar.gz) = e4d2462814df12e90b5367d8265f52a62473af5b8dc5e7169426604c865fb877
+SHA512 (libtorrent-0.16.33.tar.gz) = cef03a7d351d0e7e9e955af8cd8d915ba9d920d640305f9d0b95321ea94d56a11abc76afff50f3d458422ccd2bb859e820543455f387d39d5e91907778a9a3c5
+Size (libtorrent-0.16.33.tar.gz) = 613658 bytes
 SHA1 (patch-src_data_chunk__list.cc) = 581e38ccd2e31b991e1a95dcd4836a7bda11e4e6
 SHA1 (patch-src_data_memory__chunk.cc) = 3e6db8ff3e4a29dfc5956c1919611e45a479ce96

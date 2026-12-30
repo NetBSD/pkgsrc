@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.33 2026/12/27 11:33:00 adam Exp $
+@comment $NetBSD: PLIST,v 1.34 2026/12/30 09:41:23 adam Exp $
 include/torrent/bitfield.h
 include/torrent/common.h
 include/torrent/data/block.h
@@ -72,8 +72,8 @@ include/torrent/torrent.h
 include/torrent/tracker/dht_controller.h
 include/torrent/tracker/manager.h
 include/torrent/tracker/tracker.h
+include/torrent/tracker/tracker_controller.h
 include/torrent/tracker/tracker_state.h
-include/torrent/tracker/wrappers.h
 include/torrent/types/string_utf8.h
 include/torrent/utils/directory_events.h
 include/torrent/utils/file_stat.h
