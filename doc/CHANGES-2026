@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9604 2026/12/30 17:44:05 gdt Exp $
+$NetBSD: CHANGES-2026,v 1.9605 2026/12/30 17:46:26 gdt Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14191,3 +14191,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/erlang-idna to 8.0.0 [gdt 2026-12-30]
 	Updated security/erlang-jose to 1.11.13 [gdt 2026-12-30]
 	Updated security/erlang-p1_acme to 1.0.32 [gdt 2026-12-30]
+	Updated net/erlang-xmpp to 1.14.0 [gdt 2026-12-30]
