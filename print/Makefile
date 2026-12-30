@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.980 2026/12/29 22:50:30 markd Exp $
+# $NetBSD: Makefile,v 1.981 2026/12/30 15:15:54 pin Exp $
 #
 
 COMMENT=	Desktop publishing
@@ -114,6 +114,7 @@ SUBDIR+=	papersize
 SUBDIR+=	paps
 SUBDIR+=	pcps
 SUBDIR+=	pdf2djvu
+SUBDIR+=	pdfcraft
 SUBDIR+=	pdflib
 SUBDIR+=	pdflib-lite
 SUBDIR+=	pdvipsk
