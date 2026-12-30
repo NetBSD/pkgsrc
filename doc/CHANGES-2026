@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9615 2026/12/30 22:44:48 markd Exp $
+$NetBSD: CHANGES-2026,v 1.9616 2026/12/30 23:08:56 kim Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14215,3 +14215,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated print/tex-glossaries-doc to 5.1 [markd 2026-12-30]
 	Updated print/tex-graphics to 2026.80868 [markd 2026-12-30]
 	Updated print/tex-graphics-doc to 2026.80868 [markd 2026-12-30]
+	Updated www/nginx-devel to 1.31.11 [kim 2026-12-30]
