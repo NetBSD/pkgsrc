@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9551 2026/12/30 05:32:58 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9552 2026/12/30 05:51:44 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14061,3 +14061,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated graphics/hs-JuicyPixels to 3.3.10 [pho 2026-12-30]
 	Updated net/hs-network to 4.0.3.0 [pho 2026-12-30]
 	Added converters/hs-base16 version 2.0 [pho 2026-12-30]
+	Updated security/hs-crypton to 2.3.6 [pho 2026-12-30]
