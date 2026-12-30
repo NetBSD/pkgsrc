@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.13 2026/03/29 03:13:42 markd Exp $
+$NetBSD: distinfo,v 1.14 2026/12/30 09:51:01 markd Exp $
 
-BLAKE2s (eso-pic.r77682.tar.xz) = 2a59745c80e8fd6b262b85faeaa8167d7d159166ef4bec282a79f7f108e579db
-SHA512 (eso-pic.r77682.tar.xz) = 43f3ebee0e51c36cf6aaabbefa03461b6b5e313e4f6fbaf898d58c99cf34f5597c5f1894d610577de61ee5e6aa60f7827fc432147defda5e7c50bbda63562209
-Size (eso-pic.r77682.tar.xz) = 3852 bytes
+BLAKE2s (eso-pic.r79229.tar.xz) = 62352c0805907861a22aff981edef6de80cba784112412146cc15f457af7e2f7
+SHA512 (eso-pic.r79229.tar.xz) = 17e419b43677d0fb1994cab4a105067f509acb620251969796dbf81cbde09789174a3efb256fd5842811a233a664705c88da243918ae79d78885991ee738140a
+Size (eso-pic.r79229.tar.xz) = 3884 bytes

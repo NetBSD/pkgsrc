@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.13 2026/03/29 03:13:42 markd Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/30 09:51:01 markd Exp $
 
 DISTNAME=	eso-pic.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-3.0d
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.0e
+TEXLIVE_REV=	79229
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/eso-pic
