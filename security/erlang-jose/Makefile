@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.9 2026/12/07 14:50:35 gdt Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/30 17:59:43 gdt Exp $
 
-DISTNAME=	jose-1.11.12
-PKGREVISION=	2
+DISTNAME=	jose-1.11.13
 CATEGORIES=	security
 MASTER_SITES=	${MASTER_SITE_GITHUB:=potatosalad/}
 GITHUB_PROJECT=	erlang-jose
