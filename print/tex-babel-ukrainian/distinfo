@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2021/10/26 11:12:35 nia Exp $
+$NetBSD: distinfo,v 1.4 2026/12/30 05:08:02 markd Exp $
 
-BLAKE2s (babel-ukrainian.r56674.tar.xz) = dcccac5bd37293c290842e912749992362b578f5bd081a85b33c697c6090a9a8
-SHA512 (babel-ukrainian.r56674.tar.xz) = 10476b0dda4e80472aa8d3b3628d372da10f8badd37df6beca434e3bf1b9e135972acd5decb63eb6f706b700ef969136117b96ae5a6d6209fd75b9c13d06567c
-Size (babel-ukrainian.r56674.tar.xz) = 5076 bytes
+BLAKE2s (babel-ukrainian.r79184.tar.xz) = 1f079da136d99782937d03ea501af3ae1d0e1fb5c4312c4f7692d5b4a5a083ca
+SHA512 (babel-ukrainian.r79184.tar.xz) = 6a1a70436f8c47766f851c6d4dbdea193d085f5c4b2c65c5b818b7e653337547368fa64f6aa1377b2faa41174d7245233410028ffc8e0f194ab949d145236953
+Size (babel-ukrainian.r79184.tar.xz) = 5248 bytes
