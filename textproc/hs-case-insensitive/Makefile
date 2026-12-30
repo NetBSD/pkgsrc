@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/11/13 14:39:48 pho Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/30 23:39:24 pho Exp $
 
-DISTNAME=	case-insensitive-1.2.1.0
-PKGREVISION=	12
+DISTNAME=	case-insensitive-1.2.2.0
 CATEGORIES=	textproc
 
 MAINTAINER=	pho@cielonegro.org
