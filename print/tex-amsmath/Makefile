@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.24 2026/03/29 01:15:20 markd Exp $
+# $NetBSD: Makefile,v 1.25 2026/12/30 04:20:16 markd Exp $
 
 DISTNAME=	amsmath
-PKGNAME=	tex-${DISTNAME}-2.17z
-TEXLIVE_REV=	78101
+PKGNAME=	tex-${DISTNAME}-2.18e
+TEXLIVE_REV=	80868
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/latex-amsmath

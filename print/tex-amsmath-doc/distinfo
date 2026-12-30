@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.21 2026/03/29 01:15:20 markd Exp $
+$NetBSD: distinfo,v 1.22 2026/12/30 04:20:16 markd Exp $
 
-BLAKE2s (amsmath.doc.r78101.tar.xz) = 0194bad878a594119480dbd6810c8e6467322089dc8bb2efd14c4b676ad4e01c
-SHA512 (amsmath.doc.r78101.tar.xz) = ebabe57a440eaed0b603f1e3cece25855c985814a96a4a455d8777bb418a6f3bdcfda563a072b19d1b1f3c13bdbcc466cbf0cca0960870c5b046be89b400031b
-Size (amsmath.doc.r78101.tar.xz) = 2386936 bytes
+BLAKE2s (amsmath.doc.r80868.tar.xz) = 3e02cc41f9c1c7e4b1180d808c7f7ecb097d5a76619bf5cbbb2fbfc9f23c99aa
+SHA512 (amsmath.doc.r80868.tar.xz) = 7682b7cdb2eb5d9855375ba50df13fee868e2acbec12caf91305c12b3860c79166c2ece4fc7eef42bec07b600af10f968841834c66f2ce61511eed2cca74dbbd
+Size (amsmath.doc.r80868.tar.xz) = 2388448 bytes
