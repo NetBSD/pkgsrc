@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2026/03/28 23:39:42 markd Exp $
+$NetBSD: distinfo,v 1.23 2026/12/30 05:02:25 markd Exp $
 
-BLAKE2s (babel-french.r78251.tar.xz) = d65d80787f797e35af0d44a93c31727dbc5828179e10d9f8ff9d3822f8a6dc09
-SHA512 (babel-french.r78251.tar.xz) = 64619d8733ca3a13388fada2d21f5dd06c5a7e320d682b4b33993d76b58d0024625c7cddd974dad7022847ec2c42c53e0e64d50533d18db392f09d7bf76bb2f7
-Size (babel-french.r78251.tar.xz) = 16928 bytes
+BLAKE2s (babel-french.r81040.tar.xz) = 0cc0b4dd4e9a8067404b85a7b5dfb84a32afebfd13bd0b7b662db4b405432e4f
+SHA512 (babel-french.r81040.tar.xz) = fc0a414f39d8949b24869f482ecd4d6ac06514d3625bf889b8640956dc36b0688ebb5115542d68996c74c4ca3ae1ca8e2e1bd1b1f5e3c7c60994bb77c93c3bc3
+Size (babel-french.r81040.tar.xz) = 17792 bytes

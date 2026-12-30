@@ -1,8 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2026/03/28 23:39:42 markd Exp $
-share/texmf-dist/tex/generic/babel-french/acadian.ldf
-share/texmf-dist/tex/generic/babel-french/canadien.ldf
-share/texmf-dist/tex/generic/babel-french/francais.ldf
+@comment $NetBSD: PLIST,v 1.4 2026/12/30 05:02:25 markd Exp $
 share/texmf-dist/tex/generic/babel-french/french.ldf
 share/texmf-dist/tex/generic/babel-french/french3.ldf
-share/texmf-dist/tex/generic/babel-french/frenchb.ldf
 share/texmf-dist/tex/generic/babel-french/frenchb.lua
