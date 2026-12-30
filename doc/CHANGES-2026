@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9544 2026/12/29 22:54:48 markd Exp $
+$NetBSD: CHANGES-2026,v 1.9545 2026/12/30 04:19:02 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14054,3 +14054,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Removed devel/tex-l3backend-dev successor devel/tex-l3kernel-dev [markd 2026-12-29]
 	Removed print/tex-hypernat [markd 2026-12-29]
 	Removed print/tex-hypernat-doc [markd 2026-12-29]
+	Updated converters/hs-microaeson to 0.1.0.3 [pho 2026-12-30]
