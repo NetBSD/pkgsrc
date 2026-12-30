@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.22 2026/08/06 11:34:15 gdt Exp $
+$NetBSD: distinfo,v 1.23 2026/12/30 17:46:23 gdt Exp $
 
-BLAKE2s (xmpp-1.13.4.tar.gz) = d0e85749bfc8e303543b44ab8ac688c74920da2de393aa298234572387b1b6d1
-SHA512 (xmpp-1.13.4.tar.gz) = 124fb3fbed194c489f77d68ddd4a9f356d7bc576d0de5d382d33fb9e5fc5ad60dddc401cb6c72482f7e9bddbd56ea0e0ca62551dc867ac49ca4c490be3ae448d
-Size (xmpp-1.13.4.tar.gz) = 647147 bytes
+BLAKE2s (xmpp-1.14.0.tar.gz) = 6312da9c996b8573ebef5e493b20114a75cfbd09c1f70fc1f03e413fb004eb7a
+SHA512 (xmpp-1.14.0.tar.gz) = dc7c2dc11e856b3143838e50ad3f0b772dcb19ca62c06cd6767caf281ef676a3960d7138e52b8da3696e9b8e7436fe565e4dfe7ba5d589b9e86fdf7f09e621a3
+Size (xmpp-1.14.0.tar.gz) = 653806 bytes
