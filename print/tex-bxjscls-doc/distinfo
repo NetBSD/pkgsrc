@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2026/03/31 07:40:23 markd Exp $
+$NetBSD: distinfo,v 1.11 2026/12/30 05:41:51 markd Exp $
 
-BLAKE2s (bxjscls.doc.r78536.tar.xz) = e66ff8050808cafadf9a51dcfa39cfe76c1e40de886a381ee0ba98bc562a2a4d
-SHA512 (bxjscls.doc.r78536.tar.xz) = 42103f25702266b48e10a330a1aff50e02f513a2f7c6f85ab9e9264746c37c6bb985efcf87430693e48a0cdb6411f9e56d7a2e9f87d97f3fbba0dab795ca3c1f
-Size (bxjscls.doc.r78536.tar.xz) = 1303216 bytes
+BLAKE2s (bxjscls.doc.r79198.tar.xz) = 82b47aa9078b74f3084b6b0b9e60feb7d6f7cd4070ef94b8a2ab8a02d3e54932
+SHA512 (bxjscls.doc.r79198.tar.xz) = 2fdb46a84156058b0818875727b37ee874910c4b8dd4d1aa80f70a98d3ae3abdfb363881d07a0a0735fec5ca87158bd0fc7552544867e1a9c9783bbd4a65c027
+Size (bxjscls.doc.r79198.tar.xz) = 1303324 bytes

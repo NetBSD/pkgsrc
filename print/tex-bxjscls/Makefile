@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.8 2026/03/31 07:40:22 markd Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/30 05:41:51 markd Exp $
 
 DISTNAME=	bxjscls
-PKGNAME=	tex-${DISTNAME}-2.9e
-TEXLIVE_REV=	78536
+PKGNAME=	tex-${DISTNAME}-2.9f
+TEXLIVE_REV=	79198
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/bxjscls
