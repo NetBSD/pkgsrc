@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2026/03/28 23:46:15 markd Exp $
+$NetBSD: distinfo,v 1.10 2026/12/30 05:06:11 markd Exp $
 
-BLAKE2s (babel-hungarian.r77586.tar.xz) = 3bdb516c18bcf5321e7e29a34bec09fbce3adf4a3ef3cb4762b4a9fd3aa81ff1
-SHA512 (babel-hungarian.r77586.tar.xz) = 6d990980aa3fc1dde3602f4c5aabf58cda96aa7d62f30aa3e6d41a81254c29e43193c1511309beedb7141ab370a4f11673298ff48b90d2d19d3703b4f1be41d2
-Size (babel-hungarian.r77586.tar.xz) = 47260 bytes
+BLAKE2s (babel-hungarian.r81701.tar.xz) = d9c4e257a3b1b5730d9e5a5f5557ca42963a04383cda4e4237c14456f9b26ba8
+SHA512 (babel-hungarian.r81701.tar.xz) = 295a23bcb21d23051d765a74d5674c72b42c3fbc52ac2e5918b2dd7eccfe03f36c696a9173952dab540bdb076307969d61bd99db62bea47a82081c5daa3c29d2
+Size (babel-hungarian.r81701.tar.xz) = 46044 bytes
