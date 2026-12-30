@@ -4,7 +4,7 @@ support provided in the official distribution. In particular,
 the package supports the use of the various styles of digits
 available, small-caps and upright italic shapes, and
 alternative weights and widths. It also supports variable width
-typewriter and the "quotation" font. Version 2.004 of the Latin
+typewriter and the quotation font. Version 2.004 of the Latin
 Modern fonts is supported. By default, the package uses
 proportional oldstyle digits and variable width typewriter but
 this can be changed by passing appropriate options to the

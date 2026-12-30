@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.7 2026/03/26 08:48:06 markd Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/30 06:04:13 markd Exp $
 
 DISTNAME=	cfr-lm
-PKGNAME=	tex-${DISTNAME}-1.9
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME}-2.0
+TEXLIVE_REV=	80743
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/cfr-lm

@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2015/05/08 11:27:34 wiz Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/30 06:04:13 markd Exp $
 share/texmf-dist/fonts/enc/dvips/cfr-lm/dotdigits-clm.enc
 share/texmf-dist/fonts/enc/dvips/cfr-lm/t1-clm.enc
 share/texmf-dist/fonts/map/dvips/cfr-lm/clm.map
@@ -859,6 +859,30 @@ share/texmf-dist/tex/latex/cfr-lm/ts1clmqs.fd
 share/texmf-dist/tex/latex/cfr-lm/ts1clms.fd
 share/texmf-dist/tex/latex/cfr-lm/ts1clmt.fd
 share/texmf-dist/tex/latex/cfr-lm/ts1clmv.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2d.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2dj.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2j.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2jqs.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2js.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2jt.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2jv.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2qs.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2s.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2t.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclm2v.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmd.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmdj.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmj.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmjqs.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmjs.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmjt.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmjv.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmqs.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclms.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmt.fd
+share/texmf-dist/tex/latex/cfr-lm/tuclmv.fd
 share/texmf-dist/tex/latex/cfr-lm/uclm.fd
 share/texmf-dist/tex/latex/cfr-lm/uclm2.fd
 share/texmf-dist/tex/latex/cfr-lm/uclm2d.fd
