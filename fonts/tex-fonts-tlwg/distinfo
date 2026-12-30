@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2022/04/09 21:04:06 markd Exp $
+$NetBSD: distinfo,v 1.10 2026/12/30 10:32:44 markd Exp $
 
-BLAKE2s (fonts-tlwg.r60817.tar.xz) = dcff25a7eac624d8ad2f43e82a9a702dc3e70a0650e928af7ba28ff9023e47a1
-SHA512 (fonts-tlwg.r60817.tar.xz) = 3b1894d677b63c88010fe583381ff7c0c8a7c5c6753e62e166ffa8ae7f18d6a521b12a4e57f16634855f3b807605407cfad110eb405a3ad334f8a14bfacb6338
-Size (fonts-tlwg.r60817.tar.xz) = 5031944 bytes
+BLAKE2s (fonts-tlwg.r79529.tar.xz) = 16f43e7a512a83cafbf72f48c3bdde1c5b90fda9ed0d1545f8e6358458ef3aa1
+SHA512 (fonts-tlwg.r79529.tar.xz) = c8586fad30d340f19e013b542fb924e5346ed608bac655e2313e1172a10547455b17ec43982fcd20adc7e1b01cd1895ec80801c5a4e278cfc30fe2e6b21745fb
+Size (fonts-tlwg.r79529.tar.xz) = 5049712 bytes

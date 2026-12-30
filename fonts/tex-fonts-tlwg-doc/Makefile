@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.7 2022/04/09 21:04:06 markd Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/30 10:32:44 markd Exp $
 
 DISTNAME=	fonts-tlwg.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-0.7.3
-TEXLIVE_REV=	60817
+PKGNAME=	tex-${DISTNAME:S/./-/}-0.7.4
+TEXLIVE_REV=	79529
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/fonts-tlwg
