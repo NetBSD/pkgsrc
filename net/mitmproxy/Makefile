@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.61 2026/10/22 11:05:10 leot Exp $
+# $NetBSD: Makefile,v 1.62 2026/12/30 16:27:31 leot Exp $
 
-DISTNAME=	mitmproxy-12.3.0
+DISTNAME=	mitmproxy-12.3.2
 CATEGORIES=	net
 MASTER_SITES=	https://downloads.mitmproxy.org/${PKGVERSION_NOREV}/
 
@@ -10,20 +10,20 @@ COMMENT=	Interactive TLS-capable intercepting HTTP proxy
 LICENSE=	mit
 
 TOOL_DEPENDS+=	${PYPKGPREFIX}-setuptools>78:../../devel/py-setuptools
-DEPENDS+=	${PYPKGPREFIX}-aioquic>=1.2.0:../../www/py-aioquic
+DEPENDS+=	${PYPKGPREFIX}-aioquic>=1.9.3:../../www/py-aioquic
 DEPENDS+=	${PYPKGPREFIX}-argon2-cffi>=23.1.0:../../security/py-argon2-cffi
 DEPENDS+=	${PYPKGPREFIX}-asgiref>=3.2.10:../../www/py-asgiref
 DEPENDS+=	${PYPKGPREFIX}-bcrypt>=5.0.0:../../security/py-bcrypt
-DEPENDS+=	${PYPKGPREFIX}-brotli>=1.0:../../archivers/py-brotli
+DEPENDS+=	${PYPKGPREFIX}-brotli>=1.2.1:../../archivers/py-brotli
 DEPENDS+=	${PYPKGPREFIX}-certifi>=2026.10.19:../../security/py-certifi
-DEPENDS+=	${PYPKGPREFIX}-cryptography>=42.0:../../security/py-cryptography
+DEPENDS+=	${PYPKGPREFIX}-cryptography>=43.0:../../security/py-cryptography
 DEPENDS+=	${PYPKGPREFIX}-flask>=3.0:../../www/py-flask
 DEPENDS+=	${PYPKGPREFIX}-h11>=0.16.0:../../www/py-h11
 DEPENDS+=	${PYPKGPREFIX}-h2>=4.3.0:../../www/py-h2
 DEPENDS+=	${PYPKGPREFIX}-hyperframe>=6.0:../../www/py-hyperframe
 DEPENDS+=	${PYPKGPREFIX}-kaitaistruct>=0.10:../../devel/py-kaitaistruct
 DEPENDS+=	${PYPKGPREFIX}-ldap3>=2.8:../../databases/py-ldap3
-DEPENDS+=	${PYPKGPREFIX}-mitmproxy_rs>=0.12.15:../../net/py-mitmproxy_rs
+DEPENDS+=	${PYPKGPREFIX}-mitmproxy_rs>=0.12.16:../../net/py-mitmproxy_rs
 DEPENDS+=	${PYPKGPREFIX}-OpenSSL>=24.3:../../security/py-OpenSSL
 DEPENDS+=	${PYPKGPREFIX}-publicsuffix2>=2.20190812:../../www/py-publicsuffix2
 DEPENDS+=	${PYPKGPREFIX}-pyparsing>=3.3.2:../../devel/py-pyparsing

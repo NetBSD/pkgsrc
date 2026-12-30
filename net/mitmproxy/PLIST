@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.29 2026/10/22 11:05:10 leot Exp $
+@comment $NetBSD: PLIST,v 1.30 2026/12/30 16:27:31 leot Exp $
 bin/mitmdump
 bin/mitmproxy
 bin/mitmweb
@@ -711,8 +711,8 @@ ${PYSITELIB}/mitmproxy/tools/web/master.py
 ${PYSITELIB}/mitmproxy/tools/web/master.pyc
 ${PYSITELIB}/mitmproxy/tools/web/master.pyo
 ${PYSITELIB}/mitmproxy/tools/web/static/favicon.ico
-${PYSITELIB}/mitmproxy/tools/web/static/index-BgAKWRDq.css
-${PYSITELIB}/mitmproxy/tools/web/static/index-DA3bdZbQ.js
+${PYSITELIB}/mitmproxy/tools/web/static/index-D_DB3jeT.css
+${PYSITELIB}/mitmproxy/tools/web/static/index-KZG-qbau.js
 ${PYSITELIB}/mitmproxy/tools/web/static/vendor-DXVK1cAY.js
 ${PYSITELIB}/mitmproxy/tools/web/static_viewer.py
 ${PYSITELIB}/mitmproxy/tools/web/static_viewer.pyc
@@ -760,6 +760,9 @@ ${PYSITELIB}/mitmproxy/utils/magisk.pyo
 ${PYSITELIB}/mitmproxy/utils/pyinstaller/__init__.py
 ${PYSITELIB}/mitmproxy/utils/pyinstaller/__init__.pyc
 ${PYSITELIB}/mitmproxy/utils/pyinstaller/__init__.pyo
+${PYSITELIB}/mitmproxy/utils/pyinstaller/hook-cryptography.py
+${PYSITELIB}/mitmproxy/utils/pyinstaller/hook-cryptography.pyc
+${PYSITELIB}/mitmproxy/utils/pyinstaller/hook-cryptography.pyo
 ${PYSITELIB}/mitmproxy/utils/pyinstaller/hook-mitmproxy.addons.onboardingapp.py
 ${PYSITELIB}/mitmproxy/utils/pyinstaller/hook-mitmproxy.addons.onboardingapp.pyc
 ${PYSITELIB}/mitmproxy/utils/pyinstaller/hook-mitmproxy.addons.onboardingapp.pyo
