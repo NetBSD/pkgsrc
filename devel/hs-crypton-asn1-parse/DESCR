@@ -1,0 +1,2 @@
+A library providing a monadic parser combinator for use with a stream of
+Abstract Syntax Notation One (ASN.1) standard values.

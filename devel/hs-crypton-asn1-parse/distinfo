@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/30 14:17:27 pho Exp $
+
+BLAKE2s (crypton-asn1-parse-0.10.0.tar.gz) = d14b928b82a4cd48f2723f7b3eb0e891c80c3e96edcf008fcd966cfd091f0456
+SHA512 (crypton-asn1-parse-0.10.0.tar.gz) = b9fb3e0de2ce5e22e1f8f51c5ffaa97278085778145dee0fc50e9a47e1206ee97a7c84abafefe290367b92fa9b57e78d70242ebf0963d8f1042792cf2e85fc2b
+Size (crypton-asn1-parse-0.10.0.tar.gz) = 4114 bytes
