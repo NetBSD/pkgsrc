@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9556 2026/12/30 08:24:43 cp Exp $
+$NetBSD: CHANGES-2026,v 1.9557 2026/12/30 08:30:39 cp Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14107,3 +14107,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated print/tex-continue-doc to 0.2a [markd 2026-12-30]
 	Added net/asbru-cm version 6.4.1 [cp 2026-12-30]
 	Added devel/p5-OSSP-uuid version 1.6.2 [cp 2026-12-30]
+	Added net/p5-Net-ARP version <VERSION> [cp 2026-12-30]
