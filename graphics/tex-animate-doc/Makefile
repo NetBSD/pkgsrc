@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.21 2025/05/09 22:33:26 markd Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/30 04:24:17 markd Exp $
 
 DISTNAME=	animate.doc
 PKGNAME=	tex-${DISTNAME:S/./-/}-20241014
-TEXLIVE_REV=	72548
+TEXLIVE_REV=	81690
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/animate

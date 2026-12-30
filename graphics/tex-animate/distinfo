@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.23 2025/05/09 22:33:26 markd Exp $
+$NetBSD: distinfo,v 1.24 2026/12/30 04:24:17 markd Exp $
 
-BLAKE2s (animate.r72548.tar.xz) = d71d331b6f42629686ca33f94ab0c481ebc743f4b89ff0aadc607d560907a577
-SHA512 (animate.r72548.tar.xz) = c55edb9b6f264d07e344a289cdabbbaac26abf4a6a8feccac275eb4fa666896c4ac90b677201a5ccc55482940517191e16fccd2e3491475a0212d4f372cff624
-Size (animate.r72548.tar.xz) = 23936 bytes
+BLAKE2s (animate.r81690.tar.xz) = fe589fb7224bd693d3e5a76e14fe6920d0906ee2a3da7b399d0876ffc664ba6d
+SHA512 (animate.r81690.tar.xz) = 23111140b617421f830aa26b32607aed90bef250bea129df08b5362352609a71cd2f98f0c2788ed795d21583cccb2c97b946fec2be9872a3054ae11b89b4f930
+Size (animate.r81690.tar.xz) = 23776 bytes
