@@ -1,4 +1,4 @@
-# $NetBSD: options.mk,v 1.51 2026/11/22 19:53:29 ryoon Exp $
+# $NetBSD: options.mk,v 1.52 2026/12/30 23:08:08 kim Exp $
 
 CODELOAD_SITE_GITHUB=		https://codeload.github.com/
 
@@ -215,6 +215,8 @@ DISTFILES+=		${LUA_DISTFILE}
 .include "../../devel/pcre2/buildlink3.mk"
 BUILDLINK_API_DEPENDS.LuaJIT2+=	LuaJIT2>=2.1
 .include "../../lang/LuaJIT2/buildlink3.mk"
+# XXX: nginx does not start with this option: lua-resty-core 0.1.32 only
+# works with lua-nginx-module 0.10.29.  The two have to be updated together.
 DEPENDS+=		lua-resty-core>=0.1.27nb1:../../www/lua-resty-core
 DEPENDS+=		lua-resty-lrucache>=0.13nb1:../../www/lua-resty-lrucache
 CONFIGURE_ENV+=		LUAJIT_LIB=${PREFIX}/lib

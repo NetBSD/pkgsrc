@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.177 2026/12/18 13:34:39 wiz Exp $
+# $NetBSD: Makefile,v 1.178 2026/12/30 23:08:08 kim Exp $
 
-DISTNAME=	nginx-1.31.9
+DISTNAME=	nginx-1.31.11
 PKGNAME=	${DISTNAME:S/-/-devel-/1}
-PKGREVISION=	2
 CATEGORIES=	www
 MASTER_SITES=	https://nginx.org/download/
 DISTFILES=	${DEFAULT_DISTFILES}

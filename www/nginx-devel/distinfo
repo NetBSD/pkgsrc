@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.136 2026/11/22 19:53:29 ryoon Exp $
+$NetBSD: distinfo,v 1.137 2026/12/30 23:08:08 kim Exp $
 
 BLAKE2s (array-var-nginx-module-0.07.tar.gz) = a015fd9cbe1dd7d70e4e935bf3a29b637dd8f8aab24667a7f0a124d09f1b4619
 SHA512 (array-var-nginx-module-0.07.tar.gz) = 640a963b54185dece68123694b31268cfbeaa5d2038d8de41d6393bf755557dfb2d8062cd12d9b2fb9be2f8c774d36415a9d6ac0674984fe56dd279cd0d8cf5c
@@ -27,9 +27,9 @@ Size (naxsi-1.7-src-with-deps.tar.gz) = 3366176 bytes
 BLAKE2s (nchan-1.3.9.tar.gz) = 1f591785024ad2f41c3f4c3a6e88eb1c534577f4e655cd621039beefb22c5e5b
 SHA512 (nchan-1.3.9.tar.gz) = 622856a67f8715092c4c5b6e8e0c3e6598ecaacf95757c18fec99382f273111706ff73675da2e2690aad9cf5c48cf04fd2e4a3c24ff9e8c366354a3779581662
 Size (nchan-1.3.9.tar.gz) = 666911 bytes
-BLAKE2s (nginx-1.31.9.tar.gz) = 6376615529ba49ce02195066702f49d1b446d3f034e3e948b9135e6f87c15f3d
-SHA512 (nginx-1.31.9.tar.gz) = 282f12d4106b49f2e715defdea6855ecf32fe5957a8c61c19ed0ca73bad5ea737c47f73dd8c5fa2cfe67f441d2912cedc3649b5d00fce895537f54eb9f765210
-Size (nginx-1.31.9.tar.gz) = 1388470 bytes
+BLAKE2s (nginx-1.31.11.tar.gz) = ae7aae44665f24ca6c0f5fd44b5c26f1156947cd44ce7853041fa204d4483909
+SHA512 (nginx-1.31.11.tar.gz) = 446e7961d981dd0348251da355e1468682281674d3f69a19475dc2bf242d1b8aa01a8e80be2b2fcea7817cb994dff584ccbe9bcebfb29e5f7f813f678ac42645
+Size (nginx-1.31.11.tar.gz) = 1391900 bytes
 BLAKE2s (nginx-dav-ext-module-3.0.0.tar.gz) = 8e823ffd605d4fca00eb3ca92a0954ca35fb178397e0b990fea7d47580ee582f
 SHA512 (nginx-dav-ext-module-3.0.0.tar.gz) = d0193ba90f1ef46c4e470630c4394bdf99d94fd2e3bd8be6cb2ba1655ec59944b1269025f032b79dc2c6dad366e54389ef6a6da2ddeb91d535a4027f2162fbde
 Size (nginx-dav-ext-module-3.0.0.tar.gz) = 14558 bytes
