@@ -1,7 +1,6 @@
-$NetBSD: distinfo,v 1.17 2026/10/21 07:52:12 kim Exp $
+$NetBSD: distinfo,v 1.18 2026/12/30 23:29:06 kim Exp $
 
-BLAKE2s (ca-certificates_20260816.tar.xz) = 0b270c2969b31616af054506df25e3336f1afc1837fde726a1e5ed4f02df91b5
-SHA512 (ca-certificates_20260816.tar.xz) = 0eb851f03bda3e1e53bad5e248585d60f1ec0455c6c8ad4cb760cc1269d51a0c8c20a8901b21086b0b656525b0431efc9f4c8aff3b8410d34b6905b8064bf915
-Size (ca-certificates_20260816.tar.xz) = 271796 bytes
-SHA1 (patch-mozilla_certdata.txt) = 9122df695363654858d31c397b8c838dd7d1e7d7
+BLAKE2s (ca-certificates_20261130.tar.xz) = ea2657d47fe3f0e8d95ffcfca736c73192b83b0d5b977e6ea9294f9a318cb4c8
+SHA512 (ca-certificates_20261130.tar.xz) = 018ad04d2c0f97a51d138784810bb435f0023e407f48b18ba5ebbcf7f48504c1f3f54d952a554532537ae6e49972d1ccc078d21392b6ae2e23ebc101d2f1b74c
+Size (ca-certificates_20261130.tar.xz) = 270044 bytes
 SHA1 (patch-sbin_update-ca-certificates) = 8d8944d4139477fbf7f25021fa86a0116be0ea1a
