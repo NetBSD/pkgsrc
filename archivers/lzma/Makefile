@@ -1,10 +1,12 @@
-# $NetBSD: Makefile,v 1.12 2026/12/05 10:09:57 drixter Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/30 16:09:32 drixter Exp $
 #
 
-DISTNAME=		lzma2606
-PKGNAME=		lzma-26.06
+DISTNAME=		lzma2607
+PKGNAME=		lzma-26.07
 CATEGORIES=		archivers
-MASTER_SITES=		${MASTER_SITE_SOURCEFORGE:=sevenzip/}
+MASTER_SITES=		${MASTER_SITE_GITHUB:=ip7z/}
+GITHUB_PROJECT=		7zip
+GITHUB_RELEASE=		${PKGVERSION_NOREV}
 EXTRACT_SUFX=		.7z
 
 MAINTAINER=		drixter@e-utp.net
