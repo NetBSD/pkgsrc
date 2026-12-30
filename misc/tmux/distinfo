@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.64 2026/10/21 19:22:45 ktnb Exp $
+$NetBSD: distinfo,v 1.65 2026/12/30 13:58:52 wiz Exp $
 
-BLAKE2s (tmux-3.8.tar.gz) = eed0707570fbd22b3e94376bc102a9a9018ab1aeb206b108aad89b62f40c49e7
-SHA512 (tmux-3.8.tar.gz) = 8836978b4676d3d03d1eeedd7b6a55241eec400d44ab6b5a743fe053c52749a9f1d2cf32ef9b444e8ed8216c5577e2aecaa9663d2e693c4b95f6af638f21a872
-Size (tmux-3.8.tar.gz) = 895926 bytes
+BLAKE2s (tmux-3.8a.tar.gz) = e92619df2a9852e5f6f43186555db8a43ed88da6b64b683a6a6c9a52c60d5bbd
+SHA512 (tmux-3.8a.tar.gz) = 6056245b98e04163f0e93c69d1b1145a6ba8ba371b0f10a76ddcf8dd33b6d62c175ce86615f61becae4f12c4fa7fe498b3c31c9a67bdb78c319fd429eaa3b4bf
+Size (tmux-3.8a.tar.gz) = 898084 bytes
 SHA1 (patch-client.c) = 5fe1e0c82665b805573dab59c7f3faa5fc2c8abe
 SHA1 (patch-compat_imsg-buffer.c) = a4946b98414a0fbd8d3799f2622c5e736bb90833
 SHA1 (patch-compat_queue.h) = a65435dedb40f653f3c2650a6d2189743f5a6dcd
