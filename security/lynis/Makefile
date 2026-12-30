@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.9 2026/03/23 19:12:51 kim Exp $
+# $NetBSD: Makefile,v 1.10 2026/12/30 23:22:05 kim Exp $
 #
 
-DISTNAME=	lynis-3.1.6
+DISTNAME=	lynis-3.1.7
 CATEGORIES=	security
 MASTER_SITES=	https://downloads.cisofy.com/lynis/
 
