@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2020/05/01 00:15:11 markd Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/30 06:30:59 markd Exp $
 bin/cjk-gs-integrate
 share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-adobe.dat
 share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-apple.dat
@@ -13,6 +13,7 @@ share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-hancom.dat
 share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-haranoaji.dat
 share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-heisei.dat
 share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-hiragino.dat
+share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-ibm-plex.dat
 share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-ipa.dat
 share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-kozuka.dat
 share/texmf-dist/fonts/misc/cjk-gs-integrate/cjkgs-macos-removeonly.dat

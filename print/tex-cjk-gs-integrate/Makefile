@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.17 2022/06/28 11:35:31 wiz Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/30 06:30:59 markd Exp $
 
 DISTNAME=	cjk-gs-integrate
-PKGNAME=	tex-${DISTNAME}-20210625.0
-PKGREVISION=	1
-TEXLIVE_REV=	59705
+PKGNAME=	tex-${DISTNAME}-20260926.0
+TEXLIVE_REV=	80391
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/cjk-gs-integrate
