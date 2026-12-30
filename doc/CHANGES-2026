@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9625 2026/12/30 23:51:31 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9626 2026/12/30 23:53:32 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14225,3 +14225,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/hs-case-insensitive to 1.2.2.0 [pho 2026-12-30]
 	Added devel/hs-insert-ordered-containers version 0.4 [pho 2026-12-30]
 	Updated textproc/hs-pandoc-types to 1.24 [pho 2026-12-30]
+	Updated devel/hs-th-lift to 0.8.7 [pho 2026-12-30]
