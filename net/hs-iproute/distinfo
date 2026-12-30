@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/01/30 13:47:25 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/30 14:44:55 pho Exp $
 
-BLAKE2s (iproute-1.7.15.tar.gz) = 65f4677a0f6a12397a448619c264bbe4f2cc4e9e1020fed4198898ae9a00adb9
-SHA512 (iproute-1.7.15.tar.gz) = 4d75e120b3db4a89174e99cc4b891e3411d20fe695bba1a9b8fa347a9d2736f09ed35ca9252f0f84cde9b5978bfefdda282f7c5f6151b8ec90e13f9a22de0832
-Size (iproute-1.7.15.tar.gz) = 18033 bytes
+BLAKE2s (iproute-1.8.2.tar.gz) = ad43a044e38534eb318a9b4ceab9ff8c8be9b9a71de3aac1e407c9f3754336c1
+SHA512 (iproute-1.8.2.tar.gz) = e7b7dc6b1e20ac543b4e8f0e51543fa6289deb573081d14e289c7f300001b20fd90bde80db271150d2dbe75dec6a02e4dec811f6b2baf6dd910c1cf7ac2d0cda
+Size (iproute-1.8.2.tar.gz) = 20720 bytes
