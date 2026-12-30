@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.1 2026/12/30 05:57:57 pho Exp $
+$NetBSD: distinfo,v 1.2 2026/12/30 14:10:43 pho Exp $
 
 BLAKE2s (time-hourglass-0.3.0.tar.gz) = 678ec743febba2b4052fa56f7455eb2ee752b09c438fca513765586c5e06717e
 SHA512 (time-hourglass-0.3.0.tar.gz) = 23fcb1fd2bdf0b9c7edbb54e3b51143dd6c10785315294c2d0c03beb1538416db6345b3b612d0a04b3b87687dfcd84e1fc4bf14a32f440f4c8f67b887a7a9f28
 Size (time-hourglass-0.3.0.tar.gz) = 32660 bytes
+SHA1 (patch-src_unix_Time_Internal.hs) = d91eb4f6809a4afe8e2b3c56c9739a2e7b6ba714
