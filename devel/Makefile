@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4760 2026/12/29 21:58:58 markd Exp $
+# $NetBSD: Makefile,v 1.4761 2026/12/30 08:22:41 cp Exp $
 #
 
 COMMENT=	Development utilities
@@ -2063,6 +2063,7 @@ SUBDIR+=	p5-Object-Pluggable
 SUBDIR+=	p5-Object-Realize-Later
 SUBDIR+=	p5-Object-Signature
 SUBDIR+=	p5-Ouch
+SUBDIR+=	p5-OSSP-uuid
 SUBDIR+=	p5-Overload-FileCheck
 SUBDIR+=	p5-PAR
 SUBDIR+=	p5-PAR-Dist
