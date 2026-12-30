@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2026/03/29 01:19:47 markd Exp $
+$NetBSD: distinfo,v 1.12 2026/12/30 09:15:55 markd Exp $
 
-BLAKE2s (biblatex-apa.doc.r76158.tar.xz) = 1eafdbcc36a6ec38ab71ee64af4285552bfa9e9fe01ae147ca25dd47c3c30d20
-SHA512 (biblatex-apa.doc.r76158.tar.xz) = 7ad8259adef872ed30371204e61f49b2d4b1c4737ce89354eeb4c46509f723a97bd5faa7d991e71a965f25727ad5972c40cbefce640eb315cd08f84482da1194
-Size (biblatex-apa.doc.r76158.tar.xz) = 326908 bytes
+BLAKE2s (biblatex-apa.doc.r81451.tar.xz) = a11548553438c15cfd7a031b749a1d04a2aacafa50462194692e6371d61bc52c
+SHA512 (biblatex-apa.doc.r81451.tar.xz) = fce81f639d7cfcc2bae5efb94d9fdf86c0a9f3f7ece47162281e02c8a379b1a1cb8c560342c44ffed5313da9c9e89fe0ae53db9c0354b56779aca59ba8f6625f
+Size (biblatex-apa.doc.r81451.tar.xz) = 106772 bytes

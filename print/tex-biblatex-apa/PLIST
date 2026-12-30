@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.7 2026/03/29 01:19:47 markd Exp $
+@comment $NetBSD: PLIST,v 1.8 2026/12/30 09:15:55 markd Exp $
 share/texmf-dist/tex/latex/biblatex-apa/american-apa.lbx
 share/texmf-dist/tex/latex/biblatex-apa/apa.bbx
 share/texmf-dist/tex/latex/biblatex-apa/apa.cbx
@@ -26,6 +26,7 @@ share/texmf-dist/tex/latex/biblatex-apa/norsk-apa.lbx
 share/texmf-dist/tex/latex/biblatex-apa/norwegian-apa.lbx
 share/texmf-dist/tex/latex/biblatex-apa/nswissgerman-apa.lbx
 share/texmf-dist/tex/latex/biblatex-apa/nynorsk-apa.lbx
+share/texmf-dist/tex/latex/biblatex-apa/polish-apa.lbx
 share/texmf-dist/tex/latex/biblatex-apa/portuguese-apa.lbx
 share/texmf-dist/tex/latex/biblatex-apa/romanian-apa.lbx
 share/texmf-dist/tex/latex/biblatex-apa/russian-apa.lbx
