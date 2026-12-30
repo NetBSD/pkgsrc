@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.1 2023/10/30 14:46:29 pho Exp $
+$NetBSD: distinfo,v 1.2 2026/12/30 14:38:25 pho Exp $
 
-BLAKE2s (crypton-x509-system-1.6.7.tar.gz) = 4cb963d862ca522a17beb9099f478554dd27c8628eff4e9c7b67d5fe4c002045
-SHA512 (crypton-x509-system-1.6.7.tar.gz) = fc6edbea995df5d56228413452157fac2349cafdb5cb85a38625cb3e43f46aa519d5a0fe47c1b25a9eb6fbba7b498538e173d276224dab331a8a19193df80f75
-Size (crypton-x509-system-1.6.7.tar.gz) = 3496 bytes
-SHA1 (patch-System_X509_Unix.hs) = f43835f930d8bf99182614755b6e504bd821b4d6
+BLAKE2s (crypton-x509-system-1.10.3.tar.gz) = 542b7909a9c3cb5c9cd831eac95e44cec35f894722b4d4f1be269b7288242a47
+SHA512 (crypton-x509-system-1.10.3.tar.gz) = 2d87fb91f1515fbe195d5581731623aa8b0d217fe4ad58fe19fdfc027aa802b8e7dca8bf10b016df6b97c3f22c56977dcaa5c80d9d8c3a16531169d7ffea6f95
+Size (crypton-x509-system-1.10.3.tar.gz) = 8120 bytes
+SHA1 (patch-System_X509_Unix.hs) = e4c67c400cce93623107c52b9281d1b36852a48f

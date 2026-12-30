@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/11/13 14:39:42 pho Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/30 14:38:25 pho Exp $
 
-DISTNAME=	crypton-x509-system-1.6.7
-PKGREVISION=	6
+DISTNAME=	crypton-x509-system-1.10.3
 CATEGORIES=	security
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -10,6 +9,5 @@ LICENSE=	modified-bsd
 
 .include "../../security/hs-crypton-x509/buildlink3.mk"
 .include "../../security/hs-crypton-x509-store/buildlink3.mk"
-.include "../../security/hs-pem/buildlink3.mk"
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"
