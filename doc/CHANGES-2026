@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9572 2026/12/30 14:17:35 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9573 2026/12/30 14:19:32 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14155,3 +14155,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added devel/hs-crypton-asn1-types version 0.4.1 [pho 2026-12-30]
 	Added devel/hs-crypton-asn1-encoding version 0.11.0 [pho 2026-12-30]
 	Added devel/hs-crypton-asn1-parse version 0.10.0 [pho 2026-12-30]
+	Added security/hs-crypton-pem version 0.3.0 [pho 2026-12-30]
