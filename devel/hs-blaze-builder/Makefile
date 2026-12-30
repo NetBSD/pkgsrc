@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.26 2026/11/13 14:38:49 pho Exp $
+# $NetBSD: Makefile,v 1.27 2026/12/30 23:36:20 pho Exp $
 
-DISTNAME=	blaze-builder-0.4.2.3
-PKGREVISION=	6
+DISTNAME=	blaze-builder-0.4.4.1
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org

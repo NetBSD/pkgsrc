@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.6 2024/04/29 02:29:59 pho Exp $
+@comment $NetBSD: PLIST,v 1.7 2026/12/30 23:36:20 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Blaze/ByteString/Builder.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Blaze/ByteString/Builder.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Blaze/ByteString/Builder.p_hi
@@ -49,6 +49,8 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/blaze-builder-${PKGVERSION}/html/Blaze-Byte
 ${PLIST.doc}share/doc/${HS_PLATFORM}/blaze-builder-${PKGVERSION}/html/Blaze-ByteString-Builder-Internal-Write.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/blaze-builder-${PKGVERSION}/html/Blaze-ByteString-Builder-Word.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/blaze-builder-${PKGVERSION}/html/Blaze-ByteString-Builder.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/blaze-builder-${PKGVERSION}/html/CHANGELOG.md
+${PLIST.doc}share/doc/${HS_PLATFORM}/blaze-builder-${PKGVERSION}/html/README.markdown
 ${PLIST.doc}share/doc/${HS_PLATFORM}/blaze-builder-${PKGVERSION}/html/blaze-builder.haddock
 ${PLIST.doc}share/doc/${HS_PLATFORM}/blaze-builder-${PKGVERSION}/html/doc-index.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/blaze-builder-${PKGVERSION}/html/haddock-bundle.min.js
