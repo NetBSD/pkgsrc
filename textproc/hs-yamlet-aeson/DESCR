@@ -1,0 +1,7 @@
+Instances of FromYaml and ToYaml of yamlet
+(https://hackage.haskell.org/package/yamlet) for the types that have
+FromJSON and ToJSON instances of aeson
+(https://hackage.haskell.org/package/aeson), e.g. in a program that moves
+from the yaml package to yamlet. Errors point to the node of the input that
+caused them, and the encoder keeps the order of the fields of a type whose
+instance defines toEncoding.

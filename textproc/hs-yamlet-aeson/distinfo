@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/31 08:48:32 pho Exp $
+
+BLAKE2s (yamlet-aeson-1.0.0.1.tar.gz) = 18c91ed2147a7861d4c536043f55c7105c1d3ef8be8ce9eb9424a8b9d60f0561
+SHA512 (yamlet-aeson-1.0.0.1.tar.gz) = b593a6ac6cda63b3a7a7164534d94e4419b9e3a114e14805fe5e52e2286d2d9129eb7ba15ec2b3319f6868c5a095d800925414437f8ddd3ffb5f849f8327455d
+Size (yamlet-aeson-1.0.0.1.tar.gz) = 15892 bytes
