@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.58 2025/08/23 15:07:54 wiz Exp $
+@comment $NetBSD: PLIST,v 1.59 2026/12/31 16:43:40 wiz Exp $
 bin/ocaml
 bin/ocamlc
 bin/ocamlc.byte
@@ -1559,7 +1559,6 @@ lib/ocaml/int64.ml
 lib/ocaml/int64.mli
 lib/ocaml/lazy.ml
 lib/ocaml/lazy.mli
-lib/ocaml/ld.conf
 lib/ocaml/lexing.ml
 lib/ocaml/lexing.mli
 ${PLIST.ocaml-opt}lib/ocaml/libasmrun.a
@@ -2419,3 +2418,4 @@ share/doc/ocaml/Changes
 share/doc/ocaml/LICENSE
 share/doc/ocaml/README.adoc
 share/doc/ocaml/README.win32.adoc
+share/examples/ocaml/ld.conf
