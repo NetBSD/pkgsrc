@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/04/28 17:36:57 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 19:40:23 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/GenericLens/Internal.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/GenericLens/Internal.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/GenericLens/Internal.p_hi
@@ -77,6 +77,7 @@ ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/generic-lens-core-${PKGVERSION}/${HS_VERSION}/package-description
 lib/generic-lens-core-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/generic-lens-core-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/generic-lens-core-${PKGVERSION}/html/ChangeLog.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/generic-lens-core-${PKGVERSION}/html/Data-GenericLens-Internal.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/generic-lens-core-${PKGVERSION}/html/Data-Generics-Internal-Errors.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/generic-lens-core-${PKGVERSION}/html/Data-Generics-Internal-Families-Changing.html

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2022/02/24 00:58:27 pho Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 19:40:23 pho Exp $
 
-BLAKE2s (generic-lens-core-2.2.1.0.tar.gz) = 40e26070ec1cc8bedf05926fa69e4ae28e1e5d524e2bd5878ca8536d5bcf7cdd
-SHA512 (generic-lens-core-2.2.1.0.tar.gz) = 89253d14b90150fb227788ef586eecc44af5c554fb3a8b27424a6a6f9681f7c014cb36e52e1a3f1d6c64027089729d4696c140c0c31f831ff0906dce7a3d1d82
-Size (generic-lens-core-2.2.1.0.tar.gz) = 21436 bytes
+BLAKE2s (generic-lens-core-2.3.0.0.tar.gz) = c4e6ad798e29e923557b21b506f5f69748befcd5723ee8ed8511c8ccbbdd4338
+SHA512 (generic-lens-core-2.3.0.0.tar.gz) = 40c21410f8fc8c9a6a01e2acc8583f3f8eb8ebd4b1c727e903e7595539d8549186d56a0d2a18a0a9a8c287b367b87ef1c95c601257d7acfe5476657ac35d68d4
+Size (generic-lens-core-2.3.0.0.tar.gz) = 21457 bytes
