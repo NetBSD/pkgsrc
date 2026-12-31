@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/04/29 12:20:29 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 00:20:59 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate.hi
@@ -6,6 +6,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/CanonicalCombiningClass.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/CanonicalCombiningClass.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/CanonicalCombiningClass.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/CodePointSet.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/CodePointSet.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/CodePointSet.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Collation.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Collation.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Collation.p_hi
@@ -18,6 +21,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Lang.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Normalize.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Normalize.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Normalize.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Serialize.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Serialize.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/Serialize.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/TH.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/TH.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Collate/TH.p_hi

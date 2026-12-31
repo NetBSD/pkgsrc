@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2024/04/29 12:20:29 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 00:20:59 pho Exp $
 
-BLAKE2s (unicode-collation-0.1.3.6.tar.gz) = 012b87743d3c26e310ce974702c3ba8af8f348a4ffb95ee4bb829aaf190db84c
-SHA512 (unicode-collation-0.1.3.6.tar.gz) = c2de924e201750766b2c86317534f56e79e22c92ee29405db6b2e3dad44dd68bf2869efb33e8525351696b57fbc37eea2ee76560ac0605b2ef29a90739e5226e
-Size (unicode-collation-0.1.3.6.tar.gz) = 2056131 bytes
+BLAKE2s (unicode-collation-0.1.5.tar.gz) = 204339f327c4768f6412d4d23211ebd912f5609e7178b263ea551b2b108a843c
+SHA512 (unicode-collation-0.1.5.tar.gz) = 4cc2c43dee6d4eace6c8da770574d637c2ab30462a80d9d50d8f72a5fc874e9a3ea86ac37e9769322cee0b91b217a9f4d434ec3a108a8fdc5ceb5f7310e4431f
+Size (unicode-collation-0.1.5.tar.gz) = 2178823 bytes
