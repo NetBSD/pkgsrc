@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2025/10/19 11:56:55 leot Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/31 08:21:22 ryoon Exp $
 bin/firefox140
 lib/firefox140/application.ini
 lib/firefox140/browser/chrome/icons/default/default128.png
@@ -15,6 +15,7 @@ lib/firefox140/fonts/TwemojiMozilla.ttf
 lib/firefox140/glxtest
 lib/firefox140/gmp-clearkey/0.1/libclearkey.so
 lib/firefox140/gmp-clearkey/0.1/manifest.json
+lib/firefox140/libfreebl3.so
 lib/firefox140/libgkcodecs.so
 lib/firefox140/liblgpllibs.so
 ${PLIST.ffvpx}lib/firefox140/libmozavcodec.so
@@ -22,6 +23,11 @@ ${PLIST.ffvpx}lib/firefox140/libmozavutil.so
 lib/firefox140/libmozgtk.so
 lib/firefox140/libmozsqlite3.so
 ${PLIST.wayland}lib/firefox140/libmozwayland.so
+lib/firefox140/libnss3.so
+lib/firefox140/libnssutil3.so
+lib/firefox140/libsmime3.so
+lib/firefox140/libsoftokn3.so
+lib/firefox140/libssl3.so
 lib/firefox140/libxul.so
 lib/firefox140/omni.ja
 lib/firefox140/pingsender

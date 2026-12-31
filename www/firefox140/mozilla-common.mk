@@ -1,4 +1,4 @@
-# $NetBSD: mozilla-common.mk,v 1.3 2026/11/25 14:42:19 wiz Exp $
+# $NetBSD: mozilla-common.mk,v 1.4 2026/12/31 08:21:22 ryoon Exp $
 #
 # common Makefile fragment for mozilla packages based on gecko 2.0.
 #
@@ -108,7 +108,7 @@ CONFIGURE_ARGS+=	--with-system-libvpx
 CONFIGURE_ARGS+=	--enable-system-ffi
 CONFIGURE_ARGS+=	--with-system-icu
 CONFIGURE_ARGS+=	--with-intl-api
-CONFIGURE_ARGS+=	--with-system-nss
+CONFIGURE_ARGS+=	--without-system-nss
 CONFIGURE_ARGS+=	--with-system-nspr
 #CONFIGURE_ARGS+=	--with-system-jpeg
 CONFIGURE_ARGS+=	--with-system-zlib
@@ -261,8 +261,8 @@ BUILDLINK_API_DEPENDS.nspr+=	nspr>=4.34
 BUILDLINK_API_DEPENDS.icu+=	icu>=76.1
 .include "../../textproc/icu/buildlink3.mk"
 # See build/moz.configure/nss.configure
-BUILDLINK_API_DEPENDS.nss+=	nss>=3.109
-.include "../../devel/nss/buildlink3.mk"
+#BUILDLINK_API_DEPENDS.nss+=	nss>=3.109
+#.include "../../devel/nss/buildlink3.mk"
 .include "../../devel/zlib/buildlink3.mk"
 #.include "../../mk/jpeg.buildlink3.mk"
 .include "../../mk/mesa.buildlink3.mk"
