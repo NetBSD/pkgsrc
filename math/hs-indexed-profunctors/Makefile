@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/11/13 14:39:34 pho Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/31 19:38:36 pho Exp $
 
-DISTNAME=	indexed-profunctors-0.1.1.1
-PKGREVISION=	6
+DISTNAME=	indexed-profunctors-0.1.2.0
 CATEGORIES=	math
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
