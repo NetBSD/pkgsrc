@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9763 2026/12/31 19:02:42 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9764 2026/12/31 19:11:13 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14445,3 +14445,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated sysutils/hs-co-log-core to 0.3.2.7 [pho 2026-12-31]
 	Updated sysutils/hs-filelock to 0.1.1.9 [pho 2026-12-31]
 	Updated devel/hs-hie-bios to 0.22.0 [pho 2026-12-31]
+	Added devel/hs-cabal-hooks version 3.16 [pho 2026-12-31]
