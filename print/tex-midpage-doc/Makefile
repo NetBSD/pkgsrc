@@ -1,13 +1,13 @@
-# $NetBSD: Makefile,v 1.3 2019/12/06 20:22:01 markd Exp $
-# TeX Live Revision 17484
+# $NetBSD: Makefile,v 1.4 2026/12/31 03:53:40 markd Exp $
 
 DISTNAME=	midpage.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.1a
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.1b
+TEXLIVE_REV=	81146
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/midpage
 COMMENT=	Documentation for tex-midpage
 LICENSE=	lppl-1.3c
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"

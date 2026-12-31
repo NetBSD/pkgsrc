@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:04 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 03:53:40 markd Exp $
 
-BLAKE2s (tex-midpage-1.1a/midpage.tar.xz) = 4c0f630ea543d69cc5c5a66bb81132be3f620853c5c720b3b6493eace7d806ff
-SHA512 (tex-midpage-1.1a/midpage.tar.xz) = 506801eb9081d949f441db88bce0f07281412f2b098611e15e0952747f08db44f6f8198681bb7bf281520e2919ab204778866d4e44c01d64ff947c49f0d28a08
-Size (tex-midpage-1.1a/midpage.tar.xz) = 780 bytes
+BLAKE2s (midpage.r81146.tar.xz) = 80b3d0a16d2cedfd165d5b1ef67cc5a0802615b40b2bb57472800bf0fa0456cb
+SHA512 (midpage.r81146.tar.xz) = 56fef6c4e003a0e751b990412c75e5add37ec234e9014538ded4804899d122e4f48c0ab1db1a8db6a9a3e7531543a9fc36d3f969f906e19b071771ac16ca7a4d
+Size (midpage.r81146.tar.xz) = 836 bytes
