@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28702 2026/12/31 16:08:12 ktnb Exp $
+$NetBSD: TODO,v 1.28703 2026/12/31 23:25:23 kim Exp $
 
 Suggested new packages
 ======================
@@ -1002,7 +1002,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o ocaml-parsexp-0.14.0
 	o ocaml-resource-pooling-1.2
 	o ocaml-zip-110
-	o ocrad-0.25
 	o odbc-postgresql-9.06.0500
 	o ogre-2.3
 	o olvwm-4.5
