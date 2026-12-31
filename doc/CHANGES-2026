@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9673 2026/12/31 08:48:41 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9674 2026/12/31 08:59:17 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14350,3 +14350,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/hs-http-client-tls to 0.4.0 [pho 2026-12-31]
 	Updated devel/p5-OSSP-uuid to 1.6.2nb1 [wiz 2026-12-31]
 	Added textproc/hs-yamlet-aeson version 1.0.0.1 [pho 2026-12-31]
+	Added textproc/hs-asciidoc version 0.1.1.1 [pho 2026-12-31]
