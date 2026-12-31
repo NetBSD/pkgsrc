@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9773 2026/12/31 19:30:37 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9774 2026/12/31 19:33:00 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14455,3 +14455,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-stm-hamt to 1.2.2.1 [pho 2026-12-31]
 	Updated devel/hs-stm-containers to 1.2.2 [pho 2026-12-31]
 	Updated www/hs-js-jquery to 3.7.1 [pho 2026-12-31]
+	Updated devel/hs-hls-graph to 2.15.0.0 [pho 2026-12-31]
