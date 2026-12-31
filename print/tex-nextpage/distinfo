@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:14:10 nia Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 04:40:26 markd Exp $
 
-BLAKE2s (tex-nextpage-15878/nextpage.tar.xz) = 52cf9dfbcac081ebe543e647e3238ed815ba9d3816c04b9c73a2e022c30bbe82
-SHA512 (tex-nextpage-15878/nextpage.tar.xz) = 6c7ca097b110ba2e8e15fd3eb2b7bc8e46ca9071bde04f4a24ef084130471ca39239eb09fdaa735d696daa5b2d6474aca58c47e21ea89442a0b4f338825dcf8f
-Size (tex-nextpage-15878/nextpage.tar.xz) = 1160 bytes
+BLAKE2s (nextpage.r81085.tar.xz) = 503370c67e8f534ca5b6aab79b56c5f57404020423fbe85d5dd6fcd9f3104f45
+SHA512 (nextpage.r81085.tar.xz) = eaf5da61b9a131acb9c7d9e8c6a6feb111a821ce0620ca04960d9d448de95587f36d3167bfd7d5fd3ade044de76e3985e34afad17d929679d46dc7a502bf993f
+Size (nextpage.r81085.tar.xz) = 1284 bytes
