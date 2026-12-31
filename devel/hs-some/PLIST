@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/04/29 07:58:57 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 11:42:52 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/EqP.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/EqP.hi
@@ -35,6 +35,7 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
 lib/some-${PKGVERSION}/${HS_VERSION}/package-description
 lib/some-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/some-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/some-${PKGVERSION}/html/ChangeLog.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/some-${PKGVERSION}/html/Data-EqP.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/some-${PKGVERSION}/html/Data-GADT-Compare.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/some-${PKGVERSION}/html/Data-GADT-DeepSeq.html
