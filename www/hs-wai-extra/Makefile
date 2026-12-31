@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/11/13 14:40:06 pho Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/31 13:11:43 pho Exp $
 
-DISTNAME=	wai-extra-3.1.17
-PKGREVISION=	4
+DISTNAME=	wai-extra-3.1.18
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
