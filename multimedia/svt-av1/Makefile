@@ -1,19 +1,16 @@
-# $NetBSD: Makefile,v 1.13 2026/08/12 03:41:38 ryoon Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/31 14:02:05 ryoon Exp $
 
-DISTNAME=	svt-av1-4.2.0
+DISTNAME=	SVT-AV1-4.3.1
+PKGNAME=	${DISTNAME:tl}
 CATEGORIES=	multimedia
-MASTER_SITES=	${MASTER_SITE_GITLAB:=AOMediaCodec/}
-EXTRACT_SUFX=	.tar.bz2
+MASTER_SITES=	${MASTER_SITE_GITHUB:=AOMediaCodec/}
+GITHUB_PROJECT=	SVT-AV1
+GITHUB_TAG=	v${PKGVERSION_NOREV}
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
-HOMEPAGE=	https://gitlab.com/AOMediaCodec/SVT-AV1
+HOMEPAGE=	https://github.com/AOMediaCodec/SVT-AV1
 COMMENT=	Scalable Video Technology for AV1 (SVT-AV1 Encoder and Decoder)
 LICENSE=	modified-bsd
-
-GITLAB_PROJECT=	SVT-AV1
-GITLAB_TAG=	v${PKGVERSION_NOREV}
-
-WRKSRC=		${WRKDIR}/${GITLAB_PROJECT}-${GITLAB_TAG}
 
 USE_LANGUAGES=	c c++
 

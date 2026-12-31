@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.12 2026/08/12 03:41:38 ryoon Exp $
+$NetBSD: distinfo,v 1.13 2026/12/31 14:02:05 ryoon Exp $
 
-BLAKE2s (svt-av1-4.2.0.tar.bz2) = 722cbb469bc7fadcfa3c5de8cef4604718d1345bc5375c35d312310b881e26e5
-SHA512 (svt-av1-4.2.0.tar.bz2) = d3141f8e1037b6294bbd62c91f67428a31504c85055cf4a308627382c00f2da99c7417915349d9fb7a05d65d046877e2cf963fa30a8f5de114059b57555344ab
-Size (svt-av1-4.2.0.tar.bz2) = 10334915 bytes
+BLAKE2s (SVT-AV1-4.3.1.tar.gz) = 388913199a8b856b729523e0cd2737acbb215614a040c642ca5c4a7b2e6d5a60
+SHA512 (SVT-AV1-4.3.1.tar.gz) = 1d131943fef2bea9bb7a193aae8d10e5225cb8df36a880633226105f88ef735a48c29a0d78d578933b9f0bca2f41a16023ce71adf46c4f0e587f7123d60f074a
+Size (SVT-AV1-4.3.1.tar.gz) = 11287168 bytes
 SHA1 (patch-CMakeLists.txt) = 64ca8305479d09a9d9a635aca4b06f5466fca9aa
 SHA1 (patch-Source_App_app__config.c) = ed79ce4257f2b0c9a0645fdf8021a2470ec8da81
 SHA1 (patch-Source_App_app__config.h) = 1891ccd5e333cf6fd64877292ec443896b8017fe
