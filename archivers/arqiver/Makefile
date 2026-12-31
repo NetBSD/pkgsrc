@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.55 2026/12/18 13:30:29 wiz Exp $
+# $NetBSD: Makefile,v 1.56 2026/12/31 10:42:53 drixter Exp $
 
 DISTNAME=	Arqiver-1.0.2
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	7
+PKGREVISION=	8
 CATEGORIES=	archivers
 MASTER_SITES=	${MASTER_SITE_GITHUB:=tsujan/}
 GITHUB_TAG=	V${PKGVERSION_NOREV}
@@ -14,7 +14,7 @@ LICENSE=	gnu-gpl-v3
 
 WRKSRC=		${WRKDIR}/${DISTNAME}
 USE_LANGUAGES=	c c++
-USE_TOOLS+=	pkg-config bsdtar:run gzip:run 7za:run
+USE_TOOLS+=	pkg-config bsdtar:run gzip:run 7zz:run
 
 CMAKE_CONFIGURE_ARGS+=	-DCMAKE_INSTALL_PREFIX=${PREFIX}
 
@@ -25,7 +25,7 @@ SUBST_FILES.prefix=	backends.cpp
 SUBST_SED.prefix=	-e 's,"tar","${TOOLS_PATH.bsdtar}",g'
 SUBST_SED.prefix+=	-e 's,"bsdtar","${TOOLS_PATH.bsdtar}",g'
 SUBST_SED.prefix+=	-e 's,"gzip","${TOOLS_PATH.gzip}",g'
-SUBST_SED.prefix+=	-e 's,"7z","${TOOLS_PATH.7za}",g'
+SUBST_SED.prefix+=	-e 's,"7z","${TOOLS_PATH.7zz}",g'
 # (Can't include closing double-quotes below, as there are varying
 # character sequences following the command references.)
 SUBST_SED.prefix+=	-e 's,"xdg-open,"${PREFIX}/bin/xdg-open,g'
