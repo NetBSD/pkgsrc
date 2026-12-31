@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9662 2026/12/31 08:21:35 ryoon Exp $
+$NetBSD: CHANGES-2026,v 1.9663 2026/12/31 08:23:16 ryoon Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14339,3 +14339,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added textproc/hs-yamlet version 1.0.0.2 [pho 2026-12-31]
 	Updated www/firefox52 to 52.9.0nb89 [ryoon 2026-12-31]
 	Updated www/firefox140 to 140.17.0nb6 [ryoon 2026-12-31]
+	Updated www/firefox153 to 153.9.0nb3 [ryoon 2026-12-31]
