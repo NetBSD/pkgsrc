@@ -1,7 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2026/12/30 08:20:19 cp Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/31 08:44:56 wiz Exp $
 
 DISTNAME=		uuid-1.6.2
 PKGNAME=		p5-OSSP-${DISTNAME}
+PKGREVISION=		1
 CATEGORIES=		devel perl5
 MASTER_SITES=		ftp://ftp.ossp.org/pkg/lib/uuid/
 
