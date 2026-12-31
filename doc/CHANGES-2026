@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9761 2026/12/31 18:54:37 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9762 2026/12/31 18:59:51 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14443,3 +14443,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-fingertree to 0.1.6.3 [pho 2026-12-31]
 	Updated devel/hs-ghc-trace-events to 0.1.2.10 [pho 2026-12-31]
 	Updated sysutils/hs-co-log-core to 0.3.2.7 [pho 2026-12-31]
+	Updated sysutils/hs-filelock to 0.1.1.9 [pho 2026-12-31]
