@@ -1,12 +1,13 @@
-# $NetBSD: Makefile,v 1.2 2019/12/06 20:21:35 markd Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/31 01:37:04 markd Exp $
 
 DISTNAME=	hyphenat.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.3c
-TEXLIVE_REV=	15878
+PKGNAME=	tex-${DISTNAME:S/./-/}-2.3d
+TEXLIVE_REV=	81065
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/hyphenat
 COMMENT=	Documentation for tex-hyphenat
+LICENSE=	lppl-1.3c
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"

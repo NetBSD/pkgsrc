@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:41 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 01:37:03 markd Exp $
 
-BLAKE2s (tex-hyphenat-15878/hyphenat.tar.xz) = 154b37c01450abf696e9444040a1e4e172a8ae4afb314fef401ed5250ac7bdb8
-SHA512 (tex-hyphenat-15878/hyphenat.tar.xz) = 288154201bde62635b624ff2bd723f1fab3d47bfd7eeb70f77bc04b76bb2fd66f15b2c453f117dd8eac87bd26f6cdca05e6c329cedb7fe0a1061ea85190d4e46
-Size (tex-hyphenat-15878/hyphenat.tar.xz) = 1688 bytes
+BLAKE2s (hyphenat.r81065.tar.xz) = f010ba879b77fe27b953d990b1b0a5c2dd958f9d8ed9e9f6ad6e52b801ef0e86
+SHA512 (hyphenat.r81065.tar.xz) = abde4cdf01c9753485d6fdca254885fe0dbd6dc827ed67404f5911ef440eca0c01d9ab299a2f962ccaa6e8f3d7d15be525f4387d7208214a438d377a6d745d9e
+Size (hyphenat.r81065.tar.xz) = 1716 bytes
