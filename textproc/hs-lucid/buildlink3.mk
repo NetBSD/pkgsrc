@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/11/13 14:39:53 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/31 19:14:27 pho Exp $
 
 BUILDLINK_TREE+=	hs-lucid
 
 .if !defined(HS_LUCID_BUILDLINK3_MK)
 HS_LUCID_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-lucid+=	hs-lucid>=2.11.20230408
-BUILDLINK_ABI_DEPENDS.hs-lucid+=	hs-lucid>=2.11.20230408nb6
+BUILDLINK_API_DEPENDS.hs-lucid+=	hs-lucid>=2.11.20260427
+BUILDLINK_ABI_DEPENDS.hs-lucid+=	hs-lucid>=2.11.20260427
 BUILDLINK_PKGSRCDIR.hs-lucid?=		../../textproc/hs-lucid
 
 .include "../../devel/hs-blaze-builder/buildlink3.mk"
