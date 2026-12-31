@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.14 2026/03/31 08:01:43 markd Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/31 23:16:08 markd Exp $
 
 DISTNAME=	pgfplots
-PKGNAME=	tex-${DISTNAME}-1.18.2
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME}-1.18.3
+TEXLIVE_REV=	80105
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/pgfplots

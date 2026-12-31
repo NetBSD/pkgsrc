@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/03/31 08:01:43 markd Exp $
+$NetBSD: distinfo,v 1.15 2026/12/31 23:16:08 markd Exp $
 
-BLAKE2s (pgfplots.doc.r77682.tar.xz) = 8dd5dccc0b26c2dff224b0958d7faeab6fee9c9a32b45130773097ac444d2b42
-SHA512 (pgfplots.doc.r77682.tar.xz) = 2d3bade56efbb7d00350e070e20bcd7d34230fbaa9eafe7d40087988c3f0ed11b227ce9b980a4edf3076aab63fc02454b70cb2df4f40569abb68ecd41ac79537
-Size (pgfplots.doc.r77682.tar.xz) = 12997780 bytes
+BLAKE2s (pgfplots.doc.r80105.tar.xz) = 1be76b63755e61c1466f1c176de21c2c7b82cf30c930223c235889f918eac11d
+SHA512 (pgfplots.doc.r80105.tar.xz) = ed7c711d5bb811767c9dedf2ad6d54cd31765786c6f34c223740f42d986047866c53b4db6ddd56800420a01416f20a20d908167eaf3651ed7703fe2eadbd70c0
+Size (pgfplots.doc.r80105.tar.xz) = 13045700 bytes
