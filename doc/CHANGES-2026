@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9649 2026/12/31 05:44:33 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9650 2026/12/31 06:36:31 kim Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14326,3 +14326,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated fonts/tex-newtxtt-doc to 1.062 [markd 2026-12-31]
 	Updated print/tex-nextpage to 1.1b [markd 2026-12-31]
 	Updated textproc/hs-typst-symbols to 0.3 [pho 2026-12-31]
+	Updated net/gh to 2.108.0 [kim 2026-12-31]
