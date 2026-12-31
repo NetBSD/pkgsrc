@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9687 2026/12/31 10:44:28 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9688 2026/12/31 10:50:28 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14368,3 +14368,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated archivers/bkcrack to 1.8.3 [adam 2026-12-31]
 	Updated security/pcsc-lite to 2.5.6 [adam 2026-12-31]
 	Updated lang/hs-hslua-classes to 2.3.2 [pho 2026-12-31]
+	Updated lang/hs-hslua to 2.5.0 [pho 2026-12-31]
