@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9770 2026/12/31 19:24:53 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9771 2026/12/31 19:27:08 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14452,3 +14452,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-hiedb to 0.8.0.0 [pho 2026-12-31]
 	Updated devel/hs-deferred-folds to 0.9.18.10 [pho 2026-12-31]
 	Updated devel/hs-primitive-extras to 0.10.2.2 [pho 2026-12-31]
+	Updated devel/hs-stm-hamt to 1.2.2.1 [pho 2026-12-31]
