@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/12/11 12:49:11 adam Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 10:15:14 adam Exp $
 
-DISTNAME=	configupdater-4.2
+DISTNAME=	configupdater-4.3
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=c/configupdater/}
