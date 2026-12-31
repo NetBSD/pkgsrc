@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.11 2026/03/30 08:01:54 markd Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/31 03:04:37 markd Exp $
 
 DISTNAME=	marginnote.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.4d
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.5
+TEXLIVE_REV=	79461
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/marginnote

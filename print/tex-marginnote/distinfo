@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2026/03/30 08:01:54 markd Exp $
+$NetBSD: distinfo,v 1.11 2026/12/31 03:04:37 markd Exp $
 
-BLAKE2s (marginnote.r77682.tar.xz) = 23bb4fb6e04215a92cae58a3607bd9460fa3d5b42c0622f6efbed2f2add29ca1
-SHA512 (marginnote.r77682.tar.xz) = 445c3414a3e8072b46b7838b7e52367647507191968dca399e9315eb445888563d0033ad394ab9a65fd138a7ac0ac602700dea25645026fe8e7716dcdc4ced03
-Size (marginnote.r77682.tar.xz) = 3352 bytes
+BLAKE2s (marginnote.r79461.tar.xz) = 0ea0b0e2acebe6ad2cb952abab0e0e50939c216976b86eb7e9bf6e72e123eae5
+SHA512 (marginnote.r79461.tar.xz) = 04d413b34527ac5a50029891eff1684712108eef7f896c8f10c72addacfcc2930f7995c71fff26eec3671d6cd90182ca5c2af34ac73ac7e622c907ba280dd178
+Size (marginnote.r79461.tar.xz) = 3412 bytes
