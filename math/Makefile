@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.657 2026/12/28 21:18:04 alnsn Exp $
+# $NetBSD: Makefile,v 1.658 2026/12/31 08:24:24 pho Exp $
 
 COMMENT=	Mathematics
 
@@ -258,6 +258,7 @@ SUBDIR+=	hs-contravariant
 SUBDIR+=	hs-dense-linear-algebra
 SUBDIR+=	hs-digits
 SUBDIR+=	hs-distributive
+SUBDIR+=	hs-erf
 SUBDIR+=	hs-free
 SUBDIR+=	hs-ieee754
 SUBDIR+=	hs-indexed-profunctors
