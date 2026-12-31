@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2023/10/31 16:44:49 pho Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 14:05:15 pho Exp $
 
-BLAKE2s (resource-pool-0.4.0.0.tar.gz) = 8ce6ae96e47755f369610e23c6877febc572a7bfa2741973e3e16c78d8460242
-SHA512 (resource-pool-0.4.0.0.tar.gz) = 714db44aa41efbe684b589d20242a8fb3ad6112287fa797954e69c19432c83a2bc0c37bbcd9674ad2980a45ce6f38acea5393753caa05de609ac958e53057b92
-Size (resource-pool-0.4.0.0.tar.gz) = 8128 bytes
+BLAKE2s (resource-pool-0.5.1.0.tar.gz) = 02527dfac7f6d98e7478c42ac7002f208ac27a796b6e691c74c3e56cc371fc4b
+SHA512 (resource-pool-0.5.1.0.tar.gz) = 42fe35f3ba2a6b92fcfcbf3e897c6628723316d4c746b33e008dd1b84e828844418316115863e2d3fe80939f0cb03cafb5c202b5907566c990f4f58c34b91fcd
+Size (resource-pool-0.5.1.0.tar.gz) = 13155 bytes

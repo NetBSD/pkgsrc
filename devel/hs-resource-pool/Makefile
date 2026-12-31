@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/11/13 14:39:14 pho Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/31 14:05:15 pho Exp $
 
-DISTNAME=	resource-pool-0.4.0.0
-PKGREVISION=	6
+DISTNAME=	resource-pool-0.5.1.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
