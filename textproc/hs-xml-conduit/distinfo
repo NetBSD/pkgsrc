@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/01/30 11:53:08 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 00:52:29 pho Exp $
 
-BLAKE2s (xml-conduit-1.10.0.0.tar.gz) = af5817fdead927981d6e420fefc0499dbfb3f7b27acf18759829e16377bfae8e
-SHA512 (xml-conduit-1.10.0.0.tar.gz) = 54334935370d8c220b4f21547d6d80672c1e634ff1cf5445b4434758792bc10904d6dee8949c4a77b81c02223415e065dbe2fc9f18cc4b0c5112125fefe8a37c
-Size (xml-conduit-1.10.0.0.tar.gz) = 44893 bytes
+BLAKE2s (xml-conduit-1.10.1.0.tar.gz) = a53aa409f0bab70ea5b83b0eca8ba439315f9b39dc8b05d7b2da57d80f5c55e4
+SHA512 (xml-conduit-1.10.1.0.tar.gz) = 191744fd9d3b8774b6e38c59d392644f7c4a67c3debf820078456ef29657041183ce69b61499bed625d711fc52c5e55198a474a646795b310145c38f49be8bfc
+Size (xml-conduit-1.10.1.0.tar.gz) = 46026 bytes

@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.18 2026/11/13 14:39:59 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.19 2026/12/31 00:52:29 pho Exp $
 
 BUILDLINK_TREE+=	hs-xml-conduit
 
 .if !defined(HS_XML_CONDUIT_BUILDLINK3_MK)
 HS_XML_CONDUIT_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-xml-conduit+=	hs-xml-conduit>=1.10.0
-BUILDLINK_ABI_DEPENDS.hs-xml-conduit+=	hs-xml-conduit>=1.10.0.0nb4
+BUILDLINK_API_DEPENDS.hs-xml-conduit+=	hs-xml-conduit>=1.10.1
+BUILDLINK_ABI_DEPENDS.hs-xml-conduit+=	hs-xml-conduit>=1.10.1.0
 BUILDLINK_PKGSRCDIR.hs-xml-conduit?=	../../textproc/hs-xml-conduit
 
 .include "../../devel/hs-conduit/buildlink3.mk"
