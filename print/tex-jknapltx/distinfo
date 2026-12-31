@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:46 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 01:46:55 markd Exp $
 
-BLAKE2s (tex-jknapltx-19440/jknapltx.tar.xz) = 5306082105878b21edc6d1ef16ddd6ed7e156d3746106a393dd2b7e022e7bc75
-SHA512 (tex-jknapltx-19440/jknapltx.tar.xz) = 779e3e424225ac575784481539112df491d49f8de22d0d0f3a158c4f17cf20a7d0dbf5c03d56469fd35acd88353d5bccc1b853ae0d45e21189fd92849d159aea
-Size (tex-jknapltx-19440/jknapltx.tar.xz) = 9084 bytes
+BLAKE2s (jknapltx.r79739.tar.xz) = 08ab0401584c6d14d57d5fecbf6bbc8469ed7515157732c5b5a4174505335ecf
+SHA512 (jknapltx.r79739.tar.xz) = 6824a9e9ced3e3c1039df6402349668e29910c1e4b94075c0328c8dfc6cedec0b046cd9f9603c98efdc6676383328dd6de16de1f220c31d1427ac2eaf4f267bd
+Size (jknapltx.r79739.tar.xz) = 9080 bytes
