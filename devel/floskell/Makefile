@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.18 2026/11/13 14:38:44 pho Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/31 17:00:22 pho Exp $
 
 DISTNAME=	floskell-0.11.1
 PKGNAME=	${DISTNAME}
@@ -9,10 +9,15 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Flexible Haskell source code pretty printer
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base	\
-	data-default	\
-	ghc-prim
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	aeson \
+	ansi-wl-pprint \
+	base \
+	containers \
+	data-default \
+	ghc-prim \
+	haskell-src-exts \
+	optparse-applicative
 
 # lib:floskell
 .include "../../converters/hs-aeson/buildlink3.mk"
