@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9717 2026/12/31 12:36:31 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9718 2026/12/31 12:37:46 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14398,3 +14398,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated time/hs-time-manager to 0.5.4 [pho 2026-12-31]
 	Updated textproc/git-delta to 0.26.3 [wiz 2026-12-31]
 	Updated devel/hs-psqueues to 0.2.8.3 [pho 2026-12-31]
+	Updated net/hs-network-control to 0.2.0 [pho 2026-12-31]
