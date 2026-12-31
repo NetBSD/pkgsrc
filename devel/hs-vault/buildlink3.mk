@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.25 2026/11/13 14:39:25 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.26 2026/12/31 11:48:13 pho Exp $
 
 BUILDLINK_TREE+=	hs-vault
 
 .if !defined(HS_VAULT_BUILDLINK3_MK)
 HS_VAULT_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-vault+=	hs-vault>=0.3.1
-BUILDLINK_ABI_DEPENDS.hs-vault+=	hs-vault>=0.3.1.5nb12
+BUILDLINK_API_DEPENDS.hs-vault+=	hs-vault>=0.3.2
+BUILDLINK_ABI_DEPENDS.hs-vault+=	hs-vault>=0.3.2.0
 BUILDLINK_PKGSRCDIR.hs-vault?=		../../devel/hs-vault
 
 .include "../../devel/hs-hashable/buildlink3.mk"

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2023/01/25 18:56:05 pho Exp $
+$NetBSD: distinfo,v 1.9 2026/12/31 11:48:13 pho Exp $
 
-BLAKE2s (vault-0.3.1.5.tar.gz) = c75c69ddb81f75469da5a69e9dec707c65834bfc82f0ecd12a833060a6ece748
-SHA512 (vault-0.3.1.5.tar.gz) = f268d192f53594d5be39db807982073591e9bb830411813d6904e5ad1bf10d16eb5f89d9a39b764f92e6e196aeaabeac1b75cd07a70c59a42ce842835758e409
-Size (vault-0.3.1.5.tar.gz) = 5431 bytes
+BLAKE2s (vault-0.3.2.0.tar.gz) = 93e2bbcedb4321fae51d0ecf24301c2f0e34554d0d598b22b341ebda355c4233
+SHA512 (vault-0.3.2.0.tar.gz) = b7524210866560a4c83155d07b2fcb2f3e2b1c54bc22d9d12df56ea83032575770a871995f9b46b08e62704f36171cb3252a5371496dce72ce95a9ce3530c752
+Size (vault-0.3.2.0.tar.gz) = 7547 bytes
