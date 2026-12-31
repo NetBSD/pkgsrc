@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.3 2025/01/31 00:02:07 pho Exp $
+$NetBSD: distinfo,v 1.4 2026/12/31 15:57:30 pho Exp $
 
-BLAKE2s (persistent-2.14.6.3.tar.gz) = 573943708cf4b55416321c1249448c8a10859309a85f28d05c67a18d72571016
-SHA512 (persistent-2.14.6.3.tar.gz) = d9e5babde740101f24da3a5f34db5de46398c399ab87114995f0361072e53cfef3a9cb18cada55e189877dbaa549675e32fb095836c2ba924a41c01cc2edee80
-Size (persistent-2.14.6.3.tar.gz) = 176943 bytes
+BLAKE2s (persistent-2.18.1.1.tar.gz) = 8c88b6640b5dd2855b3f6e5d24dc7e13b853838ba5db56e43a06ccc8c1e3652a
+SHA512 (persistent-2.18.1.1.tar.gz) = 43b30a57ad447a90e986bcffa5cf5b574dfa4b7d5ccbeba9ce6b8783fd946d35f8f3a7e6116ea202321cf1447377671f0326f31a0a626c2f87ac01e74bc4814f
+Size (persistent-2.18.1.1.tar.gz) = 195312 bytes
+SHA1 (patch-Database_Persist_Quasi_Internal_ModelParser.hs) = 0ce231bff8d8741e3f888e7da0929a0fa81bf1fc

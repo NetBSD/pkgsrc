@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2024/05/03 09:31:00 pho Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/31 15:57:30 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist.hi
@@ -63,6 +63,18 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/Internal.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/Internal.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/Internal.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/Internal/ModelParser.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/Internal/ModelParser.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/Internal/ModelParser.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/Internal/TypeParser.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/Internal/TypeParser.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/Internal/TypeParser.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/PersistSettings.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/PersistSettings.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/PersistSettings.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/PersistSettings/Internal.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/PersistSettings/Internal.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Quasi/PersistSettings/Internal.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql.p_hi
@@ -87,6 +99,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Orphan/PersistU
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Raw.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Raw.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Raw.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Raw/Internal.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Raw/Internal.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Raw/Internal.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Run.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Run.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Sql/Run.p_hi
@@ -132,12 +147,18 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/SqlBackend/Statemen
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/TH.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/TH.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/TH.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/TH/Internal.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/TH/Internal.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/TH/Internal.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Types.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Types.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Types.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Types/Base.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Types/Base.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Types/Base.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Types/SourceSpan.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Types/SourceSpan.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Database/Persist/Types/SourceSpan.p_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
 lib/persistent-${PKGVERSION}/${HS_VERSION}/package-description
@@ -159,9 +180,14 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Pers
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-ImplicitIdDef.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Names.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-PersistValue.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Quasi-Internal-ModelParser.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Quasi-Internal-TypeParser.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Quasi-Internal.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Quasi-PersistSettings-Internal.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Quasi-PersistSettings.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Quasi.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Sql-Migration.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Sql-Raw-Internal.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Sql-Types-Internal.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Sql-Util.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Sql.html
@@ -175,7 +201,9 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Pers
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-SqlBackend-SqlPoolHooks.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-SqlBackend-StatementCache.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-SqlBackend.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-TH-Internal.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-TH.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Types-SourceSpan.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist-Types.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/Database-Persist.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/doc-index-124.html
@@ -203,6 +231,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/doc-index-M.h
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/doc-index-N.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/doc-index-O.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/doc-index-P.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/doc-index-Q.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/doc-index-R.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/doc-index-S.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/persistent-${PKGVERSION}/html/doc-index-T.html
