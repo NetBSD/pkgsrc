@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2026/04/03 00:53:57 markd Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/31 02:14:21 markd Exp $
 
 DISTNAME=	lt3luabridge.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.2.2
-TEXLIVE_REV=	76924
+PKGNAME=	tex-${DISTNAME:S/./-/}-2.2.3
+TEXLIVE_REV=	80381
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/lt3luabridge

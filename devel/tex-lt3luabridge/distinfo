@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/04/03 00:53:57 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 02:14:21 markd Exp $
 
-BLAKE2s (lt3luabridge.r76924.tar.xz) = fd5dba9b4e08859747c7ade4bfd894aed4c9758f9e316271c9540cde589c80a5
-SHA512 (lt3luabridge.r76924.tar.xz) = d3b7c10e0db17f32f9c9120bd39d99ce0c6f1905711244341248c66477a7e48b77f108cd486c686149379d626f40cae7e152c67b140101786f0beebced5281f8
-Size (lt3luabridge.r76924.tar.xz) = 3276 bytes
+BLAKE2s (lt3luabridge.r80381.tar.xz) = 2407af0027c305a97b54f8e7285998b94aa359978bc6911f0cd063493ed10c1b
+SHA512 (lt3luabridge.r80381.tar.xz) = 11b6e9cd22967fcaeb03a6da95a5d516b43bb14292d85540e41f555a281a4f08d9994a84373650f159ea53b1f37d51ca0c09f0667123f6271aa3ed0ffbf95f76
+Size (lt3luabridge.r80381.tar.xz) = 3308 bytes
