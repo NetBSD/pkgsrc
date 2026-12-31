@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2025/05/10 00:44:59 markd Exp $
+$NetBSD: distinfo,v 1.11 2026/12/31 01:49:53 markd Exp $
 
-BLAKE2s (jlreq.doc.r74652.tar.xz) = 71a1e644f3e2b16ba57c98a3225c0817fbce78518fe4ac0690f1e720e182e82b
-SHA512 (jlreq.doc.r74652.tar.xz) = b7cd77493633742dcc5870b44ac4c676f02687414a06dff03947c3d709cfacdcc348e7ed0cbe0e46fd225acc8c2346852206a2e6d1d173814fb0785848417b35
-Size (jlreq.doc.r74652.tar.xz) = 596856 bytes
+BLAKE2s (jlreq.doc.r81673.tar.xz) = 43d6889171fee6c2c5523cfa0e86b059a02633625910d9398df17897c255a152
+SHA512 (jlreq.doc.r81673.tar.xz) = edee887b8cb9b1aa3135e33cf9f58b7916526d21cc3f9e09d33a603f793c5097ecac063db8c2a95dbc9a9332e10587fa4ab3dff5f50fd9d25a83131365680363
+Size (jlreq.doc.r81673.tar.xz) = 603260 bytes
