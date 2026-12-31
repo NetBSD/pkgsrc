@@ -1,0 +1,6 @@
+Core functionality of "text-builder" with guts exposed for efficient custom
+integrations.
+
+Consider this to be what you'll find in the "Internal" modules of packages
+violating PVP. You'll find more on this in a blog post
+(https://nikita-volkov.github.io/internal-convention-is-a-mistake/).
