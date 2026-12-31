@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2025/01/30 23:53:44 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 14:03:13 pho Exp $
 
-BLAKE2s (monad-logger-0.3.41.tar.gz) = 5c9b404b34f648372c8b99a071813a150d6ca345de54510feeca217e92ae584b
-SHA512 (monad-logger-0.3.41.tar.gz) = 76dec822bed68e54d6f54a342761fd7de5fd7233b59a97c771ba40f6d38c311fdfcce3df83ebf05957ea1f5e5b58f147034c0971b709f3a589d28c32ca0f51c3
-Size (monad-logger-0.3.41.tar.gz) = 11954 bytes
+BLAKE2s (monad-logger-0.3.42.tar.gz) = 5204b4737ac1f3ef7b980a124b4baaf116d6eb586b16b29dadc5e68b15f830b5
+SHA512 (monad-logger-0.3.42.tar.gz) = d26478603950dc69e0e0e6776a55cd6a630d5d68acbcda0901583632d1aa1a132bc45a2e9f3766977daa6bee445f2bbd38d9247d20e00b45a7d819385109fb7c
+Size (monad-logger-0.3.42.tar.gz) = 11984 bytes

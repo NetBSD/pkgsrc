@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.16 2026/11/13 14:39:08 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.17 2026/12/31 14:03:13 pho Exp $
 
 BUILDLINK_TREE+=	hs-monad-logger
 
 .if !defined(HS_MONAD_LOGGER_BUILDLINK3_MK)
 HS_MONAD_LOGGER_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-monad-logger+=	hs-monad-logger>=0.3.41
-BUILDLINK_ABI_DEPENDS.hs-monad-logger+=	hs-monad-logger>=0.3.41nb4
+BUILDLINK_API_DEPENDS.hs-monad-logger+=	hs-monad-logger>=0.3.42
+BUILDLINK_ABI_DEPENDS.hs-monad-logger+=	hs-monad-logger>=0.3.42
 BUILDLINK_PKGSRCDIR.hs-monad-logger?=	../../devel/hs-monad-logger
 
 .include "../../devel/hs-conduit/buildlink3.mk"
