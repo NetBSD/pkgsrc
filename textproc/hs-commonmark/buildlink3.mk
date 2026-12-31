@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.19 2026/11/13 14:39:50 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.20 2026/12/31 01:44:01 pho Exp $
 
 BUILDLINK_TREE+=	hs-commonmark
 
 .if !defined(HS_COMMONMARK_BUILDLINK3_MK)
 HS_COMMONMARK_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-commonmark+=	hs-commonmark>=0.2.6
-BUILDLINK_ABI_DEPENDS.hs-commonmark+=	hs-commonmark>=0.2.6.1nb4
+BUILDLINK_API_DEPENDS.hs-commonmark+=	hs-commonmark>=0.4
+BUILDLINK_ABI_DEPENDS.hs-commonmark+=	hs-commonmark>=0.4
 BUILDLINK_PKGSRCDIR.hs-commonmark?=	../../textproc/hs-commonmark
 
 .include "../../textproc/hs-unicode-data/buildlink3.mk"
