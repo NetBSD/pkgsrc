@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9728 2026/12/31 13:49:09 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9729 2026/12/31 13:54:26 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14410,3 +14410,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated converters/hs-pandoc-server to 0.1.5 [pho 2026-12-31]
 	Updated lang/hs-hslua-cli to 1.4.4 [pho 2026-12-31]
 	Updated converters/pandoc-cli to 3.15 [pho 2026-12-31]
+	Updated devel/hs-microlens to 0.5.0.0 [pho 2026-12-31]
