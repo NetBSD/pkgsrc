@@ -1,2 +1,5 @@
-A Haskell wrapper around the Isocline C library which can provide an
-alternative to GNU Readline.
+A Haskell wrapper around the Isocline C library
+(https://github.com/daanx/isocline#readme) which can provide an alternative
+to GNU Readline. (The Isocline library is included whole and there are no
+runtime dependencies). Please see the readme
+(https://github.com/daanx/isocline#readme) on GitHub for more information.

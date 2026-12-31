@@ -1,12 +1,13 @@
-# $NetBSD: Makefile,v 1.8 2026/11/13 14:39:04 pho Exp $
+# $NetBSD: Makefile,v 1.9 2026/12/31 10:58:39 pho Exp $
 
-DISTNAME=	isocline-1.0.9
-PKGREVISION=	6
+DISTNAME=	isocline-1.1.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Portable alternative to GNU Readline
 LICENSE=	mit
+
+HASKELL_DISABLE_EXECUTABLES=	example
 
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"

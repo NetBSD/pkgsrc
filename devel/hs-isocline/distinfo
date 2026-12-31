@@ -1,6 +1,5 @@
-$NetBSD: distinfo,v 1.2 2023/11/02 01:18:11 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 10:58:39 pho Exp $
 
-BLAKE2s (isocline-1.0.9.tar.gz) = abf9645667f403f34927b50d4534ddb3b5fe86404d76a490646720dc9e8fa1df
-SHA512 (isocline-1.0.9.tar.gz) = 0bc1a4b2ad217e1e3b270eeab51b18b4d0f5534fb8759daed4b699f2a56628f4a18d909862abed5c949f671ed746855a6de508ee23f3d93ffbff5a8525db1a47
-Size (isocline-1.0.9.tar.gz) = 101834 bytes
-SHA1 (patch-isocline.cabal) = 8b60331c0b540d28cfc0d5d93a35527362a22889
+BLAKE2s (isocline-1.1.0.tar.gz) = 006dbbd07cf83cdfbf3a38ce9d2c92ad4168189d1ad4efc28edb3179bf58dd6d
+SHA512 (isocline-1.1.0.tar.gz) = 3a7435623ef06836e60aa286e30939ab502eb9d7f559e2a19c5d3da95ec2db2308b5780bb315c67b33b836b12341fc7170a697c359a574ac34e8dd6a2e6f07af
+Size (isocline-1.1.0.tar.gz) = 102178 bytes
