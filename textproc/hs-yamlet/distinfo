@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/31 08:18:37 pho Exp $
+
+BLAKE2s (yamlet-1.0.0.2.tar.gz) = e7b9db596a428b4dde985fa66fd9f24c099bd46c21ca4348df06a5aee08df3bd
+SHA512 (yamlet-1.0.0.2.tar.gz) = bf5016610081e4ac03e0ada0cd5d4b985dd26bf1299beda45f0eb1d691c59e090a365f61c7ddbe3819aaba64b40d7bb6aedff8d8d1aae91dabd64a482bf3a4d5
+Size (yamlet-1.0.0.2.tar.gz) = 289736 bytes
