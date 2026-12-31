@@ -1,14 +1,13 @@
-# $NetBSD: Makefile,v 1.6 2020/01/18 23:34:17 rillig Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/31 01:39:46 markd Exp $
 
 DISTNAME=	ifmtarg.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.2b
-TEXLIVE_REV=	47544
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.2c
+TEXLIVE_REV=	81064
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/ifmtarg
 COMMENT=	Documentation for tex-ifmtarg
 LICENSE=	lppl-1.3c
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"

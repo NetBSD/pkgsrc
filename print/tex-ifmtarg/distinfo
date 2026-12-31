@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:13:42 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/31 01:39:46 markd Exp $
 
-BLAKE2s (tex-ifmtarg-47544/ifmtarg.tar.xz) = 9112c78af9117d0f617bb26e805078a5ac4f9180bc94e5418a32308035e69529
-SHA512 (tex-ifmtarg-47544/ifmtarg.tar.xz) = fddd696d0df09f2563052789347b9718fb8fd47cc7a985039611d66e5662be89bf2e52edfdc9a87d104947340f0420b008e12cabb02ccc257069ce0ecb5ca25d
-Size (tex-ifmtarg-47544/ifmtarg.tar.xz) = 660 bytes
+BLAKE2s (ifmtarg.r81064.tar.xz) = b663d6ac40d5ba66741dc86ceb2c99416be63ee6a4c3b31e3d123e03d37cf266
+SHA512 (ifmtarg.r81064.tar.xz) = f83b8fca429c4fae823ba16a9410d81537db1ddd3e5e1ee2ff583048fe9e0e7cf1e069132482ebda86615b565244133409ce864d56473e1fbd052a2e8b98ddd0
+Size (ifmtarg.r81064.tar.xz) = 712 bytes

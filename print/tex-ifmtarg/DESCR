@@ -1,2 +1,2 @@
-This LaTeX package provides the if-then-else command for processing
-potentially empty arguments.
+This package provides a command for the LaTeX programmer for
+testing whether an argument is empty.
