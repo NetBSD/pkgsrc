@@ -1,15 +1,21 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:40:05 pho Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 11:56:44 pho Exp $
 
-DISTNAME=	servant-0.20.2
-PKGREVISION=	4
+DISTNAME=	servant-0.20.3.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Family of combinators for defining webservices APIs
 LICENSE=	modified-bsd
 
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	QuickCheck \
+	aeson \
+	base \
+	http-api-data
+
 .include "../../devel/hs-constraints/buildlink3.mk"
 .include "../../devel/hs-sop-core/buildlink3.mk"
+.include "../../devel/hs-generics-sop/buildlink3.mk"
 .include "../../www/hs-http-api-data/buildlink3.mk"
 .include "../../devel/hs-singleton-bool/buildlink3.mk"
 .include "../../converters/hs-aeson/buildlink3.mk"

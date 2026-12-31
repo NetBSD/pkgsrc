@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2025/01/30 15:54:10 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 11:56:44 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API.hi
@@ -33,6 +33,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Generic.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Header.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Header.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Header.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Host.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Host.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Host.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/HttpVersion.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/HttpVersion.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/HttpVersion.p_hi
@@ -42,6 +45,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/IsSecure.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Modifiers.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Modifiers.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Modifiers.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/MultiVerb.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/MultiVerb.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/MultiVerb.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/NamedRoutes.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/NamedRoutes.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/NamedRoutes.p_hi
@@ -51,6 +57,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/QueryParam.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/QueryString.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/QueryString.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/QueryString.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Range.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Range.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Range.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Raw.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Raw.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Raw.p_hi
@@ -63,6 +72,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/ReqBody.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/ResponseHeaders.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/ResponseHeaders.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/ResponseHeaders.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/ServerSentEvents.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/ServerSentEvents.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/ServerSentEvents.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Status.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Status.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/Status.p_hi
@@ -78,6 +90,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/TypeErrors.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/TypeLevel.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/TypeLevel.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/TypeLevel.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/TypeLevel/List.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/TypeLevel/List.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/TypeLevel/List.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/UVerb.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/UVerb.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/API/UVerb.p_hi
@@ -102,6 +117,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Links.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Test/ComprehensiveAPI.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Test/ComprehensiveAPI.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Test/ComprehensiveAPI.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Types/Internal/Response.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Types/Internal/Response.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Types/Internal/Response.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Types/SourceT.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Types/SourceT.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Types/SourceT.p_hi
@@ -120,20 +138,25 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Expe
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Fragment.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Generic.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Header.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Host.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-HttpVersion.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-IsSecure.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Modifiers.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-MultiVerb.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-NamedRoutes.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-QueryParam.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-QueryString.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Range.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Raw.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-RemoteHost.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-ReqBody.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-ResponseHeaders.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-ServerSentEvents.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Status.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Stream.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-Sub.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-TypeErrors.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-TypeLevel-List.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-TypeLevel.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-UVerb-Union.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-UVerb.html
@@ -144,7 +167,9 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API-With
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-API.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-Links.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-Test-ComprehensiveAPI.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-Types-Internal-Response.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/Servant-Types-SourceT.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/doc-index-46.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/doc-index-58.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/doc-index-A.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-${PKGVERSION}/html/doc-index-All.html

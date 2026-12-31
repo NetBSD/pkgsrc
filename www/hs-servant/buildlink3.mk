@@ -1,16 +1,17 @@
-# $NetBSD: buildlink3.mk,v 1.11 2026/11/13 14:40:05 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.12 2026/12/31 11:56:44 pho Exp $
 
 BUILDLINK_TREE+=	hs-servant
 
 .if !defined(HS_SERVANT_BUILDLINK3_MK)
 HS_SERVANT_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-servant+=	hs-servant>=0.20.2
-BUILDLINK_ABI_DEPENDS.hs-servant+=	hs-servant>=0.20.2nb4
+BUILDLINK_API_DEPENDS.hs-servant+=	hs-servant>=0.20.3
+BUILDLINK_ABI_DEPENDS.hs-servant+=	hs-servant>=0.20.3.0
 BUILDLINK_PKGSRCDIR.hs-servant?=	../../www/hs-servant
 
 .include "../../devel/hs-constraints/buildlink3.mk"
 .include "../../devel/hs-sop-core/buildlink3.mk"
+.include "../../devel/hs-generics-sop/buildlink3.mk"
 .include "../../www/hs-http-api-data/buildlink3.mk"
 .include "../../devel/hs-singleton-bool/buildlink3.mk"
 .include "../../converters/hs-aeson/buildlink3.mk"
