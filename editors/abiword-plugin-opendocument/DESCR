@@ -1,0 +1,4 @@
+AbiWord plugin for OpenDocument (ODF/ODT) support for
+LibreOffice/OpenOffice.org files.
+
+This plugin supports both file opening and saving in .odt format.

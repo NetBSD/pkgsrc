@@ -1,0 +1,4 @@
+AbiWord plugin for Text602 (.602) file support.
+
+This plugin only supports file importing; saving .602 files is not
+supported.

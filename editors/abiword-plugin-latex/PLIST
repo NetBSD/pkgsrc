@@ -1,0 +1,10 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/31 00:18:20 nia Exp $
+lib/abiword-3.0/plugins/latex.la
+share/abiword-3.0/xsltml/README
+share/abiword-3.0/xsltml/cmarkup.xsl
+share/abiword-3.0/xsltml/entities.xsl
+share/abiword-3.0/xsltml/glayout.xsl
+share/abiword-3.0/xsltml/mmltex.xsl
+share/abiword-3.0/xsltml/scripts.xsl
+share/abiword-3.0/xsltml/tables.xsl
+share/abiword-3.0/xsltml/tokens.xsl

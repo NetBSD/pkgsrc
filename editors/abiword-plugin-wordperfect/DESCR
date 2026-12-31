@@ -1,0 +1,4 @@
+AbiWord plugin for WordPerfect (WPD/WPG) file support.
+
+This plugin only supports file importing; files cannot be saved in
+.wpd/.wp format.

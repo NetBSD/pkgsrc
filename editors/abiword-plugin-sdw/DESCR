@@ -1,0 +1,4 @@
+AbiWord plugin for StarOffice (.sdw) file support.
+
+This plugin only supports file importing; saving .sdw files is not
+supported.

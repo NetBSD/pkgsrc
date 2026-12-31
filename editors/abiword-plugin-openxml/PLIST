@@ -1,0 +1,4 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/31 00:18:21 nia Exp $
+lib/abiword-3.0/plugins/openxml.la
+share/abiword-3.0/omml_xslt/mml2omml.xsl
+share/abiword-3.0/omml_xslt/omml2mml.xsl

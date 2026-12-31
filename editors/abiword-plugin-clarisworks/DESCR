@@ -1,0 +1,4 @@
+AbiWord plugin for AppleWorks 5/ClarisWorks file support.
+
+This plugin only supports file importing; saving .cwk files is not
+supported.

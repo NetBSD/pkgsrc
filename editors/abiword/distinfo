@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.89 2026/02/26 02:06:52 gutteridge Exp $
+$NetBSD: distinfo,v 1.90 2026/12/31 00:18:19 nia Exp $
 
 BLAKE2s (AbiWord-release-3.0.8.tar.gz) = 24087da4f68dfbdf0966f64f75ac6f27b160727924e599e64a82f78cac083d5e
 SHA512 (AbiWord-release-3.0.8.tar.gz) = 11520c5a9413eea2c792eabb4416fa5598dfad7dd271d07d067cbc1819207153121656292849db9e4dd96fcd8fcbb3e1f5664dd9051598870d9681f3d98b0bdb

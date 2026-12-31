@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.28 2019/11/26 16:54:13 nia Exp $
+@comment $NetBSD: PLIST,v 1.29 2026/12/31 00:18:19 nia Exp $
 bin/abiword
 include/abiword-3.0/abiwidget.h
 include/abiword-3.0/libabiword.h

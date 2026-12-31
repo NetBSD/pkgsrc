@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.272 2026/10/26 10:53:31 wiz Exp $
+# $NetBSD: Makefile,v 1.273 2026/12/31 00:18:19 nia Exp $
 #
 
 COMMENT=	Text and binary editors
@@ -8,6 +8,23 @@ SUBDIR+=	PageEdit
 SUBDIR+=	Sigil
 SUBDIR+=	TeXmacs
 SUBDIR+=	abiword
+SUBDIR+=	abiword-plugin-applix
+SUBDIR+=	abiword-plugin-clarisworks
+SUBDIR+=	abiword-plugin-docbook
+SUBDIR+=	abiword-plugin-epub
+SUBDIR+=	abiword-plugin-gimp
+SUBDIR+=	abiword-plugin-hancom
+SUBDIR+=	abiword-plugin-iscii
+SUBDIR+=	abiword-plugin-kword
+SUBDIR+=	abiword-plugin-latex
+SUBDIR+=	abiword-plugin-mswrite
+SUBDIR+=	abiword-plugin-opendocument
+SUBDIR+=	abiword-plugin-openwriter
+SUBDIR+=	abiword-plugin-openxml
+SUBDIR+=	abiword-plugin-psion
+SUBDIR+=	abiword-plugin-sdw
+SUBDIR+=	abiword-plugin-t602
+SUBDIR+=	abiword-plugin-wordperfect
 SUBDIR+=	abiword-plugins
 SUBDIR+=	ait
 SUBDIR+=	beav

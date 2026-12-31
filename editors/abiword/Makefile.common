@@ -1,4 +1,4 @@
-# $NetBSD: Makefile.common,v 1.54 2026/02/26 02:06:52 gutteridge Exp $
+# $NetBSD: Makefile.common,v 1.55 2026/12/31 00:18:19 nia Exp $
 # used by editors/abiword-plugins/Makefile
 
 ABIVERSION=	3.0.8
@@ -9,3 +9,55 @@ MASTER_SITES=	https://gitlab.gnome.org/World/AbiWord/-/archive/release-${ABIVERS
 
 USE_LANGUAGES=		c c++
 USE_CXX_FEATURES=	c++11
+
+TOOL_DEPENDS+=	autoconf-archive-[0-9]*:../../devel/autoconf-archive
+
+GNU_CONFIGURE=	yes
+USE_LIBTOOL=	yes
+USE_TOOLS+=	autoconf automake gmake pkg-config
+USE_TOOLS+=	perl flex bison
+
+DISTINFO_FILE=	${.CURDIR}/../../editors/abiword/distinfo
+PATCHDIR=	${.CURDIR}/../../editors/abiword/patches
+
+REPLACE_PERL+=	tools/cdump/xp/cdump.pl
+REPLACE_PERL+=	po/*.pl
+
+CONFIGURE_ARGS+=	--disable-default-plugins
+
+# evolution data server can't be found even if buildlinked
+# disable to make sure it's not found somewhere else
+CONFIGURE_ARGS+=	--with-evolution-data-server=no
+
+# collab no longer builds with boost/asio in some environments, when the
+# AbiCollab component is built, but that service seems defunct, anyway.
+CONFIGURE_ARGS+=	--enable-collab-backend-service=no
+
+.include "../../mk/compiler.mk"
+
+.if !${CC_VERSION:Mgcc[346789]*}
+CFLAGS+=	-Wno-incompatible-pointer-types
+.endif
+
+.include "../../mk/bsd.prefs.mk"
+
+.if ${OPSYS} != "Darwin"
+BUILDLINK_TRANSFORM+=	opt:-no-undefined:-Wl,--no-undefined
+.endif
+
+pre-configure:
+	cd ${WRKSRC} && ${ALL_ENV} NOCONFIGURE=1 ${SH} autogen.sh
+
+.include "../../converters/fribidi/buildlink3.mk"
+.include "../../converters/wv/buildlink3.mk"
+.include "../../devel/boost-headers/buildlink3.mk"
+.include "../../devel/glib2/buildlink3.mk"
+.include "../../devel/libltdl/buildlink3.mk"
+.include "../../graphics/hicolor-icon-theme/buildlink3.mk"
+.include "../../graphics/librsvg/buildlink3.mk"
+.include "../../graphics/png/buildlink3.mk"
+.include "../../mk/jpeg.buildlink3.mk"
+.include "../../sysutils/desktop-file-utils/desktopdb.mk"
+.include "../../textproc/enchant2/buildlink3.mk"
+.include "../../textproc/libxslt/buildlink3.mk"
+.include "../../x11/gtk3/buildlink3.mk"

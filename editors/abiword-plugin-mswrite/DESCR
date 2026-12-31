@@ -1,0 +1,4 @@
+AbiWord plugin for Microsoft Write file support.
+
+This plugin only supports file importing; saving .wri files is not
+supported.
