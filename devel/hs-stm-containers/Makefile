@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2026/11/13 14:39:18 pho Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/31 19:28:14 pho Exp $
 
-DISTNAME=	stm-containers-1.2.1
-PKGREVISION=	4
+DISTNAME=	stm-containers-1.2.2
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
