@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2023/10/30 14:02:52 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 12:18:35 pho Exp $
 
-BLAKE2s (simple-sendfile-0.2.32.tar.gz) = 5209eeaf9cd34a093a2338cd0086264015483233ab6aac69a9a35f1a7dba1a94
-SHA512 (simple-sendfile-0.2.32.tar.gz) = a6daf74f32d33096409c1650310b79005823b2513531b01b80e8a495af736299fd430db86faf5822464dec5a52ee7d733d49410f106f96a361eceb29b9df570f
-Size (simple-sendfile-0.2.32.tar.gz) = 343565 bytes
+BLAKE2s (simple-sendfile-0.2.34.tar.gz) = fad07c4c29c8144485d6936e94924f82d5344ffc36b0ae95f9edb33027252b16
+SHA512 (simple-sendfile-0.2.34.tar.gz) = 91d6530dd54ddbda4dcda41cbb80149bb6c4201e903da04a38dcf451db518ce4b7dbfb657416c5d344a66dd8b0caf1605b8db1bdba40ee99da3537830a099ea8
+Size (simple-sendfile-0.2.34.tar.gz) = 346476 bytes
