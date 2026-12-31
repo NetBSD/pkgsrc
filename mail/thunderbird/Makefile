@@ -1,9 +1,8 @@
-# $NetBSD: Makefile,v 1.379 2026/12/18 13:33:05 wiz Exp $
+# $NetBSD: Makefile,v 1.380 2026/12/31 08:59:02 ryoon Exp $
 
 DISTNAME=	thunderbird-${TB_VER}.source
 PKGNAME=	thunderbird-${TB_VER:S/esr//}
-PKGREVISION=	3
-TB_VER=		159.0
+TB_VER=		162.0
 CATEGORIES=	mail
 MASTER_SITES=	${MASTER_SITE_MOZILLA:=thunderbird/releases/${TB_VER}/source/}
 EXTRACT_SUFX=	.tar.xz

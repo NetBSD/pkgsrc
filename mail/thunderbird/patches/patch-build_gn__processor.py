@@ -1,9 +1,9 @@
-$NetBSD: patch-build_gn__processor.py,v 1.2 2026/09/26 07:45:51 ryoon Exp $
+$NetBSD: patch-build_gn__processor.py,v 1.3 2026/12/31 08:59:02 ryoon Exp $
 
---- build/gn_processor.py.orig	2026-09-09 20:41:32.000000000 +0000
+--- build/gn_processor.py.orig	2026-11-18 22:06:18.000000000 +0000
 +++ build/gn_processor.py
-@@ -220,6 +220,8 @@ def filter_gn_config(path, gn_result, sandbox_vars, in
-         "ios": "Darwin",
+@@ -242,6 +242,8 @@ def filter_gn_config(path, gn_result, sandbox_vars, in
+         "ios": "iOS",
          "openbsd": "OpenBSD",
          "win": "WINNT",
 +        "freebsd": "FreeBSD",
@@ -11,7 +11,7 @@ $NetBSD: patch-build_gn__processor.py,v 1.2 2026/09/26 07:45:51 ryoon Exp $
      }
  
      mozbuild_args = {
-@@ -1063,17 +1065,17 @@ def generate_gn_configs(topsrcdir, config):
+@@ -1154,17 +1156,17 @@ def generate_gn_configs(topsrcdir, config):
  
      vars_set = []
      for is_debug in (True, False):
@@ -35,7 +35,7 @@ $NetBSD: patch-build_gn__processor.py,v 1.2 2026/09/26 07:45:51 ryoon Exp $
                  target_cpus.extend(["loong64", "ppc64", "mipsel", "mips64el"])
              for target_cpu in target_cpus:
                  vars = {
-@@ -1092,7 +1094,7 @@ def generate_gn_configs(topsrcdir, config):
+@@ -1183,7 +1185,7 @@ def generate_gn_configs(topsrcdir, config):
                          vars["ozone_platform_x11"] = enable_x11
                          vars_set.append(vars.copy())
                  else:
