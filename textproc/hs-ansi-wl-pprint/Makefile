@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/11/13 14:39:47 pho Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/31 16:57:35 pho Exp $
 
-DISTNAME=	ansi-wl-pprint-1.0.2
-PKGREVISION=	6
+DISTNAME=	ansi-wl-pprint-1.1.1
 CATEGORIES=	textproc
 
 MAINTAINER=	pho@cielonegro.org
