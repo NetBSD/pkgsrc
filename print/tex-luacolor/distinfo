@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2024/02/04 10:21:38 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 02:39:20 markd Exp $
 
-BLAKE2s (luacolor.r67987.tar.xz) = 06db6542f1d5d22b60a56213258fd890b2dbd8d2ab7c9a4d155d965e30527cfc
-SHA512 (luacolor.r67987.tar.xz) = 142376345f25de68236e56fd334d8f24af90f510abc0d2314049bb03142df76988cd5451e22cf98df4443348f7686bbf9c269e311d5036cf8ae621200ae585ba
-Size (luacolor.r67987.tar.xz) = 4164 bytes
+BLAKE2s (luacolor.r80109.tar.xz) = c6122dd7b074762ee1f8bc6d2ab5ab9baf7d9cb13d24ffc03203a46f1ae5e470
+SHA512 (luacolor.r80109.tar.xz) = 305d6724efe94f0af333e384ea87dab667437b728e8c2185b71faa265c27c8c6f4e9501653c6ec1ceabe3d965556188543be6df3d64eb779d29d90a9419a1b14
+Size (luacolor.r80109.tar.xz) = 4360 bytes

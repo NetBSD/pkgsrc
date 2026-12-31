@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.3 2024/02/04 10:21:38 markd Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/31 02:39:20 markd Exp $
 
 DISTNAME=	luacolor
-PKGNAME=	tex-${DISTNAME}-1.18
-TEXLIVE_REV=	67987
+PKGNAME=	tex-${DISTNAME}-1.19
+TEXLIVE_REV=	80109
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/luacolor
