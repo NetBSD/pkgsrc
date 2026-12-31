@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9642 2026/12/31 01:57:43 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9643 2026/12/31 02:02:20 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14258,3 +14258,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/hs-commonmark-pandoc to 0.3.1 [pho 2026-12-31]
 	Updated textproc/hs-doclayout to 0.6.1 [pho 2026-12-31]
 	Updated textproc/hs-djot to 0.1.4.3 [pho 2026-12-31]
+	Updated textproc/hs-doctemplates to 0.12 [pho 2026-12-31]
