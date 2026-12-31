@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:39:30 pho Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 13:30:53 pho Exp $
 
-DISTNAME=	hslua-cli-1.4.3
-PKGREVISION=	4
+DISTNAME=	hslua-cli-1.4.4
 CATEGORIES=	lang
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

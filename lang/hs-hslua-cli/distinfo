@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2025/01/30 23:43:25 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 13:30:53 pho Exp $
 
-BLAKE2s (hslua-cli-1.4.3.tar.gz) = 13be407df8595990ec97f09c8bacde949d33bd7d68ecec373814ee0e00320da4
-SHA512 (hslua-cli-1.4.3.tar.gz) = bc78b550486a32e1af8a35a3a2779e5470291de72816e5bb80695ec66ee4dfcd2e58d98183b16bccad74126bf715212976d8efbae003fd4b1ff2e3df7ee0a4d9
-Size (hslua-cli-1.4.3.tar.gz) = 5990 bytes
+BLAKE2s (hslua-cli-1.4.4.tar.gz) = d4d3acc538ead90557756231b567714495cd253842bd19476433002d0383c939
+SHA512 (hslua-cli-1.4.4.tar.gz) = 411ca3388245b5d08cc8e988cb5a90dd3757fee41dcfed882e8bd959836c3e26b57d3dd5558dd2fc8e3ce624fb77611f5e20e9755b61bf480d36b3c217ef2ea0
+Size (hslua-cli-1.4.4.tar.gz) = 6039 bytes
