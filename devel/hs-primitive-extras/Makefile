@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:39:12 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/31 19:24:46 pho Exp $
 
-DISTNAME=	primitive-extras-0.10.2.1
-PKGREVISION=	4
+DISTNAME=	primitive-extras-0.10.2.2
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

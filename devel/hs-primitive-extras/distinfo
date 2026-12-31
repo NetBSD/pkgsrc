@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2025/01/31 07:54:36 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 19:24:46 pho Exp $
 
-BLAKE2s (primitive-extras-0.10.2.1.tar.gz) = 11e32dbd1fad8f7bdd3844737c1e7e8500fee0f7ca4ed04c7a49d005fd601f93
-SHA512 (primitive-extras-0.10.2.1.tar.gz) = 1fca76e7f45275ca8c078ce614d0eb09ef5da9c684c495e427e1c3432d2b6c57fc1fdf22dd6ec3d9184a89669eb17c7450538ce2d3e8685414e50a555852a352
-Size (primitive-extras-0.10.2.1.tar.gz) = 12280 bytes
+BLAKE2s (primitive-extras-0.10.2.2.tar.gz) = 8076d61d7e1b5a062e1b7f3c2f61f8f602f59d6890a88cfe970f5d68b8de407f
+SHA512 (primitive-extras-0.10.2.2.tar.gz) = ff88b4c8b754fa68dba6da27c61dbd57e9c6499c813ea14482be1ee938f59ea3028314e423618fe212135c360c9544a28f5509c6f3a0927176c13bb53a86f1fe
+Size (primitive-extras-0.10.2.2.tar.gz) = 12283 bytes
