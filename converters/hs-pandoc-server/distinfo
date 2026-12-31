@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/07/19 20:50:18 wiz Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 13:27:49 pho Exp $
 
-BLAKE2s (pandoc-server-0.1.0.11.tar.gz) = 1fd80233514da86eabeb0a9a019e7469fa921aab3f6fe0afdda015bb9558bece
-SHA512 (pandoc-server-0.1.0.11.tar.gz) = eb8874eeb2b5ef44ebdfb118dda1c020755a264fd2a6c1b6082e66b5382adb75c468c2d6999432c0ad82af19ac458f476940a816958cbc7b356aab2690f20295
-Size (pandoc-server-0.1.0.11.tar.gz) = 12877 bytes
+BLAKE2s (pandoc-server-0.1.5.tar.gz) = 06027fbe3b2b4ef61276a46eea2440ede6ba762e7d3d8d2eefcfbe250dfbc0a0
+SHA512 (pandoc-server-0.1.5.tar.gz) = 52bcbd2c3e8efeba6d460a69614c19763920624e0d3077fe1ae20d60f9948ca6a0681d9687749b6e459e6f7ec9cd645a270f7862fa3a374ca6718e4e02412ca3
+Size (pandoc-server-0.1.5.tar.gz) = 12883 bytes

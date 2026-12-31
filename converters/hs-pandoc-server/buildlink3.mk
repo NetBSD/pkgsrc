@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/11/13 14:38:42 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/31 13:27:49 pho Exp $
 
 BUILDLINK_TREE+=	hs-pandoc-server
 
 .if !defined(HS_PANDOC_SERVER_BUILDLINK3_MK)
 HS_PANDOC_SERVER_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-pandoc-server+=	hs-pandoc-server>=0.1.0
-BUILDLINK_ABI_DEPENDS.hs-pandoc-server+=	hs-pandoc-server>=0.1.0.11nb2
+BUILDLINK_API_DEPENDS.hs-pandoc-server+=	hs-pandoc-server>=0.1.5
+BUILDLINK_ABI_DEPENDS.hs-pandoc-server+=	hs-pandoc-server>=0.1.5
 BUILDLINK_PKGSRCDIR.hs-pandoc-server?=		../../converters/hs-pandoc-server
 
 .include "../../converters/hs-pandoc/buildlink3.mk"
