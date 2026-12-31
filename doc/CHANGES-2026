@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9734 2026/12/31 14:03:20 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9735 2026/12/31 14:05:23 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14416,3 +14416,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated security/sudo to 1.9.17p2 [kim 2026-12-31]
 	Updated multimedia/svt-av1 to 4.3.1 [ryoon 2026-12-31]
 	Updated devel/hs-monad-logger to 0.3.42 [pho 2026-12-31]
+	Updated devel/hs-resource-pool to 0.5.1.0 [pho 2026-12-31]
