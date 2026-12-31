@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9637 2026/12/31 01:38:26 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9638 2026/12/31 01:44:09 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14253,3 +14253,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added textproc/hs-fast-xml version 0.3.0.0 [pho 2026-12-31]
 	Updated textproc/hs-citeproc to 0.14.3 [pho 2026-12-31]
 	Updated textproc/hs-unicode-data to 0.9.0 [pho 2026-12-31]
+	Updated textproc/hs-commonmark to 0.4 [pho 2026-12-31]
