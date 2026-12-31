@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2026/11/13 14:40:06 pho Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/31 11:57:44 pho Exp $
 
-DISTNAME=	wai-3.2.4
-PKGREVISION=	5
+DISTNAME=	wai-3.2.5
 CATEGORIES=	www
 
 MAINTAINER=	pho@cielonegro.org

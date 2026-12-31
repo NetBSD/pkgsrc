@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2024/05/02 04:27:50 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 11:57:44 pho Exp $
 
-BLAKE2s (wai-3.2.4.tar.gz) = 582a143c5d735c88e0608c5664635b96e6304c9546f466543e3edd2dd88541ff
-SHA512 (wai-3.2.4.tar.gz) = 4c5c841eb565c65bbb20b51251c351042e3ac60a6db27a95464f3b0145e5d86d77d77cb03d68b33865e0f9e7c025e3b64f176cc8158a1efe1ee54b030c047e61
-Size (wai-3.2.4.tar.gz) = 13302 bytes
+BLAKE2s (wai-3.2.5.tar.gz) = 204bfab2f224f7d9b98f492ab0c74413c44fdc49e32097299973ad68eaac9de6
+SHA512 (wai-3.2.5.tar.gz) = caa44697d4a19dff05c8834dd06584b9dc855070cf9aac21555705ea15f1cb044fce7fd2786e7fa76b5a2272bc63357b3c17754e44ec3f2c176d94ac55583bea
+Size (wai-3.2.5.tar.gz) = 13580 bytes
