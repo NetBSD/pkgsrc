@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/03/28 22:45:19 markd Exp $
+$NetBSD: distinfo,v 1.15 2026/12/31 01:56:29 markd Exp $
 
-BLAKE2s (latexbug.r78389.tar.xz) = 56436e28b943f8cad79d9855d47d262eae5bd587bea253009ff6f8fc280e028f
-SHA512 (latexbug.r78389.tar.xz) = 5695dd5a7f0b71c1e2fd8288bdb6d685c908de4d8c5facf20bc6fda092df3bfda2aa4bebe7ad4c0a0a48030d9dc9161cf091ba31dc809f3a3761f9dd614ffddb
-Size (latexbug.r78389.tar.xz) = 8324 bytes
+BLAKE2s (latexbug.r80641.tar.xz) = 8036d894e9315f2e7e4325465f9f2c405f5ffb738212beb3f8a88ffd4eda9cdd
+SHA512 (latexbug.r80641.tar.xz) = fc3208717fefa75a15b7eea478d4b8370fd50451450b17caf4e4309a5a23707d61138a7c7bb58f7f64e66ca3aa38604573dfa0d31353ee6c9f3c4d772de15f84
+Size (latexbug.r80641.tar.xz) = 8412 bytes
