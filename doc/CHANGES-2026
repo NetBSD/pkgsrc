@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9653 2026/12/31 07:42:27 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9654 2026/12/31 07:45:58 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14330,3 +14330,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-pipx to 1.22.0 [kim 2026-12-31]
 	Updated textproc/hs-texmath to 0.13.5 [pho 2026-12-31]
 	Updated devel/hs-ordered-containers to 0.2.5 [pho 2026-12-31]
+	Updated textproc/hs-regex-base to 0.94.0.3 [pho 2026-12-31]
