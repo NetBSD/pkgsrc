@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2026/03/27 23:49:20 markd Exp $
+$NetBSD: distinfo,v 1.7 2026/12/31 01:44:52 markd Exp $
 
-BLAKE2s (incgraph.doc.r78271.tar.xz) = 939952a1a3bb4b505b39d5eaf323822cbb6b19016b06202da63c06350c8db235
-SHA512 (incgraph.doc.r78271.tar.xz) = 0f9f8ecee30faac288c2b04e43a586e3cd2d00651d16237276257a911676316d604fca9a7a7b6f96a3763109057362b90c88768b525ae9b3c5cc5046db564f74
-Size (incgraph.doc.r78271.tar.xz) = 1131692 bytes
+BLAKE2s (incgraph.doc.r79618.tar.xz) = 80aff65b9fedf65ad341d4cacdf5f3eea07e3040bae0b7a11fb2947a7b75c66f
+SHA512 (incgraph.doc.r79618.tar.xz) = e877f3a2974021263b77e33dad915cf50d874bdf740239ef734c6e49a110229a52c0ba66ccebef11e0d1065ba8c5e4d5f8cf1f9658b96ddbfa26e8ec2d90930f
+Size (incgraph.doc.r79618.tar.xz) = 1131488 bytes
