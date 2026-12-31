@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.11 2026/11/13 14:39:03 pho Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/31 19:35:14 pho Exp $
 
 DISTNAME=	hw-prim-0.6.3.2
 PKGREVISION=	8
@@ -8,9 +8,9 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Primitive functions and data types
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	bytestring	\
-	deepseq		\
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	bytestring \
+	deepseq \
 	ghc-prim
 
 .include "../../devel/hs-mmap/buildlink3.mk"
