@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9733 2026/12/31 14:02:22 ryoon Exp $
+$NetBSD: CHANGES-2026,v 1.9734 2026/12/31 14:03:20 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14415,3 +14415,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-stm-chans to 3.0.0.11 [pho 2026-12-31]
 	Updated security/sudo to 1.9.17p2 [kim 2026-12-31]
 	Updated multimedia/svt-av1 to 4.3.1 [ryoon 2026-12-31]
+	Updated devel/hs-monad-logger to 0.3.42 [pho 2026-12-31]
