@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2026/11/17 05:40:33 adam Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/31 06:53:18 kim Exp $
 bin/pipx-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
@@ -15,6 +15,9 @@ ${PYSITELIB}/pipx/__main__.pyo
 ${PYSITELIB}/pipx/_env_parsing.py
 ${PYSITELIB}/pipx/_env_parsing.pyc
 ${PYSITELIB}/pipx/_env_parsing.pyo
+${PYSITELIB}/pipx/_private_pip.py
+${PYSITELIB}/pipx/_private_pip.pyc
+${PYSITELIB}/pipx/_private_pip.pyo
 ${PYSITELIB}/pipx/animate.py
 ${PYSITELIB}/pipx/animate.pyc
 ${PYSITELIB}/pipx/animate.pyo
@@ -33,6 +36,9 @@ ${PYSITELIB}/pipx/backends/registry.pyo
 ${PYSITELIB}/pipx/backends/uv.py
 ${PYSITELIB}/pipx/backends/uv.pyc
 ${PYSITELIB}/pipx/backends/uv.pyo
+${PYSITELIB}/pipx/cache_key.py
+${PYSITELIB}/pipx/cache_key.pyc
+${PYSITELIB}/pipx/cache_key.pyo
 ${PYSITELIB}/pipx/colors.py
 ${PYSITELIB}/pipx/colors.pyc
 ${PYSITELIB}/pipx/colors.pyo
@@ -138,9 +144,21 @@ ${PYSITELIB}/pipx/pipx_metadata_file.pyo
 ${PYSITELIB}/pipx/redact.py
 ${PYSITELIB}/pipx/redact.pyc
 ${PYSITELIB}/pipx/redact.pyo
+${PYSITELIB}/pipx/replay_constraints.py
+${PYSITELIB}/pipx/replay_constraints.pyc
+${PYSITELIB}/pipx/replay_constraints.pyo
+${PYSITELIB}/pipx/replay_provenance.py
+${PYSITELIB}/pipx/replay_provenance.pyc
+${PYSITELIB}/pipx/replay_provenance.pyo
+${PYSITELIB}/pipx/replay_wheels.py
+${PYSITELIB}/pipx/replay_wheels.pyc
+${PYSITELIB}/pipx/replay_wheels.pyo
 ${PYSITELIB}/pipx/requires_python.py
 ${PYSITELIB}/pipx/requires_python.pyc
 ${PYSITELIB}/pipx/requires_python.pyo
+${PYSITELIB}/pipx/resource_copies.py
+${PYSITELIB}/pipx/resource_copies.pyc
+${PYSITELIB}/pipx/resource_copies.pyo
 ${PYSITELIB}/pipx/result.py
 ${PYSITELIB}/pipx/result.pyc
 ${PYSITELIB}/pipx/result.pyo
