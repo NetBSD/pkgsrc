@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.19 2026/03/27 22:59:05 markd Exp $
+$NetBSD: distinfo,v 1.20 2026/12/31 02:56:22 markd Exp $
 
-BLAKE2s (lwarp.doc.r78111.tar.xz) = 554d59cceb3fd3afc906ec8139e21e04f96c98ffdd97925e572e9656c3b7f94b
-SHA512 (lwarp.doc.r78111.tar.xz) = 7db718ec43fdb0dad057c0f29d0ac474ea36066466cbe5a7ebc261b62fabda24f0b7e8caf7ce7d0fab7676029bb126cce98a680153f9935a0fc0ecec232106ce
-Size (lwarp.doc.r78111.tar.xz) = 3197524 bytes
+BLAKE2s (lwarp.doc.r79391.tar.xz) = 862abc3c67f583d529077f18f6ee0ac214c4b3b250a7d8bc443d3679d43becef
+SHA512 (lwarp.doc.r79391.tar.xz) = 4d128dc61b4f33547b010c128338ca53432ac04d41fe06efc227f52886b523354f9dc711dc0c6d9eb98a40f9ebcd836166cd6676ad338181c0041809b0729a7d
+Size (lwarp.doc.r79391.tar.xz) = 3200096 bytes

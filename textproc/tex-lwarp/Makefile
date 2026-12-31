@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.19 2026/03/27 22:59:05 markd Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/31 02:56:22 markd Exp $
 
 DISTNAME=	lwarp
-PKGNAME=	tex-${DISTNAME}-0.921
-TEXLIVE_REV=	78111
+PKGNAME=	tex-${DISTNAME}-0.922
+TEXLIVE_REV=	79391
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/lwarp
