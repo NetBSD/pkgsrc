@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4766 2026/12/30 23:47:32 pho Exp $
+# $NetBSD: Makefile,v 1.4767 2026/12/31 00:47:45 pho Exp $
 #
 
 COMMENT=	Development utilities
@@ -608,6 +608,7 @@ SUBDIR+=	hs-byteslice
 SUBDIR+=	hs-bytesmith
 SUBDIR+=	hs-bytestring-builder
 SUBDIR+=	hs-bytestring-strict-builder
+SUBDIR+=	hs-cabal-doctest
 SUBDIR+=	hs-call-stack
 SUBDIR+=	hs-cborg
 SUBDIR+=	hs-cereal
