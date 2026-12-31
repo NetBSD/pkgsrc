@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2026/03/30 08:51:22 markd Exp $
+$NetBSD: distinfo,v 1.11 2026/12/31 04:07:47 markd Exp $
 
-BLAKE2s (moderncv.doc.r77552.tar.xz) = 41f10f7f64214405669e25d4a196fe8caba32f87d65b152f25a1f3f84f07fe61
-SHA512 (moderncv.doc.r77552.tar.xz) = 8d7fac82db5e28f6af83491823a16e7ae92c6d8b630d32332a51f3b8f2ba29d2c218a3e9126b7a05ce5289fe2aa79f64ad4403ffd5d8e70b2fb566b85f1f0fe2
-Size (moderncv.doc.r77552.tar.xz) = 179020 bytes
+BLAKE2s (moderncv.doc.r79618.tar.xz) = 396a529ca85bf534ca2e645ddd38dac42ea9c51dc1f1e9a26c7a25c8b3a3fbfb
+SHA512 (moderncv.doc.r79618.tar.xz) = 7f5d85f2d03eaff8130f56497138558aa167cb3a8a1214317aed7f8c221808c8179650ba20d07abdbc46615da21df5f7a2e1e894f1b0834d174727961aef9b81
+Size (moderncv.doc.r79618.tar.xz) = 186124 bytes
