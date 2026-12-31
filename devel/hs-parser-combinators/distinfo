@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 10:14:59 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 14:09:19 pho Exp $
 
-BLAKE2s (parser-combinators-1.3.0.tar.gz) = 5f0e3b9bf61b4908130e91ac9b4c5d0e4f50c5da39eea8bdaf17718d7611a8f0
-SHA512 (parser-combinators-1.3.0.tar.gz) = f7a4581d229b788e841d844003e058a6c63827c5cadeb6fe8f1b94e2a920b11d3b08a8a7a412fa95e1b75bca24f6957f88162f8d1af5bb174ca7f91ef47c0b71
-Size (parser-combinators-1.3.0.tar.gz) = 11699 bytes
+BLAKE2s (parser-combinators-1.4.0.tar.gz) = 69288be155b51270d49cb31efa7bcc958eb0d757b18bb714737302992844438e
+SHA512 (parser-combinators-1.4.0.tar.gz) = 4979139425710d06342322c6159aec5593f6e6cd06154370f8352e8f5f75da7a8d6cf47a3a5055bbbf8d0abfb397b0dcacf9ea1391af383d3f96b32a683d8283
+Size (parser-combinators-1.4.0.tar.gz) = 25205 bytes
