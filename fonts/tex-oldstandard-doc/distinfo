@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.11 2024/03/20 11:04:31 markd Exp $
+$NetBSD: distinfo,v 1.12 2026/12/31 22:25:45 markd Exp $
 
-BLAKE2s (oldstandard.doc.r70421.tar.xz) = a9cbc6fcd3468e00025ee01aa16111c278fba8d880992df3033f6c50642d57cc
-SHA512 (oldstandard.doc.r70421.tar.xz) = 0ab232aa7af2a308f92701d901690d1315c64ff7cb868deca6097ed7b59c9a40fb19a781ee142e1a7af0b625870e1e867306eb06bc8478c7e36f05171d4d08be
-Size (oldstandard.doc.r70421.tar.xz) = 1532180 bytes
+BLAKE2s (oldstandard.doc.r79187.tar.xz) = 9a60ae852c86098e958044eaa0f5a3ad035177ebbb7797bb8742b1fedad4f955
+SHA512 (oldstandard.doc.r79187.tar.xz) = 516bd4b2923e158cd9cca576208215144bec1ca3d2cfcc40a1674be6279b762931ae20f6912da787f93c9b1ec8774e7281e25d0df8af5131758915a701b4ee77
+Size (oldstandard.doc.r79187.tar.xz) = 1733340 bytes
