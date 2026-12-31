@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/05/02 09:35:08 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 19:42:03 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Generics/Internal/VL.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Generics/Internal/VL.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Generics/Internal/VL.p_hi
@@ -65,6 +65,7 @@ ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/generic-lens-${PKGVERSION}/${HS_VERSION}/package-description
 lib/generic-lens-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/generic-lens-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/generic-lens-${PKGVERSION}/html/ChangeLog.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/generic-lens-${PKGVERSION}/html/Data-Generics-Internal-VL.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/generic-lens-${PKGVERSION}/html/Data-Generics-Labels.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/generic-lens-${PKGVERSION}/html/Data-Generics-Product-Any.html
