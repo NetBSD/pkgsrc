@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2025/01/30 14:23:40 pho Exp $
+$NetBSD: distinfo,v 1.10 2026/12/31 10:38:00 pho Exp $
 
-BLAKE2s (hslua-module-system-1.1.2.tar.gz) = 11c08b603ac84715372a9857e2d9116e9819bcd2eb433c9a437f94facc8467d7
-SHA512 (hslua-module-system-1.1.2.tar.gz) = 9eae768a615e2408871f86f7a31f192131a4076d3ac2315ae1df7f464c559d07cfe58a865c00cf3e52e4ca0fff7ed5127795c200cd387b244ac0578d8f408564
-Size (hslua-module-system-1.1.2.tar.gz) = 9057 bytes
+BLAKE2s (hslua-module-system-1.3.0.tar.gz) = 52cca178f02689de804b21ba01cc73e01418f04350d5aa478bf8cc1a6c1334e8
+SHA512 (hslua-module-system-1.3.0.tar.gz) = 47ea62159d572b3d87d2112b9f30feb92bcd20e6b286b0a6c4af62719bced96d6a131f901205ae2816c8a03f3676386d4163b1aa3128c035b3c86db325a15a65
+Size (hslua-module-system-1.3.0.tar.gz) = 15576 bytes
