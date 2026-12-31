@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9744 2026/12/31 16:43:53 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9745 2026/12/31 16:49:44 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14426,3 +14426,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/sbcl to 2.7.0 [ktnb 2026-12-31]
 	Updated devel/hs-fgl to 5.8.3.1 [pho 2026-12-31]
 	Updated lang/ocaml to 4.14.3nb2 [wiz 2026-12-31]
+	Updated devel/darcs to 2.18.6 [pho 2026-12-31]
