@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:40:03 pho Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 11:34:40 pho Exp $
 
 DISTNAME=	http-media-0.8.1.1
 PKGREVISION=	6
@@ -8,8 +8,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Processing HTTP Content-Type and Accept headers
 LICENSE=	mit
 
-HASKELL_UNRESTRICT_DEPENDENCIES=	\
-	bytestring	\
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	bytestring \
 	containers
 
 .include "../../textproc/hs-case-insensitive/buildlink3.mk"
