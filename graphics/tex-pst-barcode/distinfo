@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2026/03/28 00:00:41 markd Exp $
+$NetBSD: distinfo,v 1.13 2026/12/31 23:39:40 markd Exp $
 
-BLAKE2s (pst-barcode.r77682.tar.xz) = 1ec9806c6d55a060f4d417893d1467be0b72b1a6ab75a45a721b13aa16bfe86c
-SHA512 (pst-barcode.r77682.tar.xz) = 9a91ef980586b95e9043ed109dffaea0b2fddca3710db9a213521378ee836002fe47d8558cc9beb4b573e31636e556d770107ca6f763a9f397c46944634d1d69
-Size (pst-barcode.r77682.tar.xz) = 143220 bytes
+BLAKE2s (pst-barcode.r79051.tar.xz) = fcfd9a69788fd7e816327cf8661b049e18866ad29cae37b384a201c4ca0e3346
+SHA512 (pst-barcode.r79051.tar.xz) = 575f292a711c0d1427dc7952b0483a1b37978bc010c9b3239e17d88c7a6d8c21ad2bb30c37ab627ce6a572608312b3960996d5dd156361486a9b28b1eb4f6287
+Size (pst-barcode.r79051.tar.xz) = 143392 bytes

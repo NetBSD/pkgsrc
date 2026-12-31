@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.11 2026/03/28 00:00:42 markd Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/31 23:39:40 markd Exp $
 
 DISTNAME=	pst-barcode.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-0.20
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME:S/./-/}-0.23
+TEXLIVE_REV=	79051
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/pst-barcode
