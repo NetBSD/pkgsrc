@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2025/05/08 09:10:12 markd Exp $
+$NetBSD: distinfo,v 1.10 2026/12/31 23:53:49 markd Exp $
 
-BLAKE2s (pxjahyper.r72114.tar.xz) = 894b5a291776d83749ffea6cf23cda544526ae2acf3107d58caf43f32f3d8073
-SHA512 (pxjahyper.r72114.tar.xz) = 56d40a085e2960cb0f0a4f4bdc2b8fbec7460e02abb0960ad4e0f565e9605abb6ed77c54b207ea3ccfb27c252d0d426d1274b10b230433faa37bff319e0bcad3
-Size (pxjahyper.r72114.tar.xz) = 21248 bytes
+BLAKE2s (pxjahyper.r79106.tar.xz) = 968d97726f47b6787a035843eaf3d58a164f14e557f403983e03972524fcb8b9
+SHA512 (pxjahyper.r79106.tar.xz) = 4c5d7676974cd899a348f4f200f5f9f635251591abf54627f5dab264b1fc8519b3b96cfa3e77cd11453dd4839940ba9a0ec3f9988330cafd4008bed856487f1f
+Size (pxjahyper.r79106.tar.xz) = 22296 bytes
