@@ -387,6 +387,7 @@ http3			Add support for HTTP/3.
 hunspell		Add spell checking support using hunspell.
 i586-optimized		Optimize for i586 (only).
 ibus			Enable Intelligent Input Bus support.
+ical			Enable support for the iCalendar data format.
 icinga2-checker		Build the checker module
 icinga2-compat		Build the compat module
 icinga2-livestatus	Build the Livestatus module
@@ -846,6 +847,7 @@ raqm			Enable complex text layout using raqm.
 rar			Support RAR archive files.
 rav1e			Enable AV1 encoding support using rav1e.
 rc5			Support the hashing algorithm RC5.
+rdf			Enable support for the RDF graph data format.
 readline		Enable use of GNU readline library.
 redis			Support the Redis database.
 regexp			Enable POSIX.2 regexp support.
