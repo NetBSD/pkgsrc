@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.12 2026/11/13 14:39:56 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.13 2026/12/31 02:19:13 pho Exp $
 
 BUILDLINK_TREE+=	hs-skylighting-format-blaze-html
 
 .if !defined(HS_SKYLIGHTING_FORMAT_BLAZE_HTML_BUILDLINK3_MK)
 HS_SKYLIGHTING_FORMAT_BLAZE_HTML_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-skylighting-format-blaze-html+=	hs-skylighting-format-blaze-html>=0.1.1
-BUILDLINK_ABI_DEPENDS.hs-skylighting-format-blaze-html+=	hs-skylighting-format-blaze-html>=0.1.1.3nb4
+BUILDLINK_API_DEPENDS.hs-skylighting-format-blaze-html+=	hs-skylighting-format-blaze-html>=0.1.3
+BUILDLINK_ABI_DEPENDS.hs-skylighting-format-blaze-html+=	hs-skylighting-format-blaze-html>=0.1.3
 BUILDLINK_PKGSRCDIR.hs-skylighting-format-blaze-html?=		../../textproc/hs-skylighting-format-blaze-html
 
 .include "../../textproc/hs-blaze-html/buildlink3.mk"

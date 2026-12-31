@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2025/01/30 12:32:15 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 02:19:13 pho Exp $
 
-BLAKE2s (skylighting-format-blaze-html-0.1.1.3.tar.gz) = 6479d570b086baea9f31980229714a017a937993aad2e109d7c0e63300af2b9a
-SHA512 (skylighting-format-blaze-html-0.1.1.3.tar.gz) = 953696da2915d06ee6ab411bf01838ec7e8ef7e6779068b94fb9f1d82a61f9e45200ea12d82d42be6d8f5bc1b76b932346c9e57168a96c0a3368d2a2fc4f98de
-Size (skylighting-format-blaze-html-0.1.1.3.tar.gz) = 5005 bytes
+BLAKE2s (skylighting-format-blaze-html-0.1.3.tar.gz) = 40e1d763fab71db2311a6738173e06669058246729e50c98d61a07b50069c906
+SHA512 (skylighting-format-blaze-html-0.1.3.tar.gz) = ecafb24c39f181c5e6e871052d5c71d988638218ffd73924eca22b73cf03ceb8d47b37029d135edb00b7ace90a70a7cd4bbf8f1ea6b290565b8363bf111cb842
+Size (skylighting-format-blaze-html-0.1.3.tar.gz) = 5799 bytes
