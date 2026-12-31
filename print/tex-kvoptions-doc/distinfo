@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2022/09/01 10:49:45 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 01:54:02 markd Exp $
 
-BLAKE2s (kvoptions.doc.r63622.tar.xz) = 4d8734b253e96271d3fa91d717fd03ea4b7591a4a0bec96816a19667da696ec5
-SHA512 (kvoptions.doc.r63622.tar.xz) = 864fd685912d7bdac610c16508efdfadf82c9c2efb8ae3c9b5a0d16c1dffd91822a1389109b3de1ce63dd74bb1aff5efa534c134ee06f1e61df9c867aeea608d
-Size (kvoptions.doc.r63622.tar.xz) = 485344 bytes
+BLAKE2s (kvoptions.doc.r81194.tar.xz) = d5b7d16c8a0a9100ef3214ff152a77ed0f6402cdd8c73bf4d1bf88a65509533a
+SHA512 (kvoptions.doc.r81194.tar.xz) = 4e1aebdd2c76641b1f2a8df0e9773c23556323cc3a2ad6483350546a46eb367a6e97a8000e731a22cbd485aafb4b231e11a1ef62ac29648ca41a2892201f2779
+Size (kvoptions.doc.r81194.tar.xz) = 478948 bytes
