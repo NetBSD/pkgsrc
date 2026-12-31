@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.36 2026/11/03 07:47:18 adam Exp $
+$NetBSD: distinfo,v 1.37 2026/12/31 10:21:05 adam Exp $
 
-BLAKE2s (anyio-4.16.0.tar.gz) = 1c9ffcc5fb368d1fd8a60c33246fa11aa57751bfbfafa2df1663633ac221fbc1
-SHA512 (anyio-4.16.0.tar.gz) = dbbb991262feb3d22161623dd2647d71aa54c51a13b699d7af0e00a1d84160e8a067922469ceda9cbafdf4ee68d93af65300132878e0a9eb9fe41919fdbd4e85
-Size (anyio-4.16.0.tar.gz) = 310971 bytes
+BLAKE2s (anyio-4.17.0.tar.gz) = 4c4535534c8bbdf17f9dc8add3fa68b372950626f811c106ac5745764799b1d1
+SHA512 (anyio-4.17.0.tar.gz) = 62cef9226d3277e18acefb6602b015d463360995c6576ef64efcf0beac1e5e6a50a3b86bf0c2addbd8e8fdece94e59600c9708fdf0d6a58369f488a93690f5e4
+Size (anyio-4.17.0.tar.gz) = 319901 bytes
