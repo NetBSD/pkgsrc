@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/11/13 14:39:18 pho Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/31 00:23:38 pho Exp $
 
-DISTNAME=	streaming-commons-0.2.3.0
-PKGREVISION=	4
+DISTNAME=	streaming-commons-0.2.3.1
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org

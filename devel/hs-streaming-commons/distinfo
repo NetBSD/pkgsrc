@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/01/30 11:42:38 pho Exp $
+$NetBSD: distinfo,v 1.9 2026/12/31 00:23:38 pho Exp $
 
-BLAKE2s (streaming-commons-0.2.3.0.tar.gz) = 0781856b5735fd5db8c24227ebf35c6c376dcc24716bc2764512999b266ee08d
-SHA512 (streaming-commons-0.2.3.0.tar.gz) = de7906a97f1c86b9db64f1418e67142e2816d8b75cfacf4eaf19c48223830ec94f6519106ea5c187602c43c7eca8d542f799be5233d7ff58f754a773a83b4405
-Size (streaming-commons-0.2.3.0.tar.gz) = 37874 bytes
+BLAKE2s (streaming-commons-0.2.3.1.tar.gz) = 9353e19a43d94c23798f1e168b69165d25cf9f560eabaee533d010d8a3128cf8
+SHA512 (streaming-commons-0.2.3.1.tar.gz) = 30bfde61d86fdd9d28cd256ab89c0a870bdff4de795f06ac588c8f84c4675849d26d25848f57ec54c5f3dced10965b4a15feb519e3363d9d9708f9e5bab26102
+Size (streaming-commons-0.2.3.1.tar.gz) = 37955 bytes
