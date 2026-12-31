@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2021/02/13 11:29:44 markd Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/31 22:58:32 markd Exp $
 
 DISTNAME=	pdftexcmds
-PKGNAME=	tex-${DISTNAME}-0.33
-TEXLIVE_REV=	55777
+PKGNAME=	tex-${DISTNAME}-0.34
+TEXLIVE_REV=	81091
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/pdftexcmds

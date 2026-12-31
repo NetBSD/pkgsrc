@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:19 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 22:58:32 markd Exp $
 
-BLAKE2s (pdftexcmds.r55777.tar.xz) = c8cbe05a9f700370ed0e520ba31d8ed42a61f0e87edba5da830ace4c34f8e3bd
-SHA512 (pdftexcmds.r55777.tar.xz) = 91054b61b76382813d80e873d908cc07f8571b7651f49a3dc3e87063507af43bf31107c34187b703b0c4462eafe0cd605159803c72cbf2821cf6ab3afb78fc6d
-Size (pdftexcmds.r55777.tar.xz) = 6316 bytes
+BLAKE2s (pdftexcmds.r81091.tar.xz) = d8d3e1c9f347120c2d0075fb8e58c280e0fcf87f61138f00afd035a37907ec7a
+SHA512 (pdftexcmds.r81091.tar.xz) = 1adec4f5faedd0d6af9051dcdfa2bde4f608159de3a2c33974dea2eef612fd7e32a4dca090ebe3aaeeec40df0faf024c9b8e90882c158b156d727a993829f73c
+Size (pdftexcmds.r81091.tar.xz) = 6332 bytes
