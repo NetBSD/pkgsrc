@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.10 2026/03/30 07:56:05 markd Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/31 02:47:22 markd Exp $
 
 DISTNAME=	luatexja.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-20260130.1
-TEXLIVE_REV=	78101
+PKGNAME=	tex-${DISTNAME:S/./-/}-20261122.0
+TEXLIVE_REV=	81233
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/luatexja

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2026/03/30 07:56:05 markd Exp $
+$NetBSD: distinfo,v 1.13 2026/12/31 02:47:22 markd Exp $
 
-BLAKE2s (luatexja.doc.r78101.tar.xz) = 3f462e8d1e2636949a96b84583fc0fffeca985451bb2647940122a4af65e51fd
-SHA512 (luatexja.doc.r78101.tar.xz) = 89ccf3790e72226e7e90c1aa556ebf7e5e35d5c1d5f6bee5ac5ff6390f6eeb7f4f78e74ba9e8cc1c700cf101cd30b47fe09a9615b53b9a6d69a500cded38638a
-Size (luatexja.doc.r78101.tar.xz) = 3448652 bytes
+BLAKE2s (luatexja.doc.r81233.tar.xz) = d3710bb7ceff3b90c7045ff54f1343ba70bd5fe1714f345dfe8fc4ce27668429
+SHA512 (luatexja.doc.r81233.tar.xz) = e299938a81ccf741578ce54ba4e529b3511697b42f772af9acb31b8342229f82e5fd5d8defdb855d287ab650f98dcabada7a59d9378477edde9db7a46c210c23
+Size (luatexja.doc.r81233.tar.xz) = 3509660 bytes
