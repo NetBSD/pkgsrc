@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.16 2026/11/08 15:13:23 wiz Exp $
+$NetBSD: distinfo,v 1.17 2026/12/31 10:35:28 adam Exp $
 
-BLAKE2s (7z2606-src.tar.xz) = 13666f9ed33b73fc4069eb8665fa2c552c0769246ecf9fb6a78d6ecc38f89f62
-SHA512 (7z2606-src.tar.xz) = fba4d4b8630d2501fd53a1709231623a1a5d365128eb084ca8ab9aa9f9e04dccf8d97bc47ef50e63a7cf1281e677c43c47c2ee70a706dc67d3def9cfb1761bea
-Size (7z2606-src.tar.xz) = 1567328 bytes
+BLAKE2s (7z2607-src.tar.xz) = 0f969aaa2534c1b7666f19c91784a6aa4fabb61020e6da61e4e2b25fc6b78ea9
+SHA512 (7z2607-src.tar.xz) = ef69910dafab9a8bb06f4ef6e24a3d3b113a5f245ea43af03e98eaa11d7dc2056ed259fcac92a41f35fae5ae7b1eea8d95b734f6ba2f3618d7c03f1196f51c93
+Size (7z2607-src.tar.xz) = 1576004 bytes
 SHA1 (patch-C_SwapBytes.c) = 1e32b0dd26a3c16251c74d48a97da0aada43f506
