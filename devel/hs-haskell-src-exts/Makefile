@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/11/13 14:39:01 pho Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/31 16:53:22 pho Exp $
 
-DISTNAME=	haskell-src-exts-1.23.1
-PKGREVISION=	12
+DISTNAME=	haskell-src-exts-1.24.0
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
