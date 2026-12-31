@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9690 2026/12/31 10:58:47 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9691 2026/12/31 11:03:08 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14371,3 +14371,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/hs-hslua to 2.5.0 [pho 2026-12-31]
 	Updated devel/hs-pandoc-lua-marshal to 0.4 [pho 2026-12-31]
 	Updated devel/hs-isocline to 1.1.0 [pho 2026-12-31]
+	Updated sysutils/hs-hslua-module-path to 1.2.0 [pho 2026-12-31]
