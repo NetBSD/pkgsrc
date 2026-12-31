@@ -1,5 +1,6 @@
-$NetBSD: distinfo,v 1.5 2025/07/19 20:49:03 wiz Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 09:47:53 pho Exp $
 
-BLAKE2s (pandoc-3.7.0.2.tar.gz) = 9034f4de786a7fd5c3296093888e05fef974cdee57cedf9518a8fc2295582012
-SHA512 (pandoc-3.7.0.2.tar.gz) = 85dd769272239b9283fbd5da3e55935c4350c7e064a86e544de9fdbd5ed432456c694d0a4761e1753773a40111388a61c00de7e334042e71ed97b7fc2acc51b8
-Size (pandoc-3.7.0.2.tar.gz) = 7561146 bytes
+BLAKE2s (pandoc-3.15.tar.gz) = 674a9b733f278f958bc9327178af9db52dc00c4ce8d7a83b0d8ab6478f5221b1
+SHA512 (pandoc-3.15.tar.gz) = 7f93c5082c536e50809587758c7b55c3684e1e0dabd0e51d4c708068ca39a08547057aa0480a2a4bdd67152ec2845fe89dcd857c2e0650150d740a553d29b59b
+Size (pandoc-3.15.tar.gz) = 7684074 bytes
+SHA1 (patch-xml-light_Text_Pandoc_XML_Light.hs) = 20f8433c766191e7c1e0c6052d02c4835b0d3519
