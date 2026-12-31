@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.50 2026/12/07 12:26:00 adam Exp $
+$NetBSD: distinfo,v 1.51 2026/12/31 10:43:18 adam Exp $
 
-BLAKE2s (pcsc-lite-2.5.5.tar.xz) = ada841436ca9753b54f8a90bd44a80dc2f7613aa90468b5a8cd9c7a2dfeb65f7
-SHA512 (pcsc-lite-2.5.5.tar.xz) = cb235b12cd242ad562692cb72c4f0d7df11cc504739c11f7c2bc46587fca3ff257840cbe18a5eeceddd68ba018f39ee015b359c1b0de0d6422eb62855ddf4f87
-Size (pcsc-lite-2.5.5.tar.xz) = 207488 bytes
+BLAKE2s (pcsc-lite-2.5.6.tar.xz) = 6d31822f1837a05eb07fb3743502c313594ce4df7d9b2fd4f987500b10aee8e6
+SHA512 (pcsc-lite-2.5.6.tar.xz) = 66fc2a5ce4297bbe269fb01f673be29a47de17a04e3613c1c214b45d0cb680504777855e02901b212fe771709b7a04bf23f9e815ffc45b4a1f4b0532f7fa9f01
+Size (pcsc-lite-2.5.6.tar.xz) = 207960 bytes
 SHA1 (patch-meson.build) = b94c6e7e7a43850a12e97a77d40c0268f90fd53e
 SHA1 (patch-src_auth.c) = 06466783bb5d340583b3e4f54e63f585be476b8b
 SHA1 (patch-src_readerfactory.c) = 0449f014c72298b0caba46823e83098cd42d254a
