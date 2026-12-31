@@ -1,8 +1,8 @@
-$NetBSD: distinfo,v 1.96 2026/11/30 14:58:43 ktnb Exp $
+$NetBSD: distinfo,v 1.97 2026/12/31 16:07:55 ktnb Exp $
 
-BLAKE2s (sbcl-2.6.11-source.tar.bz2) = 63ad7a52658e20181d48a70ad967cd000d3ccc706a2588ffb1b09ed4a6f16417
-SHA512 (sbcl-2.6.11-source.tar.bz2) = e7e996851fdb326b66ac939ccb406134e203a9819292966e5a8265c65ba80b273a330efd72cf67ca8d86142da396f2e0f10e8bac13ca322da946dd034cf5e2b5
-Size (sbcl-2.6.11-source.tar.bz2) = 9183540 bytes
+BLAKE2s (sbcl-2.7.0-source.tar.bz2) = 6e088fd1d9090135f46970fa320952b887b3a190d3844967bd2ad4d166b68ac2
+SHA512 (sbcl-2.7.0-source.tar.bz2) = b1c4ec68f5d61d0934f6fec1b25195a63f1c8434136cb691aa1f7b2a30a8f83f1b2b9254c5470b4c8f1f6240b9b3228806d4315e71d129b2b52137ab51094cba
+Size (sbcl-2.7.0-source.tar.bz2) = 9334875 bytes
 SHA1 (patch-ab) = 198714e6fae1a734f4c3c96555fb0fe0342ed916
 SHA1 (patch-clean.sh) = 8dd795727c2e2cba2c4b5ca8cc4972c89eb6ecaa
 SHA1 (patch-make-config.sh) = da9ddca8d1ff64ae0abc01df6f26087517eed793
