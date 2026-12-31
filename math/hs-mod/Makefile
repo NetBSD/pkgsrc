@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:39:34 pho Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 19:45:19 pho Exp $
 
-DISTNAME=	mod-0.2.0.1
-PKGREVISION=	6
+DISTNAME=	mod-0.2.2.0
 CATEGORIES=	math
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
