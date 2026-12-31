@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1631 2026/12/31 01:10:21 pho Exp $
+# $NetBSD: Makefile,v 1.1632 2026/12/31 01:17:41 pho Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -351,6 +351,7 @@ SUBDIR+=	hs-djot
 SUBDIR+=	hs-doclayout
 SUBDIR+=	hs-doctemplates
 SUBDIR+=	hs-edit-distance
+SUBDIR+=	hs-fast-xml
 SUBDIR+=	hs-flatparse
 SUBDIR+=	hs-fuzzy
 SUBDIR+=	hs-gridtables
