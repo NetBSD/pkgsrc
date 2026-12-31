@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2024/05/01 10:45:52 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 08:34:55 pho Exp $
 
-BLAKE2s (http-types-0.12.4.tar.gz) = 6b22f6cd0679531847aedab55725ca3dc294dbd0505ab962f49847ae9c6f929f
-SHA512 (http-types-0.12.4.tar.gz) = d386b340c7da67764ca8fb99bd6a72aca275b19758a80fc0449056b1194d000f505f096dc2f5188900e0fa4768809570aee9b2263f12bed53a54a545b15ec271
-Size (http-types-0.12.4.tar.gz) = 18707 bytes
+BLAKE2s (http-types-0.12.6.tar.gz) = f5f4774b85a1c08bcb0d790e49143df9822cc5071f9c6da2cd60adeb349372a6
+SHA512 (http-types-0.12.6.tar.gz) = 04c5a97025dabea50c2f36bb5aac1d3a3f10f52c95c873a74b7e799a23c51270711ead86e16e20e473c8963a73529e87978b800eaa72574731b4dea570120d7c
+Size (http-types-0.12.6.tar.gz) = 25246 bytes

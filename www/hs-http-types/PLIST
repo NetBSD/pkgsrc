@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/05/01 10:45:52 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 08:34:55 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP/Types.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP/Types.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP/Types.p_hi
@@ -26,6 +26,7 @@ ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/http-types-${PKGVERSION}/${HS_VERSION}/package-description
 lib/http-types-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/CHANGELOG.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/Network-HTTP-Types-Header.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/Network-HTTP-Types-Method.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/Network-HTTP-Types-QueryLike.html
@@ -33,6 +34,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/Network-HTTP-
 ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/Network-HTTP-Types-URI.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/Network-HTTP-Types-Version.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/Network-HTTP-Types.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/README.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/doc-index-A.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/doc-index-All.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/http-types-${PKGVERSION}/html/doc-index-B.html

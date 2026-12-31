@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:40:04 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/31 08:34:55 pho Exp $
 
-DISTNAME=	http-types-0.12.4
-PKGREVISION=	5
+DISTNAME=	http-types-0.12.6
 CATEGORIES=	www
 
 MAINTAINER=	szptvlfn@NetBSD.org
