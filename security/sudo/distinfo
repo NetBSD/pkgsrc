@@ -1,13 +1,27 @@
-$NetBSD: distinfo,v 1.138 2025/07/01 05:09:11 kim Exp $
+$NetBSD: distinfo,v 1.139 2026/12/31 13:57:06 kim Exp $
 
-BLAKE2s (sudo-1.9.17p1.tar.gz) = ff973b090b311fc0397a51f261243671594ac3e0ce14a707eca82b8fb07997c9
-SHA512 (sudo-1.9.17p1.tar.gz) = 1a9fb27a117b54adf5c99443b3375f7e0eaaf3a2d5a3d409f7c7b10c43432eb301d721df93fb1a8a2e45bf4a4957288d4f153359fc018af00973be57f62a1ebc
-Size (sudo-1.9.17p1.tar.gz) = 5449076 bytes
+BLAKE2s (sudo-1.9.17p2.tar.gz) = b1cbbb406439a4cb72b7f1cfec01f1c4ca34e59250b74dea4a69e81dc999d426
+SHA512 (sudo-1.9.17p2.tar.gz) = c8abd6ca56e54a081c9ef1e9f6579d1db5b93ff857e60d1f58d1f425d7dc23c31c58d40b7819780688f66dfdf87a1f3bbe0a78387b007e2beb1b0e546203ea93
+Size (sudo-1.9.17p2.tar.gz) = 5451682 bytes
 SHA1 (patch-Makefile.in) = 1a83c55d27829013e2e23073046c5c39b020fafe
 SHA1 (patch-configure) = 1e8eff2a823b0f687ef563a5050f43fb4bb9d72c
 SHA1 (patch-examples_Makefile.in) = a20967ecd88eb5e4a8b47e6a3b80bc18be713409
+SHA1 (patch-include_sudo__eventlog.h) = 3aed03139ae3ead64e0d135298ef7b7bfba459f9
+SHA1 (patch-lib_eventlog_eventlog.c) = b670a9ae201b821dc9a94493896385b895b8636b
+SHA1 (patch-lib_eventlog_eventlog__conf.c) = 4c4a7062fcc9bd223e699427ec6c9d8202ac84ad
+SHA1 (patch-lib_iolog_iolog__json.c) = 57e631073f900e01dd6e35faa382cd1639979345
+SHA1 (patch-lib_iolog_iolog__loginfo.c) = 7d6ca68358cdac7ec4f16a13a6a71c01cc55dd2a
 SHA1 (patch-lib_logsrv_Makefile.in) = 301c317c806edeee8ce7b44a5431cd38defb3a54
 SHA1 (patch-lib_protobuf-c_Makefile.in) = 122e432fb0da36b998778a1b71130f0c3785f575
 SHA1 (patch-lib_ssl__compat_Makefile.in) = 7cf0bf38005ddefc6158e69a88d106388e714555
+SHA1 (patch-logsrvd_logsrvd.c) = 030a111ce2bbe63f8d1fb2a278e65cc37bd24b5d
+SHA1 (patch-logsrvd_logsrvd__local.c) = 5309c8bf98d79743628f4f0244c513e54c9b308f
 SHA1 (patch-plugins_sudoers_Makefile.in) = d2981bb9841f6bb4b1c80f5c2f2727fbf9579501
+SHA1 (patch-plugins_sudoers_logging.c) = 15fc035ce8ae15beeed1775517c50585cc8ffe8a
+SHA1 (patch-plugins_sudoers_match__command.c) = 0963568051941f45ba8af0623285c56058fdeda9
+SHA1 (patch-plugins_sudoers_policy.c) = 7dbdffff4b6433b8b18b155420d906019967a706
+SHA1 (patch-plugins_sudoers_sudoers.c) = d641978fb74a911f66324b476ddcf5335322d8d4
+SHA1 (patch-plugins_sudoers_sudoers.h) = 89a93c6abc727054cedf265b55026dd17903e12c
+SHA1 (patch-plugins_sudoers_sudoers__hooks.c) = 2931fbb0dc0ed4ed75d6901d4e030a0809c19b2d
 SHA1 (patch-src_Makefile.in) = 0642684c2d4b3a89259f7d27908f5ec8070969ec
+SHA1 (patch-src_sudo.c) = b80e9c7efcb28d0ade93ff582f60d3e700173f71
