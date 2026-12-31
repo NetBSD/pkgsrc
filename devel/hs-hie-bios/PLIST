@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2024/05/03 09:17:06 pho Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/31 19:02:34 pho Exp $
 bin/hie-bios
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios.hi
@@ -12,6 +12,21 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Config/YAML.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/Cabal.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/Cabal.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/Cabal.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/ProgramVersions.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/ProgramVersions.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/ProgramVersions.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/ProjectConfig.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/ProjectConfig.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/ProjectConfig.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/Resolved.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/Resolved.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/Resolved.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/Utils.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/Utils.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Cradle/Utils.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Environment.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Environment.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Environment.p_hi
@@ -39,6 +54,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Ghc/Logger.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Internal/Debug.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Internal/Debug.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Internal/Debug.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Process.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Process.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Process.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Types.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Types.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/HIE/Bios/Types.p_hi
@@ -57,6 +75,11 @@ share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/ChangeLog.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Config-YAML.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Config.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Cradle-Cabal.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Cradle-ProgramVersions.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Cradle-ProjectConfig.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Cradle-Resolved.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Cradle-Utils.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Cradle.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Environment.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Flags.html
@@ -67,9 +90,11 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Ghc-Ga
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Ghc-Load.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Ghc-Logger.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Internal-Debug.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Process.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Types.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios-Wrappers.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/HIE-Bios.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/README.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-A.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-All.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-B.html
@@ -80,6 +105,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-F.htm
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-G.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-H.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-I.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-K.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-L.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-M.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hie-bios-${PKGVERSION}/html/doc-index-N.html

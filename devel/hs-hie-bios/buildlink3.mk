@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/11/13 14:39:02 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/31 19:02:34 pho Exp $
 
 BUILDLINK_TREE+=	hs-hie-bios
 
 .if !defined(HS_HIE_BIOS_BUILDLINK3_MK)
 HS_HIE_BIOS_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-hie-bios+=	hs-hie-bios>=0.14.0
-BUILDLINK_ABI_DEPENDS.hs-hie-bios+=	hs-hie-bios>=0.14.0nb5
+BUILDLINK_API_DEPENDS.hs-hie-bios+=	hs-hie-bios>=0.22.0
+BUILDLINK_ABI_DEPENDS.hs-hie-bios+=	hs-hie-bios>=0.22.0
 BUILDLINK_PKGSRCDIR.hs-hie-bios?=	../../devel/hs-hie-bios
 
 .include "../../converters/hs-aeson/buildlink3.mk"
@@ -17,13 +17,12 @@ BUILDLINK_PKGSRCDIR.hs-hie-bios?=	../../devel/hs-hie-bios
 .include "../../security/hs-cryptohash-sha1/buildlink3.mk"
 .include "../../misc/hs-extra/buildlink3.mk"
 .include "../../devel/hs-file-embed/buildlink3.mk"
+.include "../../sysutils/hs-filelock/buildlink3.mk"
 .include "../../textproc/hs-prettyprinter/buildlink3.mk"
 .include "../../sysutils/hs-temporary/buildlink3.mk"
 .include "../../devel/hs-unix-compat/buildlink3.mk"
 .include "../../devel/hs-unordered-containers/buildlink3.mk"
-.include "../../devel/hs-vector/buildlink3.mk"
 .include "../../textproc/hs-yaml/buildlink3.mk"
-.include "../../devel/hs-optparse-applicative/buildlink3.mk"
 .endif	# HS_HIE_BIOS_BUILDLINK3_MK
 
 BUILDLINK_TREE+=	-hs-hie-bios
