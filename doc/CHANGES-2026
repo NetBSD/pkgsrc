@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9784 2026/12/31 23:25:22 kim Exp $
+$NetBSD: CHANGES-2026,v 1.9785 2026/12/31 23:54:11 kim Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14466,3 +14466,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-sorted-list to 0.3.1.0 [pho 2026-12-31]
 	Updated devel/hs-lsp to 2.8.0.0 [pho 2026-12-31]
 	Updated graphics/ocrad to 0.29 [kim 2026-12-31]
+	Updated misc/sesh to 2.40.0 [kim 2026-12-31]
