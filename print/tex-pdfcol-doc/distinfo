@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2024/08/18 20:39:59 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 22:44:56 markd Exp $
 
-BLAKE2s (pdfcol.doc.r64469.tar.xz) = 623606d8dde0bfe49c47a89e8779d50ddae73542153d9989b1065df9db405279
-SHA512 (pdfcol.doc.r64469.tar.xz) = d2b5b5e1681092d024e0e0d47d3252e915cd3456b9bd27e1d2b871688ff2d805b385d864088e8a9ec665d7a0b495811b3ba6e8237363448d378072ac0c12072d
-Size (pdfcol.doc.r64469.tar.xz) = 317332 bytes
+BLAKE2s (pdfcol.doc.r79618.tar.xz) = 77fadc226e33d7c26d2de017936aa0f203371e9e7cff01cab862ea5fdf680bab
+SHA512 (pdfcol.doc.r79618.tar.xz) = 63b5fb6d32f9224cad3c7f4c6c6465c0ce0f0715e2677b6016c100731c034ff296d9ee168769216f9fcf5bf257008fe480487b6e5b03db43d9c8af2cd7ebc76e
+Size (pdfcol.doc.r79618.tar.xz) = 219896 bytes
