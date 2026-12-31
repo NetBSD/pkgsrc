@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.11 2026/03/30 10:49:38 markd Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/31 22:35:32 markd Exp $
 
 DISTNAME=	overpic
-PKGNAME=	tex-${DISTNAME}-2.2
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME}-2.3
+TEXLIVE_REV=	79813
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/overpic
