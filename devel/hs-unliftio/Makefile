@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2026/11/13 14:39:24 pho Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/31 12:10:02 pho Exp $
 
-DISTNAME=	unliftio-0.2.25.0
-PKGREVISION=	6
+DISTNAME=	unliftio-0.2.25.1
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
