@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2025/01/31 08:04:16 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 19:37:44 pho Exp $
 
-BLAKE2s (quickcheck-instances-0.3.32.tar.gz) = c671ed75fce57b3e336ce239242250e9a3e4f65caaef1149f2c1c44f0feee58f
-SHA512 (quickcheck-instances-0.3.32.tar.gz) = 3ffda3fa607877f8efc232d8aa97930b10c167aa1aa5e839ad4fb9f44ed0e594346b8cec56c5949916c74b3ec3e9e0d6ce6eae8fe8db98da9fb57481fb928739
-Size (quickcheck-instances-0.3.32.tar.gz) = 12831 bytes
+BLAKE2s (quickcheck-instances-0.4.tar.gz) = 5752b5dfd6b0296ff86afdc65e99e354816846ada3007026fd3e13bda9048ad4
+SHA512 (quickcheck-instances-0.4.tar.gz) = 3bd6bb301ecf3e2fd8a00d22e1f57ffd993ba9ad52335618921d47282d175c9ede46850d304ec3c101c0771ed64a742c763af4ee5d2970b7bbc22c41eeece588
+Size (quickcheck-instances-0.4.tar.gz) = 12094 bytes

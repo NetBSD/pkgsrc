@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.7 2026/11/13 14:39:13 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.8 2026/12/31 19:37:44 pho Exp $
 
 BUILDLINK_TREE+=	hs-quickcheck-instances
 
 .if !defined(HS_QUICKCHECK_INSTANCES_BUILDLINK3_MK)
 HS_QUICKCHECK_INSTANCES_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-quickcheck-instances+=	hs-quickcheck-instances>=0.3.32
-BUILDLINK_ABI_DEPENDS.hs-quickcheck-instances+=	hs-quickcheck-instances>=0.3.32nb4
+BUILDLINK_API_DEPENDS.hs-quickcheck-instances+=	hs-quickcheck-instances>=0.4
+BUILDLINK_ABI_DEPENDS.hs-quickcheck-instances+=	hs-quickcheck-instances>=0.4
 BUILDLINK_PKGSRCDIR.hs-quickcheck-instances?=	../../devel/hs-quickcheck-instances
 
 .include "../../devel/hs-QuickCheck/buildlink3.mk"
@@ -16,8 +16,6 @@ BUILDLINK_PKGSRCDIR.hs-quickcheck-instances?=	../../devel/hs-quickcheck-instance
 .include "../../devel/hs-hashable/buildlink3.mk"
 .include "../../math/hs-integer-logarithms/buildlink3.mk"
 .include "../../time/hs-old-time/buildlink3.mk"
-.include "../../devel/hs-OneTuple/buildlink3.mk"
-.include "../../devel/hs-primitive/buildlink3.mk"
 .include "../../math/hs-scientific/buildlink3.mk"
 .include "../../devel/hs-strict/buildlink3.mk"
 .include "../../devel/hs-tagged/buildlink3.mk"

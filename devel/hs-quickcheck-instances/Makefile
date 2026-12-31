@@ -1,12 +1,16 @@
-# $NetBSD: Makefile,v 1.7 2026/11/13 14:39:13 pho Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/31 19:37:44 pho Exp $
 
-DISTNAME=	quickcheck-instances-0.3.32
-PKGREVISION=	4
+DISTNAME=	quickcheck-instances-0.4
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Common quickcheck instances
 LICENSE=	modified-bsd
+
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	QuickCheck \
+	base \
+	tagged
 
 .include "../../devel/hs-QuickCheck/buildlink3.mk"
 .include "../../devel/hs-splitmix/buildlink3.mk"
@@ -15,8 +19,6 @@ LICENSE=	modified-bsd
 .include "../../devel/hs-hashable/buildlink3.mk"
 .include "../../math/hs-integer-logarithms/buildlink3.mk"
 .include "../../time/hs-old-time/buildlink3.mk"
-.include "../../devel/hs-OneTuple/buildlink3.mk"
-.include "../../devel/hs-primitive/buildlink3.mk"
 .include "../../math/hs-scientific/buildlink3.mk"
 .include "../../devel/hs-strict/buildlink3.mk"
 .include "../../devel/hs-tagged/buildlink3.mk"
