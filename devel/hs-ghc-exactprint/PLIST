@@ -1,13 +1,10 @@
-@comment $NetBSD: PLIST,v 1.5 2025/01/31 04:51:16 pho Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/31 18:30:10 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint/ExactPrint.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint/ExactPrint.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint/ExactPrint.p_hi
-${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint/Lookup.dyn_hi
-lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint/Lookup.hi
-${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint/Lookup.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint/Parsers.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint/Parsers.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Language/Haskell/GHC/ExactPrint/Parsers.p_hi
@@ -31,7 +28,6 @@ lib/ghc-exactprint-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/ChangeLog
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/Language-Haskell-GHC-ExactPrint-ExactPrint.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/Language-Haskell-GHC-ExactPrint-Lookup.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/Language-Haskell-GHC-ExactPrint-Parsers.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/Language-Haskell-GHC-ExactPrint-Preprocess.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/Language-Haskell-GHC-ExactPrint-Transform.html
@@ -47,7 +43,6 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/doc-index
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/doc-index-G.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/doc-index-H.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/doc-index-I.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/doc-index-K.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/doc-index-L.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/doc-index-M.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghc-exactprint-${PKGVERSION}/html/doc-index-N.html

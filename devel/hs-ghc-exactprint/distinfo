@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2025/01/31 15:08:34 pho Exp $
+$NetBSD: distinfo,v 1.7 2026/12/31 18:30:10 pho Exp $
 
-BLAKE2s (ghc-exactprint-1.9.0.0.tar.gz) = 4aba35653602709936a95117e66258f2f477da658971ca33731bd542719d913d
-SHA512 (ghc-exactprint-1.9.0.0.tar.gz) = 5bbdb24a42452b2e3f79c5a6dcd9c1ef36c8cea4d10045b36bb6170623c471cf869eac21641f9fee5de1d3b52995c23eb86c03d7eb357dfeb0243a02c5945673
-Size (ghc-exactprint-1.9.0.0.tar.gz) = 423860 bytes
+BLAKE2s (ghc-exactprint-1.14.4.0.tar.gz) = 9c74aa56a063544746777ed42449ab60b5a4107cdec7e0af2f40cbfc398a6b13
+SHA512 (ghc-exactprint-1.14.4.0.tar.gz) = 29c9ca25bc13c574bb16d06dcf9e4e63cecbded5f65864d5295f2eef48bdaa434beb0d590493eaadcdd8ef978d56c13bf524712ab3197a870871cb0c7762530e
+Size (ghc-exactprint-1.14.4.0.tar.gz) = 423754 bytes
