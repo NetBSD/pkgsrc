@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2024/04/30 13:30:03 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 10:44:12 pho Exp $
 
-BLAKE2s (hslua-classes-2.3.1.tar.gz) = 070242a0fa68ec050ee0c7d5d292e5d554504ca2e888855d4de0332f69a48008
-SHA512 (hslua-classes-2.3.1.tar.gz) = ccd3d3e182e82a5f4270a1770770b96ab071b8819f9582f5417843e961f7a08b67cf9b4320ccc2a630e6ec1eddeecb9ae589a55fa293b4c393da4e4d3d5705a9
-Size (hslua-classes-2.3.1.tar.gz) = 11634 bytes
+BLAKE2s (hslua-classes-2.3.2.tar.gz) = 5528b74188f40ceaec9193a7ea9b13ec1badddbf189283eedbdbbdba15b619b4
+SHA512 (hslua-classes-2.3.2.tar.gz) = 3a556844754a827bca09b7b198007936ed1e6a848825df7c911968cdec84d750d4ea51329084a547f0b71e2411ca1a885c1ac59d603df29b53a95ea7353f922d
+Size (hslua-classes-2.3.2.tar.gz) = 11624 bytes
