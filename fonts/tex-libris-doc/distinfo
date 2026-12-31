@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/05/08 10:21:56 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 02:09:11 markd Exp $
 
-BLAKE2s (libris.doc.r72484.tar.xz) = 7b3df32e2754d581c704da7f767e53d6141d42c093c0cb6bf8f9f9baffe4d241
-SHA512 (libris.doc.r72484.tar.xz) = 47d57f85f73c20f5e855d940d07bf8a259fad143617b3623d52e1f9f8eef190d1768c4500a7f62fd392ef5d1d58dd1fe393057b03b676c14c6c2b0ef215f1572
-Size (libris.doc.r72484.tar.xz) = 1466788 bytes
+BLAKE2s (libris.doc.r81011.tar.xz) = c9b3413851f25739262273694e5852fda9e4d09a3ccbdbcd99ce048533fdcf62
+SHA512 (libris.doc.r81011.tar.xz) = 05b7032e9eda148ec0b7513356d4a36170896f49eb6125ff079db3a79b810439012b3a22a09d77063710d6b2d87881c632733466335d4b299165d374484f603e
+Size (libris.doc.r81011.tar.xz) = 1466784 bytes

@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.4 2025/05/08 10:21:56 markd Exp $
+# $NetBSD: Makefile,v 1.5 2026/12/31 02:09:11 markd Exp $
 
 DISTNAME=	libris.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.1
-TEXLIVE_REV=	72484
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.1.81011
+TEXLIVE_REV=	81011
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/libris
