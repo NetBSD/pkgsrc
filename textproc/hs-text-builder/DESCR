@@ -1,0 +1,10 @@
+Fast strict text builder and simple type-safe formatting library.
+
+The builder abstraction provided by this library is much faster than the
+standard lazy Builder and even the recently introduced StrictTextBuilder
+from "text". Benchmarks are distributed with the source code. You can see
+the results in the README file.
+
+The abstraction constructs text in two phases. In the first one it estimates
+the size of the byte array and in the second one it allocates it once and
+populates it in one go.

@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/31 09:14:51 pho Exp $
+
+BLAKE2s (text-builder-1.0.0.6.tar.gz) = c2de8127f0ba0aa82cdcb64c96c2b3a6abed71fd7fa5a8e66ccbddc2e32fdad6
+SHA512 (text-builder-1.0.0.6.tar.gz) = 7effe0b4f2be872faa2ea32bc5c463a05b93424b2bde9a48bac322dd022ad22e13c409011fb6418cc471f3b2e026670704a691e0630499d50c3bb424d65bd4e9
+Size (text-builder-1.0.0.6.tar.gz) = 13114 bytes
