@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9782 2026/12/31 20:19:26 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9783 2026/12/31 20:29:57 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14464,3 +14464,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/hs-mod to 0.2.2.0 [pho 2026-12-31]
 	Updated devel/hs-lsp-types to 2.4.0.0 [pho 2026-12-31]
 	Updated devel/hs-sorted-list to 0.3.1.0 [pho 2026-12-31]
+	Updated devel/hs-lsp to 2.8.0.0 [pho 2026-12-31]
