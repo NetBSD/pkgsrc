@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9699 2026/12/31 11:36:50 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9700 2026/12/31 11:43:00 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14380,3 +14380,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-word8 to 0.1.4 [pho 2026-12-31]
 	Updated www/hs-http-api-data to 0.7 [pho 2026-12-31]
 	Updated devel/hs-mmorph to 1.2.2 [pho 2026-12-31]
+	Updated devel/hs-some to 1.1 [pho 2026-12-31]
