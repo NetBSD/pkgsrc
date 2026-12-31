@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.33 2026/12/06 09:10:19 adam Exp $
+$NetBSD: distinfo,v 1.34 2026/12/31 10:02:07 adam Exp $
 
-BLAKE2s (wcwidth-0.9.6.tar.gz) = 6fc9df1a7725245fd2af1de5aabeadd6ec63fe1ec39f0f07b6838da508fd6ac6
-SHA512 (wcwidth-0.9.6.tar.gz) = b2b72f29c897f7e068463f7f46daf0fc2de2e42186259becb5b54a60202a79944694e71e774ba5881dfbcf0144d086a869f160f1472675328d3da0e231e43967
-Size (wcwidth-0.9.6.tar.gz) = 1029157 bytes
+BLAKE2s (wcwidth-0.9.7.tar.gz) = faaa68a6fb8815610945453aa9c850162ecd379fa4749a54556f171d49e615f3
+SHA512 (wcwidth-0.9.7.tar.gz) = f0f13b501fd444050445ee8379940b53c851545a7b54e4c26c4f7ea107e564250a7f1994357b299a52447262c64707835906da39e85885afbb0155ad9b3f8410
+Size (wcwidth-0.9.7.tar.gz) = 1045063 bytes

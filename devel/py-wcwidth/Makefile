@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.38 2026/12/06 09:10:19 adam Exp $
+# $NetBSD: Makefile,v 1.39 2026/12/31 10:02:07 adam Exp $
 
-DISTNAME=	wcwidth-0.9.6
+DISTNAME=	wcwidth-0.9.7
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
 CATEGORIES=	devel python
 MASTER_SITES=	${MASTER_SITE_PYPI:=w/wcwidth/}

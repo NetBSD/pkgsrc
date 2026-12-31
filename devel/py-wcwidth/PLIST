@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.16 2026/11/22 20:03:02 wiz Exp $
+@comment $NetBSD: PLIST,v 1.17 2026/12/31 10:02:07 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -55,6 +55,9 @@ ${PYSITELIB}/wcwidth/table_ambiguous.pyo
 ${PYSITELIB}/wcwidth/table_grapheme.py
 ${PYSITELIB}/wcwidth/table_grapheme.pyc
 ${PYSITELIB}/wcwidth/table_grapheme.pyo
+${PYSITELIB}/wcwidth/table_grapheme_dfa.py
+${PYSITELIB}/wcwidth/table_grapheme_dfa.pyc
+${PYSITELIB}/wcwidth/table_grapheme_dfa.pyo
 ${PYSITELIB}/wcwidth/table_grapheme_overrides/__init__.py
 ${PYSITELIB}/wcwidth/table_grapheme_overrides/__init__.pyc
 ${PYSITELIB}/wcwidth/table_grapheme_overrides/__init__.pyo
