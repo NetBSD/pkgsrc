@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.192 2026/12/18 13:33:19 wiz Exp $
+# $NetBSD: Makefile,v 1.193 2026/12/31 10:36:46 adam Exp $
 
-DISTNAME=	stellarium-26.3
-PKGREVISION=	4
+DISTNAME=	stellarium-26.4
 CATEGORIES=	misc
 MASTER_SITES=	${MASTER_SITE_GITHUB:=Stellarium/}
 GITHUB_RELEASE=	v${PKGVERSION_NOREV}

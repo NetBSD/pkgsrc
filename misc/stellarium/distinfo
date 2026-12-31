@@ -1,6 +1,6 @@
-$NetBSD: distinfo,v 1.79 2026/09/29 14:02:46 wiz Exp $
+$NetBSD: distinfo,v 1.80 2026/12/31 10:36:46 adam Exp $
 
-BLAKE2s (stellarium-26.3.tar.xz) = ff946b6ce83fa5e639f96a5d283fbc56241be7c3b4e92c864d9ec3387d9ff58d
-SHA512 (stellarium-26.3.tar.xz) = aa11f3c63a8d25f9cb1158e36c67f3dfcccce19ce63edc13d8e1fe3752ad0321f6b7ce672fbe1907ea5490e96ad17285529813c33a98d537c9ecdefb8dd3684a
-Size (stellarium-26.3.tar.xz) = 487843176 bytes
+BLAKE2s (stellarium-26.4.tar.xz) = b219c3e9aa76d10b002f3e7de863e0a09e3ae4c070475d9dc0205a347de00566
+SHA512 (stellarium-26.4.tar.xz) = 5c5aa703b0d3fc7f98d37daf1c85056edc7a60cc31a57277114a12ed9107295256259839e40be86890be69914614f20689b709c8f9ae90108a62244d02d1230c
+Size (stellarium-26.4.tar.xz) = 491109660 bytes
 SHA1 (patch-CMakeLists.txt) = 18d962c550daa1809667c2f70afd25c461d03584
