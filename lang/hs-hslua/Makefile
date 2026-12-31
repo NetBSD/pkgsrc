@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/11/13 14:39:29 pho Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/31 10:50:21 pho Exp $
 
-DISTNAME=	hslua-2.3.1
-PKGREVISION=	5
+DISTNAME=	hslua-2.5.0
 CATEGORIES=	lang
 
 MAINTAINER=	szptvlfn@NetBSD.org

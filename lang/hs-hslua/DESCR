@@ -1,2 +1,5 @@
-HsLua provides bindings, wrappers, types, and helper functions to
-bridge Haskell and Lua.
+HsLua provides wrappers and helpers to bridge Haskell and Lua
+(https://www.lua.org/).
+
+It builds upon the lua package, which allows to bundle a Lua interpreter
+with a Haskell program.

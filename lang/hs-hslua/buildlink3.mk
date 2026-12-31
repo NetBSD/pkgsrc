@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.18 2026/11/13 14:39:29 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.19 2026/12/31 10:50:21 pho Exp $
 
 BUILDLINK_TREE+=	hs-hslua
 
 .if !defined(HS_HSLUA_BUILDLINK3_MK)
 HS_HSLUA_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-hslua+=	hs-hslua>=2.3.1
-BUILDLINK_ABI_DEPENDS.hs-hslua+=	hs-hslua>=2.3.1nb5
+BUILDLINK_API_DEPENDS.hs-hslua+=	hs-hslua>=2.5.0
+BUILDLINK_ABI_DEPENDS.hs-hslua+=	hs-hslua>=2.5.0
 BUILDLINK_PKGSRCDIR.hs-hslua?=		../../lang/hs-hslua
 
 .include "../../converters/hs-hslua-aeson/buildlink3.mk"
