@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2025/01/30 12:16:09 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 01:57:35 pho Exp $
 
-BLAKE2s (djot-0.1.2.2.tar.gz) = f39cfdd1d26247a1cce9c53441af470a00e5610caa78c02e39ef452aa13e41d5
-SHA512 (djot-0.1.2.2.tar.gz) = ba2c1aae9039913e8b11944e9e8edfee3dffa8e7431abfea4510ea1da6ed93c7a41a4ca76591de4fd02c43e3662889ca017072a9e85ca82abc86d4408463ff2f
-Size (djot-0.1.2.2.tar.gz) = 124501 bytes
+BLAKE2s (djot-0.1.4.3.tar.gz) = d8f99a14f8a3b6ed2b6bc85f9b6b5b25e90e62dee05f9fb7730f18582858e897
+SHA512 (djot-0.1.4.3.tar.gz) = e0be0ef91c78fcb866edf64be04d123f9a1abbb75e09dd47a7c1fae916e550c462f45c5bee900dc81d86238e7f0268ef67581404c83d535938b0286bf9e228b9
+Size (djot-0.1.4.3.tar.gz) = 129254 bytes

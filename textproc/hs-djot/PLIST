@@ -1,5 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2024/05/04 11:45:51 pho Exp $
-bin/djoths
+@comment $NetBSD: PLIST,v 1.2 2026/12/31 01:57:35 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Djot.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Djot.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Djot.p_hi
@@ -27,6 +26,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Djot/Options.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Djot/Parse.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Djot/Parse.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Djot/Parse.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Paths_djot.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Paths_djot.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Paths_djot.p_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
