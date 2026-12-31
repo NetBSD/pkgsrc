@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9720 2026/12/31 12:44:40 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9721 2026/12/31 12:50:35 pin Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14399,5 +14399,7 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/git-delta to 0.26.3 [wiz 2026-12-31]
 	Updated devel/hs-psqueues to 0.2.8.3 [pho 2026-12-31]
 	Updated net/hs-network-control to 0.2.0 [pho 2026-12-31]
+	Updated sysutils/mirador to 1.29.0 [pin 2026-12-31]
 	Updated www/hs-http-semantics to 0.5.2 [pho 2026-12-31]
 	Updated www/hs-http2 to 5.5.4 [pho 2026-12-31]
+	Updated www/wikid to 4.2.1 [pin 2026-12-31]
