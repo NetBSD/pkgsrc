@@ -1,7 +1,9 @@
-@comment $NetBSD: PLIST,v 1.1 2026/04/03 01:49:50 markd Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/31 02:21:41 markd Exp $
 share/texmf-dist/doc/latex/ltx-talk/CHANGELOG.md
 share/texmf-dist/doc/latex/ltx-talk/CONTRIBUTING.md
 share/texmf-dist/doc/latex/ltx-talk/README.md
+share/texmf-dist/doc/latex/ltx-talk/background-image-single-frame.pdf
+share/texmf-dist/doc/latex/ltx-talk/background-image-single-frame.tex
 share/texmf-dist/doc/latex/ltx-talk/background-image.pdf
 share/texmf-dist/doc/latex/ltx-talk/background-image.tex
 share/texmf-dist/doc/latex/ltx-talk/float-centering.pdf
@@ -11,18 +13,20 @@ share/texmf-dist/doc/latex/ltx-talk/footer-text.tex
 share/texmf-dist/doc/latex/ltx-talk/header-footer-color.pdf
 share/texmf-dist/doc/latex/ltx-talk/header-footer-color.tex
 share/texmf-dist/doc/latex/ltx-talk/index.md
-share/texmf-dist/doc/latex/ltx-talk/lists-actions.pdf
-share/texmf-dist/doc/latex/ltx-talk/lists-actions.tex
-share/texmf-dist/doc/latex/ltx-talk/lists-overlays.pdf
-share/texmf-dist/doc/latex/ltx-talk/lists-overlays.tex
+share/texmf-dist/doc/latex/ltx-talk/list-actions.pdf
+share/texmf-dist/doc/latex/ltx-talk/list-actions.tex
+share/texmf-dist/doc/latex/ltx-talk/list-overlays.pdf
+share/texmf-dist/doc/latex/ltx-talk/list-overlays.tex
+share/texmf-dist/doc/latex/ltx-talk/list-relative-overlays.pdf
+share/texmf-dist/doc/latex/ltx-talk/list-relative-overlays.tex
 share/texmf-dist/doc/latex/ltx-talk/ltx-talk-code.pdf
 share/texmf-dist/doc/latex/ltx-talk/ltx-talk-code.tex
 share/texmf-dist/doc/latex/ltx-talk/ltx-talk.pdf
 share/texmf-dist/doc/latex/ltx-talk/ltx-talk.tex
 share/texmf-dist/doc/latex/ltx-talk/math-fonts.pdf
 share/texmf-dist/doc/latex/ltx-talk/math-fonts.tex
-share/texmf-dist/doc/latex/ltx-talk/overlays-opacity.pdf
-share/texmf-dist/doc/latex/ltx-talk/overlays-opacity.tex
+share/texmf-dist/doc/latex/ltx-talk/overlay-opacity.pdf
+share/texmf-dist/doc/latex/ltx-talk/overlay-opacity.tex
 share/texmf-dist/doc/latex/ltx-talk/titlepage-styling.pdf
 share/texmf-dist/doc/latex/ltx-talk/titlepage-styling.tex
 share/texmf-dist/doc/latex/ltx-talk/totalframes.pdf

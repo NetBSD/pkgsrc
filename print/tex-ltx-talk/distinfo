@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/04/03 23:36:06 markd Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 02:21:41 markd Exp $
 
-BLAKE2s (ltx-talk.r78575.tar.xz) = 396dc66bb50512eda6613a61fa129fec9778a99bfa4a7c82bac32254cae3fcef
-SHA512 (ltx-talk.r78575.tar.xz) = 7bff9af76606cd8e708f58dc6b64ddca6a5ac93ca9722e76adbfaddd83cf252d800ab3d8cb1dfa1aa67b7b2b463ea78e7287a6eb95e46683d7d780b8788a907c
-Size (ltx-talk.r78575.tar.xz) = 13688 bytes
+BLAKE2s (ltx-talk.r81594.tar.xz) = fc153345c78e2880b244ce913d655e87a59a6267afc612809cc14f238cd3acc8
+SHA512 (ltx-talk.r81594.tar.xz) = a568ad39a40bc2fe872ea64f8edd94ee36c877635412c1fe0ce53c3d5ac2190f38a1c466f0e524ac823e448353a0c708312a7925256f52d85f496751322999fa
+Size (ltx-talk.r81594.tar.xz) = 15932 bytes
