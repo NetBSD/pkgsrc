@@ -1,4 +1,4 @@
-# $NetBSD: haskell.mk,v 1.75 2026/12/29 08:17:48 pho Exp $
+# $NetBSD: haskell.mk,v 1.76 2026/12/31 00:15:25 pho Exp $
 #
 # This Makefile fragment handles Haskell Cabal packages. Package
 # configuration, building, installation, registration and unregistration
@@ -173,7 +173,8 @@ HASKELL_DISABLE_EXECUTABLES?=		# empty
 HASKELL_DISABLE_LIBRARIES?=		# empty
 HASKELL_UNRESTRICT_DEPENDENCIES?=	# empty
 
-.include "../../lang/ghc910/buildlink3.mk"
+# The default compiler we use for all Haskell packages.
+.include "../../lang/ghc914/buildlink3.mk"
 
 # Some Cabal packages requires preprocessors to build, and we don't
 # want them to implicitly depend on such tools. Place dummy scripts by
@@ -486,9 +487,11 @@ do-build:
 		${SETENV} ${MAKE_ENV} \
 		./Setup build ${PKG_VERBOSE:D-v} -j${_MAKE_JOBS_N}
 .if ${HASKELL_ENABLE_HADDOCK_DOCUMENTATION} == "yes"
+# Haddock needs to compile files again, when they use Template
+# Haskell. This means we must also tell Haddock to use our tmpdir.
 	${RUN} ${_ULIMIT_CMD} cd ${WRKSRC:Q} && \
 		${SETENV} ${MAKE_ENV} \
-		./Setup haddock ${PKG_VERBOSE:D-v}
+		./Setup haddock --ghc-options=-tmpdir\ ${_HASKELL_TMPDIR:Q} ${PKG_VERBOSE:D-v}
 .endif
 
 # Define install target. We need installed-pkg-config to be installed
