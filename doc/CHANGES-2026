@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9736 2026/12/31 14:09:26 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9737 2026/12/31 14:13:10 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14418,3 +14418,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-monad-logger to 0.3.42 [pho 2026-12-31]
 	Updated devel/hs-resource-pool to 0.5.1.0 [pho 2026-12-31]
 	Updated devel/hs-parser-combinators to 1.4.0 [pho 2026-12-31]
+	Updated textproc/hs-megaparsec to 10.0.2 [pho 2026-12-31]
