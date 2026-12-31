@@ -1,16 +1,11 @@
-# $NetBSD: Makefile,v 1.19 2026/11/13 14:39:55 pho Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/31 07:54:21 pho Exp $
 
-DISTNAME=	regex-tdfa-1.3.2.2
-PKGREVISION=	6
+DISTNAME=	regex-tdfa-1.3.2.7
 CATEGORIES=	textproc
 
-MAINTAINER=	pho@cielonegro.org
+MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Pure Haskell Tagged DFA Backend for "Text.Regex" (regex-base)
 LICENSE=	modified-bsd
-
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	containers	\
-	text
 
 .include "../../mk/haskell.mk"
 .include "../../textproc/hs-regex-base/buildlink3.mk"
