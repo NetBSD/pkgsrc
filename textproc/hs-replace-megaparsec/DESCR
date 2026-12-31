@@ -1,0 +1,3 @@
+Find text patterns, replace the patterns, split on the patterns. Use
+Megaparsec monadic parsers instead of regular expressions for pattern
+matching.

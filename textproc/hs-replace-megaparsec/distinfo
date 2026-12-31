@@ -1,0 +1,6 @@
+$NetBSD: distinfo,v 1.1 2026/12/31 14:27:12 pho Exp $
+
+BLAKE2s (replace-megaparsec-1.5.0.1.tar.gz) = 06ded45085f2805589eb933a89654b6bb237d7bede7e90f75f509cf12b1d248a
+SHA512 (replace-megaparsec-1.5.0.1.tar.gz) = b1aa1b161c2ad1f5c93d17e0ab7f47cb8c06aa8c1401ab7c5cb21fb52a29dc42ec454cb8fb751061da07e042cb8a70faeb2438ea5ac361e7865208719abb8417
+Size (replace-megaparsec-1.5.0.1.tar.gz) = 15376 bytes
+SHA1 (patch-src_Replace_Megaparsec.hs) = 82c75903c68e676957fcd5029656bde809f87ecb
