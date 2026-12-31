@@ -1,9 +1,15 @@
-@comment $NetBSD: PLIST,v 1.5 2025/01/31 02:20:14 pho Exp $
+@comment $NetBSD: PLIST,v 1.6 2026/12/31 18:09:17 pho Exp $
 lib/Diff-${PKGVERSION}/${HS_VERSION}/package-description
 lib/Diff-${PKGVERSION}/${HS_VERSION}/package-id
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/Diff.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/Diff.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/Diff.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/Diff/Refinement.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/Diff/Refinement.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/Diff/Refinement.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/Diff/Type.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/Diff/Type.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/Diff/Type.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/DiffContext.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/DiffContext.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Algorithm/DiffContext.p_hi
@@ -19,6 +25,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/Diff-${PKGVERSION}/html/Data-Algorithm-Diff
 ${PLIST.doc}share/doc/${HS_PLATFORM}/Diff-${PKGVERSION}/html/Data-Algorithm-DiffContext.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/Diff-${PKGVERSION}/html/Data-Algorithm-DiffOutput.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/Diff-${PKGVERSION}/html/Diff.haddock
+${PLIST.doc}share/doc/${HS_PLATFORM}/Diff-${PKGVERSION}/html/README.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/Diff-${PKGVERSION}/html/doc-index.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/Diff-${PKGVERSION}/html/haddock-bundle.min.js
 ${PLIST.doc}share/doc/${HS_PLATFORM}/Diff-${PKGVERSION}/html/index.html

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2026/11/13 14:39:47 pho Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/31 18:09:17 pho Exp $
 
-DISTNAME=	Diff-1.0.2
-PKGREVISION=	4
+DISTNAME=	Diff-2.0.1
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
