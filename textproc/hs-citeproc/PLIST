@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/05/03 10:03:11 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 01:35:54 pho Exp $
 bin/citeproc
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Citeproc.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Citeproc.hi
@@ -38,6 +38,7 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 lib/citeproc-${PKGVERSION}/${HS_VERSION}/package-description
 lib/citeproc-${PKGVERSION}/${HS_VERSION}/package-id
+man/man1/citeproc.1
 share/doc/${HS_PLATFORM}/citeproc-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/citeproc-${PKGVERSION}/html/CHANGELOG.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/citeproc-${PKGVERSION}/html/Citeproc-CaseTransform.html
