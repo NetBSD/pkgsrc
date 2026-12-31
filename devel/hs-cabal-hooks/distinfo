@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/31 19:11:06 pho Exp $
+
+BLAKE2s (Cabal-hooks-3.16.tar.gz) = 63a60f200fdfe0e0aea27039e64c47fdbebc65997da66ca5b155997bc86d141c
+SHA512 (Cabal-hooks-3.16.tar.gz) = 9b3112cf77855e743b19b5e098ee2a5cbc1392b8c9c7b9bb138514d5d6c23d60e213d53679386843a0fe0f73bc87e601f585c1b2be50755d8ddbe436dbaab282
+Size (Cabal-hooks-3.16.tar.gz) = 7668 bytes
