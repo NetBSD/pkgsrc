@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/01/09 23:23:47 wiz Exp $
+$NetBSD: distinfo,v 1.9 2026/12/31 01:49:54 pho Exp $
 
-BLAKE2s (doclayout-0.5.tar.gz) = 1dbe7a321630ba34c168df09f07b2e260a3c136b20af84a68e326a1743d9e04e
-SHA512 (doclayout-0.5.tar.gz) = 173a7c32a6bb227b52b07fc1f6c2161d837c7e3978f343ce94ad87ca94776833b116ee6eb1a011883d57158b29377aa217a3581a64b63c842d8c6e3b20a022f7
-Size (doclayout-0.5.tar.gz) = 43437 bytes
+BLAKE2s (doclayout-0.6.1.tar.gz) = 77c88b55e5c5c60d8495737ff23bd4611a46c02cec842b53ac985876bf0391f4
+SHA512 (doclayout-0.6.1.tar.gz) = faf6a19dc170729f0637b4bcb7911d864aff6642ed43734e8a4f509cc9d82796c72daf9a857929b6dbd91af1745ef19452c85c0cf1b038880f82a0a60c0c973c
+Size (doclayout-0.6.1.tar.gz) = 49117 bytes

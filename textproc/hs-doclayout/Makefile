@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/11/13 14:39:51 pho Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/31 01:49:54 pho Exp $
 
-DISTNAME=	doclayout-0.5
-PKGREVISION=	4
+DISTNAME=	doclayout-0.6.1
 CATEGORIES=	textproc
 
 MAINTAINER=	pho@cielonegro.org
