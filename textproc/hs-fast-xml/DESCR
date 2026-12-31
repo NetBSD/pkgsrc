@@ -1,0 +1,12 @@
+A fast, complete, non-validating XML 1.0 parser for strict ByteString input,
+built on flatparse. It checks well-formedness fully, handles DTD entities
+and attribute defaults, and passes the applicable W3C XML Conformance Test
+Suite.
+
+Safe by default: no external entities, and capped entity expansion. Accepts
+UTF-8, UTF-16, US-ASCII and ISO-8859-1.
+
+Strings you keep keep the whole input in memory. Names, attribute values and
+text are slices of the input, not copies, so one short string kept from a
+large document keeps all of it alive. Copy what outlives the document, with
+Data.ByteString.copy or Text.XML.Fast.Types.copyElement.
