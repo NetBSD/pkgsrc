@@ -1,0 +1,19 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/31 00:47:30 pho Exp $
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Distribution/Extra/Doctest.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Distribution/Extra/Doctest.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Distribution/Extra/Doctest.p_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
+${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
+lib/cabal-doctest-${PKGVERSION}/${HS_VERSION}/package-description
+lib/cabal-doctest-${PKGVERSION}/${HS_VERSION}/package-id
+share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/LICENSE
+${PLIST.doc}share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/html/Distribution-Extra-Doctest.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/html/cabal-doctest.haddock
+${PLIST.doc}share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/html/doc-index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/html/haddock-bundle.min.js
+${PLIST.doc}share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/html/index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/html/linuwial.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/html/meta.json
+${PLIST.doc}share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/html/quick-jump.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/cabal-doctest-${PKGVERSION}/html/synopsis.png

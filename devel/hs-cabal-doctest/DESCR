@@ -1,0 +1,3 @@
+As of now (end of 2024), there isn't cabal doctest command. Yet, to properly
+work, doctest needs plenty of configuration. This library provides the
+common bits for writing a custom Setup.hs.

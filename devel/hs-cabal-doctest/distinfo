@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/31 00:47:30 pho Exp $
+
+BLAKE2s (cabal-doctest-1.0.13.tar.gz) = 7d317779299b4039d7ac7ff17eb3607c05369f7f5e6c0fb7ec43a92260af6fd1
+SHA512 (cabal-doctest-1.0.13.tar.gz) = 50343432d5b4bd2ac4105d2c79d14a5026cc4ffdcbcb28cc679971c871c122d780a2f04b6a10c7c402ead86c0d434476c12c797dce356ff74aaa98fd66ec5efb
+Size (cabal-doctest-1.0.13.tar.gz) = 13692 bytes
