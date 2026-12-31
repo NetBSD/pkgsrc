@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9714 2026/12/31 12:24:34 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9715 2026/12/31 12:27:30 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14395,3 +14395,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated net/hs-recv to 0.1.4 [pho 2026-12-31]
 	Updated net/hs-simple-sendfile to 0.2.34 [pho 2026-12-31]
 	Updated devel/gitte to 0.12.0 [wiz 2026-12-31]
+	Updated time/hs-time-manager to 0.5.4 [pho 2026-12-31]
