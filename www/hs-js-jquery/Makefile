@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:40:04 pho Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 19:30:29 pho Exp $
 
-DISTNAME=	js-jquery-3.3.1
-PKGREVISION=	11
+DISTNAME=	js-jquery-3.7.1
 CATEGORIES=	www
 
 MAINTAINER=	pho@cielonegro.org
