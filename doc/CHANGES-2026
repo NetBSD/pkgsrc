@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9708 2026/12/31 12:06:02 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9709 2026/12/31 12:07:23 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14389,3 +14389,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/hs-http-date to 0.0.13 [pho 2026-12-31]
 	Updated devel/hs-auto-update to 0.2.8 [pho 2026-12-31]
 	Updated sysutils/hs-easy-file to 0.2.6 [pho 2026-12-31]
+	Updated sysutils/hs-fast-logger to 3.3.1 [pho 2026-12-31]
