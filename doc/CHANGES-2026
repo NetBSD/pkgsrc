@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9695 2026/12/31 11:24:35 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9696 2026/12/31 11:26:02 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14376,3 +14376,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/hs-hslua-module-text to 1.2.0 [pho 2026-12-31]
 	Updated converters/hs-pandoc-lua-engine to 0.5.5 [pho 2026-12-31]
 	Updated devel/hs-boring to 0.2.2.1 [pho 2026-12-31]
+	Updated devel/hs-constraints to 0.14.4 [pho 2026-12-31]
