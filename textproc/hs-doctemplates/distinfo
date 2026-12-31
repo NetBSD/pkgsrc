@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/01/09 23:29:15 wiz Exp $
+$NetBSD: distinfo,v 1.8 2026/12/31 02:02:12 pho Exp $
 
-BLAKE2s (doctemplates-0.11.0.1.tar.gz) = cf9d4ba167564430bfd18bd9ad9ecee715b90b20af822e37b74db5e76fba258a
-SHA512 (doctemplates-0.11.0.1.tar.gz) = 0a7b8c085a1364040b99ddbd28f33784db1d67b007727ab32c9651f134e96737149df6ad411fe09d163df185196da17cb78607676edd306f9ed8b16844181d0b
-Size (doctemplates-0.11.0.1.tar.gz) = 27234 bytes
+BLAKE2s (doctemplates-0.12.tar.gz) = efb42eda0f4b93c6239bac581a76c06d2047da5d81a768696e0b3216d6e02e12
+SHA512 (doctemplates-0.12.tar.gz) = e5d4a55439178d7f6b1eae3ae5bc93251053eb7cb3423f68f5ca7e573f2e3410b2c953f277388160cecd81ab4506581b7e9fc16e867d6b9b3797add28f86a245
+Size (doctemplates-0.12.tar.gz) = 29021 bytes
