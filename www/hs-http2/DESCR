@@ -1,2 +1,1 @@
-HTTP/2 library including frames, priority queues, HPACK, client and
-server.
+HTTP/2 library including frames, HPACK, client and server.

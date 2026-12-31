@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2025/01/30 16:29:53 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 12:44:32 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Imports.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Imports.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Imports.p_hi
@@ -104,6 +104,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/EncodeFrame.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/HPACK.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/HPACK.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/HPACK.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/OutBodyIface.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/OutBodyIface.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/OutBodyIface.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Queue.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Queue.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Queue.p_hi
@@ -125,9 +128,15 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/StreamTable.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Sync.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Sync.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Sync.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/TokenBucket.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/TokenBucket.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/TokenBucket.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Types.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Types.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Types.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Watchdog.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Watchdog.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Watchdog.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Window.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Window.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/HTTP2/H2/Window.p_hi
