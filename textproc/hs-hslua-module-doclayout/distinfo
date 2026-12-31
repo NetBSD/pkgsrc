@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2025/01/09 23:47:29 wiz Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 11:08:48 pho Exp $
 
-BLAKE2s (hslua-module-doclayout-1.2.0.tar.gz) = ab46d5916ac240f522d1af110b80a0afe5333f8d5cfbc0f39ab838829badf490
-SHA512 (hslua-module-doclayout-1.2.0.tar.gz) = f1509092dfb4f30b03343b4b41a43217f7b75d3196adf27ca3db048533085f52eea579dbbc2c172029c2bfa1fcfdb6e0f7cd2c6185de75abe426332aa483625b
-Size (hslua-module-doclayout-1.2.0.tar.gz) = 11746 bytes
+BLAKE2s (hslua-module-doclayout-1.2.1.1.tar.gz) = 4646348df36065870643e1dd4459b8f5204fc6758bc37400e3683a5a6310705f
+SHA512 (hslua-module-doclayout-1.2.1.1.tar.gz) = 764aafb58cb1f061d6f6ea83a8da882290cf3af1c8f3207d7e2f61d00f133aadd0aeab98ef37a60e56a55c0fea58128392543dafe160f663440aef17433ae429
+Size (hslua-module-doclayout-1.2.1.1.tar.gz) = 11779 bytes
