@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.17 2026/11/13 14:38:43 pho Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/31 13:49:01 pho Exp $
 
-DISTNAME=	pandoc-cli-3.7.0.2
+DISTNAME=	pandoc-cli-3.15
 PKGNAME=	${DISTNAME}
-PKGREVISION=	2
 CATEGORIES=	converters
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

@@ -1,4 +1,4 @@
-# $NetBSD: options.mk,v 1.1 2024/05/05 09:27:05 pho Exp $
+# $NetBSD: options.mk,v 1.2 2026/12/31 13:49:01 pho Exp $
 
 PKG_OPTIONS_VAR=	PKG_OPTIONS.pandoc
 PKG_SUPPORTED_OPTIONS=	lua server
@@ -26,9 +26,9 @@ CONFIGURE_ARGS+=	-f-lua
 .if !empty(PKG_OPTIONS:Mserver)
 CONFIGURE_ARGS+=	-f server
 .include "../../converters/hs-pandoc-server/buildlink3.mk"
-.include "../../devel/hs-safe/buildlink3.mk"
 .include "../../www/hs-wai-extra/buildlink3.mk"
 .include "../../www/hs-warp/buildlink3.mk"
+.include "../../devel/hs-safe/buildlink3.mk"
 .else
 CONFIGURE_ARGS+=	-f-server
 .endif
