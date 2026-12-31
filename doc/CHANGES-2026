@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9780 2026/12/31 19:45:27 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9781 2026/12/31 20:17:07 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14462,3 +14462,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-generic-lens-core to 2.3.0.0 [pho 2026-12-31]
 	Updated devel/hs-generic-lens to 2.3.0.0 [pho 2026-12-31]
 	Updated math/hs-mod to 0.2.2.0 [pho 2026-12-31]
+	Updated devel/hs-lsp-types to 2.4.0.0 [pho 2026-12-31]
