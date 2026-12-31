@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9682 2026/12/31 10:37:06 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9683 2026/12/31 10:38:07 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14362,3 +14362,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/py-anyio to 4.17.0 [adam 2026-12-31]
 	Updated archivers/7-zip to 26.07 [adam 2026-12-31]
 	Updated misc/stellarium to 26.4 [adam 2026-12-31]
+	Updated devel/hs-hslua-module-system to 1.3.0 [pho 2026-12-31]
