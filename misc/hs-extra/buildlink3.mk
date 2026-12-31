@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.19 2026/11/13 14:39:37 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.20 2026/12/31 18:27:23 pho Exp $
 
 BUILDLINK_TREE+=	hs-extra
 
 .if !defined(HS_EXTRA_BUILDLINK3_MK)
 HS_EXTRA_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-extra+=	hs-extra>=1.8
-BUILDLINK_ABI_DEPENDS.hs-extra+=	hs-extra>=1.8nb4
+BUILDLINK_API_DEPENDS.hs-extra+=	hs-extra>=1.8.1
+BUILDLINK_ABI_DEPENDS.hs-extra+=	hs-extra>=1.8.1
 BUILDLINK_PKGSRCDIR.hs-extra?=		../../misc/hs-extra
 
 .include "../../time/hs-clock/buildlink3.mk"
