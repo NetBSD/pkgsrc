@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.15 2026/11/13 14:39:06 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.16 2026/12/31 20:16:59 pho Exp $
 
 BUILDLINK_TREE+=	hs-lsp-types
 
 .if !defined(HS_LSP_TYPES_BUILDLINK3_MK)
 HS_LSP_TYPES_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-lsp-types+=	hs-lsp-types>=2.3.0
-BUILDLINK_ABI_DEPENDS.hs-lsp-types+=	hs-lsp-types>=2.3.0.1nb4
+BUILDLINK_API_DEPENDS.hs-lsp-types+=	hs-lsp-types>=2.4.0
+BUILDLINK_ABI_DEPENDS.hs-lsp-types+=	hs-lsp-types>=2.4.0.0
 BUILDLINK_PKGSRCDIR.hs-lsp-types?=	../../devel/hs-lsp-types
 
 # lib:lsp-types
@@ -26,12 +26,16 @@ BUILDLINK_PKGSRCDIR.hs-lsp-types?=	../../devel/hs-lsp-types
 .include "../../devel/hs-some/buildlink3.mk"
 
 # lib:metamodel
+.include "../../converters/hs-aeson/buildlink3.mk"
 .include "../../devel/hs-file-embed/buildlink3.mk"
+.include "../../devel/hs-lens/buildlink3.mk"
 
 # lib:lsp-types-quickcheck
-.include "../../devel/hs-generic-arbitrary/buildlink3.mk"
+.include "../../devel/hs-row-types/buildlink3.mk"
 .include "../../devel/hs-QuickCheck/buildlink3.mk"
 .include "../../devel/hs-quickcheck-instances/buildlink3.mk"
+.include "../../devel/hs-generic-arbitrary/buildlink3.mk"
+
 .endif	# HS_LSP_TYPES_BUILDLINK3_MK
 
 BUILDLINK_TREE+=	-hs-lsp-types
