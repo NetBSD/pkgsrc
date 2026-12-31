@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2026/04/03 01:05:39 markd Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/31 02:27:47 markd Exp $
 
 DISTNAME=	lua-unicode-math.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-0.8
-TEXLIVE_REV=	78498
+PKGNAME=	tex-${DISTNAME:S/./-/}-0.11
+TEXLIVE_REV=	80357
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/lua-unicode-math

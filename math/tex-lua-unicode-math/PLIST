@@ -1,4 +1,6 @@
-@comment $NetBSD: PLIST,v 1.1 2026/04/03 01:05:38 markd Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/31 02:27:46 markd Exp $
+share/texmf-dist/tex/lualatex/lua-unicode-math/lua-unicode-math--amsfonts.sty
+share/texmf-dist/tex/lualatex/lua-unicode-math/lua-unicode-math--amssymb.sty
 share/texmf-dist/tex/lualatex/lua-unicode-math/lua-unicode-math--dots.lua
 share/texmf-dist/tex/lualatex/lua-unicode-math/lua-unicode-math--not.lua
 share/texmf-dist/tex/lualatex/lua-unicode-math/lua-unicode-math--prime.lua
@@ -65,6 +67,9 @@ share/texmf-dist/tex/lualatex/lua-unicode-math/tulibertinus-math.fd
 share/texmf-dist/tex/lualatex/lua-unicode-math/tulmm-sf.fd
 share/texmf-dist/tex/lualatex/lua-unicode-math/tulmm-ssf.fd
 share/texmf-dist/tex/lualatex/lua-unicode-math/tulmm.fd
+share/texmf-dist/tex/lualatex/lua-unicode-math/tulmr-base.fd
+share/texmf-dist/tex/lualatex/lua-unicode-math/tulmss-base.fd
+share/texmf-dist/tex/lualatex/lua-unicode-math/tulmtt-base.fd
 share/texmf-dist/tex/lualatex/lua-unicode-math/tuluciole-math-sf.fd
 share/texmf-dist/tex/lualatex/lua-unicode-math/tuluciole-math-ssf.fd
 share/texmf-dist/tex/lualatex/lua-unicode-math/tuluciole-math.fd

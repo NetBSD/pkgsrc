@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/04/03 01:05:39 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 02:27:47 markd Exp $
 
-BLAKE2s (lua-unicode-math.doc.r78498.tar.xz) = 432288ebdd704a4321de7decdd549dcff282f629d92031af5619ed4202b52a52
-SHA512 (lua-unicode-math.doc.r78498.tar.xz) = ce73e69afbea8a2ebbcce95a974066cb3c042ab63876fff94b462ce1a0de991eff84ba2ded9d572cac8e34631ab207832d6c0da136ea86e723824108b83027cf
-Size (lua-unicode-math.doc.r78498.tar.xz) = 96004 bytes
+BLAKE2s (lua-unicode-math.doc.r80357.tar.xz) = 5c791fa6d34317b2e78b61b3330dcf64300904838a83b4961a7a88f4d864d1a8
+SHA512 (lua-unicode-math.doc.r80357.tar.xz) = bcbb70b93fc1723835790802d4efd4bdc870dcc22283a4e288746eba78bd600ffa5bfca3cb67ebb9d3e9bb4e4b551ecdffedd1982790ef693e15c38782985c6e
+Size (lua-unicode-math.doc.r80357.tar.xz) = 102632 bytes
