@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9721 2026/12/31 12:50:35 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9722 2026/12/31 13:09:39 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14403,3 +14403,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/hs-http-semantics to 0.5.2 [pho 2026-12-31]
 	Updated www/hs-http2 to 5.5.4 [pho 2026-12-31]
 	Updated www/wikid to 4.2.1 [pin 2026-12-31]
+	Updated www/hs-warp to 3.5.1 [pho 2026-12-31]
