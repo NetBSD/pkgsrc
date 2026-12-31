@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1 2026/12/30 08:44:06 cp Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/31 08:49:26 wiz Exp $
 
 DISTNAME=	asbru-cm-6.4.1
 CATEGORIES=	net x11
@@ -28,7 +28,6 @@ DEPENDS+=	p5-IO-Stty-[0-9]*:../../devel/p5-IO-Stty
 DEPENDS+=	p5-YAML-[0-9]*:../../textproc/p5-YAML
 DEPENDS+=	p5-XML-Parser-[0-9]*:../../textproc/p5-XML-Parser
 DEPENDS+=	p5-Socket6-[0-9]*:../../net/p5-Socket6
-# WIP Perl dependencies
 DEPENDS+=	p5-Net-ARP-[0-9]*:../../net/p5-Net-ARP
 DEPENDS+=	p5-OSSP-uuid-[0-9]*:../../devel/p5-OSSP-uuid
 
