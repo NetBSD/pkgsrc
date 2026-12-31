@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.83 2026/11/13 14:38:44 pho Exp $
+# $NetBSD: Makefile,v 1.84 2026/12/31 16:49:37 pho Exp $
 
-DISTNAME=	darcs-2.18.5
+DISTNAME=	darcs-2.18.6
 PKGNAME=	${DISTNAME}
-PKGREVISION=	6
 CATEGORIES=	devel scm
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -10,16 +9,22 @@ HOMEPAGE=	http://www.darcs.net/
 COMMENT=	Distributed revision control system
 LICENSE=	gnu-gpl-v2
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base	\
-	crypton	\
-	hashable
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	base \
+	crypton \
+	hashable \
+	network \
+	ram \
+	tls
 
 # Use crypton instead of outdated cryptonite.
 SUBST_CLASSES+=		crypton
 SUBST_STAGE.crypton=	post-extract
 SUBST_FILES.crypton=	darcs.cabal
 SUBST_SED.crypton=	-e 's/cryptonite/crypton/g'
+
+# Using crypton means we must switch from memory to ram.
+SUBST_SED.crypton+=	-e 's/memory/ram/g'
 
 # If darcs is to be linked dynamically, it will depend on nearly 140 shared
 # objects and the dynamic linker will spend more than a second to resolve
@@ -32,20 +37,21 @@ HASKELL_ENABLE_SHARED_LIBRARY=	no
 # isn't meant to be used as a library.
 HASKELL_ENABLE_LIBRARY_PROFILING=	no
 
+SUBST_CLASSES+=		man
+SUBST_STAGE.man=	pre-configure
+SUBST_MESSAGE.man=	Substituting paths to manual pages
+SUBST_FILES.man=	Setup.hs
+SUBST_VARS.man=		PKGMANDIR
+
 INSTALLATION_DIRS+=	share/zsh/site-functions
 INSTALLATION_DIRS+=	share/bash-completion/completions
 INSTALLATION_DIRS+=	${PKGMANDIR}/man1
-
-.include "../../mk/bsd.prefs.mk"
 
 post-install:
 	${INSTALL_DATA} ${WRKSRC}/contrib/_darcs.zsh \
 		${DESTDIR}${PREFIX}/share/zsh/site-functions/_darcs
 	${INSTALL_DATA} ${WRKSRC}/contrib/darcs_completion \
 		${DESTDIR}${PREFIX}/share/bash-completion/completions/darcs
-.if ${PKGMANDIR} != "man"
-	${MV} ${DESTDIR}${PREFIX}/man/man1/darcs.* ${DESTDIR}${PREFIX}/${PKGMANDIR}/man1
-.endif
 
 .include "../../devel/hs-safe/buildlink3.mk"
 .include "../../textproc/hs-regex-base/buildlink3.mk"
@@ -53,7 +59,7 @@ post-install:
 .include "../../textproc/hs-regex-applicative/buildlink3.mk"
 .include "../../devel/hs-fgl/buildlink3.mk"
 .include "../../textproc/hs-html/buildlink3.mk"
-.include "../../devel/hs-memory/buildlink3.mk"
+.include "../../devel/hs-ram/buildlink3.mk"
 .include "../../security/hs-crypton/buildlink3.mk"
 .include "../../converters/hs-base16-bytestring/buildlink3.mk"
 .include "../../devel/hs-utf8-string/buildlink3.mk"
