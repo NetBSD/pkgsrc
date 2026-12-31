@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1636 2026/12/31 09:09:03 pho Exp $
+# $NetBSD: Makefile,v 1.1637 2026/12/31 09:15:08 pho Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -400,6 +400,7 @@ SUBDIR+=	hs-stringsearch
 SUBDIR+=	hs-tagsoup
 SUBDIR+=	hs-texmath
 SUBDIR+=	hs-text-ansi
+SUBDIR+=	hs-text-builder
 SUBDIR+=	hs-text-builder-core
 SUBDIR+=	hs-text-builder-linear
 SUBDIR+=	hs-text-manipulate
