@@ -1,19 +1,17 @@
-@comment $NetBSD: PLIST,v 1.2 2016/06/16 04:06:13 markd Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/31 22:54:16 markd Exp $
 share/texmf-dist/doc/latex/pdfcomment/CHANGES
-share/texmf-dist/doc/latex/pdfcomment/INSTALL
 share/texmf-dist/doc/latex/pdfcomment/README.md
+share/texmf-dist/doc/latex/pdfcomment/example-lualatex-tagged.pdf
+share/texmf-dist/doc/latex/pdfcomment/example-lualatex-tagged.tex
+share/texmf-dist/doc/latex/pdfcomment/example-lualatex.pdf
+share/texmf-dist/doc/latex/pdfcomment/example-lualatex.tex
 share/texmf-dist/doc/latex/pdfcomment/example.pdf
 share/texmf-dist/doc/latex/pdfcomment/example.tex
-share/texmf-dist/doc/latex/pdfcomment/example_latex_dvipdfmx.pdf
-share/texmf-dist/doc/latex/pdfcomment/example_latex_dvipdfmx.tex
-share/texmf-dist/doc/latex/pdfcomment/example_latex_dvips_ps2pdf.pdf
-share/texmf-dist/doc/latex/pdfcomment/example_latex_dvips_ps2pdf.tex
+share/texmf-dist/doc/latex/pdfcomment/example_math_markup-tagged.pdf
+share/texmf-dist/doc/latex/pdfcomment/example_math_markup-tagged.tex
 share/texmf-dist/doc/latex/pdfcomment/example_math_markup.pdf
 share/texmf-dist/doc/latex/pdfcomment/example_math_markup.tex
-share/texmf-dist/doc/latex/pdfcomment/example_xelatex.pdf
-share/texmf-dist/doc/latex/pdfcomment/example_xelatex.tex
-share/texmf-dist/doc/latex/pdfcomment/manifest.txt
+share/texmf-dist/doc/latex/pdfcomment/pdfcomment-code.pdf
+share/texmf-dist/doc/latex/pdfcomment/pdfcomment-code.tex
 share/texmf-dist/doc/latex/pdfcomment/pdfcomment.pdf
 share/texmf-dist/doc/latex/pdfcomment/pdfcomment.tex
-share/texmf-dist/doc/latex/pdfcomment/pdfcomment_de.pdf
-share/texmf-dist/doc/latex/pdfcomment/pdfcomment_de.tex
