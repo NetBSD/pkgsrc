@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9703 2026/12/31 11:56:53 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9704 2026/12/31 11:57:51 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14384,3 +14384,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-vault to 0.3.2.0 [pho 2026-12-31]
 	Added devel/hs-generics-sop version 0.5.1.4 [pho 2026-12-31]
 	Updated www/hs-servant to 0.20.3.0 [pho 2026-12-31]
+	Updated www/hs-wai to 3.2.5 [pho 2026-12-31]
