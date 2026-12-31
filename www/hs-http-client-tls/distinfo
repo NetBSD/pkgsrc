@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/01/30 13:55:40 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/31 08:42:40 pho Exp $
 
-BLAKE2s (http-client-tls-0.3.6.4.tar.gz) = 5867a5289be4cdb5e313f0379a66f3c6f2c4d0fb77c621e710aa0e7bbbb76ac5
-SHA512 (http-client-tls-0.3.6.4.tar.gz) = 1c0c2079c19e57d35a7ca8f21a0be381963858aa0af2abbe9124bbd5aafc851b9a3f3fa06a125dd080b59ea46a22e76551621975b3437eb0aaf5b2fc5e4abe92
-Size (http-client-tls-0.3.6.4.tar.gz) = 7954 bytes
+BLAKE2s (http-client-tls-0.4.0.tar.gz) = bc4fc13f44784c97bf4ad9e164f961a7fb25d28694759e5bd6b854736324c7ae
+SHA512 (http-client-tls-0.4.0.tar.gz) = 7d729f1833c3e8aad397613604d6fe89a76abf9dcd3013c377048ad27b95da28736899418627797c38dbbf1d58dfa2d6ea83221691c097f1f5f73fe523233dc8
+Size (http-client-tls-0.4.0.tar.gz) = 8290 bytes
