@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.15 2026/11/13 14:39:06 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.16 2026/12/31 20:29:50 pho Exp $
 
 BUILDLINK_TREE+=	hs-lsp
 
 .if !defined(HS_LSP_BUILDLINK3_MK)
 HS_LSP_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-lsp+=	hs-lsp>=2.7.0
-BUILDLINK_ABI_DEPENDS.hs-lsp+=	hs-lsp>=2.7.0.1nb4
+BUILDLINK_API_DEPENDS.hs-lsp+=	hs-lsp>=2.8.0
+BUILDLINK_ABI_DEPENDS.hs-lsp+=	hs-lsp>=2.8.0.0
 BUILDLINK_PKGSRCDIR.hs-lsp?=	../../devel/hs-lsp
 
 .include "../../converters/hs-aeson/buildlink3.mk"
@@ -25,6 +25,7 @@ BUILDLINK_PKGSRCDIR.hs-lsp?=	../../devel/hs-lsp
 .include "../../devel/hs-unliftio/buildlink3.mk"
 .include "../../devel/hs-unliftio-core/buildlink3.mk"
 .include "../../devel/hs-unordered-containers/buildlink3.mk"
+.include "../../www/hs-websockets/buildlink3.mk"
 .endif	# HS_LSP_BUILDLINK3_MK
 
 BUILDLINK_TREE+=	-hs-lsp
