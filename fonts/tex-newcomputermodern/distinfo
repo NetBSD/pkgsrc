@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/03/26 09:49:50 markd Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 04:31:05 markd Exp $
 
-BLAKE2s (newcomputermodern.r77682.tar.xz) = 31d6f3001b19625955114ebe606fe53d6fd3107792b95dad400c25b00c68796a
-SHA512 (newcomputermodern.r77682.tar.xz) = 4e0bc79114be0435f1531fc1f9b1a5c96bf36b81cad042ec0754fa46961e9647e4604dea9b5ad964b868bdb516a78e9c5f40ed8435889a4c475b57b4dccd3f9c
-Size (newcomputermodern.r77682.tar.xz) = 8236236 bytes
+BLAKE2s (newcomputermodern.r79453.tar.xz) = 807d859665c0523b81028c427054746a9e100acc0755258db85eba0d3cdd49b2
+SHA512 (newcomputermodern.r79453.tar.xz) = b3594892aa560e21be5610f723c85e8d7d83a8ddc5477c9f8dfbe49f7e8c05a5de282aeafd0678c4d61ddedeb768e1d867be1182cf4f6ea46addad3b769a2f99
+Size (newcomputermodern.r79453.tar.xz) = 9053364 bytes
