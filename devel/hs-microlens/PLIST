@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/04/28 16:42:51 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 13:54:19 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro.hi
@@ -6,6 +6,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro/Extras.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro/Extras.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro/Extras.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro/FieldN.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro/FieldN.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro/FieldN.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro/Internal.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro/Internal.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Lens/Micro/Internal.p_hi
@@ -18,6 +21,7 @@ lib/microlens-${PKGVERSION}/${HS_VERSION}/package-description
 lib/microlens-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/microlens-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/microlens-${PKGVERSION}/html/Lens-Micro-Extras.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/microlens-${PKGVERSION}/html/Lens-Micro-FieldN.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/microlens-${PKGVERSION}/html/Lens-Micro-Internal.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/microlens-${PKGVERSION}/html/Lens-Micro-Type.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/microlens-${PKGVERSION}/html/Lens-Micro.html

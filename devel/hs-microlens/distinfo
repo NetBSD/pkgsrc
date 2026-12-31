@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2023/01/24 16:08:25 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 13:54:19 pho Exp $
 
-BLAKE2s (microlens-0.4.13.1.tar.gz) = 117a76b00b01d0bd9e02ccf6734f95c9a3e58cb58432fada28223b872e6772fd
-SHA512 (microlens-0.4.13.1.tar.gz) = 58b03944ee515821dc32d31742e9e9a59c7b1fb40c2a99693edd477570ef87d31ecde70b6655a307567592ce6ed923533fd40593b6d49c7a19cdbe5f15df1885
-Size (microlens-0.4.13.1.tar.gz) = 27436 bytes
+BLAKE2s (microlens-0.5.0.0.tar.gz) = cf9482672161e480a70424a665a77a4616b6b5f61cb4bf86cee247e1772423c0
+SHA512 (microlens-0.5.0.0.tar.gz) = 908dca238be471e36de6a8ddc9a21b1901eef9ce7a29e4e5daafbe8716c6ff4dae31d9c8e434820bc900786a19645a48ee0535ba4619087454909b54fcd23fdf
+Size (microlens-0.5.0.0.tar.gz) = 29409 bytes

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:39:07 pho Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 13:54:19 pho Exp $
 
-DISTNAME=	microlens-0.4.13.1
-PKGREVISION=	8
+DISTNAME=	microlens-0.5.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

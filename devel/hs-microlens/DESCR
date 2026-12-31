@@ -1,4 +1,10 @@
-This library is an extract from lens (with no dependencies). It's not a toy
-lenses library, unsuitable for "real world", but merely a small one. It is
-compatible with lens, and should have same performance. It also has better
-documentation.
+This library is an extract from lens
+(http://hackage.haskell.org/package/lens) (with no dependencies). It's not a
+toy lenses library, unsuitable for "real world", but merely a small one. It
+is compatible with lens, and should have same performance. It also has
+better documentation.
+
+There's a longer readme on Github
+(https://github.com/stevenfontanella/microlens#readme). It has a migration
+guide for lens users, a description of other packages in the family, a
+discussion of other lens libraries you could use instead, and so on.
