@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2025/07/19 20:47:38 wiz Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 05:44:27 pho Exp $
 
-BLAKE2s (typst-symbols-0.1.8.1.tar.gz) = df077e12089fe2c652406a4d5aae16ba047af58c3fc2fe1c9768836af226bc08
-SHA512 (typst-symbols-0.1.8.1.tar.gz) = e3baba52107c0d4ba4fd336f8b3fb7be90902ab863fc787f2eba5c7818e2974614b1b91cb3b4e4bf6dceb76bde05f6f765114919122b697e57dd1bce1384727e
-Size (typst-symbols-0.1.8.1.tar.gz) = 19859 bytes
+BLAKE2s (typst-symbols-0.3.tar.gz) = 543eef5375f9748bcc554c4ebab4dfdf7de5641f9d508e2e29490b0ecffd7fa1
+SHA512 (typst-symbols-0.3.tar.gz) = 102de974aef83aef81d9e689ed28f7177494d982c1b2af666765f814a88009f5c4a843da3cf9b237698edbbad6c42780525075918c4b2b8f84927409275140cb
+Size (typst-symbols-0.3.tar.gz) = 27311 bytes

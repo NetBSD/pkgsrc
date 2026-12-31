@@ -1,11 +1,5 @@
-@comment $NetBSD: PLIST,v 1.2 2024/04/28 11:01:10 pho Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/31 05:44:27 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
-${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Typst/Emoji.dyn_hi
-lib/${HS_PLATFORM}/${HS_PKGID}/Typst/Emoji.hi
-${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Typst/Emoji.p_hi
-${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Typst/Shorthands.dyn_hi
-lib/${HS_PLATFORM}/${HS_PKGID}/Typst/Shorthands.hi
-${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Typst/Shorthands.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Typst/Symbols.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Typst/Symbols.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Typst/Symbols.p_hi
@@ -15,8 +9,6 @@ lib/typst-symbols-${PKGVERSION}/${HS_VERSION}/package-description
 lib/typst-symbols-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/typst-symbols-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/typst-symbols-${PKGVERSION}/html/CHANGELOG.md
-${PLIST.doc}share/doc/${HS_PLATFORM}/typst-symbols-${PKGVERSION}/html/Typst-Emoji.html
-${PLIST.doc}share/doc/${HS_PLATFORM}/typst-symbols-${PKGVERSION}/html/Typst-Shorthands.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/typst-symbols-${PKGVERSION}/html/Typst-Symbols.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/typst-symbols-${PKGVERSION}/html/doc-index.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/typst-symbols-${PKGVERSION}/html/haddock-bundle.min.js
