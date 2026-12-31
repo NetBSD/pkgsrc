@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/01/30 16:06:56 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 12:08:40 pho Exp $
 
-BLAKE2s (wai-logger-2.5.0.tar.gz) = 9ea0c11df6198b96a18d64c14d34740544b69896a0e900c8a9be8dd88d27a519
-SHA512 (wai-logger-2.5.0.tar.gz) = 0c24548b8f0e21ca8a9fe3512bf6f390ca27d37b7d61bd11c3a6fdf514b51f3f8744f0bbd02ba0b9fd56b200653a8a2fdad76085e0416f67ad962e16bc408f7b
-Size (wai-logger-2.5.0.tar.gz) = 6615 bytes
+BLAKE2s (wai-logger-2.5.1.tar.gz) = ff3e93b0148170661fa296421a9c19b182fbbc84aca42fa75aa84a4ab1c1c969
+SHA512 (wai-logger-2.5.1.tar.gz) = ec1249caa3b62a665ef785e7e1e60bbc173847963421cc7fbffe3ad7d23161900934a8415094c83df4ffd7ec7de2e690ba01716b4d32151be3039b83194c4498
+Size (wai-logger-2.5.1.tar.gz) = 8265 bytes

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:40:06 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/31 12:08:40 pho Exp $
 
-DISTNAME=	wai-logger-2.5.0
-PKGREVISION=	4
+DISTNAME=	wai-logger-2.5.1
 CATEGORIES=	www
 
 MAINTAINER=	pho@cielonegro.org
