@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2025/02/23 21:58:49 wiz Exp $
+$NetBSD: distinfo,v 1.10 2026/12/31 01:46:17 pho Exp $
 
-BLAKE2s (commonmark-extensions-0.2.6.tar.gz) = 8cc0b4c5ba0f0085de13447d5dd354eaa4a1cc8b8c79210d232c5d3e38f40252
-SHA512 (commonmark-extensions-0.2.6.tar.gz) = 7dc86f8d4b72315a41ed7dacb3e19d8a071b5093c03c58c71963c09d15e173a469ab069ea297f47799af1c91763ea757ff63871d445b81e1b667476806ddbac0
-Size (commonmark-extensions-0.2.6.tar.gz) = 45716 bytes
+BLAKE2s (commonmark-extensions-0.3.tar.gz) = deb83bca8701ce672f7a338f3121719d5d93f852029ca28daccb9f12124dec99
+SHA512 (commonmark-extensions-0.3.tar.gz) = 1bcd8b1859e0e07f196d3c08abb2affb1e3e4804d2bf90356a3ae78684a01dcd4d10d43605d6a86c48e496065c8e09c8e5a052cdacedbeb2c035c1cdc3ee179f
+Size (commonmark-extensions-0.3.tar.gz) = 51398 bytes

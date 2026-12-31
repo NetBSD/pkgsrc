@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.21 2026/11/13 14:39:50 pho Exp $
+# $NetBSD: Makefile,v 1.22 2026/12/31 01:46:17 pho Exp $
 
-DISTNAME=	commonmark-extensions-0.2.6
-PKGREVISION=	3
+DISTNAME=	commonmark-extensions-0.3
 CATEGORIES=	textproc
 
 MAINTAINER=	pho@cielonegro.org
