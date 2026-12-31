@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2025/01/30 16:18:17 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 12:37:38 pho Exp $
 
-BLAKE2s (network-control-0.1.4.tar.gz) = 4c0fd0d2341020e1a7f5c465a55e17fa479376c875a8069f34d10cc664542a73
-SHA512 (network-control-0.1.4.tar.gz) = 9d8af4cef4cb7cb4952c1d49b8f97b8731d42864f0004111b7eb535133c06b781e33caafc2f5bb8f6bd54b239ab44bb4b496cce55d2f089f06ebe014c45f4637
-Size (network-control-0.1.4.tar.gz) = 6841 bytes
+BLAKE2s (network-control-0.2.0.tar.gz) = 0c7210adc89fcf48586add994e4611be2b292080b0ebab4b7ad3512e22efc9b7
+SHA512 (network-control-0.2.0.tar.gz) = 90a659686aaf9c87174de416f6a8ca13c922e7a7c45e118c450eaf7ad92d1301dfdda578bca7c179f9bdd0a53c5cfaa4e33a2bd4a73a1d16d99810d14d76d04d
+Size (network-control-0.2.0.tar.gz) = 8121 bytes
