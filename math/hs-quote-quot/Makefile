@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.7 2026/11/13 14:39:35 pho Exp $
+# $NetBSD: Makefile,v 1.8 2026/12/31 08:13:06 pho Exp $
 
-DISTNAME=	quote-quot-0.2.1.0
-PKGREVISION=	6
+DISTNAME=	quote-quot-0.2.2.0
 CATEGORIES=	math
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
