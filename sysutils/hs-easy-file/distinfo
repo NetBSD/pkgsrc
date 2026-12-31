@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2023/10/24 08:14:10 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 12:05:54 pho Exp $
 
-BLAKE2s (easy-file-0.2.5.tar.gz) = 1df8d79b456ce4b006438d45ed0978f9714ad5f4ffd374b60eef008ada0216d6
-SHA512 (easy-file-0.2.5.tar.gz) = d85e5292d65e5f5fd037ab72dd559bccfd4b900d568e3d92ec175ab454292746122899543a5a3e1b7899863dcb869227f3369705aaca1817f9d8cfdcb1712389
-Size (easy-file-0.2.5.tar.gz) = 13358 bytes
+BLAKE2s (easy-file-0.2.6.tar.gz) = f9bff9bf6099639e53a56f2df0a84fd06a0f28469d3bf7b8ee467ab0ee9ac0ab
+SHA512 (easy-file-0.2.6.tar.gz) = 9ce7b502aa588462c42c8996cacab1930d3aff69f50ffd6f35ae8ca43bd99dc299cffc64b1d5816bf938bc216e9b0ecdd82eeef4e858e20872f1a22500c555d8
+Size (easy-file-0.2.6.tar.gz) = 14431 bytes
