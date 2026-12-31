@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.13 2023/04/01 21:58:32 markd Exp $
+@comment $NetBSD: PLIST,v 1.14 2026/12/31 23:09:04 markd Exp $
 share/texmf-dist/tex/context/third/pgf/basiclayer/t-pgf.tex
 share/texmf-dist/tex/context/third/pgf/basiclayer/t-pgfbim.tex
 share/texmf-dist/tex/context/third/pgf/basiclayer/t-pgfbla.tex
@@ -420,8 +420,6 @@ share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-dvisvgm4ht.def
 share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-luatex.def
 share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
 share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-tex4ht.def
-share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-textures.def
-share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-vtex.def
 share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-xetex.def
 share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
 share/texmf-dist/tex/generic/pgf/systemlayer/pgfsysanimations.code.tex
@@ -434,7 +432,6 @@ share/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
 share/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
 share/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
 share/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
-share/texmf-dist/tex/generic/pgf/utilities/pgfutil-common-lists.tex
 share/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
 share/texmf-dist/tex/generic/pgf/utilities/pgfutil-context.def
 share/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def

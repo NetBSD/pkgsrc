@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.13 2026/03/31 07:56:13 markd Exp $
+@comment $NetBSD: PLIST,v 1.14 2026/12/31 23:09:05 markd Exp $
 share/texmf-dist/doc/generic/pgf/CHANGELOG.md
 share/texmf-dist/doc/generic/pgf/CTAN_NOTES.md
 share/texmf-dist/doc/generic/pgf/README.md
@@ -150,6 +150,7 @@ share/texmf-dist/doc/generic/pgf/pgfmanual-en-tutorial.tex
 share/texmf-dist/doc/generic/pgf/pgfmanual-en-xxcolor.tex
 share/texmf-dist/doc/generic/pgf/pgfmanual-test.tex
 share/texmf-dist/doc/generic/pgf/pgfmanual.cfg
+share/texmf-dist/doc/generic/pgf/pgfmanual.ist
 share/texmf-dist/doc/generic/pgf/pgfmanual.pdf
 share/texmf-dist/doc/generic/pgf/pgfmanual.tex
 share/texmf-dist/doc/generic/pgf/plots/pgf-asymptotic-example.gnuplot

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.20 2026/03/31 07:56:13 markd Exp $
+$NetBSD: distinfo,v 1.21 2026/12/31 23:09:04 markd Exp $
 
-BLAKE2s (pgf.r78101.tar.xz) = 967c5d6e18536c6e1c6a2db3bc9cd7a62462df664c15734288ef172cbdae4eb3
-SHA512 (pgf.r78101.tar.xz) = 318c040c2b6c7cd6204ef0dbb5dff41c5e8c5f4b15efc9bfe4b0a7d24a913855408f97a1d8c8f50adbabfb23931d53820b572db3a97208b40949c43e974d9a5d
-Size (pgf.r78101.tar.xz) = 718196 bytes
+BLAKE2s (pgf.r79866.tar.xz) = ebd563d04a08d84d746c341a9b4db1078160031c47a78c467b14466a8121507b
+SHA512 (pgf.r79866.tar.xz) = 03b616664e33bbe6dcf54e6cfe86fce58d4e08175c2b1d7dc37d493f61dfd0797ed0abcadafbd591c08c33b117dcee4362f82bf39787fd388dccb2117462dd0a
+Size (pgf.r79866.tar.xz) = 719492 bytes

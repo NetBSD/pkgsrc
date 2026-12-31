@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.27 2026/03/31 07:56:13 markd Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/31 23:09:04 markd Exp $
 
 DISTNAME=	pgf
-PKGNAME=	tex-${DISTNAME}-3.1.11a
-TEXLIVE_REV=	78101
+PKGNAME=	tex-${DISTNAME}-3.1.12
+TEXLIVE_REV=	79866
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/pgf
