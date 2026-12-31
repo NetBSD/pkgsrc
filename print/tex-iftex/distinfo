@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/05/10 00:36:22 markd Exp $
+$NetBSD: distinfo,v 1.8 2026/12/31 01:42:34 markd Exp $
 
-BLAKE2s (iftex.r73115.tar.xz) = ae9ffa28eb16851f03dee1af6951692e0f0007c0f7d6e359b4b9446b2e553da4
-SHA512 (iftex.r73115.tar.xz) = 39761a9fe27652d444f3ff119c891c25af859b1dc8e8e21419cc44a45443bc8cebd631168b46dbd70853d2b84c88586972c7f471bd0a504d0b6afeec13ad6b7b
-Size (iftex.r73115.tar.xz) = 3244 bytes
+BLAKE2s (iftex.r81180.tar.xz) = 6799009d5cfcb12b18d39dd267942eb6de5ab64578834fdf9fd0ed18e42f52bb
+SHA512 (iftex.r81180.tar.xz) = 5c64a42ca687120e5e5d8f0260ada903e60a79d5ca443ea8e7137c5953137a46421ab1f3d198ceb3103c6f9e59219e6d837adba2ac64c6e63efe7a4eb1d594f4
+Size (iftex.r81180.tar.xz) = 3276 bytes

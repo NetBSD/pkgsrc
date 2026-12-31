@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2025/05/10 00:36:22 markd Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/31 01:42:34 markd Exp $
 
 DISTNAME=	iftex
-PKGNAME=	tex-${DISTNAME}-1.0g
-TEXLIVE_REV=	73115
+PKGNAME=	tex-${DISTNAME}-1.0h
+TEXLIVE_REV=	81180
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/iftex
