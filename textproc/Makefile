@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1637 2026/12/31 09:15:08 pho Exp $
+# $NetBSD: Makefile,v 1.1638 2026/12/31 14:27:35 pho Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -385,6 +385,7 @@ SUBDIR+=	hs-regex-compat-tdfa
 SUBDIR+=	hs-regex-pcre
 SUBDIR+=	hs-regex-posix
 SUBDIR+=	hs-regex-tdfa
+SUBDIR+=	hs-replace-megaparsec
 SUBDIR+=	hs-rfc5051
 SUBDIR+=	hs-rope-utf16-splay
 SUBDIR+=	hs-shakespeare
