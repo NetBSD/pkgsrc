@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2025/05/08 09:14:18 markd Exp $
+# $NetBSD: Makefile,v 1.6 2026/12/31 23:50:09 markd Exp $
 
 DISTNAME=	pxchfon.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.2
-TEXLIVE_REV=	72097
+PKGNAME=	tex-${DISTNAME:S/./-/}-2.3
+TEXLIVE_REV=	79479
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/pxchfon
