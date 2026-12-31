@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.28 2026/10/03 18:05:44 wiz Exp $
+# $NetBSD: Makefile,v 1.29 2026/12/31 17:15:50 wiz Exp $
 
-DISTNAME=		xorgproto-2026.1
+DISTNAME=		xorgproto-2026.2
 CATEGORIES=		x11 devel
 MASTER_SITES=		${MASTER_SITE_XORG:=proto/}
 EXTRACT_SUFX=		.tar.xz

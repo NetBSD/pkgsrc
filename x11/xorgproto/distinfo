@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.24 2026/10/03 18:05:44 wiz Exp $
+$NetBSD: distinfo,v 1.25 2026/12/31 17:15:50 wiz Exp $
 
-BLAKE2s (xorgproto-2026.1.tar.xz) = 73b4464dcfafafcf5b1e3ef6d2d96146576db3b50b55f01c9f9270d5c44cb84e
-SHA512 (xorgproto-2026.1.tar.xz) = 5d89ffd23edb3c57cbc33d3572b20b356f83ca0cef5c82e66c9073734fb1962c9a28b3169c9517a4d960256883dfd553078a47fd1149e91e86189d58c5079aea
-Size (xorgproto-2026.1.tar.xz) = 771720 bytes
+BLAKE2s (xorgproto-2026.2.tar.xz) = 4a8f82f4ebdf89783b3b456a2bdbb50e72d492a7cd128481f55a1459a272c803
+SHA512 (xorgproto-2026.2.tar.xz) = a842ef6c83f93bfb13f566072a2c905ff7074aa20b581894564dc694718d772e0e3d13e10ed0092bae1efc1d94eb946e4325b1fbf16a415c3030f347f773d4b5
+Size (xorgproto-2026.2.tar.xz) = 774448 bytes
