@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2024/03/20 11:01:34 markd Exp $
+$NetBSD: distinfo,v 1.10 2026/12/31 04:36:49 markd Exp $
 
-BLAKE2s (newtxtt.doc.r70620.tar.xz) = ad27eeae70bc4c0c6173ac343e7df610be96c09735a5afe5ac2de215dae8f651
-SHA512 (newtxtt.doc.r70620.tar.xz) = adca4f1811f74e114dc7d4ffbe097a54492427371d1cd0cffa9a526c409025cc644e5fde7bbe494ef660b46018cb9057cfbd57e3c69b0180d40ac885fd89fe9c
-Size (newtxtt.doc.r70620.tar.xz) = 338392 bytes
+BLAKE2s (newtxtt.doc.r81250.tar.xz) = 304a8f2528d7fb970cfd230361bc8303145a6387ac9a9a9a1cb231cf2695f6c3
+SHA512 (newtxtt.doc.r81250.tar.xz) = 991b5a6fc2cf5c28607f360fb23c5df4f34063d9cd7232f1d625c5c83caae91f9d2db392817e9ee0b728f742ba2eb8401ce3432b8250f245e7e6490dcf52274a
+Size (newtxtt.doc.r81250.tar.xz) = 344720 bytes

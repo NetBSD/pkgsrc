@@ -1,4 +1,5 @@
-@comment $NetBSD: PLIST,v 1.1 2015/05/08 11:27:50 wiz Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/31 04:36:49 markd Exp $
 share/texmf-dist/doc/fonts/newtxtt/README
+share/texmf-dist/doc/fonts/newtxtt/newtxtt-1060-2026-11-20.md
 share/texmf-dist/doc/fonts/newtxtt/newtxtt-doc.pdf
 share/texmf-dist/doc/fonts/newtxtt/newtxtt-doc.tex
