@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2023/01/26 10:50:14 pho Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 17:17:29 pho Exp $
 
-BLAKE2s (newtype-generics-0.6.2.tar.gz) = 0b2cac4e185b31d70351db54e9bc0608abd3034583916e436df141c797a158bc
-SHA512 (newtype-generics-0.6.2.tar.gz) = 31525fe18aa97ff34d9d18f385ec427b577051b583a649d52f6df01634e93fe594fe90a13263a9b25961ab0b49b8023eab48bf80d25cb550e11f3b065a3d878b
-Size (newtype-generics-0.6.2.tar.gz) = 6854 bytes
+BLAKE2s (newtype-generics-0.6.3.tar.gz) = 7ac0c3d53ac64e4b905307d46bbf3b79b9eb65bd6930a03ebf20a6e04b5d74b3
+SHA512 (newtype-generics-0.6.3.tar.gz) = d19b684a3874749c893ec73fc741be6a2a77918ba6d004d90a5f0a74b0cddc650e9b73504e48e7d848f2c4f2cabe651ecf358abcf6c659e1ffb711fe8820b70d
+Size (newtype-generics-0.6.3.tar.gz) = 6907 bytes
