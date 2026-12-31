@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2025/01/31 06:40:37 pho Exp $
+$NetBSD: distinfo,v 1.4 2026/12/31 18:45:21 pho Exp $
 
-BLAKE2s (enummapset-0.7.3.0.tar.gz) = 24d98add037d6f2848c11669ffe7697788c5161b3e31b5bddd5d15638c15cf06
-SHA512 (enummapset-0.7.3.0.tar.gz) = f879d2cc5a2ad3beabe6818c7f2358995d7677b30c99fce6b14fb376d6bfaa06e24cf5c24de5cd0d37840fb93ab561050035e02b28cb5e1a23c25b97f661b723
-Size (enummapset-0.7.3.0.tar.gz) = 14074 bytes
+BLAKE2s (enummapset-0.7.4.0.tar.gz) = 25d25a159ee0ccffefefce4b62e93d52b72c2c82a20abb54a3cfeed30f2c39a9
+SHA512 (enummapset-0.7.4.0.tar.gz) = 052b0af96086c9119db2ea673ff29a88d0fba9e91a3a419cc0b2bbda37a5d64875da32307e2edc6baf85bb058e0dab3427733592643cb7b113a28460d38e1eb0
+Size (enummapset-0.7.4.0.tar.gz) = 14145 bytes

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/11/13 14:38:56 pho Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/31 18:45:21 pho Exp $
 
-DISTNAME=	enummapset-0.7.3.0
-PKGREVISION=	4
+DISTNAME=	enummapset-0.7.4.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
