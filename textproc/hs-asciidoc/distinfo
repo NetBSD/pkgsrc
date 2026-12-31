@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/31 08:59:09 pho Exp $
+
+BLAKE2s (asciidoc-0.1.1.1.tar.gz) = 3ad7d928fbe79a39db753f7e7c2b2c6ff12109fccd6fa35386772ff79c9b23dd
+SHA512 (asciidoc-0.1.1.1.tar.gz) = d4f3c1061e0706188a6043f58384886b4826615e57cef260cb5c28007a95f0ff2b720032caee069d64f93c2ad8456834bb5eaaa09199696485b5f2dc21bcc15d
+Size (asciidoc-0.1.1.1.tar.gz) = 65042 bytes
