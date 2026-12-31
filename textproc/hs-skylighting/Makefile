@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.22 2026/11/13 14:39:56 pho Exp $
+# $NetBSD: Makefile,v 1.23 2026/12/31 02:25:18 pho Exp $
 
-DISTNAME=	skylighting-0.14.6
-PKGREVISION=	4
+DISTNAME=	skylighting-0.16.2
 CATEGORIES=	textproc
 
 MAINTAINER=	pho@cielonegro.org
@@ -17,6 +16,7 @@ CONFIGURE_ARGS+=	-f +executable
 .include "../../textproc/hs-skylighting-format-latex/buildlink3.mk"
 .include "../../textproc/hs-skylighting-format-blaze-html/buildlink3.mk"
 .include "../../textproc/hs-skylighting-format-typst/buildlink3.mk"
+.include "../../archivers/hs-zlib/buildlink3.mk"
 
 # exe:skylighting
 .include "../../textproc/hs-blaze-html/buildlink3.mk"

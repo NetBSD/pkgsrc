@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2025/01/30 12:44:44 pho Exp $
+$NetBSD: distinfo,v 1.10 2026/12/31 02:25:18 pho Exp $
 
-BLAKE2s (skylighting-0.14.6.tar.gz) = 4f10f9f14f46551af9f51ef80390bfc6abba64173d106e8209ec4de429e1d4a9
-SHA512 (skylighting-0.14.6.tar.gz) = bdca946b2d1333fa6e3d0521877de0e0cc46bc97b1daa07b53501ad67500e4e49ed47f752a08cf84822780c85290707dc747552436e2adc8f5dcce5e7a5534a5
-Size (skylighting-0.14.6.tar.gz) = 1471714 bytes
+BLAKE2s (skylighting-0.16.2.tar.gz) = 9bcb47b132f463d2e8df5e930cc01999adbc081672357aea7490f93415fb35bb
+SHA512 (skylighting-0.16.2.tar.gz) = 031837f78c9678d88da49495be4d442842cd832a4c23185c7eace32b5e8163852b4f6d59f6b9b9bb6f3e105866374bbfe67aea82a063e7d218880c8f5dddd9bf
+Size (skylighting-0.16.2.tar.gz) = 1876993 bytes
