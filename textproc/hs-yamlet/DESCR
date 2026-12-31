@@ -19,7 +19,3 @@ A YAML 1.2.2 library written in Haskell. Main features:
   v2, which Kubernetes uses.
 * Safe for untrusted input. The time of a decode is close to linear in the
   size of the input, and the memory is linear.
-
-See also yamlet-aeson (https://hackage.haskell.org/package/yamlet-aeson),
-which decodes and encodes YAML with the FromJSON and ToJSON instances of
-aeson, e.g. in a program that moves from the yaml package to yamlet.
