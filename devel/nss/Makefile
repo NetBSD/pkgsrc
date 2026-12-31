@@ -1,9 +1,10 @@
-# $NetBSD: Makefile,v 1.311 2026/11/30 15:23:16 ryoon Exp $
+# $NetBSD: Makefile,v 1.312 2026/12/31 08:18:10 ryoon Exp $
 #
 # Release Notes
 # https://firefox-source-docs.mozilla.org/security/nss/releases/index.html
 
-DISTNAME=		nss-3.133
+DISTNAME=		nss-3.135
+PKGREVISION=		2
 CATEGORIES=		devel security
 MASTER_SITES=		${MASTER_SITE_MOZILLA_ALL:=security/nss/releases/NSS_${PKGVERSION_NOREV:S/./_/g}_RTM/src/}
 
@@ -19,12 +20,15 @@ CHECK_PORTABILITY_SKIP+=	configure
 CTF_SUPPORTED=		no # https://smartos.org/bugview/OS-6510
 
 USE_GCC_RUNTIME=	yes
-USE_LANGUAGES=		c
+USE_LANGUAGES=		c c++
 USE_TOOLS+=		bash:test gmake perl pax pkg-config
 # Fails to detect jobserver on systems where /bin/make and /bin/gmake both
 # exist. This is because nss uses "gmake" explicitly rather than $MAKE to
 # launch subprocesses.
 MAKE_JOBS_SAFE=		no
+
+USE_CC_FEATURES=	c99
+USE_CXX_FEATURES=	c++17
 
 BUILD_DIRS=		nss
 
@@ -126,14 +130,13 @@ MAKE_ENV+=	NSS_USE_SYSTEM_SQLITE=1
 MAKE_ENV+=	ZLIB_LIBS="${COMPILER_RPATH_FLAG}${BUILDLINK_PREFIX.zlib}/lib -L${BUILDLINK_PREFIX.zlib}/lib -lz"
 MAKE_ENV+=	USE_SYSTEM_ZLIB=1
 MAKE_ENV+=	EXTRA_SHARED_LIBS="${COMPILER_RPATH_FLAG}${BUILDLINK_PREFIX.nspr}/lib/nspr ${COMPILER_RPATH_FLAG}${PREFIX}/lib/nss -L${BUILDLINK_PREFIX.nspr}/lib/nspr -lplc4 -lplds4 -lnspr4 "${LDFLAGS:Q}
-MAKE_ENV+=	NSS_DISABLE_GTESTS=yes
 MAKE_ENV+=	NSS_ENABLE_TLS_1_3=1
 .include "../../mk/compiler.mk"
 .if ${CC_VERSION:Mgcc-4.[0-7]*}
 CFLAGS+=	-DNSS_NO_GCC48
 .endif
 
-NSPR_MINIMUM_VERSION=	4.39
+NSPR_MINIMUM_VERSION=	4.41
 
 PKGCONFIG_OVERRIDE=	nss.pc
 
@@ -159,12 +162,10 @@ INSTALLATION_DIRS=	bin include/nss lib/nss lib/pkgconfig
 
 INSTALL_CMDS+=		certutil cmsutil crlutil derdump makepqg \
 			mangle modutil ocspclnt oidcalc p7content p7env p7sign \
-			p7verify pk12util rsaperf shlibsign signtool signver \
+			p7verify pk12util rsaperf shlibsign signver \
 			ssltap strsclnt symkeyutil vfychain vfyserv
 
 post-extract:
-	find ${WRKSRC} -type f | xargs ${CHMOD} 644
-	find ${WRKSRC} -type d | xargs ${CHMOD} 755
 	${CP} ${WRKSRC}/nss/pkg/pkg-config/nss.pc.in ${WRKSRC}/nss.pc
 	${CP} ${WRKSRC}/nss/pkg/pkg-config/nss-config.in ${WRKSRC}/nss-config
 
@@ -178,21 +179,27 @@ do-install:
 	${INSTALL_PROGRAM} ${WRKSRC}/dist/*_OPT.OBJ/bin/${cmd} ${DESTDIR}${PREFIX}/bin
 .endfor
 
+REPLACE_BASH+=	nss/tests/*/*.sh
+REPLACE_BASH+=	nss/tests/*/*/*.sh
+
 # needed if host is not in DNS
 TEST_ENV+=	HOST=localhost DOMSUF=localdomain
-# as of 3.129
+# adapt for your system, subdirectory of '${WRKSRC}/dist'
+TEST_ENV+=	OBJDIR=NetBSD11.99.11_64_OPT.OBJ
+# as of 3.135 (full run: around 60 minutes)
 # Tests summary:
 # --------------
-# Passed:             5950
-# Failed:             5
+# Passed:             28864
+# Failed:             0
 # Failed with core:   0
 # ASan failures:      0
 # UBSan failures:     0
-# Unknown status:     13
-# TinderboxPrint:Unknown: 13
-# Failed tests:
-#   - STANDARD/ssl
-#   - STANDARD/ssl_gtests
+# Dangling pointers:  0
+# Unknown status:     3
+# TinderboxPrint:Unknown: 3
+#
+# The 3 "Unknown" are gtest binaries that are not built
+# (softoken_static_gtest, sysinit_gtest, mozpkix_gtest).
 
 do-test:
 	cd ${WRKSRC}/nss/tests && ${SETENV} ${TEST_ENV} bash ./all.sh

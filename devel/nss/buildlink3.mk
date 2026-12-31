@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.26 2022/06/28 11:31:49 wiz Exp $
+# $NetBSD: buildlink3.mk,v 1.27 2026/12/31 08:18:10 ryoon Exp $
 
 BUILDLINK_TREE+=	nss
 
@@ -6,8 +6,8 @@ BUILDLINK_TREE+=	nss
 NSS_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.nss+=	nss>=3.43nb2
-BUILDLINK_ABI_DEPENDS.nss+=	nss>=3.80nb1
-BUILDLINK_PKGSRCDIR.nss?=	../../devel/nss
+BUILDLINK_ABI_DEPENDS.nss+=	nss>=3.135nb2
+BUILDLINK_PKGSRCDIR.nss?=	../../wip/nss
 
 BUILDLINK_LIBDIRS.nss+=		lib/nss
 BUILDLINK_RPATHDIRS.nss+=	lib/nss

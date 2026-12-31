@@ -1,0 +1,47 @@
+$NetBSD: patch-nss_cmd_selfserv_selfserv_c,v 1.1 2026/12/31 08:18:10 ryoon Exp $
+
+selfserv probes for a usable IPv4 stack by simply creating an IPv4
+socket and, if that succeeds, binds an IPv6 wildcard socket assuming
+it will also accept IPv4 connections.  On systems with
+net.inet6.ip6.v6only=1 (default on NetBSD) the IPv6 wildcard socket
+rejects IPv4 connections, so tstclnt -4 used by wait_for_selfserv
+in the ssl test suite gets ECONNREFUSED.
+
+Clear IPV6_V6ONLY on the listen socket so it is dual-stack regardless
+of the system default.
+
+https://bugzilla.mozilla.org/show_bug.cgi?id=2101913
+
+--- nss/cmd/selfserv/selfserv.c.orig
++++ nss/cmd/selfserv/selfserv.c
+@@ -17,6 +17,12 @@
+ #include <unistd.h>
+ #endif
+ 
++#if defined(XP_UNIX)
++#include <sys/socket.h>
++#include <netinet/in.h>
++#include "private/pprio.h"
++#endif
++
+ #if defined(_WINDOWS)
+ #include <process.h> /* for getpid() */
+ #endif
+@@ -1823,6 +1829,17 @@
+     if (listen_sock == NULL) {
+         errExit("Couldn't create socket");
+     }
++
++#if defined(IPPROTO_IPV6) && defined(IPV6_V6ONLY)
++    if (addr.inet.family == PR_AF_INET6) {
++        int v6only = 0;
++        PRIntn nativeFd = PR_FileDesc2NativeHandle(listen_sock);
++        if (nativeFd >= 0) {
++            setsockopt(nativeFd, IPPROTO_IPV6, IPV6_V6ONLY,
++                       &v6only, sizeof(v6only));
++        }
++    }
++#endif
+ 
+     opt.option = PR_SockOpt_Nonblocking;
+     opt.value.non_blocking = PR_FALSE;
