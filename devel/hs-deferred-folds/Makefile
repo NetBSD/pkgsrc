@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:38:55 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/31 19:21:57 pho Exp $
 
-DISTNAME=	deferred-folds-0.9.18.6
-PKGREVISION=	5
+DISTNAME=	deferred-folds-0.9.18.10
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

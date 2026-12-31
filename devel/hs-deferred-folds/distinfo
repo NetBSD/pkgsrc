@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2024/05/02 04:22:05 pho Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 19:21:57 pho Exp $
 
-BLAKE2s (deferred-folds-0.9.18.6.tar.gz) = f82b95c5ce696de1479966157531176960fc884495658d103fb0dc657d328f2a
-SHA512 (deferred-folds-0.9.18.6.tar.gz) = 5a9efac09a24f408a7a6770607a2c73a00f0eea0a2524cff0cc3076521d626a2ab571737fd03c5c6a15121f3211cb045fce20456fbb765ac07d946dbb344305f
-Size (deferred-folds-0.9.18.6.tar.gz) = 10380 bytes
+BLAKE2s (deferred-folds-0.9.18.10.tar.gz) = d076d614d526518022fad0c58f9ec3df60222d564f268f035448e6075257b240
+SHA512 (deferred-folds-0.9.18.10.tar.gz) = bc78220320b3dda76ea02b5756d1e4c8dcd5dfcd88a79bf462872401aa51a0f1a12028404eaf4c6baa40f08310bf28e01bbffc9a3c2990d0e34cbad897ca141c
+Size (deferred-folds-0.9.18.10.tar.gz) = 10432 bytes
