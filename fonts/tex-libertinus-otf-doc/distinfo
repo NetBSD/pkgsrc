@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/03/26 09:42:07 markd Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 02:01:07 markd Exp $
 
-BLAKE2s (libertinus-otf.doc.r77682.tar.xz) = b818d05e1110ad26aa657e5fe14edda9f3da317251d4f1ccb4bd5b4eeda2c2ba
-SHA512 (libertinus-otf.doc.r77682.tar.xz) = 7506295e99cfc9462f18c9023f6993782e54d1b76bc77def2d20a705f72eb4e9f8e5ab6239969f9b60019233cc8b4494bbd8fcca99bd34623cb8a0911cb43349
-Size (libertinus-otf.doc.r77682.tar.xz) = 1309584 bytes
+BLAKE2s (libertinus-otf.doc.r80844.tar.xz) = 7672079c95ceb25f4135f33e5177f1413d4bd1fede1773bed8daa7d69d9e836b
+SHA512 (libertinus-otf.doc.r80844.tar.xz) = 01dcc7f6e8c53250e913e84cad168aa4437409d7b1cb1211b51df4bb634c6194b545de49b6c3f8fadf68475816d87635e4ed33f93977066c6d4e0cded0382aed
+Size (libertinus-otf.doc.r80844.tar.xz) = 1294108 bytes

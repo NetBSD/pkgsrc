@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2026/03/26 09:42:07 markd Exp $
+# $NetBSD: Makefile,v 1.3 2026/12/31 02:01:07 markd Exp $
 
 DISTNAME=	libertinus-otf
-PKGNAME=	tex-${DISTNAME}-0.34
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME}-0.35
+TEXLIVE_REV=	80844
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/libertinus-otf
