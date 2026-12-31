@@ -1,12 +1,9 @@
-$NetBSD: distinfo,v 1.10 2021/10/26 10:46:34 nia Exp $
+$NetBSD: distinfo,v 1.11 2026/12/31 23:25:00 kim Exp $
 
-BLAKE2s (ocrad-0.21.tar.gz) = 8a657264aa9542472f4c281ce8558a9a8d9c10faa3b8bb571849f6b10ff13d64
-SHA512 (ocrad-0.21.tar.gz) = 29b4f99ab0584ef38038658d0988fb57b5c8daba11b96fda4a33768b0cdb8100c74689de8d270792317a9bd8bb062942e77d4ca44048e6943563a2be4f1f4704
-Size (ocrad-0.21.tar.gz) = 103962 bytes
-SHA1 (patch-aa) = 39729c825c1b9591c7dda23597f7d8f900b42b2c
-SHA1 (patch-ab) = 8bbfafd788c4fd377f8f8b51cb297b528b9be65c
-SHA1 (patch-ac) = 952531f89f29a93c20dd4af8050b8e6fa8a5a6a4
-SHA1 (patch-character__r11.cc) = 40503e81f216b278cfc603c795ec9465f51410af
-SHA1 (patch-feats__test0.cc) = 7c09ed58efac3be114947bb317262742f6525545
-SHA1 (patch-profile.cc) = 84ff427fd4294e32c92a5bd31403c9dabbc1d427
-SHA1 (patch-track.cc) = 5c842497fa58510be3f8a2f37bc76de0df8d1cb4
+BLAKE2s (ocrad-0.29.tar.lz) = ef1aa90b990f82fc5833c335db0a1a446a8fd31fc71838ecbaccc4746cbcce8a
+SHA512 (ocrad-0.29.tar.lz) = 92503fbdb1877d9f8d4516fb7ba1c032868f5b3244f6547441a8a2bd84ff9f1c5a60c7347d748581e5f03014c2b7d2a8692bb4ecc3eacf18e2bf2232306976a8
+Size (ocrad-0.29.tar.lz) = 96519 bytes
+SHA1 (patch-rational.cc) = 851b0950e9d1b43654d6edfb65e0c1e1f2cdcb23
+SHA1 (patch-textline__r2.cc) = 5fbe7657974d52d53082d0be81b88a023521c63c
+SHA1 (patch-ucs.cc) = d04a48bef5fb705c6929ce1dcee3f0b4f282a198
+SHA1 (patch-user__filter.cc) = dee4c235ad35cde086c45b2e7f522cea53459647

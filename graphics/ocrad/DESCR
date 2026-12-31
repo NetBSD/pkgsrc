@@ -1,5 +1,5 @@
 GNU Ocrad is an OCR (Optical Character Recognition) program based on a
-feature extraction method. It reads images in pbm (bitmap), pgm
+feature extraction method. It reads images in png, pbm (bitmap), pgm
 (greyscale) or ppm (color) formats and produces text in byte (8-bit) or
 UTF-8 formats.
 
