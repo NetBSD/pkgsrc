@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.41 2026/10/19 12:18:08 adam Exp $
+$NetBSD: distinfo,v 1.42 2026/12/31 10:18:42 adam Exp $
 
-BLAKE2s (tortoise_orm-1.1.9.tar.gz) = 3ae33493d24a0a931c449c37141c8a4c5c05165ac0b744e3d73d76c61d9617a3
-SHA512 (tortoise_orm-1.1.9.tar.gz) = 5e2638851cedba12eed9f6c4d8e2ae757ae8475910abfe73a037e069f18c22005359e4e60f413f1a83f7565aa95a94aa39a23f9cdd5cf3399927f8878dea5a64
-Size (tortoise_orm-1.1.9.tar.gz) = 410828 bytes
+BLAKE2s (tortoise_orm-1.2.0.tar.gz) = e77052b048b1801bbd5d8d0bc22baa0fb92a5255a2a4d72e6e4070495ae1e717
+SHA512 (tortoise_orm-1.2.0.tar.gz) = 52b9fdc938a33f05dd3454e243241b61d953217eef43a6975081cbc2c627f7c471e39fe2ada5c243fc4fa781311bbc03df15fcc7e6713cfd7a2342b25b9456ae
+Size (tortoise_orm-1.2.0.tar.gz) = 440122 bytes

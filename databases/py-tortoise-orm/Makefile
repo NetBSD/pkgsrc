@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.53 2026/12/11 11:53:27 wiz Exp $
+# $NetBSD: Makefile,v 1.54 2026/12/31 10:18:42 adam Exp $
 
-DISTNAME=	tortoise_orm-1.1.9
+DISTNAME=	tortoise_orm-1.2.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:S/_/-/}
-PKGREVISION=	1
 CATEGORIES=	databases python
 MASTER_SITES=	${MASTER_SITE_PYPI:=t/tortoise-orm/}
 
