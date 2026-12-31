@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2025/05/14 12:08:27 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 23:27:48 markd Exp $
 
-BLAKE2s (poormanlog.r63400.tar.xz) = 1fec838fc66a309b35aa31ca645f5926e84aa736c920eb56f7ea9681c02e3ced
-SHA512 (poormanlog.r63400.tar.xz) = e67561e7818e8ff9e02a43c02b8b992a26bef477176ce36eebaea37f56ea182bc9bedcfa56ffd8581b5d696698718d87f5319ac93d79032c4c27780ceb964851
-Size (poormanlog.r63400.tar.xz) = 3812 bytes
+BLAKE2s (poormanlog.r80985.tar.xz) = d47489fffebf22e827e92e233683d4afb9bf6e48887de5b7a3ef25ee6a63d0ce
+SHA512 (poormanlog.r80985.tar.xz) = ce847687e2d2ad7320d5b6ac90d50a544a7732f7b81d787cebc7f1c3e6308b2950e23c6977e57b42f1e1d59c349012c822536a9d1ed561fd31cf2fbedfda01a6
+Size (poormanlog.r80985.tar.xz) = 3828 bytes

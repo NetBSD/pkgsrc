@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2025/05/14 12:08:28 markd Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/31 23:27:48 markd Exp $
 
 DISTNAME=	poormanlog.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-0.07
-TEXLIVE_REV=	63400
+PKGNAME=	tex-${DISTNAME:S/./-/}-0.08
+TEXLIVE_REV=	80985
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/poormanlog
