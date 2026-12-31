@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:13:53 nia Exp $
+$NetBSD: distinfo,v 1.5 2026/12/31 01:58:52 markd Exp $
 
-BLAKE2s (tex-layouts-15878/layouts.doc.tar.xz) = 22a469a0bcf9987274dc3773946e27eaf58296c79e6b2fa86aa9861662e26428
-SHA512 (tex-layouts-15878/layouts.doc.tar.xz) = bccd4cf73a5c1aba89ff19298f722e28193fb5e7b0e8782506e0a8684f9e458aab4c567bf6e8e195f18030bc7f4515c2219d1b8b0c069be48b62e217a46a1a72
-Size (tex-layouts-15878/layouts.doc.tar.xz) = 477556 bytes
+BLAKE2s (layouts.doc.r81063.tar.xz) = 2eccc74e796aa538284be4fdafccd7a24c9efc5455373559ec57b7bc3279d399
+SHA512 (layouts.doc.r81063.tar.xz) = 0bd11b50715af088477d17da9aa5658bb448a03b453991bff8a3ad3af5bf6f6bb5699e0b2e8354c1c0192f54a6cb37cdaf9234f047eb17f3270373e2f0f6a981
+Size (layouts.doc.r81063.tar.xz) = 1311184 bytes
