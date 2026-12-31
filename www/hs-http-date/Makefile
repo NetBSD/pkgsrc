@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:40:03 pho Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 12:00:49 pho Exp $
 
-DISTNAME=	http-date-0.0.11
-PKGREVISION=	11
+DISTNAME=	http-date-0.0.13
 CATEGORIES=	www
 
 MAINTAINER=	pho@cielonegro.org
