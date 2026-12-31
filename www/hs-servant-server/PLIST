@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2024/05/04 13:31:29 pho Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/31 13:22:29 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant.hi
@@ -33,6 +33,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/ErrorFormatt
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/Handler.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/Handler.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/Handler.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/ResponseRender.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/ResponseRender.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/ResponseRender.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/RouteResult.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/RouteResult.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Servant/Server/Internal/RouteResult.p_hi
@@ -67,6 +70,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-server-${PKGVERSION}/html/Servant-S
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-server-${PKGVERSION}/html/Servant-Server-Internal-DelayedIO.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-server-${PKGVERSION}/html/Servant-Server-Internal-ErrorFormatter.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-server-${PKGVERSION}/html/Servant-Server-Internal-Handler.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/servant-server-${PKGVERSION}/html/Servant-Server-Internal-ResponseRender.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-server-${PKGVERSION}/html/Servant-Server-Internal-RouteResult.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-server-${PKGVERSION}/html/Servant-Server-Internal-Router.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/servant-server-${PKGVERSION}/html/Servant-Server-Internal-RoutingApplication.html

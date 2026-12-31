@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.13 2026/11/13 14:40:05 pho Exp $
+# $NetBSD: Makefile,v 1.14 2026/12/31 13:22:29 pho Exp $
 
-DISTNAME=	servant-server-0.20.2
-PKGREVISION=	4
+DISTNAME=	servant-server-0.20.3.0
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -12,6 +11,14 @@ LICENSE=	modified-bsd
 # which we don't want.
 HASKELL_DISABLE_EXECUTABLES+=	\
 	greet
+
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	base \
+	http-api-data \
+	network \
+	tagged \
+	wai-app-static \
+	warp
 
 .include "../../devel/hs-constraints/buildlink3.mk"
 .include "../../www/hs-http-api-data/buildlink3.mk"
