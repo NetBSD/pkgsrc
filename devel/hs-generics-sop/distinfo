@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2026/12/31 11:53:25 pho Exp $
+
+BLAKE2s (generics-sop-0.5.1.4.tar.gz) = e290ecae3de78296e4227175647b501d3aae5bd5d3b11c16ad805180669b910b
+SHA512 (generics-sop-0.5.1.4.tar.gz) = bfe92e3442058c1cfdfc3264dec7d5737313377c0a8d54c8db3a622e92204363ffa46a7421e05f62c957f5aa8a3d4a009c559cee4fd6df26bcf483619164a213
+Size (generics-sop-0.5.1.4.tar.gz) = 30137 bytes
