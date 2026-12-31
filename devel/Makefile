@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.4767 2026/12/31 00:47:45 pho Exp $
+# $NetBSD: Makefile,v 1.4768 2026/12/31 11:53:41 pho Exp $
 #
 
 COMMENT=	Development utilities
@@ -671,6 +671,7 @@ SUBDIR+=	hs-generic-deriving
 SUBDIR+=	hs-generic-lens
 SUBDIR+=	hs-generic-lens-core
 SUBDIR+=	hs-generically
+SUBDIR+=	hs-generics-sop
 SUBDIR+=	hs-ghc-check
 SUBDIR+=	hs-ghc-exactprint
 SUBDIR+=	hs-ghc-lib-parser
