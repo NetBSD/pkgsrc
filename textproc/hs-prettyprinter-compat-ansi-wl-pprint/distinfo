@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2023/10/27 13:15:59 pho Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 16:56:17 pho Exp $
 
-BLAKE2s (prettyprinter-compat-ansi-wl-pprint-1.0.2.tar.gz) = 5e742b7ca826457943730ed82d49cc87cd303b70fcc4e4e20dd873f750f400f2
-SHA512 (prettyprinter-compat-ansi-wl-pprint-1.0.2.tar.gz) = 06f9f2380e85ed392173fa459e650153d9965346fc39fbfaa09e358150015ab99a8ad529c456b35c4c7e5350242f9c9db11bc1296e384b5f7a5e0de7e93a4300
-Size (prettyprinter-compat-ansi-wl-pprint-1.0.2.tar.gz) = 3894 bytes
+BLAKE2s (prettyprinter-compat-ansi-wl-pprint-1.1.1.tar.gz) = ec5b0a3ac576935856850140b656d3d808bb1c7533b5cbf1210a5145294af4e0
+SHA512 (prettyprinter-compat-ansi-wl-pprint-1.1.1.tar.gz) = 7bf84422e5a6c218c79e3a748874ebbbcaa5e620e533049a9f83a2a70eed7577d58dd0670e91453dc601cf8dd78ff25210345b5db98d82e5d3a402c51c06cd23
+Size (prettyprinter-compat-ansi-wl-pprint-1.1.1.tar.gz) = 4140 bytes
