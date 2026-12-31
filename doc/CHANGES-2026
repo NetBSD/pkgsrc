@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9776 2026/12/31 19:37:53 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9777 2026/12/31 19:38:43 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14458,3 +14458,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-hls-graph to 2.15.0.0 [pho 2026-12-31]
 	Updated devel/hs-generic-arbitrary to 1.0.1.2 [pho 2026-12-31]
 	Updated devel/hs-quickcheck-instances to 0.4 [pho 2026-12-31]
+	Updated math/hs-indexed-profunctors to 0.1.2.0 [pho 2026-12-31]
