@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.15 2026/11/13 14:39:07 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.16 2026/12/31 13:55:17 pho Exp $
 
 BUILDLINK_TREE+=	hs-microlens-th
 
@@ -6,7 +6,7 @@ BUILDLINK_TREE+=	hs-microlens-th
 HS_MICROLENS_TH_BUILDLINK3_MK:=
 
 BUILDLINK_API_DEPENDS.hs-microlens-th+=	hs-microlens-th>=0.4.3
-BUILDLINK_ABI_DEPENDS.hs-microlens-th+=	hs-microlens-th>=0.4.3.16nb4
+BUILDLINK_ABI_DEPENDS.hs-microlens-th+=	hs-microlens-th>=0.4.3.18
 BUILDLINK_PKGSRCDIR.hs-microlens-th?=	../../devel/hs-microlens-th
 
 .include "../../devel/hs-microlens/buildlink3.mk"
