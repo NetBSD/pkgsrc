@@ -1,7 +1,8 @@
-@comment $NetBSD: PLIST,v 1.18 2026/07/01 13:06:33 adam Exp $
+@comment $NetBSD: PLIST,v 1.19 2026/12/31 10:03:36 adam Exp $
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
+${PYSITELIB}/${WHEEL_INFODIR}/licenses/COPYRIGHT
 ${PYSITELIB}/${WHEEL_INFODIR}/licenses/LICENSE
 ${PYSITELIB}/${WHEEL_INFODIR}/top_level.txt
 ${PYSITELIB}/asyncssh/__init__.py
@@ -73,6 +74,9 @@ ${PYSITELIB}/asyncssh/crypto/kdf.pyo
 ${PYSITELIB}/asyncssh/crypto/misc.py
 ${PYSITELIB}/asyncssh/crypto/misc.pyc
 ${PYSITELIB}/asyncssh/crypto/misc.pyo
+${PYSITELIB}/asyncssh/crypto/mldsa.py
+${PYSITELIB}/asyncssh/crypto/mldsa.pyc
+${PYSITELIB}/asyncssh/crypto/mldsa.pyo
 ${PYSITELIB}/asyncssh/crypto/pq.py
 ${PYSITELIB}/asyncssh/crypto/pq.pyc
 ${PYSITELIB}/asyncssh/crypto/pq.pyo
@@ -112,6 +116,9 @@ ${PYSITELIB}/asyncssh/gss_unix.pyo
 ${PYSITELIB}/asyncssh/gss_win32.py
 ${PYSITELIB}/asyncssh/gss_win32.pyc
 ${PYSITELIB}/asyncssh/gss_win32.pyo
+${PYSITELIB}/asyncssh/hybrid.py
+${PYSITELIB}/asyncssh/hybrid.pyc
+${PYSITELIB}/asyncssh/hybrid.pyo
 ${PYSITELIB}/asyncssh/kex.py
 ${PYSITELIB}/asyncssh/kex.pyc
 ${PYSITELIB}/asyncssh/kex.pyo

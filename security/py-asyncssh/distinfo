@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.53 2026/11/30 12:34:57 adam Exp $
+$NetBSD: distinfo,v 1.54 2026/12/31 10:03:36 adam Exp $
 
-BLAKE2s (asyncssh-2.24.2.tar.gz) = 4903758f16d73540bca48e18f3b0bdd27485666ddc5f228b07f00e906b337f07
-SHA512 (asyncssh-2.24.2.tar.gz) = 9004cff61d34c743e9fe131f5ab43eef8b7e57b35ed3fe5da80f530b1178f6acea71e98e8027d0014650c83285a420dd0302fb8c80457ffa04946c302a9e92c8
-Size (asyncssh-2.24.2.tar.gz) = 608185 bytes
+BLAKE2s (asyncssh-2.26.0.tar.gz) = e11849c2097b2244aec6769a6bb42a11f85cbc2513971e42b539517393a6be1d
+SHA512 (asyncssh-2.26.0.tar.gz) = 93bf7f1c46abf094e9de02178ab236cebec12692dff3d83641dc7724e821005d579c28bbcc90db9ff21bd2be5b92d8534e9c2b080a8f0ac0170b7709f9904965
+Size (asyncssh-2.26.0.tar.gz) = 761788 bytes
