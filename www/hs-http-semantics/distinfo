@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2025/01/30 16:24:19 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 12:40:17 pho Exp $
 
-BLAKE2s (http-semantics-0.3.0.tar.gz) = a19396c21f38005a6aee64ea13d9ea5db845e2aaeeee70380aa1aa0afe3b366a
-SHA512 (http-semantics-0.3.0.tar.gz) = 61174cadbd350b1eaa15fa36c8f87985f319e3743707e9b10837a6273663bb97eaa97e834e5272b29640ec6d20fd0924b5d5d0afc62e66768805c6eafebb4d57
-Size (http-semantics-0.3.0.tar.gz) = 14927 bytes
+BLAKE2s (http-semantics-0.5.2.tar.gz) = 07ee7cd135cf824c23ade8f8624da2835fdfb4b4d3dcb5821c54e69866649cf5
+SHA512 (http-semantics-0.5.2.tar.gz) = 728b06ee0254e896012ddcc012b52c295d9046b5b7b6b9184940fb38fd5ac7398cdb4ae4ab96143409891e87ed6e89dcb975ded494526d3d805f451ccd08cdb3
+Size (http-semantics-0.5.2.tar.gz) = 19045 bytes
