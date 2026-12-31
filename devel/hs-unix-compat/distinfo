@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2025/01/30 15:56:25 pho Exp $
+$NetBSD: distinfo,v 1.10 2026/12/31 11:59:05 pho Exp $
 
-BLAKE2s (unix-compat-0.7.3.tar.gz) = 3d53931f40dff399847e7b95da042b86d70d2c09baf144e10fa3bfe9ce724b7d
-SHA512 (unix-compat-0.7.3.tar.gz) = 85b3ccbd387decd73bdf48fc694aeadfd36b29b5d4e1d3a38e6ef51067477c0fa23a462d88ee45da55fb89f20c2a0932bb3b9bb6d83b1b347f5630b76fb116fc
-Size (unix-compat-0.7.3.tar.gz) = 15593 bytes
+BLAKE2s (unix-compat-0.7.4.1.tar.gz) = d869be58218aae80a2e8436f6105c38beac96758d665db7c97cf1376ad6e26c4
+SHA512 (unix-compat-0.7.4.1.tar.gz) = c964234cddf5c6893509b153db8783a423c91f9d02cba9c8e494b69fda875fc134e8e82d876083033412d2df98855a928365a4bb51a15c2a7be30b99d6ab400e
+Size (unix-compat-0.7.4.1.tar.gz) = 15619 bytes
