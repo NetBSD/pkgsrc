@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9738 2026/12/31 14:13:50 pin Exp $
+$NetBSD: CHANGES-2026,v 1.9739 2026/12/31 14:27:20 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14420,3 +14420,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-parser-combinators to 1.4.0 [pho 2026-12-31]
 	Updated textproc/hs-megaparsec to 10.0.2 [pho 2026-12-31]
 	Updated news/eilmeldung to 2.0.1 [pin 2026-12-31]
+	Added textproc/hs-replace-megaparsec version 1.5.0.1 [pho 2026-12-31]
