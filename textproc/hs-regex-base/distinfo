@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2022/02/11 09:09:05 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/31 07:45:49 pho Exp $
 
-BLAKE2s (regex-base-0.94.0.2.tar.gz) = ee943e09607978eedee3262b364a8b83bba06c98d001ab5d323f641ad4048cd9
-SHA512 (regex-base-0.94.0.2.tar.gz) = cef8177c35b98f31a12044033dca95b767df593c6830d253cee6e31677c99a5cebf67d6e64f24ec9ba736e36256e9da3bfbe66e2ac8450582d36a4c5cad25c88
-Size (regex-base-0.94.0.2.tar.gz) = 10488 bytes
+BLAKE2s (regex-base-0.94.0.3.tar.gz) = 632840d1b105e8045917a87cf7642a4064f95724203d4defaf141f35c7c19c2c
+SHA512 (regex-base-0.94.0.3.tar.gz) = 0e353ceea13906f0d05d71df50dbae5416c66e23357f688da4d6122385b1d584a8bf4fb580e150fa84da84a658d64ec6fcf1c7b819614768c545ca3bf5168d08
+Size (regex-base-0.94.0.3.tar.gz) = 10550 bytes
