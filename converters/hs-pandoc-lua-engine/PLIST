@@ -1,6 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2025/01/10 10:16:42 wiz Exp $
-lib/pandoc-lua-engine-${PKGVERSION}/${HS_VERSION}/package-description
-lib/pandoc-lua-engine-${PKGVERSION}/${HS_VERSION}/package-id
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 11:21:03 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua.hi
@@ -8,6 +6,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Custom.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Custom.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Custom.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Documentation.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Documentation.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Documentation.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Engine.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Engine.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Engine.p_hi
@@ -80,6 +81,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/MediaBag.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/Pandoc.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/Pandoc.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/Pandoc.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/Path.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/Path.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/Path.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/Scaffolding.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/Scaffolding.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Module/Scaffolding.p_hi
@@ -121,6 +125,8 @@ lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Writer/Scaffolding.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Writer/Scaffolding.p_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
+lib/pandoc-lua-engine-${PKGVERSION}/${HS_VERSION}/package-description
+lib/pandoc-lua-engine-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/pandoc-lua-engine-${PKGVERSION}/COPYING.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-engine-${PKGVERSION}/html/Text-Pandoc-Lua.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-engine-${PKGVERSION}/html/doc-index.html

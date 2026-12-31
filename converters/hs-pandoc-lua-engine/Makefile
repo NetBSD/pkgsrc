@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.19 2026/11/13 14:38:42 pho Exp $
+# $NetBSD: Makefile,v 1.20 2026/12/31 11:21:03 pho Exp $
 
-DISTNAME=	pandoc-lua-engine-0.4.3
-PKGREVISION=	2
+DISTNAME=	pandoc-lua-engine-0.5.5
 CATEGORIES=	converters
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -21,11 +20,10 @@ LICENSE=	gnu-gpl-v2 OR gnu-gpl-v3
 .include "../../textproc/hs-hslua-module-text/buildlink3.mk"
 .include "../../devel/hs-hslua-module-version/buildlink3.mk"
 .include "../../archivers/hs-hslua-module-zip/buildlink3.mk"
-.include "../../lang/hs-hslua-repl/buildlink3.mk"
 .include "../../devel/hs-lpeg/buildlink3.mk"
 .include "../../converters/hs-pandoc/buildlink3.mk"
 .include "../../devel/hs-pandoc-lua-marshal/buildlink3.mk"
 .include "../../textproc/hs-pandoc-types/buildlink3.mk"
-.include "../../security/hs-SHA/buildlink3.mk"
+.include "../../lang/hs-hslua-repl/buildlink3.mk"
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"
