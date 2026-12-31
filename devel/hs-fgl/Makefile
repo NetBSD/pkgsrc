@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.17 2026/11/13 14:38:57 pho Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/31 16:12:32 pho Exp $
 
-DISTNAME=	fgl-5.8.3.0
-PKGREVISION=	4
+DISTNAME=	fgl-5.8.3.1
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

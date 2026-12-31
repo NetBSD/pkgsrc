@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/01/31 00:17:33 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/31 16:12:32 pho Exp $
 
-BLAKE2s (fgl-5.8.3.0.tar.gz) = 1ab4ce50fbccf8cd93db67f531934727acaacdb0053f9db2e62d9b77c4c0cdce
-SHA512 (fgl-5.8.3.0.tar.gz) = 1541596a303e048ade3b4ba97e02b4ae9e504e80e47cd30b77d1562d8eff832b272e706332be2e959eba1e94c343ff91de633f1cc31d6ee21078cf0f0cdca03b
-Size (fgl-5.8.3.0.tar.gz) = 57723 bytes
+BLAKE2s (fgl-5.8.3.1.tar.gz) = 4a86e85362c8b9a2fc3e428499b9d64e21ea41c839db86f7f30af33ecf8691bd
+SHA512 (fgl-5.8.3.1.tar.gz) = bc924f04c31884b526021e11143d8862bc52e1c014cef7881eae427c4a2f1f227617dcc16fcf30f840683c0757b028fce46b1c24b56d0544c3f328ed834aaa4b
+Size (fgl-5.8.3.1.tar.gz) = 57675 bytes
