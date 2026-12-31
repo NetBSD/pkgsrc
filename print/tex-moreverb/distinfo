@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 11:14:06 nia Exp $
+$NetBSD: distinfo,v 1.8 2026/12/31 04:18:08 markd Exp $
 
-BLAKE2s (tex-moreverb-22126/moreverb.tar.xz) = 5ca8b98a3117d8460b02a915e23817c1c3d910d97d106c7094e245a3482eaee4
-SHA512 (tex-moreverb-22126/moreverb.tar.xz) = 9ea11032c9124fcf33a568150ca732da6d32d46005b9f372f7bef6dd3894b8b8373335c14d267673407ef987d1efb3a4c79e520f18ae8a03e55abfe5800fc3e2
-Size (tex-moreverb-22126/moreverb.tar.xz) = 2260 bytes
+BLAKE2s (moreverb.r80949.tar.xz) = c13881cf9dc5c0f83b261654b18399b48c1ecbd9c48f91b1051e7fcc216ce828
+SHA512 (moreverb.r80949.tar.xz) = 0876a0157a4c5503b9fda28a7b4e2b8a91afc5b734a26e818638a5a3f34ce46fd654ca2a490782d92130e52d67ed793d2b8c77765721ecaf981b517d2e86931c
+Size (moreverb.r80949.tar.xz) = 2352 bytes
