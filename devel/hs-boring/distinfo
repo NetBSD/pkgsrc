@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2025/01/30 14:41:20 pho Exp $
+$NetBSD: distinfo,v 1.4 2026/12/31 11:24:27 pho Exp $
 
-BLAKE2s (boring-0.2.2.tar.gz) = 12fc3ef4f7a8f9394606061903e2f020b445316e5931ad3d75da6d80fd1256dd
-SHA512 (boring-0.2.2.tar.gz) = 67376045b6004767b26723ec9b6fde6d46666f8d6d30c69bbc731c2b0b67d531ed80ef69fe48a3172f57d5c2e3c14eb3703d3495e3cbcb321d4301b38d0520e7
-Size (boring-0.2.2.tar.gz) = 5474 bytes
+BLAKE2s (boring-0.2.2.1.tar.gz) = 8726749926272f5b5f3194ba85645b57f4287d7e01cd5f9fb0fa68906237c6f9
+SHA512 (boring-0.2.2.1.tar.gz) = ccaad1ba64d02b462293887d8b6de04fe9875bfc91b7653a00c50ee1b7a9ec8846ba72b96f4228135f447d3fc034bbea8456dd07ce00f4245f501ada7225bca5
+Size (boring-0.2.2.1.tar.gz) = 5472 bytes
