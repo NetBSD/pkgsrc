@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.15 2026/11/13 14:38:58 pho Exp $
+# $NetBSD: Makefile,v 1.16 2026/12/31 18:22:34 pho Exp $
 
 DISTNAME=	foldl-1.4.18
 PKGREVISION=	4
@@ -8,7 +8,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Composable, streaming, and efficient left folds
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	containers \
 	random
 
 .include "../../devel/hs-random/buildlink3.mk"
