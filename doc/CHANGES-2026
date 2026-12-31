@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9680 2026/12/31 10:04:31 adam Exp $
+$NetBSD: CHANGES-2026,v 1.9681 2026/12/31 10:21:30 adam Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14357,3 +14357,6 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated converters/hs-pandoc to 3.15 [pho 2026-12-31]
 	Updated devel/py-wcwidth to 0.9.7 [adam 2026-12-31]
 	Updated security/py-asyncssh to 2.26.0 [adam 2026-12-31]
+	Updated devel/py-configupdater to 4.3 [adam 2026-12-31]
+	Updated databases/py-tortoise-orm to 1.2.0 [adam 2026-12-31]
+	Updated devel/py-anyio to 4.17.0 [adam 2026-12-31]
