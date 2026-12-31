@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9668 2026/12/31 08:36:30 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9669 2026/12/31 08:37:52 ryoon Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14345,3 +14345,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/hs-cookie to 0.5.1 [pho 2026-12-31]
 	Updated www/hs-http-types to 0.12.6 [pho 2026-12-31]
 	Updated www/hs-http-client to 0.7.19 [pho 2026-12-31]
+	Updated www/firefox to 162.0.2 [ryoon 2026-12-31]
