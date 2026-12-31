@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.15 2026/12/29 06:54:17 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.16 2026/12/31 12:40:11 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
 CARGO_CRATE_DEPENDS+=	aho-corasick-1.1.5
@@ -141,6 +141,7 @@ CARGO_CRATE_DEPENDS+=	portable-atomic-util-0.2.8
 CARGO_CRATE_DEPENDS+=	powerfmt-0.2.0
 CARGO_CRATE_DEPENDS+=	proc-macro2-1.0.107
 CARGO_CRATE_DEPENDS+=	quick-xml-0.42.0
+CARGO_CRATE_DEPENDS+=	quick-xml-0.43.0
 CARGO_CRATE_DEPENDS+=	quote-1.0.47
 CARGO_CRATE_DEPENDS+=	r-efi-5.3.0
 CARGO_CRATE_DEPENDS+=	r-efi-6.0.0
