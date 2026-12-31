@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.20 2026/11/13 14:40:03 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.21 2026/12/31 08:36:21 pho Exp $
 
 BUILDLINK_TREE+=	hs-http-client
 
 .if !defined(HS_HTTP_CLIENT_BUILDLINK3_MK)
 HS_HTTP_CLIENT_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-http-client+=	hs-http-client>=0.7.18
-BUILDLINK_ABI_DEPENDS.hs-http-client+=	hs-http-client>=0.7.18nb4
+BUILDLINK_API_DEPENDS.hs-http-client+=	hs-http-client>=0.7.19
+BUILDLINK_ABI_DEPENDS.hs-http-client+=	hs-http-client>=0.7.19
 BUILDLINK_PKGSRCDIR.hs-http-client?=	../../www/hs-http-client
 
 .include "../../devel/hs-async/buildlink3.mk"

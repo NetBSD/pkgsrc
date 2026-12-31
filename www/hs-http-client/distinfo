@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.9 2025/01/30 13:49:44 pho Exp $
+$NetBSD: distinfo,v 1.10 2026/12/31 08:36:21 pho Exp $
 
-BLAKE2s (http-client-0.7.18.tar.gz) = df1c21b17045d6f8f000ec01eade0460449d7f0f60a33b527f2a2ddaf16c23e9
-SHA512 (http-client-0.7.18.tar.gz) = 4957b0090fbf75cfb4b20c5244a76bf464086f0f2e7f6d02cb3dc64cff35d9e9b842f05e77b245bfba6159fdb5c20c9fb27787aa7bb12081489821dabf19f942
-Size (http-client-0.7.18.tar.gz) = 97359 bytes
+BLAKE2s (http-client-0.7.19.tar.gz) = 7588d535e98f36b93ca39585567a57d5aa0230f423d1fcf2bf6a3710cb82fa3d
+SHA512 (http-client-0.7.19.tar.gz) = adf79a8b2b517a59101923c4dff6fe7d7afc31b601a30cd86edda21b1d0090052ad31030c34d87d473df27d682bff2bdf143de4a29db788199cc8697a348f01d
+Size (http-client-0.7.19.tar.gz) = 96836 bytes
