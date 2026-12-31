@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9753 2026/12/31 18:16:15 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9754 2026/12/31 18:21:06 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14435,3 +14435,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-newtype-generics to 0.6.3 [pho 2026-12-31]
 	Updated textproc/hs-Diff to 2.0.1 [pho 2026-12-31]
 	Updated devel/fourmolu to 0.21.1.0 [pho 2026-12-31]
+	Updated devel/gtk2hs-buildtools to 0.13.12.0 [pho 2026-12-31]
