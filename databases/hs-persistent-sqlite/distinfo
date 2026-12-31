@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2024/05/03 09:33:19 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 16:06:10 pho Exp $
 
-BLAKE2s (persistent-sqlite-2.13.3.0.tar.gz) = 6056a5fe9aafa4319ad2b8b89199fee6bef590f2c8660f97abaef2346900ef5d
-SHA512 (persistent-sqlite-2.13.3.0.tar.gz) = 7de3f62a20cbd415109f52fdeac67b2f60daf647a0aac1f25917b23fad8f9bccc9afdf839c0a74567d713291054fb6a4609442b062ac8b0ab6ac7386beba457d
-Size (persistent-sqlite-2.13.3.0.tar.gz) = 2469325 bytes
+BLAKE2s (persistent-sqlite-2.13.3.1.tar.gz) = 6f2f40c69650e007082b1cf48f377e932ea56956d2189124c9df6505ef9572e6
+SHA512 (persistent-sqlite-2.13.3.1.tar.gz) = 54109d755445b163040f1112adbe8295b309cfef8ea4deee796b8eaa1eb574b85efc3790b15f38311612273ec93111477694ceeec03135dd7b8f0a92f04cc24c
+Size (persistent-sqlite-2.13.3.1.tar.gz) = 2469356 bytes

@@ -1,19 +1,16 @@
-# $NetBSD: Makefile,v 1.16 2026/11/13 14:38:43 pho Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/31 16:06:10 pho Exp $
 
-DISTNAME=	persistent-sqlite-2.13.3.0
-PKGREVISION=	12
+DISTNAME=	persistent-sqlite-2.13.3.1
 CATEGORIES=	databases
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Backend for the persistent library using sqlite3
 LICENSE=	mit
 
-USE_TOOLS+=	pkg-config
+USE_TOOLS+=		pkg-config
+CONFIGURE_ARGS+=	-f +systemlib -f +use-pkgconfig
 
-CONFIGURE_ARGS+=	-f systemlib
-CONFIGURE_ARGS+=	-f use-pkgconfig
-
-.include "../../databases/sqlite3/buildlink3.mk"
+.include "../../mk/pthread.buildlink3.mk"
 .include "../../converters/hs-aeson/buildlink3.mk"
 .include "../../devel/hs-conduit/buildlink3.mk"
 .include "../../devel/hs-microlens-th/buildlink3.mk"
@@ -23,5 +20,6 @@ CONFIGURE_ARGS+=	-f use-pkgconfig
 .include "../../devel/hs-resourcet/buildlink3.mk"
 .include "../../devel/hs-unliftio-core/buildlink3.mk"
 .include "../../devel/hs-unordered-containers/buildlink3.mk"
+.include "../../databases/sqlite3/buildlink3.mk"
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"
