@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.17 2026/11/13 14:39:59 pho Exp $
+# $NetBSD: Makefile,v 1.18 2026/12/31 01:40:49 pho Exp $
 
 DISTNAME=	unicode-transforms-0.4.0.1
 PKGREVISION=	8
@@ -8,11 +8,11 @@ MAINTAINER=	pho@cielonegro.org
 COMMENT=	Unicode normalization
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base		\
-	bytestring	\
-	ghc-prim	\
-	text		\
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	base \
+	bytestring \
+	ghc-prim \
+	text \
 	unicode-data
 
 .include "../../textproc/hs-unicode-data/buildlink3.mk"
