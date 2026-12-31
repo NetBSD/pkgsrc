@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9628 2026/12/31 00:23:45 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9629 2026/12/31 00:25:51 nia Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14228,3 +14228,20 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-th-lift to 0.8.7 [pho 2026-12-30]
 	Updated textproc/hs-unicode-collation to 0.1.5 [pho 2026-12-31]
 	Updated devel/hs-streaming-commons to 0.2.3.1 [pho 2026-12-31]
+	Added editors/abiword-plugin-applix version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-clarisworks version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-docbook version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-epub version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-gimp version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-hancom version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-iscii version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-kword version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-latex version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-mswrite version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-opendocument version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-openwriter version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-openxml version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-psion version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-sdw version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-t602 version 3.0.8 [nia 2026-12-31]
+	Added editors/abiword-plugin-wordperfect version 3.0.8 [nia 2026-12-31]
