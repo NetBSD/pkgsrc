@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.684 2026/12/18 13:34:36 wiz Exp $
+# $NetBSD: Makefile,v 1.685 2026/12/31 08:37:37 ryoon Exp $
 
 FIREFOX_VER=		${MOZ_BRANCH}${MOZ_BRANCH_MINOR}
-MOZ_BRANCH=		160.0
-MOZ_BRANCH_MINOR=	.1
+MOZ_BRANCH=		162.0
+MOZ_BRANCH_MINOR=	.2
 CANDIDATE_BUILD=	# for release, make this empty
 
 DISTNAME=	firefox-${FIREFOX_VER}.source
@@ -16,7 +16,6 @@ DIST_SUBDIR=	${PKGNAME_NOREV}
 .endif
 
 PKGNAME=	${DISTNAME:S/.source/${RCVER:S/build/rc/}/:S/esr//}
-PKGREVISION=	2
 CATEGORIES=	www
 EXTRACT_SUFX=	.tar.xz
 

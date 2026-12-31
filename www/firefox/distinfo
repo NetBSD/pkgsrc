@@ -1,13 +1,13 @@
-$NetBSD: distinfo,v 1.601 2026/11/30 15:26:04 ryoon Exp $
+$NetBSD: distinfo,v 1.602 2026/12/31 08:37:37 ryoon Exp $
 
-BLAKE2s (firefox-160.0.1.source.tar.xz) = 0847c2269d264b9402112d06c053074290f85f84bd6deccfeba98550f341cc54
-SHA512 (firefox-160.0.1.source.tar.xz) = e7a272b85aef9610b9e83d7b934ae1ac041a4bb2eec449e6671336f98c0986d5cf93e57efc23371f3665b0e7fa1bc9ff7448e9dabdc0d96aca0589fdaecea370
-Size (firefox-160.0.1.source.tar.xz) = 819616824 bytes
+BLAKE2s (firefox-162.0.2.source.tar.xz) = 0325e0f548e4db5df5ae6c247f849dbcf6cb338bd7bb0ae0fdc50b443a2b95c4
+SHA512 (firefox-162.0.2.source.tar.xz) = 312432a0453baa759c94f2470a2b3010a87e3b6ade026dc24eb3488b0872c233308c12c9a65ea04776f89393531259e90de2fa153fdf8146a295a625db8e8bb7
+Size (firefox-162.0.2.source.tar.xz) = 827359708 bytes
 BLAKE2s (nodejs-output-156.0.1.tgz) = 26aa0e33c007e8c08ebbe87dd1004c0cee01d9bed8a3b96ed5ccdc4062324e8d
 SHA512 (nodejs-output-156.0.1.tgz) = 6b6bc87f4dacc2f77bb525aa484ac7cb5035502033dc37f8b46d047659a516631281e332515ca450cd5cce4d01d7102d7fc011771a9bc0ea15633b233a0ffe31
 Size (nodejs-output-156.0.1.tgz) = 251380 bytes
 SHA1 (patch-browser_app_profile_firefox.js) = 1168ba368c5ffdcf77e330366848466f48a92642
-SHA1 (patch-build_gn__processor.py) = c9b2f31787704c3fec466711010ef632199ae385
+SHA1 (patch-build_gn__processor.py) = c76308f6e6efabb007ddcdcfbc01acdfe4dedda3
 SHA1 (patch-build_moz.configure_init.configure) = 65deb3c233df0aab81eb1fca05d708e5a4ed169a
 SHA1 (patch-build_moz.configure_libraries.configure) = dc4a449317aacf1dbaec58e0b64503143104b89a
 SHA1 (patch-build_moz.configure_rust.configure) = baabc0740c97db533745efe76f7e67e904681809
@@ -45,13 +45,14 @@ SHA1 (patch-netwerk_protocol_http_nsHttpHandler.cpp) = 67493b4635041d21ff9fbfda8
 SHA1 (patch-nsprpub_pr_src_pthreads_ptsynch.c) = c99c3ce679f4196fc3baaf65051471a13d6fe8cd
 SHA1 (patch-python_mozbuild_mozbuild_backend_recursivemake.py) = 5be4183d9075f5a3a3c6b3e0338473af185fb50e
 SHA1 (patch-python_sites_build.txt) = 2f716b67b47d8d0f648f466aabdc1c4e90d0f024
-SHA1 (patch-python_sites_mach.txt) = b53d8ca3d4253c9ae584cce6d9e3a344a7f45b8d
+SHA1 (patch-python_sites_mach.txt) = d0af9e0dce60d92cbc855b1ddbf12ce1fda5dca0
 SHA1 (patch-third__party_abseil-cpp_absl_debugging_internal_elf__mem__image.cc) = b1067a6804470f7e365f347683b7d505853fd799
 SHA1 (patch-third__party_abseil-cpp_absl_debugging_internal_vdso__support.cc) = f9c44d0d6fd952296f23c24f56053958b30d8e5c
-SHA1 (patch-third__party_angle_angle__common__gn_moz.build) = 836c33a87239f69c9bcf0efedcdfef2094de1467
-SHA1 (patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderProgramVersion.h-22c710649c380411.rsp.in) = 2e1f18540dc4b1ec3ee690c6e4dc9ede2246ac9c
-SHA1 (patch-third__party_angle_angle__program__version__id__gn_moz.build) = b367cb16b059627a6033bdce664ba591ca3527e6
-SHA1 (patch-third__party_angle_src_common_system__utils__linux.cpp) = ed9936b0fa5807cdc8df871183589130784b6bc1
+SHA1 (patch-third__party_angle_angle__common__gn_moz.build) = dcb1ac5d081f98f1d1979fbadf8a19fad07c4871
+SHA1 (patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderProgramVersion.h-4e3c9cff5961d8fb.rsp.in) = f81e37b69edade6def3c320e936238cb15673807
+SHA1 (patch-third__party_angle_angle__program__version__id__gn_moz.build) = 1219ccd37dfaff189b95ca5d574a634221eb4708
+SHA1 (patch-third__party_angle_src_common_system__utils__freebsd.cpp) = bb6f234c345193e3330662cd7dfc04e9d42f3409
+SHA1 (patch-third__party_angle_src_common_system__utils__netbsd.cpp) = f0efb433a37b669dfa7219850bfac41f013872b8
 SHA1 (patch-third__party_js_cfworker_build.sh) = 46cdf97b99cf01080f290ae8d9a33b5f869fc3e4
 SHA1 (patch-third__party_libwebrtc_modules_audio__device_audio__device__impl.cc) = 127284a1a9b6e12581d325f5a5aadae443b0e57b
 SHA1 (patch-third__party_libwebrtc_modules_desktop__capture_desktop__capture__gn_moz.build) = da85f4a3e22c4a346f1f8e87ecdc62bf8c0bddd7

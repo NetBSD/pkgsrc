@@ -1,4 +1,4 @@
-$NetBSD: patch-dom_webtransport_api_WebTransportDatagramDuplexStream.cpp,v 1.2 2026/11/30 15:26:04 ryoon Exp $
+$NetBSD: patch-dom_webtransport_api_WebTransportDatagramDuplexStream.cpp,v 1.3 2026/12/31 08:37:37 ryoon Exp $
 
 --- dom/webtransport/api/WebTransportDatagramDuplexStream.cpp.orig	2026-11-04 21:25:28.000000000 +0000
 +++ dom/webtransport/api/WebTransportDatagramDuplexStream.cpp

@@ -1,8 +1,8 @@
-$NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderProgramVersion.h-22c710649c380411.rsp.in,v 1.3 2026/11/30 15:26:04 ryoon Exp $
+$NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderProgramVersion.h-4e3c9cff5961d8fb.rsp.in,v 1.1 2026/12/31 08:37:37 ryoon Exp $
 
---- third_party/angle/angle_program_version_id_gn/ANGLEShaderProgramVersion.h-22c710649c380411.rsp.in.orig	2026-11-05 08:59:15.300212469 +0000
-+++ third_party/angle/angle_program_version_id_gn/ANGLEShaderProgramVersion.h-22c710649c380411.rsp.in
-@@ -0,0 +1,865 @@
+--- third_party/angle/angle_program_version_id_gn/ANGLEShaderProgramVersion.h-4e3c9cff5961d8fb.rsp.in.orig	2026-11-25 10:32:42.091147667 +0000
++++ third_party/angle/angle_program_version_id_gn/ANGLEShaderProgramVersion.h-4e3c9cff5961d8fb.rsp.in
+@@ -0,0 +1,866 @@
 +/third_party/angle/src/common/base/anglebase/trace_event/trace_categories.h
 +/third_party/angle/src/common/BinaryStream.h
 +/third_party/angle/src/common/CircularBuffer.h
@@ -106,6 +106,7 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/libANGLE/Buffer.h
 +/third_party/angle/src/libANGLE/Caps.h
 +/third_party/angle/src/libANGLE/CLBitField.h
++/third_party/angle/src/libANGLE/CLCaps.h
 +/third_party/angle/src/libANGLE/CLRefPointer.h
 +/third_party/angle/src/libANGLE/Compiler.h
 +/third_party/angle/src/libANGLE/Config.h
@@ -517,6 +518,8 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/compiler/translator/tree_ops/EmulateGLFragColorBroadcast.h
 +/third_party/angle/src/compiler/translator/tree_ops/EmulateMultiDrawShaderBuiltins.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/EmulateMultiDrawShaderBuiltins.h
++/third_party/angle/src/compiler/translator/tree_ops/EnsureLoopForwardProgress.cpp
++/third_party/angle/src/compiler/translator/tree_ops/EnsureLoopForwardProgress.h
 +/third_party/angle/src/compiler/translator/tree_ops/ExpandFragmentOutputsToVec4.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/ExpandFragmentOutputsToVec4.h
 +/third_party/angle/src/compiler/translator/tree_ops/FoldConstantSwitch.cpp
@@ -581,7 +584,6 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/compiler/translator/tree_ops/glsl/apple/AddAndTrueToLoopCondition.h
 +/third_party/angle/src/compiler/translator/tree_ops/glsl/apple/RewriteRowMajorMatrices.h
 +/third_party/angle/src/compiler/translator/tree_ops/glsl/apple/UnfoldShortCircuitAST.h
-+/third_party/angle/src/compiler/translator/tree_ops/msl/EnsureLoopForwardProgress.h
 +/third_party/angle/src/compiler/translator/tree_util/BuiltIn.h
 +/third_party/angle/src/compiler/translator/tree_util/BuiltIn_autogen.h
 +/third_party/angle/src/compiler/translator/tree_util/DriverUniform.cpp
@@ -748,7 +750,6 @@ $NetBSD: patch-third__party_angle_angle__program__version__id__gn_ANGLEShaderPro
 +/third_party/angle/src/compiler/translator/tree_ops/msl/AddExplicitTypeCasts.h
 +/third_party/angle/src/compiler/translator/tree_ops/msl/ConvertUnsupportedConstructorsToFunctionCalls.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/msl/ConvertUnsupportedConstructorsToFunctionCalls.h
-+/third_party/angle/src/compiler/translator/tree_ops/msl/EnsureLoopForwardProgress.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/msl/FixTypeConstructors.cpp
 +/third_party/angle/src/compiler/translator/tree_ops/msl/FixTypeConstructors.h
 +/third_party/angle/src/compiler/translator/tree_ops/msl/GuardFragDepthWrite.cpp
