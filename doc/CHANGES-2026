@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9750 2026/12/31 17:15:57 wiz Exp $
+$NetBSD: CHANGES-2026,v 1.9751 2026/12/31 17:17:38 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14432,3 +14432,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated textproc/hs-ansi-wl-pprint to 1.1.1 [pho 2026-12-31]
 	Updated devel/hs-choice to 0.2.4.2 [pho 2026-12-31]
 	Updated x11/xorgproto to 2026.2 [wiz 2026-12-31]
+	Updated devel/hs-newtype-generics to 0.6.3 [pho 2026-12-31]
