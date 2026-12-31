@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/12/31 12:18:35 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2026/12/31 13:07:05 pho Exp $
 
 BUILDLINK_TREE+=	hs-simple-sendfile
 
@@ -12,7 +12,7 @@ BUILDLINK_PKGSRCDIR.hs-simple-sendfile?=	../../net/hs-simple-sendfile
 .include "../../mk/bsd.fast.prefs.mk"
 
 .include "../../net/hs-network/buildlink3.mk"
-.if ${OPSYS} != "FreeBSD" && ${OPSYS} == "Darwin" && ${OPSYS} != "Linux"
+.if ${OPSYS} != "FreeBSD" && ${OPSYS} != "Darwin" && ${OPSYS} != "Linux"
 .  include "../../devel/hs-conduit/buildlink3.mk"
 .  include "../../devel/hs-conduit-extra/buildlink3.mk"
 .endif
