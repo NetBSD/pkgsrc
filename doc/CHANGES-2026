@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9712 2026/12/31 12:12:06 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9713 2026/12/31 12:18:44 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14393,3 +14393,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated www/hs-wai-logger to 2.5.1 [pho 2026-12-31]
 	Updated devel/hs-unliftio to 0.2.25.1 [pho 2026-12-31]
 	Updated net/hs-recv to 0.1.4 [pho 2026-12-31]
+	Updated net/hs-simple-sendfile to 0.2.34 [pho 2026-12-31]
