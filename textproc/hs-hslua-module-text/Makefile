@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/11/13 14:39:52 pho Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/31 11:12:53 pho Exp $
 
-DISTNAME=	hslua-module-text-1.1.1
-PKGREVISION=	5
+DISTNAME=	hslua-module-text-1.2.0
 CATEGORIES=	textproc
 
 MAINTAINER=	pho@cielonegro.org

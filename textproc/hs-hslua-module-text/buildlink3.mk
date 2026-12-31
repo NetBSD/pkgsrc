@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.18 2026/11/13 14:39:52 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.19 2026/12/31 11:12:53 pho Exp $
 
 BUILDLINK_TREE+=	hs-hslua-module-text
 
 .if !defined(HS_HSLUA_MODULE_TEXT_BUILDLINK3_MK)
 HS_HSLUA_MODULE_TEXT_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-hslua-module-text+=	hs-hslua-module-text>=1.1.1
-BUILDLINK_ABI_DEPENDS.hs-hslua-module-text+=	hs-hslua-module-text>=1.1.1nb5
+BUILDLINK_API_DEPENDS.hs-hslua-module-text+=	hs-hslua-module-text>=1.2.0
+BUILDLINK_ABI_DEPENDS.hs-hslua-module-text+=	hs-hslua-module-text>=1.2.0
 BUILDLINK_PKGSRCDIR.hs-hslua-module-text?=	../../textproc/hs-hslua-module-text
 
 .include "../../lang/hs-hslua-core/buildlink3.mk"
