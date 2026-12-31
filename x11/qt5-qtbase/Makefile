@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.176 2026/12/18 13:35:04 wiz Exp $
+# $NetBSD: Makefile,v 1.177 2026/12/31 09:10:07 ryoon Exp $
 
 DISTNAME=	qtbase-everywhere-opensource-src-${QTVERSION}
 PKGNAME=	qt5-qtbase-${QTVERSION}
@@ -194,6 +194,9 @@ COMPILER=	gcc
 .if !empty(PKGSRC_COMPILER:Mclang)
 COMPILER+=	clang llvm
 .endif
+
+# For EGL support of graphics/mesa
+CFLAGS+=	-fpermissive
 
 pre-configure:
 	${SED}  -e 's:@PREFIX@:${PREFIX}:g' \
