@@ -1,15 +1,17 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:40:03 pho Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 11:32:59 pho Exp $
 
-DISTNAME=	http-api-data-0.6.1
-PKGREVISION=	4
+DISTNAME=	http-api-data-0.7
 CATEGORIES=	www
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Converting to/from HTTP API data
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	hashable
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	base \
+	containers \
+	tagged \
+	text-iso8601
 
 .include "../../www/hs-cookie/buildlink3.mk"
 .include "../../devel/hs-hashable/buildlink3.mk"
@@ -17,7 +19,6 @@ HASKELL_UNRESTRICT_DEPENDENCIES+=	\
 .include "../../devel/hs-tagged/buildlink3.mk"
 .include "../../time/hs-text-iso8601/buildlink3.mk"
 .include "../../time/hs-time-compat/buildlink3.mk"
-.include "../../devel/hs-unordered-containers/buildlink3.mk"
 .include "../../devel/hs-uuid-types/buildlink3.mk"
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"

@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2025/01/30 14:51:59 pho Exp $
+$NetBSD: distinfo,v 1.4 2026/12/31 11:32:59 pho Exp $
 
-BLAKE2s (http-api-data-0.6.1.tar.gz) = d0c4e55ffb7e54c9148fc32622d27244743cdc41d8494a49b8cb7cd7cc220b55
-SHA512 (http-api-data-0.6.1.tar.gz) = b4f19d45f82307a3fbf45cab716524f66fe8921945f93e7e951a1b0db0a39308425bfce9ee08c37f64a184bbc3575e68fed40aa0fc7923698ad0742b17573295
-Size (http-api-data-0.6.1.tar.gz) = 20848 bytes
+BLAKE2s (http-api-data-0.7.tar.gz) = 40d8861f62c3757b9aabc7da8495a6f4bc3a45f1947340b9a9fc1ee71f947026
+SHA512 (http-api-data-0.7.tar.gz) = 667aebf491ac4a9e48f005ce66a99887b37541e9723a75bbb97fa8e000e9b3e85186a8c9beb7fd29f00ed3a053dc92e0bd0febdcccd816e6d3c87c2c6e7e0df5
+Size (http-api-data-0.7.tar.gz) = 20935 bytes
