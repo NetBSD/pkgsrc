@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9629 2026/12/31 00:25:51 nia Exp $
+$NetBSD: CHANGES-2026,v 1.9630 2026/12/31 00:28:34 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14245,3 +14245,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added editors/abiword-plugin-sdw version 3.0.8 [nia 2026-12-31]
 	Added editors/abiword-plugin-t602 version 3.0.8 [nia 2026-12-31]
 	Added editors/abiword-plugin-wordperfect version 3.0.8 [nia 2026-12-31]
+	Updated sysutils/hs-typed-process to 0.2.13.0 [pho 2026-12-31]
