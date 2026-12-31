@@ -1,0 +1,3 @@
+Flatparse is a high-performance parsing library for strict bytestring input.
+See the README for more information:
+https://github.com/AndrasKovacs/flatparse.
