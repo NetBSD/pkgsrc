@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.16 2026/11/13 14:38:44 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.17 2026/12/31 18:16:08 pho Exp $
 
 BUILDLINK_TREE+=	fourmolu
 
 .if !defined(FOURMOLU_BUILDLINK3_MK)
 FOURMOLU_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.fourmolu+=	fourmolu>=0.17.0
-BUILDLINK_ABI_DEPENDS.fourmolu+=	fourmolu>=0.17.0.0nb4
+BUILDLINK_API_DEPENDS.fourmolu+=	fourmolu>=0.21.1
+BUILDLINK_ABI_DEPENDS.fourmolu+=	fourmolu>=0.21.1.0
 BUILDLINK_PKGSRCDIR.fourmolu?=		../../devel/fourmolu
 
 .include "../../textproc/hs-Diff/buildlink3.mk"
