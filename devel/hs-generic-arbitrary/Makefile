@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.6 2026/11/13 14:38:58 pho Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/31 19:36:26 pho Exp $
 
-DISTNAME=	generic-arbitrary-1.0.1
-PKGREVISION=	5
+DISTNAME=	generic-arbitrary-1.0.1.2
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
