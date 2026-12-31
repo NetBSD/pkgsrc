@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2025/01/31 06:47:49 pho Exp $
+$NetBSD: distinfo,v 1.4 2026/12/31 18:54:30 pho Exp $
 
-BLAKE2s (co-log-core-0.3.2.4.tar.gz) = 3c8ee08c97624195930d8c677be8d8e5b6b9278aad64464ed884fa07afc689ad
-SHA512 (co-log-core-0.3.2.4.tar.gz) = d637798c0c9c008b12e233a313992bcac4678645c48355d31ad249e8f662df70ef820d1b71d7e1f1e90e5c5357852eb12818d8e67a2647a6124f6d7192f370a0
-Size (co-log-core-0.3.2.4.tar.gz) = 18638 bytes
+BLAKE2s (co-log-core-0.3.2.7.tar.gz) = bc833379b4df35bb3d6c94af1eb26b54edde9c0bd83aaa060d4917375c4d30e3
+SHA512 (co-log-core-0.3.2.7.tar.gz) = 6c5b7b16b13aadb1ecc7ad0c6560e937d5132c6a8cc516c9ddbfb6ee455f2da6c6c6264b0516dc96b5ef0ee858a303a7799b2aa581d9b547ac959734852e3017
+Size (co-log-core-0.3.2.7.tar.gz) = 18726 bytes

@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.11 2026/11/13 14:39:44 pho Exp $
+# $NetBSD: Makefile,v 1.12 2026/12/31 18:54:30 pho Exp $
 
-DISTNAME=	co-log-core-0.3.2.4
-PKGREVISION=	4
+DISTNAME=	co-log-core-0.3.2.7
 CATEGORIES=	sysutils
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
