@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.2 2026/09/12 22:30:19 wiz Exp $
+@comment $NetBSD: PLIST,v 1.3 2026/12/31 12:24:27 wiz Exp $
 bin/gitte
 libexec/gitte/gitte-askpass
 share/applications/de.wwwtech.gitte.desktop
@@ -11,8 +11,10 @@ share/locale/de/LC_MESSAGES/gitte.mo
 share/locale/eu/LC_MESSAGES/gitte.mo
 share/locale/fi/LC_MESSAGES/gitte.mo
 share/locale/kw/LC_MESSAGES/gitte.mo
+share/locale/pt_BR/LC_MESSAGES/gitte.mo
 share/locale/sl/LC_MESSAGES/gitte.mo
 share/locale/sr/LC_MESSAGES/gitte.mo
+share/locale/sv/LC_MESSAGES/gitte.mo
 share/locale/uk/LC_MESSAGES/gitte.mo
 share/locale/zh_CN/LC_MESSAGES/gitte.mo
 share/metainfo/de.wwwtech.gitte.metainfo.xml
