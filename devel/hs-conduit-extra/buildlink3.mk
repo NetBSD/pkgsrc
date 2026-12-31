@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.18 2026/11/13 14:38:52 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.19 2026/12/31 00:29:57 pho Exp $
 
 BUILDLINK_TREE+=	hs-conduit-extra
 
 .if !defined(HS_CONDUIT_EXTRA_BUILDLINK3_MK)
 HS_CONDUIT_EXTRA_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-conduit-extra+=	hs-conduit-extra>=1.3.7
-BUILDLINK_ABI_DEPENDS.hs-conduit-extra+=	hs-conduit-extra>=1.3.7nb4
+BUILDLINK_API_DEPENDS.hs-conduit-extra+=	hs-conduit-extra>=1.3.8
+BUILDLINK_ABI_DEPENDS.hs-conduit-extra+=	hs-conduit-extra>=1.3.8
 BUILDLINK_PKGSRCDIR.hs-conduit-extra?=		../../devel/hs-conduit-extra
 
 .include "../../devel/hs-async/buildlink3.mk"

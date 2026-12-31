@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/01/30 11:47:27 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 00:29:57 pho Exp $
 
-BLAKE2s (conduit-extra-1.3.7.tar.gz) = 27cd693078aa8474977a3acebbe88d9ef3db7e3364843474a416a22edc8bac9e
-SHA512 (conduit-extra-1.3.7.tar.gz) = b8db41a29d993ed0ce663a6c2e52b50568091ebb709a8fbe25002439db605be096a8cf3ebf042f56719de6383c716d4dffbb7079785b5ddc161bb941886ddbf6
-Size (conduit-extra-1.3.7.tar.gz) = 33170 bytes
+BLAKE2s (conduit-extra-1.3.8.tar.gz) = c1bdff8d475a126114917bf1452f9bfaa88eb4be9197c27afe222eee456987ae
+SHA512 (conduit-extra-1.3.8.tar.gz) = b4011833f2c8ff30da82506cc703e67abbebc7faa12fe629098d97930572f428984b328e318adcd6bdc6ef3fd075df284eebe081855db4a8d12ba4df39279950
+Size (conduit-extra-1.3.8.tar.gz) = 33479 bytes

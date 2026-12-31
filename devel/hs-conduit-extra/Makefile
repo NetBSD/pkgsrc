@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.18 2026/11/13 14:38:52 pho Exp $
+# $NetBSD: Makefile,v 1.19 2026/12/31 00:29:57 pho Exp $
 
-DISTNAME=	conduit-extra-1.3.7
-PKGREVISION=	4
+DISTNAME=	conduit-extra-1.3.8
 CATEGORIES=	devel
 
 MAINTAINER=	pho@cielonegro.org
