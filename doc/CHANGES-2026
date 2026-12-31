@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9746 2026/12/31 16:53:29 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9747 2026/12/31 16:56:25 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14428,3 +14428,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated lang/ocaml to 4.14.3nb2 [wiz 2026-12-31]
 	Updated devel/darcs to 2.18.6 [pho 2026-12-31]
 	Updated devel/hs-haskell-src-exts to 1.24.0 [pho 2026-12-31]
+	Updated textproc/hs-prettyprinter-compat-ansi-wl-pprint to 1.1.1 [pho 2026-12-31]
