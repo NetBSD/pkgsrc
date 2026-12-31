@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2023/10/24 17:37:56 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 20:19:19 pho Exp $
 
-BLAKE2s (sorted-list-0.2.2.0.tar.gz) = 4df58d4f0d76ca1b47a605b0afe249afc534e111785b8988f3a2f178f48a2a11
-SHA512 (sorted-list-0.2.2.0.tar.gz) = 7e05172b50b545faea91b742b22138311040f954d93224d8c87c02eb7ba63d56ad2ee0e18989df6c73edc6648ad73afc5d173ddad1841a480cf7108e4a3f2765
-Size (sorted-list-0.2.2.0.tar.gz) = 6645 bytes
+BLAKE2s (sorted-list-0.3.1.0.tar.gz) = 2f5980de8d7c9cf51b9cb2b2828d2d2bb0726bf373ea2be871d15c4a6950509b
+SHA512 (sorted-list-0.3.1.0.tar.gz) = 91498ef70640bf76acabe366f7f66defaf68ee590404994f5bcd3fe2d1ddfa48724eb0b78c7321344102b652a2d866ad8e1d2d79e06d1e54d79a1f9dca4a81bd
+Size (sorted-list-0.3.1.0.tar.gz) = 7288 bytes
