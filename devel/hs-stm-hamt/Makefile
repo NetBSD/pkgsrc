@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:39:18 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/31 19:27:00 pho Exp $
 
-DISTNAME=	stm-hamt-1.2.1
-PKGREVISION=	4
+DISTNAME=	stm-hamt-1.2.2.1
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
