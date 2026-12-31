@@ -1,4 +1,4 @@
-# $NetBSD: extract.mk,v 1.45 2024/04/28 18:07:33 wiz Exp $
+# $NetBSD: extract.mk,v 1.46 2026/12/31 10:39:55 drixter Exp $
 #
 # The following variables may be set by the package Makefile and
 # specify how extraction happens:
@@ -187,7 +187,7 @@ _EXTRACT_ENV+=	${TOOLS_UNRAR:D		UNRAR=${TOOLS_UNRAR:Q}}
 _EXTRACT_ENV+=	${TOOLS_UNZIP_CMD:D	UNZIP_CMD=${TOOLS_UNZIP_CMD:Q}}
 _EXTRACT_ENV+=	${TOOLS_UNZOO:D		UNZOO=${TOOLS_UNZOO:Q}}
 _EXTRACT_ENV+=	${TOOLS_XZCAT:D		XZCAT=${TOOLS_XZCAT:Q}}
-_EXTRACT_ENV+=	${TOOLS_7ZA:D		P7ZA=${TOOLS_7ZA:Q}}
+_EXTRACT_ENV+=	${TOOLS_SEVEN_ZIP:D	SEVEN_ZIP=${TOOLS_PATH.7zz:Q}}
 _EXTRACT_ENV+=	${TOOLS_ZSTD:D		ZSTD=${TOOLS_ZSTD:Q}}
 _EXTRACT_ENV+=	${EXTRACT_ENV}
 

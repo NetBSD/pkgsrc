@@ -1,4 +1,4 @@
-# $NetBSD: defaults.mk,v 1.67 2026/07/01 12:02:33 gdt Exp $
+# $NetBSD: defaults.mk,v 1.68 2026/12/31 10:39:55 drixter Exp $
 #
 # Copyright (c) 2005 The NetBSD Foundation, Inc.
 # All rights reserved.
@@ -116,7 +116,7 @@ _TOOLS_VARNAME.mv=		MV
 _TOOLS_VARNAME.nice=		NICE
 _TOOLS_VARNAME.nroff=		NROFF
 _TOOLS_VARNAME.openssl=		OPENSSL
-_TOOLS_VARNAME.7za=		P7ZA
+_TOOLS_VARNAME.7zz=	 	SEVEN_ZIP
 _TOOLS_VARNAME.patch=		PATCH
 _TOOLS_VARNAME.pax=		PAX
 _TOOLS_VARNAME.perl=		PERL5

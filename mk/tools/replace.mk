@@ -1,4 +1,4 @@
-# $NetBSD: replace.mk,v 1.305 2025/02/18 13:01:28 wiz Exp $
+# $NetBSD: replace.mk,v 1.306 2026/12/31 10:39:55 drixter Exp $
 #
 # Copyright (c) 2005 The NetBSD Foundation, Inc.
 # All rights reserved.
@@ -223,13 +223,13 @@ TOOLS_PATH.zstd=		${TOOLBASE}/bin/zstd
 .  endif
 .endif
 
-.if !defined(TOOLS_IGNORE.7za) && !empty(_USE_TOOLS:M7za)
-.  if ${PKGPATH} == archivers/p7zip
-MAKEFLAGS+=			TOOLS_IGNORE.7za=
-.  elif !empty(_TOOLS_USE_PKGSRC.7za:M[yY][eE][sS])
-TOOLS_DEPENDS.7za?=		p7zip>=9.04:../../archivers/p7zip
-TOOLS_CREATE+=			7za
-TOOLS_PATH.7za=			${TOOLBASE}/bin/7za
+.if !defined(TOOLS_IGNORE.7zz) && !empty(_USE_TOOLS:M7zz)
+.  if ${PKGPATH} == archivers/7-zip
+MAKEFLAGS+=			TOOLS_IGNORE.7zz=
+.  elif !empty(_TOOLS_USE_PKGSRC.7zz:M[yY][eE][sS])
+TOOLS_DEPENDS.7zz?=		7-zip>=26.06:../../archivers/7-zip
+TOOLS_CREATE+=			7zz
+TOOLS_PATH.7zz=			${TOOLBASE}/bin/7zz
 .  endif
 .endif
 

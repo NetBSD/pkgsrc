@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# $NetBSD: extract,v 1.23 2024/04/29 08:40:04 jperkin Exp $
+# $NetBSD: extract,v 1.24 2026/12/31 10:39:55 drixter Exp $
 #
 # Copyright (c) 2006 The NetBSD Foundation, Inc.
 # All rights reserved.
@@ -113,8 +113,9 @@ set -u		# treat undefined variables as errors
 : ${UNRAR:=unrar}
 : ${UNZIP_CMD:=unzip}
 : ${UNZOO:=unzoo}
-: ${P7ZA:="7za x"}
-: ${P7ZA_SO:="7za x -so"}
+: ${SEVEN_ZIP:=7zz}
+: ${SEVEN_ZIP_FLAGS:="x -bb0 -bd -bso0 -bsp0"} # No info msg, no progress, suppress standard output, suppress progress output
+: ${SEVEN_ZIP_SO_FLAGS:="x -so"}
 : ${ZSTD:="zstd"}
 
 : ${TMPDIR:=/tmp}
@@ -193,7 +194,7 @@ ${TEST} -n "$cformat" || cformat="$_cformat"
 #
 case "$cformat" in
 gzip|compress)	decompress_cat="${GZCAT}" ;;
-7z)		decompress_cat="${P7ZA_SO}" ;;
+7z)		decompress_cat="${SEVEN_ZIP} ${SEVEN_ZIP_SO_FLAGS}" ;;
 bzip)		decompress_cat="${BZCAT}" ;;
 lzip)		decompress_cat="${LZCAT}" ;;
 lzma)		decompress_cat="${XZCAT}" ;;
@@ -345,7 +346,7 @@ gem)
 	;;
 
 7z)
-	${P7ZA} "$distfile"
+	"${SEVEN_ZIP}" ${SEVEN_ZIP_FLAGS} "$distfile"
 	;;
 
 zst)

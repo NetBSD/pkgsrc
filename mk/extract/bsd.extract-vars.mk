@@ -1,4 +1,4 @@
-# $NetBSD: bsd.extract-vars.mk,v 1.21 2022/01/06 10:19:11 schmonz Exp $
+# $NetBSD: bsd.extract-vars.mk,v 1.22 2026/12/31 10:39:55 drixter Exp $
 #
 # This file configures how a package extracts its distfiles after
 # downloading them.
@@ -105,7 +105,7 @@ USE_TOOLS+=	rpm2pkg
 USE_TOOLS+=	gem
 .endif
 .if !empty(EXTRACT_ONLY:M*.7z)
-USE_TOOLS+=	7za
+USE_TOOLS+=	7zz
 .endif
 .if !empty(EXTRACT_ONLY:M*.zst)
 USE_TOOLS+=	zstd
