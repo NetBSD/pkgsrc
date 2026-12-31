@@ -1,0 +1,2 @@
+A type class for the error function, erf, and related functions. Instances
+for Float and Double.

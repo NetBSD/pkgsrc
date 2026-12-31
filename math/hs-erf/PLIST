@@ -1,0 +1,18 @@
+@comment $NetBSD: PLIST,v 1.1 2026/12/31 08:23:26 pho Exp $
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Number/Erf.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Data/Number/Erf.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/Number/Erf.p_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
+${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
+lib/erf-${PKGVERSION}/${HS_VERSION}/package-description
+lib/erf-${PKGVERSION}/${HS_VERSION}/package-id
+${PLIST.doc}share/doc/${HS_PLATFORM}/erf-${PKGVERSION}/html/Data-Number-Erf.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/erf-${PKGVERSION}/html/doc-index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/erf-${PKGVERSION}/html/erf.haddock
+${PLIST.doc}share/doc/${HS_PLATFORM}/erf-${PKGVERSION}/html/haddock-bundle.min.js
+${PLIST.doc}share/doc/${HS_PLATFORM}/erf-${PKGVERSION}/html/index.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/erf-${PKGVERSION}/html/linuwial.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/erf-${PKGVERSION}/html/meta.json
+${PLIST.doc}share/doc/${HS_PLATFORM}/erf-${PKGVERSION}/html/quick-jump.css
+${PLIST.doc}share/doc/${HS_PLATFORM}/erf-${PKGVERSION}/html/synopsis.png
