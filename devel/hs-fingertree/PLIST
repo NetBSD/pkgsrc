@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/04/28 17:37:58 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2026/12/31 18:47:27 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Data/FingerTree.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Data/FingerTree.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Data/FingerTree.p_hi
@@ -17,6 +17,7 @@ share/doc/${HS_PLATFORM}/fingertree-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/fingertree-${PKGVERSION}/html/Data-FingerTree.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/fingertree-${PKGVERSION}/html/Data-IntervalMap-FingerTree.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/fingertree-${PKGVERSION}/html/Data-PriorityQueue-FingerTree.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/fingertree-${PKGVERSION}/html/changelog
 ${PLIST.doc}share/doc/${HS_PLATFORM}/fingertree-${PKGVERSION}/html/doc-index.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/fingertree-${PKGVERSION}/html/fingertree.haddock
 ${PLIST.doc}share/doc/${HS_PLATFORM}/fingertree-${PKGVERSION}/html/haddock-bundle.min.js
