@@ -1,10 +1,11 @@
-# $NetBSD: Makefile,v 1.6 2025/05/10 22:30:44 markd Exp $
+# $NetBSD: Makefile,v 1.7 2026/12/31 04:23:10 markd Exp $
 
 DISTNAME=	needspace
-PKGNAME=	tex-${DISTNAME}-1.3e
-TEXLIVE_REV=	74631
+PKGNAME=	tex-${DISTNAME}-1.3f
+TEXLIVE_REV=	81061
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/needspace
 COMMENT=	Insert pagebreak if not enough space
 LICENSE=	lppl-1.3c
 

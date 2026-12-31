@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/05/10 22:30:44 markd Exp $
+$NetBSD: distinfo,v 1.8 2026/12/31 04:23:10 markd Exp $
 
-BLAKE2s (needspace.doc.r74631.tar.xz) = 3465afce4280b1b2672e5947bcaa66721b8600e2bba561ecc5360a84e0ef8037
-SHA512 (needspace.doc.r74631.tar.xz) = 780bf65aed55d1f1feb000f9cba888a16c2e2e9b61a2a4161893447ec92d7e168cf8579fad62f4d0ebb8faeda6c196a9b9dd53f45992fa3d129e6e3f3783dcfa
-Size (needspace.doc.r74631.tar.xz) = 183912 bytes
+BLAKE2s (needspace.doc.r81061.tar.xz) = 69394286bd3905c444719a1263ef713215ee84c6a84ee9909bb9cb80d712da0c
+SHA512 (needspace.doc.r81061.tar.xz) = 3c2304c26b8741a61bdddf9405643361c1f240be3fab17c4df3a2a464bca50cba0384c1d151420081c4600a037f961ba9f188ae56471cd0332a93ff264849c63
+Size (needspace.doc.r81061.tar.xz) = 49436 bytes
