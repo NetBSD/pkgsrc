@@ -1,18 +1,15 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:38:55 pho Exp $
+# $NetBSD: Makefile,v 1.13 2026/12/31 18:44:14 pho Exp $
 
-DISTNAME=	dependent-map-0.4.0.0
-PKGREVISION=	9
+DISTNAME=	dependent-map-0.4.0.1
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Dependent finite maps (partial dependent products)
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	containers	\
-	constraints-extras
+HASKELL_UNRESTRICT_DEPENDENCIES+=	containers
 
-.include "../../devel/hs-constraints-extras/buildlink3.mk"
 .include "../../devel/hs-dependent-sum/buildlink3.mk"
+.include "../../devel/hs-constraints-extras/buildlink3.mk"
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"
