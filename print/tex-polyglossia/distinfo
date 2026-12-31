@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.21 2026/03/31 08:15:16 markd Exp $
+$NetBSD: distinfo,v 1.22 2026/12/31 23:22:47 markd Exp $
 
-BLAKE2s (polyglossia.r76990.tar.xz) = 79cd0134170d55bbcfd500174554ff13a102adb0318ec295b1204d823c855ff7
-SHA512 (polyglossia.r76990.tar.xz) = d4935903637d60d0693eaa60a8e8b712abfcdfd1b99f45225b73decb0298b0b7ebb51d5a2a592e582b8b577b31186292e3127779ece3e8f210d0e803c593ebed
-Size (polyglossia.r76990.tar.xz) = 125604 bytes
+BLAKE2s (polyglossia.r80238.tar.xz) = 4ee79e4df1124b3ef6cd01d92dafc320e59cc2e2a86ca5d72852a6e3fb5f1ae4
+SHA512 (polyglossia.r80238.tar.xz) = 04d4e939c36bdce4088485de49ec199c6bdf79426c38214e19e31133bf75fa471c13e680238607f4035eef52ece678e49679bc52c87e463140e3ed143fae3cd5
+Size (polyglossia.r80238.tar.xz) = 132092 bytes

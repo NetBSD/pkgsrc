@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.20 2026/03/31 08:15:17 markd Exp $
+# $NetBSD: Makefile,v 1.21 2026/12/31 23:22:47 markd Exp $
 
 DISTNAME=	polyglossia.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.9
-TEXLIVE_REV=	76990
+PKGNAME=	tex-${DISTNAME:S/./-/}-2.13
+TEXLIVE_REV=	80238
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/polyglossia
