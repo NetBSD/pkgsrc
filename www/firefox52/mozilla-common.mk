@@ -1,4 +1,4 @@
-# $NetBSD: mozilla-common.mk,v 1.19 2026/11/25 14:42:19 wiz Exp $
+# $NetBSD: mozilla-common.mk,v 1.20 2026/12/31 08:19:38 ryoon Exp $
 #
 # common Makefile fragment for mozilla packages based on gecko 2.0.
 #
@@ -52,8 +52,8 @@ CONFIGURE_ARGS+=	--enable-system-pixman
 CONFIGURE_ARGS+=	--with-system-libvpx
 CONFIGURE_ARGS+=	--enable-system-hunspell
 CONFIGURE_ARGS+=	--enable-system-ffi
-CONFIGURE_ARGS+=	--with-system-nss
-CONFIGURE_ARGS+=	--with-system-nspr
+CONFIGURE_ARGS+=	--without-system-nss
+CONFIGURE_ARGS+=	--without-system-nspr
 CONFIGURE_ARGS+=	--with-system-jpeg
 CONFIGURE_ARGS+=	--with-system-zlib
 CONFIGURE_ARGS+=	--with-system-bz2
@@ -139,9 +139,9 @@ PYTHON_FOR_BUILD_ONLY=		tool
 BUILDLINK_API_DEPENDS.libevent+=	libevent>=1.1
 .include "../../devel/libevent/buildlink3.mk"
 .include "../../devel/libffi/buildlink3.mk"
-BUILDLINK_API_DEPENDS.nspr+=	nspr>=4.12
-.include "../../devel/nspr/buildlink3.mk"
-.include "../../devel/nss/buildlink3.mk"
+#BUILDLINK_API_DEPENDS.nspr+=	nspr>=4.12
+#.include "../../devel/nspr/buildlink3.mk"
+#.include "../../devel/nss/buildlink3.mk"
 .include "../../devel/zlib/buildlink3.mk"
 .include "../../mk/jpeg.buildlink3.mk"
 .include "../../mk/mesa.buildlink3.mk"

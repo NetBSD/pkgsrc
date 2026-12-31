@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.120 2026/12/18 13:34:37 wiz Exp $
+# $NetBSD: Makefile,v 1.121 2026/12/31 08:19:38 ryoon Exp $
 
 FIREFOX_VER=		${MOZ_BRANCH}${MOZ_BRANCH_MINOR}
 MOZ_BRANCH=		52.9
@@ -6,7 +6,7 @@ MOZ_BRANCH_MINOR=	.0esr
 
 DISTNAME=	firefox-${FIREFOX_VER}.source
 PKGNAME=	firefox${MOZ_BRANCH:C/\..*$//}-${MOZ_BRANCH}${MOZ_BRANCH_MINOR:S/b/beta/:S/esr//}
-PKGREVISION=	88
+PKGREVISION=	89
 CATEGORIES=	www
 MASTER_SITES+=	${MASTER_SITE_MOZILLA:=firefox/releases/${FIREFOX_VER}/source/}
 MASTER_SITES+=	${MASTER_SITE_MOZILLA_ALL:=firefox/releases/${FIREFOX_VER}/source/}
@@ -21,22 +21,24 @@ LICENSE=	mpl-1.1
 
 MOZILLA_DIR=	# empty
 
-BUILDLINK_TRANSFORM+=	l:smime:smime3
-BUILDLINK_TRANSFORM+=	l:nss:nss3
-BUILDLINK_TRANSFORM+=	l:nssutil:nssutil3
-BUILDLINK_TRANSFORM+=	l:ssl:ssl3
-BUILDLINK_TRANSFORM+=	rm:-lcrmf
-LDFLAGS+=		-lsmime3 -lnss3 -lnssutil3 -lssl3
-CONFIGURE_ENV+=		MOZ_SYSTEM_NSS=1
+#BUILDLINK_TRANSFORM+=	l:smime:smime3
+#BUILDLINK_TRANSFORM+=	l:nss:nss3
+#BUILDLINK_TRANSFORM+=	l:nssutil:nssutil3
+#BUILDLINK_TRANSFORM+=	l:ssl:ssl3
+#BUILDLINK_TRANSFORM+=	rm:-lcrmf
+#LDFLAGS+=		-lsmime3 -lnss3 -lnssutil3 -lssl3
+#CONFIGURE_ENV+=		MOZ_SYSTEM_NSS=1
+# Support RELRO build for internal nspr and nss
+CWRAPPERS_PREPEND.cc+=	${LDFLAGS}
 
 # Note: when updating remember to conditionalise about-background.png in PLIST
 CONFIGURE_ARGS+=	--enable-application=browser
 
 LDFLAGS+=		${COMPILER_RPATH_FLAG}${PREFIX}/lib/${PKGBASE}
 LDFLAGS+=		${COMPILER_RPATH_FLAG}${PREFIX}/lib
-LDFLAGS.DragonFly+=	-lplc4 -lnspr4
-LDFLAGS.FreeBSD+=	-lplc4 -lnspr4
-LDFLAGS.Linux+=		-lnspr4
+#LDFLAGS.DragonFly+=	-lplc4 -lnspr4
+#LDFLAGS.FreeBSD+=	-lplc4 -lnspr4
+#LDFLAGS.Linux+=		-lnspr4
 LDFLAGS.SunOS+=		-lm
 
 NOT_PAX_MPROTECT_SAFE+=	lib/${PKGBASE}/plugin-container

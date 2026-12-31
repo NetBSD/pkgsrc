@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2025/05/02 09:03:49 nia Exp $
+@comment $NetBSD: PLIST,v 1.10 2026/12/31 08:19:38 ryoon Exp $
 bin/firefox52
 lib/firefox52/application.ini
 lib/firefox52/browser/blocklist.xml
@@ -3514,11 +3514,25 @@ lib/firefox52/hyphenation/hyph_tr.dic
 lib/firefox52/hyphenation/hyph_uk.dic
 lib/firefox52/icudt58b.dat
 lib/firefox52/icudt58l.dat
+lib/firefox52/libfreebl3.chk
+lib/firefox52/libfreebl3.so
 lib/firefox52/liblgpllibs.so
 ${PLIST.avx86}lib/firefox52/libmozavcodec.so
 ${PLIST.avx86}lib/firefox52/libmozavutil.so
 ${PLIST.gtk3}lib/firefox52/libmozgtk.so
 lib/firefox52/libmozsqlite3.so
+lib/firefox52/libnspr4.so
+lib/firefox52/libnss3.so
+lib/firefox52/libnssckbi.so
+lib/firefox52/libnssdbm3.chk
+lib/firefox52/libnssdbm3.so
+lib/firefox52/libnssutil3.so
+lib/firefox52/libplc4.so
+lib/firefox52/libplds4.so
+lib/firefox52/libsmime3.so
+lib/firefox52/libsoftokn3.chk
+lib/firefox52/libsoftokn3.so
+lib/firefox52/libssl3.so
 lib/firefox52/libxul.so
 lib/firefox52/modules/AboutReader.jsm
 lib/firefox52/modules/AddonManager.jsm
