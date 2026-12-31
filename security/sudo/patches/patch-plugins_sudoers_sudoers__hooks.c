@@ -1,8 +1,9 @@
-$NetBSD: patch-plugins_sudoers_sudoers__hooks.c,v 1.1 2026/12/31 13:57:06 kim Exp $
+$NetBSD: patch-plugins_sudoers_sudoers__hooks.c,v 1.2 2026/12/31 21:14:48 kim Exp $
 
-CVE-2026-96512: NetBSD's mktime(3) calls the getenv() that sudo exports,
-which answers from the user's environment, so unsetting TZ in src/sudo.c is
-not enough.  Not in the upstream repository.
+CVE-2026-96512: mktime(3) on NetBSD and FreeBSD calls the getenv() that sudo
+exports, which answers from the user's environment, so unsetting TZ in
+src/sudo.c is not enough.
+https://github.com/sudo-project/sudo/commit/2cba80fc46d0ed16061dddc85552a3bba0dbba88
 
 --- plugins/sudoers/sudoers_hooks.c.orig	2025-07-25 02:20:41.000000000 +0000
 +++ plugins/sudoers/sudoers_hooks.c

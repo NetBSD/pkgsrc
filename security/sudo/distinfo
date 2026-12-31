@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.139 2026/12/31 13:57:06 kim Exp $
+$NetBSD: distinfo,v 1.140 2026/12/31 21:14:48 kim Exp $
 
 BLAKE2s (sudo-1.9.17p2.tar.gz) = b1cbbb406439a4cb72b7f1cfec01f1c4ca34e59250b74dea4a69e81dc999d426
 SHA512 (sudo-1.9.17p2.tar.gz) = c8abd6ca56e54a081c9ef1e9f6579d1db5b93ff857e60d1f58d1f425d7dc23c31c58d40b7819780688f66dfdf87a1f3bbe0a78387b007e2beb1b0e546203ea93
@@ -22,6 +22,6 @@ SHA1 (patch-plugins_sudoers_match__command.c) = 0963568051941f45ba8af0623285c560
 SHA1 (patch-plugins_sudoers_policy.c) = 7dbdffff4b6433b8b18b155420d906019967a706
 SHA1 (patch-plugins_sudoers_sudoers.c) = d641978fb74a911f66324b476ddcf5335322d8d4
 SHA1 (patch-plugins_sudoers_sudoers.h) = 89a93c6abc727054cedf265b55026dd17903e12c
-SHA1 (patch-plugins_sudoers_sudoers__hooks.c) = 2931fbb0dc0ed4ed75d6901d4e030a0809c19b2d
+SHA1 (patch-plugins_sudoers_sudoers__hooks.c) = aea10be0c3dffb70ae2d73b8a8a52875047b22c6
 SHA1 (patch-src_Makefile.in) = 0642684c2d4b3a89259f7d27908f5ec8070969ec
 SHA1 (patch-src_sudo.c) = b80e9c7efcb28d0ade93ff582f60d3e700173f71
