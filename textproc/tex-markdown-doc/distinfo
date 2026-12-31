@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/04/03 01:16:24 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 03:19:12 markd Exp $
 
-BLAKE2s (markdown.doc.r78531.tar.xz) = 0c09712111917f806b6fa477695c68eb1f1a3007859ab06bedfd6f33c479193e
-SHA512 (markdown.doc.r78531.tar.xz) = b89606348b1c5c885f087b494ee595c3720ea459846f165a642338badaba089d291d97d9be7b1f1d0f9fbebfbf2b63d78d7633c1f1d917c76487eb3d97ccd529
-Size (markdown.doc.r78531.tar.xz) = 1616448 bytes
+BLAKE2s (markdown.doc.r81324.tar.xz) = 5fc6f272f5d4bacfc1274d2a03abac8e8395300a0f394a40d88fb76921a8e864
+SHA512 (markdown.doc.r81324.tar.xz) = 9c85916e3170cfb4d1a20676a00523030f055cf8a77f225220bb26cff975f5e9173455e053335e6aa1653becd7e533b7bed917b01802267bcfc72cd037edd49d
+Size (markdown.doc.r81324.tar.xz) = 1638404 bytes
