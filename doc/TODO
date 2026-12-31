@@ -1,4 +1,4 @@
-$NetBSD: TODO,v 1.28701 2026/12/31 13:49:10 pho Exp $
+$NetBSD: TODO,v 1.28702 2026/12/31 16:08:12 ktnb Exp $
 
 Suggested new packages
 ======================
@@ -1198,7 +1198,6 @@ For possible Perl packages updates, see http://www.NetBSD.org/~wiz/perl.html
 	o samtools-1.23.1
 	o sarg-2.4.0
 	o sasm-3.12.1
-	o sbcl-2.7.0
 	o scew-1.1.7
 	o scilab-5.5.2
 	o scm-5f3 [dholland has a partial update]
