@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.27 2026/11/13 14:39:02 pho Exp $
+# $NetBSD: Makefile,v 1.28 2026/12/31 19:19:22 pho Exp $
 
-DISTNAME=	hiedb-0.6.0.1
-PKGREVISION=	7
+DISTNAME=	hiedb-0.8.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

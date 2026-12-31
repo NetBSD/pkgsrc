@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/01/31 06:56:09 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 19:19:22 pho Exp $
 
-BLAKE2s (hiedb-0.6.0.1.tar.gz) = ecf979dd1367fbde0bdc4a70e804c5bfa9ce366f4dedf2de39cb3bc4f5c7da9b
-SHA512 (hiedb-0.6.0.1.tar.gz) = b978e162fe3dd8c2c4f58998a1d35a96b8f3fbc8f62cde4263387d62db9e30412bdfab80dac7a6e47c0d46f95dab2ed842b5e9d98bd76338e1c8397672bce301
-Size (hiedb-0.6.0.1.tar.gz) = 30368 bytes
+BLAKE2s (hiedb-0.8.0.0.tar.gz) = 8af0ded6c105dd6c2d604dba9b176a0c3ca7f3e97e62bdffa1c2273e8868e4d5
+SHA512 (hiedb-0.8.0.0.tar.gz) = 65fa45e654c1662201e8160b70d2f2daea02180374a7fe39050a16fa1751d87168f531fedc053fe65fbc9d2e8769fad6b112ef4dd3d7d701b8c783ee1a66886f
+Size (hiedb-0.8.0.0.tar.gz) = 33847 bytes

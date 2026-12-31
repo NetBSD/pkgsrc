@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.25 2026/11/13 14:39:02 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.26 2026/12/31 19:19:22 pho Exp $
 
 BUILDLINK_TREE+=	hs-hiedb
 
 .if !defined(HS_HIEDB_BUILDLINK3_MK)
 HS_HIEDB_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-hiedb+=	hs-hiedb>=0.6.0
-BUILDLINK_ABI_DEPENDS.hs-hiedb+=	hs-hiedb>=0.6.0.1nb7
+BUILDLINK_API_DEPENDS.hs-hiedb+=	hs-hiedb>=0.8.0
+BUILDLINK_ABI_DEPENDS.hs-hiedb+=	hs-hiedb>=0.8.0.0
 BUILDLINK_PKGSRCDIR.hs-hiedb?=		../../devel/hs-hiedb
 
 .include "../../math/hs-algebraic-graphs/buildlink3.mk"
