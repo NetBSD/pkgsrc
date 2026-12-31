@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2026/08/27 01:23:15 gutteridge Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/31 08:23:02 ryoon Exp $
 bin/firefox153
 lib/firefox153/application.ini
 lib/firefox153/browser/chrome/icons/default/default128.png
@@ -15,6 +15,7 @@ lib/firefox153/fonts/TwemojiMozilla.ttf
 lib/firefox153/glxtest
 lib/firefox153/gmp-clearkey/0.1/libclearkey.so
 lib/firefox153/gmp-clearkey/0.1/manifest.json
+lib/firefox153/libfreebl3.so
 lib/firefox153/libgkcodecs.so
 lib/firefox153/liblgpllibs.so
 ${PLIST.ffvpx}lib/firefox153/libmozavcodec.so
@@ -23,6 +24,11 @@ lib/firefox153/libmozgtk.so
 lib/firefox153/libmozinference.so
 lib/firefox153/libmozsqlite3.so
 ${PLIST.wayland}lib/firefox153/libmozwayland.so
+lib/firefox153/libnss3.so
+lib/firefox153/libnssutil3.so
+lib/firefox153/libsmime3.so
+lib/firefox153/libsoftokn3.so
+lib/firefox153/libssl3.so
 lib/firefox153/libxul.so
 lib/firefox153/omni.ja
 lib/firefox153/pingsender

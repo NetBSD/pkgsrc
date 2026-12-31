@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.11 2026/12/08 14:14:05 gutteridge Exp $
+$NetBSD: distinfo,v 1.12 2026/12/31 08:23:02 ryoon Exp $
 
 BLAKE2s (firefox-153.9.0esr.source.tar.xz) = 420f2ff3c7f66606481562cf5dba2e698c255c34d46f431e38dc32561d022687
 SHA512 (firefox-153.9.0esr.source.tar.xz) = fbb4216481440e9c3ba390c3ca1522d751dfafade5e7c3befcf61a569fe0c7b7563b65d7cb94d817f88b781bc08d7b891d1ffba6f562beee083897c9c5317a23
@@ -43,6 +43,7 @@ SHA1 (patch-nsprpub_pr_src_pthreads_ptsynch.c) = 753fd4d62088c870aefe7c4b7392862
 SHA1 (patch-python_mozbuild_mozbuild_backend_recursivemake.py) = 5be4183d9075f5a3a3c6b3e0338473af185fb50e
 SHA1 (patch-python_sites_build.txt) = f03f059bbe79bfdf7f1db5475279edb3c9d6ebed
 SHA1 (patch-python_sites_mach.txt) = f1568a4a7e65a6811e97f8c9c76148c9cdb7e02a
+SHA1 (patch-security_nss_lib_ckfw_builtins_certdata.txt) = 489f3608f03d60eadfcba9d02686f80b346ab795
 SHA1 (patch-third__party_abseil-cpp_absl_debugging_internal_elf__mem__image.cc) = b1067a6804470f7e365f347683b7d505853fd799
 SHA1 (patch-third__party_abseil-cpp_absl_debugging_internal_vdso__support.cc) = f9c44d0d6fd952296f23c24f56053958b30d8e5c
 SHA1 (patch-third__party_js_cfworker_build.sh) = 46cdf97b99cf01080f290ae8d9a33b5f869fc3e4
