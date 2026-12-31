@@ -1,6 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2025/01/10 10:12:25 wiz Exp $
-lib/pandoc-lua-marshal-${PKGVERSION}/${HS_VERSION}/package-description
-lib/pandoc-lua-marshal-${PKGVERSION}/${HS_VERSION}/package-id
+@comment $NetBSD: PLIST,v 1.6 2026/12/31 10:54:50 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/AST.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/AST.hi
@@ -50,6 +48,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/MathType.p_h
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/MetaValue.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/MetaValue.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/MetaValue.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/OrderedMap.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/OrderedMap.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/OrderedMap.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/Pandoc.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/Pandoc.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/Pandoc.p_hi
@@ -65,6 +66,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/Shared.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/SimpleTable.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/SimpleTable.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/SimpleTable.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/TableBody.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/TableBody.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/TableBody.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/TableFoot.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/TableFoot.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Marshal/TableFoot.p_hi
@@ -85,6 +89,8 @@ lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Walk.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Pandoc/Lua/Walk.p_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
+lib/pandoc-lua-marshal-${PKGVERSION}/${HS_VERSION}/package-description
+lib/pandoc-lua-marshal-${PKGVERSION}/${HS_VERSION}/package-id
 share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/CHANGELOG.md
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/README.md
@@ -104,10 +110,12 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-ListAttributes.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-MathType.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-MetaValue.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-OrderedMap.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-Pandoc.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-QuoteType.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-Row.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-SimpleTable.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-TableBody.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-TableFoot.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-TableHead.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/pandoc-lua-marshal-${PKGVERSION}/html/Text-Pandoc-Lua-Marshal-TableParts.html

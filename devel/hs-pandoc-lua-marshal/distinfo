@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/01/10 10:12:25 wiz Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 10:54:50 pho Exp $
 
-BLAKE2s (pandoc-lua-marshal-0.3.0.tar.gz) = 64886d5e8972915f44ec73dda21b981b8dd3b68a633caa1730e62d812fc01a79
-SHA512 (pandoc-lua-marshal-0.3.0.tar.gz) = 5ba49e9ed0a17e7091331bfae1e8fcc34b42e3863d1f3e7d9eed3053c587197ccbaa278d7e109cce4572cd30b44e5a9971bc7608fc657787bfcc980ef4c99639
-Size (pandoc-lua-marshal-0.3.0.tar.gz) = 42833 bytes
+BLAKE2s (pandoc-lua-marshal-0.4.tar.gz) = 5709de517a5907a6f96103dcff97404523b9b9bef6cf1aeb8207c9b8adb3830b
+SHA512 (pandoc-lua-marshal-0.4.tar.gz) = c0a3e2e1ef3fc9acd3d03c8847ae700ed9c8547bb9df54e689c4802b08b3889d738f2450aecb55d41f1cb34f28a7ae007aaccb3b75b975f2d0b328f4c637454a
+Size (pandoc-lua-marshal-0.4.tar.gz) = 45965 bytes
