@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/02/23 22:00:17 wiz Exp $
+$NetBSD: distinfo,v 1.9 2026/12/31 01:47:44 pho Exp $
 
-BLAKE2s (commonmark-pandoc-0.2.3.tar.gz) = 7a6afd39160488f5af03dfbc13b567a3bf3b7f00b016683b38a1bde9773671e0
-SHA512 (commonmark-pandoc-0.2.3.tar.gz) = e7b4ca83f052421059188ec0a67bfca1ab4bf392c85679ed5aa5d85d6d9c82676228cabec64d76c195b3450ca979a26821f757185fb631eb060ee66aa5aa451f
-Size (commonmark-pandoc-0.2.3.tar.gz) = 5395 bytes
+BLAKE2s (commonmark-pandoc-0.3.1.tar.gz) = b6f9216dd2cfc0e60fbe3d7cbed683205b261347808976f045bd7eea381dec72
+SHA512 (commonmark-pandoc-0.3.1.tar.gz) = 5d083589e7fbfc8038f62ed47902cc2743c0df87559a85d8be9ba16f1adef18073ef74419089de05dbc6bf1d25001a919374564fa7e4bec1337597ee900871d7
+Size (commonmark-pandoc-0.3.1.tar.gz) = 6379 bytes
