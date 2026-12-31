@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9759 2026/12/31 18:47:34 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9760 2026/12/31 18:49:16 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14441,3 +14441,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated devel/hs-dependent-map to 0.4.0.1 [pho 2026-12-31]
 	Updated devel/hs-enummapset to 0.7.4.0 [pho 2026-12-31]
 	Updated devel/hs-fingertree to 0.1.6.3 [pho 2026-12-31]
+	Updated devel/hs-ghc-trace-events to 0.1.2.10 [pho 2026-12-31]
