@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2023/01/24 17:01:46 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 19:13:19 pho Exp $
 
-BLAKE2s (algebraic-graphs-0.7.tar.gz) = 668a1f9a3f70cdb04aa46e2b879b1fdd3ac358dfee8033c37848134b21d58a24
-SHA512 (algebraic-graphs-0.7.tar.gz) = ee59dbc30c005223eff23a43cc2b9625e1c595b9537278ae628cfe1d070802f8587f495dff6f47319fdbfb0debc020e3e5fad2e19576248f3d0d983b589e55a3
-Size (algebraic-graphs-0.7.tar.gz) = 180978 bytes
+BLAKE2s (algebraic-graphs-0.8.tar.gz) = 80e811a54e9e5bcac321a94d1b1ea162378d7ee1d9fb4b9e293e6039fb0bc440
+SHA512 (algebraic-graphs-0.8.tar.gz) = 7a4d61a11271d5ee8c4b8e30a6875a53963952574eac2f456460a57b2ed70365663bce45551b48875f4a0fcd77d73556dd233052a00b6f82c810e50a8db2e3ef
+Size (algebraic-graphs-0.8.tar.gz) = 181137 bytes
