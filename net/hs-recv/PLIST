@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2024/04/29 04:27:06 pho Exp $
+@comment $NetBSD: PLIST,v 1.4 2026/12/31 12:11:59 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/libHS${HS_PKGID}-${HS_VER}.so
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/Socket/BufferPool.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Network/Socket/BufferPool.hi
@@ -12,9 +12,6 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/Socket/BufferPool/Recv.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/Socket/BufferPool/Types.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Network/Socket/BufferPool/Types.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/Socket/BufferPool/Types.p_hi
-${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Network/Socket/BufferPool/Windows.dyn_hi
-lib/${HS_PLATFORM}/${HS_PKGID}/Network/Socket/BufferPool/Windows.hi
-${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Network/Socket/BufferPool/Windows.p_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}.a
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/libHS${HS_PKGID}_p.a
 lib/recv-${PKGVERSION}/${HS_VERSION}/package-description

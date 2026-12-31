@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2023/10/27 11:03:52 pho Exp $
+$NetBSD: distinfo,v 1.3 2026/12/31 12:11:59 pho Exp $
 
-BLAKE2s (recv-0.1.0.tar.gz) = 2b268c39eb5bdc52423bbd67ffba594898ac3200097b8f68adb2175c09e6f5e3
-SHA512 (recv-0.1.0.tar.gz) = 24fc55bac9e96da56328fa04901041330f9b89e36ec9c4663a6a66b57d38d16e4d374126ff634086449b71e3546d66dcbcfe69d4096d7a2f94fab42b5d35d49f
-Size (recv-0.1.0.tar.gz) = 5158 bytes
+BLAKE2s (recv-0.1.4.tar.gz) = e5b55bb1bcea7994d562f2f2c3a1ed1d13f175adfe6de12895cd61f0029ce7ea
+SHA512 (recv-0.1.4.tar.gz) = 37c38f15a7826b8d2446c3c009e62a04d93d806cb69f3f4755187837ad77c3475cbfd87dc118aa1d4b6807764d67e196d472872d41af5fe17560d9cebf59662e
+Size (recv-0.1.4.tar.gz) = 7209 bytes

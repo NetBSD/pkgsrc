@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.10 2026/11/13 14:39:39 pho Exp $
+# $NetBSD: Makefile,v 1.11 2026/12/31 12:11:59 pho Exp $
 
-DISTNAME=	recv-0.1.0
-PKGREVISION=	6
+DISTNAME=	recv-0.1.4
 CATEGORIES=	net
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
