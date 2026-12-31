@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.14 2026/11/13 14:40:07 pho Exp $
+# $NetBSD: Makefile,v 1.15 2026/12/31 20:27:34 pho Exp $
 
 DISTNAME=	websockets-0.13.0.0
 PKGREVISION=	5
@@ -8,9 +8,9 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Sensible and clean way to write WebSocket-capable servers in Haskell
 LICENSE=	modified-bsd
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	containers	\
-	network	\
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	containers \
+	network \
 	random
 
 .include "../../devel/hs-async/buildlink3.mk"
