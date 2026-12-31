@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.3 2026/11/13 14:38:44 pho Exp $
+# $NetBSD: Makefile,v 1.4 2026/12/31 18:20:59 pho Exp $
 
-DISTNAME=	gtk2hs-buildtools-0.13.11.0
-PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	2
+DISTNAME=	gtk2hs-buildtools-0.13.12.0
+PKGNAME=	${DISTNAME}
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

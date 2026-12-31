@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2025/03/07 12:52:01 pho Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 18:20:59 pho Exp $
 
-BLAKE2s (gtk2hs-buildtools-0.13.11.0.tar.gz) = 799fbb0350d473111dd26b16d95185521dcd4ffe312c577a9b62843831916be4
-SHA512 (gtk2hs-buildtools-0.13.11.0.tar.gz) = 82315798132f1485d0f32c62d9084bc035afda904f6af1e00b9b22d2a28353b28494e4b9192f8ffba0b752960b9a4403e4af9a85929fbdd4f455e7bbfc883970
-Size (gtk2hs-buildtools-0.13.11.0.tar.gz) = 178544 bytes
+BLAKE2s (gtk2hs-buildtools-0.13.12.0.tar.gz) = 1222f0719f5badba4d2191d0658a282d945b5192f56762b6984f54bae0d10650
+SHA512 (gtk2hs-buildtools-0.13.12.0.tar.gz) = 47bd9a434c9b4d5f46bf21f2da26692634db0fa1a075cc795ef29d2e9ff43351ea00d9610a88199bf608f6fcb57f95fd97560fc43ec4acfd2b27f28dd0cdb3ba
+Size (gtk2hs-buildtools-0.13.12.0.tar.gz) = 178949 bytes
