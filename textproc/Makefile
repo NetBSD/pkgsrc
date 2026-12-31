@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1634 2026/12/31 08:50:19 pho Exp $
+# $NetBSD: Makefile,v 1.1635 2026/12/31 08:59:29 pho Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -326,6 +326,7 @@ SUBDIR+=	hs-HsYAML-aeson
 SUBDIR+=	hs-annotated-wl-pprint
 SUBDIR+=	hs-ansi-wl-pprint
 SUBDIR+=	hs-appar
+SUBDIR+=	hs-asciidoc
 SUBDIR+=	hs-attoparsec
 SUBDIR+=	hs-attoparsec-aeson
 SUBDIR+=	hs-attoparsec-iso8601
