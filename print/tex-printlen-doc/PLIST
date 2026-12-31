@@ -1,3 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1.1.1 2010/09/24 16:44:31 minskim Exp $
+@comment $NetBSD: PLIST,v 1.2 2026/12/31 23:32:50 markd Exp $
+share/texmf-dist/doc/latex/printlen/README.md
 share/texmf-dist/doc/latex/printlen/printlen-doc.pdf
 share/texmf-dist/doc/latex/printlen/printlen-doc.tex

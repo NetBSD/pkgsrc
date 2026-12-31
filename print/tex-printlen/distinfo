@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2021/10/26 11:14:25 nia Exp $
+$NetBSD: distinfo,v 1.7 2026/12/31 23:32:50 markd Exp $
 
-BLAKE2s (tex-printlen-19847/printlen.tar.xz) = f2e340fbdaefd9dc18883a5cf4c279e29f268d8a3436d0961b1b5e68e0da88f7
-SHA512 (tex-printlen-19847/printlen.tar.xz) = 625daf12b2af4452cb18281afb97a670d293b1476ce6dd20394f76910960fbc05906db2d0042fbae7e887de8e6db3a019abb5a61eb232f439a1849d7ebd6c223
-Size (tex-printlen-19847/printlen.tar.xz) = 1844 bytes
+BLAKE2s (printlen.r81101.tar.xz) = 503dd249cb161b2e98f399a4638156da809e2bbe61aa0481e2ab93c9d91c67e0
+SHA512 (printlen.r81101.tar.xz) = c181881cc098bfb3f087ba6ecada4c4f90ae606277ad6c7cebf6025437616ffc0402a3f7dd33a286fc21eb3d93f051f8a3c7b0e72e5f60c6d012c5e173b52caf
+Size (printlen.r81101.tar.xz) = 1912 bytes
