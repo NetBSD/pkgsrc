@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/04/03 01:21:08 markd Exp $
+$NetBSD: distinfo,v 1.2 2026/12/31 03:37:09 markd Exp $
 
-BLAKE2s (mathtools.doc.r78251.tar.xz) = de9361968475c100b1a54dfc799273a2396eae7bd2db9143e4f6b61c9a7f71f0
-SHA512 (mathtools.doc.r78251.tar.xz) = 9e384a03db00763c06e09751230b30854f3f86bbdfb7428360b414bbe8bdaae62604daa2b90809998a9d9abfba3d464ce946e7a4540ef92dab85f218a0b59dc7
-Size (mathtools.doc.r78251.tar.xz) = 1134164 bytes
+BLAKE2s (mathtools.doc.r81118.tar.xz) = 0aa9db7f35f4123836b8fc3bafcaf0cfc9e38b5dbf80eda4c0cfa967074b04c2
+SHA512 (mathtools.doc.r81118.tar.xz) = b4241c3ee446d17b183234b786005dc73dd075a304c4000aea189c1493457cfbff79cffa366704feaf921f467e2f0a4041a78af4871a2248a88edac36a3cb6b7
+Size (mathtools.doc.r81118.tar.xz) = 1125340 bytes

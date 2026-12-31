@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2026/04/03 01:21:08 markd Exp $
+# $NetBSD: Makefile,v 1.2 2026/12/31 03:37:09 markd Exp $
 
 DISTNAME=	mathtools.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.31.78251
-TEXLIVE_REV=	78251
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.32
+TEXLIVE_REV=	81118
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/mathtools
