@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.6 2025/01/30 16:15:58 pho Exp $
+$NetBSD: distinfo,v 1.7 2026/12/31 12:36:22 pho Exp $
 
-BLAKE2s (psqueues-0.2.8.1.tar.gz) = 75a2f0c22ce51a223dc70381d71c5f2e1ab6bf00bf08a49206b8b8ea8e125725
-SHA512 (psqueues-0.2.8.1.tar.gz) = 53ec3c31cc3705932cb8c20e0e2c000cd491e0977e556d31fb63beddf0233dd8b2d0ba8b49a2357eaeea7f580ded4874bccf845bba4a1533654433371154ba92
-Size (psqueues-0.2.8.1.tar.gz) = 27584 bytes
+BLAKE2s (psqueues-0.2.8.3.tar.gz) = b7612da1ac036e61f1d2a035de694cf9fd4acdca8a73cd7c13299b1233b36c8d
+SHA512 (psqueues-0.2.8.3.tar.gz) = 922494a01935dd4e95eceae873937fb7c3d3b253376eb37910286f145e8a07bd503c6ead68755c978650df941caabee68ba82829ac7a0be8ca3f73ecd32b724d
+Size (psqueues-0.2.8.3.tar.gz) = 28239 bytes
