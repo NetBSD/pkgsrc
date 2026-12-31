@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9768 2026/12/31 19:19:31 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9769 2026/12/31 19:22:04 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14450,3 +14450,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Updated math/hs-algebraic-graphs to 0.8 [pho 2026-12-31]
 	Updated textproc/hs-lucid to 2.11.20260427 [pho 2026-12-31]
 	Updated devel/hs-hiedb to 0.8.0.0 [pho 2026-12-31]
+	Updated devel/hs-deferred-folds to 0.9.18.10 [pho 2026-12-31]
