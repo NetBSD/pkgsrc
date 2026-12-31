@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2025/01/30 11:45:55 pho Exp $
+$NetBSD: distinfo,v 1.8 2026/12/31 00:28:26 pho Exp $
 
-BLAKE2s (typed-process-0.2.12.0.tar.gz) = aee9f53a9397334062a231d8475fec1c7f0043a04dccdd1a38ef1b29980b167e
-SHA512 (typed-process-0.2.12.0.tar.gz) = 92c47157e19be03ccd82db5553e3f53ba75d80177e9fa59104a2e723fecf19018253d859554d9e23dbe9120d557135bfad63a757ca3487aaf62038a8b1dc3fd9
-Size (typed-process-0.2.12.0.tar.gz) = 18957 bytes
+BLAKE2s (typed-process-0.2.13.0.tar.gz) = df564cf1e1794cc63e8f654e3361ccaa8f03a4fbbc758f31ceb6569cd89b82bd
+SHA512 (typed-process-0.2.13.0.tar.gz) = 5d380906ca0ac4df28460c6d870bed3c6a78f8e98819c8684647f2a106d8753e22d4e65688133140512226e15ee71e7854965b70b6eecb931fd7176625d1fbcf
+Size (typed-process-0.2.13.0.tar.gz) = 19160 bytes
