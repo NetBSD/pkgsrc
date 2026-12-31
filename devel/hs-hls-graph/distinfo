@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/01/31 07:59:43 pho Exp $
+$NetBSD: distinfo,v 1.6 2026/12/31 19:32:53 pho Exp $
 
-BLAKE2s (hls-graph-2.9.0.0.tar.gz) = 101a6cb456eb8c65d8409102bedacc16ffde066a413ff521d57314b4cbbbc98b
-SHA512 (hls-graph-2.9.0.0.tar.gz) = 00290cbb9881ef484c34a31e2f22feb44b2d526312eeeb7f60584f530a65cbc2ee8b0f279097506fb6aaa8829937d6987427f39d40eb4b8c2f004f40950c6630
-Size (hls-graph-2.9.0.0.tar.gz) = 39013 bytes
+BLAKE2s (hls-graph-2.15.0.0.tar.gz) = d063ca7237d30357d2aa1286fee378cc040e3da266e794b660c8b5e6c461f895
+SHA512 (hls-graph-2.15.0.0.tar.gz) = fbfb787d2483d5c4834650381d7bfa735c0b659f315345bc611b2e9bc52b1cbf104913e4fc116e4dcb5507e312d9f9d5f2ae4481854964d9e7c680b05fe2904b
+Size (hls-graph-2.15.0.0.tar.gz) = 39162 bytes

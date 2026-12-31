@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/11/13 14:39:02 pho Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/31 19:32:53 pho Exp $
 
-DISTNAME=	hls-graph-2.9.0.0
-PKGREVISION=	4
+DISTNAME=	hls-graph-2.15.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
