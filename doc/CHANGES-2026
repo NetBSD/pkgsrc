@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2026,v 1.9631 2026/12/31 00:30:05 pho Exp $
+$NetBSD: CHANGES-2026,v 1.9632 2026/12/31 00:47:38 pho Exp $
 
 Changes to the packages collection and infrastructure in 2026:
 
@@ -14247,3 +14247,4 @@ Changes to the packages collection and infrastructure in 2026:
 	Added editors/abiword-plugin-wordperfect version 3.0.8 [nia 2026-12-31]
 	Updated sysutils/hs-typed-process to 0.2.13.0 [pho 2026-12-31]
 	Updated devel/hs-conduit-extra to 1.3.8 [pho 2026-12-31]
+	Added devel/hs-cabal-doctest version 1.0.13 [pho 2026-12-31]
