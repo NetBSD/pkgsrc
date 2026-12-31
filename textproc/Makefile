@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1633 2026/12/31 08:19:47 pho Exp $
+# $NetBSD: Makefile,v 1.1634 2026/12/31 08:50:19 pho Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -420,6 +420,7 @@ SUBDIR+=	hs-xml-hamlet
 SUBDIR+=	hs-xml-types
 SUBDIR+=	hs-yaml
 SUBDIR+=	hs-yamlet
+SUBDIR+=	hs-yamlet-aeson
 SUBDIR+=	html
 SUBDIR+=	html2text
 SUBDIR+=	html2wml
