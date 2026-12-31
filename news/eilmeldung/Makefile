@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.16 2026/12/18 16:35:05 pin Exp $
+# $NetBSD: Makefile,v 1.17 2026/12/31 14:13:27 pin Exp $
 
-DISTNAME=	eilmeldung-2.0.0
+DISTNAME=	eilmeldung-2.0.1
 CATEGORIES=	news
 MASTER_SITES=	${MASTER_SITE_GITHUB:=christo-auer/}
 
@@ -22,21 +22,16 @@ MAKE_ENV+=	AWS_LC_SYS_NO_JITTER_ENTROPY=1
 
 .include "cargo-depends.mk"
 
-#RUST_REQ=	1.101.0-beta.6
+#RUST_REQ=	1.102.0-beta.2
 #Upstream does not state the required MSRV.
-#This package is confirmed to build with Rust 1.101.0-beta.6 on amd64
+#This package is confirmed to build with Rust 1.102.0-beta.2 on amd64
 USE_LANGUAGES+=	c c++
-USE_TOOLS+=	pkg-config perl gmake
+USE_TOOLS+=	pkg-config gmake
 
-MAKE_ENV+=	OPENSSL_DIR=${BUILDLINK_PREFIX.openssl:Q}
-RUSTFLAGS+=	-C link-arg=${COMPILER_RPATH_FLAG}${BUILDLINK_PREFIX.openssl}/lib
 RUSTFLAGS+=	-C link-arg=${COMPILER_RPATH_FLAG}${BUILDLINK_PREFIX.sqlite3}/lib
 
 DEPENDS+=	xdg-utils-[0-9]*:../../misc/xdg-utils
 
 .include "../../lang/rust/cargo.mk"
 .include "../../databases/sqlite3/buildlink3.mk"
-.include "../../graphics/libsixel/buildlink3.mk"
-.include "../../security/openssl/buildlink3.mk"
-.include "../../textproc/libxml2/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"

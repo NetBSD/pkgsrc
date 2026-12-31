@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.15 2026/12/18 16:35:05 pin Exp $
+$NetBSD: distinfo,v 1.16 2026/12/31 14:13:27 pin Exp $
 
 BLAKE2s (addr2line-0.25.1.crate) = cc5c422ec48ccef5c2c46379d2f600644609490afafea5020f2020815d1146e6
 SHA512 (addr2line-0.25.1.crate) = c400f3b6ccaff8a1c0d7d82c708a1784b8fd5ba64b6e420e85819d59b1cadb55fa59c852925093b921469f272d1d5140cf12f013ae75d1e1bc85021097df8fc2
@@ -489,9 +489,9 @@ Size (dunce-1.0.5.crate) = 8244 bytes
 BLAKE2s (dyn-clone-1.0.20.crate) = 7231af3126aa2ebfd0a5bf5c1e248ace0ec3bfbbc32a153249c69da91018c828
 SHA512 (dyn-clone-1.0.20.crate) = 5910c39f1ce031fb89d4974530a60b66848038e2f2bc78bdb3d34e6f40075fb4457b8a604309bedc4012fa46b17212e81dfb376cc6b45fa2dee823a86264690f
 Size (dyn-clone-1.0.20.crate) = 13134 bytes
-BLAKE2s (eilmeldung-2.0.0.tar.gz) = 7640b88fe77a18ec1478987ae32307fc2ff609bde87e5b2d1d223b615657fd46
-SHA512 (eilmeldung-2.0.0.tar.gz) = ee4ae0a4e5b54c18c799e01cc97cb7a3394e790e033c3fe489c8a7c6062a8afd6704b8adcfeb7b60039fa79f9dfd7efec6f4d6a9b52581c9aff9c4357d66b0c7
-Size (eilmeldung-2.0.0.tar.gz) = 6038704 bytes
+BLAKE2s (eilmeldung-2.0.1.tar.gz) = da8045d746ed817579af0d1a6ee9126456c0c5db1eb52b262c6740b2295781fc
+SHA512 (eilmeldung-2.0.1.tar.gz) = 1ae6831d3aa5977ed6b1d1de17794101d45dfeea9f66512b7d3a43f7ab837fbeeaa28752d6ff85c1905098bba4119cc1f2d4f650bd1ad6e27bedd0f4d73d524e
+Size (eilmeldung-2.0.1.tar.gz) = 6047380 bytes
 BLAKE2s (either-1.19.0.crate) = 7e45ceeb98eca09847ab4222c8e9e0ddfeac308071854886f36812e54829d2e0
 SHA512 (either-1.19.0.crate) = 41e15204729ca83ce973caebafda1bbbf8827ae7adc3b96ac7beb588739b73525550319c764ff25a59f86cf0d751c87f08e71166109e2bd1e6d667b88537d9f3
 Size (either-1.19.0.crate) = 22501 bytes
