@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2025/02/01 10:15:24 pho Exp $
+$NetBSD: distinfo,v 1.4 2026/12/31 08:14:34 pho Exp $
 
-BLAKE2s (text-builder-linear-0.1.3.tar.gz) = 2e310123b071027535930ae51ab55c1b93ea684a600cee667c040e825722039d
-SHA512 (text-builder-linear-0.1.3.tar.gz) = fb6a5d5faf8f5fd9db7e87a228fc0ad04c485289ab77dfc4eae0c50c5fe7c39a39f3ee3834a338037e0e6ef3e45baf12c1252a0043d35917c131473d726a5442
-Size (text-builder-linear-0.1.3.tar.gz) = 30161 bytes
+BLAKE2s (text-builder-linear-0.1.4.tar.gz) = 6b57d989d9f6d7df42fec0a8a323d14818e7b013050f04aaf418a73378db778e
+SHA512 (text-builder-linear-0.1.4.tar.gz) = 2a17e368cec91ae61250550fe3b94d6c96e93cc8643cc63606b801fbb0f383917ec1fda6efe70c4b2af93e8f6aa046f2c596ee466a5d916aca1866164b28725e
+Size (text-builder-linear-0.1.4.tar.gz) = 26692 bytes
