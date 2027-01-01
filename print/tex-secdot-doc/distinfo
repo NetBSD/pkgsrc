@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:35 nia Exp $
+$NetBSD: distinfo,v 1.5 2027/01/01 03:03:44 markd Exp $
 
-BLAKE2s (tex-secdot-20208/secdot.doc.tar.xz) = e7308367fc8e672831c38c6184697efa40ccd20330df6146a4df74547d6c9d79
-SHA512 (tex-secdot-20208/secdot.doc.tar.xz) = 2788087ad63076b12969326c3f029740b58dc74fd1d94cd8f84deb39dfb37fc988c67c7e9d959b56185826797efa5dee8fccb26e58b0e9442d2874779febdcc2
-Size (tex-secdot-20208/secdot.doc.tar.xz) = 256476 bytes
+BLAKE2s (secdot.doc.r80779.tar.xz) = 7f5824fca288987704eab7ae0c523fa74a5f79cfcb4b549a8b166234bbe623a0
+SHA512 (secdot.doc.r80779.tar.xz) = 9178820deaeb47d6bb0e1baf6f97f010e0ec827f1a4577f895518af6f05c0a40284afc21116686157e6a27e1b00078d1140ac0703357ebfc9bcae0063209a530
+Size (secdot.doc.r80779.tar.xz) = 47976 bytes
