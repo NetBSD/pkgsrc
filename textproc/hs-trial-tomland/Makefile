@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.6 2026/11/13 14:39:58 pho Exp $
+# $NetBSD: Makefile,v 1.7 2027/01/01 07:14:11 pho Exp $
 
 DISTNAME=	trial-tomland-0.0.0.0
 PKGREVISION=	5
@@ -8,8 +8,8 @@ MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Trial helper functions for tomland
 LICENSE=	mpl-2.0
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base	\
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	base \
 	text
 
 .include "../../textproc/hs-tomland/buildlink3.mk"
