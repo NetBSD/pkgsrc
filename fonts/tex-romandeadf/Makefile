@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2024/10/22 20:53:52 markd Exp $
+# $NetBSD: Makefile,v 1.2 2027/01/01 02:30:02 markd Exp $
 
 DISTNAME=	romandeadf
-PKGNAME=	tex-${DISTNAME}-2.1
-TEXLIVE_REV=	72484
+PKGNAME=	tex-${DISTNAME}-2.1.81011
+TEXLIVE_REV=	81011
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/romandeadf
