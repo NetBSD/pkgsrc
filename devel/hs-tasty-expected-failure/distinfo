@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2025/01/31 14:35:08 pho Exp $
+$NetBSD: distinfo,v 1.2 2027/01/01 04:49:23 pho Exp $
 
-BLAKE2s (tasty-expected-failure-0.12.3.tar.gz) = 882b512de64d65eace0c01bcb65fbddfb57347646374ab8c1e9415e1cdd2622a
-SHA512 (tasty-expected-failure-0.12.3.tar.gz) = 38a38a6b918355b341ac52fbbd63312fbc44f2071785401dc667bb50b030e8c1963c5eb8f890c36daa0987d2fb4748effa543076429e0c8dea58f2fb0bf29f0c
-Size (tasty-expected-failure-0.12.3.tar.gz) = 6016 bytes
+BLAKE2s (tasty-expected-failure-0.12.4.tar.gz) = 6c5f0dcfee6f523a3520186939c07c161bbdc348b021f83ef3318ef1637107c5
+SHA512 (tasty-expected-failure-0.12.4.tar.gz) = 10a39e3e93cb91d06b2422a8e121285d5ee39bf5b5a2156743ca3f12bd5ce36be2fc9fc8642ee79d4e2a8f0a8dc5565aebee01ce569135ba7b0752331489514c
+Size (tasty-expected-failure-0.12.4.tar.gz) = 6294 bytes
