@@ -1,15 +1,11 @@
-# $NetBSD: Makefile,v 1.6 2026/11/13 14:39:17 pho Exp $
+# $NetBSD: Makefile,v 1.7 2027/01/01 06:48:04 pho Exp $
 
-DISTNAME=	slist-0.2.1.0
-PKGREVISION=	5
+DISTNAME=	slist-0.3.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Sized list
 LICENSE=	mpl-2.0
-
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base
 
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"

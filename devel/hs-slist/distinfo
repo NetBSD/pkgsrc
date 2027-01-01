@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2024/05/05 07:29:34 pho Exp $
+$NetBSD: distinfo,v 1.2 2027/01/01 06:48:04 pho Exp $
 
-BLAKE2s (slist-0.2.1.0.tar.gz) = 0ceeb07876567a1f4a7573f18950af6b5d459a248cbad8599114e4b121dfd3ac
-SHA512 (slist-0.2.1.0.tar.gz) = e6c4502c79fa6b77b111541da6667214ae801515e638082ab82903ed93b4e46e9e525c5f78f1d6de0e53170ebdc9a6e4f2fdd5e2d75ed82f683edd5c8bde700d
-Size (slist-0.2.1.0.tar.gz) = 26986 bytes
+BLAKE2s (slist-0.3.0.0.tar.gz) = 239fddda67b303242f5bc43c9810b09c3ab029941f267b380572877e81548d5b
+SHA512 (slist-0.3.0.0.tar.gz) = 1636e0feec0dbaa265a5c3558214b6e38e1d946f2692023d772afb9c8e965986b20c304d21ccccd3311284515c291a44315445227c077d781e100fc08e4177fc
+Size (slist-0.3.0.0.tar.gz) = 27078 bytes
