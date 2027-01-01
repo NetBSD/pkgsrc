@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.3 2024/02/18 10:57:58 markd Exp $
+# $NetBSD: Makefile,v 1.4 2027/01/01 09:53:13 markd Exp $
 
 DISTNAME=	verse.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.4c
-TEXLIVE_REV=	69882
+PKGNAME=	tex-${DISTNAME:S/./-/}-2.6
+TEXLIVE_REV=	81501
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/verse

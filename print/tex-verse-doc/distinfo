@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2024/02/18 10:57:58 markd Exp $
+$NetBSD: distinfo,v 1.6 2027/01/01 09:53:13 markd Exp $
 
-BLAKE2s (verse.doc.r69882.tar.xz) = 095de0e87fcce7611f3daa474c1ace9734acd687e4ea49ff0fa7e1a80c012c11
-SHA512 (verse.doc.r69882.tar.xz) = 5c1c29d0008c800bd967445ec3efbe2e8c1ee8d39d4373173f88c75fd3e8454409302308a08be84c69dda9c679ac25c6a411416c247fd44cd9cb23fee6b80f7c
-Size (verse.doc.r69882.tar.xz) = 456228 bytes
+BLAKE2s (verse.doc.r81501.tar.xz) = 8c7b382015611907cfd3f42cefe1ac071d97cdba767cdb7df4ab920561365617
+SHA512 (verse.doc.r81501.tar.xz) = 136a78c012a1d74501e3ab85a2c23ebe6e51d04f1925d1448c954ef9ac10eb5d91ed9e0c7e016f74d3cd0a32d53a4c1050d02a3ad8bf1ce47bda321487a3ce33
+Size (verse.doc.r81501.tar.xz) = 259736 bytes
