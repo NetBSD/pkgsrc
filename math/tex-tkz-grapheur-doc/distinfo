@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2026/04/03 01:45:08 markd Exp $
+$NetBSD: distinfo,v 1.4 2027/01/01 04:54:16 markd Exp $
 
-BLAKE2s (tkz-grapheur.doc.r78565.tar.xz) = edd48834b567647ce130df0cfa5644f4c73631046cefb82e713ea3e8e09b37e0
-SHA512 (tkz-grapheur.doc.r78565.tar.xz) = fa65652c9601df778fd173f4eea5c1913730eb99dd359a80a22c4f7c25508ae1854948db301e9228689d469109e6395b9b98537adb0ace48b964d8e0cc69866e
-Size (tkz-grapheur.doc.r78565.tar.xz) = 6755092 bytes
+BLAKE2s (tkz-grapheur.doc.r81658.tar.xz) = 5c02c231d5c24917efb84d35e21ba66aee09e302f9972f08637dca2bfa7e5114
+SHA512 (tkz-grapheur.doc.r81658.tar.xz) = fc363d75ae7d4d72d21b77b703f5dee3b57fb554557b098d0dd6ce13f517797482b910dc4c243f962b071bee3db19a4f30e984bd3318fbe76b5b0a982d31a325
+Size (tkz-grapheur.doc.r81658.tar.xz) = 3462300 bytes

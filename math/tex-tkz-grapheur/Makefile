@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.3 2026/04/03 01:45:08 markd Exp $
+# $NetBSD: Makefile,v 1.4 2027/01/01 04:54:16 markd Exp $
 
 DISTNAME=	tkz-grapheur
-PKGNAME=	tex-${DISTNAME}-0.30e
-TEXLIVE_REV=	78565
+PKGNAME=	tex-${DISTNAME}-0.32e
+TEXLIVE_REV=	81658
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/tkz-grapheur
