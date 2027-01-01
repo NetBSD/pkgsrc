@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.21 2026/03/31 09:15:48 markd Exp $
+# $NetBSD: Makefile,v 1.22 2027/01/01 03:11:55 markd Exp $
 
 DISTNAME=	siunitx.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-3.5.1
-TEXLIVE_REV=	78509
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.6.8
+TEXLIVE_REV=	81391
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/siunitx
