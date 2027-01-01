@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2026/04/03 02:19:29 markd Exp $
+$NetBSD: distinfo,v 1.2 2027/01/01 02:53:32 markd Exp $
 
-BLAKE2s (seatingchart.doc.r76924.tar.xz) = 30ada7c2377bc8d67f791b4decbc6459b4c729ce1a59320204fbffd17d715283
-SHA512 (seatingchart.doc.r76924.tar.xz) = bb082dabfa79a9d08f89f624975eb3cb342d30932ce86dc82943c671a541ab3323f2593c817aa8fe0290c5367abb21e34d48b61ed08e15c243e66be3d0561f95
-Size (seatingchart.doc.r76924.tar.xz) = 1023340 bytes
+BLAKE2s (seatingchart.doc.r79764.tar.xz) = 9190f515304878b37a731a46510e66906ab1518bd336b1813f0c68e5e425a848
+SHA512 (seatingchart.doc.r79764.tar.xz) = ef14ba55f93835c5eff022ef1976580ea1e396494262004dbaf9aea6e6be7de845cc0027a521e36f94615fe1a4cc6b93ff2c7ff3013bd996c69d858f4d4bf2e6
+Size (seatingchart.doc.r79764.tar.xz) = 422220 bytes

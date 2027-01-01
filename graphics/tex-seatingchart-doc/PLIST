@@ -1,8 +1,26 @@
-@comment $NetBSD: PLIST,v 1.1 2026/04/03 02:19:29 markd Exp $
+@comment $NetBSD: PLIST,v 1.2 2027/01/01 02:53:32 markd Exp $
 share/texmf-dist/doc/lualatex/seatingchart/README.md
-share/texmf-dist/doc/lualatex/seatingchart/seatingchart-doc-de.pdf
-share/texmf-dist/doc/lualatex/seatingchart/seatingchart-doc-de.tex
-share/texmf-dist/doc/lualatex/seatingchart/seatingchart-doc-en.pdf
-share/texmf-dist/doc/lualatex/seatingchart/seatingchart-doc-en.tex
+share/texmf-dist/doc/lualatex/seatingchart/build.lua
+share/texmf-dist/doc/lualatex/seatingchart/example-infile.csv
+share/texmf-dist/doc/lualatex/seatingchart/seatingchart-de.pdf
+share/texmf-dist/doc/lualatex/seatingchart/seatingchart-en.pdf
 share/texmf-dist/doc/lualatex/seatingchart/seatingchart-example.pdf
 share/texmf-dist/doc/lualatex/seatingchart/seatingchart-example.tex
+share/texmf-dist/doc/lualatex/seatingchart/support/langselect.sty
+share/texmf-dist/doc/lualatex/seatingchart/support/osgdoc.cls
+share/texmf-dist/doc/lualatex/seatingchart/support/osgdoc.sty
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/arc-geometry.lvt
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/arc-geometry.tlg
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/environment-basic.lvt
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/environment-basic.tlg
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/input-seating.lvt
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/input-seating.tlg
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/legacy.lvt
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/legacy.tlg
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/schemes.lvt
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/schemes.tlg
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/scope-errors.lvt
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/scope-errors.tlg
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/support/input-coordinates.csv
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/support/input-seats.csv
+share/texmf-dist/doc/lualatex/seatingchart/testfiles/support/input-sequential.csv

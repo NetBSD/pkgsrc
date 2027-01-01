@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2026/04/03 02:19:29 markd Exp $
+# $NetBSD: Makefile,v 1.2 2027/01/01 02:53:32 markd Exp $
 
 DISTNAME=	seatingchart.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-0.5.0
-TEXLIVE_REV=	76924
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.0.0pre1
+TEXLIVE_REV=	79764
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/seatingchart
