@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.11 2027/01/01 05:21:05 pho Exp $
+$NetBSD: CHANGES-2027,v 1.12 2027/01/01 05:23:37 pho Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -12,3 +12,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated devel/hs-tasty-rerun to 1.1.20 [pho 2027-01-01]
 	Updated www/jira-cli to 1.8.0 [fox 2027-01-01]
 	Added devel/hs-ghc-hs-meta version 0.1.5.0 [pho 2027-01-01]
+	Added textproc/hs-string-interpolate version 1.0.0.0 [pho 2027-01-01]
