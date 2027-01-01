@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2023/04/01 22:30:08 markd Exp $
+$NetBSD: distinfo,v 1.11 2027/01/01 04:38:28 markd Exp $
 
-BLAKE2s (tikzmark.doc.r64819.tar.xz) = 11094e7369c17d58f382ba2bb7bdb6916aecef7de2904047d56a58eb40b9359c
-SHA512 (tikzmark.doc.r64819.tar.xz) = c8222246f56882479a84f834b47332fa9a66d0dbb21ee3fb4018835aa9fcb26fa2204d70ca17d7c4609352648d76b1bcb4dd5a32eb7cb504035711643c944141
-Size (tikzmark.doc.r64819.tar.xz) = 510816 bytes
+BLAKE2s (tikzmark.doc.r79232.tar.xz) = cfcf97f152996ec8259e538464be24dd3ca80aaf4b6ac2f2c76ee8e3e43d0e8f
+SHA512 (tikzmark.doc.r79232.tar.xz) = 552679c292d255ebdc2f90360cca833f0345dc0f83ba7c7197975137248630f8435f2896f0ae3189b495d80e96d2806b479e9cf62c291e059b873e740d877f8d
+Size (tikzmark.doc.r79232.tar.xz) = 544772 bytes

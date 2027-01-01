@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.9 2023/04/01 22:30:08 markd Exp $
+# $NetBSD: Makefile,v 1.10 2027/01/01 04:38:28 markd Exp $
 
 DISTNAME=	tikzmark
-PKGNAME=	tex-${DISTNAME}-1.15
-TEXLIVE_REV=	64819
+PKGNAME=	tex-${DISTNAME}-1.16
+TEXLIVE_REV=	79232
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/tikzmark
