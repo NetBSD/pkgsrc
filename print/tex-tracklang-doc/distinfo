@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.8 2025/05/11 00:05:01 markd Exp $
+$NetBSD: distinfo,v 1.9 2027/01/01 05:30:24 markd Exp $
 
-BLAKE2s (tracklang.doc.r74576.tar.xz) = 96fa446f0a0450ebc7d809963bb049567c54376adcc6dd021144bec2b1931b57
-SHA512 (tracklang.doc.r74576.tar.xz) = 4410db03472b5c14c8ecffdb492ebb158d06266632e3e270e68f5b7830288880b5051d4408a59837480e4348dfa123d53646911e7e70c20d2b6ca0378c525f24
-Size (tracklang.doc.r74576.tar.xz) = 1791404 bytes
+BLAKE2s (tracklang.doc.r79146.tar.xz) = 7f85382fe04c61cddb8bb33ab3d341ae88ac7211b56f6f921b5537296a43af53
+SHA512 (tracklang.doc.r79146.tar.xz) = 053e7aebe78bad840956fea4feac7f4eaff522826f14a00577eec8fd25c4faa0b5c21628979582b3abe3dd27ece459e51273b5b56615b55103efba729c36d9b8
+Size (tracklang.doc.r79146.tar.xz) = 1800684 bytes
