@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2025/05/10 23:40:30 markd Exp $
+# $NetBSD: Makefile,v 1.3 2027/01/01 04:14:44 markd Exp $
 
 DISTNAME=	testhyphens.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.0
-TEXLIVE_REV=	73486
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.1
+TEXLIVE_REV=	79522
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/testhyphens
