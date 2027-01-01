@@ -1,0 +1,7 @@
+$NetBSD: distinfo,v 1.1 2027/01/01 05:20:59 pho Exp $
+
+BLAKE2s (ghc-hs-meta-0.1.5.0.tar.gz) = 0773e0af424f9989487a78c8952e9866b77317c6e8b4d55d632b6560ad718139
+SHA512 (ghc-hs-meta-0.1.5.0.tar.gz) = b20a300e7b26c5c5fb532cbc4d96b037bf6f18a730eca03a7a4d3b3f73fd10d3536d7b8de607cd3e8c1fb57a91e87d9dbc7d642152b3d68c7c952a69c4d5be0f
+Size (ghc-hs-meta-0.1.5.0.tar.gz) = 7824 bytes
+SHA1 (patch-src_Language_Haskell_Meta_Settings.hs) = 90f3fe83173ed1f4e29c7497e66ddf847179437d
+SHA1 (patch-src_Language_Haskell_Meta_Translate.hs) = 4ee4e7479b55efdded5afac9c7cf0c5d0428930c

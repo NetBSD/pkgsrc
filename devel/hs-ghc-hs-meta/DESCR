@@ -1,0 +1,2 @@
+Translate from Haskell source code to Template Haskell expressions using the
+GHC parser
