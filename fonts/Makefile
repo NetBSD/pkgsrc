@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.462 2026/12/17 22:15:12 markd Exp $
+# $NetBSD: Makefile,v 1.463 2027/01/01 10:17:03 markd Exp $
 #
 
 COMMENT=	Fonts
@@ -952,6 +952,8 @@ SUBDIR+=	tex-yfonts-t1
 SUBDIR+=	tex-yfonts-t1-doc
 SUBDIR+=	tex-yhmath
 SUBDIR+=	tex-yhmath-doc
+SUBDIR+=	tex-yinshui
+SUBDIR+=	tex-yinshui-doc
 SUBDIR+=	tex-zapfchan
 SUBDIR+=	tex-zapfding
 SUBDIR+=	tex-zhmetrics

@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2027/01/01 10:17:03 markd Exp $
+
+BLAKE2s (yinshui.doc.r81558.tar.xz) = d06b382a84a9878a08b7a69181af206f8d7ed6fba8bbde34f8c80a0aa6266d1a
+SHA512 (yinshui.doc.r81558.tar.xz) = 2d376572bdde811bfa758a88dc467376932e5f5b7af904cbe94c27b515e7d100b3d1dce9650ba07a9ceca46fdb681f663b74c5402f6bfa014894c0a8f26f4a3b
+Size (yinshui.doc.r81558.tar.xz) = 110948 bytes

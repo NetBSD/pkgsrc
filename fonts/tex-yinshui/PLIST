@@ -1,0 +1,7 @@
+@comment $NetBSD: PLIST,v 1.1 2027/01/01 10:17:03 markd Exp $
+share/texmf-dist/fonts/truetype/public/yinshui/YinshuiHei-Bold.ttf
+share/texmf-dist/fonts/truetype/public/yinshui/YinshuiHei-Regular.ttf
+share/texmf-dist/fonts/truetype/public/yinshui/YinshuiSong-Bold.ttf
+share/texmf-dist/fonts/truetype/public/yinshui/YinshuiSong-Regular.ttf
+share/texmf-dist/fonts/truetype/public/yinshui/YinshuiWenKai-Regular.ttf
+share/texmf-dist/fonts/truetype/public/yinshui/YinshuiZhuqueFang-Regular.ttf

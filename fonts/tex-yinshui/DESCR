@@ -1,0 +1,12 @@
+Yinshui is a set of Chinese fonts in the four styles that
+Chinese typesetting commonly uses: Song (Regular and Bold), Hei
+(Regular and Bold), Kai and Fangsong. It is made for the ctex
+bundle, as the fonts to fall back on where the operating system
+provides no Chinese fonts. All fonts have TrueType outlines, so
+pdfTeX can embed them as well as XeTeX, LuaTeX and dvipdfmx.
+The fonts are Modified Versions of Source Han Serif, Source Han
+Sans, LXGW WenKai GB Lite and Zhuque Fangsong. The name
+(yinshui = drinking water) comes from the idiom Yin Shui Si
+Yuan , when you drink the water, think of its source: The fonts
+are Modified Versions of the fonts named above, and are renamed
+as the SIL Open Font License asks.

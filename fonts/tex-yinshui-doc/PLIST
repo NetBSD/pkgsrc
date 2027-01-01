@@ -1,0 +1,9 @@
+@comment $NetBSD: PLIST,v 1.1 2027/01/01 10:17:03 markd Exp $
+share/texmf-dist/doc/fonts/yinshui/CHANGELOG.md
+share/texmf-dist/doc/fonts/yinshui/LICENSE
+share/texmf-dist/doc/fonts/yinshui/OFL.txt
+share/texmf-dist/doc/fonts/yinshui/README.md
+share/texmf-dist/doc/fonts/yinshui/build.py
+share/texmf-dist/doc/fonts/yinshui/requirements.txt
+share/texmf-dist/doc/fonts/yinshui/yinshui.pdf
+share/texmf-dist/doc/fonts/yinshui/yinshui.tex
