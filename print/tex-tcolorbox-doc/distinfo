@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.18 2026/03/31 10:38:49 markd Exp $
+$NetBSD: distinfo,v 1.19 2027/01/01 04:07:52 markd Exp $
 
-BLAKE2s (tcolorbox.doc.r77682.tar.xz) = 2b35d387d80b9e32edd82315ed7b9640a2383c23d91b0ee543812522480ffdf9
-SHA512 (tcolorbox.doc.r77682.tar.xz) = f69164834203ee490dd2e78dcb6f11b35e8987e0019cc9eb00eb762fe80ebe917e580f57480b5c03c2697d38a3a48976f04a20db000b8ac0e03aab7162a2161c
-Size (tcolorbox.doc.r77682.tar.xz) = 4798584 bytes
+BLAKE2s (tcolorbox.doc.r81421.tar.xz) = d000fbfac5a95e634ad23e6b3ffecb2d2f2c177af84612e0658fd5706f33fb28
+SHA512 (tcolorbox.doc.r81421.tar.xz) = 3f9df8240b8ccda69e24da991fdb82e6c23b7ea78c1e8c014067edfae40fd1972060888a890d519b8b3d338456c64ed2d9fad051404ce5ed0c5ff91aa7b468c3
+Size (tcolorbox.doc.r81421.tar.xz) = 4836308 bytes
