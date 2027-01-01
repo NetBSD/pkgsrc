@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.5 2027/01/01 04:36:33 pho Exp $
+$NetBSD: CHANGES-2027,v 1.6 2027/01/01 04:49:29 pho Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -6,3 +6,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated devel/hs-ghcide to 2.15.0.0 [pho 2027-01-01]
 	Updated textproc/hs-charset to 0.3.12 [pho 2027-01-01]
 	Updated devel/hs-lsp-test to 0.18.0.0 [pho 2027-01-01]
+	Updated devel/hs-tasty-expected-failure to 0.12.4 [pho 2027-01-01]
