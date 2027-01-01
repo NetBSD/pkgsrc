@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.4 2026/12/01 13:32:29 drixter Exp $
+# $NetBSD: go-modules.mk,v 1.5 2027/01/01 12:11:04 drixter Exp $
 
 GO_MODULE_FILES+=	github.com/!burnt!sushi/toml/@v/v1.5.0.mod
 GO_MODULE_FILES+=	github.com/!burnt!sushi/toml/@v/v1.5.0.zip
@@ -52,8 +52,6 @@ GO_MODULE_FILES+=	github.com/kr/text/@v/v0.2.0.mod
 GO_MODULE_FILES+=	github.com/kr/text/@v/v0.2.0.zip
 GO_MODULE_FILES+=	github.com/matttproud/golang_protobuf_extensions/@v/v1.0.4.mod
 GO_MODULE_FILES+=	github.com/matttproud/golang_protobuf_extensions/@v/v1.0.4.zip
-GO_MODULE_FILES+=	github.com/orcaman/concurrent-map/v2/@v/v2.0.1.mod
-GO_MODULE_FILES+=	github.com/orcaman/concurrent-map/v2/@v/v2.0.1.zip
 GO_MODULE_FILES+=	github.com/pelletier/go-toml/v2/@v/v2.2.3.mod
 GO_MODULE_FILES+=	github.com/pelletier/go-toml/v2/@v/v2.2.3.zip
 GO_MODULE_FILES+=	github.com/pkg/diff/@v/v0.0.0-20210226163009-20ebb0f2a09e.mod
@@ -102,15 +100,15 @@ GO_MODULE_FILES+=	go.uber.org/goleak/@v/v1.3.0.mod
 GO_MODULE_FILES+=	go.uber.org/goleak/@v/v1.3.0.zip
 GO_MODULE_FILES+=	go.uber.org/multierr/@v/v1.9.0.mod
 GO_MODULE_FILES+=	go.uber.org/multierr/@v/v1.9.0.zip
-GO_MODULE_FILES+=	golang.org/x/net/@v/v0.58.0.mod
-GO_MODULE_FILES+=	golang.org/x/net/@v/v0.58.0.zip
+GO_MODULE_FILES+=	golang.org/x/net/@v/v0.65.0.mod
+GO_MODULE_FILES+=	golang.org/x/net/@v/v0.65.0.zip
 GO_MODULE_FILES+=	golang.org/x/sync/@v/v0.0.0-20181221193216-37e7f081c4d4.mod
 GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.10.0.mod
 GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.2.0.mod
-GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.47.0.mod
-GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.47.0.zip
-GO_MODULE_FILES+=	golang.org/x/text/@v/v0.41.0.mod
-GO_MODULE_FILES+=	golang.org/x/text/@v/v0.41.0.zip
+GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.51.0.mod
+GO_MODULE_FILES+=	golang.org/x/sys/@v/v0.51.0.zip
+GO_MODULE_FILES+=	golang.org/x/text/@v/v0.45.0.mod
+GO_MODULE_FILES+=	golang.org/x/text/@v/v0.45.0.zip
 GO_MODULE_FILES+=	golang.org/x/time/@v/v0.12.0.mod
 GO_MODULE_FILES+=	golang.org/x/time/@v/v0.12.0.zip
 GO_MODULE_FILES+=	google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260526163538-3dc84a4a5aaa.mod

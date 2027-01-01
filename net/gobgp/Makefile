@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/12/09 08:36:25 bsiegert Exp $
+# $NetBSD: Makefile,v 1.9 2027/01/01 12:11:04 drixter Exp $
 
-DISTNAME=	gobgp-4.12.0
-PKGREVISION=	1
+DISTNAME=	gobgp-4.13.0
 CATEGORIES=	net
 MASTER_SITES=	${MASTER_SITE_GITHUB:=osrg/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
