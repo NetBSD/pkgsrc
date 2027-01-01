@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.10 2026/09/30 02:05:08 brook Exp $
+$NetBSD: distinfo,v 1.11 2027/01/01 10:55:05 kim Exp $
 
-BLAKE2s (pflogsumm-1.2.0.tar.gz) = f18a2ae6fd016e2037adb473be58d2c1d0081555d91ca1808030ffec20d0e907
-SHA512 (pflogsumm-1.2.0.tar.gz) = e86ee3dc1a5b7f5647227c846e1d468fc1a3226460e3da41e4165b03a74ea4f293d3eaa5111dfd7eea4bee4bee073791370bc42edb184e050245fbde116d4c22
-Size (pflogsumm-1.2.0.tar.gz) = 68115 bytes
+BLAKE2s (pflogsumm-1.3.0.tar.gz) = f2f07ab0ed5693c80cde3d6e20668a6596cf53621d8f9c4fb269e4cfcb665509
+SHA512 (pflogsumm-1.3.0.tar.gz) = 3d370e01151b43c76c4be19858c230b16f8b682f4b152b6719b68a316d7653627054820df78b2d6bd4d04730dd1c197a1005eda5478afb87f7b2aa13325635ac
+Size (pflogsumm-1.3.0.tar.gz) = 67417 bytes

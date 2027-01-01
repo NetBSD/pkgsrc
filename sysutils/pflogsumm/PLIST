@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2026/09/30 02:05:08 brook Exp $
+@comment $NetBSD: PLIST,v 1.6 2027/01/01 10:55:05 kim Exp $
 man/man1/pffrombyto.1
 man/man1/pflogsumm.1
 man/man1/pftobyfrom.1
@@ -6,6 +6,6 @@ sbin/pffrombyto
 sbin/pflogsumm
 sbin/pftobyfrom
 share/doc/pflogsumm/ChangeLog
-share/doc/pflogsumm/README
-share/doc/pflogsumm/ToDo
-share/doc/pflogsumm/pflogsumm-faq.txt
+share/doc/pflogsumm/FAQ
+share/doc/pflogsumm/README.md
+share/doc/pflogsumm/TODO

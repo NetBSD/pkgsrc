@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.26 2026/09/30 02:05:07 brook Exp $
+# $NetBSD: Makefile,v 1.27 2027/01/01 10:55:05 kim Exp $
 #
 
-DISTNAME=		pflogsumm-1.2.0
+DISTNAME=		pflogsumm-1.3.0
 CATEGORIES=		sysutils mail
 MASTER_SITES=		https://athena.linxnet.com/downloads/
 
@@ -27,7 +27,7 @@ do-install:
 	${INSTALL_SCRIPT} ${WRKSRC}/${f} ${DESTDIR}${PREFIX}/sbin
 	${INSTALL_MAN} ${WRKSRC}/${f}.1 ${DESTDIR}${PREFIX}/${PKGMANDIR}/man1
 .endfor
-.for doc in ChangeLog README ToDo pflogsumm-faq.txt
+.for doc in ChangeLog FAQ README.md TODO
 	${INSTALL_DATA} ${WRKSRC}/${doc} ${DESTDIR}${PREFIX}/share/doc/pflogsumm
 .endfor
 
