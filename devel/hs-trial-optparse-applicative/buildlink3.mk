@@ -1,4 +1,4 @@
-# $NetBSD: buildlink3.mk,v 1.6 2026/11/13 14:39:22 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.7 2027/01/01 06:51:18 pho Exp $
 
 BUILDLINK_TREE+=	hs-trial-optparse-applicative
 
@@ -9,8 +9,8 @@ BUILDLINK_API_DEPENDS.hs-trial-optparse-applicative+=	hs-trial-optparse-applicat
 BUILDLINK_ABI_DEPENDS.hs-trial-optparse-applicative+=	hs-trial-optparse-applicative>=0.0.0.0nb5
 BUILDLINK_PKGSRCDIR.hs-trial-optparse-applicative?=	../../devel/hs-trial-optparse-applicative
 
-.include "../../devel/hs-optparse-applicative/buildlink3.mk"
 .include "../../devel/hs-trial/buildlink3.mk"
+.include "../../devel/hs-optparse-applicative/buildlink3.mk"
 .endif	# HS_TRIAL_OPTPARSE_APPLICATIVE_BUILDLINK3_MK
 
 BUILDLINK_TREE+=	-hs-trial-optparse-applicative
