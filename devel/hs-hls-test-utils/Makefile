@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.8 2026/11/13 14:39:03 pho Exp $
+# $NetBSD: Makefile,v 1.9 2027/01/01 05:26:41 pho Exp $
 
-DISTNAME=	hls-test-utils-2.9.0.0
-PKGREVISION=	7
+DISTNAME=	hls-test-utils-2.15.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -18,8 +17,9 @@ LICENSE=	apache-2.0
 .include "../../devel/hs-lsp/buildlink3.mk"
 .include "../../devel/hs-lsp-test/buildlink3.mk"
 .include "../../devel/hs-lsp-types/buildlink3.mk"
-.include "../../textproc/hs-neat-interpolation/buildlink3.mk"
+.include "../../devel/hs-primitive/buildlink3.mk"
 .include "../../devel/hs-safe-exceptions/buildlink3.mk"
+.include "../../textproc/hs-string-interpolate/buildlink3.mk"
 .include "../../devel/hs-tasty/buildlink3.mk"
 .include "../../devel/hs-tasty-expected-failure/buildlink3.mk"
 .include "../../devel/hs-tasty-golden/buildlink3.mk"

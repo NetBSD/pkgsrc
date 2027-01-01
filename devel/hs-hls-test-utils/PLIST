@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2025/02/01 07:12:42 pho Exp $
+@comment $NetBSD: PLIST,v 1.2 2027/01/01 05:26:41 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Test.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Test.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Test.p_hi
@@ -11,6 +11,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls/FileSystem.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls/FileSystem.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls/FileSystem.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls/TestEnv.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls/TestEnv.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls/TestEnv.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls/Util.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls/Util.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Test/Hls/Util.p_hi
@@ -23,6 +26,7 @@ share/doc/${HS_PLATFORM}/hls-test-utils-${PKGVERSION}/LICENSE
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-test-utils-${PKGVERSION}/html/Development-IDE-Test-Diagnostic.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-test-utils-${PKGVERSION}/html/Development-IDE-Test.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-test-utils-${PKGVERSION}/html/Test-Hls-FileSystem.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hls-test-utils-${PKGVERSION}/html/Test-Hls-TestEnv.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-test-utils-${PKGVERSION}/html/Test-Hls-Util.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-test-utils-${PKGVERSION}/html/Test-Hls.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-test-utils-${PKGVERSION}/html/doc-index-124.html
