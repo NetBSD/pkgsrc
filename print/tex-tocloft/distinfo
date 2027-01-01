@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 11:14:54 nia Exp $
+$NetBSD: distinfo,v 1.8 2027/01/01 05:15:54 markd Exp $
 
-BLAKE2s (tocloft.r53364.tar.xz) = a5aa4c61a7104448c1807545493dbb7a48393771ca03722222f4d734b21b398b
-SHA512 (tocloft.r53364.tar.xz) = 249b50b4dde3c9b14cfd3a7b00c441007643ad6638996b83a0274bf4126ca8a26f6cfff816c5efc9b6516953cfc29c18905138fe137877ae920e82376afeeab7
-Size (tocloft.r53364.tar.xz) = 6148 bytes
+BLAKE2s (tocloft.r80909.tar.xz) = be9f2eca213067a2236b646d3b75281d5ae0824adc58cc5f5cbe353b75d539bf
+SHA512 (tocloft.r80909.tar.xz) = fbb9ed3d271e0b8cf7df6dce7bcc9c7c1a78ac873c6d281e21bd3266856dd4955b3fca9f5dd754f0d0fc7d90fadbc7ab08fcb82fda3520de5cd6364ed41313d2
+Size (tocloft.r80909.tar.xz) = 8352 bytes

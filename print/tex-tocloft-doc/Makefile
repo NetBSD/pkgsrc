@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.6 2020/05/05 12:01:05 markd Exp $
+# $NetBSD: Makefile,v 1.7 2027/01/01 05:15:54 markd Exp $
 
 DISTNAME=	tocloft.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2.3j
-TEXLIVE_REV=	53364
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.0d
+TEXLIVE_REV=	80909
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/tocloft
