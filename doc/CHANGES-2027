@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.23 2027/01/01 09:25:37 wiz Exp $
+$NetBSD: CHANGES-2027,v 1.24 2027/01/01 09:25:44 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -76,3 +76,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated chat/znc to 1.10.3 [kim 2027-01-01]
 	Updated converters/p5-Cpanel-JSON-XS to 4.87 [wiz 2027-01-01]
 	Updated security/mozilla-rootcerts to 1.1.20261219 [wiz 2027-01-01]
+	Updated security/mozilla-rootcerts-openssl to 2.29 [wiz 2027-01-01]
