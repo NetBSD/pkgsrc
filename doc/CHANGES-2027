@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.33 2027/01/01 14:43:16 pin Exp $
+$NetBSD: CHANGES-2027,v 1.34 2027/01/01 14:44:15 pin Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -98,3 +98,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated print/tex-latex to 20261231 [tron 2027-01-01]
 	Updated print/tex-latex-doc to 20261231 [tron 2027-01-01]
 	Updated misc/rozi to 0.6.1 [pin 2027-01-01]
+	Updated shells/oh-my-posh to 33.7.1 [pin 2027-01-01]
