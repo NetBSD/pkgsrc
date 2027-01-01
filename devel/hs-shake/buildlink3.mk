@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.5 2026/11/13 14:39:16 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.6 2027/01/01 05:30:15 pho Exp $
 
 BUILDLINK_TREE+=	hs-shake
 
 .if !defined(HS_SHAKE_BUILDLINK3_MK)
 HS_SHAKE_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-shake+=	hs-shake>=0.19.8
-BUILDLINK_ABI_DEPENDS.hs-shake+=	hs-shake>=0.19.8nb4
+BUILDLINK_API_DEPENDS.hs-shake+=	hs-shake>=0.19.9
+BUILDLINK_ABI_DEPENDS.hs-shake+=	hs-shake>=0.19.9
 BUILDLINK_PKGSRCDIR.hs-shake?=		../../devel/hs-shake
 
 .include "../../misc/hs-extra/buildlink3.mk"
