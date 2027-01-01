@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.13 2026/11/13 14:39:54 pho Exp $
+# $NetBSD: Makefile,v 1.14 2027/01/01 04:27:47 pho Exp $
 
 DISTNAME=	parsers-0.12.12
 PKGREVISION=	4
@@ -7,6 +7,8 @@ CATEGORIES=	textproc
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Parsing combinators
 LICENSE=	modified-bsd
+
+HASKELL_UNRESTRICT_DEPENDENCIES+=	containers
 
 .include "../../textproc/hs-charset/buildlink3.mk"
 .include "../../math/hs-scientific/buildlink3.mk"
