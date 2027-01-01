@@ -1,5 +1,7 @@
-$NetBSD: distinfo,v 1.5 2025/01/31 10:07:23 pho Exp $
+$NetBSD: distinfo,v 1.6 2027/01/01 04:03:14 pho Exp $
 
-BLAKE2s (hls-plugin-api-2.9.0.0.tar.gz) = b0bc0919065085785ebbce1a88994a6356eebced413108a8af7b554fbd9a6c8a
-SHA512 (hls-plugin-api-2.9.0.0.tar.gz) = 95e46e4dd47ad15404791cbbc1180d56dbf069d2709828f540a685943f4fb29a96a215a9fbf1310a2b0cf7de0c3b56fda424175be2c4ed971db28f7fbc508327
-Size (hls-plugin-api-2.9.0.0.tar.gz) = 44750 bytes
+BLAKE2s (hls-plugin-api-2.15.0.0.tar.gz) = cd6d51044a05b43ff9a90528916bafdd41edc0e0aa9c615273ad7ad80fd055a9
+SHA512 (hls-plugin-api-2.15.0.0.tar.gz) = 95e98b5029600e4ecf8c40fcd632371bcd6c9f84d18fedcbd0c83e066be40f5fec7581e17d4944bfcffbcf6eb8fd2c3f1b13ba4ef88f879ca3a52049809334e0
+Size (hls-plugin-api-2.15.0.0.tar.gz) = 46874 bytes
+SHA1 (patch-hls-plugin-api.cabal) = 0a11be0b9255f24603f5c5b034a7d12d2fc743c9
+SHA1 (patch-src_Ide_Types.hs) = 7771e6e9e84c3868387aa020f792d59ebfd3ed18

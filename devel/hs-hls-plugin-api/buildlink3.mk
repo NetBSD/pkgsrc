@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.17 2026/11/13 14:39:02 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.18 2027/01/01 04:03:14 pho Exp $
 
 BUILDLINK_TREE+=	hs-hls-plugin-api
 
 .if !defined(HS_HLS_PLUGIN_API_BUILDLINK3_MK)
 HS_HLS_PLUGIN_API_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-hls-plugin-api+=	hs-hls-plugin-api>=2.9.0
-BUILDLINK_ABI_DEPENDS.hs-hls-plugin-api+=	hs-hls-plugin-api>=2.9.0.0nb4
+BUILDLINK_API_DEPENDS.hs-hls-plugin-api+=	hs-hls-plugin-api>=2.15.0
+BUILDLINK_ABI_DEPENDS.hs-hls-plugin-api+=	hs-hls-plugin-api>=2.15.0.0
 BUILDLINK_PKGSRCDIR.hs-hls-plugin-api?=		../../devel/hs-hls-plugin-api
 
 .include "../../converters/hs-aeson/buildlink3.mk"

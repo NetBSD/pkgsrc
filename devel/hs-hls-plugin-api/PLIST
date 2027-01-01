@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.4 2024/05/04 10:42:24 pho Exp $
+@comment $NetBSD: PLIST,v 1.5 2027/01/01 04:03:14 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Ide/Logger.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Ide/Logger.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Ide/Logger.p_hi
@@ -61,6 +61,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-plugin-api-${PKGVERSION}/html/doc-index
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-plugin-api-${PKGVERSION}/html/doc-index-L.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-plugin-api-${PKGVERSION}/html/doc-index-M.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-plugin-api-${PKGVERSION}/html/doc-index-N.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/hls-plugin-api-${PKGVERSION}/html/doc-index-O.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-plugin-api-${PKGVERSION}/html/doc-index-P.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-plugin-api-${PKGVERSION}/html/doc-index-R.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/hls-plugin-api-${PKGVERSION}/html/doc-index-S.html
