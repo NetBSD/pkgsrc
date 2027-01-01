@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.1638 2026/12/31 14:27:35 pho Exp $
+# $NetBSD: Makefile,v 1.1639 2027/01/01 05:23:54 pho Exp $
 #
 
 COMMENT=	Text processing utilities (does not include desktop publishing)
@@ -397,6 +397,7 @@ SUBDIR+=	hs-skylighting-format-context
 SUBDIR+=	hs-skylighting-format-latex
 SUBDIR+=	hs-skylighting-format-typst
 SUBDIR+=	hs-stache
+SUBDIR+=	hs-string-interpolate
 SUBDIR+=	hs-stringsearch
 SUBDIR+=	hs-tagsoup
 SUBDIR+=	hs-texmath
