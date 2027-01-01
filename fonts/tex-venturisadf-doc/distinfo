@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2024/10/22 22:27:12 markd Exp $
+$NetBSD: distinfo,v 1.6 2027/01/01 09:39:45 markd Exp $
 
-BLAKE2s (venturisadf.doc.r72484.tar.xz) = 5afeeab47c89fb73f298ee11e42c8f0596a71a33e83f3c91559272ee24d9f3ec
-SHA512 (venturisadf.doc.r72484.tar.xz) = c24e18612940e7e3e1a7d32ac0aa1ee3a2563ea3db85152adfb311870151017918e56da58f66712779e27fa32d78dab96e99ee108db0dca5cc56d3b98c2a288b
-Size (venturisadf.doc.r72484.tar.xz) = 7788852 bytes
+BLAKE2s (venturisadf.doc.r81011.tar.xz) = 183ac996935cdbcc0f3de353fd30e2b04cad7f6333a0e6a76dc794150fe3345a
+SHA512 (venturisadf.doc.r81011.tar.xz) = 395b6263290557c41a5b18b2fcd065d5081c511021b7ecb944f2ccbc8bd94552ab9386a9f2b2cd22c261477c08d19e46fab23a56cb470d01634a2830a90c1c4c
+Size (venturisadf.doc.r81011.tar.xz) = 7788852 bytes
