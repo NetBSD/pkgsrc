@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.30 2025/02/10 10:58:25 nonaka Exp $
+# $NetBSD: Makefile,v 1.31 2027/01/01 10:16:31 kim Exp $
 
-DISTNAME=	tig-2.5.12
+DISTNAME=	tig-2.6.1
 CATEGORIES=	devel scm
 MASTER_SITES=	${MASTER_SITE_GITHUB:=jonas/}
 GITHUB_RELEASE=	${DISTNAME}
@@ -23,6 +23,7 @@ EGDIR=		${PREFIX}/share/examples/${PKGBASE}
 GIT_CONFIG=	${PREFIX}/bin/git-config
 CONFIGURE_ENV+=	GIT_CONFIG=${GIT_CONFIG:Q}
 
+CONFIGURE_ARGS+=		--docdir=${PREFIX}/share/doc/${PKGBASE}
 CONFIGURE_ARGS+=		${CONFIGURE_ARGS.${ICONV_TYPE}-iconv}
 CONFIGURE_ARGS.gnu-iconv=	--with-libiconv=${BUILDLINK_PREFIX.iconv}
 
