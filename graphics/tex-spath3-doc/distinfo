@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2025/05/08 08:52:14 markd Exp $
+$NetBSD: distinfo,v 1.3 2027/01/01 03:27:07 markd Exp $
 
-BLAKE2s (spath3.doc.r71396.tar.xz) = 7202c32658e2fb1f433117ebb846a215e4e328b774593e4314e22b57d7dc1769
-SHA512 (spath3.doc.r71396.tar.xz) = a76d3f438c735379483f42d3cf60f8247caf9cd92821cb9b1d3c4e591ee90e194842cea591c9f9106162259912038b9035f4dae89d3de11fb21a24d806b0adf4
-Size (spath3.doc.r71396.tar.xz) = 1682276 bytes
+BLAKE2s (spath3.doc.r79231.tar.xz) = c3a97df16f9aee476f1dd8e1855c4fecd705eb030b5a7abf0b0d149ca9b51a01
+SHA512 (spath3.doc.r79231.tar.xz) = c0a08c6ae4089b3d48452758e8cb7a90715e92e22d197cb36a382480367b5d50d09a528ccf194d4d423729dcfb4b991d586e64d8b757864f13f241d2f93184c5
+Size (spath3.doc.r79231.tar.xz) = 1501668 bytes
