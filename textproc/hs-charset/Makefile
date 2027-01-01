@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.12 2026/11/13 14:39:49 pho Exp $
+# $NetBSD: Makefile,v 1.13 2027/01/01 04:24:36 pho Exp $
 
-DISTNAME=	charset-0.3.11
-PKGREVISION=	4
+DISTNAME=	charset-0.3.12
 CATEGORIES=	textproc
 
 MAINTAINER=	pkgsrc-users@NetBSD.org

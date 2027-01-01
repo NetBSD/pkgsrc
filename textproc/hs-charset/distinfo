@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.3 2025/01/31 13:45:47 pho Exp $
+$NetBSD: distinfo,v 1.4 2027/01/01 04:24:36 pho Exp $
 
-BLAKE2s (charset-0.3.11.tar.gz) = 5c366d0bc82f0cf13ec473673c009a56a5432864e48b7dd79ba6306ea34d4090
-SHA512 (charset-0.3.11.tar.gz) = 193b30ed21f0fd30fb229e76850f186c26c10b9c068aac57687d5f18706559c8e8d396c0cb0cfa8ab226ddf0128fef71b0f5ac485a1ce2f9e8ba0f8d7382d466
-Size (charset-0.3.11.tar.gz) = 13650 bytes
+BLAKE2s (charset-0.3.12.tar.gz) = c022a9849ecb816496ff53e8e8a91755782345f031b72108e8f183e8632901e2
+SHA512 (charset-0.3.12.tar.gz) = 5cc90a4f6e44bfc8da860b87a153d388deec001b7606d5ea1f2c2fa4dd78e33fb2393b9f53834a3a23071b6967f21726bee5bcb841b4e4b6a73f42b037e0c74f
+Size (charset-0.3.12.tar.gz) = 13687 bytes
