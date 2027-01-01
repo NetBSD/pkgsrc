@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.7 2021/10/26 11:15:05 nia Exp $
+$NetBSD: distinfo,v 1.8 2027/01/01 09:57:36 markd Exp $
 
-BLAKE2s (tex-vertbars-49429/vertbars.tar.xz) = ce7763ad73dba942edfc4814662bacf7785248d5adc45deb681903996487987f
-SHA512 (tex-vertbars-49429/vertbars.tar.xz) = 95bad5de003bf42af1e8f5ce7cd71e1730a070e19a52e2546f17db4ec5cf486db28f137c141250a3af092255c96675b015aabbfaf38e0067cfe4489283bc6227
-Size (tex-vertbars-49429/vertbars.tar.xz) = 1220 bytes
+BLAKE2s (vertbars.r81051.tar.xz) = cb9286a45eeeccbc1b71b424fc871fca4612e676bd7ac9b7436ba833e65a9b66
+SHA512 (vertbars.r81051.tar.xz) = b4b2d4c7cb3017d3a0632df84014332ed8b1b4fd6e8990a01361ebbfc808679e81c39c6222e5ba2aaef2bec6e303bfae4bf64d103937b7dace6b0208ef45d553
+Size (vertbars.r81051.tar.xz) = 1224 bytes

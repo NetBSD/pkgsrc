@@ -1,2 +1,3 @@
-This package is an extension to lineno, replacing that package's line
-numbers with bars to the left or right of the text.
+This package is an extension to lineno, replacing that
+package's line numbers with bars to the left or right of the
+text.

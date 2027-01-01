@@ -1,15 +1,15 @@
-# $NetBSD: Makefile,v 1.6 2019/12/06 20:23:41 markd Exp $
+# $NetBSD: Makefile,v 1.7 2027/01/01 09:57:36 markd Exp $
 
 DISTNAME=	vertbars
-PKGNAME=	tex-${DISTNAME}-1.0c
-TEXLIVE_REV=	49429
+PKGNAME=	tex-${DISTNAME}-1.0d
+TEXLIVE_REV=	81051
 
 MAINTAINER=	minskim@NetBSD.org
+HOMEPAGE=	https://ctan.org/pkg/vertbars
 COMMENT=	Mark vertical rules in margin of text
 LICENSE=	lppl-1.3c
 
 CONFLICTS+=	tex-ltxmisc<2009
 
-TEXLIVE_UNVERSIONED=	yes
 .include "../../print/texlive/package.mk"
 .include "../../mk/bsd.pkg.mk"
