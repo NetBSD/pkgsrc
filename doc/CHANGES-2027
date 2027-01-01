@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.16 2027/01/01 05:49:39 markd Exp $
+$NetBSD: CHANGES-2027,v 1.17 2027/01/01 06:39:16 pho Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -69,3 +69,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated graphics/tex-tzplot-doc to 2.2.1 [markd 2027-01-01]
 	Updated print/tex-unicode-data to 1.21 [markd 2027-01-01]
 	Updated print/tex-unicode-data-doc to 1.21 [markd 2027-01-01]
+	Updated devel/hs-pretty-simple to 4.1.4.0 [pho 2027-01-01]
