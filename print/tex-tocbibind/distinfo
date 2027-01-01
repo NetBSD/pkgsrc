@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2021/10/26 11:14:53 nia Exp $
+$NetBSD: distinfo,v 1.6 2027/01/01 05:07:00 markd Exp $
 
-BLAKE2s (tex-tocbibind-20085/tocbibind.tar.xz) = 2efdb570dbbe3a85b4ac7e118d1c33b05d967d5f50da4bd83c98c07354dc962d
-SHA512 (tex-tocbibind-20085/tocbibind.tar.xz) = 167190d4182c24263c4eafa01b5c7ba0b96350f4da7b6902fed2ae7ba1e8f3e71936ce492a16e528fa622f8500462fc9fff50df99fec21028d386ca6db2a6357
-Size (tex-tocbibind-20085/tocbibind.tar.xz) = 2900 bytes
+BLAKE2s (tocbibind.r81055.tar.xz) = 9e46cea8805f8e97021a20c500e655b9292591bb63be4ce6c624fe54070bfa20
+SHA512 (tocbibind.r81055.tar.xz) = a286b3524161621732d1fbb410b53d265af14df818c2696a3c046bf0d03cbb5a51a62539bd9853ac6023179deb122438613c51fe685449be693606240bdcb802
+Size (tocbibind.r81055.tar.xz) = 3248 bytes
