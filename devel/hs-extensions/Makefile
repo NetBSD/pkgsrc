@@ -1,29 +1,17 @@
-# $NetBSD: Makefile,v 1.7 2026/11/13 14:38:56 pho Exp $
+# $NetBSD: Makefile,v 1.8 2027/01/01 05:38:34 pho Exp $
 
-DISTNAME=	extensions-0.1.0.2
-PKGREVISION=	4
+DISTNAME=	extensions-0.1.1.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Parse Haskell Language Extensions
 LICENSE=	mpl-2.0
 
-HASKELL_UNRESTRICT_DEPENDENCIES+=	\
-	base	\
-	containers	\
-	filepath	\
-	ghc-boot-th	\
-	optparse-applicative
+CONFIGURE_ARGS+=	-f -executable
 
-OPTPARSE_APPLICATIVE_EXECUTABLES+=	\
-	extensions
-
-# lib:extensions
-# ... has no dependencies on pkgsrc packages aside from GHC
-
-# exe:extensions
-.include "../../devel/hs-colourista/buildlink3.mk"
-.include "../../devel/hs-optparse-applicative/application.mk"
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	base \
+	ghc-boot-th
 
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"

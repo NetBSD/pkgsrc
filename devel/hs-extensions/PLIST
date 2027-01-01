@@ -1,5 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2024/05/05 05:49:50 pho Exp $
-bin/extensions
+@comment $NetBSD: PLIST,v 1.2 2027/01/01 05:38:34 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Extensions.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Extensions.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Extensions.p_hi
