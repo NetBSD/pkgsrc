@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2025/01/31 10:49:17 pho Exp $
+$NetBSD: distinfo,v 1.6 2027/01/01 06:39:10 pho Exp $
 
-BLAKE2s (pretty-simple-4.1.3.0.tar.gz) = 728ebf29de9fb5f26efc909ece9188e3a59be34242032636bfcd86979aef83bd
-SHA512 (pretty-simple-4.1.3.0.tar.gz) = c65206791ea9ff0da4b04cb6db6ef14d57ec52c1506d6292307950c667dcec1b3298762ffd09b5b0925a3b77c7d6760229cda539236343844f7233ed7dee97a3
-Size (pretty-simple-4.1.3.0.tar.gz) = 40919 bytes
+BLAKE2s (pretty-simple-4.1.4.0.tar.gz) = 5255204a96f8c5f35e0c114afc34f162f6fb373db096185693468a75a90c0b5e
+SHA512 (pretty-simple-4.1.4.0.tar.gz) = 607d2ceb605b2f3dbe149bc486c741dd4358416db6326136a0c0e5b9257ddba6ad87fbc0e8a0cb44e1346c227b28b0ac2ff33d1326dc835fff44dffaa9e9957b
+Size (pretty-simple-4.1.4.0.tar.gz) = 40964 bytes
