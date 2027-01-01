@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.21 2027/01/01 09:08:08 kim Exp $
+$NetBSD: CHANGES-2027,v 1.22 2027/01/01 09:13:13 wiz Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -74,3 +74,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated devel/hs-slist to 0.3.0.0 [pho 2027-01-01]
 	Updated textproc/hs-clay to 0.16.1 [pho 2027-01-01]
 	Updated chat/znc to 1.10.3 [kim 2027-01-01]
+	Updated converters/p5-Cpanel-JSON-XS to 4.87 [wiz 2027-01-01]
