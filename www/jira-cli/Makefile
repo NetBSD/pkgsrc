@@ -1,8 +1,7 @@
-# $NetBSD: Makefile,v 1.70 2026/12/09 08:36:42 bsiegert Exp $
+# $NetBSD: Makefile,v 1.71 2027/01/01 05:12:44 fox Exp $
 
-DISTNAME=	jira-cli-1.7.0
+DISTNAME=	jira-cli-1.8.0
 MASTER_SITES=	${MASTER_SITE_GITHUB:=ankitpokhrel/}
-PKGREVISION=	19
 CATEGORIES=	www
 DIST_SUBDIR=	${PKGBASE}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
