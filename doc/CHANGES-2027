@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.9 2027/01/01 04:57:10 pho Exp $
+$NetBSD: CHANGES-2027,v 1.10 2027/01/01 05:13:06 fox Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -10,3 +10,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated devel/hs-tasty-golden to 2.3.6 [pho 2027-01-01]
 	Updated devel/hs-tasty-hunit to 0.10.3 [pho 2027-01-01]
 	Updated devel/hs-tasty-rerun to 1.1.20 [pho 2027-01-01]
+	Updated www/jira-cli to 1.8.0 [fox 2027-01-01]
