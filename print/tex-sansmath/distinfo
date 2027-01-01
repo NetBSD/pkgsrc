@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:33 nia Exp $
+$NetBSD: distinfo,v 1.5 2027/01/01 02:41:20 markd Exp $
 
-BLAKE2s (tex-sansmath-1.1/sansmath.tar.xz) = 87437ee485f769d1a4f2d91c0e23e3b8d576f3ce73f626c6a72211a01517577a
-SHA512 (tex-sansmath-1.1/sansmath.tar.xz) = d51710eb0867bcdaefaea9ea17ff41f4ffc44bbe3487342da227c1c3c3b367b6101dfcbe2b61b3649a904c9823c3920df003183bee8ec3b247e085cc86ad6b75
-Size (tex-sansmath-1.1/sansmath.tar.xz) = 3332 bytes
+BLAKE2s (sansmath.r79371.tar.xz) = eb568a72614f488b4c60ea4c98270e5cfbb1d80a244cf27488c52c51aad938cc
+SHA512 (sansmath.r79371.tar.xz) = 72a006524bcd171fa9aa0e5ba417cd3d48af8f41c1e5b8cc1c1b1094bd4e284bf1350006c44a19a7a89050743110edda86af66e7c51f6dd9d6ca8cc3acee858a
+Size (sansmath.r79371.tar.xz) = 3500 bytes
