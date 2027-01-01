@@ -1,4 +1,4 @@
-# $NetBSD: cargo-depends.mk,v 1.23 2026/12/29 09:21:04 pin Exp $
+# $NetBSD: cargo-depends.mk,v 1.24 2027/01/01 14:42:58 pin Exp $
 
 CARGO_CRATE_DEPENDS+=	ab_glyph_rasterizer-0.1.10
 CARGO_CRATE_DEPENDS+=	adler2-2.0.1
@@ -184,6 +184,7 @@ CARGO_CRATE_DEPENDS+=	potential_utf-0.1.6
 CARGO_CRATE_DEPENDS+=	proc-macro2-1.0.107
 CARGO_CRATE_DEPENDS+=	pulldown-cmark-0.13.6
 CARGO_CRATE_DEPENDS+=	pxfm-0.2.3
+CARGO_CRATE_DEPENDS+=	qrcode-0.15.0
 CARGO_CRATE_DEPENDS+=	quick-error-2.0.1
 CARGO_CRATE_DEPENDS+=	quick-xml-0.41.0
 CARGO_CRATE_DEPENDS+=	quote-1.0.47
@@ -260,8 +261,8 @@ CARGO_CRATE_DEPENDS+=	toml_parser-1.1.7+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	toml_writer-1.2.0+spec-1.1.0
 CARGO_CRATE_DEPENDS+=	tree_magic_mini-3.2.2
 CARGO_CRATE_DEPENDS+=	ttf-parser-0.25.1
-CARGO_CRATE_DEPENDS+=	tui-lipan-0.62.0
-CARGO_CRATE_DEPENDS+=	tui-lipan-macro-0.62.0
+CARGO_CRATE_DEPENDS+=	tui-lipan-0.64.1
+CARGO_CRATE_DEPENDS+=	tui-lipan-macro-0.64.1
 CARGO_CRATE_DEPENDS+=	typed-path-0.13.0
 CARGO_CRATE_DEPENDS+=	typenum-1.20.1
 CARGO_CRATE_DEPENDS+=	unicase-2.10.0

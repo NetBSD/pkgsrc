@@ -1,4 +1,4 @@
-$NetBSD: distinfo,v 1.23 2026/12/29 09:21:04 pin Exp $
+$NetBSD: distinfo,v 1.24 2027/01/01 14:42:58 pin Exp $
 
 BLAKE2s (ab_glyph_rasterizer-0.1.10.crate) = a5c07f176d74215e53c96810d503693202f075d5450a15172dab22fe76917f01
 SHA512 (ab_glyph_rasterizer-0.1.10.crate) = 1b541aea1d7220535c019fc6a2886b44eaf81698697a01f4f2abab39901a8d1c88e6e7c0c426916cbd0f539dade61f5edb5696a2c5df84434e2da6c79a5cc772
@@ -552,6 +552,9 @@ Size (pulldown-cmark-0.13.6.crate) = 157338 bytes
 BLAKE2s (pxfm-0.2.3.crate) = 40d294d764e95325a116725a0f7248137578996864dcf92c81e4f898553d8446
 SHA512 (pxfm-0.2.3.crate) = 5957f545b08b64de4463d624e3990ce08212454a468ac9f458e8bb2806a1bd30f51b1e026e894474de0598f30b51acd13c706c57fbe2c27603e2fcd991bc0e96
 Size (pxfm-0.2.3.crate) = 1002353 bytes
+BLAKE2s (qrcode-0.15.0.crate) = c12625ef75a994621ad94b32b357541f15db6ad1893f6bf982cc6d6fdff07bb5
+SHA512 (qrcode-0.15.0.crate) = e6f31ff5016388e019ce0c83083c4df333a0b0f3a30142c984963e92a393b906171690faecab62cae9832472ed3a7b65167f46e329b9b736f293443759511a6f
+Size (qrcode-0.15.0.crate) = 68214 bytes
 BLAKE2s (quick-error-2.0.1.crate) = b5baa20597127843f2ea703488925348d57077126e4c5741bf35bc415b1489b6
 SHA512 (quick-error-2.0.1.crate) = e028deb598466ae91663e5d090606be4f117662d0fa6e0c0b0043c7261f26787057e84e644cae72a45b1a0a7b1fb03fc9712faa3abee94b97ce2c8d25c365c32
 Size (quick-error-2.0.1.crate) = 14265 bytes
@@ -603,9 +606,9 @@ Size (ring-0.17.14.crate) = 1502610 bytes
 BLAKE2s (roxmltree-0.21.3.crate) = 185cce2e843acc95f1e819141e2c54faaa8a9b4ebc3ea5645999b40c218b5024
 SHA512 (roxmltree-0.21.3.crate) = 57b5c39f1a9ac2fd0ac75045b41102ecee7b8e02fea8f9f85f09c08ad21e08e26dfcb301469d1e3b6f4974aaa93855b3f46541386a2dff6c104b288fda2f7938
 Size (roxmltree-0.21.3.crate) = 60070 bytes
-BLAKE2s (rozi-0.5.2.tar.gz) = 752b853cc2bd62f1a9cc0317721e009b8cd84b22ef025b825023deca56a18424
-SHA512 (rozi-0.5.2.tar.gz) = ecd870b6336aae33a281fc1eef9f2351f93302c6a2696b5ff81b21c3d6c705b4e89cdb67c5fd30f8c1ec2f8a35f95d7cd70125699203d6134d5a2e9fa7697bdb
-Size (rozi-0.5.2.tar.gz) = 51058677 bytes
+BLAKE2s (rozi-0.6.1.tar.gz) = 2db2a3048ca8d58dc5a53cdeddde9dac31eca335d34765bbf690d8237b06a63c
+SHA512 (rozi-0.6.1.tar.gz) = 6ffc19f32dcf9f823553443a7bef9cabbd3ca793994b2ebd0cf59633e20e8ac0f72f4837aa36d98711643efa7c07683c592fd5f011122c3c985587c36de8de1a
+Size (rozi-0.6.1.tar.gz) = 50567829 bytes
 BLAKE2s (rustc-hash-2.1.5.crate) = 4deb8280c8715bc7fbd4431ad458335c1e0918ff4f7b22e5274bcbc3b7dcda7f
 SHA512 (rustc-hash-2.1.5.crate) = a81d2f805b8c49da0b28f61f974a8228603ff00e9a75660b2df8d95faee496e5282ae93e9f3a56ccf0a8fc13875bc5911adbed3d56191cd7c37c2a2a308527ba
 Size (rustc-hash-2.1.5.crate) = 16156 bytes
@@ -783,12 +786,12 @@ Size (tree_magic_mini-3.2.2.crate) = 16074 bytes
 BLAKE2s (ttf-parser-0.25.1.crate) = a9a17470e40b1a4cc727ce7af1f69c855ffd1033b163fa500275f178c511d0ae
 SHA512 (ttf-parser-0.25.1.crate) = 2483f485ade8a764a279173a3431d7fbfa7c14466c458e44a3a09d249781d200a6880f98f424b3dc1718ffde4988c8be4eb1ada7b255c7ae3b6639449a299c9c
 Size (ttf-parser-0.25.1.crate) = 201121 bytes
-BLAKE2s (tui-lipan-0.62.0.crate) = 1b9be27b9d3b9ea05ef6e6c05c4de238006c6f2b7145f8537df001f1f439c24e
-SHA512 (tui-lipan-0.62.0.crate) = de00fee69f97b5c5cac3dee78657fccbbcdb9f264faa11083443f2ef7beebcd29ef2771c5b1c061274b24fbd1ece2f10371a100d1e2f6bfdad66f5c66deba843
-Size (tui-lipan-0.62.0.crate) = 5663010 bytes
-BLAKE2s (tui-lipan-macro-0.62.0.crate) = c736595ff3da3d95984e5438e0bedc69b50cd967edec71e97c45258c3132a74c
-SHA512 (tui-lipan-macro-0.62.0.crate) = 9159edaca55420417182e63434aa38db5d40f07be9d51dbf8d207f1d0dba0212e67796f766058899218ff2c77a1a1997dcf69869c5ca96840d99fb7678b490e4
-Size (tui-lipan-macro-0.62.0.crate) = 24392 bytes
+BLAKE2s (tui-lipan-0.64.1.crate) = 21fac1a2220fcf0f9816b8e0acc4192af943fb8d1a77d88015e426e7db246a24
+SHA512 (tui-lipan-0.64.1.crate) = 7bc4e6f0da7d17d065e91abc08cbf8b70c6d17c56050b393827394f0a7190fd2b2a87288b2bbb1fd972b05e7116f2877f86c7d0e06ecc744b2d58a956dc92900
+Size (tui-lipan-0.64.1.crate) = 5908783 bytes
+BLAKE2s (tui-lipan-macro-0.64.1.crate) = 3f3a4332ca15788478980ecc9d964f87e8841aa199298e142a2d1083f710815e
+SHA512 (tui-lipan-macro-0.64.1.crate) = 33f27a5d4b2c7d7679ac1287762ac6d947bf1af335062c6d0ba104c40568f5b02d2e9306075dc7275ee1d30c73249593490d518459f3ab496eace78b41c4605b
+Size (tui-lipan-macro-0.64.1.crate) = 24417 bytes
 BLAKE2s (typed-path-0.13.0.crate) = 051942f9641eb3c5b1feb925ae4b9344f360fe90f80d9bcb617f33f4c22afebc
 SHA512 (typed-path-0.13.0.crate) = 5c5118625697e6727391659d06d2bec53fafad18a951529cc0ee558275c54e8b2453fb0ffb5005a1e2ede4c3a3f6ebe98cb8482952af7441ee13dd15147c1346
 Size (typed-path-0.13.0.crate) = 122136 bytes
