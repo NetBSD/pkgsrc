@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.43 2026/12/06 09:24:09 wiz Exp $
+# $NetBSD: Makefile,v 1.44 2027/01/01 09:25:30 wiz Exp $
 
-PKGNAME=	mozilla-rootcerts-openssl-2.28
+PKGNAME=	mozilla-rootcerts-openssl-2.29
 CATEGORIES=	security
 MASTER_SITES=	# empty
 DISTFILES=	# empty
@@ -14,7 +14,7 @@ USE_TOOLS+=	openssl
 WRKSRC=		${WRKDIR}
 BUILD_DIRS=	# empty
 
-TOOL_DEPENDS+=	mozilla-rootcerts>=1.1.20261116:../../security/mozilla-rootcerts
+TOOL_DEPENDS+=	mozilla-rootcerts>=1.1.20261219:../../security/mozilla-rootcerts
 SCRIPT=		${LOCALBASE}/sbin/mozilla-rootcerts
 
 CHECK_BUILTIN.openssl=	yes
