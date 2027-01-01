@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.12 2023/06/11 07:41:55 markd Exp $
+$NetBSD: distinfo,v 1.13 2027/01/01 02:21:58 markd Exp $
 
-BLAKE2s (repere.doc.r66998.tar.xz) = 9c3a5c3df6d246c9e98bea7837509a58554c70b3f6636dc29021cb6685cb70f4
-SHA512 (repere.doc.r66998.tar.xz) = c16864711c87f2632cfa56ba06968ed967874ca25139360476f6fa2bb7bd89b900ff8a98c4514b4664e5d623c9d29437e375284bfd0073b2cdda0eae13e896ca
-Size (repere.doc.r66998.tar.xz) = 703336 bytes
+BLAKE2s (repere.doc.r79906.tar.xz) = 7abc67fb4db0c67b8d7ca4c61bb05054c745439af661bb73d7cb58ed58dcda56
+SHA512 (repere.doc.r79906.tar.xz) = 4d0338ec9b1820eafd0bf23b2e32597ceee2f3740ccf2974ca14132c85363847d8c44560135f3eaa3b6cf7a8f9ab1a8c3b2177cc10929537c0d34698f3d27a9c
+Size (repere.doc.r79906.tar.xz) = 727584 bytes
