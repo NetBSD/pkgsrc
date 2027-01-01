@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.9 2026/02/24 14:47:18 triaxx Exp $
+@comment $NetBSD: PLIST,v 1.10 2027/01/01 09:07:41 kim Exp $
 bin/znc
 bin/znc-buildmod
 include/znc/Buffer.h
@@ -145,8 +145,8 @@ share/znc/webskins/_default_/pub/External.png
 share/znc/webskins/_default_/pub/_default_.css
 share/znc/webskins/_default_/pub/favicon.ico
 share/znc/webskins/_default_/pub/global.css
-share/znc/webskins/_default_/pub/jquery-1.11.2.js
-share/znc/webskins/_default_/pub/jquery-1.11.2.min.js
+share/znc/webskins/_default_/pub/jquery-3.5.1.js
+share/znc/webskins/_default_/pub/jquery-3.5.1.min.js
 share/znc/webskins/_default_/pub/jquery-ui-sortable.1.11.4.css
 share/znc/webskins/_default_/pub/jquery-ui-sortable.1.11.4.js
 share/znc/webskins/_default_/pub/jquery-ui-sortable.1.11.4.min.css
