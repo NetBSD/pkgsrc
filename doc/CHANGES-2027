@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.25 2027/01/01 10:16:42 kim Exp $
+$NetBSD: CHANGES-2027,v 1.26 2027/01/01 10:32:08 markd Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -78,3 +78,15 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated security/mozilla-rootcerts to 1.1.20261219 [wiz 2027-01-01]
 	Updated security/mozilla-rootcerts-openssl to 2.29 [wiz 2027-01-01]
 	Updated devel/tig to 2.6.1 [kim 2027-01-01]
+	Updated fonts/tex-venturisadf to 2.0.81011 [markd 2027-01-01]
+	Updated fonts/tex-venturisadf-doc to 2.0.81011 [markd 2027-01-01]
+	Updated print/tex-verbdef to 0.2c [markd 2027-01-01]
+	Updated print/tex-verbdef-doc to 0.2c [markd 2027-01-01]
+	Updated print/tex-verse to 2.6 [markd 2027-01-01]
+	Updated print/tex-verse-doc to 2.6 [markd 2027-01-01]
+	Updated print/tex-vertbars to 1.0d [markd 2027-01-01]
+	Added fonts/tex-yinshui version 0.150 [markd 2027-01-01]
+	Updated print/tex-xecjk to 3.11.0 [markd 2027-01-01]
+	Updated print/tex-xecjk-doc to 3.11.0 [markd 2027-01-01]
+	Removed fonts/tex-fandol [markd 2027-01-01]
+	Removed fonts/tex-fandol-doc [markd 2027-01-01]
