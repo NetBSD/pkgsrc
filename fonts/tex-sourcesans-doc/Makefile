@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.1 2026/03/26 10:11:59 markd Exp $
+# $NetBSD: Makefile,v 1.2 2027/01/01 03:20:03 markd Exp $
 
 DISTNAME=	sourcesans.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-3.0
-TEXLIVE_REV=	78246
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.2
+TEXLIVE_REV=	80972
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/sourcesans
