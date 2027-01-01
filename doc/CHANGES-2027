@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.17 2027/01/01 06:39:16 pho Exp $
+$NetBSD: CHANGES-2027,v 1.18 2027/01/01 06:40:40 pho Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -70,3 +70,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated print/tex-unicode-data to 1.21 [markd 2027-01-01]
 	Updated print/tex-unicode-data-doc to 1.21 [markd 2027-01-01]
 	Updated devel/hs-pretty-simple to 4.1.4.0 [pho 2027-01-01]
+	Updated devel/hs-relude to 1.2.2.2 [pho 2027-01-01]
