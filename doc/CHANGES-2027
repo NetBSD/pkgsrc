@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.29 2027/01/01 12:11:25 drixter Exp $
+$NetBSD: CHANGES-2027,v 1.30 2027/01/01 12:36:50 tron Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -93,3 +93,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated net/siproxd to 0.8.4 [schwarz 2027-01-01]
 	Updated sysutils/pflogsumm to 1.3.0 [kim 2027-01-01]
 	Updated net/gobgp to 4.13.0 [drixter 2027-01-01]
+	Updated mail/mutt to 2.5.1 [tron 2027-01-01]
