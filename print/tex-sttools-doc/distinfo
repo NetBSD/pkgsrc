@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/03/31 09:37:26 markd Exp $
+$NetBSD: distinfo,v 1.15 2027/01/01 09:28:30 markd Exp $
 
-BLAKE2s (sttools.doc.r77682.tar.xz) = 8f5bd91f727271028ef5ddf327218d3f71fb9a382590d5ace13bb1eb4a3db7e4
-SHA512 (sttools.doc.r77682.tar.xz) = f50ca8a6022ee2344eaecc8c266bd126b8ddbc2516790ec3679d367d6ef539c496cb299d050c6af4b62d91224849caaffd57ba328f812763a349b597e0e28ae0
-Size (sttools.doc.r77682.tar.xz) = 554436 bytes
+BLAKE2s (sttools.doc.r81204.tar.xz) = eb7b1bf477127ff735fcd09ae8250248bed69959209c6190ae0fc4e521b3587b
+SHA512 (sttools.doc.r81204.tar.xz) = b1abc60aa024a882bed86554e93762b2233a99a442a2c9fbf806dfd71c1efa604f83c3ce62cb1e39d21a8bbce2bfca0228447b2f2333cce28acdcf756dc3e86b
+Size (sttools.doc.r81204.tar.xz) = 538064 bytes
