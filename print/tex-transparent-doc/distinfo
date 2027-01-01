@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/03/31 19:50:09 markd Exp $
+$NetBSD: distinfo,v 1.6 2027/01/01 05:35:57 markd Exp $
 
-BLAKE2s (transparent.doc.r77682.tar.xz) = 1fd98a3d40be0a18798149a1cdfceda26c7cfb4d9731f3d5f9f36250441e3c2c
-SHA512 (transparent.doc.r77682.tar.xz) = 02d9c1cb6ed05c943c9888636228d3e25a920075d2c48fae0da8570f6a80a8e7f52daa1e592155b97e856dee660b6011b9f749ae9a8abb619868b06cd43f92af
-Size (transparent.doc.r77682.tar.xz) = 274492 bytes
+BLAKE2s (transparent.doc.r81234.tar.xz) = 46c2247cb712217c222ac8249ec432596d165c3bc5e0c5a498dcd3700ef35c0c
+SHA512 (transparent.doc.r81234.tar.xz) = c89abe6c4ea7336c467999add53618e0327dddfc63dd888e94f197217dfd7752794574378002928ff4976ff1a0c9bfe404ad855c21ac9a6e63499dd7c114faf2
+Size (transparent.doc.r81234.tar.xz) = 182600 bytes

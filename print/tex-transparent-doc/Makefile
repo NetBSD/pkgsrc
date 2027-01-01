@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.3 2026/03/31 19:50:09 markd Exp $
+# $NetBSD: Makefile,v 1.4 2027/01/01 05:35:57 markd Exp $
 
 DISTNAME=	transparent.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-1.6
-TEXLIVE_REV=	77682
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.7
+TEXLIVE_REV=	81234
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/transparent
