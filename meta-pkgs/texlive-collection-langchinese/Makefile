@@ -1,10 +1,10 @@
-# $NetBSD: Makefile,v 1.29 2026/12/17 22:18:57 markd Exp $
+# $NetBSD: Makefile,v 1.30 2027/01/01 10:26:40 markd Exp $
 
 DISTNAME=	collection-langchinese
-PKGNAME=	texlive-${DISTNAME}-2026pre3
+PKGNAME=	texlive-${DISTNAME}-2026pre4
 CATEGORIES=	meta-pkgs
 MASTER_SITES=	# empty
-TEXLIVE_REV=	81295
+TEXLIVE_REV=	81632
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://www.tug.org/texlive/
@@ -19,7 +19,6 @@ DEPENDS+=	tex-arphic-ttf-[0-9]*:../../fonts/tex-arphic-ttf
 # asymptote-manual-zh-cn is documentation only
 DEPENDS+=	tex-cmsd-[0-9]*:../../fonts/tex-cmsd
 # depend exam-zh
-DEPENDS+=	tex-fandol-[0-9]*:../../fonts/tex-fandol
 DEPENDS+=	tex-fandol-braille-[0-9]*:../../fonts/tex-fandol-braille
 # depend fduthesis
 # depend gbt9704
@@ -45,6 +44,7 @@ DEPENDS+=	tex-sjtutex-[0-9]*:../../print/tex-sjtutex
 # depend xjyutping
 DEPENDS+=	tex-xpinyin-[0-9]*:../../print/tex-xpinyin
 # depend xtuthesis
+DEPENDS+=	tex-yinshui-[0-9]*:../../fonts/tex-yinshui
 # depend zhlineskip
 # depend zhlipsum
 DEPENDS+=	tex-zhmetrics-[0-9]*:../../fonts/tex-zhmetrics
