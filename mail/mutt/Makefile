@@ -1,6 +1,6 @@
-# $NetBSD: Makefile,v 1.304 2026/12/20 13:19:58 tron Exp $
+# $NetBSD: Makefile,v 1.305 2027/01/01 12:36:34 tron Exp $
 
-DISTNAME=		mutt-2.5.0
+DISTNAME=		mutt-2.5.1
 CATEGORIES=		mail
 MASTER_SITES=		http://ftp.mutt.org/pub/mutt/
 
