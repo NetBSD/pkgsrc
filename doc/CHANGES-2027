@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.31 2027/01/01 13:45:20 kim Exp $
+$NetBSD: CHANGES-2027,v 1.32 2027/01/01 14:30:13 tron Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -95,3 +95,5 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated net/gobgp to 4.13.0 [drixter 2027-01-01]
 	Updated mail/mutt to 2.5.1 [tron 2027-01-01]
 	Updated net/proftpd to 1.3.9g [kim 2027-01-01]
+	Updated print/tex-latex to 20261231 [tron 2027-01-01]
+	Updated print/tex-latex-doc to 20261231 [tron 2027-01-01]
