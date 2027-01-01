@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/03/31 10:52:45 markd Exp $
+$NetBSD: distinfo,v 1.3 2027/01/01 04:29:35 markd Exp $
 
-BLAKE2s (tikzfill.doc.r78515.tar.xz) = eeea4e480610a81a79b372b487671a3405eb41c684138b9b64170c7fcb77766b
-SHA512 (tikzfill.doc.r78515.tar.xz) = 3994b86e7b22bc70ce58f078e0f0453e25517dd0257c0276990e80f230e3ef58476454e6c712cb667554abcb02d6bddca8007ab8d8a26b8f10321356aed15e99
-Size (tikzfill.doc.r78515.tar.xz) = 890372 bytes
+BLAKE2s (tikzfill.doc.r78793.tar.xz) = d23580f0f3918bb59508c3a0b139b67cd027fc8e23c66ae76f584acddd461ea5
+SHA512 (tikzfill.doc.r78793.tar.xz) = 571410c38179f28fdc5a40b921dee7d71d7c7aa1eed4ced58c60731bae606fcd6ebe19e5eea7217553ae0c11b86a1223b84620d7704a88a5796ad30aee09cb86
+Size (tikzfill.doc.r78793.tar.xz) = 1036020 bytes
