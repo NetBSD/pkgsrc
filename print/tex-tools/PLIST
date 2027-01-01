@@ -1,9 +1,10 @@
-@comment $NetBSD: PLIST,v 1.10 2026/03/31 19:46:52 markd Exp $
+@comment $NetBSD: PLIST,v 1.11 2027/01/01 05:24:50 markd Exp $
 share/texmf-dist/tex/latex/tools/.tex
 share/texmf-dist/tex/latex/tools/afterpage.sty
 share/texmf-dist/tex/latex/tools/array-2016-10-06.sty
 share/texmf-dist/tex/latex/tools/array-2020-02-10.sty
 share/texmf-dist/tex/latex/tools/array-2023-11-01.sty
+share/texmf-dist/tex/latex/tools/array-2024-06-01.sty
 share/texmf-dist/tex/latex/tools/array.sty
 share/texmf-dist/tex/latex/tools/bm.sty
 share/texmf-dist/tex/latex/tools/calc.sty
@@ -43,6 +44,7 @@ share/texmf-dist/tex/latex/tools/thmb.sty
 share/texmf-dist/tex/latex/tools/thp.sty
 share/texmf-dist/tex/latex/tools/trace.sty
 share/texmf-dist/tex/latex/tools/varioref-2016-02-16.sty
+share/texmf-dist/tex/latex/tools/varioref-2019-10-01.sty
 share/texmf-dist/tex/latex/tools/varioref.sty
 share/texmf-dist/tex/latex/tools/verbatim.sty
 share/texmf-dist/tex/latex/tools/verbtest.tex

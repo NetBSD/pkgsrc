@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.24 2026/03/31 19:46:52 markd Exp $
+# $NetBSD: Makefile,v 1.25 2027/01/01 05:24:50 markd Exp $
 
 DISTNAME=	tools.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-20251101
-TEXLIVE_REV=	76708
+PKGNAME=	tex-${DISTNAME:S/./-/}-20261101
+TEXLIVE_REV=	80868
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/latex-tools
