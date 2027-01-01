@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:14:42 nia Exp $
+$NetBSD: distinfo,v 1.5 2027/01/01 03:32:33 markd Exp $
 
-BLAKE2s (tex-stdclsdv-15878/stdclsdv.doc.tar.xz) = e1984c44f3c384c245d36025e74782c2afc1302c6cffc04097909892ad8f18c5
-SHA512 (tex-stdclsdv-15878/stdclsdv.doc.tar.xz) = 583376fd25c06c7c1e4d0fa60d6f2690b2f8807e8e6cfaf277b7c2e5bc0d5cabc5e674b4488a8fbad58de4323447cd9e1d3154a3f0d86b3e326be67447bc8199
-Size (tex-stdclsdv-15878/stdclsdv.doc.tar.xz) = 127964 bytes
+BLAKE2s (stdclsdv.doc.r81057.tar.xz) = 257698fbb1e0949c7608e00648ec401b72d30d1170711bf33eb535f24eaf5b6c
+SHA512 (stdclsdv.doc.r81057.tar.xz) = ea37c37e1cc68cee8333f29b4e1513f6ba9e76e887e2ee2d453b06dc8766e3f205d63a7ff6a88d9f25fbf2502210187a9d84bb72f22774a421742aacee7bf770
+Size (stdclsdv.doc.r81057.tar.xz) = 177992 bytes
