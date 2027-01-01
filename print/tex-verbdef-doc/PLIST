@@ -1,3 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1.1.1 2010/04/29 22:57:16 minskim Exp $
+@comment $NetBSD: PLIST,v 1.2 2027/01/01 09:46:31 markd Exp $
+share/texmf-dist/doc/latex/verbdef/README.md
 share/texmf-dist/doc/latex/verbdef/verbdef.pdf
 share/texmf-dist/doc/latex/verbdef/verbdef.tex

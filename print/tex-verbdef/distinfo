@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2021/10/26 11:15:04 nia Exp $
+$NetBSD: distinfo,v 1.5 2027/01/01 09:46:31 markd Exp $
 
-BLAKE2s (tex-verbdef-0.2/verbdef.tar.xz) = 11d5bd284927afa8cfdb3e1e248c1d142c70448b28a0ce519b3b8f5a5249a059
-SHA512 (tex-verbdef-0.2/verbdef.tar.xz) = dc2623129464ab5d5754e148341e2d7150ad4dc84530fdd0deb6953d5c2232a566c5af1259ab65d4551e73511f1ce52092b1ac8e58a0d0df4d76c782bb8d6a38
-Size (tex-verbdef-0.2/verbdef.tar.xz) = 1620 bytes
+BLAKE2s (verbdef.r81520.tar.xz) = b38bbb3aa1fa3e07a40d12ffae97fa686ca73b2fc9e27164be8259a218e6939f
+SHA512 (verbdef.r81520.tar.xz) = bd99ec7cefab9e5d66e85271404f63285cb53170bed593ac4cf244698e88c39f6462544c7aa669d93a3ef17282838175faff56782f40e5459e5a374481ee4959
+Size (verbdef.r81520.tar.xz) = 1996 bytes
