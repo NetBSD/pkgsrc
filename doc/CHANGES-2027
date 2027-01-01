@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.19 2027/01/01 06:48:11 pho Exp $
+$NetBSD: CHANGES-2027,v 1.20 2027/01/01 06:54:14 pho Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -72,3 +72,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated devel/hs-pretty-simple to 4.1.4.0 [pho 2027-01-01]
 	Updated devel/hs-relude to 1.2.2.2 [pho 2027-01-01]
 	Updated devel/hs-slist to 0.3.0.0 [pho 2027-01-01]
+	Updated textproc/hs-clay to 0.16.1 [pho 2027-01-01]
