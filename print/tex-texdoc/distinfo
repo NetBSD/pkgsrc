@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.18 2025/05/10 23:42:32 markd Exp $
+$NetBSD: distinfo,v 1.19 2027/01/01 04:23:03 markd Exp $
 
-BLAKE2s (texdoc.r73876.tar.xz) = 40eedfd6e6814d37a9af56525aec5a70fc2070da53ba6e31e456caf64a5be8a8
-SHA512 (texdoc.r73876.tar.xz) = ef9d9193307568c5a6a8c023a22245debbb9ecc8ed055d13a4e11a55be43596a7ad9f359df66c59f8e3c63a35ea53c58a10de7cf99322fbda7be47d83787492c
-Size (texdoc.r73876.tar.xz) = 31020 bytes
+BLAKE2s (texdoc.r79716.tar.xz) = 87094a7c210d84c34a85fac17525b3ac9543c1bf0da773d58a0071253fa6de44
+SHA512 (texdoc.r79716.tar.xz) = 35fabef726f7cb283c890e41dec82b81b1cc97d47f58569f1b6f5fcbb6ca0f7325320302934f3bbc7a59e4720366013129424c73aa51882a43657ebfa2614463
+Size (texdoc.r79716.tar.xz) = 31124 bytes

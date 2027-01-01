@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.22 2025/05/10 23:42:32 markd Exp $
+# $NetBSD: Makefile,v 1.23 2027/01/01 04:23:03 markd Exp $
 
 DISTNAME=	texdoc
-PKGNAME=	tex-${DISTNAME}-4.1.1
-TEXLIVE_REV=	73876
+PKGNAME=	tex-${DISTNAME}-4.1.2
+TEXLIVE_REV=	79716
 
 MAINTAINER=	minskim@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/texdoc
