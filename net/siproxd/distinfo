@@ -1,11 +1,10 @@
-$NetBSD: distinfo,v 1.5 2026/06/16 09:43:38 martin Exp $
+$NetBSD: distinfo,v 1.6 2027/01/01 10:39:02 schwarz Exp $
 
-BLAKE2s (siproxd-0.8.3.tar.gz) = d940018866e98ac9c95384f70a21b4a114bb6186c20153b621915da7aeef5d1e
-SHA512 (siproxd-0.8.3.tar.gz) = 355eaf0c19cbb44576f4d8485551232b530c14134e610d87c454de113266f739bcc8be4ed7f9ed81deb901bd576ea9845e749f4ea251a1a6773fa40476e557a4
-Size (siproxd-0.8.3.tar.gz) = 602331 bytes
-SHA1 (patch-acinclude.m4) = a44e7e6d920eda1a45c8114fd7460be2271bee2e
-SHA1 (patch-configure) = 36b3385426c4a1d262e27e37d2904c7cde1fa07e
-SHA1 (patch-doc_Makefile.in) = 5cbd0460e12609f0551959e266ce4b9ca37c7559
-SHA1 (patch-doc_siproxd.conf.example) = 74be8af2124ec65e8f125ee81dedf666fd032088
-SHA1 (patch-src_plugins.h) = 678f5c87e8695137c3f9290f55b3070d5262e247
-SHA1 (patch-src_rtpproxy.h) = 4189e1fa35e878ba836eb860a7143515f51aa5c1
+BLAKE2s (siproxd-0.8.4.tar.gz) = 1731e36615b0b9f2672f9a9331dde960c849eb6d4f0639962efa5e0671034ce3
+SHA512 (siproxd-0.8.4.tar.gz) = a37efd22dc054f46b0f8e47eb6e1b8785ec0e26e93d0e2b281dc57d54b5d29a6b2ae6532511691213eeb67c78acd5e148250128bb83c3b4c3c7954fd21a3f632
+Size (siproxd-0.8.4.tar.gz) = 630814 bytes
+SHA1 (patch-doc_Makefile.in) = d0e137cdbd667219870585d6fbe044fa52f783cb
+SHA1 (patch-doc_siproxd.conf.example) = ef561dd1ee28ff9fa1be9c3dfb376e5171655ba9
+SHA1 (patch-src_auth.c) = 7e26e6f7576a26553900a35c55d70bdb9733e0ae
+SHA1 (patch-src_plugins.h) = c72856f17d1d9d80168dd4e95c144d8c12c3403c
+SHA1 (patch-src_rtpproxy.h) = 3a6ce24b16de71d4c20ef1af1224203c1d12919f

@@ -1,10 +1,10 @@
-$NetBSD: patch-doc_Makefile.in,v 1.1 2018/11/14 15:25:28 hauke Exp $
+$NetBSD: patch-doc_Makefile.in,v 1.2 2027/01/01 10:39:02 schwarz Exp $
 
 DESTDIR support for configuration files
 
---- doc/Makefile.in.orig	2012-04-06 22:58:58.000000000 +0200
-+++ doc/Makefile.in	2012-04-06 22:59:04.000000000 +0200
-@@ -547,10 +547,10 @@
+--- doc/Makefile.in.orig	2026-05-01 15:21:55.000000000 +0200
++++ doc/Makefile.in	2026-12-31 18:14:07.000000000 +0100
+@@ -704,10 +704,10 @@
  # install local data
  #
  install-data-local:

@@ -1,9 +1,9 @@
-$NetBSD: patch-doc_siproxd.conf.example,v 1.1 2018/11/14 15:25:28 hauke Exp $
+$NetBSD: patch-doc_siproxd.conf.example,v 1.2 2027/01/01 10:39:02 schwarz Exp $
 
-Substitute path and user information.
+Substitute path and user information
 
---- doc/siproxd.conf.example.orig	2016-03-25 18:44:51.000000000 +0000
-+++ doc/siproxd.conf.example
+--- doc/siproxd.conf.example.orig	2024-12-09 06:56:10.000000000 +0100
++++ doc/siproxd.conf.example	2026-12-31 18:19:00.000000000 +0100
 @@ -1,5 +1,5 @@
  #
 -# /etc/siproxd.conf - siproxd configuration file
@@ -11,7 +11,7 @@ Substitute path and user information.
  #
  # !! This is a sample file, adapt it to your needs before using it !!
  #
-@@ -78,8 +78,8 @@ silence_log = 1
+@@ -78,8 +78,8 @@
  # Secure Enviroment settings:
  #   user:	uid/gid to switch to after startup
  #   chrootjail:	path to chroot to (chroot jail)
@@ -22,7 +22,7 @@ Substitute path and user information.
  
  ######################################################################
  # Memory settings
-@@ -100,7 +100,7 @@ user = nobody
+@@ -100,7 +100,7 @@
  #   the specified directory path does exist!
  #   Note: If running in chroot jail, this path starts relative
  #         to the jail.
@@ -31,7 +31,7 @@ Substitute path and user information.
  
  ######################################################################
  # Automatically save current registrations every 'n' seconds
-@@ -113,7 +113,7 @@ autosave_registrations = 300
+@@ -113,7 +113,7 @@
  #   This file holds the PID of the main thread of siproxd.
  #   Note: If running in chroot jail, this path starts relative
  #         to the jail.
@@ -40,7 +40,7 @@ Substitute path and user information.
  
  ######################################################################
  # global switch to control the RTP proxy behaviour
-@@ -213,7 +213,7 @@ tcp_keepalive = 20
+@@ -213,7 +213,7 @@
  #
  # OR use individual per user passwords stored in a file
  #
@@ -49,7 +49,7 @@ Substitute path and user information.
  #
  # 'proxy_auth_pwfile' has precedence over 'proxy_auth_passwd'
  
-@@ -323,7 +323,7 @@ debug_port = 0
+@@ -327,7 +327,7 @@
  # the processing order is given by the load order.
  #
  # plugin_dir: MUST be terminated with '/'

@@ -1,11 +1,11 @@
-$NetBSD: patch-src_plugins.h,v 1.1 2018/11/14 15:25:28 hauke Exp $
+$NetBSD: patch-src_plugins.h,v 1.2 2027/01/01 10:39:02 schwarz Exp $
 
 using libtool 2.x
 http://sources.gentoo.org/cgi-bin/viewvc.cgi/gentoo-x86/net-misc/siproxd/files/siproxd-libtool-2.4.patch?view=markup
 
---- src/plugins.h.orig	2015-10-15 15:29:20.000000000 +0200
-+++ src/plugins.h	2017-04-03 22:25:39.000000000 +0200
-@@ -41,6 +41,12 @@
+--- src/plugins.h.orig	2020-09-06 14:13:48.000000000 +0200
++++ src/plugins.h	2026-12-31 18:21:42.000000000 +0100
+@@ -35,6 +35,12 @@
  
  /* Plugins must return STS_SUCCESS / SUCCESS_FAILURE */
  
