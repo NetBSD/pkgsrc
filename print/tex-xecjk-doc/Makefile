@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2022/09/01 11:17:22 markd Exp $
+# $NetBSD: Makefile,v 1.3 2027/01/01 10:23:34 markd Exp $
 
 DISTNAME=	xecjk.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-3.9.1
-TEXLIVE_REV=	64059
+PKGNAME=	tex-${DISTNAME:S/./-/}-3.11.0
+TEXLIVE_REV=	81597
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/xecjk

@@ -1,4 +1,6 @@
-A LaTeX package for typesetting CJK documents in the way users
-have become used to, in the CJK package. The package requires a
-current version of xtemplate (and hence of the current LaTeX3
-development environment).
+xeCJK is a package for typesetting documents in Chinese,
+Japanese or Korean with XeLaTeX. It provides CJK-specific
+automatic glue between CJK and non-CJK characters, full control
+over CJK punctuation compression, separate font families for
+CJK and Latin scripts, and a number of fine-grained typographic
+refinements for the CJK script.

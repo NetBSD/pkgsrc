@@ -1,9 +1,12 @@
-@comment $NetBSD: PLIST,v 1.1 2022/04/16 01:47:13 markd Exp $
+@comment $NetBSD: PLIST,v 1.2 2027/01/01 10:23:34 markd Exp $
+share/texmf-dist/doc/xelatex/xecjk/CHANGELOG.md
+share/texmf-dist/doc/xelatex/xecjk/DEPENDS.txt
 share/texmf-dist/doc/xelatex/xecjk/README.md
 share/texmf-dist/doc/xelatex/xecjk/example/xeCJK-example-CJKecglue.tex
 share/texmf-dist/doc/xelatex/xecjk/example/xeCJK-example-CJKfntef.tex
 share/texmf-dist/doc/xelatex/xecjk/example/xeCJK-example-CM.tex
 share/texmf-dist/doc/xelatex/xecjk/example/xeCJK-example-autofake.tex
+share/texmf-dist/doc/xelatex/xecjk/example/xeCJK-example-boundary-register.tex
 share/texmf-dist/doc/xelatex/xecjk/example/xeCJK-example-checksingle.tex
 share/texmf-dist/doc/xelatex/xecjk/example/xeCJK-example-fallback.tex
 share/texmf-dist/doc/xelatex/xecjk/example/xeCJK-example-listings.tex

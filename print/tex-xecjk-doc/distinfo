@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2022/09/01 11:17:22 markd Exp $
+$NetBSD: distinfo,v 1.3 2027/01/01 10:23:35 markd Exp $
 
-BLAKE2s (xecjk.doc.r64059.tar.xz) = 963cfc88b96782d6166197ce195a07b96fedb9458cef22cddadace0fc7a16091
-SHA512 (xecjk.doc.r64059.tar.xz) = b2dd0caf3317d708cc001b5aba57979f86eaa20d9d38d360650b45fbb683603e2075658a0c0a9c0631c81ea06ecac27694c45df47f053d9e7440901d66280295
-Size (xecjk.doc.r64059.tar.xz) = 1622808 bytes
+BLAKE2s (xecjk.doc.r81597.tar.xz) = 74b6ac77299bf66a6ed06ec2746ed96771660af407b89a8047983580e7a2a610
+SHA512 (xecjk.doc.r81597.tar.xz) = cc86cdbf02561d00daaff709493a2464541975b39f57bccee2014cd8dee146119dda1416cab57b89a8e2f935ca389cb8ab66af703089c93da09b0ebf5f287499
+Size (xecjk.doc.r81597.tar.xz) = 1882644 bytes
