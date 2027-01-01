@@ -1,0 +1,5 @@
+$NetBSD: distinfo,v 1.1 2027/01/01 05:23:31 pho Exp $
+
+BLAKE2s (string-interpolate-1.0.0.0.tar.gz) = fbbb22fcf25c3dbbd8719cd98156cc35b7e773258beb2ff2c7f2109c30def27c
+SHA512 (string-interpolate-1.0.0.0.tar.gz) = 66343ef9f68506716c2ebf4e672c8e7cb037f84cc80f91e73d516efa6506dd95bdf4885e933572a611292b627ca199c24f3b4a678fe59489501c796aa2069f74
+Size (string-interpolate-1.0.0.0.tar.gz) = 23259 bytes

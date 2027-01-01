@@ -1,0 +1,5 @@
+Unicode-aware string interpolation that handles all textual types.
+
+See the README at
+https://gitlab.com/williamyaoh/string-interpolate/blob/master/README.md for
+more info.
