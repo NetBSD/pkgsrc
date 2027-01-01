@@ -1,7 +1,6 @@
-# $NetBSD: Makefile,v 1.5 2026/11/13 14:39:20 pho Exp $
+# $NetBSD: Makefile,v 1.6 2027/01/01 04:51:40 pho Exp $
 
-DISTNAME=	tasty-golden-2.3.5
-PKGREVISION=	4
+DISTNAME=	tasty-golden-2.3.6
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
@@ -12,7 +11,5 @@ LICENSE=	mit
 .include "../../sysutils/hs-typed-process/buildlink3.mk"
 .include "../../devel/hs-optparse-applicative/buildlink3.mk"
 .include "../../sysutils/hs-temporary/buildlink3.mk"
-.include "../../devel/hs-tagged/buildlink3.mk"
-.include "../../devel/hs-async/buildlink3.mk"
 .include "../../mk/haskell.mk"
 .include "../../mk/bsd.pkg.mk"

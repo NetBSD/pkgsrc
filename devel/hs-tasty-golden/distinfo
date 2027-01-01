@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2025/01/31 14:39:28 pho Exp $
+$NetBSD: distinfo,v 1.2 2027/01/01 04:51:40 pho Exp $
 
-BLAKE2s (tasty-golden-2.3.5.tar.gz) = b69a3ef09babcb37bc07e70016f28aafd16a8b73fecb8a935ed8fb6f28ce698c
-SHA512 (tasty-golden-2.3.5.tar.gz) = e98935654b0df84a5bbfe36d772c0895b4bb50a6fcc30d305261c3845f7c8a5ab0c0d2297157809cb61fd230d567dadcd763b953d79d9fadeb8e6edb9af5980f
-Size (tasty-golden-2.3.5.tar.gz) = 15179 bytes
+BLAKE2s (tasty-golden-2.3.6.tar.gz) = 60b17ffc8cc1a7129f05bd5213aa2de53cedc1e6fd28df2292da8605d1faa5e9
+SHA512 (tasty-golden-2.3.6.tar.gz) = ae26971f0852f488d1e267be7296728609a81391f4f184aa8d6e03d314baba81599d2652801739c85ff7e68a5b5df4143400bb7b4cddb26d7cb5defe5a1a629c
+Size (tasty-golden-2.3.6.tar.gz) = 16648 bytes
