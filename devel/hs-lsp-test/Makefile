@@ -1,12 +1,17 @@
-# $NetBSD: Makefile,v 1.5 2026/11/13 14:39:06 pho Exp $
+# $NetBSD: Makefile,v 1.6 2027/01/01 04:36:27 pho Exp $
 
-DISTNAME=	lsp-test-0.17.1.1
-PKGREVISION=	4
+DISTNAME=	lsp-test-0.18.0.0
 CATEGORIES=	devel
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 COMMENT=	Functional test framework for LSP servers
 LICENSE=	modified-bsd
+
+HASKELL_UNRESTRICT_DEPENDENCIES+= \
+	Diff \
+	aeson \
+	parser-combinators \
+	some
 
 .include "../../converters/hs-aeson/buildlink3.mk"
 .include "../../converters/hs-aeson-pretty/buildlink3.mk"

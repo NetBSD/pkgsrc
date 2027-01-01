@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.5 2026/11/13 14:39:06 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.6 2027/01/01 04:36:27 pho Exp $
 
 BUILDLINK_TREE+=	hs-lsp-test
 
 .if !defined(HS_LSP_TEST_BUILDLINK3_MK)
 HS_LSP_TEST_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-lsp-test+=	hs-lsp-test>=0.17.1
-BUILDLINK_ABI_DEPENDS.hs-lsp-test+=	hs-lsp-test>=0.17.1.1nb4
+BUILDLINK_API_DEPENDS.hs-lsp-test+=	hs-lsp-test>=0.18.0
+BUILDLINK_ABI_DEPENDS.hs-lsp-test+=	hs-lsp-test>=0.18.0.0
 BUILDLINK_PKGSRCDIR.hs-lsp-test?=	../../devel/hs-lsp-test
 
 .include "../../converters/hs-aeson/buildlink3.mk"

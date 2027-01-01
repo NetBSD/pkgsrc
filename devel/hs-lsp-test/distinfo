@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2025/01/31 14:01:21 pho Exp $
+$NetBSD: distinfo,v 1.2 2027/01/01 04:36:27 pho Exp $
 
-BLAKE2s (lsp-test-0.17.1.1.tar.gz) = 2b108de805bb2ad1a6c0893c14665b1d6f640966c3f50607645cd9bcfcf9663d
-SHA512 (lsp-test-0.17.1.1.tar.gz) = f8ae6a2e824d71b70f04c7f0c745d5c77a46fc6ca7cebfa915dc9f3e37d842e58e428b85d8f067d24ba5de1437c697ebc172f1fabbaebf826f59a64616925d4d
-Size (lsp-test-0.17.1.1.tar.gz) = 38137 bytes
+BLAKE2s (lsp-test-0.18.0.0.tar.gz) = 8deca5f2088a7b46b47f64affc2f5d173507b1ca4735dc25a63c86845db1f125
+SHA512 (lsp-test-0.18.0.0.tar.gz) = 743c31ac05ecf86277b3b9589924e28a56ee0364d04d15b1031263adbef2fd12b745ce970517a29518ad0cc460d36ee624667626df4f62e78a109cf8cc05c15f
+Size (lsp-test-0.18.0.0.tar.gz) = 38565 bytes
