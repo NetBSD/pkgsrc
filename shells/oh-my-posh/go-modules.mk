@@ -1,4 +1,4 @@
-# $NetBSD: go-modules.mk,v 1.153 2026/12/27 09:38:38 pin Exp $
+# $NetBSD: go-modules.mk,v 1.154 2027/01/01 14:43:59 pin Exp $
 
 GO_MODULE_FILES+=	dario.cat/mergo/@v/v1.0.2.mod
 GO_MODULE_FILES+=	dario.cat/mergo/@v/v1.0.2.zip
@@ -44,8 +44,8 @@ GO_MODULE_FILES+=	github.com/jbenet/go-context/@v/v0.0.0-20150711004518-d14ea06f
 GO_MODULE_FILES+=	github.com/kr/pretty/@v/v0.1.0.mod
 GO_MODULE_FILES+=	github.com/kr/pty/@v/v1.1.1.mod
 GO_MODULE_FILES+=	github.com/kr/text/@v/v0.1.0.mod
-GO_MODULE_FILES+=	github.com/lucasb-eyer/go-colorful/@v/v1.4.1.mod
-GO_MODULE_FILES+=	github.com/lucasb-eyer/go-colorful/@v/v1.4.1.zip
+GO_MODULE_FILES+=	github.com/lucasb-eyer/go-colorful/@v/v1.5.0.mod
+GO_MODULE_FILES+=	github.com/lucasb-eyer/go-colorful/@v/v1.5.0.zip
 GO_MODULE_FILES+=	github.com/lufia/plan9stats/@v/v0.0.0-20251013123823-9fd1530e3ec3.mod
 GO_MODULE_FILES+=	github.com/lufia/plan9stats/@v/v0.0.0-20251013123823-9fd1530e3ec3.zip
 GO_MODULE_FILES+=	github.com/mattn/go-isatty/@v/v0.0.20.mod
