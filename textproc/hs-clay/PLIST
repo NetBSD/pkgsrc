@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.1 2024/05/05 05:22:20 pho Exp $
+@comment $NetBSD: PLIST,v 1.2 2027/01/01 06:54:08 pho Exp $
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Clay.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Clay.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Clay.p_hi
@@ -139,10 +139,12 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-126.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-33.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-35.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-36.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-37.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-38.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-42.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-43.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-45.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-47.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-60.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-63.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/clay-${PKGVERSION}/html/doc-index-64.html

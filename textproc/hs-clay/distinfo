@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.1 2024/05/05 05:22:20 pho Exp $
+$NetBSD: distinfo,v 1.2 2027/01/01 06:54:08 pho Exp $
 
-BLAKE2s (clay-0.15.0.tar.gz) = 567eb0cb8c50cdd774c8312be47adfa3add8b628c20dbd1fe2b6335baf46795d
-SHA512 (clay-0.15.0.tar.gz) = 4ecff4f364edb76c76f058837d03eac8c3641175a7f4acf0f6d372f621c086c5a8d8426b4e84c79bdecc79abe7527f70472f764035e8429af2836508b4cc9ba7
-Size (clay-0.15.0.tar.gz) = 43984 bytes
+BLAKE2s (clay-0.16.1.tar.gz) = 17ec1f5f63db4064af68b44d323a79a9b84181830f7b1a5ad73118637fed5950
+SHA512 (clay-0.16.1.tar.gz) = 15e9efb3d42ac3972969bdd22e47fa2238c65042f742325c11bf876a17318a2cc1f054adbefe8499659c283776b04b7445c27379b2077b48b302f7a477cd6c46
+Size (clay-0.16.1.tar.gz) = 50180 bytes
