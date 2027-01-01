@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.14 2026/03/31 19:53:09 markd Exp $
+$NetBSD: distinfo,v 1.15 2027/01/01 05:48:02 markd Exp $
 
-BLAKE2s (unicode-data.doc.r76413.tar.xz) = ba460dfb57dd2397d02bf877ec8fead92e918a8f6cb0810ac557f90dc42b3923
-SHA512 (unicode-data.doc.r76413.tar.xz) = 2558a2ebf9d894ce1e863b65324091692fd47bd19c6463d0dc44f622e9111885979a35dd4dc7613a36af6d81bde5c4d033f98c4be8d654d16a074e29a7ffc2f3
-Size (unicode-data.doc.r76413.tar.xz) = 3884 bytes
+BLAKE2s (unicode-data.doc.r80380.tar.xz) = 6553c37eb4dc1d9cc7b784ea0eed2238bbdcf8dc9b7e06042430f4bdbf8c58cd
+SHA512 (unicode-data.doc.r80380.tar.xz) = 29afc19251703be285d156a1b6335475cb15ff8551e6f1e1d4d02d389ae30e9be7df6ce596b16b9eebb16c843b0558f22497c285216c23430c6376e3109e88ca
+Size (unicode-data.doc.r80380.tar.xz) = 3952 bytes
