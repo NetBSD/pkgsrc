@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.14 2027/01/01 05:30:22 pho Exp $
+$NetBSD: CHANGES-2027,v 1.15 2027/01/01 05:38:40 pho Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -15,3 +15,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Added textproc/hs-string-interpolate version 1.0.0.0 [pho 2027-01-01]
 	Updated devel/hs-hls-test-utils to 2.15.0.0 [pho 2027-01-01]
 	Updated devel/hs-shake to 0.19.9 [pho 2027-01-01]
+	Updated devel/hs-extensions to 0.1.1.0 [pho 2027-01-01]
