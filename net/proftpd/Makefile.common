@@ -1,9 +1,9 @@
-# $NetBSD: Makefile.common,v 1.19 2026/08/03 13:12:30 wiz Exp $
+# $NetBSD: Makefile.common,v 1.20 2027/01/01 13:44:51 kim Exp $
 
 # used by net/proftpd/Makefile
 # used by net/proftpd/Makefile.module
 
-DISTNAME=	proftpd-1.3.8b
+DISTNAME=	proftpd-1.3.9g
 CATEGORIES=	net
 MASTER_SITES=	ftp://ftp.proftpd.org/distrib/source/
 

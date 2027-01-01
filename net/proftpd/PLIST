@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.30 2023/12/20 17:05:00 wiz Exp $
+@comment $NetBSD: PLIST,v 1.31 2027/01/01 13:44:51 kim Exp $
 bin/ftpasswd
 bin/ftpcount
 bin/ftpdctl
@@ -74,6 +74,8 @@ include/proftpd/mod_sftp/mac.h
 include/proftpd/mod_sftp/misc.h
 include/proftpd/mod_sftp/msg.h
 include/proftpd/mod_sftp/packet.h
+include/proftpd/mod_sftp/poly1305.h
+include/proftpd/mod_sftp/provider.h
 include/proftpd/mod_sftp/rfc4716.h
 include/proftpd/mod_sftp/scp.h
 include/proftpd/mod_sftp/service.h
@@ -169,9 +171,7 @@ sbin/ftpshut
 sbin/in.proftpd
 sbin/proftpd
 share/doc/proftpd/NEWS
-share/doc/proftpd/README.LDAP
 share/doc/proftpd/README.md
-share/doc/proftpd/README.modules
 share/examples/proftpd/anonymous.conf
 share/examples/proftpd/basic.conf
 share/examples/proftpd/blacklist.dat
@@ -187,6 +187,7 @@ share/locale/fr_FR/LC_MESSAGES/proftpd.mo
 share/locale/it_IT/LC_MESSAGES/proftpd.mo
 share/locale/ja_JP/LC_MESSAGES/proftpd.mo
 share/locale/ko_KR/LC_MESSAGES/proftpd.mo
+share/locale/pl_PL/LC_MESSAGES/proftpd.mo
 share/locale/ru_RU/LC_MESSAGES/proftpd.mo
 share/locale/zh_CN/LC_MESSAGES/proftpd.mo
 share/locale/zh_TW/LC_MESSAGES/proftpd.mo

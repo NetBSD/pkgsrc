@@ -1,4 +1,4 @@
-# $NetBSD: Makefile,v 1.101 2026/12/20 21:45:28 wiedi Exp $
+# $NetBSD: Makefile,v 1.102 2027/01/01 13:44:51 kim Exp $
 
 .include "../../net/proftpd/Makefile.common"
 
@@ -57,7 +57,7 @@ INSTALLATION_DIRS+=	share/doc/proftpd
 INSTALLATION_DIRS+=	share/examples/proftpd
 
 post-install:
-.for i in NEWS README.md README.LDAP README.modules
+.for i in NEWS README.md
 	${INSTALL_DATA} ${WRKSRC}/${i} ${DESTDIR}${PREFIX}/share/doc/proftpd
 .endfor
 	${INSTALL_DATA} ${WRKSRC}/sample-configurations/*.conf \
@@ -65,4 +65,5 @@ post-install:
 	${INSTALL_SCRIPT} ${WRKSRC}/contrib/ftpasswd \
 		${DESTDIR}${PREFIX}/share/examples/proftpd
 
+.include "../../security/libsodium/buildlink3.mk"
 .include "../../mk/bsd.pkg.mk"

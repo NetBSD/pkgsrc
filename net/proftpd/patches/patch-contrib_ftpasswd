@@ -1,0 +1,286 @@
+$NetBSD: patch-contrib_ftpasswd,v 1.1 2027/01/01 13:44:52 kim Exp $
+
+Use Argon2id by default where crypt(3) supports it, then SHA-256 as before,
+then bcrypt.  NetBSD does not support SHA-256, and the entry written for it
+matched no password.  Stop instead of writing an entry that does not work.
+Add options --argon2id and --bcrypt.
+
+--- contrib/ftpasswd.orig
++++ contrib/ftpasswd
+@@ -45,6 +45,8 @@
+ my %opts = ();
+ GetOptions(\%opts,
+   'add-member=s',
++  'argon2id',
++  'bcrypt',
+   'change-home',
+   'change-password',
+   'delete-group',
+@@ -460,46 +462,79 @@
+ }
+ 
+ # ----------------------------------------------------------------------------
+-sub get_salt {
+-  my $salt;
++sub random_chars {
++  my ($count, @chars) = @_;
+ 
+-  # The determination of with encryption algorithm to use is done via
+-  # the salt.  The format and nature of the salt is how crypt(3) knows
+-  # how to do its thing.  By default, generate a salt that triggers MD5.
+-
+-  if (defined($opts{'des'})) {
+-    # DES salt
+-    $salt = join '', ('.', '/', 0..9, 'A'..'Z', 'a'..'z')[rand 64, rand 64];
+-
+-  } elsif (defined($opts{'md5'})) {
+-    # MD5 salt (16 characters)
+-    $salt = join '', (0..9, 'A'..'Z', 'a'..'z')
+-      [rand 62, rand 62, rand 62, rand 62,
+-       rand 62, rand 62, rand 62, rand 62,
+-       rand 62, rand 62, rand 62, rand 62,
+-       rand 62, rand 62, rand 62, rand 62];
+-    $salt = '$1$' . $salt;
+-
+-  } elsif (defined($opts{'sha512'})) {
+-    # SHA-512 salt (16 characters)
+-    $salt = join '', (0..9, 'A'..'Z', 'a'..'z')
+-      [rand 62, rand 62, rand 62, rand 62,
+-       rand 62, rand 62, rand 62, rand 62,
+-       rand 62, rand 62, rand 62, rand 62,
+-       rand 62, rand 62, rand 62, rand 62];
+-    $salt = '$6$' . $salt;
++  return join('', map { $chars[rand @chars] } 1..$count);
++}
+ 
+-  } else {
+-    # SHA-256 salt (16 characters)
+-    $salt = join '', (0..9, 'A'..'Z', 'a'..'z')
+-      [rand 62, rand 62, rand 62, rand 62,
+-       rand 62, rand 62, rand 62, rand 62,
+-       rand 62, rand 62, rand 62, rand 62,
+-       rand 62, rand 62, rand 62, rand 62];
+-    $salt = '$5$' . $salt;
++# ----------------------------------------------------------------------------
++# Return the name of the given algorithm, and a new setting for crypt(3).  The
++# format and nature of the setting is how crypt(3) knows which algorithm to use.
++sub get_setting {
++  my $algo = shift;
++  my @alnum = (0..9, 'A'..'Z', 'a'..'z');
++
++  if ($algo eq 'argon2id') {
++    # 128-bit salt in base64; the last character only holds two bits of it.
++    return ('Argon2id', '$argon2id$v=19$m=19456,t=2,p=1$' .
++      random_chars(21, 'A'..'Z', 'a'..'z', 0..9, '+', '/') .
++      random_chars(1, 'A', 'Q', 'g', 'w') . '$');
++
++  } elsif ($algo eq 'bcrypt') {
++    # 128-bit salt in the base64 variant of bcrypt; the last character only
++    # holds two bits of it.
++    return ('bcrypt', '$2a$12$' . random_chars(21, '.', '/', @alnum) .
++      random_chars(1, '.', 'O', 'e', 'u'));
++
++  } elsif ($algo eq 'sha512') {
++    return ('SHA-512', '$6$' . random_chars(16, @alnum));
++
++  } elsif ($algo eq 'sha256') {
++    return ('SHA-256', '$5$' . random_chars(16, @alnum));
++
++  } elsif ($algo eq 'md5') {
++    return ('MD5', '$1$' . random_chars(16, @alnum));
+   }
+ 
+-  return $salt;
++  return ('DES', random_chars(2, '.', '/', @alnum));
++}
++
++# ----------------------------------------------------------------------------
++# Hash the password with the requested algorithm, or with the first of the
++# defaults that crypt(3) supports on this system.
++sub get_hash {
++  my $passwd = shift;
++  my ($requested) = grep { defined($opts{$_}) }
++    ('des', 'md5', 'argon2id', 'bcrypt', 'sha512', 'sha256');
++  my $names = '';
++
++  foreach my $algo ($requested ? $requested : ('argon2id', 'sha256', 'bcrypt')) {
++    my ($name, $setting) = get_setting($algo);
++    my $hash = crypt($passwd, $setting);
++
++    # When an algorithm is not supported, crypt(3) may fail, return a string
++    # that matches no password, or use the start of the setting as a DES salt.
++    my ($prefix) = ($setting =~ /^(\$[^\$]+\$|..)/);
++    if (defined($hash) &&
++        length($hash) >= 13 &&
++        index($hash, $prefix) == 0 &&
++        crypt($passwd, $hash) eq $hash) {
++      return $hash;
++    }
++
++    $names .= ($names eq '' ? '' : ', ') . $name;
++  }
++
++  # Restore the file permissions.
++  if (defined($output_file) && -f $output_file) {
++    unless (chmod(0440, $output_file)) {
++      print STDERR "$program: unable to set permissions on $output_file: $!";
++    }
++  }
++
++  print STDERR "$program: crypt(3) on this system cannot hash this password with $names.\n";
++  exit 16;
+ }
+ 
+ # ----------------------------------------------------------------------------
+@@ -512,7 +547,7 @@
+   # limit of relevant password characters.
+ 
+   if (defined($opts{'des'}) && !defined($opts{'stdin'})) {
+-    print STDOUT "\nPlease be aware that only the first 8 characters of a DES password are\nrelevant.  Use the --md5, --sha256, or --sha512 options as they do not have\nthis limitation.\n";
++    print STDOUT "\nPlease be aware that only the first 8 characters of a DES password are\nrelevant.  Use the --argon2id, --bcrypt, --sha256, or --sha512 options as\nthey do not have this limitation.\n";
+   }
+ 
+   if (defined($opts{'stdin'})) {
+@@ -655,64 +690,7 @@
+     }
+   }
+ 
+-  my $salt = get_salt();
+-
+-  my $hash = crypt($passwd, $salt);
+-
+-  # Check that the crypt() implementation properly supports use of the MD5
+-  # (or other non-DES algorithm), if specified.
+-  if (!defined($opts{'des'})) {
+-    if (defined($opts{'md5'})) {
+-      # if the first three characters of the hash are not "$1$", the crypt()
+-      # implementation doesn't support MD5.  Some crypt()s will happily use
+-      # "$1" as a salt even though this is not a valid DES salt.  Humf.
+-      #
+-      # Perl doesn't treat strings as arrays of characters, so extracting the
+-      # first three characters is a little more convoluted (I'm accustomed to
+-      # C's strncmp(3) for this now).
+-
+-      my @string = split('', $hash);
+-      my $prefix = $string[0] . $string[1] . $string[2];
+-
+-      if ($prefix ne '$1$') { 
+-        print STDOUT "You requested MD5 passwords but your system does not support it.  Defaulting to DES passwords.\n\n";
+-      }
+-
+-    } elsif (defined($opts{'sha256'})) {
+-      # if the first three characters of the hash are not "$5$", the crypt()
+-      # implementation doesn't support SHA-256.  Some crypt()s will happily use
+-      # "$5" as a salt even though this is not a valid DES salt.  Humf.
+-      #
+-      # Perl doesn't treat strings as arrays of characters, so extracting the
+-      # first three characters is a little more convoluted (I'm accustomed to
+-      # C's strncmp(3) for this now).
+-
+-      my @string = split('', $hash);
+-      my $prefix = $string[0] . $string[1] . $string[2];
+-
+-      if ($prefix ne '$5$') {
+-        print STDOUT "You requested SHA-256 passwords but your system does not support it.  Defaulting to DES passwords.\n\n";
+-      }
+-
+-    } elsif (defined($opts{'sha512'})) {
+-      # if the first three characters of the hash are not "$6$", the crypt()
+-      # implementation doesn't support SHA-512.  Some crypt()s will happily use
+-      # "$6" as a salt even though this is not a valid DES salt.  Humf.
+-      #
+-      # Perl doesn't treat strings as arrays of characters, so extracting the
+-      # first three characters is a little more convoluted (I'm accustomed to
+-      # C's strncmp(3) for this now).
+-
+-      my @string = split('', $hash);
+-      my $prefix = $string[0] . $string[1] . $string[2];
+-
+-      if ($prefix ne '$6$') {
+-        print STDOUT "You requested SHA-512 passwords but your system does not support it.  Defaulting to DES passwords.\n\n";
+-      }
+-    }
+-  }
+-
+-  return $hash;
++  return get_hash($passwd);
+ }
+ 
+ # ----------------------------------------------------------------------------
+@@ -1020,6 +998,7 @@
+     2       password matches current password
+     4       password matches system password
+     8       relative path given for home directory
++    16      password could not be hashed with the requested algorithm
+ 
+   Options:
+ 
+@@ -1039,11 +1018,16 @@
+ 
+     --home      Home directory for the user (required).
+ 
+-    --des       Use the DES algorithm for encrypting passwords.  The default
+-                is the MD5 algorithm.
++    --argon2id  Use the Argon2id algorithm for encrypting passwords.  This is
++                the default, if the system supports it.  Otherwise the default
++                is SHA-256, or bcrypt if that is not supported either.
++
++    --bcrypt    Use the bcrypt algorithm for encrypting passwords.  Only the
++                first 72 bytes of the password are relevant.
+ 
+-    --md5       Use the MD5 algorithm for encrypting passwords.  This is the
+-                default.
++    --des       Use the DES algorithm for encrypting passwords.
++
++    --md5       Use the MD5 algorithm for encrypting passwords.
+ 
+     --name      Name of the user account (required).  If the name does not
+                 exist in the specified output-file, an entry will be created
+@@ -1154,8 +1138,14 @@
+                 used multiple times to specify the full list of users to be
+                 members of this group.
+ 
+-    --des       Use the DES algorithm for encrypting passwords.  The default
+-                is the SHA256 algorithm.
++    --argon2id  Use the Argon2id algorithm for encrypting passwords.  This is
++                the default, if the system supports it.  Otherwise the default
++                is SHA-256, or bcrypt if that is not supported either.
++
++    --bcrypt    Use the bcrypt algorithm for encrypting passwords.  Only the
++                first 72 bytes of the password are relevant.
++
++    --des       Use the DES algorithm for encrypting passwords.
+ 
+     --md5       Use the MD5 algorithm for encrypting passwords.
+ 
+@@ -1163,8 +1153,7 @@
+                 the specified output-file, an entry will be created for them.
+                 Otherwise, the given fields will be updated.
+ 
+-    --sha256    Use the SHA-256 algorithm for encrypting passwords. This is the
+-                default.
++    --sha256    Use the SHA-256 algorithm for encrypting passwords.
+ 
+     --sha512    Use the SHA-512 algorithm for encrypting passwords.
+ 
+@@ -1191,11 +1180,16 @@
+ 
+   Options:
+ 
+-    --des       Use the DES algorithm for encrypting passwords.  The default
+-                is the MD5 algorithm.
++    --argon2id  Use the Argon2id algorithm for encrypting passwords.  This is
++                the default, if the system supports it.  Otherwise the default
++                is SHA-256, or bcrypt if that is not supported either.
++
++    --bcrypt    Use the bcrypt algorithm for encrypting passwords.  Only the
++                first 72 bytes of the password are relevant.
+ 
+-    --md5       Use the MD5 algorithm for encrypting passwords.  This is the
+-                default.
++    --des       Use the DES algorithm for encrypting passwords.
++
++    --md5       Use the MD5 algorithm for encrypting passwords.
+ 
+     --sha256    Use the SHA-256 algorithm for encrypting passwords.
+ 

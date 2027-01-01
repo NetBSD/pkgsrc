@@ -1,6 +1,5 @@
-# $NetBSD: Makefile,v 1.31 2026/11/11 11:55:10 wiz Exp $
+# $NetBSD: Makefile,v 1.32 2027/01/01 13:44:52 kim Exp $
 
-PKGREVISION= 7
 .include "../../net/proftpd/Makefile.module"
 
 PROFTPD_MOD=	sqlite
