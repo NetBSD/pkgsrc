@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.5 2026/03/31 10:28:28 markd Exp $
+$NetBSD: distinfo,v 1.6 2027/01/01 03:59:05 markd Exp $
 
-BLAKE2s (tagpdf.doc.r78445.tar.xz) = 762f0370edb6cc44436ced58f44b415ac118cf18ebb1fe39ee88189356e08454
-SHA512 (tagpdf.doc.r78445.tar.xz) = c9dc504ba7fd92afc6405002bea80a80208c2b4daa223f617778b11116da695d1f9fce661dd6cfa8798f6d24a7bd9d059c5e11554c10fbe32e9df5b2a2b41ff8
-Size (tagpdf.doc.r78445.tar.xz) = 2010964 bytes
+BLAKE2s (tagpdf.doc.r81568.tar.xz) = 90abc5c31991f045ca233bf0f3479ba61c76d04bcfc54cd1443fc1b14e8d4f97
+SHA512 (tagpdf.doc.r81568.tar.xz) = 3a41507fa418c5ed2b6a1e89b7baa4bf1ad9666e11c2447aa7cd0ba72c4a29dfa6b926e5ca38abd5f4539638a66f7d83b36d905c77e0bf8d7c5643908c38da72
+Size (tagpdf.doc.r81568.tar.xz) = 3443000 bytes

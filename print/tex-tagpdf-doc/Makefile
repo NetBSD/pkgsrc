@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.5 2026/03/31 10:28:28 markd Exp $
+# $NetBSD: Makefile,v 1.6 2027/01/01 03:59:05 markd Exp $
 
 DISTNAME=	tagpdf.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-0.99z
-TEXLIVE_REV=	78445
+PKGNAME=	tex-${DISTNAME:S/./-/}-1.0k
+TEXLIVE_REV=	81568
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/tagpdf

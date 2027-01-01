@@ -1,11 +1,10 @@
-@comment $NetBSD: PLIST,v 1.5 2026/03/31 10:28:28 markd Exp $
+@comment $NetBSD: PLIST,v 1.6 2027/01/01 03:59:05 markd Exp $
 share/texmf-dist/doc/latex/tagpdf/README.md
 share/texmf-dist/doc/latex/tagpdf/acrobat.png
 share/texmf-dist/doc/latex/tagpdf/ex-AF-file.pdf
 share/texmf-dist/doc/latex/tagpdf/ex-AF-file.tex
 share/texmf-dist/doc/latex/tagpdf/ex-alt-actualtext.pdf
 share/texmf-dist/doc/latex/tagpdf/ex-alt-actualtext.tex
-share/texmf-dist/doc/latex/tagpdf/ex-attribute.pdf
 share/texmf-dist/doc/latex/tagpdf/ex-formula-problem.pdf
 share/texmf-dist/doc/latex/tagpdf/ex-formula-problem.tex
 share/texmf-dist/doc/latex/tagpdf/ex-list.pdf

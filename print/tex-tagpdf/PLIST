@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.3 2026/03/31 10:28:28 markd Exp $
+@comment $NetBSD: PLIST,v 1.4 2027/01/01 03:59:05 markd Exp $
 share/texmf-dist/tex/latex/tagpdf/latex-align-css.html
 share/texmf-dist/tex/latex/tagpdf/latex-list-css.html
 share/texmf-dist/tex/latex/tagpdf/tagpdf-base.sty
@@ -9,8 +9,6 @@ share/texmf-dist/tex/latex/tagpdf/tagpdf-luatex.def
 share/texmf-dist/tex/latex/tagpdf/tagpdf-mc-code-generic.sty
 share/texmf-dist/tex/latex/tagpdf/tagpdf-mc-code-lua.sty
 share/texmf-dist/tex/latex/tagpdf/tagpdf-ns-latex-book.def
-share/texmf-dist/tex/latex/tagpdf/tagpdf-ns-latex-inline.def
-share/texmf-dist/tex/latex/tagpdf/tagpdf-ns-latex.def
 share/texmf-dist/tex/latex/tagpdf/tagpdf-ns-mathml.def
 share/texmf-dist/tex/latex/tagpdf/tagpdf-ns-pdf.def
 share/texmf-dist/tex/latex/tagpdf/tagpdf-ns-pdf2.def
