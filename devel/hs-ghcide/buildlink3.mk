@@ -1,12 +1,12 @@
-# $NetBSD: buildlink3.mk,v 1.27 2026/11/13 14:39:00 pho Exp $
+# $NetBSD: buildlink3.mk,v 1.28 2027/01/01 04:20:07 pho Exp $
 
 BUILDLINK_TREE+=	hs-ghcide
 
 .if !defined(HS_GHCIDE_BUILDLINK3_MK)
 HS_GHCIDE_BUILDLINK3_MK:=
 
-BUILDLINK_API_DEPENDS.hs-ghcide+=	hs-ghcide>=2.9.0
-BUILDLINK_ABI_DEPENDS.hs-ghcide+=	hs-ghcide>=2.9.0.0nb7
+BUILDLINK_API_DEPENDS.hs-ghcide+=	hs-ghcide>=2.15.0
+BUILDLINK_ABI_DEPENDS.hs-ghcide+=	hs-ghcide>=2.15.0.0
 BUILDLINK_PKGSRCDIR.hs-ghcide?=		../../devel/hs-ghcide
 
 .include "../../converters/hs-aeson/buildlink3.mk"
@@ -20,21 +20,21 @@ BUILDLINK_PKGSRCDIR.hs-ghcide?=		../../devel/hs-ghcide
 .include "../../devel/hs-dependent-sum/buildlink3.mk"
 .include "../../textproc/hs-Diff/buildlink3.mk"
 .include "../../devel/hs-dlist/buildlink3.mk"
+.include "../../textproc/hs-edit-distance/buildlink3.mk"
 .include "../../devel/hs-enummapset/buildlink3.mk"
 .include "../../misc/hs-extra/buildlink3.mk"
 .include "../../devel/hs-fingertree/buildlink3.mk"
 .include "../../devel/hs-focus/buildlink3.mk"
 .include "../../devel/hs-ghc-trace-events/buildlink3.mk"
 .include "../../textproc/hs-Glob/buildlink3.mk"
-.include "../../textproc/hs-haddock-library/buildlink3.mk"
 .include "../../devel/hs-hashable/buildlink3.mk"
 .include "../../devel/hs-hie-bios/buildlink3.mk"
-.include "../../devel/hs-hie-compat/buildlink3.mk"
 .include "../../devel/hs-hiedb/buildlink3.mk"
 .include "../../devel/hs-hls-graph/buildlink3.mk"
 .include "../../devel/hs-hls-plugin-api/buildlink3.mk"
 .include "../../devel/hs-implicit-hie/buildlink3.mk"
 .include "../../devel/hs-lens/buildlink3.mk"
+.include "../../converters/hs-lens-aeson/buildlink3.mk"
 .include "../../devel/hs-list-t/buildlink3.mk"
 .include "../../devel/hs-lsp/buildlink3.mk"
 .include "../../devel/hs-lsp-types/buildlink3.mk"

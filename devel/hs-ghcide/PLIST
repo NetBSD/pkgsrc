@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.5 2025/01/31 10:22:40 pho Exp $
+@comment $NetBSD: PLIST,v 1.6 2027/01/01 04:20:07 pho Exp $
 bin/ghcide
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Control/Concurrent/Strict.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Control/Concurrent/Strict.hi
@@ -27,6 +27,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/FileUtils.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/IdeConfiguration.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/IdeConfiguration.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/IdeConfiguration.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/LookupMod.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/LookupMod.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/LookupMod.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/OfInterest.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/OfInterest.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/OfInterest.p_hi
@@ -54,6 +57,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Service.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Shake.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Shake.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Shake.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Text.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Text.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Text.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Tracing.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Tracing.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Core/Tracing.p_hi
@@ -75,9 +81,15 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/CmdLine.p
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Core.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Core.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Core.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Driver.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Driver.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Driver.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Env.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Env.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Env.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Error.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Error.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Error.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Iface.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Iface.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/GHC/Compat/Iface.p_hi
@@ -171,12 +183,21 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Plugin/TypeLenses.p_
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Dependency.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Dependency.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Dependency.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Diagnostics.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Diagnostics.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Diagnostics.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Ghc.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Ghc.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Ghc.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Implicit.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Implicit.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/Implicit.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/OrderedSet.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/OrderedSet.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Session/OrderedSet.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Spans/AtPoint.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Spans/AtPoint.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Spans/AtPoint.p_hi
@@ -222,6 +243,9 @@ ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Development/IDE/Types/Shake.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Generics/SYB/GHC.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Generics/SYB/GHC.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Generics/SYB/GHC.p_hi
+${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Fuzzy/Levenshtein.dyn_hi
+lib/${HS_PLATFORM}/${HS_PKGID}/Text/Fuzzy/Levenshtein.hi
+${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Fuzzy/Levenshtein.p_hi
 ${PLIST.shlibs}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Fuzzy/Parallel.dyn_hi
 lib/${HS_PLATFORM}/${HS_PKGID}/Text/Fuzzy/Parallel.hi
 ${PLIST.prof}lib/${HS_PLATFORM}/${HS_PKGID}/Text/Fuzzy/Parallel.p_hi
@@ -238,6 +262,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-C
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-FileStore.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-FileUtils.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-IdeConfiguration.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-LookupMod.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-OfInterest.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-PluginUtils.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-PositionMapping.html
@@ -247,12 +272,15 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-C
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-Rules.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-Service.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-Shake.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-Text.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-Tracing.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-UseStale.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Core-WorkerThread.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-GHC-Compat-CmdLine.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-GHC-Compat-Core.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-GHC-Compat-Driver.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-GHC-Compat-Env.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-GHC-Compat-Error.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-GHC-Compat-Iface.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-GHC-Compat-Logger.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-GHC-Compat-Outputable.html
@@ -283,7 +311,9 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-P
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Plugin-Test.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Plugin-TypeLenses.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Plugin.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Session-Dependency.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Session-Diagnostics.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Session-Ghc.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Session-Implicit.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Session.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Spans-AtPoint.html
@@ -301,6 +331,7 @@ ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-T
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE-Types-Shake.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Development-IDE.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Generics-SYB-GHC.html
+${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Text-Fuzzy-Levenshtein.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/Text-Fuzzy-Parallel.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/doc-index-36.html
 ${PLIST.doc}share/doc/${HS_PLATFORM}/ghcide-${PKGVERSION}/html/doc-index-42.html
