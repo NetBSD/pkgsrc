@@ -1,4 +1,4 @@
-$NetBSD: CHANGES-2027,v 1.7 2027/01/01 04:51:46 pho Exp $
+$NetBSD: CHANGES-2027,v 1.8 2027/01/01 04:54:33 pho Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
@@ -8,3 +8,4 @@ Changes to the packages collection and infrastructure in 2027:
 	Updated devel/hs-lsp-test to 0.18.0.0 [pho 2027-01-01]
 	Updated devel/hs-tasty-expected-failure to 0.12.4 [pho 2027-01-01]
 	Updated devel/hs-tasty-golden to 2.3.6 [pho 2027-01-01]
+	Updated devel/hs-tasty-hunit to 0.10.3 [pho 2027-01-01]
