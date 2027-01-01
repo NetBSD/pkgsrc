@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.71 2026/12/18 13:32:42 wiz Exp $
+# $NetBSD: Makefile,v 1.72 2027/01/01 13:17:54 mef Exp $
 
 DISTNAME=	VTK-9.5.2
 PKGNAME=	${DISTNAME:tl}
-PKGREVISION=	10
+PKGREVISION=	11
 CATEGORIES=	graphics
 MASTER_SITES=	https://www.vtk.org/files/release/${PKGVERSION_NOREV:R}/
 VERSION_MINOR=	${PKGVERSION_NOREV:C/([0-9]+\.[0-9]+).*/\1/}
