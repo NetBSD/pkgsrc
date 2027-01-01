@@ -1,4 +1,5 @@
-$NetBSD: CHANGES-2027,v 1.1 2027/01/01 02:02:53 markd Exp $
+$NetBSD: CHANGES-2027,v 1.2 2027/01/01 04:03:21 pho Exp $
 
 Changes to the packages collection and infrastructure in 2027:
 
+	Updated devel/hs-hls-plugin-api to 2.15.0.0 [pho 2027-01-01]
