@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.2 2026/03/31 10:21:04 markd Exp $
+# $NetBSD: Makefile,v 1.3 2027/01/01 03:47:19 markd Exp $
 
 DISTNAME=	tabularray-abnt.doc
-PKGNAME=	tex-${DISTNAME:S/./-/}-2025.76924
-TEXLIVE_REV=	76924
+PKGNAME=	tex-${DISTNAME:S/./-/}-2026A
+TEXLIVE_REV=	81543
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/tabularray-abnt

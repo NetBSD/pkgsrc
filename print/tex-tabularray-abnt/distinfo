@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.2 2026/03/31 10:21:04 markd Exp $
+$NetBSD: distinfo,v 1.3 2027/01/01 03:47:19 markd Exp $
 
-BLAKE2s (tabularray-abnt.r76924.tar.xz) = 57d1585e8d637543ac5165154bc9df4479317cde8cbd654e8bda8d08b4be36af
-SHA512 (tabularray-abnt.r76924.tar.xz) = d0f99c101be436a2017384e9cd4e2a176150d83b44079da2ecdf680873e2edfe931375daf6dde9023a268dbcf5a9df5a622968af0305034ebf1fc5d40d6ed191
-Size (tabularray-abnt.r76924.tar.xz) = 5316 bytes
+BLAKE2s (tabularray-abnt.r81543.tar.xz) = 4e0bf9ab9090f4c698f326f139a2728777e4f92eaeedc2f6c9ef21aecaa6cdbd
+SHA512 (tabularray-abnt.r81543.tar.xz) = 765dac8b08ea8b19a011ec30a40d88b6bf9a9909bef03307b4034baa214a0780b32674d05165f4ed38a98ce262f582e2f22c178bc1277a48af326d0629590eb5
+Size (tabularray-abnt.r81543.tar.xz) = 5340 bytes
