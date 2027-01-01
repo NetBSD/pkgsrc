@@ -1,5 +1,5 @@
-$NetBSD: distinfo,v 1.4 2026/03/31 09:00:34 markd Exp $
+$NetBSD: distinfo,v 1.5 2027/01/01 02:07:18 markd Exp $
 
-BLAKE2s (quran.doc.r78362.tar.xz) = b91267bdce729a5011fde90dc3dc95db0041c312d2505e5eea405a4b9802b0d6
-SHA512 (quran.doc.r78362.tar.xz) = 1f3286504ce47b7ad1c4d0773a55480994edbc45ca9edd450f831b5edc109279d3872ff26a0c03bb9bb5840a9089d39ffaaeaceaf71ea8e255e9ac73546ade10
-Size (quran.doc.r78362.tar.xz) = 1050800 bytes
+BLAKE2s (quran.doc.r81230.tar.xz) = b33e70bac0db8a78b5318c5a21eb459affbd95afe2dede40b7bc8caedb98482e
+SHA512 (quran.doc.r81230.tar.xz) = 3353e5d2e614c60d26327b4af0d8c5a26d8b276a36722db5c383a44f15ad6f01eb202d2c770894f3659c00a2d8c5b0f0b253fec18b66ac3871ec231650272d76
+Size (quran.doc.r81230.tar.xz) = 1292244 bytes

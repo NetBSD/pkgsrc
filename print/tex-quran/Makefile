@@ -1,8 +1,8 @@
-# $NetBSD: Makefile,v 1.4 2026/03/31 09:00:34 markd Exp $
+# $NetBSD: Makefile,v 1.5 2027/01/01 02:07:17 markd Exp $
 
 DISTNAME=	quran
-PKGNAME=	tex-${DISTNAME}-2.42
-TEXLIVE_REV=	78362
+PKGNAME=	tex-${DISTNAME}-2.8
+TEXLIVE_REV=	81230
 
 MAINTAINER=	pkgsrc-users@NetBSD.org
 HOMEPAGE=	https://ctan.org/pkg/quran

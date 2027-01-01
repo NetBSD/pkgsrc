@@ -1,11 +1,24 @@
-@comment $NetBSD: PLIST,v 1.1 2022/04/19 02:57:16 markd Exp $
+@comment $NetBSD: PLIST,v 1.2 2027/01/01 02:07:18 markd Exp $
 share/texmf-dist/doc/latex/quran/README
+share/texmf-dist/doc/latex/quran/quran-ayah-styling.pdf
+share/texmf-dist/doc/latex/quran/quran-ayah-styling.tex
+share/texmf-dist/doc/latex/quran/quran-boxes.pdf
+share/texmf-dist/doc/latex/quran/quran-boxes.tex
+share/texmf-dist/doc/latex/quran/quran-diacritics.pdf
+share/texmf-dist/doc/latex/quran/quran-diacritics.tex
+share/texmf-dist/doc/latex/quran/quran-divisions.pdf
+share/texmf-dist/doc/latex/quran/quran-divisions.tex
+share/texmf-dist/doc/latex/quran/quran-doc-ar.pdf
+share/texmf-dist/doc/latex/quran/quran-doc-ar.tex
 share/texmf-dist/doc/latex/quran/quran-doc.pdf
 share/texmf-dist/doc/latex/quran/quran-doc.tex
-share/texmf-dist/doc/latex/quran/quran-test.pdf
-share/texmf-dist/doc/latex/quran/quran-test.tex
-share/texmf-dist/doc/latex/quran/quran-test1.pdf
-share/texmf-dist/doc/latex/quran/quran-test1.tex
-share/texmf-dist/doc/latex/quran/quran-test2.pdf
-share/texmf-dist/doc/latex/quran/quran-test2.tex
+share/texmf-dist/doc/latex/quran/quran-getting-started.pdf
+share/texmf-dist/doc/latex/quran/quran-getting-started.tex
+share/texmf-dist/doc/latex/quran/quran-persian-document.pdf
+share/texmf-dist/doc/latex/quran/quran-persian-document.tex
+share/texmf-dist/doc/latex/quran/quran-translations.pdf
+share/texmf-dist/doc/latex/quran/quran-translations.tex
+share/texmf-dist/doc/latex/quran/quran-warsh.pdf
+share/texmf-dist/doc/latex/quran/quran-warsh.tex
 share/texmf-dist/doc/latex/quran/quran.png
+share/texmf-dist/doc/latex/quran/tex/quran.png
